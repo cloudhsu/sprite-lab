@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "case_id": "R005-NW-F03-RIGHT-ARM-A01",
+  "image": {
+    "sha256": "9b5f28a988f448b0850bc583494b91a1ff4723c8656cfe6eb2a373701665a293",
+    "width": 1254,
+    "height": 1254
+  },
+  "joints": {
+    "Rshoulder": {
+      "xy": [
+        701.6699620177101,
+        552.4435935388284
+      ],
+      "required": true
+    },
+    "Relbow": {
+      "xy": [
+        703.9385059678787,
+        458.8859687051939
+      ],
+      "required": true
+    },
+    "Rhand": {
+      "xy": [
+        665.9815242374283,
+        408.8324101742052
+      ],
+      "required": true
+    },
+    "guard": {
+      "xy": [
+        671.6490701215164,
+        393.02384057448137
+      ],
+      "required": true
+    },
+    "tip": {
+      "xy": [
+        729.8358745314893,
+        230.7225260173169
+      ],
+      "required": true
+    }
+  },
+  "edges": [
+    [
+      "Rshoulder",
+      "Relbow"
+    ],
+    [
+      "Relbow",
+      "Rhand"
+    ],
+    [
+      "Rhand",
+      "guard"
+    ],
+    [
+      "guard",
+      "tip"
+    ]
+  ],
+  "attachments": {
+    "weapon": {
+      "joint": "Rhand",
+      "chain": [
+        "Rshoulder",
+        "Relbow",
+        "Rhand"
+      ]
+    }
+  },
+  "thresholds": {
+    "position_px": 36,
+    "angle_deg": 18,
+    "min_confidence": 0.6
+  }
+}

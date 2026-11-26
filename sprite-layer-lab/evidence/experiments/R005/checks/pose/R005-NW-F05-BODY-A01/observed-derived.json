@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "case_id": "R005-NW-F05-BODY-A01",
+  "image": {
+    "sha256": "0a6b8b105dfb35eef13b9f551f556abcc41ec91eb90d33e1af442cab0abb4cf2",
+    "width": 1254,
+    "height": 1254
+  },
+  "observer": {
+    "method": "existing_image_agent_proposal",
+    "model": null,
+    "expected_pose_seen": true
+  },
+  "joints": [
+    {
+      "name": "head",
+      "status": "visible",
+      "xy": [
+        527,
+        518
+      ],
+      "confidence": 0.8,
+      "evidence": "白髮輪廓、露出的左臉側與下顎包圍的可見頭部中心。"
+    },
+    {
+      "name": "Rshoulder",
+      "status": "unknown",
+      "xy": null,
+      "confidence": 0.0,
+      "evidence": "遠側肩甲露在衣領右後方；甲下無可觀測的上臂接點。"
+    },
+    {
+      "name": "Lshoulder",
+      "status": "unknown",
+      "xy": null,
+      "confidence": 0.0,
+      "evidence": "近側銀肩甲底緣、深袖開始露出的區域中央。 [Raw status visible_proxy retained as proxy only; not promoted to observed anatomical joint/contact.]"
+    },
+    {
+      "name": "Lelbow",
+      "status": "unknown",
+      "xy": null,
+      "confidence": 0.0,
+      "evidence": "上臂向左下延伸，深袖在護臂上方轉向右下。 [Raw status visible_proxy retained as proxy only; not promoted to observed anatomical joint/contact.]"
+    },
+    {
+      "name": "Lhand",
+      "status": "visible",
+      "xy": [
+        572,
+        845
+      ],
+      "confidence": 0.8,
+      "evidence": "銀護臂腕口外露出的空拳中央。"
+    },
+    {
+      "name": "Lhip",
+      "status": "occluded",
+      "xy": null,
+      "confidence": 0.0,
+      "evidence": "左髖被腰帶、衣襬與抬起的大腿遮住。"
+    },
+    {
+      "name": "Rhip",
+      "status": "occluded",
+      "xy": null,
+      "confidence": 0.0,
+      "evidence": "右髖位於腰帶與分片衣襬後。"
+    },
+    {
+      "name": "Lknee",
+      "status": "unknown",
+      "xy": null,
+      "confidence": 0.0,
+      "evidence": "畫面左側大腿接近水平，褲管在此急轉向下。 [Raw status visible_proxy retained as proxy only; not promoted to observed anatomical joint/contact.]"
+    },
+    {
+      "name": "Rknee",
+      "status": "unknown",
+      "xy": null,
+      "confidence": 0.0,
+      "evidence": "畫面右腿在褲管皺摺與外側折角處轉向右下；屈曲幅度小。 [Raw status visible_proxy retained as proxy only; not promoted to observed anatomical joint/contact.]"
+    },
+    {
+      "name": "Lplant",
+      "status": "unknown",
+      "xy": null,
+      "confidence": 0.0,
+      "evidence": "畫面左靴鞋底長邊的中段，避開鞋尖。圖中沒有地面接觸線。 [Raw status visible_sole_proxy retained as proxy only; not promoted to observed anatomical joint/contact.]"
+    },
+    {
+      "name": "Rplant",
+      "status": "unknown",
+      "xy": null,
+      "confidence": 0.0,
+      "evidence": "畫面右下靴的斜向底緣中段。鞋底呈弧形，實際承重段未知。 [Raw status visible_sole_proxy retained as proxy only; not promoted to observed anatomical joint/contact.]"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Lshoulder",
+      "to": "Lelbow",
+      "status": "unknown",
+      "confidence": 0,
+      "evidence": "近側深袖連續。 Endpoint anatomical position is not fully observed."
+    },
+    {
+      "from": "Lelbow",
+      "to": "Lhand",
+      "status": "unknown",
+      "confidence": 0,
+      "evidence": "肘彎、護臂、腕口到空拳連續。 Endpoint anatomical position is not fully observed."
+    },
+    {
+      "from": "Lknee",
+      "to": "Lplant",
+      "status": "unknown",
+      "confidence": 0,
+      "evidence": "近腿褲管、靴筒及鞋底連續。 Endpoint anatomical position is not fully observed."
+    },
+    {
+      "from": "Rknee",
+      "to": "Rplant",
+      "status": "unknown",
+      "confidence": 0,
+      "evidence": "後伸腿褲管、靴筒及鞋底連續。 Endpoint anatomical position is not fully observed."
+    }
+  ],
+  "attachments": []
+}

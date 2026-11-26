@@ -1,0 +1,111 @@
+{
+  "version": "R008-V002",
+  "frame": "F05",
+  "status": "STYLE_MODEL_TRIAL_NOT_FINAL_CANDIDATE",
+  "BODY_A01_raw": "../evidence/experiments/R008/attempts/R008-NW-F05-BODY-A01/raw.png",
+  "BODY_A01_sha256": "b5da2232437440cfe6498bb7ba71aa57749ed5facb46162ca88308574c6e5c76",
+  "style_A02_raw": "../evidence/experiments/R008/attempts/R008-NW-F05-LEFT-HAND-STYLE-A02/raw.png",
+  "style_A02_sha256": "313424c36baec9917d10d0380d1e7bfb82e92f4356e73b0d8e6e9cf6b2b9fcb5",
+  "style_input_source_crop_xyxy": [
+    230,
+    520,
+    454,
+    744
+  ],
+  "style_input_enlargement": 5.598214285714286,
+  "adopted_source_roi_xyxy": [
+    277,
+    565,
+    410,
+    683
+  ],
+  "BODY_source_outside_roi_unchanged": true,
+  "source_then_registered_not_per_bone_fit": true,
+  "BODY_global_calibration": {
+    "status": "POST_HOC_GLOBAL_FRAMING_CALIBRATION",
+    "raw_layout_status": "FAIL_MODEL_RESCALED_BODY",
+    "source_image_sha256": "b5da2232437440cfe6498bb7ba71aa57749ed5facb46162ca88308574c6e5c76",
+    "fit_names": [
+      "head_center",
+      "Lsole_proxy",
+      "Rsole_proxy"
+    ],
+    "source_graphic_points": [
+      [
+        532.0,
+        327.0
+      ],
+      [
+        345.0,
+        1029.0
+      ],
+      [
+        791.0,
+        1112.0
+      ]
+    ],
+    "expected_graphic_points": [
+      [
+        523.0492687001914,
+        494.0249376658335
+      ],
+      [
+        431.0095586951527,
+        900.7542632704906
+      ],
+      [
+        699.5489478863246,
+        957.0609093912202
+      ]
+    ],
+    "uniform_scale": 0.5902911503456402,
+    "translation": [
+      223.00071216838023,
+      298.33385042483474
+    ],
+    "fitted_residuals_px": [
+      14.23813545727513,
+      6.624769673626168,
+      9.904285412943175
+    ],
+    "fit_scope": "Singleuniformscale+translation ofwholeBODY only. No rotation,reflection,per-bone resizing. Bodyarm/palm directions unchanged.",
+    "source_observation": "observations/root-framing-A01.json",
+    "post_hoc_not_preregistered_prompt_success": true,
+    "normalization_does_not_clear_hand_style_or_anatomy_gate": true
+  },
+  "registered_patch_roi_xyxy_with_filter_support": [
+    383,
+    628,
+    469,
+    705
+  ],
+  "registered_BODY_changed_pixels": 3021,
+  "RIGHT_layer_unchanged": true,
+  "layers": [
+    {
+      "id": "01-RIGHT-ARM",
+      "label": "保留原完整持劍右臂／劍",
+      "image": "../evidence/experiments/R008/frame-layers/R008-V002/F05/01-RIGHT-ARM.png",
+      "alpha": "../evidence/experiments/R008/frame-layers/R008-V002/F05/01-RIGHT-ARM-alpha.png",
+      "sha256": "039a9d4073c215d61af09b8b32ef0f2c54ea8bb3dcf810feb894e69f17b07ee5"
+    },
+    {
+      "id": "02-BODY-OUTSIDE-HAND",
+      "label": "保留BODY／挖除手部風格區",
+      "image": "../evidence/experiments/R008/frame-layers/R008-V002/F05/02-BODY-OUTSIDE-HAND.png",
+      "alpha": "../evidence/experiments/R008/frame-layers/R008-V002/F05/02-BODY-OUTSIDE-HAND-alpha.png",
+      "sha256": "05c94f2b1bff2f53264b4c1360538e8c9b9df07fedf9b3e4e985739bbf65196c"
+    },
+    {
+      "id": "03-LEFT-HAND-STYLE",
+      "label": "新AI左手皮膚／局部風格修補",
+      "image": "../evidence/experiments/R008/frame-layers/R008-V002/F05/03-LEFT-HAND-STYLE.png",
+      "alpha": "../evidence/experiments/R008/frame-layers/R008-V002/F05/03-LEFT-HAND-STYLE-alpha.png",
+      "sha256": "13c71d25079cf456ce2328bcbb0df0d7d098b1c9cc2f1897a434ea05394fdc5f"
+    }
+  ],
+  "recomposition_pixels_equal": true,
+  "final_sha256": "c429c83720e5e4cb4dfb5c914963214375e2f251625ea6e90fb6d5038a834dd2",
+  "review_ready": false,
+  "unresolved_prior_issue": "RetainedRIGHT source blade/hiltaxis REVIEW; rawBODY layout FAIL unchanged."
+}

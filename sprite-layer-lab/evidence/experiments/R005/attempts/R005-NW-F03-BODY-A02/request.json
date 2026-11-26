@@ -1,0 +1,46 @@
+{
+  "attempt_id": "R005-NW-F03-BODY-A02",
+  "round_id": "R005",
+  "session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "requested_model": "gpt-6-luna",
+  "argv": [
+    "C:\\Users\\cloud_hsu\\AppData\\Roaming\\npm\\node_modules\\@openai\\codex\\node_modules\\@openai\\codex-win32-x64\\vendor\\x86_64-pc-windows-msvc\\bin\\codex.exe",
+    "exec",
+    "resume",
+    "-m",
+    "gpt-6-luna",
+    "--json",
+    "--skip-git-repo-check",
+    "-o",
+    "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R005\\attempts\\R005-NW-F03-BODY-A02\\response.txt",
+    "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+    "-"
+  ],
+  "authored_prompt_sha256": "b8c666399d86c031087abae0360061f8c36a31e81fc0a0d55ed7a225ed49b711",
+  "submitted_wrapper_sha256": "71a1d183b6b5ba25b75d02c32c88118272a3fafd85225c94693718f47efa2810",
+  "requested_image_calls": 1,
+  "start_utc": "2026-11-18T06:14:32.173501+00:00",
+  "backing_image_model": null,
+  "inputs": {
+    "part": "BODY",
+    "frame": "F03",
+    "strategy": "GUIDE_AS_EDIT_TARGET_PLUS_CROPPED_STYLE",
+    "ordered_references": [
+      {
+        "role": "EDIT TARGET: preserve this exact part layout/scale/pose/canvas",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R005\\guides\\F03\\complete-body.png",
+        "sha256": "c1fd0f2fa05393b01dce184e47186307a05cd64415a7fad8d53e535ba7277edb"
+      },
+      {
+        "role": "Cropped style/material atlas ONLY,no full-body pose",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R005\\guides\\style-material-atlas-v2.png",
+        "sha256": "0992502bb281653a5428b83b710e05c129fb0936494b13d99c55dbb49fdec9fa"
+      }
+    ],
+    "base_attempt": "R005-NW-F03-BODY-A01",
+    "change_scope": "Combined prompt/input-role strategy; not a controlled attribution to a single word or reference order.",
+    "pose/canvas/thresholds": "Unchanged from formal-trial-v1",
+    "source_gate": "Raw image observed before alignment; all failed sources retained."
+  },
+  "runner_sha256": "6ca17ba008a35ef925b337119ad6cad7e1891115fde3914ed4ba7e8a7b78d544"
+}

@@ -1,0 +1,92 @@
+{
+  "observer": "Astra",
+  "scope": "R008 F05 empty left hand, local A02 and V002 final pixels; prior target and expected handedness seen.",
+  "reviewed_files": {
+    "attempts/R008-NW-F05-LEFT-HAND-STYLE-A02/raw.png": {
+      "size_px": [
+        1254,
+        1254
+      ],
+      "sha256": "313424c36baec9917d10d0380d1e7bfb82e92f4356e73b0d8e6e9cf6b2b9fcb5"
+    },
+    "inputs/A01-hand-style-edit-target.png": {
+      "size_px": [
+        1254,
+        1254
+      ],
+      "sha256": "41419fc5f84a5a0c9385437624233a475d598ef9c15bf679f994c78e28d1b30f"
+    },
+    "composites/R008-V002/NW-F05.png": {
+      "size_px": [
+        1254,
+        1254
+      ],
+      "sha256": "c429c83720e5e4cb4dfb5c914963214375e2f251625ea6e90fb6d5038a834dd2"
+    }
+  },
+  "additional_visual_comparison": "composites/R008-V001/NW-F05.png",
+  "local_hand": {
+    "handedness": "LEFT_SUPPORTED",
+    "confidence": "high",
+    "evidence": "手背五枚甲面同側，腕右、指向左。短拇指在上側、根部靠近腕口；其與食指之間保留凹口。由拇指側依序可循食至小指，中指最長、小指最短。若反判右手，需把五枚甲面的一側讀成掌面。"
+  },
+  "local_ergonomics": {
+    "status": "NO_VISIBLE_NEW_ROTATION",
+    "evidence": "拇指、長指方向與虎口開度近似原生目標，腕口及掌軸續接灰護臂。未見新翻掌或折腕，單投影未測得三維旋轉角。"
+  },
+  "local_style": {
+    "status": "IMPROVED",
+    "evidence": "原稿的串環與矩形掌背邊界改為短的指節紋及連續的指根至掌背明暗，五指端更圓。手指仍偏平行、手背大片較平，屬簡化畫法。"
+  },
+  "silhouette_drift": {
+    "method": "對兩張1254²局部放大圖，以 alpha>=192，取指定 y 且 x<930 的第一個可見 x。同列結果為輪廓位移，非骨點或剛性旋轉角。",
+    "columns": [
+      "y",
+      "A01_target_x",
+      "A02_x",
+      "A02_minus_target_px"
+    ],
+    "rows": [
+      [
+        362,
+        660,
+        653,
+        -7
+      ],
+      [
+        489,
+        424,
+        416,
+        -8
+      ],
+      [
+        580,
+        358,
+        348,
+        -10
+      ],
+      [
+        690,
+        394,
+        381,
+        -13
+      ],
+      [
+        790,
+        467,
+        447,
+        -20
+      ]
+    ],
+    "lower_palm_edge": "在 x=725、800 的掌下緣分別往下5、4 px。放大工作圖中的20px約對應224px原生裁圖的3.6px。",
+    "non_hand": "前版目標右下的衣料碎片未出現在A02原圖；只取局部手區是必要的。"
+  },
+  "final_composite": {
+    "status": "MODEL_TRIAL_ONLY",
+    "final_candidate": "BLOCKED",
+    "left_hand": "手背與順序仍可辨，環帶消失。放大腕口，可見皮膚與袖口直接相接，未見明顯補丁直邊、漏底或雙輪廓。",
+    "right_hand": "拇指覆在食指側，屈曲指端繞柄，支持右手。護臂延至頭／領口後消失；被遮住的遠肩肘保持 UNKNOWN。",
+    "remaining": "A01原始角色尺度／位置FAIL保留。右側武器軸線REVIEW不因空手修補而解除。",
+    "user_review": "NOT_REVIEWED"
+  }
+}

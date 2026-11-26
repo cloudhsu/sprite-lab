@@ -1,0 +1,60 @@
+{
+  "version": "R005-V004",
+  "frame": "F05",
+  "status": "LOCAL_REPAIR_CANDIDATE_NOT_OWNER_ACCEPTED",
+  "source_original_body": {
+    "path": "../evidence/experiments/R005/attempts/R005-NW-F05-BODY-A01/raw.png",
+    "sha256": "0a6b8b105dfb35eef13b9f551f556abcc41ec91eb90d33e1af442cab0abb4cf2"
+  },
+  "source_edit_raw": {
+    "path": "../evidence/experiments/R005/attempts/R005-NW-F05-BODY-A02/raw.png",
+    "sha256": "d55844abcdf2ca019ba17b81484d65bcae36a3e3888e1e0a590597826f9a9f6b"
+  },
+  "source_roi_xyxy_exclusive": [
+    510,
+    798,
+    620,
+    907
+  ],
+  "source_roi_mask": "../evidence/experiments/R005/frame-layers/R005-V004/F05/source-left-repair-mask.png",
+  "source_mask_sha256": "034c125916b83d0f01b498c738a940e86a931ca4126884ab12fdff250ab7700d",
+  "alpha_policy": "Only alpha<8 removed in derived source; all raw pixels retained.",
+  "layers": [
+    {
+      "id": "01-ARM",
+      "label": "保留原完整持劍右臂／劍",
+      "image": "../evidence/experiments/R005/frame-layers/R005-V004/F05/01-ARM.png",
+      "alpha": "../evidence/experiments/R005/frame-layers/R005-V004/F05/01-ARM-alpha.png",
+      "sha256": "64e684681e3d67dd16b3435831de2f84cc9e80b3f99fb25f646fd2140c60ac32"
+    },
+    {
+      "id": "02-BODY-OUTSIDE-REPAIR",
+      "label": "原BODY／只挖除左手修補區",
+      "image": "../evidence/experiments/R005/frame-layers/R005-V004/F05/02-BODY-OUTSIDE-REPAIR.png",
+      "alpha": "../evidence/experiments/R005/frame-layers/R005-V004/F05/02-BODY-OUTSIDE-REPAIR-alpha.png",
+      "sha256": "ab59279500e2f009ab836d4bd4ba4ccdae410975347ab77c3e1d4374b2765754"
+    },
+    {
+      "id": "03-LEFT-REPAIR",
+      "label": "重畫左腕與半開左手／局部",
+      "image": "../evidence/experiments/R005/frame-layers/R005-V004/F05/03-LEFT-REPAIR.png",
+      "alpha": "../evidence/experiments/R005/frame-layers/R005-V004/F05/03-LEFT-REPAIR-alpha.png",
+      "sha256": "7980ef077edc6974543ecfc4d46f37f569b11c52e0ea47ee08bf5ce836ab5f7e"
+    }
+  ],
+  "world_to_cell": [
+    141,
+    251
+  ],
+  "cell": [
+    1536,
+    1536
+  ],
+  "original_right_arm_unchanged": true,
+  "outside_roi_final_RGBA_unchanged": true,
+  "recomposition_pixels_equal": true,
+  "changed_pixels": 11607,
+  "final_sha256": "3fa744805135ce1911dd639d8cd763c3bcbd4bfe67eb9575bb8f99e05550f34f",
+  "review": "../evidence/experiments/R005/reviews/ASTRA-owner-repair-A02.md",
+  "owner_feedback": "../evidence/experiments/R005/reviews/OWNER-F05-FREE-HAND-001.md"
+}

@@ -1,0 +1,2801 @@
+{
+  "schema": "sprite-layer-lab-view-1",
+  "versions": [
+    {
+      "id": "R001-V001",
+      "label": "R001-V001 · 首次合成對照",
+      "method_version": "0.3",
+      "status": "OWNER_REJECTED",
+      "record": "../evidence/experiments/R001/00_README.md",
+      "note": "使用者已指出持劍手手指方向錯誤、臂長不足，以及 K02/K03 在背側揮劍；保留失敗對照。",
+      "models": {
+        "orchestrator": "gpt-6-luna（請求值）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "內建工具未公開底層模型；Python CLI 預設另記為 gpt-image-2。"
+      },
+      "reference": {
+        "image": "../evidence/experiments/R001/attempts/R001-REF-NW-A01/raw.png",
+        "note": "僅作角色材料參考；其中持劍手不作正確右手的解剖依據。"
+      },
+      "directions": {
+        "NW": {
+          "status": "OWNER_REJECTED",
+          "note": "使用者已指出持劍手手指方向錯誤、臂長不足，以及 K02/K03 在背側揮劍；保留失敗對照。",
+          "sequence_label": "3 張關鍵姿勢循環，非完整 6／8 格",
+          "frames": [
+            {
+              "id": "K01",
+              "phase": "蓄勢／握點隱藏",
+              "duration_ms": 200,
+              "image": "../evidence/experiments/R001/composites/R001-V001/NW-K01.png",
+              "composition_record": "../evidence/experiments/R001/composites/R001-V001/NW-K01.json",
+              "verdict": "使用者已否定持劍來源",
+              "note": "持劍來源的手形與完整尺度未通過；K02、K03 同時有胸背深度問題。",
+              "layers": [
+                {
+                  "id": "BODY_WITH_EMPTY_LEFT_ARM",
+                  "label": "身體與空左手",
+                  "image": "../evidence/experiments/R001/layers/R001-BODY-A01.png",
+                  "sha256": "b705c865f728511a1eed79c90a769dba24d8b1a3e4902237ce9d33b329ac943e"
+                },
+                {
+                  "id": "ARM_R_WEAPON",
+                  "label": "持劍臂原圖（手形未通過）",
+                  "image": "../evidence/experiments/R001/layers/R001-NW-K01-ARM-A01.png",
+                  "sha256": "c5cf68e5b7822fde7d8eb6e59c4c6f7391d0351c57a04d3c0870cd8e1c3cb450"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "本格實際提示詞",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K01-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "產圖回傳／模型資訊",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K01-ARM-A01/response.txt"
+                },
+                {
+                  "label": "姿勢契約",
+                  "path": "../evidence/experiments/R001/contracts/pose-contract-v1.json"
+                },
+                {
+                  "label": "前景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V001/K01-front.png"
+                },
+                {
+                  "label": "後景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V001/K01-rear.png"
+                },
+                {
+                  "label": "使用者回饋及撤回的舊判斷",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                }
+              ]
+            },
+            {
+              "id": "K02",
+              "phase": "主斬／穿越前後",
+              "duration_ms": 110,
+              "image": "../evidence/experiments/R001/composites/R001-V001/NW-K02.png",
+              "composition_record": "../evidence/experiments/R001/composites/R001-V001/NW-K02.json",
+              "verdict": "使用者已否定持劍來源",
+              "note": "持劍來源的手形與完整尺度未通過；K02、K03 同時有胸背深度問題。",
+              "layers": [
+                {
+                  "id": "BODY_WITH_EMPTY_LEFT_ARM",
+                  "label": "身體與空左手",
+                  "image": "../evidence/experiments/R001/layers/R001-BODY-A01.png",
+                  "sha256": "b705c865f728511a1eed79c90a769dba24d8b1a3e4902237ce9d33b329ac943e"
+                },
+                {
+                  "id": "ARM_R_WEAPON",
+                  "label": "持劍臂原圖（手形未通過）",
+                  "image": "../evidence/experiments/R001/layers/R001-NW-K02-ARM-A01.png",
+                  "sha256": "fbee39379639e69549fe639da122d68e015bb451bf20965c7d4a06c76ea0ba3a"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "本格實際提示詞",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "產圖回傳／模型資訊",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K02-ARM-A01/response.txt"
+                },
+                {
+                  "label": "姿勢契約",
+                  "path": "../evidence/experiments/R001/contracts/pose-contract-v1.json"
+                },
+                {
+                  "label": "前景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V001/K02-front.png"
+                },
+                {
+                  "label": "後景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V001/K02-rear.png"
+                },
+                {
+                  "label": "使用者回饋及撤回的舊判斷",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                }
+              ]
+            },
+            {
+              "id": "K03",
+              "phase": "隨揮／握點露出",
+              "duration_ms": 240,
+              "image": "../evidence/experiments/R001/composites/R001-V001/NW-K03.png",
+              "composition_record": "../evidence/experiments/R001/composites/R001-V001/NW-K03.json",
+              "verdict": "使用者已否定持劍來源",
+              "note": "持劍來源的手形與完整尺度未通過；K02、K03 同時有胸背深度問題。",
+              "layers": [
+                {
+                  "id": "BODY_WITH_EMPTY_LEFT_ARM",
+                  "label": "身體與空左手",
+                  "image": "../evidence/experiments/R001/layers/R001-BODY-A01.png",
+                  "sha256": "b705c865f728511a1eed79c90a769dba24d8b1a3e4902237ce9d33b329ac943e"
+                },
+                {
+                  "id": "ARM_R_WEAPON",
+                  "label": "持劍臂原圖（手形未通過）",
+                  "image": "../evidence/experiments/R001/layers/R001-NW-K03-ARM-A01.png",
+                  "sha256": "3bd2f588a04e902a18d8551229ff4259e32e1d439f59967d90d0bfe7188c12f4"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "本格實際提示詞",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K03-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "產圖回傳／模型資訊",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K03-ARM-A01/response.txt"
+                },
+                {
+                  "label": "姿勢契約",
+                  "path": "../evidence/experiments/R001/contracts/pose-contract-v1.json"
+                },
+                {
+                  "label": "前景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V001/K03-front.png"
+                },
+                {
+                  "label": "後景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V001/K03-rear.png"
+                },
+                {
+                  "label": "使用者回饋及撤回的舊判斷",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "preview_gif": "../evidence/experiments/R001/previews/R001-V001/NW-keyposes.gif",
+      "contact_sheet": "../evidence/experiments/R001/previews/R001-V001/NW-contact.png"
+    },
+    {
+      "id": "R001-V002",
+      "label": "R001-V002 · 接點對位試驗",
+      "method_version": "0.3",
+      "status": "OWNER_REJECTED",
+      "record": "../evidence/experiments/R001/00_README.md",
+      "note": "使用者已指出持劍手手指方向錯誤、臂長不足，以及 K02/K03 在背側揮劍；保留失敗對照。",
+      "models": {
+        "orchestrator": "gpt-6-luna（請求值）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "內建工具未公開底層模型；Python CLI 預設另記為 gpt-image-2。"
+      },
+      "reference": {
+        "image": "../evidence/experiments/R001/attempts/R001-REF-NW-A01/raw.png",
+        "note": "僅作角色材料參考；其中持劍手不作正確右手的解剖依據。"
+      },
+      "directions": {
+        "NW": {
+          "status": "OWNER_REJECTED",
+          "note": "使用者已指出持劍手手指方向錯誤、臂長不足，以及 K02/K03 在背側揮劍；保留失敗對照。",
+          "sequence_label": "3 張關鍵姿勢循環，非完整 6／8 格",
+          "frames": [
+            {
+              "id": "K01",
+              "phase": "蓄勢／握點隱藏",
+              "duration_ms": 200,
+              "image": "../evidence/experiments/R001/composites/R001-V002/NW-K01.png",
+              "composition_record": "../evidence/experiments/R001/composites/R001-V002/NW-K01.json",
+              "verdict": "使用者已否定持劍來源",
+              "note": "持劍來源的手形與完整尺度未通過；K02、K03 同時有胸背深度問題。",
+              "layers": [
+                {
+                  "id": "BODY_WITH_EMPTY_LEFT_ARM",
+                  "label": "身體與空左手",
+                  "image": "../evidence/experiments/R001/layers/R001-BODY-A01.png",
+                  "sha256": "b705c865f728511a1eed79c90a769dba24d8b1a3e4902237ce9d33b329ac943e"
+                },
+                {
+                  "id": "ARM_R_WEAPON",
+                  "label": "持劍臂原圖（手形未通過）",
+                  "image": "../evidence/experiments/R001/layers/R001-NW-K01-ARM-A01.png",
+                  "sha256": "c5cf68e5b7822fde7d8eb6e59c4c6f7391d0351c57a04d3c0870cd8e1c3cb450"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "本格實際提示詞",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K01-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "產圖回傳／模型資訊",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K01-ARM-A01/response.txt"
+                },
+                {
+                  "label": "姿勢契約",
+                  "path": "../evidence/experiments/R001/contracts/pose-contract-v1.json"
+                },
+                {
+                  "label": "前景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V002/K01-front.png"
+                },
+                {
+                  "label": "後景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V002/K01-rear.png"
+                },
+                {
+                  "label": "使用者回饋及撤回的舊判斷",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                }
+              ]
+            },
+            {
+              "id": "K02",
+              "phase": "主斬／穿越前後",
+              "duration_ms": 110,
+              "image": "../evidence/experiments/R001/composites/R001-V002/NW-K02.png",
+              "composition_record": "../evidence/experiments/R001/composites/R001-V002/NW-K02.json",
+              "verdict": "使用者已否定持劍來源",
+              "note": "持劍來源的手形與完整尺度未通過；K02、K03 同時有胸背深度問題。",
+              "layers": [
+                {
+                  "id": "BODY_WITH_EMPTY_LEFT_ARM",
+                  "label": "身體與空左手",
+                  "image": "../evidence/experiments/R001/layers/R001-BODY-A01.png",
+                  "sha256": "b705c865f728511a1eed79c90a769dba24d8b1a3e4902237ce9d33b329ac943e"
+                },
+                {
+                  "id": "ARM_R_WEAPON",
+                  "label": "持劍臂原圖（手形未通過）",
+                  "image": "../evidence/experiments/R001/layers/R001-NW-K02-ARM-A01.png",
+                  "sha256": "fbee39379639e69549fe639da122d68e015bb451bf20965c7d4a06c76ea0ba3a"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "本格實際提示詞",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "產圖回傳／模型資訊",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K02-ARM-A01/response.txt"
+                },
+                {
+                  "label": "姿勢契約",
+                  "path": "../evidence/experiments/R001/contracts/pose-contract-v1.json"
+                },
+                {
+                  "label": "前景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V002/K02-front.png"
+                },
+                {
+                  "label": "後景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V002/K02-rear.png"
+                },
+                {
+                  "label": "使用者回饋及撤回的舊判斷",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                }
+              ]
+            },
+            {
+              "id": "K03",
+              "phase": "隨揮／握點露出",
+              "duration_ms": 240,
+              "image": "../evidence/experiments/R001/composites/R001-V002/NW-K03.png",
+              "composition_record": "../evidence/experiments/R001/composites/R001-V002/NW-K03.json",
+              "verdict": "使用者已否定持劍來源",
+              "note": "持劍來源的手形與完整尺度未通過；K02、K03 同時有胸背深度問題。",
+              "layers": [
+                {
+                  "id": "BODY_WITH_EMPTY_LEFT_ARM",
+                  "label": "身體與空左手",
+                  "image": "../evidence/experiments/R001/layers/R001-BODY-A01.png",
+                  "sha256": "b705c865f728511a1eed79c90a769dba24d8b1a3e4902237ce9d33b329ac943e"
+                },
+                {
+                  "id": "ARM_R_WEAPON",
+                  "label": "持劍臂原圖（手形未通過）",
+                  "image": "../evidence/experiments/R001/layers/R001-NW-K03-ARM-A01.png",
+                  "sha256": "3bd2f588a04e902a18d8551229ff4259e32e1d439f59967d90d0bfe7188c12f4"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "本格實際提示詞",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K03-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "產圖回傳／模型資訊",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K03-ARM-A01/response.txt"
+                },
+                {
+                  "label": "姿勢契約",
+                  "path": "../evidence/experiments/R001/contracts/pose-contract-v1.json"
+                },
+                {
+                  "label": "前景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V002/K03-front.png"
+                },
+                {
+                  "label": "後景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V002/K03-rear.png"
+                },
+                {
+                  "label": "使用者回饋及撤回的舊判斷",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "preview_gif": "../evidence/experiments/R001/previews/R001-V002/NW-keyposes.gif",
+      "contact_sheet": "../evidence/experiments/R001/previews/R001-V002/NW-contact.png"
+    },
+    {
+      "id": "R001-V003",
+      "label": "R001-V003 · 整層平移／袖口覆蓋",
+      "method_version": "0.4",
+      "status": "OWNER_REJECTED",
+      "record": "../evidence/experiments/R001/00_README.md",
+      "note": "使用者已指出持劍手手指方向錯誤、臂長不足，以及 K02/K03 在背側揮劍；保留失敗對照。",
+      "models": {
+        "orchestrator": "gpt-6-luna（請求值）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "內建工具未公開底層模型；Python CLI 預設另記為 gpt-image-2。"
+      },
+      "reference": {
+        "image": "../evidence/experiments/R001/attempts/R001-REF-NW-A01/raw.png",
+        "note": "僅作角色材料參考；其中持劍手不作正確右手的解剖依據。"
+      },
+      "directions": {
+        "NW": {
+          "status": "OWNER_REJECTED",
+          "note": "使用者已指出持劍手手指方向錯誤、臂長不足，以及 K02/K03 在背側揮劍；保留失敗對照。",
+          "sequence_label": "3 張關鍵姿勢循環，非完整 6／8 格",
+          "frames": [
+            {
+              "id": "K01",
+              "phase": "蓄勢／握點隱藏",
+              "duration_ms": 200,
+              "image": "../evidence/experiments/R001/composites/R001-V003/NW-K01.png",
+              "composition_record": "../evidence/experiments/R001/composites/R001-V003/NW-K01.json",
+              "verdict": "使用者已否定持劍來源",
+              "note": "持劍來源的手形與完整尺度未通過；K02、K03 同時有胸背深度問題。",
+              "layers": [
+                {
+                  "id": "BODY_WITH_EMPTY_LEFT_ARM",
+                  "label": "身體與空左手",
+                  "image": "../evidence/experiments/R001/layers/R001-BODY-A01.png",
+                  "sha256": "b705c865f728511a1eed79c90a769dba24d8b1a3e4902237ce9d33b329ac943e"
+                },
+                {
+                  "id": "ARM_R_WEAPON",
+                  "label": "持劍臂原圖（手形未通過）",
+                  "image": "../evidence/experiments/R001/layers/R001-NW-K01-ARM-A01.png",
+                  "sha256": "c5cf68e5b7822fde7d8eb6e59c4c6f7391d0351c57a04d3c0870cd8e1c3cb450"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "本格實際提示詞",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K01-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "產圖回傳／模型資訊",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K01-ARM-A01/response.txt"
+                },
+                {
+                  "label": "姿勢契約",
+                  "path": "../evidence/experiments/R001/contracts/pose-contract-v1.json"
+                },
+                {
+                  "label": "前景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V002/K01-front.png"
+                },
+                {
+                  "label": "後景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V002/K01-rear.png"
+                },
+                {
+                  "label": "使用者回饋及撤回的舊判斷",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                }
+              ]
+            },
+            {
+              "id": "K02",
+              "phase": "主斬／穿越前後",
+              "duration_ms": 110,
+              "image": "../evidence/experiments/R001/composites/R001-V003/NW-K02.png",
+              "composition_record": "../evidence/experiments/R001/composites/R001-V003/NW-K02.json",
+              "verdict": "使用者已否定持劍來源",
+              "note": "持劍來源的手形與完整尺度未通過；K02、K03 同時有胸背深度問題。",
+              "layers": [
+                {
+                  "id": "BODY_WITH_EMPTY_LEFT_ARM",
+                  "label": "身體與空左手",
+                  "image": "../evidence/experiments/R001/layers/R001-BODY-A01.png",
+                  "sha256": "b705c865f728511a1eed79c90a769dba24d8b1a3e4902237ce9d33b329ac943e"
+                },
+                {
+                  "id": "ARM_R_WEAPON",
+                  "label": "持劍臂原圖（手形未通過）",
+                  "image": "../evidence/experiments/R001/layers/R001-NW-K02-ARM-A01.png",
+                  "sha256": "fbee39379639e69549fe639da122d68e015bb451bf20965c7d4a06c76ea0ba3a"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "本格實際提示詞",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "產圖回傳／模型資訊",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K02-ARM-A01/response.txt"
+                },
+                {
+                  "label": "姿勢契約",
+                  "path": "../evidence/experiments/R001/contracts/pose-contract-v1.json"
+                },
+                {
+                  "label": "前景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V002/K02-front.png"
+                },
+                {
+                  "label": "後景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V002/K02-rear.png"
+                },
+                {
+                  "label": "使用者回饋及撤回的舊判斷",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                }
+              ]
+            },
+            {
+              "id": "K03",
+              "phase": "隨揮／握點露出",
+              "duration_ms": 240,
+              "image": "../evidence/experiments/R001/composites/R001-V003/NW-K03.png",
+              "composition_record": "../evidence/experiments/R001/composites/R001-V003/NW-K03.json",
+              "verdict": "使用者已否定持劍來源",
+              "note": "持劍來源的手形與完整尺度未通過；K02、K03 同時有胸背深度問題。",
+              "layers": [
+                {
+                  "id": "BODY_WITH_EMPTY_LEFT_ARM",
+                  "label": "身體與空左手",
+                  "image": "../evidence/experiments/R001/layers/R001-BODY-A01.png",
+                  "sha256": "b705c865f728511a1eed79c90a769dba24d8b1a3e4902237ce9d33b329ac943e"
+                },
+                {
+                  "id": "ARM_R_WEAPON",
+                  "label": "持劍臂原圖（手形未通過）",
+                  "image": "../evidence/experiments/R001/layers/R001-NW-K03-ARM-A01.png",
+                  "sha256": "3bd2f588a04e902a18d8551229ff4259e32e1d439f59967d90d0bfe7188c12f4"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "本格實際提示詞",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K03-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "產圖回傳／模型資訊",
+                  "path": "../evidence/experiments/R001/attempts/R001-NW-K03-ARM-A01/response.txt"
+                },
+                {
+                  "label": "姿勢契約",
+                  "path": "../evidence/experiments/R001/contracts/pose-contract-v1.json"
+                },
+                {
+                  "label": "前景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V002/K03-front.png"
+                },
+                {
+                  "label": "後景遮罩",
+                  "path": "../evidence/experiments/R001/masks/R001-V002/K03-rear.png"
+                },
+                {
+                  "label": "使用者回饋及撤回的舊判斷",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "preview_gif": "../evidence/experiments/R001/previews/R001-V003/NW-keyposes.gif",
+      "contact_sheet": "../evidence/experiments/R001/previews/R001-V003/NW-contact.png"
+    },
+    {
+      "id": "R002-CALIB",
+      "label": "R002 · 右手校準／原圖檢查",
+      "method_version": "0.6",
+      "status": "REVIEW_REQUIRED",
+      "record": "../evidence/experiments/R002/00_README.md",
+      "note": "右手校準已產出；A04 僅供解剖參考，NW 八格固定部件試驗請切換 FP01／FP02。",
+      "models": {
+        "orchestrator": "gpt-6-luna（請求值）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "底層未公開；工具攔截與成功來源分開保留。"
+      },
+      "reference": {
+        "image": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png",
+        "note": "完整角色正面右手校準，僅作解剖參考，不是 NW 動作格；NW 臂長／劍長仍需獨立檢查。",
+        "details": [
+          {
+            "image": "../evidence/experiments/R002/previews/RIGHT-A04-hand-detail.png",
+            "label": "A04 右手握柄放大",
+            "note": "掌面視角的拇指根、虎口與四指已重新核對；放大圖非新產圖。"
+          },
+          {
+            "image": "../evidence/experiments/R002/previews/LEFT-REJECTED-A02-hand-detail.png",
+            "label": "A02 左手失敗對照",
+            "note": "先前校準文字把拇指側寫反；保留錯圖，不可作右手參考。"
+          }
+        ]
+      },
+      "directions": {
+        "NW": {
+          "status": "NOT_GENERATED",
+          "frames": [],
+          "sequence_label": "新來源審查中",
+          "note": "右手校準已產出；A04 僅供解剖參考，NW 八格固定部件試驗請切換 FP01／FP02。"
+        }
+      }
+    },
+    {
+      "id": "R002-FP01",
+      "label": "R002-FP01 · NW 8格／固定部件初版",
+      "method_version": "0.6 + FIXED-PARTS variant",
+      "status": "EXPERIMENTAL_REVIEW",
+      "record": "../evidence/experiments/R002/00_README.md",
+      "note": "NW 八格固定部件試驗；完整手劍先擺位、身體最後覆上。右手來源共用，尺度固定。身體未連動、肘部仍有接縫，尚待美術驗收。",
+      "models": {
+        "orchestrator": "gpt-6-luna（請求值；沿用原 session）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "未公開實際底層模型。此版本另以本機確定性部件變換合成，未新增產圖呼叫。"
+      },
+      "reference": {
+        "image": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png",
+        "note": "A04 右手解剖參考；不作 NW 鏡頭或劍長權威。",
+        "details": [
+          {
+            "image": "../evidence/experiments/R002/previews/RIGHT-A04-hand-detail.png",
+            "label": "A04 右手握姿近圖",
+            "note": "與角色右臂連接一起判讀掌根、拇指與四指。"
+          },
+          {
+            "image": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/raw.png",
+            "label": "K02 本次實際原始來源",
+            "note": "原始產圖保留；各模組只校準一次尺度，未逐格重畫手指。"
+          },
+          {
+            "image": "../evidence/experiments/R002/previews/R002-FP01/NW-unoccluded-contact.png",
+            "label": "八格完整手劍／半透明身體",
+            "note": "先核對未遮擋來源；仍可見肘部接縫。"
+          }
+        ]
+      },
+      "directions": {
+        "NW": {
+          "status": "EXPERIMENTAL_REVIEW",
+          "note": "NW 八格固定部件試驗；完整手劍先擺位、身體最後覆上。右手來源共用，尺度固定。身體未連動、肘部仍有接縫，尚待美術驗收。",
+          "sequence_label": "8格部件與遮擋循環／身體固定",
+          "frames": [
+            {
+              "id": "F01",
+              "phase": "起手／右臂在胸前遠側",
+              "duration_ms": 100,
+              "image": "../evidence/experiments/R002/composites/R002-FP01/NW-F01.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP01/NW-F01.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F01-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F01-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F01-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F01-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F01/01-UPPER.png",
+                  "sha256": "de54e0d3fa4c5161d13e27890e76a2dbc753f4f996d467e91e3038c41a5766d4"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F01/02-FOREARM.png",
+                  "sha256": "4b4cd809ae4f2f289c057b0953bf9d9441614ecd90c3dadc6b3fcda93b0ba58b"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F01/03-BLADE.png",
+                  "sha256": "47ae2dfe6e3deb934fe6570ba875971b052360ac265b78bdd08509520e92b8df"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F01/04-HAND_GRIP_GUARD.png",
+                  "sha256": "dba2ddd0e980661b9f80ddfbbfc080061ad8e0e2d10cad93e2a52644da1aab56"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F01/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v1.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F01/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F01/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F01/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F01/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F01/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F01/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP01-ASTRA.md"
+                }
+              ]
+            },
+            {
+              "id": "F02",
+              "phase": "蓄勢／劍尖上舉",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R002/composites/R002-FP01/NW-F02.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP01/NW-F02.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F02-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F02-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F02-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F02-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F02/01-UPPER.png",
+                  "sha256": "1cd1651858d1741e116294802c9c823b6efa4a43bfce16c6fcacbaaa1903e118"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F02/02-FOREARM.png",
+                  "sha256": "b59ceaac4628b6b3670c7c9f302aa1177c8111b9a9c3b9aacc4d0ba8ffa215bf"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F02/03-BLADE.png",
+                  "sha256": "33e3738dfa3128c369267ce5fe94d854559f2ef11cd5ec7d582541da0dce419d"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F02/04-HAND_GRIP_GUARD.png",
+                  "sha256": "5568acb2d35c0dcf01471949e89356eb3074e72fb30c2391653f7e8e87de2917"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F02/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v1.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F02/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F02/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F02/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F02/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F02/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F02/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP01-ASTRA.md"
+                }
+              ]
+            },
+            {
+              "id": "F03",
+              "phase": "加速／向左上揮出",
+              "duration_ms": 70,
+              "image": "../evidence/experiments/R002/composites/R002-FP01/NW-F03.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP01/NW-F03.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F03-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F03-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F03-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F03-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F03/01-UPPER.png",
+                  "sha256": "43a5a82059791858ebe82c9462410620e173aa147bdd4a95de2d9312369d8669"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F03/02-FOREARM.png",
+                  "sha256": "9c2e71fc87c1fcd95c41aa8e52e09a9d7f9a8ebf7197d689f4a6309d140ae1a9"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F03/03-BLADE.png",
+                  "sha256": "b4e20b206571977946a4157e3565e6f30ab58de081c5e825d54eb5e7b369409e"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F03/04-HAND_GRIP_GUARD.png",
+                  "sha256": "f7682690a698e089fe7fb087b9038c358bae96d9aea7f9f208cdb424efbfab31"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F03/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v1.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F03/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F03/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F03/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F03/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F03/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F03/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP01-ASTRA.md"
+                }
+              ]
+            },
+            {
+              "id": "F04",
+              "phase": "主斬／向左側通過",
+              "duration_ms": 65,
+              "image": "../evidence/experiments/R002/composites/R002-FP01/NW-F04.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP01/NW-F04.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F04-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F04-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F04-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F04-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F04/01-UPPER.png",
+                  "sha256": "4495be4fc29e6b5e003dfc6a61169a10738dcd47cd060e67dcc8ab7e501e25bb"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F04/02-FOREARM.png",
+                  "sha256": "c722ddc7e7b0df1e7d4d61f5c70c5fddca879438cd8e133c73de62d9ee934335"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F04/03-BLADE.png",
+                  "sha256": "af1aaca03feeb13c9e087d4ec5c87e8798fd639198d8ff8d65d5ea1a6ffa9f18"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F04/04-HAND_GRIP_GUARD.png",
+                  "sha256": "d824df2b15d3a45ade445160a76758bbab497131623502d0aee12baa890367cc"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F04/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v1.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F04/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F04/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F04/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F04/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F04/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F04/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP01-ASTRA.md"
+                }
+              ]
+            },
+            {
+              "id": "F05",
+              "phase": "隨揮／劍向左下",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R002/composites/R002-FP01/NW-F05.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP01/NW-F05.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F05-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F05-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F05-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F05-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F05/01-UPPER.png",
+                  "sha256": "de54e0d3fa4c5161d13e27890e76a2dbc753f4f996d467e91e3038c41a5766d4"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F05/02-FOREARM.png",
+                  "sha256": "db7210b137da17a9b26f107dac8a2b770cc9bac667815ddb1028d44b728185ce"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F05/03-BLADE.png",
+                  "sha256": "4fdaf6fe26c639684036169a485ad06a91042f1fb7b966c60420e8640a0f9d0c"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F05/04-HAND_GRIP_GUARD.png",
+                  "sha256": "a4f6e902d9a0ffdda95d6c27660598b7263a07c4e780c0c4714343ac2b3312fe"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F05/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v1.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F05/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F05/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F05/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F05/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F05/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F05/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP01-ASTRA.md"
+                }
+              ]
+            },
+            {
+              "id": "F06",
+              "phase": "隨揮末端",
+              "duration_ms": 120,
+              "image": "../evidence/experiments/R002/composites/R002-FP01/NW-F06.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP01/NW-F06.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F06-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F06-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F06-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F06-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F06/01-UPPER.png",
+                  "sha256": "00c10895af37028f49f38d5bef71b95bd57ca480887af9ed6eac7e1156244d70"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F06/02-FOREARM.png",
+                  "sha256": "064ef1d294e17d3011907fc8df272a7696f9b98cd05d3b5a39f9f92379717c42"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F06/03-BLADE.png",
+                  "sha256": "3cf251dbfa85fa4d9af9f9fb35e61157d321ed645fc665f2a604d3a4be18f42a"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F06/04-HAND_GRIP_GUARD.png",
+                  "sha256": "7819eb0e3c7b32c8280ee4918434d7844aba79a978cb31318f31aacb81bb0d7c"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F06/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v1.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F06/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F06/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F06/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F06/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F06/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F06/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP01-ASTRA.md"
+                }
+              ]
+            },
+            {
+              "id": "F07",
+              "phase": "回收",
+              "duration_ms": 100,
+              "image": "../evidence/experiments/R002/composites/R002-FP01/NW-F07.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP01/NW-F07.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F07-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F07-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F07-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F07-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F07/01-UPPER.png",
+                  "sha256": "4495be4fc29e6b5e003dfc6a61169a10738dcd47cd060e67dcc8ab7e501e25bb"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F07/02-FOREARM.png",
+                  "sha256": "5e2e6b28b507e07e2d22809a981669b80cf95a5e4abbcdf6f2e3e0808df5a48a"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F07/03-BLADE.png",
+                  "sha256": "8ca8237930634eb164c5c0318f0a731a6daf3fa3eace2173adaa4d776fcd3665"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F07/04-HAND_GRIP_GUARD.png",
+                  "sha256": "f6ababf96f8944dbd831a9478e8ca1709372681e57b048af2e352d263e5b0b36"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F07/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v1.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F07/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F07/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F07/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F07/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F07/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F07/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP01-ASTRA.md"
+                }
+              ]
+            },
+            {
+              "id": "F08",
+              "phase": "回到起手前",
+              "duration_ms": 110,
+              "image": "../evidence/experiments/R002/composites/R002-FP01/NW-F08.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP01/NW-F08.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F08-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F08-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F08-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP01/NW-F08-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F08/01-UPPER.png",
+                  "sha256": "1cd1651858d1741e116294802c9c823b6efa4a43bfce16c6fcacbaaa1903e118"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F08/02-FOREARM.png",
+                  "sha256": "b59ceaac4628b6b3670c7c9f302aa1177c8111b9a9c3b9aacc4d0ba8ffa215bf"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F08/03-BLADE.png",
+                  "sha256": "33e3738dfa3128c369267ce5fe94d854559f2ef11cd5ec7d582541da0dce419d"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F08/04-HAND_GRIP_GUARD.png",
+                  "sha256": "5568acb2d35c0dcf01471949e89356eb3074e72fb30c2391653f7e8e87de2917"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP01/F08/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v1.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F08/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F08/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F08/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F08/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP01/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F08/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP01/F08/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP01-ASTRA.md"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "preview_gif": "../evidence/experiments/R002/previews/R002-FP01/NW-cycle.gif",
+      "contact_sheet": "../evidence/experiments/R002/previews/R002-FP01/NW-contact.png",
+      "derived_from_index": {
+        "path": "evidence/experiments/R002/frame-layers/R002-FP01/index.json",
+        "sha256": "5c12360a26296b8abad13528d1559f3731501bb6fbb967d84ba3ce62d30a1497"
+      },
+      "owner_acceptance": "PENDING"
+    },
+    {
+      "id": "R002-FP02",
+      "label": "R002-FP02 · NW 8格／肘部遮罩修正候選",
+      "method_version": "0.6 + FIXED-PARTS variant",
+      "status": "EXPERIMENTAL_REVIEW",
+      "record": "../evidence/experiments/R002/00_README.md",
+      "note": "NW 八格固定部件試驗；完整手劍先擺位、身體最後覆上。右手來源共用，尺度固定。身體未連動、肘部仍有接縫，尚待美術驗收。",
+      "models": {
+        "orchestrator": "gpt-6-luna（請求值；沿用原 session）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "未公開實際底層模型。此版本另以本機確定性部件變換合成，未新增產圖呼叫。"
+      },
+      "reference": {
+        "image": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png",
+        "note": "A04 右手解剖參考；不作 NW 鏡頭或劍長權威。",
+        "details": [
+          {
+            "image": "../evidence/experiments/R002/previews/RIGHT-A04-hand-detail.png",
+            "label": "A04 右手握姿近圖",
+            "note": "與角色右臂連接一起判讀掌根、拇指與四指。"
+          },
+          {
+            "image": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/raw.png",
+            "label": "K02 本次實際原始來源",
+            "note": "原始產圖保留；各模組只校準一次尺度，未逐格重畫手指。"
+          },
+          {
+            "image": "../evidence/experiments/R002/previews/R002-FP02/NW-unoccluded-contact.png",
+            "label": "八格完整手劍／半透明身體",
+            "note": "先核對未遮擋來源；仍可見肘部接縫。"
+          }
+        ]
+      },
+      "directions": {
+        "NW": {
+          "status": "EXPERIMENTAL_REVIEW",
+          "note": "NW 八格固定部件試驗；完整手劍先擺位、身體最後覆上。右手來源共用，尺度固定。身體未連動、肘部仍有接縫，尚待美術驗收。",
+          "sequence_label": "8格部件與遮擋循環／身體固定",
+          "frames": [
+            {
+              "id": "F01",
+              "phase": "起手／右臂在胸前遠側",
+              "duration_ms": 100,
+              "image": "../evidence/experiments/R002/composites/R002-FP02/NW-F01.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP02/NW-F01.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F01-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F01-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F01-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F01-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F01/01-UPPER.png",
+                  "sha256": "1fba7de226f37c2f880e7d3d96aa515dd8da51342445c688c5c3d14999399179"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F01/02-FOREARM.png",
+                  "sha256": "f97c9f39e940531f20daa918ae64889c7175d2ca719ad9062ba8e1e02c4bb6d0"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F01/03-BLADE.png",
+                  "sha256": "47ae2dfe6e3deb934fe6570ba875971b052360ac265b78bdd08509520e92b8df"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F01/04-HAND_GRIP_GUARD.png",
+                  "sha256": "dba2ddd0e980661b9f80ddfbbfc080061ad8e0e2d10cad93e2a52644da1aab56"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F01/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v2.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F01/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F01/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F01/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F01/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F01/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F01/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP02-ASTRA.md"
+                }
+              ]
+            },
+            {
+              "id": "F02",
+              "phase": "蓄勢／劍尖上舉",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R002/composites/R002-FP02/NW-F02.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP02/NW-F02.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F02-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F02-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F02-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F02-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F02/01-UPPER.png",
+                  "sha256": "65a5baef6eb4c3220ede779248c7ba760e514e01e1458b9fca963b3afc8c7fee"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F02/02-FOREARM.png",
+                  "sha256": "4c857cedf966ff7becd7ddd1d6ab989faa0531817cbf79b33792320c6891a54b"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F02/03-BLADE.png",
+                  "sha256": "33e3738dfa3128c369267ce5fe94d854559f2ef11cd5ec7d582541da0dce419d"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F02/04-HAND_GRIP_GUARD.png",
+                  "sha256": "5568acb2d35c0dcf01471949e89356eb3074e72fb30c2391653f7e8e87de2917"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F02/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v2.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F02/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F02/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F02/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F02/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F02/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F02/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP02-ASTRA.md"
+                }
+              ]
+            },
+            {
+              "id": "F03",
+              "phase": "加速／向左上揮出",
+              "duration_ms": 70,
+              "image": "../evidence/experiments/R002/composites/R002-FP02/NW-F03.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP02/NW-F03.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F03-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F03-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F03-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F03-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F03/01-UPPER.png",
+                  "sha256": "1dd8751327c2b1746fc39007a752a98a4db35645ee047b4ded7829f41c44fdc2"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F03/02-FOREARM.png",
+                  "sha256": "b58ef6836155949353b352330f29e892aa34bc707c87224a531268793788a7d9"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F03/03-BLADE.png",
+                  "sha256": "b4e20b206571977946a4157e3565e6f30ab58de081c5e825d54eb5e7b369409e"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F03/04-HAND_GRIP_GUARD.png",
+                  "sha256": "f7682690a698e089fe7fb087b9038c358bae96d9aea7f9f208cdb424efbfab31"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F03/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v2.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F03/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F03/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F03/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F03/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F03/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F03/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP02-ASTRA.md"
+                }
+              ]
+            },
+            {
+              "id": "F04",
+              "phase": "主斬／向左側通過",
+              "duration_ms": 65,
+              "image": "../evidence/experiments/R002/composites/R002-FP02/NW-F04.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP02/NW-F04.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F04-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F04-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F04-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F04-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F04/01-UPPER.png",
+                  "sha256": "4357e7d06c3adb49af61c6ab353c82d53057f4b2f105cafcf92add0af8833ca5"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F04/02-FOREARM.png",
+                  "sha256": "9672b40f48ec347e7610a7b499bbec0fc1fabd9562de7b35f085077d3e4569c5"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F04/03-BLADE.png",
+                  "sha256": "af1aaca03feeb13c9e087d4ec5c87e8798fd639198d8ff8d65d5ea1a6ffa9f18"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F04/04-HAND_GRIP_GUARD.png",
+                  "sha256": "d824df2b15d3a45ade445160a76758bbab497131623502d0aee12baa890367cc"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F04/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v2.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F04/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F04/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F04/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F04/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F04/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F04/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP02-ASTRA.md"
+                }
+              ]
+            },
+            {
+              "id": "F05",
+              "phase": "隨揮／劍向左下",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R002/composites/R002-FP02/NW-F05.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP02/NW-F05.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F05-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F05-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F05-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F05-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F05/01-UPPER.png",
+                  "sha256": "1fba7de226f37c2f880e7d3d96aa515dd8da51342445c688c5c3d14999399179"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F05/02-FOREARM.png",
+                  "sha256": "f528d828cc99a70d79aa9e80bb42d1d1fa5887aeeaff14f9ec2dc7e9f8db149a"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F05/03-BLADE.png",
+                  "sha256": "4fdaf6fe26c639684036169a485ad06a91042f1fb7b966c60420e8640a0f9d0c"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F05/04-HAND_GRIP_GUARD.png",
+                  "sha256": "a4f6e902d9a0ffdda95d6c27660598b7263a07c4e780c0c4714343ac2b3312fe"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F05/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v2.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F05/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F05/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F05/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F05/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F05/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F05/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP02-ASTRA.md"
+                }
+              ]
+            },
+            {
+              "id": "F06",
+              "phase": "隨揮末端",
+              "duration_ms": 120,
+              "image": "../evidence/experiments/R002/composites/R002-FP02/NW-F06.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP02/NW-F06.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F06-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F06-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F06-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F06-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F06/01-UPPER.png",
+                  "sha256": "769617cf0236751cba9e929b17b6116d34411eb659d5ab07f62e00161638aa1a"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F06/02-FOREARM.png",
+                  "sha256": "0bca5fff4d54a0a2c4e4a69e36cda4d9f03c61f602cc2cf376c16a6668eee968"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F06/03-BLADE.png",
+                  "sha256": "3cf251dbfa85fa4d9af9f9fb35e61157d321ed645fc665f2a604d3a4be18f42a"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F06/04-HAND_GRIP_GUARD.png",
+                  "sha256": "7819eb0e3c7b32c8280ee4918434d7844aba79a978cb31318f31aacb81bb0d7c"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F06/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v2.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F06/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F06/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F06/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F06/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F06/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F06/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP02-ASTRA.md"
+                }
+              ]
+            },
+            {
+              "id": "F07",
+              "phase": "回收",
+              "duration_ms": 100,
+              "image": "../evidence/experiments/R002/composites/R002-FP02/NW-F07.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP02/NW-F07.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F07-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F07-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F07-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F07-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F07/01-UPPER.png",
+                  "sha256": "4357e7d06c3adb49af61c6ab353c82d53057f4b2f105cafcf92add0af8833ca5"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F07/02-FOREARM.png",
+                  "sha256": "dea92c3109eebfdbcbc77467daffbd9a9fe00ce3cf7e344b3cf4054d637c615a"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F07/03-BLADE.png",
+                  "sha256": "8ca8237930634eb164c5c0318f0a731a6daf3fa3eace2173adaa4d776fcd3665"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F07/04-HAND_GRIP_GUARD.png",
+                  "sha256": "f6ababf96f8944dbd831a9478e8ca1709372681e57b048af2e352d263e5b0b36"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F07/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v2.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F07/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F07/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F07/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F07/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F07/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F07/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP02-ASTRA.md"
+                }
+              ]
+            },
+            {
+              "id": "F08",
+              "phase": "回到起手前",
+              "duration_ms": 110,
+              "image": "../evidence/experiments/R002/composites/R002-FP02/NW-F08.png",
+              "composition_record": "../evidence/experiments/R002/composites/R002-FP02/NW-F08.json",
+              "verdict": "方法候選／肘部接縫待修／美術未驗收",
+              "note": "右手來源固定、長度固定；NW 手劍先、身體後。",
+              "diagnostics": [
+                {
+                  "id": "unoccluded",
+                  "label": "完整手劍擺位／身體半透明",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F08-unoccluded.png"
+                },
+                {
+                  "id": "lengths",
+                  "label": "骨架長度與左臂參考",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F08-lengths.png"
+                },
+                {
+                  "id": "grip",
+                  "label": "右手握柄放大",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F08-grip.png"
+                },
+                {
+                  "id": "complete",
+                  "label": "完整手劍來源／無身體",
+                  "image": "../evidence/experiments/R002/previews/R002-FP02/NW-F08-complete-source.png"
+                }
+              ],
+              "layers": [
+                {
+                  "id": "UPPER",
+                  "label": "1 · 上臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F08/01-UPPER.png",
+                  "sha256": "65a5baef6eb4c3220ede779248c7ba760e514e01e1458b9fca963b3afc8c7fee"
+                },
+                {
+                  "id": "FOREARM",
+                  "label": "2 · 前臂",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F08/02-FOREARM.png",
+                  "sha256": "4c857cedf966ff7becd7ddd1d6ab989faa0531817cbf79b33792320c6891a54b"
+                },
+                {
+                  "id": "BLADE",
+                  "label": "3 · 完整劍刃",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F08/03-BLADE.png",
+                  "sha256": "33e3738dfa3128c369267ce5fe94d854559f2ef11cd5ec7d582541da0dce419d"
+                },
+                {
+                  "id": "HAND_GRIP_GUARD",
+                  "label": "4 · 右手／握柄／護手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F08/04-HAND_GRIP_GUARD.png",
+                  "sha256": "5568acb2d35c0dcf01471949e89356eb3074e72fb30c2391653f7e8e87de2917"
+                },
+                {
+                  "id": "BODY_WITH_NEAR_EMPTY_LEFT_ARM",
+                  "label": "5 · 身體／近側空左手",
+                  "image": "../evidence/experiments/R002/frame-layers/R002-FP02/F08/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM.png",
+                  "sha256": "40f88029a1c87876847ed9d9bff58b6d6a3297ada564b7ba555d8552541b3e81"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "固定部件試驗契約",
+                  "path": "../evidence/experiments/R002/contracts/fixed-parts-v2.json"
+                },
+                {
+                  "label": "原始 K02 產圖提示詞",
+                  "path": "../evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/prompt.txt"
+                },
+                {
+                  "label": "右手校準來源",
+                  "path": "../evidence/experiments/R002/attempts/R002-RIGHT-CONTEXT-CALIB-A04/raw.png"
+                },
+                {
+                  "label": "使用者回饋",
+                  "path": "../evidence/experiments/R002/feedback.json"
+                },
+                {
+                  "label": "方向疊序",
+                  "path": "../direction-layers.json"
+                },
+                {
+                  "label": "1 · 上臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F08/01-UPPER-alpha.png"
+                },
+                {
+                  "label": "1 · 上臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/UPPER.png"
+                },
+                {
+                  "label": "2 · 前臂 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F08/02-FOREARM-alpha.png"
+                },
+                {
+                  "label": "2 · 前臂 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/FOREARM.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F08/03-BLADE-alpha.png"
+                },
+                {
+                  "label": "3 · 完整劍刃 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/BLADE.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F08/04-HAND_GRIP_GUARD-alpha.png"
+                },
+                {
+                  "label": "4 · 右手／握柄／護手 原始部件",
+                  "path": "../evidence/experiments/R002/fixed-parts/FP02/HAND_GRIP_GUARD.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 逐格 alpha 遮罩",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F08/05-BODY_WITH_NEAR_EMPTY_LEFT_ARM-alpha.png"
+                },
+                {
+                  "label": "5 · 身體／近側空左手 原始部件",
+                  "path": "../evidence/experiments/R001/layers/R001-BODY-A01.png"
+                },
+                {
+                  "label": "逐格圖層與重組核對記錄",
+                  "path": "../evidence/experiments/R002/frame-layers/R002-FP02/F08/layers.json"
+                },
+                {
+                  "label": "Astra 部件與接縫審查",
+                  "path": "../evidence/experiments/R002/reviews/R002-FP02-ASTRA.md"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "preview_gif": "../evidence/experiments/R002/previews/R002-FP02/NW-cycle.gif",
+      "contact_sheet": "../evidence/experiments/R002/previews/R002-FP02/NW-contact.png",
+      "derived_from_index": {
+        "path": "evidence/experiments/R002/frame-layers/R002-FP02/index.json",
+        "sha256": "7bb1c172ec221c18e2fdf4a32dcca8dcd9778d5f5144bb70c3be88afba9c1eaa"
+      },
+      "owner_acceptance": "PENDING"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+Continue your existing raw-image executor role. Generate exactly ONE raw image with the actual built-in image-generation tool, using the authored prompt below verbatim. No extra variants, no cleanup, no composition, no other agents, no external paid services, no configuration/Git changes. Inspect any explicitly provided reference paths before generation. Request true transparency. Save or byte-copy only the raw result of this exact tool call to RAW_DESTINATION. Preserve its actual dimensions and alpha. Use the tool-returned artifact path or an unambiguous exact-call mapping; never pick a global latest PNG. If you cannot bind an output to this call, report UNKNOWN and stop, without another generation. Return JSON with actual submitted prompt, tool/call identity when exposed, raw source and destination, dimensions, requested/returned orchestration model, exposed backing image model or null, and limits. Do not print image base64.
+
+RAW_DESTINATION: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R001\attempts\R001-BODY-A01\raw.png
+
+AUTHORED PROMPT (VERBATIM):
+Use case: precise-object-edit
+Asset: reusable BODY_BASE transparent layer for a layered NW sword-swing experiment.
+Anatomical handedness invariant: the character's RIGHT arm is the weapon arm; LEFT hand remains empty. Anatomy is not picture side.
+Identity block: Short layered silver-white hair; the same navy fitted short coat, cool-gray simple armor, brown belt, dark trousers and boots as the character reference. Crisp consistent dark outlines, complete flat color fills and restrained two-step cel shading. Identical finish and lighting. No gradients, no painterly texture, no sketch lines.
+
+Input image 1 (edit target): D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R001\attempts\R001-REF-NW-A01\raw.png
+Use the image as the exact identity, camera, lighting, scale, pose and canvas reference. Inspect it before editing.
+
+Remove ONLY the anatomical RIGHT arm below the right shoulder armor, its right hand, and its entire sword. That is the arm on the picture's right, extending from the upper-right shoulder to the right-hand sword grip. Preserve the right shoulder armor on the body as an overlap cover; close the body/sleeve attachment cleanly below that plate. This body layer intentionally has no right upper arm, forearm, hand or sword.
+Keep the rest of the character: head, hair, torso, coat, belt, legs, boots and the EMPTY LEFT arm/hand exactly in their original positions and proportions. Do not move the feet or crop to the new visible bounding box. This layer is allowed to contain several anatomical parts; there is no universal three-layer requirement.
+
+Output one RGBA layer on a genuinely transparent background, on the same 1254 by 1254 canvas. Keep the full original canvas coordinate system. No guides, text, background, floor, cast shadow, extra hand, weapon fragments, slash effects, trails or glow. Do not fill the removed arm region with a checkerboard pattern. The body and empty left hand must stay registered for all three poses.

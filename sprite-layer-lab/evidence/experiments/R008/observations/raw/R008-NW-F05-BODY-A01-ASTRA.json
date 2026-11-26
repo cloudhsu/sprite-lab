@@ -1,0 +1,143 @@
+{
+  "observer": {
+    "name": "Astra",
+    "expected_pose_seen": true,
+    "blind_review": false,
+    "method": "Source pixels and hand/arm crop, with prior exposure to V02. Coordinates native 1254px left/top origin; approximate visible graphic features."
+  },
+  "cases": [
+    {
+      "case_id": "R008-NW-F05-BODY-A01",
+      "sha256": "b5da2232437440cfe6498bb7ba71aa57749ed5facb46162ca88308574c6e5c76",
+      "size_px": [
+        1254,
+        1254
+      ],
+      "points": {
+        "head_center": {
+          "xy": [
+            542,
+            327
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 9,
+          "evidence": "可見白髮與頰輪廓中段。"
+        },
+        "Lshoulder_proxy": {
+          "xy": [
+            514,
+            536
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium_high",
+          "approx_error_px": 11,
+          "evidence": "左側肩甲下緣出袖部位中央。"
+        },
+        "Lelbow_proxy": {
+          "xy": [
+            521,
+            670
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium_high",
+          "approx_error_px": 12,
+          "evidence": "上袖下端向左銀護臂折轉的可見彎區。"
+        },
+        "Lwrist_cuff_center": {
+          "xy": [
+            394,
+            649
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 6,
+          "evidence": "近手側灰護臂腕口狹環的幾何中心。"
+        },
+        "Lhand_center": {
+          "xy": [
+            369,
+            649
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 6,
+          "evidence": "方形掌背主體中央，不含指節及腕口。"
+        },
+        "Rshoulder_proxy": {
+          "xy": [
+            657,
+            445
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium",
+          "approx_error_px": 13,
+          "evidence": "遠側肩甲下緣純衣甲代理，沒有可辨上袖。"
+        },
+        "Lsole_proxy": {
+          "xy": [
+            350,
+            1020
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 9,
+          "evidence": "左前靴底傾斜下緣中段，避開鞋尖。"
+        },
+        "Rsole_proxy": {
+          "xy": [
+            787,
+            1105
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 10,
+          "evidence": "右後靴底傾斜下緣中段，避開鞋尖。"
+        }
+      },
+      "hand_anatomy": {
+        "RIGHT": {
+          "handedness": "NOT_APPLICABLE",
+          "evidence": "BODY 來源未包含遠側右臂手。"
+        },
+        "LEFT": {
+          "handedness": "LEFT_SUPPORTED",
+          "confidence": "high",
+          "evidence": "四指末端及拇指末端皆有淺色甲面，可見面為手背。腕口在右、指向左；上方拇指自近腕處分出，拇食間有凹口。靠拇指依序是食指、最長中指、無名指及最短小指。這組關係支持左手；反側解釋須把有五個指甲的同側讀成掌面，與可見像素衝突。"
+        }
+      },
+      "ergonomics": {
+        "status": "VISIBLE_CHAIN_SUPPORTED",
+        "evidence": "近側銀肩甲下接深袖，彎肘轉入向左的灰護臂。腕口至掌背及指根方向連續，未見突然翻面或折腕。原圖單一投影只能檢查可見鏈和姿勢相容性。"
+      },
+      "visual_issues": [
+        {
+          "code": "MECHANICAL_FINGER_JOINTS_AND_BOX_PALM",
+          "severity": "major",
+          "evidence": "四指的近節與中節重複環帶式鋸齒／暗輪廓，方直掌背邊與柱形指的接縫突出，近似直接描摹導引。"
+        },
+        {
+          "code": "BODY_LAYOUT_DRIFT",
+          "severity": "major",
+          "evidence": "與 V02 同一 1254 畫布的目標相對照，整個角色大幅放大，頭頂上移。raw 的位置與大小不符。"
+        }
+      ],
+      "visual_verdict": "FAIL",
+      "candidate_status": "BLOCKED",
+      "user_review": "NOT_REVIEWED",
+      "scope": "BODY 原始試產來源。",
+      "style_trial": {
+        "status": "STYLE_MODEL_TRIAL_ALLOWED",
+        "evidence": "僅限使用正確原生手為目標的單次局部修補，保留五甲面、拇指根、指向次序、腕口及局部輪廓；只柔化方掌角與環狀分節線。手別和姿勢須在回圖上重新核對。"
+      }
+    }
+  ]
+}

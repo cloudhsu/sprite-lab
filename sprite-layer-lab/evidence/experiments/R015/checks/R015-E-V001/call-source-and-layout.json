@@ -1,0 +1,51 @@
+{
+  "calls": [
+    {
+      "role": "BODY",
+      "job": "R015-E-BODY-A01",
+      "raw_sha256": "b50472f900eb080103777270481da4ccd6bb3a8a0aa1cb160c77315e62fa8c25",
+      "source_call_match": true,
+      "size": [
+        1536,
+        1024
+      ],
+      "cell": [
+        512,
+        512
+      ],
+      "inverse_uniform_scale_to512": 1.0,
+      "removed_key_pixels": 0,
+      "removed_distant_haze_pixels": 31825,
+      "haze_policy": "alpha<64 AND beyond4px of alpha>=180;retained visible RGB unchanged",
+      "helper_sha256": null,
+      "backing_image_model": null
+    },
+    {
+      "role": "RIGHT",
+      "job": "R015-E-RIGHT-A01",
+      "raw_sha256": "4c8d4b389d9a76d6b335ad00c71a972c7cf28789aebf3202bd2ec59dd186ebe6",
+      "source_call_match": true,
+      "size": [
+        1536,
+        1024
+      ],
+      "cell": [
+        384,
+        512
+      ],
+      "inverse_uniform_scale_to512": 1.0,
+      "removed_key_pixels": 75674,
+      "removed_distant_haze_pixels": 6142,
+      "haze_policy": "alpha<64 AND beyond4px of alpha>=180;retained visible RGB unchanged",
+      "helper_sha256": "c34732ce06a30fb2ac8aa150cd6946fdb602aca3dad063bf57d32d76744fed0f",
+      "backing_image_model": null
+    }
+  ],
+  "logical_frames": 8,
+  "unique_body_cells": 6,
+  "unique_right_cells": 7,
+  "F06_BODY": "F05",
+  "F08": "F01",
+  "fixed_cell512_crop_restored": true,
+  "no_anisotropic_scaling": true
+}

@@ -1,0 +1,194 @@
+{
+  "id": "R013-V003",
+  "label": "R013-V003 · 配對鞋型＋局部後脛接縫修正",
+  "artifact_kind": "MODEL_ART_DIAGNOSTIC",
+  "status": "MODEL_TRIAL",
+  "review_ready": false,
+  "method_version": "0.16",
+  "record": "../evidence/experiments/R013/00_README.md",
+  "scene_camera": "../evidence/experiments/R004/variants/V05/projection/camera.json",
+  "models": {
+    "orchestrator": "gpt-6-luna（請求值）",
+    "tool": "image_gen__imagegen",
+    "image_model": null,
+    "note": "真實新回圖，來源可追溯；底層影像模型未公開。"
+  },
+  "directions": {
+    "NW": {
+      "status": "MODEL_TRIAL",
+      "frames": [
+        {
+          "id": "F05",
+          "phase": "NW主斬／非對稱左右鞋楦真實重畫",
+          "duration_ms": 65,
+          "image": "../evidence/experiments/R013/composites/R013-V003/NW-F05.png",
+          "composition_record": "../evidence/experiments/R013/composites/R013-V003/NW-F05.json",
+          "layers": [
+            {
+              "id": "RIGHT-ARM",
+              "label": "RIGHT-ARM @ [200, 300]",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V002/NW-F05/RIGHT-ARM.png",
+              "sha256": "e4a296ab6b6db4b43a1886e02c6df934429b648bc025361222a33d2b13a1a2dc",
+              "paste_xy": [
+                200,
+                300
+              ]
+            },
+            {
+              "id": "BODY",
+              "label": "BODY @ [350, 420]",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V002/NW-F05/BODY.png",
+              "sha256": "346a3055e1a3c8fee66fba7fae86997b6a8f707c749424cfc7eebb0cd7dbdcce",
+              "paste_xy": [
+                350,
+                420
+              ]
+            },
+            {
+              "id": "LEFT-HAND",
+              "label": "LEFT-HAND @ [383, 628]",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V002/NW-F05/LEFT-HAND.png",
+              "sha256": "d409801ddae8687b4d70a54c228994f6eb5e0a6d5d579c9304adcdb69a72acae",
+              "paste_xy": [
+                383,
+                628
+              ]
+            },
+            {
+              "id": "L-BOOT",
+              "label": "L-BOOT @ [370, 837]",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V002/NW-F05/L-BOOT.png",
+              "sha256": "41943c05500c5548dfb1e38abe9109616988c654a970a49d02b4fa202e724a4e",
+              "paste_xy": [
+                370,
+                837
+              ]
+            },
+            {
+              "id": "R-BOOT",
+              "label": "R-BOOT @ [632, 895]",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V003/NW-F05/R-BOOT-WITH-REJOIN-HOLE.png",
+              "sha256": "48197137fd7581c8d60b0a7985c13e40db5e3477d19e30bcf999df1f1d4be397",
+              "paste_xy": [
+                632,
+                895
+              ]
+            },
+            {
+              "id": "RIGHT-CALF-SOURCE-STRIPS",
+              "label": "RIGHT-CALF-SOURCE-STRIPS @ [694, 898]",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V003/NW-F05/RIGHT-CALF-SOURCE-STRIPS.png",
+              "sha256": "e7ce3d27f8a13aa6e53ac4ab57c79d9b4f8d6ba780a866aad2e2a15f65a156ed",
+              "paste_xy": [
+                694,
+                898
+              ]
+            }
+          ],
+          "verdict": "左右鞋配對有支持／後脛局部修復可用／投影殘差保留",
+          "note": "A01鞋型＋A02小腿局部；V003另重接6列既有AI衣料／墨線，新增生圖0。整格仍是單格試產、未經使用者接受。",
+          "scene_mesh": "../evidence/experiments/R013/model/F05-asymmetric-boots.json",
+          "diagnostics": [
+            {
+              "id": "raw",
+              "label": "A02小腿回圖／只採指定calf區",
+              "image": "../evidence/experiments/R013/attempts/R013-NW-F05-CALF-JOINS-A02/raw.png"
+            },
+            {
+              "id": "boot-guide",
+              "label": "本次非對稱鞋楦靶圖／非成品",
+              "image": "../evidence/experiments/R013/guides/boot-pair-edit-target.png"
+            },
+            {
+              "id": "foot-multiview",
+              "label": "鞋楦多視角／解剖對照",
+              "image": "../evidence/experiments/R013/guides/paired-lasts-multiview.png"
+            },
+            {
+              "id": "guide-full",
+              "label": "全身3D導引／非成品",
+              "image": "../evidence/experiments/R013/guides/F05-full-guide.png"
+            },
+            {
+              "id": "registration",
+              "label": "含3D定位預覽／非成品",
+              "image": "../evidence/experiments/R013/previews/R013-V002/registration-preview-NOT-FINAL.png"
+            },
+            {
+              "id": "compare",
+              "label": "上新下舊／深淺底",
+              "image": "../evidence/experiments/R013/previews/R013-V002/new-top-old-bottom-dark-light.png"
+            },
+            {
+              "id": "strip-compare",
+              "label": "後脛局部／上前下後／深淺底",
+              "image": "../evidence/experiments/R013/previews/R013-V003/before-top-after-bottom-dark-light.png"
+            },
+            {
+              "id": "base-shoes",
+              "label": "A01鞋型來源／鞋頭足弓鞋底保留",
+              "image": "../evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/raw.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R013/contracts/trial-v1.json"
+            },
+            {
+              "label": "實際提示詞",
+              "path": "../evidence/experiments/R013/attempts/R013-NW-F05-CALF-JOINS-A02/prompt.txt"
+            },
+            {
+              "label": "參考順序／hash",
+              "path": "../evidence/experiments/R013/attempts/R013-NW-F05-CALF-JOINS-A02/inputs.json"
+            },
+            {
+              "label": "實際呼叫結果",
+              "path": "../evidence/experiments/R013/attempts/R013-NW-F05-CALF-JOINS-A02/execution.json"
+            },
+            {
+              "label": "本輪方法／紀錄",
+              "path": "../evidence/experiments/R013/00_README.md"
+            },
+            {
+              "label": "導引審查",
+              "path": "../evidence/experiments/R013/reviews/ASTRA-asymmetric-boot-guide.md"
+            },
+            {
+              "label": "來源純淨／重播／裁切旗標",
+              "path": "../evidence/experiments/R013/checks/R013-V002/clean-export-and-replay.json"
+            },
+            {
+              "label": "零生成片段來源／逐列位移",
+              "path": "../evidence/experiments/R013/checks/R013-V003/source-strip-provenance.json"
+            },
+            {
+              "label": "片段重播／區外不變",
+              "path": "../evidence/experiments/R013/checks/R013-V003/source-strip-replay.json"
+            },
+            {
+              "label": "A01鞋型prompt",
+              "path": "../evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/prompt.txt"
+            },
+            {
+              "label": "A01鞋型原圖",
+              "path": "../evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/raw.png"
+            },
+            {
+              "label": "A02實際複查",
+              "path": "../evidence/experiments/R013/reviews/ASTRA-boots-A02-final.md"
+            },
+            {
+              "label": "V003零生成實圖複查",
+              "path": "../evidence/experiments/R013/reviews/ASTRA-boots-V003-source-rejoin.md"
+            }
+          ]
+        }
+      ],
+      "playback_allowed": false,
+      "sequence_label": "單格試產；非完整八格",
+      "note": "只補左右鞋型；動作／雙手保留。新raw與成品都要複查後才決定是否採用。"
+    }
+  }
+}

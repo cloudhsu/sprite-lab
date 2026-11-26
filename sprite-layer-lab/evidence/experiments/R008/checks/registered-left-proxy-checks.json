@@ -1,0 +1,90 @@
+{
+  "graphic_points": [
+    {
+      "name": "Lshoulder_proxy",
+      "original_observation_xy": [
+        514,
+        536
+      ],
+      "registered_xy": [
+        526.4103634460394,
+        614.7299070100978
+      ],
+      "expected_graphic_proxy_xy": [
+        507.6193872009851,
+        612.3498204633702
+      ],
+      "distance_after_registration_px": 18.94110873766652,
+      "used_for_registration_fit": false,
+      "type": "IndependentAstra image graphic estimate afterknownposeconcept;not biologicaljointtruth."
+    },
+    {
+      "name": "Lelbow_proxy",
+      "original_observation_xy": [
+        521,
+        670
+      ],
+      "registered_xy": [
+        530.5424014984587,
+        693.8289211564136
+      ],
+      "expected_graphic_proxy_xy": [
+        525.1870352156461,
+        705.4298750577799
+      ],
+      "distance_after_registration_px": 12.777405035636646,
+      "used_for_registration_fit": false,
+      "type": "IndependentAstra image graphic estimate afterknownposeconcept;not biologicaljointtruth."
+    },
+    {
+      "name": "Lwrist_cuff_center",
+      "original_observation_xy": [
+        394,
+        649
+      ],
+      "registered_xy": [
+        455.57542540456245,
+        681.4328069991552
+      ],
+      "expected_graphic_proxy_xy": [
+        460.9112744371664,
+        690.460976330141
+      ],
+      "distance_after_registration_px": 10.487093323113525,
+      "used_for_registration_fit": false,
+      "type": "IndependentAstra image graphic estimate afterknownposeconcept;not biologicaljointtruth."
+    },
+    {
+      "name": "Lhand_center",
+      "original_observation_xy": [
+        369,
+        649
+      ],
+      "registered_xy": [
+        440.81814664592144,
+        681.4328069991552
+      ],
+      "expected_graphic_proxy_xy": [
+        451.33828878930774,
+        688.2315658813436
+      ],
+      "distance_after_registration_px": 12.52583382674335,
+      "used_for_registration_fit": false,
+      "type": "IndependentAstra image graphic estimate afterknownposeconcept;not biologicaljointtruth."
+    }
+  ],
+  "conditional_forearm_estimate": {
+    "q": 0.9169526572904256,
+    "expected_scene_length": 0.23500000000000007,
+    "observed_projected_length_px": 75.98494028991927,
+    "expected_projected_length_px": 65.99576768831967,
+    "conditional_scene_length": 0.2705697894516859,
+    "endpoint_only_interval": [
+      0.23273506681076755,
+      0.3084045120926043
+    ],
+    "status": "CONDITIONAL_ESTIMATE",
+    "assumption": "Actual generated segment retains expected 3D direction; clothing/hand proxies are not biological bone endpoints. Interval covers supplied 2D endpoint radii only."
+  },
+  "limits": "Not an independent2D->3Danatomyproof. Conditionalestimateassumesexpected3Ddirection;sourceclothingproxyerrorandposthocregistrationreported."
+}

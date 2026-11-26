@@ -1,0 +1,12 @@
+{
+  "image_generation_available": true,
+  "actual_image_tool_name": "image_gen__imagegen",
+  "transparent_output_supported": true,
+  "local_reference_edit_supported": true,
+  "exact_backing_image_model_if_exposed": null,
+  "evidence_basis": "The exposed tool schema includes a prompt, transparent_background, and referenced_image_paths inputs, and returns an image_url. No generation was called.",
+  "limits": [
+    "Tool availability does not prove a generation will succeed.",
+    "The schema does not expose the backing image model."
+  ]
+}

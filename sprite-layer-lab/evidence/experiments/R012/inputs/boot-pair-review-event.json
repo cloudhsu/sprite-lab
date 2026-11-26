@@ -1,0 +1,62 @@
+{
+  "event_id": "R012-NW-F05-BOOT-PAIR-REVIEW-001",
+  "round_id": "R012",
+  "actor": "root + astra_art_review (owner wording retained)",
+  "action": "atk01",
+  "direction": "NW",
+  "frame": "F05",
+  "stage": "frame_review",
+  "execution": "DONE",
+  "verdict": "FAIL",
+  "run_label": "R012／左右鞋回饋複查（原R009-V002）",
+  "amends_subject": {
+    "round": "R009",
+    "version": "R009-V002",
+    "artifact": "evidence/experiments/R009/composites/R009-V002/NW-F05.png",
+    "sha256": "d5a21cecb550276e5bbfdc73c10cf1922a5eb73a5064fd9630bb653a35759aa6"
+  },
+  "operation": "使用者指出原R009-V002兩靴都像左鞋；成對外觀FAIL，各靴鞋楦側別UNKNOWN，後靴不能當RIGHT通過。",
+  "reason": "前次只查圓鞋頭、投影及接縫，漏了左右鞋楦配對。這是舊圖新增複查，沒有新人物圖；主斬與雙手不重評。",
+  "inputs": [
+    {
+      "path": "evidence/experiments/R009/composites/R009-V002/NW-F05.png",
+      "kind": "REVIEWED_OLD_ART"
+    },
+    {
+      "path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/raw.png",
+      "kind": "AI_RAW"
+    },
+    {
+      "path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/prompt.txt",
+      "kind": "PROMPT"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "evidence/experiments/R012/BOOT_PAIR_REVIEW.md",
+      "kind": "REVIEW"
+    },
+    {
+      "path": "evidence/experiments/R012/reviews/ASTRA-boot-sidedness.md",
+      "kind": "AI_REVIEW"
+    }
+  ],
+  "checks": [
+    {
+      "name": "左右鞋成對外觀",
+      "verdict": "FAIL",
+      "source": "evidence/decisions/FB-057-boot-pair-sidedness.md"
+    },
+    {
+      "name": "各靴LEFT或RIGHT像素支持",
+      "verdict": "UNKNOWN",
+      "source": "evidence/experiments/R012/reviews/ASTRA-boot-sidedness.md"
+    }
+  ],
+  "owner_review": {
+    "status": "REJECTED",
+    "scope": "FRAME",
+    "scope_label": "此格雙靴左右腳外觀；不重評主斬與雙手",
+    "source": "evidence/decisions/FB-057-boot-pair-sidedness.md"
+  }
+}

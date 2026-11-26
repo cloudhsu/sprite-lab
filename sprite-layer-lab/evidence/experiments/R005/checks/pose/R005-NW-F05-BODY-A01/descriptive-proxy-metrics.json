@@ -1,0 +1,191 @@
+{
+  "points": [
+    {
+      "point": "head",
+      "source_status": "visible",
+      "observed_proposal_xy": [
+        527,
+        518
+      ],
+      "expected_projection_xy": [
+        523.0492687001914,
+        494.0249376658335
+      ],
+      "distance_px": 24.298392780808726,
+      "observer_uncertainty_px": 8,
+      "role": "Direct visible estimate"
+    },
+    {
+      "point": "Lshoulder",
+      "source_status": "visible_proxy",
+      "observed_proposal_xy": [
+        510,
+        682
+      ],
+      "expected_projection_xy": [
+        507.6193872009851,
+        612.3498204633703
+      ],
+      "distance_px": 69.69085181559761,
+      "observer_uncertainty_px": 12,
+      "role": "Descriptive clothing/sole proxy; not anatomical/contact truth"
+    },
+    {
+      "point": "Lelbow",
+      "source_status": "visible_proxy",
+      "observed_proposal_xy": [
+        484,
+        746
+      ],
+      "expected_projection_xy": [
+        491.22640184795245,
+        673.449249332824
+      ],
+      "distance_px": 72.90975453283892,
+      "observer_uncertainty_px": 10,
+      "role": "Descriptive clothing/sole proxy; not anatomical/contact truth"
+    },
+    {
+      "point": "Lhand",
+      "source_status": "visible",
+      "observed_proposal_xy": [
+        572,
+        845
+      ],
+      "expected_projection_xy": [
+        557.6995124667943,
+        717.3317236876848
+      ],
+      "distance_px": 128.46669887657674,
+      "observer_uncertainty_px": 5,
+      "role": "Direct visible estimate"
+    },
+    {
+      "point": "Lknee",
+      "source_status": "visible_proxy",
+      "observed_proposal_xy": [
+        435,
+        856
+      ],
+      "expected_projection_xy": [
+        461.7623794120368,
+        767.0891467892106
+      ],
+      "distance_px": 92.85130462446041,
+      "observer_uncertainty_px": 12,
+      "role": "Descriptive clothing/sole proxy; not anatomical/contact truth"
+    },
+    {
+      "point": "Rknee",
+      "source_status": "visible_proxy",
+      "observed_proposal_xy": [
+        706,
+        976
+      ],
+      "expected_projection_xy": [
+        621.3540122969591,
+        829.4817079490978
+      ],
+      "distance_px": 169.2115632565837,
+      "observer_uncertainty_px": 18,
+      "role": "Descriptive clothing/sole proxy; not anatomical/contact truth"
+    },
+    {
+      "point": "Lplant",
+      "source_status": "visible_sole_proxy",
+      "observed_proposal_xy": [
+        389,
+        1058
+      ],
+      "expected_projection_xy": [
+        431.0095586951527,
+        900.7542632704906
+      ],
+      "distance_px": 162.76063633866656,
+      "observer_uncertainty_px": 10,
+      "role": "Descriptive clothing/sole proxy; not anatomical/contact truth"
+    },
+    {
+      "point": "Rplant",
+      "source_status": "visible_sole_proxy",
+      "observed_proposal_xy": [
+        804,
+        1188
+      ],
+      "expected_projection_xy": [
+        699.5489478863246,
+        957.0609093912202
+      ],
+      "distance_px": 253.46180355008903,
+      "observer_uncertainty_px": 15,
+      "role": "Descriptive clothing/sole proxy; not anatomical/contact truth"
+    }
+  ],
+  "links": [
+    {
+      "from": "Lshoulder",
+      "to": "Lelbow",
+      "observed_projected_link_px": 69.07966415668217,
+      "expected_projected_link_px": 63.2603365226441,
+      "length_ratio": 1.0919901466530302,
+      "direction_difference_deg": 7.0906891146839826,
+      "source_statuses": [
+        "visible_proxy",
+        "visible_proxy"
+      ],
+      "scope": "Projected control-link or stance-baseline comparison,not biological bone length or3D reconstruction; no new pass threshold invented."
+    },
+    {
+      "from": "Lelbow",
+      "to": "Lhand",
+      "observed_projected_link_px": 132.45754036671525,
+      "expected_projected_link_px": 79.651402943387,
+      "length_ratio": 1.6629655658527538,
+      "direction_difference_deg": 14.935512982974188,
+      "source_statuses": [
+        "visible_proxy",
+        "visible"
+      ],
+      "scope": "Projected control-link or stance-baseline comparison,not biological bone length or3D reconstruction; no new pass threshold invented."
+    },
+    {
+      "from": "Lknee",
+      "to": "Lplant",
+      "observed_projected_link_px": 207.17142660125697,
+      "expected_projected_link_px": 137.1572066863384,
+      "length_ratio": 1.5104669423243098,
+      "direction_difference_deg": 0.12798919041875934,
+      "source_statuses": [
+        "visible_proxy",
+        "visible_sole_proxy"
+      ],
+      "scope": "Projected control-link or stance-baseline comparison,not biological bone length or3D reconstruction; no new pass threshold invented."
+    },
+    {
+      "from": "Rknee",
+      "to": "Rplant",
+      "observed_projected_link_px": 233.5551326774901,
+      "expected_projected_link_px": 149.63589339605213,
+      "length_ratio": 1.560822924078268,
+      "direction_difference_deg": 6.695260375230532,
+      "source_statuses": [
+        "visible_proxy",
+        "visible_sole_proxy"
+      ],
+      "scope": "Projected control-link or stance-baseline comparison,not biological bone length or3D reconstruction; no new pass threshold invented."
+    },
+    {
+      "from": "Lplant",
+      "to": "Rplant",
+      "observed_projected_link_px": 434.8850422812907,
+      "expected_projected_link_px": 274.379011486908,
+      "length_ratio": 1.5849792588892728,
+      "direction_difference_deg": 5.55124603158427,
+      "source_statuses": [
+        "visible_sole_proxy",
+        "visible_sole_proxy"
+      ],
+      "scope": "Projected control-link or stance-baseline comparison,not biological bone length or3D reconstruction; no new pass threshold invented."
+    }
+  ]
+}

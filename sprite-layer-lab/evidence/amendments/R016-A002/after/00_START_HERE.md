@@ -1,0 +1,11 @@
+# 八方向劍士分層精靈圖實驗
+
+文件ID：DOC-ENTRY｜版本0.16｜2026-11-20｜維護root｜狀態atk01肩甲修正試作完成／正式接受0｜美術接受使用者。
+
+[開啟R016-V002統一網頁](http://127.0.0.1:8765/viewer/#version=R016-V002&direction=NE&frame=2&inspection=final)：六向加獨立肩甲覆袖根，W/SW16格byte保留；共64格，可逐格／連播，查看修正前、完整source、正式圖層、mask、線稿／色塊與3D。
+
+[詳細流程與每次演化](evidence/experiments/R016/WORKFLOW.md) · [統計](evidence/experiments/R016/STATISTICS.md) · [改善與不足](evidence/experiments/R016/ASSESSMENT.md) · [原生圖集](evidence/experiments/R016/exports/R016-V002/atlas.json) · [文件治理](GOVERNANCE.md) · [全部流程HTML](http://127.0.0.1:8765/viewer/?view=workflow)。
+
+64格重播與局部範圍、圖集／APNG、網頁已驗證。NE雙銀邊、NW墨線與既有R015其他解剖限制仍REVIEW；不以代理審查代替使用者接受。原圖、prompt、失敗、圖層與討論全保留。METHOD仍0.16，Skill未修改／未匯出。idle、move、dash、atk02/03、cast、hurt仍依[ACTION_PRODUCTION_PLAN](ACTION_PRODUCTION_PLAN.md)後續安排。
+
+2026-11-23 檢視器更新：右側人物預設50%不透明度，可切換圖層透視查看遮住的部件，或按「100% 原圖」還原；左側動畫與原始素材不變。[變更與驗證紀錄](evidence/amendments/R016-A002/README.md)。

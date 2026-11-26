@@ -1,0 +1,79 @@
+{
+  "status": "FROZEN_TRIAL",
+  "action": "atk01",
+  "directions": [
+    "S",
+    "SE",
+    "N",
+    "NE",
+    "E",
+    "NW"
+  ],
+  "frame_ids": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08"
+  ],
+  "new_unique_source_phases": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07"
+  ],
+  "unchanged_directions": [
+    "W",
+    "SW"
+  ],
+  "baseline": "R015-V001",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "pivot": [
+    627.0,
+    959.7679596858778
+  ],
+  "duration_ms": [
+    90,
+    90,
+    140,
+    65,
+    65,
+    95,
+    110,
+    90
+  ],
+  "method_used": "0.16",
+  "recipe": "R016-independent-metal-cap-and-socket-v1",
+  "initial_image_calls": 6,
+  "maximum_image_calls": 12,
+  "max_failed_repairs_same_defect": 2,
+  "model_orchestrator": "gpt-6-luna",
+  "backing_image_model": null,
+  "layer_order": "RIGHTback / BODY-with-old-cap-cleanup / SOCKET / RIGHTfront / NEW_PAULDRON (respect actual hair/face/distal-arm occlusion)",
+  "old_cap_policy": "newmetaloverlapcovered;insidebodyshoulderclothreplacedbysocket;outsideactualhumanoutlineclear;no blanketnavyrect",
+  "work_grid": [
+    4,
+    2
+  ],
+  "work_cell": [
+    384,
+    512
+  ],
+  "native_work_crop_size": [
+    96,
+    128
+  ],
+  "crop_origin": "predeclaredperphasefrom3Dshoulder,notalphaBBox;allscale4x;finalcanvas/pivotfixed",
+  "F08": "copyF01",
+  "W_SW": "copyR015exactpixels",
+  "owner_acceptance": "NOT_REVIEWED"
+}

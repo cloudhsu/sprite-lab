@@ -1,0 +1,108 @@
+{
+  "id": "R005-FORMAL-v1",
+  "created_at_utc": "2026-11-18T05:51:52.482055+00:00",
+  "method_version": "0.11",
+  "method_sha256": "f3f67364dc73579a3bdde1ce454bdacc1a1e3cab5e1929624a958b7454a936b7",
+  "direction": "NW",
+  "frames": [
+    "F03",
+    "F05"
+  ],
+  "generation_jobs": [
+    "R005-NW-F03-BODY-A01",
+    "R005-NW-F03-RIGHT-ARM-A01",
+    "R005-NW-F05-BODY-A01",
+    "R005-NW-F05-RIGHT-ARM-A01"
+  ],
+  "initial_calls": 4,
+  "targeted_retry_limit": 2,
+  "expected_observation_policy": "Astra source-only landmark pass with no expected coordinates; prior guide concepts seen,expected_pose_seen=true honestly.",
+  "position_threshold_px": 36,
+  "angle_threshold_deg": 18,
+  "min_confidence": 0.6,
+  "threshold_status": "Provisional exploratory thresholds fixed before outputs,not universal acceptance. Pose observations and proxy definitions have uncertainty. Do not tune after seeing errors to forcePASS.",
+  "guide_control_links": "Shoulder-elbow-hand-center,not exact wrist/palm bones. Compare projected distances,never3D length directly.",
+  "alignment_policy": "Raw comparison first. Then at most whole-layer translation using observed anchors. No per-joint fit,mirror or per-frame scaling. Registration failure/size drift are findings.",
+  "anatomy_gate": "Separate thumb/web/finger and grip inspection; model node labels do not prove anatomy.",
+  "source_gate": "Invalid sources do not become approved after hiding. Diagnostic composites explicitly labeled if source failed.",
+  "scope_limits": [
+    "Two nonadjacent keyframes,not complete8frame continuity",
+    "SingleNW direction,not all8direction art",
+    "No causal superiority claim overR003/no-guide because budgets and poses are not matched"
+  ],
+  "steps": [
+    {
+      "id": "S01",
+      "title": "凍結試驗契約",
+      "input": "使用者需求、METHOD0.11、R004V05、ART_BRIEF",
+      "operation": "選NW F03/F05；凍結風格、相機、輸出尺寸、四次呼叫與門檻",
+      "output": "contracts/formal-trial-v1.json、來源快照",
+      "status": "COMPLETE",
+      "evaluation": "可追溯的基準；不等於美術通過"
+    },
+    {
+      "id": "S02",
+      "title": "準備3D導引與預期控制點",
+      "input": "同一3D動作的完整BODY/R_ARM、全圖線稿和相機",
+      "operation": "按固定512→1254整張映射製作導引，不逐部件自動fit",
+      "output": "inputs、guides、guide-map.json",
+      "status": "COMPLETE",
+      "evaluation": "幾何與視角已知；手代理無完整手指／腕掌骨"
+    },
+    {
+      "id": "S03",
+      "title": "Luna產正式2D來源",
+      "input": "每工作固定prompt、有序參考與hash",
+      "operation": "沿用既有Luna session，逐次一張raw；不自動後製",
+      "output": "四個attempt的prompt/request/events/raw/response",
+      "status": "NOT_STARTED",
+      "evaluation": "檢查有無返回、來源映射及引導遵循，不把工具exit0算美術成功"
+    },
+    {
+      "id": "S04",
+      "title": "從實際圖片獨立觀測",
+      "input": "未改raw、caseID、hash、尺寸和點定義",
+      "operation": "Astra標實際可見點/鏈/握持，遮住或不確定留unknown；不供expected座標",
+      "output": "observations原始回覆與derived JSON",
+      "status": "NOT_STARTED",
+      "evaluation": "Astra曾見3D姿勢概念，expected_pose_seen如實true，不冒充盲測"
+    },
+    {
+      "id": "S05",
+      "title": "比較姿勢、投影長度與解剖",
+      "input": "相同image綁定的expected/observed",
+      "operation": "用既有guide3d_pose_compare及源圖檢查，保留FAIL/REVIEW及overlay",
+      "output": "checks與reviews",
+      "status": "NOT_STARTED",
+      "evaluation": "比較投影控制鏈，手指/虎口另看；不把代理手錨點當精確腕關節"
+    },
+    {
+      "id": "S06",
+      "title": "整層對齊與深度合成",
+      "input": "原BODY/完整ARM、觀測錨點及方向深度",
+      "operation": "只做可記錄的整層平移；不縮短刀/換手/逐關節fit；NW先手劍後BODY",
+      "output": "所有實際圖層/alpha/recipe/unoccluded/composite",
+      "status": "NOT_STARTED",
+      "evaluation": "對齊前後分別記錄；不掩蓋源圖不合格。失敗來源只可做標明診斷合成"
+    },
+    {
+      "id": "S07",
+      "title": "逐格視覺與機械檢查",
+      "input": "兩格來源/最終/色塊/線稿/比較overlay",
+      "operation": "查持劍、腳、握持、遮擋與邊界；同一網頁展示全部中間產物",
+      "output": "review與QC日誌、viewer版本",
+      "status": "NOT_STARTED",
+      "evaluation": "兩格非相鄰，不以播放兩圖宣稱完整8格連續性"
+    },
+    {
+      "id": "S08",
+      "title": "分步結論與後續決策",
+      "input": "各步實際結果、耗時、失敗與使用者回饋",
+      "operation": "標改善/不足/未測與證據強度，保存全部檔案與checksum",
+      "output": "WORKFLOW.md、step-assessment.json、outcome、checkpoint",
+      "status": "NOT_STARTED",
+      "evaluation": "沒有同預算對照不報因果效益/一般成功率；正式Skill尚未修改"
+    }
+  ],
+  "owner_acceptance": "PENDING"
+}

@@ -1,0 +1,21 @@
+Review dispatch record — actual task text submitted to Astra
+Requested orchestration model: gpt-6.2-astra
+Requested reasoning effort: high
+Task role: astra_art_review
+Exact provider-returned identity: not_exposed
+Image-generation calls requested: 0
+
+INITIAL TASK
+你是本案持續使用的 Astra 美術技術審查角色。使用者明確請 root 與 Astra 先設計方法，本輪只討論，禁止產圖、寫檔或執行生成。需求：2D 白髮右手持劍劍士，8 方向揮劍，每方向 6 或 8 格。希望 root 寫提示詞、Luna 產圖，每格以多張透明部件圖層組合，例 NW 先右手與劍，再身體腿，再左手，最後合併。過去問題：整圖 QC 把被遮住的右手誤判位置，重繪到左邊或換左手持劍；劍在 NW 被身體遮住但檢查可見長度造成錯修。請獨立挑戰並提出可行流程：部件身分與屏幕位置分離、完整部件 vs 可見遮罩、隨格改變/分段的前後順序、右手握劍錨點與投影縮短、怎樣約束生成部件對齊與接縫/姿勢、6 vs 8 格節奏、先 NW 少量困難格驗證再擴產、QC 不可觀測與不自動改手。說明生成模型無法保證精確分層，風險與 fallback，避免認為單靠提示詞可保證座標/透明。提供易懂的 NW 例與精簡建議。回覆全報告於 final，不要只存檔。若適用請讀 D:/Cloud/cloudbox-skills/.agents/skills/game-art-pipeline/SKILL.md 與 game-2d-art-pipeline/SKILL.md。風格與視角未定，本輪是方法草案而非生產規格。
+
+AMENDMENT 1
+使用者追加：技能主要一次產圖→檢查→優化提示詞，應該沒有圖層式方法；希望根據技能細節完善一套真正分層的方法。請著重補完可執行的逐層生成/輸入輸出契約、完整部件與可見遮罩、逐格跨前後的拆分、各層 QC 與合成 QC 的責任、mask 的來源與不可自動移動手、生成與合成分離、試產是否確有幫助的驗證。區分技能既有要求與本案新增未驗證設計，不需要修改技能檔。
+
+AMENDMENT 2
+已讀現有工具索引：game-2d-art-pipeline/scripts/GENERIC_TOOLS.md 已有 guide3d_render.py（hidden-part/tip-only + RGBA overlay）、guide3d_pose_compare.py（只比較外部供給 landmarks，不偵測）、sprite2d_process/anchor/crop 工具。所以技能並非完全無分層相關概念，但尚未看到完整『身體部件逐層生成契約＋遮罩來源＋部件與合成分別驗收』工作法。請區分可沿用工具與仍需設計/未驗證能力，無須另外造通用工具。
+
+AMENDMENT 3
+使用者再追加：實驗提示詞、成果都要實驗記錄，後續整包優化技能；需要方法、中間產物、結果，以及依據結果逐步討論的演化過程。Root 正在建立第0輪計畫及追加式輪次/feedback→hypothesis→delta→result紀錄。不產圖、不修改技能。你的報告請包含本方法的最小驗證步驟與不能由單次成功證明的主張，並盡快先回核心設計。
+
+AMENDMENT 4
+再追加文件治理要求已收到，root 已讀 document-governance、developing-eval。將建單一 current方法＋變更日誌、每輪凍結快照/產物索引、原始相關回饋與agent解讀分開、明確提議/驗證/接受分軸。你的完整審查是否可現在交回？本輪需完成可審閱方法與本機第0輪記錄。

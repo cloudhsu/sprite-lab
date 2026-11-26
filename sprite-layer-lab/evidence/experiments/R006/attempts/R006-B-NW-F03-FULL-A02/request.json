@@ -1,0 +1,53 @@
+{
+  "attempt_id": "R006-B-NW-F03-FULL-A02",
+  "round_id": "R006",
+  "session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "requested_model": "gpt-6-luna",
+  "argv": [
+    "C:\\Users\\cloud_hsu\\AppData\\Roaming\\npm\\node_modules\\@openai\\codex\\node_modules\\@openai\\codex-win32-x64\\vendor\\x86_64-pc-windows-msvc\\bin\\codex.exe",
+    "exec",
+    "resume",
+    "-m",
+    "gpt-6-luna",
+    "--json",
+    "--skip-git-repo-check",
+    "-o",
+    "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R006\\attempts\\R006-B-NW-F03-FULL-A02\\response.txt",
+    "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+    "-"
+  ],
+  "authored_prompt_sha256": "426817b829235e45fb9fd6f3966c1aa1d1dc4f9562198a3b2d76332b4f53119e",
+  "submitted_wrapper_sha256": "05ff26bbc065c5d4cbaca3acca61560a787f1ef8232c2cfc955d02b51587865e",
+  "requested_image_calls": 1,
+  "start_utc": "2026-11-18T07:34:31.141855+00:00",
+  "backing_image_model": null,
+  "inputs": {
+    "method": "B",
+    "frame": "F03",
+    "part": "FULL",
+    "attempt": 2,
+    "ordered_references": [
+      {
+        "role": "EDIT TARGET; exact1254canvas",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R006\\attempts\\R006-B-NW-F03-FULL-A01\\raw.png",
+        "sha256": "212bf70ac2fd294731d5e93f67f8d01a475c382cc060766026e32f98921c692c"
+      },
+      {
+        "role": "common LEFT anatomy pool; LEFT-only crop,never RIGHT",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R005\\guides\\LEFT-A04-owner-repair-reference.png",
+        "sha256": "681b7ad31eda85adc6c395efa46f76bd816b72bc6b18956be024d861ee88a7f6"
+      },
+      {
+        "role": "same appearance/material atlas only",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R006\\inputs\\style-atlas-v3.png",
+        "sha256": "9255feac13ab2d5881f95e1620d0dab2c703337b45b81db2713e6bb4e6aa5e7a"
+      }
+    ],
+    "repair_of": "R006-B-NW-F03-FULL-A01",
+    "reason": "A/F03 BODY severe scale/layout drift; other cases visible LEFT hand unresolved. B also rigid sword-axis review.",
+    "shared_reference_pool": "Same LEFT-only crop available to both methods; include only relevant left anatomy, unlike initial right-only shared crop.",
+    "call_cap_including_originals": 3,
+    "original_input_and_findings_preserved": true
+  },
+  "runner_sha256": "6ca17ba008a35ef925b337119ad6cad7e1891115fde3914ed4ba7e8a7b78d544"
+}

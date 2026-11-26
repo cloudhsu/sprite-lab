@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "case_id": "R006-A-NW-F05-RIGHT-ARM-A01",
+  "image": {
+    "sha256": "65f0603b5dda1bf7ab79fed360e2da88e44bfb050703d41bb41cc081688ba172",
+    "width": 1254,
+    "height": 1254
+  },
+  "joints": {
+    "Rshoulder_proxy": {
+      "xy": [
+        555.8042720826993,
+        542.1778437202039
+      ],
+      "required": true
+    },
+    "Relbow_proxy": {
+      "xy": [
+        496.7383842518264,
+        488.85458649431376
+      ],
+      "required": true
+    },
+    "Rhand_center": {
+      "xy": [
+        414.7672569295576,
+        481.61614949928384
+      ],
+      "required": true
+    },
+    "guard_center": {
+      "xy": [
+        399.3262577671333,
+        467.7245991756131
+      ],
+      "required": true
+    },
+    "pommel_center": {
+      "xy": [
+        433.2964559244667,
+        498.28600988768875
+      ],
+      "required": true
+    },
+    "blade_tip": {
+      "xy": [
+        240.7986663662441,
+        325.10468251926
+      ],
+      "required": true
+    }
+  },
+  "edges": [
+    [
+      "Rshoulder_proxy",
+      "Relbow_proxy"
+    ],
+    [
+      "Relbow_proxy",
+      "Rhand_center"
+    ],
+    [
+      "guard_center",
+      "blade_tip"
+    ]
+  ],
+  "attachments": {},
+  "thresholds": {
+    "position_px": 36,
+    "angle_deg": 18,
+    "min_confidence": 0.6
+  }
+}

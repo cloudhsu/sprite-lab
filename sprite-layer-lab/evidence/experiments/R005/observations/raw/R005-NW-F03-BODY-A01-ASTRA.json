@@ -1,0 +1,30 @@
+{
+  "case_id": "R005-NW-F03-BODY-A01",
+  "sha256": "30795bbe3665217b93df90a1e654a1afb3bf08310774aafd5ac16b1c6e0a0342",
+  "image": {"width": 1254, "height": 1254, "mode": "RGBA", "origin": "左上", "axes": "x向右、y向下"},
+  "observer": {"expected_pose_seen": true, "current_case_expected_coordinates_seen": false, "source": "僅本格raw.png"},
+  "points": {
+    "head": {"status": "visible", "xy": [635, 494], "confidence": "high", "approx_error_px": 8, "evidence": "依白髮頂部、兩側髮緣與下顎形成的可見頭部輪廓估點。"},
+    "Rshoulder": {"status": "unknown", "xy": null, "evidence": "畫面右上方的遠側肩甲可見，右上臂被省略，肩甲下無可定位的臂接點。"},
+    "Lshoulder": {"status": "visible_proxy", "xy": [552, 647], "confidence": "medium", "approx_error_px": 13, "evidence": "近側深色上臂從銀肩甲左下緣露出。點取可見出袖處中央，關節中心在甲下。"},
+    "Lelbow": {"status": "visible", "xy": [475, 694], "confidence": "high", "approx_error_px": 7, "evidence": "上臂向畫面左下延伸，在深袖圓彎處轉向右下方的護臂。"},
+    "Lhand": {"status": "visible", "xy": [559, 764], "confidence": "high", "approx_error_px": 5, "evidence": "腰帶左側露出空手；點取腕口與指根之間的手掌主體。"},
+    "Lhip": {"status": "occluded", "xy": null, "evidence": "腰帶與長衣下襬覆蓋髖部。"},
+    "Rhip": {"status": "occluded", "xy": null, "evidence": "腰帶與長衣下襬覆蓋髖部。"},
+    "Lknee": {"status": "visible_proxy", "xy": [500, 948], "confidence": "medium", "approx_error_px": 10, "evidence": "畫面左腿在褲膝折線處轉折，小腿隨後接近直下。"},
+    "Rknee": {"status": "visible_proxy", "xy": [698, 925], "confidence": "medium_low", "approx_error_px": 16, "evidence": "畫面右腿在褲布外側轉折與膝皺處略彎，彎角比左腿不明顯。"},
+    "Lplant": {"status": "visible_sole_proxy", "xy": [500, 1164], "confidence": "medium", "approx_error_px": 10, "evidence": "取畫面左下靴底承重邊中段；鞋底有凹弧，透明圖無地面可驗證實際接觸。"},
+    "Rplant": {"status": "visible_sole_proxy", "xy": [757, 1090], "confidence": "medium_low", "approx_error_px": 14, "evidence": "取畫面右靴斜向鞋底邊中段；鞋跟更低，從單張無法判定實際承重段。"}
+  },
+  "visible_edges": [
+    {"from": "Lshoulder", "to": "Lelbow", "evidence": "深色袖布連續。"},
+    {"from": "Lelbow", "to": "Lhand", "evidence": "從肘彎經銀色前臂甲、腕口連到空手。"},
+    {"from": "Lknee", "to": "Lplant", "evidence": "褲管、靴筒與左靴底連續。"},
+    {"from": "Rknee", "to": "Rplant", "evidence": "遠側褲管、靴筒與右靴底連續。"}
+  ],
+  "alpha": {
+    "alpha_ge_1_bbox_xyxy_exclusive": [33, 47, 1226, 1254],
+    "alpha_ge_8_bbox_xyxy_exclusive": [441, 416, 797, 1172],
+    "finding": "角色主體完整，輪廓外散有極低 alpha 像素，延伸到畫布底邊。若以任意非零 alpha 自動裁切，外框會遠大於實際角色。"
+  }
+}

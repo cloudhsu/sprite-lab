@@ -1,0 +1,34 @@
+# Local browser state and process bookkeeping; keep experiment evidence.
+/sprite-layer-lab/runtime/qa-profile/
+/sprite-layer-lab/runtime/server.json
+/sprite-layer-lab/runtime/qa-browser.json
+/sprite-layer-lab/runtime/http-stdout.log
+/sprite-layer-lab/runtime/http-stderr.log
+/sprite-layer-lab/runtime/qa-browser.log
+
+# Rebuildable interpreter, environment, dependency, and editor caches.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+Desktop.ini
+/.idea/
+/.vscode/
+
+# Local credentials, never experiment request/response records.
+.env
+.env.*
+!.env.example
+
+# Regenerated delivery archives duplicate the checked-in diary folder.
+/實驗日誌_FB_Threads_*.zip
+
+# Intentionally retained: evidence/** (including failures, attempts, layers,
+# checkpoints, logs, previews and amendments), the diary TXT/PNG/HTML package,
+# runtime generation-hold.json, helper scripts, and closeout/readback receipts.

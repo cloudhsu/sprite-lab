@@ -1,0 +1,48 @@
+{
+  "view": "SE",
+  "frame": "F03",
+  "mesh_path": "model/F03-mesh.json",
+  "mesh_sha256": "45f7ca6094aadae3bfd9dfdc889046112589f536db98c4cc3840e4482fba4b85",
+  "camera": "projection/camera.json",
+  "camera_sha256": "1d64ca013cccc402debc68856f49e453ff3b2b0cd169ad68e0f0aef9b3c52698",
+  "actual_layers": [
+    {
+      "id": "01-RIGHT-BACK",
+      "label": "01-RIGHT-BACK",
+      "image": "../evidence/experiments/R004/variants/V05/renders/SE/F03/01-RIGHT-BACK.png",
+      "sha256": "7ed4e8de053c764a074bf5b476652d0a5dbe0a22d35062b60a3dec8c75ee2b55"
+    },
+    {
+      "id": "02-BODY",
+      "label": "02-BODY",
+      "image": "../evidence/experiments/R004/variants/V05/renders/SE/F03/02-BODY.png",
+      "sha256": "753c9ad5f91e3c0a8cc7b1a36d77b17a558d153f6c11986ec336a54e69548e9e"
+    },
+    {
+      "id": "03-RIGHT-FRONT",
+      "label": "03-RIGHT-FRONT",
+      "image": "../evidence/experiments/R004/variants/V05/renders/SE/F03/03-RIGHT-FRONT.png",
+      "sha256": "9cebce62761f4500ae2adf8cb4a1160cefa2f8331f9e00babb1882467228d50f"
+    },
+    {
+      "id": "04-LINES",
+      "label": "04-LINES",
+      "image": "../evidence/experiments/R004/variants/V05/renders/SE/F03/04-LINES.png",
+      "sha256": "1094e402ca0cd5d684ba28e066940b4a47011d39af43789216a183ffb4ce5fa3"
+    }
+  ],
+  "layer_rule": "Complete3D groups rendered independently; right-arm back/front masks determined per pixel by triangle-interpolated camera Z, not fixed all-direction painter order. Transparent/disjoint arm pixels assigned to back pass. Lines applied last.",
+  "anatomical_source_ids": "model/part-ids.json",
+  "final_sha256": "3c3a3f938c3f2d054a36f1000de1011e7f57d764944ac87bf0df6506cc54a5da",
+  "metrics": {
+    "view": "SE",
+    "frame": "F03",
+    "recomposition_pixels_equal": true,
+    "edge_touch": false,
+    "max_projected_to_world_length_ratio": 0.9823765349495891,
+    "right_arm_pixels_occluded_by_body": 55,
+    "right_arm_pixels_in_front_of_body": 105,
+    "3d_points_are_not_image_observations": true
+  },
+  "acceptance": "GEOMETRY_GUIDE_ONLY_NOT_FINAL_ART"
+}

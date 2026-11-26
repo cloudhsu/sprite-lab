@@ -1,0 +1,145 @@
+{
+  "id": "R005-WEAPON-AXIS-SUPPLEMENT",
+  "observer": "Astra",
+  "expected_pose_seen": true,
+  "current_case_expected_coordinates_seen": false,
+  "input": "每張來源原圖；僅沿用既有來源觀測的護手及劍尖人工標點。",
+  "coordinate_system": "1254×1254；左上原點，x向右、y向下。",
+  "scope": "新增 2D 軸線描述性診斷；原始凍結驗收及其結果另行保存。",
+  "method": {
+    "definition": "u=guard−pommel，v=tip−guard，折角=abs(atan2(cross(u,v),dot(u,v)))，以度表示；直線同向時等於0。",
+    "sensitivity": "若各點均在所列人工估點半徑內，兩向量方向的合成擾動上限為 asin((eP+eG)/|u|)+asin((eG+eT)/|v|)。取絕對折角的保守包絡，下限截於0。這是對估點誤差的敏感度分析，無統計信賴意義。",
+    "limits": "數值描述該姿勢的 2D 投影。手掌中心未參與，無新增通過閾值。"
+  },
+  "cases": [
+    {
+      "case_id": "R005-NW-F03-RIGHT-ARM-A01",
+      "raw_sha256": "9b5f28a988f448b0850bc583494b91a1ff4723c8656cfe6eb2a373701665a293",
+      "pommel": {
+        "status": "visible",
+        "xy": [
+          685,
+          542
+        ],
+        "approx_error_px": 3,
+        "evidence": "取柄尾可見銀色圓飾端面外輪廓的中心。"
+      },
+      "guard": {
+        "xy": [
+          727,
+          429
+        ],
+        "approx_error_px": 4,
+        "source": "previous_raw_observation"
+      },
+      "tip": {
+        "xy": [
+          850,
+          125
+        ],
+        "approx_error_px": 3,
+        "source": "previous_raw_observation"
+      },
+      "hilt_vector": [
+        42,
+        -113
+      ],
+      "blade_vector": [
+        123,
+        -304
+      ],
+      "absolute_bend_degrees": 1.64,
+      "sensitivity_range_degrees": [
+        0,
+        6.19
+      ],
+      "finding": "小偏差，與人工估點誤差相容。"
+    },
+    {
+      "case_id": "R005-NW-F03-RIGHT-ARM-A02",
+      "raw_sha256": "76fd7af6d91624992dfd8a517455e4d92dd38dacefdf149e6a8aa89dd987c8b5",
+      "pommel": {
+        "status": "visible",
+        "xy": [
+          671,
+          466
+        ],
+        "approx_error_px": 2,
+        "evidence": "取柄尾可見銀色圓飾端面外輪廓的中心。"
+      },
+      "guard": {
+        "xy": [
+          673,
+          395
+        ],
+        "approx_error_px": 3,
+        "source": "previous_raw_observation"
+      },
+      "tip": {
+        "xy": [
+          728,
+          231
+        ],
+        "approx_error_px": 2,
+        "source": "previous_raw_observation"
+      },
+      "hilt_vector": [
+        2,
+        -71
+      ],
+      "blade_vector": [
+        55,
+        -164
+      ],
+      "absolute_bend_degrees": 16.93,
+      "sensitivity_range_degrees": [
+        11.23,
+        22.62
+      ],
+      "finding": "柄身接近垂直，完整刃身向右上；在宣告的人工估點誤差下仍有折角。"
+    },
+    {
+      "case_id": "R005-NW-F05-RIGHT-ARM-A01",
+      "raw_sha256": "e7d57cc92aad59c939d89b25ab25218794d9ca22706541c1f9ae326690e45733",
+      "pommel": {
+        "status": "visible",
+        "xy": [
+          481,
+          568
+        ],
+        "approx_error_px": 3,
+        "evidence": "取柄尾可見銀色圓飾端面外輪廓的中心。"
+      },
+      "guard": {
+        "xy": [
+          411,
+          486
+        ],
+        "approx_error_px": 4,
+        "source": "previous_raw_observation"
+      },
+      "tip": {
+        "xy": [
+          210,
+          312
+        ],
+        "approx_error_px": 2,
+        "source": "previous_raw_observation"
+      },
+      "hilt_vector": [
+        -70,
+        -82
+      ],
+      "blade_vector": [
+        -201,
+        -174
+      ],
+      "absolute_bend_degrees": 8.63,
+      "sensitivity_range_degrees": [
+        3.62,
+        13.65
+      ],
+      "finding": "柄與刃均朝左上，但柄身更陡；可辨比 F03 A01 更大的折角。"
+    }
+  ]
+}

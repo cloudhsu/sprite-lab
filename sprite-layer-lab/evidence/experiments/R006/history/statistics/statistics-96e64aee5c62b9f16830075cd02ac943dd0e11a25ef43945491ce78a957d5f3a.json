@@ -1,0 +1,267 @@
+{
+  "created_at_utc": "2026-11-18T07:37:52.918582+00:00",
+  "phase": "INITIAL_PLUS_BOUNDED_REPAIR_WORKING_RECORD",
+  "primary_final_denominator_per_method": 2,
+  "latest_revision": 1,
+  "calls": [
+    {
+      "case": "R006-A-NW-F03-BODY-A01",
+      "method": "A",
+      "initial": true,
+      "returned": true,
+      "elapsed_seconds": 162.545064,
+      "exit_code": 0,
+      "sha256": "58851b7b84f5541c6e92f8103d7abc4d085a437face7219ea8473d6886ed77c4"
+    },
+    {
+      "case": "R006-A-NW-F03-BODY-A02",
+      "method": "A",
+      "initial": false,
+      "returned": true,
+      "elapsed_seconds": 207.21511,
+      "exit_code": 0,
+      "sha256": "25554e19e40e8d3042f418097796f5d6f6b6447fac309139ec3885313af17977"
+    },
+    {
+      "case": "R006-A-NW-F03-RIGHT-ARM-A01",
+      "method": "A",
+      "initial": true,
+      "returned": true,
+      "elapsed_seconds": 172.42743,
+      "exit_code": 0,
+      "sha256": "f7f807501033ea685c78bf67cc0be2f1f20de9ff047315fd6cebf4072df1a9fe"
+    },
+    {
+      "case": "R006-A-NW-F05-BODY-A01",
+      "method": "A",
+      "initial": true,
+      "returned": true,
+      "elapsed_seconds": 173.41575,
+      "exit_code": 0,
+      "sha256": "64bf42fcba6471fb5070471e0b670ba6249102086dbeba64409b82af613fc7c1"
+    },
+    {
+      "case": "R006-A-NW-F05-RIGHT-ARM-A01",
+      "method": "A",
+      "initial": true,
+      "returned": true,
+      "elapsed_seconds": 157.680231,
+      "exit_code": 0,
+      "sha256": "65f0603b5dda1bf7ab79fed360e2da88e44bfb050703d41bb41cc081688ba172"
+    },
+    {
+      "case": "R006-B-NW-F03-FULL-A01",
+      "method": "B",
+      "initial": true,
+      "returned": true,
+      "elapsed_seconds": 166.545277,
+      "exit_code": 0,
+      "sha256": "212bf70ac2fd294731d5e93f67f8d01a475c382cc060766026e32f98921c692c"
+    },
+    {
+      "case": "R006-B-NW-F05-FULL-A01",
+      "method": "B",
+      "initial": true,
+      "returned": true,
+      "elapsed_seconds": 176.808587,
+      "exit_code": 0,
+      "sha256": "81b44c347f4fd7b940681b40ad0cfed183a6f06283553721c405e815baaa3f3a"
+    }
+  ],
+  "latest_final_visual_reviews": [
+    {
+      "case": "R006-A-V001-NW-F03",
+      "method": "A",
+      "frame": "F03",
+      "visual_status": "FAIL",
+      "review": {
+        "case_id": "R006-A-V001-NW-F03",
+        "relative_path": "composites/R006-A-V001/NW-F03.png",
+        "sha256": "970fc8e29876e07ad14f5d89fcfd16b98537f4938e9434bd44898ca83a048e22",
+        "size_px": [
+          1254,
+          1254
+        ],
+        "hand_anatomy": {
+          "RIGHT": {
+            "handedness": "RIGHT_SUPPORTED",
+            "confidence": "medium",
+            "evidence": "握柄右側有可循的拇指根，向左上覆到食指；四個指端疊在柄左。"
+          },
+          "LEFT": {
+            "handedness": "UNKNOWN",
+            "evidence": "腰側有數個下彎指端，拇指根貼著深色衣物，虎口不可分。"
+          }
+        },
+        "visible_arm_wrist_equipment_and_seams": "頭頂上方可見拳、腕口、銀護臂、深袖相連。肘高於肩，近側空手臂在肘部自然折回腰帶，兩側銀護臂均可見。柄尾與白髮輪廓相貼，但沒有看到手腕或護臂斷開。",
+        "visible_weapon_and_frame": "柄較直立，刃從護手朝右上偏；刃的雙邊越出畫面頂端。第一列 x=709–734 都有 alpha>64 的可見像素。無法用此最終圖量真柄尾→刃尖全軸。",
+        "phase_and_body": "握手越過頭髮上緣，蓄舉可讀。兩腳仍在下方；在相同 1254² 畫布上，白髮頭形、肩寬、靴都比 A-F05 大一級，體型連續性有問題。",
+        "visible_issues": [
+          {
+            "code": "BLADE_TIP_CLIPPED",
+            "severity": "major",
+            "evidence": "可見劍刃兩邊直接碰到畫布頂端，刃尖被切掉。"
+          },
+          {
+            "code": "BODY_SCALE_DISCONTINUITY",
+            "severity": "major",
+            "evidence": "同方法兩格同畫布，A-F03 的頭和軀幹明顯較 A-F05 放大；跨格問題只歸在這一格。"
+          }
+        ],
+        "unknown_items": [
+          "空手左右",
+          "完整刃尖座標與全刃軸誤差",
+          "被身體或肩甲覆蓋的附接面"
+        ],
+        "overall": "FAIL",
+        "user_review": "NOT_REVIEWED"
+      },
+      "user_human_status": "NOT_REVIEWED"
+    },
+    {
+      "case": "R006-A-V001-NW-F05",
+      "method": "A",
+      "frame": "F05",
+      "visual_status": "REVIEW",
+      "review": {
+        "case_id": "R006-A-V001-NW-F05",
+        "relative_path": "composites/R006-A-V001/NW-F05.png",
+        "sha256": "04f39de8c63c8ddb453b7496cae30f3750d508c1f70e9f05e9d9f7870604e2c2",
+        "size_px": [
+          1254,
+          1254
+        ],
+        "hand_anatomy": {
+          "RIGHT": {
+            "handedness": "RIGHT_SUPPORTED",
+            "confidence": "medium",
+            "evidence": "拇指從腕側跨過柄端食指，另外數枚指端收在握柄下側，支持右手。"
+          },
+          "LEFT": {
+            "handedness": "UNKNOWN",
+            "evidence": "腰側拳背是連續寬面，有平行指線但短拇指和虎口不清。"
+          }
+        },
+        "visible_arm_wrist_equipment_and_seams": "前伸的拳、腕口、銀護臂到衣領邊連續；右肩到肘的一段被頭與身體擋住。近側銀護臂及腕口完整，空手腕背沒有可確認的急折。",
+        "visible_weapon_and_frame": "刃尖完整，護手在拳前，柄尾在拳後。長刃與柄有輕微方向差，短握柄與線寬不足以純目測定量判超限。",
+        "phase_and_body": "前膝彎、後腿斜伸，握劍手已前送，與本組 F03 的舉臂區分清楚。頭與軀幹的跨格尺寸異常已在 A-F03 登記。",
+        "visible_issues": [],
+        "unknown_items": [
+          "空手左右",
+          "右肩到肘的隱藏形狀與接面",
+          "武器折角是否超過門檻"
+        ],
+        "overall": "REVIEW",
+        "user_review": "NOT_REVIEWED"
+      },
+      "user_human_status": "NOT_REVIEWED"
+    },
+    {
+      "case": "R006-B-V001-NW-F03",
+      "method": "B",
+      "frame": "F03",
+      "visual_status": "REVIEW",
+      "review": {
+        "case_id": "R006-B-V001-NW-F03",
+        "relative_path": "composites/R006-B-V001/NW-F03.png",
+        "sha256": "7493faa643d3e8c0c304660d92a1d21af41fdfcf97b87e6e3e12c956cf3a1503",
+        "size_px": [
+          1254,
+          1254
+        ],
+        "hand_anatomy": {
+          "RIGHT": {
+            "handedness": "RIGHT_SUPPORTED",
+            "confidence": "medium",
+            "evidence": "拇指根在握拳右側，跨向左上食指，屈曲指端在另一側堆疊，支持右手。"
+          },
+          "LEFT": {
+            "handedness": "UNKNOWN",
+            "evidence": "腰側露出的指端可辨；手上緣貼衣物，虎口及拇指根不清。"
+          }
+        },
+        "visible_arm_wrist_equipment_and_seams": "持劍上臂自主肩甲向上，肘轉入銀護臂與高舉拳。近側銀護臂自彎肘接到腰側手腕，未見衣袖接縫或斷腕。",
+        "visible_weapon_and_frame": "從柄尾到劍尖完整。護手以上的長刃較握柄更向右偏，純目測無法確定超出門檻。",
+        "phase_and_body": "握手高於頭頂、雙腿支撐，姿勢讀為準備下揮。同組 F05 的白髮頭寬與裝備尺度接近。",
+        "visible_issues": [],
+        "unknown_items": [
+          "空手左右",
+          "完整隱藏來源無法由 FULL 回推",
+          "武器折角是否超過門檻"
+        ],
+        "overall": "REVIEW",
+        "user_review": "NOT_REVIEWED"
+      },
+      "user_human_status": "NOT_REVIEWED"
+    },
+    {
+      "case": "R006-B-V001-NW-F05",
+      "method": "B",
+      "frame": "F05",
+      "visual_status": "REVIEW",
+      "review": {
+        "case_id": "R006-B-V001-NW-F05",
+        "relative_path": "composites/R006-B-V001/NW-F05.png",
+        "sha256": "70c01dd72162096585dd60459fc072b96cfef22fae61e3c982799174530f0042",
+        "size_px": [
+          1254,
+          1254
+        ],
+        "hand_anatomy": {
+          "RIGHT": {
+            "handedness": "RIGHT_SUPPORTED",
+            "confidence": "medium",
+            "evidence": "拇指根由握拳右腕側跨到近食指，數個指腹依序圈住柄下側，支持右手。"
+          },
+          "LEFT": {
+            "handedness": "UNKNOWN",
+            "evidence": "腰旁空拳上只有短線，指節呈數個小凸起，拇指根與虎口不可追。"
+          }
+        },
+        "visible_arm_wrist_equipment_and_seams": "持劍拳經腕口、銀護臂向頭後消失，肩肘無法核實。近側上袖、彎肘、銀護臂、腰側空拳的輪廓連貫，無明顯脫臼或急折。",
+        "visible_weapon_and_frame": "刃尖、刃根、護手與柄尾完整可見；前伸輪廓連續，目測無明顯折斷。嚴格軸線門檻仍需量測。",
+        "phase_and_body": "手劍往左上前送、前腿下蹲、後腿伸展。與 B-F03 形成可讀相位差，頭形與衣甲規模相近。",
+        "visible_issues": [],
+        "unknown_items": [
+          "空手左右",
+          "被頭與軀幹遮住的右側肩肘",
+          "完整隱藏來源無法由 FULL 回推",
+          "武器折角是否超過門檻"
+        ],
+        "overall": "REVIEW",
+        "user_review": "NOT_REVIEWED"
+      },
+      "user_human_status": "NOT_REVIEWED"
+    }
+  ],
+  "raw_geometry": {
+    "R006-A-NW-F03-BODY-A01": "FAIL",
+    "R006-A-NW-F03-RIGHT-ARM-A01": "FAIL",
+    "R006-A-NW-F05-BODY-A01": "REVIEW",
+    "R006-A-NW-F05-RIGHT-ARM-A01": "FAIL",
+    "R006-B-NW-F03-FULL-A01": "FAIL",
+    "R006-B-NW-F05-FULL-A01": "FAIL"
+  },
+  "raw_weapon_axis": {
+    "R006-A-NW-F03-BODY-A01": "UNKNOWN",
+    "R006-A-NW-F03-RIGHT-ARM-A01": "FAIL",
+    "R006-A-NW-F05-BODY-A01": "UNKNOWN",
+    "R006-A-NW-F05-RIGHT-ARM-A01": "REVIEW",
+    "R006-B-NW-F03-FULL-A01": "REVIEW",
+    "R006-B-NW-F05-FULL-A01": "REVIEW"
+  },
+  "automatic_QC_report": "checks/technical-A01/report.json",
+  "final_visual_review_files": [
+    "reviews/ASTRA-final-initial.json"
+  ],
+  "actual_user_human_review": {
+    "reviewed_images": 0,
+    "issues": null,
+    "status": "NOT_REVIEWED"
+  },
+  "cost": {
+    "money": null,
+    "reason": "Provider does not expose billed cost or backing image model"
+  },
+  "source_vs_final_and_AI_vs_human_separate": true
+}

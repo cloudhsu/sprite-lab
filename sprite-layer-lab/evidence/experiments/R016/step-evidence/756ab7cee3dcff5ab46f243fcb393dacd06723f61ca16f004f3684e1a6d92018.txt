@@ -1,0 +1,22 @@
+{
+  "actual_submitted_prompt": "Same white-haired swordsman equipment: curved gray steel RIGHT shoulder pauldron, dark navy fabric, crisp dark line art, solid flat fills and two-step cel shading. Generate only the independent shoulder armor and its short inner/lower padded socket. No character, head, arms, hands, sword, opposite shoulder, background, haze, gradient or magenta.\n\nExactly ONE 1536x1024 transparent RGBA image. Four columns by two rows, 384x512 cells. F01,F02,F03,F04 / F05,F06,F07,EMPTY. Each cell has a FIXED 96x128 native crop enlarged4x. The gray metal is near x192,y200 in EVERY cell. Follow the actual gray target pixels, not a human silhouette. Do not relocate the armor towards the left edge of a cell. Leave the last cell completely transparent.\n\nThis is the ANATOMICAL RIGHT shoulder of a character facing northeast, seen from behind and their right side. The INNER attachment to the collar and upper back is on the LEFT / upper-left side of the pauldron in image space. The outer curved armor rim extends RIGHT / lower-right above the right upper-arm sleeve. Any small navy support must tuck LEFT towards the body and below the metal; absolutely no pointed fabric strap sticking RIGHT into empty air. The independent gray armor lies ABOVE the proximal sleeve in final assembly. Preserve phase-specific tilt, perspective and the metal footprint. Draw a curved steel shell with a clean ink rim, not a sphere, block or flat 3D render. Never mirror the character or borrow the opposite shoulder.\n\nImage1 is an isolated edit target containing only the correct RIGHT cap and a short navy socket. Keep its per-cell METAL center, extent and perspective. Image2 contains ONLY the real RIGHT pauldron and a few pixels of nearby navy cloth, already aligned into these same crops; use its finish and right-side curved rim. There is no left pauldron in this reference. Image3 is the 3D full metal geometry for angle only. Complete every steel face and retain its full component, including portions later hidden during composition. No extra anatomy. Exactly one raw image call, no cleaned second variant.\n\nINPUTS:\nISOLATED_RIGHT_CAP_EDIT_TARGET: D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R016\\guides\\NE-isolated-v3\\RIGHT-cap-and-short-inner-socket-only.png\nONLY_ACTUAL_RIGHT_CAP_STYLE_NOT_LEFT: D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R016\\guides\\NE-isolated-v3\\ONLY-actual-RIGHT-metal-and-edge-style.png\nRIGHT_CAP_3D_ANGLE_ONLY: D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R016\\guides\\NE\\CAP-geometry-only.png",
+  "tool_call_identity": {
+    "tool": "image_gen.imagegen",
+    "call_id": null,
+    "exact_call_artifact": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-386e6ccd-d568-430c-843f-8bb25f7d4500.png"
+  },
+  "raw_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-386e6ccd-d568-430c-843f-8bb25f7d4500.png",
+  "raw_destination": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R016\\attempts\\R016-NE-PAULDRON-A02\\raw.png",
+  "dimensions": [1536, 1024],
+  "alpha": {
+    "channel": "RGBA",
+    "extrema": [1, 254],
+    "fully_transparent_pixels": false
+  },
+  "exact_backing_image_model_if_exposed": null,
+  "limits": {
+    "source_and_destination_sha256_match": true,
+    "sha256": "2650296be1c6664ed0b586d6d70c664d531a808faf3873e79002542252b22612",
+    "notes": "The exact-call artifact was copied without pixel changes. No separate call ID or backing model was exposed. Although RGBA was returned, alpha never reaches 0, so the file has no fully transparent pixels."
+  }
+}

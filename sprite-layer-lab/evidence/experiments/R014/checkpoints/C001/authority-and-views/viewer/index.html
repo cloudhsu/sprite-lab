@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>揮劍分層實驗室</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="workflows.css">
+  <link rel="stylesheet" href="progress.css?v=R011.2">
+</head>
+<body>
+  <header class="masthead">
+    <div><p class="eyebrow">SPRITE LAYER LAB / LOCAL REVIEW</p><h1>揮劍分層實驗室</h1><p class="subtitle">同一個入口，檢視每個方向、每一格，以及它的來源。</p></div>
+    <a class="text-link" href="../00_START_HERE.md" target="_blank" rel="noopener">實驗紀錄 ↗</a>
+  </header>
+  <nav class="lab-nav" aria-label="實驗室檢視"><button data-lab-view="progress" aria-pressed="false">製作進度</button><button data-lab-view="art" aria-pressed="true">圖像與動作</button><button data-lab-view="workflow" aria-pressed="false">方法流程與實驗紀錄</button></nav>
+  <main id="art-view">
+    <p id="readiness-note" class="context" aria-live="polite"></p>
+    <section class="toolbar" aria-label="選擇實驗">
+      <label class="version-control">實驗版本<select id="version"></select></label>
+      <div><span class="control-label">方向</span><div id="directions" class="directions" role="group" aria-label="方向"></div></div>
+      <button id="refresh" class="secondary">重新讀取資料</button>
+    </section>
+    <section class="context"><span id="status" class="badge">讀取中</span><p id="context-note"></p><a id="record-link" target="_blank" rel="noopener">本輪紀錄 ↗</a></section>
+    <p id="direction-layer-note" class="muted" aria-live="polite"></p>
+    <div id="error" class="error" role="alert" hidden></div>
+    <details id="scene-panel" class="panel scene-panel" open hidden>
+      <summary>3D 姿勢檢視 · 拖曳旋轉，與逐格定位同步</summary>
+      <div class="scene-layout"><canvas id="scene-canvas" width="512" height="512" tabindex="0" aria-label="可旋轉的同一3D動作模型"></canvas><div><h2>同一個姿勢，查看不同角度</h2><p id="scene-status" class="muted">載入模型中</p><p class="muted">拖曳或聚焦後用方向鍵旋轉。下方 2D 導引採固定俯角 30°；切方向時保留所選動作格。</p><p class="muted">簡化人體與手部是姿勢代理，手指解剖與完成美術仍需另外產圖審查。</p><label><input id="scene-wire" type="checkbox"> 顯示 3D 網格線</label><p><button id="scene-reset" class="secondary">恢復所選方向</button></p></div></div>
+    </details>
+    <div class="review-grid">
+      <section class="panel animation-panel">
+        <div class="panel-heading"><div><p class="eyebrow">MOTION</p><h2>連續動作</h2></div><div><span id="motion-kind" class="muted"></span><div class="source-links"><a id="gif-link" hidden target="_blank" rel="noopener">GIF ↗</a><a id="contact-link" hidden target="_blank" rel="noopener">逐格總覽 ↗</a></div></div></div>
+        <div id="animation-stage" class="stage checker"><img id="animated-image" alt="連續動作目前格" hidden><div id="animation-empty" class="empty"><span class="empty-symbol">＋</span><strong>等待合成成果</strong><p>產出後會在這裡播放，未完成格不補假圖。</p></div><span id="animation-counter" class="stage-label"></span></div>
+        <div class="playback"><button id="previous" class="icon-button" aria-label="上一格">←</button><button id="play" class="primary" disabled>播放</button><button id="next" class="icon-button" aria-label="下一格">→</button><label>速度<select id="speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select></label><label>背景<select id="background"><option value="checker">透明格</option><option value="light">淺色</option><option value="dark">深色</option></select></label></div>
+        <label class="scrubber-label">逐格定位<input id="scrubber" type="range" min="0" max="0" value="0" disabled></label>
+        <div class="motion-reference-controls"><label><input id="show-ground-reference" type="checkbox" checked> 顯示固定地面基準與pivot</label><p id="motion-reference-note" class="muted">依宣告座標讀取，不以包圍盒估計人體原點。</p></div>
+      </section>
+      <section class="panel final-panel">
+        <div class="panel-heading"><div><p class="eyebrow">COMPOSITE</p><h2 id="final-title">最終合成圖</h2></div><a id="download" hidden target="_blank" rel="noopener">開啟原圖 ↗</a></div>
+        <label class="inspection-row">檢視階段<select id="inspection" disabled><option value="final">最終合成</option></select></label>
+        <div id="final-stage" class="stage checker"><img id="final-image" alt="選取格的最終合成圖" hidden><div id="final-empty" class="empty"><span class="empty-symbol">▧</span><strong>尚未產出</strong><p>原始圖層與最終合成會分開保留。</p></div></div>
+        <div class="frame-info"><strong id="frame-name">—</strong><span id="frame-detail" class="muted"></span></div>
+      </section>
+    </div>
+    <section class="panel strip-panel"><div class="panel-heading"><div><p class="eyebrow">FRAME BY FRAME</p><h2>這個方向的逐格圖</h2></div><span id="frame-total" class="muted">0 格</span></div><div id="filmstrip" class="filmstrip"><p class="muted">等待該方向的實際完成格。</p></div></section>
+    <section class="panel provenance-panel"><div class="panel-heading"><div><p class="eyebrow">LAYERS & PROVENANCE</p><h2>來源圖層與追溯</h2></div><a id="composition-record" hidden target="_blank" rel="noopener">合成配方 ↗</a></div><p id="layer-note" class="muted">每格依需要拆層，不限制層數；這裡只列實際使用的來源。</p><div id="layers" class="layers"></div><div id="source-links" class="source-links"></div></section>
+    <section class="panel reference-panel" id="reference-panel" hidden><div class="panel-heading"><div><p class="eyebrow">REFERENCE</p><h2>校準參考與未遮擋部件</h2></div><span class="muted">參考圖不計為完成動畫格</span></div><a id="reference-link" target="_blank" rel="noopener"><img id="reference-image" alt="本輪角色與畫風參考"></a><p id="reference-note" class="muted"></p><div id="reference-details" class="layers"></div></section>
+    <footer><p id="model-note">代理與底層產圖模型資訊讀取中。</p><p>網頁是實驗資料的檢視。選取圖片與播放動畫不等同於接受該版本。</p></footer>
+  </main>
+  <main id="workflow-view" hidden><div class="report-toolbar"><a href="workflows.html" target="_blank" rel="noopener">開啟完整HTML ↗</a><a href="../evidence/WORKFLOWS.md" target="_blank" rel="noopener">Markdown索引 ↗</a><button id="refresh-workflows" class="secondary">重新讀取流程紀錄</button></div><div id="workflow-content">流程紀錄載入中</div></main>
+  <main id="progress-view" hidden>
+    <section class="progress-intro"><div><p class="eyebrow">PRODUCTION / EVIDENCE</p><h2>每一階段，都能看到產物和去留原因</h2><p id="progress-summary" class="muted">讀取進度中。</p></div><div><a href="../WORKFLOW_VISIBILITY.md" target="_blank" rel="noopener">流程與記錄規則 ↗</a><a href="../PRODUCTION_PROGRESS.md" target="_blank" rel="noopener">目前進度Markdown ↗</a></div></section>
+    <div id="progress-error" class="error" role="alert" hidden></div>
+    <section class="toolbar progress-toolbar" aria-label="選擇製作項目">
+      <label>動作<select id="progress-action"></select></label>
+      <label>方向<select id="progress-direction"></select></label>
+      <label>製作／實驗紀錄<select id="progress-run"></select></label>
+      <label>範圍<select id="progress-frame"></select></label>
+      <button id="refresh-progress" class="secondary">重新讀取進度</button>
+    </section>
+    <p id="progress-context" class="progress-context" aria-live="polite"></p>
+    <p class="progress-help">點階段卡看該步的圖片、提示詞、座標、檢查與原始紀錄。尚未產出的項目顯示未開始；歷史範例不算新成果。</p>
+    <button id="progress-example" class="secondary" hidden>查看已有 NW／F05 的完整歷史範例</button>
+    <div id="progress-stages" class="progress-stages" aria-label="製作階段"></div>
+    <section class="panel progress-detail"><div class="panel-heading"><div><p class="eyebrow">SELECTED STAGE</p><h2 id="progress-stage-title">—</h2></div><span id="progress-stage-status" class="badge"></span></div>
+      <div class="progress-detail-body"><p id="progress-stage-summary"></p><p id="progress-stage-reason" class="muted"></p><p id="progress-owner" class="progress-owner"></p><ul id="progress-checks"></ul><div id="progress-record-links" class="progress-links"></div><p id="progress-evidence-empty" class="muted"></p><div id="progress-artifacts" class="progress-artifacts"></div></div>
+    </section>
+    <section class="panel progress-diary"><div class="panel-heading"><div><p class="eyebrow">EXPERIMENT JOURNAL</p><h2>這筆製作的逐步紀錄</h2></div></div><div id="progress-journal"></div></section>
+    <p id="progress-updated" class="muted"></p>
+  </main>
+  <script src="pose3d.js" defer></script>
+  <script src="motion-reference.js?v=R011.3" defer></script>
+  <script src="app.js?v=R014.1" defer></script>
+  <script src="report.js?v=R011.2" defer></script>
+  <script src="progress.js?v=R012.1" defer></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "actual_submitted_prompt": "Precise local sketch-to-render edit. ONE1024x1024 RGBA image with truly transparent background. Image1 is a fixed128x128 native crop enlarged8x of the correct S/front BODY geometry for F03 raised sword pose. Render Image1 IN PLACE into the same finished2D character as Image2. Both show ONLY cropped head/upper torso/shoulder plates/LEFT arm context,NOT full character. Preserve framing,scale and exact positions. Do not zoom out to show full legs or sword. Do not fill missing off-crop anatomy.\n\nYoung male silver-white short layered hair,gray-blue eyes,navy short coat with pale gray piping,gray steel pauldrons,crisp ink and two-step cel shading. Image2 is same character's materials/head/face but its anatomicalRIGHT shoulder (SCREEN LEFT) is incorrectly LOW. Image1 corrects that shoulder/upper chest lift; DO NOT copy Image2's low shoulder pose. The raised RIGHT upper-arm root will later attach underneath this lifted pauldron. Lift the SCREEN-LEFT pauldron and its coat shoulder strap/upper chest to Image1's exact placement,with continuous plausible neck/collar/clavicle fabric. Retain head/face/other shoulder location. The screen-left shoulder is lifted toward the jaw,not separated from torso. Keep recognizable same hair/face/clothing.\n\nDraw BODY only: include both shoulder armor plates and torso/neck/hair/face/LEFT empty-arm portions present in target. Omit RIGHT sleeve/arm below the lifted pauldron,RIGHT hand and sword entirely. They are separate complete layers,not missing anatomy to invent. No extra right arm,no second pauldron,no weapon,no backdrop,glow,fog,shadow,text,guide dots or panels. Keep exact crop edges and transparent outside BODY. The purpose is a sound shoulder-to-torso attachment,not a new sword pose. Exactly one raw generation.\n\nINPUTS:\nImage1 [EDIT_TARGET_CORRECT_S_F03_BODY_GEOMETRY]: D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R015\\inputs\\S-F03-shoulder\\target-BODY-crop1024.png\nImage2 [SAME_S_CHARACTER_IDENTITY_ONLY_OLD_SHOULDER_TOO_LOW]: D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R015\\inputs\\S-F03-shoulder\\style-BODY-crop1024.png",
+  "tool_call_identity": {
+    "tool": "image_gen.imagegen",
+    "call_id": null,
+    "exact_call_artifact": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-5ba7e4b8-934d-476f-8803-c0f9201c7555.png"
+  },
+  "raw_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-5ba7e4b8-934d-476f-8803-c0f9201c7555.png",
+  "raw_destination": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R015\\attempts\\R015-S-F03-SHOULDER-REPAIR-A02\\raw.png",
+  "dimensions": [1254, 1254],
+  "alpha": {
+    "channel": "RGBA",
+    "extrema": [0, 255],
+    "source_and_destination_sha256_match": true
+  },
+  "exact_backing_image_model_if_exposed": null,
+  "limits": "The tool returned 1254x1254 despite the prompt requesting 1024x1024. The tool exposed the exact artifact path but no separate call ID or backing image model."
+}

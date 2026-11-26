@@ -1,0 +1,114 @@
+{
+  "record_type": "documentary_integrity_check",
+  "attempt_id": "R000-SETUP-A02",
+  "round_id": "R000",
+  "recorded_at_utc": "2026-11-18T02:20:30.654890+00:00",
+  "verdict": "PASS",
+  "prior_attempt_ref": "setup-check-A01.json",
+  "executed": [
+    "Parsed all existing JSON files and evolution JSONL; checked event ID uniqueness.",
+    "Resolved current-document and round-summary local links within the project; report self-link verified after writing.",
+    "Checked current method/plan/prompt version consistency.",
+    "Compared six saved snapshots byte-for-byte with their actual current sources.",
+    "Re-read and compared every recorded Skill-source content hash."
+  ],
+  "json_files_checked": [
+    "evidence/CROSSWALK.json",
+    "evidence/experiments/R000/inputs.json",
+    "evidence/experiments/R000/outcome.json",
+    "evidence/experiments/R000/provenance.json",
+    "evidence/experiments/R000/setup-check-A01.json",
+    "evidence/experiments/R000/snapshots/templates__attempt-record.json",
+    "templates/attempt-record.json"
+  ],
+  "jsonl_event_count": 8,
+  "relative_links_checked": [
+    {
+      "source": "00_START_HERE.md",
+      "target": "METHOD.md"
+    },
+    {
+      "source": "00_START_HERE.md",
+      "target": "GOVERNANCE.md"
+    },
+    {
+      "source": "00_START_HERE.md",
+      "target": "EXPERIMENT_PLAN.md"
+    },
+    {
+      "source": "00_START_HERE.md",
+      "target": "evolution.jsonl"
+    },
+    {
+      "source": "00_START_HERE.md",
+      "target": "evidence/experiments"
+    },
+    {
+      "source": "00_START_HERE.md",
+      "target": "templates/layer-prompt.txt"
+    },
+    {
+      "source": "00_START_HERE.md",
+      "target": "templates/attempt-record.json"
+    },
+    {
+      "source": "METHOD.md",
+      "target": "evidence/experiments/R000/inputs.json"
+    },
+    {
+      "source": "METHOD.md",
+      "target": "evolution.jsonl"
+    },
+    {
+      "source": "GOVERNANCE.md",
+      "target": "evidence/experiments/R000/inputs.json"
+    },
+    {
+      "source": "EXPERIMENT_PLAN.md",
+      "target": "METHOD.md"
+    },
+    {
+      "source": "EXPERIMENT_PLAN.md",
+      "target": "GOVERNANCE.md"
+    },
+    {
+      "source": "evidence/experiments/R000/SUMMARY.md",
+      "target": "inputs.json"
+    },
+    {
+      "source": "evidence/experiments/R000/SUMMARY.md",
+      "target": "intermediate/METHOD-root-initial.md"
+    },
+    {
+      "source": "evidence/experiments/R000/SUMMARY.md",
+      "target": "ASTRA_DISPATCH.txt"
+    },
+    {
+      "source": "evidence/experiments/R000/SUMMARY.md",
+      "target": "ASTRA_REVIEW.txt"
+    },
+    {
+      "source": "evidence/experiments/R000/SUMMARY.md",
+      "target": "provenance.json"
+    },
+    {
+      "source": "evidence/experiments/R000/SUMMARY.md",
+      "target": "verification.json"
+    }
+  ],
+  "snapshot_count": 6,
+  "skill_source_count": 18,
+  "not_run": [
+    "Image generation",
+    "Image alpha/matte/crop/anchor/identity checks",
+    "Mask construction or validation",
+    "Composition or animation playback",
+    "Control comparisons",
+    "Skill-benefit evaluation",
+    "Remote archival or Git delivery"
+  ],
+  "limits": [
+    "Historical snapshots retain their original project-root relative link base.",
+    "PASS is limited to document/file integrity; no image or method quality claim."
+  ]
+}

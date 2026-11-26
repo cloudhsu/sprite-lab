@@ -1,0 +1,58 @@
+{
+  "version": "R001-V001",
+  "frame": "K02",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "pivot": [
+    515,
+    1175
+  ],
+  "source_contract_sha256": "c5f02634c7dd766693b57c67ace6e9d066149ee597cae30f5a2d9ac8bb95e2df",
+  "revision_contract_sha256": null,
+  "layers": [
+    {
+      "id": "ARM_R_WEAPON",
+      "path": "layers/R001-NW-K02-ARM-A01.png",
+      "sha256": "fbee39379639e69549fe639da122d68e015bb451bf20965c7d4a06c76ea0ba3a",
+      "translation": [
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    {
+      "id": "BODY_WITH_EMPTY_LEFT_ARM",
+      "path": "layers/R001-BODY-A01.png",
+      "sha256": "b705c865f728511a1eed79c90a769dba24d8b1a3e4902237ce9d33b329ac943e",
+      "translation": [
+        0,
+        0
+      ],
+      "scale": 1.0
+    }
+  ],
+  "operations": [
+    {
+      "source": "ARM_R_WEAPON",
+      "mask": "masks/R001-V001/K02-rear.png",
+      "mask_sha256": "78f608450d220b7fe2de5f971ba8fcb710e9526b25fafe839540046ce73702f8"
+    },
+    {
+      "source": "BODY_WITH_EMPTY_LEFT_ARM",
+      "mask": null
+    },
+    {
+      "source": "ARM_R_WEAPON",
+      "mask": "masks/R001-V001/K02-front.png",
+      "mask_sha256": "abee7dd1a9709bbb227ea450084a4fa5b9f289de58667ba56a2189003bd07cfe"
+    }
+  ],
+  "mask_policy": "Complementary binary source-pixel partitions, alpha multiplication, source-over composition; no new hand or blade generated for front/rear.",
+  "output_sha256": "b7fa475198870feb833a2c33147da10a4158bc918d4de14fb3b38c7d78aac223",
+  "technical_acceptance": "PENDING_REVIEW",
+  "owner_acceptance": "PENDING",
+  "origin_kind": "MODEL_EXPERIMENT",
+  "origin_basis": "DOCUMENTED"
+}

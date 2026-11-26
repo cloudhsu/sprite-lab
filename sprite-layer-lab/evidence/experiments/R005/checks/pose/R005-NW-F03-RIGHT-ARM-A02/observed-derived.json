@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "case_id": "R005-NW-F03-RIGHT-ARM-A02",
+  "image": {
+    "sha256": "76fd7af6d91624992dfd8a517455e4d92dd38dacefdf149e6a8aa89dd987c8b5",
+    "width": 1254,
+    "height": 1254
+  },
+  "observer": {
+    "method": "existing_image_agent_proposal",
+    "model": null,
+    "expected_pose_seen": true
+  },
+  "joints": [
+    {
+      "name": "Rshoulder",
+      "status": "unknown",
+      "xy": null,
+      "confidence": 0.0,
+      "evidence": "深色袖段最下方的寬平切邊中央，屬袖端接點代理。 [Raw status visible_proxy retained as proxy only; not promoted to observed anatomical joint/contact.]"
+    },
+    {
+      "name": "Relbow",
+      "status": "unknown",
+      "xy": null,
+      "confidence": 0.0,
+      "evidence": "深袖縱向上伸至銀護臂寬端，銀護臂轉往左上；關節本體被護甲遮住。 [Raw status visible_proxy retained as proxy only; not promoted to observed anatomical joint/contact.]"
+    },
+    {
+      "name": "Rhand",
+      "status": "visible",
+      "xy": [
+        677,
+        429
+      ],
+      "confidence": 0.8,
+      "evidence": "取腕口、拇指根及包握手指所圍成的手部主體中心。"
+    },
+    {
+      "name": "guard",
+      "status": "visible",
+      "xy": [
+        673,
+        395
+      ],
+      "confidence": 0.8,
+      "evidence": "斜向護手中央與刃根交會。"
+    },
+    {
+      "name": "tip",
+      "status": "visible",
+      "xy": [
+        728,
+        231
+      ],
+      "confidence": 0.8,
+      "evidence": "兩側刃緣在畫面上方收束成尖端。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Rshoulder",
+      "to": "Relbow",
+      "status": "unknown",
+      "confidence": 0,
+      "evidence": "深袖自近端平切口連到肘部護臂寬端。 Endpoint anatomical position is not fully observed."
+    },
+    {
+      "from": "Relbow",
+      "to": "Rhand",
+      "status": "unknown",
+      "confidence": 0,
+      "evidence": "銀護臂一路連到腕口與掌根。 Endpoint anatomical position is not fully observed."
+    },
+    {
+      "from": "Rhand",
+      "to": "guard",
+      "status": "visible",
+      "confidence": 0.8,
+      "evidence": "四指與拇指包握柄部，食指側靠近護手。"
+    },
+    {
+      "from": "guard",
+      "to": "tip",
+      "status": "visible",
+      "confidence": 0.8,
+      "evidence": "銀色劍身自護手上方一體伸向右上尖端。"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "weapon",
+      "joint": "Rhand",
+      "status": "visible",
+      "confidence": 0.75,
+      "evidence": "畫面右側大魚際連到拇指，拇指向內彎覆在食指側；拇指和食指之間的凹處可辨。"
+    }
+  ]
+}

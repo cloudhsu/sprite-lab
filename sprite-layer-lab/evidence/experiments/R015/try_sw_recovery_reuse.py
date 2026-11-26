@@ -1,0 +1,11 @@
+"""Explicit whole-source reuse test; no per-bone warp or contour clipping."""
+from pathlib import Path
+import hashlib,json
+import numpy as np
+from PIL import Image
+r=Path(__file__).resolve().parent;p=r.parents[2];sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
+read=lambda f:json.loads(f.read_text());j1=read(r/'guides/SW/F01/landmarks.json')['projected_joints'];j7=read(r/'guides/SW/F07/landmarks.json')['projected_joints'];T=np.array(j7['guard'])-j1['guard'];residual={k:(np.array(j1[k])+T-np.array(j7[k])).tolist() for k in ['Rshoulder','Relbow','Rwrist','guard','tip']}
+maximum=float(max(np.linalg.norm(v) for v in residual.values()));preflight=r/'checks/SW-F07-rigid-reuse-preflight-A01.json';assert not preflight.exists();preflight.write_text(json.dumps({'status':'REJECTED_NO_IMAGE_CALL' if maximum>=12 else 'TRIAL_ALLOWED','translation_native512':T.tolist(),'expected_residuals':residual,'maximum_residual_native_px':maximum,'threshold_native_px':12,'source':'F01completeRIGHTproposedforF07','not_actual_AI_joint_measurements':True},indent=2)+'\n',encoding='utf-8')
+assert maximum<12,'Whole-source reuse pose too different'
+source=r/'formal-layers/R015-SW-V002/F01/RIGHT-edge-rejoined512.png';folder=r/'derived/SW-F07-RIGHT-reuse';folder.mkdir(parents=True,exist_ok=False);im=Image.open(source).convert('RGBA').transform((512,512),Image.Transform.AFFINE,(1,0,-T[0],0,1,-T[1]),resample=Image.Resampling.BICUBIC);out=folder/'RIGHT-complete512.png';im.save(out)
+report={'operation':'reuse complete F01 RIGHT,whole translation only;no stretch,mirror,clipping or new call','source':source.relative_to(p).as_posix(),'source_sha256':sha(source),'translation_native512':T.tolist(),'expected_F01_to_F07_joint_residuals_after_guard_alignment':residual,'observations_are_expected_geometry_not_true_AI_joint_measurements':True,'actual_art_requires_visual_review':True};(folder/'receipt.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');packet={'direction':'SW','sources':{'RIGHT':{'F07':{'path':out.relative_to(p).as_posix(),'sha256':sha(out),'reason':'Trial F01 whole-source rigid reuse for lowered F07 recovery;initial F07far elbow wrongly prominent;preserve complete source'}}}};(r/'contracts/adopted-source-overrides-SW-v1.json').write_text(json.dumps(packet,indent=2)+'\n',encoding='utf-8');print(json.dumps(report))

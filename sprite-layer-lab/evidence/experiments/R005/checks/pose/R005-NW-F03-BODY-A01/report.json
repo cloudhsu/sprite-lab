@@ -1,0 +1,194 @@
+{
+  "attachments": [],
+  "case_id": "R005-NW-F03-BODY-A01",
+  "counts": {
+    "checked": 4,
+    "fail": 2,
+    "pass": 2,
+    "review": 12,
+    "skipped": 2
+  },
+  "edges": [
+    {
+      "angle_difference_deg": null,
+      "direction": null,
+      "from": "Lshoulder",
+      "reason": "edge is unknown",
+      "status": "REVIEW",
+      "to": "Lelbow"
+    },
+    {
+      "angle_difference_deg": 6.974263211487852,
+      "direction": "same",
+      "from": "Lelbow",
+      "reason": "within angle threshold",
+      "status": "PASS",
+      "to": "Lhand"
+    },
+    {
+      "angle_difference_deg": null,
+      "direction": null,
+      "from": "Lhip",
+      "reason": "no observed edge",
+      "status": "REVIEW",
+      "to": "Lknee"
+    },
+    {
+      "angle_difference_deg": null,
+      "direction": null,
+      "from": "Rhip",
+      "reason": "no observed edge",
+      "status": "REVIEW",
+      "to": "Rknee"
+    },
+    {
+      "angle_difference_deg": null,
+      "direction": null,
+      "from": "Lknee",
+      "reason": "edge is unknown",
+      "status": "REVIEW",
+      "to": "Lplant"
+    },
+    {
+      "angle_difference_deg": null,
+      "direction": null,
+      "from": "Rknee",
+      "reason": "edge is unknown",
+      "status": "REVIEW",
+      "to": "Rplant"
+    }
+  ],
+  "image": {
+    "height": 1254,
+    "sha256": "30795bbe3665217b93df90a1e654a1afb3bf08310774aafd5ac16b1c6e0a0342",
+    "width": 1254
+  },
+  "joints": [
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 12.139382861365307,
+      "name": "head",
+      "position_reason": "within position threshold",
+      "position_status": "PASS",
+      "status": "PASS",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": null,
+      "name": "Rshoulder",
+      "position_reason": "joint is unknown",
+      "position_status": "REVIEW",
+      "status": "REVIEW",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": null,
+      "name": "Lshoulder",
+      "position_reason": "joint is unknown",
+      "position_status": "REVIEW",
+      "status": "REVIEW",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 60.68382707812517,
+      "name": "Lelbow",
+      "position_reason": "position threshold exceeded",
+      "position_status": "FAIL",
+      "status": "FAIL",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 82.29839173872112,
+      "name": "Lhand",
+      "position_reason": "position threshold exceeded",
+      "position_status": "FAIL",
+      "status": "FAIL",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": null,
+      "name": "Lhip",
+      "position_reason": "optional position comparison",
+      "position_status": "SKIP",
+      "status": "SKIP",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": null,
+      "name": "Rhip",
+      "position_reason": "optional position comparison",
+      "position_status": "SKIP",
+      "status": "SKIP",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": null,
+      "name": "Lknee",
+      "position_reason": "joint is unknown",
+      "position_status": "REVIEW",
+      "status": "REVIEW",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": null,
+      "name": "Rknee",
+      "position_reason": "joint is unknown",
+      "position_status": "REVIEW",
+      "status": "REVIEW",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": null,
+      "name": "Lplant",
+      "position_reason": "joint is unknown",
+      "position_status": "REVIEW",
+      "status": "REVIEW",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": null,
+      "name": "Rplant",
+      "position_reason": "joint is unknown",
+      "position_status": "REVIEW",
+      "status": "REVIEW",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    }
+  ],
+  "reasons": [
+    "observer saw expected pose; comparison is not blind"
+  ],
+  "status": "FAIL",
+  "version": 1
+}

@@ -1,0 +1,9 @@
+"""Reuse R015's hash-bound trial release contract, scoped only to R016 jobs."""
+from pathlib import Path
+from datetime import datetime,timezone
+import argparse,json,hashlib
+r=Path(__file__).resolve().parent;p=r.parents[2];sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
+a=argparse.ArgumentParser();a.add_argument('--review',required=True);a.add_argument('--queue');a.add_argument('directions',nargs='*');args=a.parse_args();review=r/args.review;assert review.is_file() and 'MODEL_TRIAL_ALLOWED' in review.read_text(encoding='utf-8');assert bool(args.queue)!=bool(args.directions),'Use one exact queue or directions';queues=[r/args.queue] if args.queue else [r/f'contracts/queue-{d}.json' for d in args.directions];jobs=[j for q in queues for j in json.loads(q.read_text())['jobs']];tag=queues[0].stem if args.queue else '-'.join(args.directions);proof=r/'contracts'/('preflight-'+tag+'.json');assert not proof.exists();proof.write_text(json.dumps({'status':'MODEL_TRIAL_ALLOWED','recorded_at_utc':datetime.now(timezone.utc).isoformat(),'review':{'path':review.relative_to(p).as_posix(),'sha256':sha(review)},'jobs':{j:{'prompt_sha256':sha(r/f'attempts/{j}/prompt.txt'),'inputs_sha256':sha(r/f'attempts/{j}/inputs.json')} for j in jobs},'contract_sha256':sha(r/'contracts/production-v1.json'),'owner_acceptance':'NOT_REVIEWED'},ensure_ascii=False,indent=2)+'\n',encoding='utf-8');hp=p/'runtime/generation-hold.json';old=hp.read_bytes();hist=r/'history';hist.mkdir(exist_ok=True);(hist/('hold-before-'+proof.stem+'-'+hashlib.sha256(old).hexdigest()+'.json')).write_bytes(old);hold=json.loads(old)
+for j in jobs:
+ assert not (r/f'attempts/{j}/request.json').exists();hold['allowed_trial_jobs'][j]={'preflight':proof.relative_to(p).as_posix(),'preflight_sha256':sha(proof)}
+hp.write_text(json.dumps(hold,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print('Releasedexactjobs '+','.join(jobs))

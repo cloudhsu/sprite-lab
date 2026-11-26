@@ -1,0 +1,163 @@
+{
+  "id": "R002-FIXED-PARTS-v1",
+  "status": "EXPERIMENTAL_NOT_PROMOTED",
+  "created_at_utc": "2026-11-18T04:20:52.042040+00:00",
+  "base_method_version": "0.6",
+  "base_method_sha256": "be7e479e70fb72d4fdbc4456f5abe23376707abd6b1f5f0e8a277b2427148b47",
+  "variant": "Explicit exception experiment: one-time uniform asset calibration plus plane rotation and translation, not only whole-source translation.",
+  "source_observations": {
+    "source": "evidence/experiments/R002/attempts/R002-NW-K02-ARM-A01/raw.png",
+    "source_sha256": "b4233a03075a01ab87e6bea6f449267314f749061c3b5c9eab9b6321b6042c49",
+    "native_anchors": {
+      "S": [
+        1148.0,
+        470.0
+      ],
+      "E": [
+        1020.0,
+        670.0
+      ],
+      "W": [
+        815.0,
+        780.0
+      ],
+      "B": [
+        656.0,
+        764.0
+      ],
+      "TIP": [
+        45.0,
+        610.0
+      ],
+      "GUARD": [
+        674.0,
+        773.0
+      ],
+      "POMMEL": [
+        855.0,
+        855.0
+      ]
+    },
+    "anchor_basis": "Root manual estimates on saved K02 coordinate-grid diagnostic, with approx +/-15px joint-center uncertainty. These are not automatically detected or anatomical ground truth.",
+    "right_hand_evidence": "Astra independently reviewed K02 palm/thumb/web/four-finger relation against A04; higher confidence than K01.",
+    "source_units": "Source pixels, normalized once per independent module. No per-frame scale changes.",
+    "target_units": "Character/frame pixels at BODY scale; arm bone targets approximate the observed left upper/forearm projected lengths.",
+    "fixed_scales": {
+      "UPPER": 0.7833124026152056,
+      "FOREARM": 0.6146630162589759,
+      "HAND_GRIP_GUARD": 0.6,
+      "BLADE": 0.6824219151725749
+    }
+  },
+  "canonical_lengths_px": {
+    "upper_arm": 186.0,
+    "forearm": 143.0,
+    "blade": 430.0
+  },
+  "scale_policy": "Fixed per-part calibration shared across all eight frames; positive uniform scales only, no reflection or per-frame deformation.",
+  "source_hand_policy": "Reuse exact reviewed hand/grip pixels, do not regenerate fingers for each frame.",
+  "depth_order_bottom_to_top": [
+    "UPPER",
+    "FOREARM",
+    "BLADE",
+    "HAND_GRIP_GUARD",
+    "BODY_WITH_NEAR_EMPTY_LEFT_ARM"
+  ],
+  "direction_authority_sha256": "5e661022d9708728010d6ea2eecb553d531fbd2fe2683000a6282dcf494e4f9d",
+  "canvas_plan": {
+    "extents": {
+      "left": 607.4913676211931,
+      "right": 365.0,
+      "up": 1341.9576337087606,
+      "down": 142.0
+    },
+    "bounds": {
+      "left": 625.7161086498289,
+      "right": 375.95,
+      "above": 1382.2163627200234,
+      "below": 146.26
+    },
+    "half_width": 625.7161086498289,
+    "required_span": 1528.4763627200234,
+    "cell": 1536,
+    "pivot": [
+      768.0,
+      1385.9781813600116
+    ],
+    "safety_factor": 1.03,
+    "quantum": 64,
+    "minimum_down": 80.0,
+    "current_cell": 1254,
+    "can_fit": false,
+    "needs_enlargement": true
+  },
+  "world_to_cell_translation": [
+    253,
+    211
+  ],
+  "pose_definitions": [
+    [
+      "F01",
+      "起手／右臂在胸前遠側",
+      110.0,
+      -65.0,
+      100
+    ],
+    [
+      "F02",
+      "蓄勢／劍尖上舉",
+      100.0,
+      -95.0,
+      90
+    ],
+    [
+      "F03",
+      "加速／向左上揮出",
+      95.0,
+      -125.0,
+      70
+    ],
+    [
+      "F04",
+      "主斬／向左側通過",
+      105.0,
+      -165.0,
+      65
+    ],
+    [
+      "F05",
+      "隨揮／劍向左下",
+      110.0,
+      150.0,
+      90
+    ],
+    [
+      "F06",
+      "隨揮末端",
+      115.0,
+      135.0,
+      120
+    ],
+    [
+      "F07",
+      "回收",
+      105.0,
+      -160.0,
+      100
+    ],
+    [
+      "F08",
+      "回到起手前",
+      100.0,
+      -95.0,
+      110
+    ]
+  ],
+  "limits": [
+    "2D fixed-plane source view; no 3D wrist-roll/foreshortening claim.",
+    "Fixed body/left arm; not full-body natural-motion validation.",
+    "Source-mask boundaries and joints require visual review before acceptance.",
+    "Other seven directions need their own validated sources and layer orders."
+  ],
+  "owner_acceptance": "PENDING"
+}

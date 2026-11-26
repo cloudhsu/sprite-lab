@@ -1,0 +1,61 @@
+{
+  "id": "R002-CALIB-v2",
+  "frozen_at_utc": "2026-11-18T03:48:17.617441+00:00",
+  "method_version": "0.6",
+  "method_sha256": "be7e479e70fb72d4fdbc4456f5abe23376707abd6b1f5f0e8a277b2427148b47",
+  "direction_authority_sha256": "5e661022d9708728010d6ea2eecb553d531fbd2fe2683000a6282dcf494e4f9d",
+  "scope": "Correct right-hand anatomy and complete arm/sword source before occlusion or action poses. Calibration is not a finished NW frame.",
+  "body_scale_source": {
+    "path": "../R001/layers/R001-BODY-A01.png",
+    "sha256": "b705c865f728511a1eed79c90a769dba24d8b1a3e4902237ce9d33b329ac943e"
+  },
+  "left_arm_reference": {
+    "points": {
+      "shoulder": [
+        403,
+        393
+      ],
+      "elbow": [
+        346,
+        570
+      ],
+      "wrist": [
+        300,
+        705
+      ]
+    },
+    "upper_projected_px": 185.9516066077408,
+    "forearm_projected_px": 142.6218777046495,
+    "observation_basis": "Root manual approximate visible joint locations. Armor obscures exact anatomical centers; not independently detected landmarks or 3D physical lengths.",
+    "point_uncertainty_px": 15
+  },
+  "calibration_design_targets_px": {
+    "upper_arm": 185,
+    "forearm": 160,
+    "hand": [
+      75,
+      85
+    ],
+    "blade": 430,
+    "grip": 85
+  },
+  "acceptance": {
+    "hand": "Unmirrored palm-facing viewer, wrist below, extended-finger axis up: anatomical RIGHT thumb root/thenar on viewer RIGHT, four curled fingers opposite; independent palm/dorsum and thumb-web-index review required.",
+    "source_completeness": "Whole upper arm, elbow, forearm, wrist, hand and entire sword must exist before any occlusion.",
+    "scale": "Compare actual independently observed generated segment proportions to the same body left-arm reference before composition. Missing landmarks are UNKNOWN, not copied from the guide.",
+    "later_pose_projection": "Record pose-specific foreshortening; do not require every projected limb/visible blade segment to share one pixel length."
+  },
+  "budget": {
+    "calibration_initial_calls": 1,
+    "bounded_targeted_regeneration_limit": 2,
+    "action_parts_not_started_until_calibration_review": true
+  },
+  "origin_kind": "PROJECT_SOURCE",
+  "origin_basis": "DOCUMENTED",
+  "supersedes": {
+    "id": "R002-CALIB-v1",
+    "sha256": "0acd2912aa0f63af902f560178e04707126a5b6cea79b04406b7ab5aa0a39a1f"
+  },
+  "correction": "v1 inverted the screen-side thumb rule. Preserve v1 and its failed A02; v2 is not a regrade proving v1 passed.",
+  "scale_state": "A02 overall scale is not accepted; A03 preserves it intentionally to isolate hand anatomy. Body-scale action parts require their own check."
+}

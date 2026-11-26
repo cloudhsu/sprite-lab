@@ -1,0 +1,31 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import argparse,hashlib,json,shutil,re,sys
+r=Path(__file__).resolve().parent;p=r.parents[2];sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest();read=lambda f:json.loads(f.read_text(encoding='utf-8'));now=lambda:datetime.now(timezone.utc).isoformat()
+def freeze():
+ assert read(r/'checks/browser-all-A02/report.json')['status']=='PASS';assert read(r/'checks/browser-docs-A02.json')['status']=='PASS';mechanical=read(r/'checks/selected-set-A01/replay-and-atlas.json');assert len(mechanical['rows'])==64 and mechanical['guide_raster_reads_total']==0
+ sys.path.insert(0,str(p/'tools'));from resolve_image_source import resolve_image_source
+ calls=[]
+ for folder in sorted((r/'attempts').iterdir()):
+  execution=read(folder/'execution.json');assert execution['raw_exists'];source,proof=resolve_image_source(folder);inputs=read(folder/'inputs.json');refs=[]
+  for reference in inputs['references']:
+   file=Path(reference['path']);assert sha(file)==reference['sha256'];refs.append({'path':str(file),'sha256':sha(file)})
+  authored=(folder/'prompt.txt').read_text(encoding='utf-8');request=read(folder/'request.json');assert hashlib.sha256(authored.encode('utf-8')).hexdigest()==request['authored_prompt_sha256'];response=read(folder/'response.txt');reported=response.get('actual_submitted_prompt')
+  calls.append({'attempt':folder.name,'raw_sha256':sha(folder/'raw.png'),'source_path':str(source),'source_provenance':proof,'references_verified':refs,'authored_prompt_file_sha256':sha(folder/'prompt.txt'),'normalized_authored_matches_request':True,'worker_reported_prompt_exact':reported==authored,'worker_reported_prompt_equal_ignoring_terminal_newlines':isinstance(reported,str) and reported.rstrip('\r\n')==authored.rstrip('\r\n'),'backing_image_model':response.get('exact_backing_image_model_if_exposed')})
+ assert len(calls)==18;(r/'checks/final-call-provenance.json').write_text(json.dumps({'status':'18_EXACT_CALL_SOURCES_VERIFIED','calls':calls,'limits':'Worker reported actual prompt retained separately;not provider-signed metadata. Underlying model not exposed.'},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+ old={}
+ for name in ['R008','R009','R010','R011','R012','R013','R014']:
+  base=r.parent/name;cut=base/'checkpoints/C001';data=read(cut/'inventory.json')
+  for item in data['files']:assert sha(base/item['path'])==item['sha256'],(name,item['path'])
+  for item in data.get('authority_and_view_snapshots',[]):assert sha(cut/item['snapshot'])==item['sha256']
+  old[name]={'unchanged_files':len(data['files']),'status':'PASS'}
+ (r/'checks/old-cutoffs-readback.json').write_text(json.dumps(old,indent=2)+'\n',encoding='utf-8');outcome=read(r/'outcome.json');outcome['source_bundle_status']='LOCAL_FROZEN_C001';(r/'outcome.json').write_text(json.dumps(outcome,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');event={'event_id':'EV-036','recorded_at_utc':now(),'type':'SEVEN_MORE_VIEW_LAYERED_ATK01_PROTOTYPE','round':'R015','follows':'EV-035','request':'那剩下方向也做一做','action':'atk01','version':'R015-V001','new_directions':7,'new_frames':56,'retained_NW_frames':8,'logical_frames':64,'unique_final_images':56,'actual_image_invocations':18,'raw_returned':18,'no_image':0,'same_sessions_reused':True,'method_version_used':'0.16','method_recipe_promoted':False,'RGBA_replay64':True,'guide_raster_reads':0,'APNG_per_direction_ms':745,'art_review':'REVIEW','owner_acceptance':'NOT_REVIEWED','accepted_full_clips':0,'outcome':'evidence/experiments/R015/outcome.json','checkpoint':'evidence/experiments/R015/checkpoints/C001/inventory.json','old_cutoffs_unchanged':True,'Skill_modified':False,'exported':False};ep=p/'evolution.jsonl';assert not any(json.loads(line).get('event_id')=='EV-036' for line in ep.read_text(encoding='utf-8').splitlines() if line.strip())
+ with ep.open('a',encoding='utf-8') as f:f.write(json.dumps(event,ensure_ascii=False)+'\n')
+ dest=r/'checkpoints/C001';dest.mkdir(parents=True,exist_ok=False);names=['METHOD.md','GOVERNANCE.md','EXPERIMENT_PLAN.md','ART_BRIEF.md','ANIMATION_REVIEW.md','WORKFLOW_VISIBILITY.md','PRODUCTION_PROGRESS.md','ACTION_PRODUCTION_PLAN.md','action-catalog.json','action-timeline.json','actors.json','evolution.jsonl','workflow-stages.json','00_START_HERE.md','direction-layers.json','review-readiness.json','tools/invoke_luna.py','tools/run_luna_queue.py','tools/export_locked_frame.py','tools/resolve_image_source.py','tools/capture_round_checks.py','tools/record_workflow_step.py','tools/build_stage_board.py','tools/build_workflow_report.py','viewer/index.html','viewer/app.js','viewer/report.js','viewer/progress.js','viewer/motion-reference.js','viewer/catalog.json','viewer/progress.json','viewer/workflows.html','viewer/workflow-content.html','viewer/workflow-build.json','runtime/generation-hold.json'];copies=[]
+ for name in names:
+  source=p/name;target=dest/'authority-and-views'/name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,target);copies.append({'project_path':name,'snapshot':target.relative_to(dest).as_posix(),'sha256':sha(target)})
+ files=[{'path':f.relative_to(r).as_posix(),'sha256':sha(f),'bytes':f.stat().st_size} for f in sorted(r.rglob('*')) if f.is_file() and 'checkpoints' not in f.relative_to(r).parts and '__pycache__' not in f.parts];inventory={'id':'R015-C001','created_at_utc':now(),'status':'LOCAL_FROZEN_NOT_ART_ACCEPTANCE','version':'R015-V001','frames':64,'new_frames':56,'retained_NW':8,'image_invocations':18,'raw_returned':18,'no_image':0,'old_cutoffs':old,'owner_acceptance':'NOT_REVIEWED','files':files,'authority_and_view_snapshots':copies};(dest/'inventory.json').write_text(json.dumps(inventory,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');(dest/'SHA256SUMS').write_text(''.join(v['sha256']+'  ../../'+v['path']+'\n' for v in files)+''.join(v['sha256']+'  '+v['snapshot']+'\n' for v in copies),encoding='utf-8')
+ for item in files:assert sha(r/item['path'])==item['sha256']
+ for item in copies:assert sha(dest/item['snapshot'])==item['sha256']
+ print(json.dumps({'checkpoint':'R015-C001','files':len(files),'snapshots':len(copies),'round_bytes':sum(v['bytes'] for v in files),'all_hashes_verified':True,'old_cutoffs_unchanged':True,'art_review':'REVIEW'}))
+if __name__=='__main__':freeze()

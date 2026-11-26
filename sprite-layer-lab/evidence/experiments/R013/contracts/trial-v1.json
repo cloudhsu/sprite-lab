@@ -1,0 +1,34 @@
+{
+  "id": "R013-ASYMMETRIC-LAST-TRIAL-v1",
+  "created_at_utc": "2026-11-19T05:21:30.770561+00:00",
+  "method_version": "0.16",
+  "source_subject": "R009-V002/NW/F05",
+  "source_sha256": "d5a21cecb550276e5bbfdc73c10cf1922a5eb73a5064fd9630bb653a35759aa6",
+  "max_new_image_calls": 2,
+  "calls_spent": 0,
+  "new_intervention": "Actualasymmetricpaired3Dshoelasttarget,oppositemedialsides,multiviewsupport;stylecropcontainsnoboots. NotoldR009promptretry.",
+  "fixed": [
+    "originalF05leg/ankle/shinpositions",
+    "sameNWcameraandscale",
+    "originalhand/body/swordoutsidebootROIs",
+    "1254canvas/pivot",
+    "no2Dmirroring",
+    "pure2Dfinalexport"
+  ],
+  "criteria": [
+    "PairreadableasanatomicalLEFTandRIGHT;filenames/dotsnotproof",
+    "NWtoe/heelaxisandankleprojectionconsistentwithactualnewmesh",
+    "Forefoot/heelboundsandrasterdifferencesreportedbesideoldproxyvalues",
+    "Natural2Dleathermatchesexistingart",
+    "Nooldcorners,seam,matteorclipping",
+    "ReplayRGBA0;outsidebootROIdifference0;guidepixelinputs0"
+  ],
+  "limits": "Geometryisapproximate,notmedicalproof;modelcompliancerequiresactualraw/finalreview;hiddenfeaturesremainUNKNOWN;nofull8directionclaim.",
+  "guide_receipts": {
+    "guides/boot-pair-edit-target.png": "34bdf286484993566eeb86602693d34b9fab99371988bfdfcdbdaee0f5146c69",
+    "guides/paired-lasts-multiview.png": "626631eab289ed8f0b58898964622885e92463098235d4ec5448964024e09024",
+    "model/foot-frames-and-landmarks.json": "bb0f6a462e32bd41f5d44b4baed2a80b89050ca33545fa83665396e640fa6cd4",
+    "contracts/tile-layout.json": "bf708e052340cefca29120a27a2c015a118183cd73906b56e41345d2857ee8eb"
+  },
+  "initial_status": "AWAITING_ACTUAL_GUIDE_REVIEW"
+}

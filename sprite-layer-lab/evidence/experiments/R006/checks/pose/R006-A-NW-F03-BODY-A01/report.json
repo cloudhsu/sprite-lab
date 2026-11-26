@@ -1,0 +1,140 @@
+{
+  "attachments": [],
+  "case_id": "R006-A-NW-F03-BODY-A01",
+  "counts": {
+    "checked": 11,
+    "fail": 5,
+    "pass": 6,
+    "review": 1,
+    "skipped": 0
+  },
+  "edges": [
+    {
+      "angle_difference_deg": 7.350444740022169,
+      "direction": "same",
+      "from": "Lshoulder_proxy",
+      "reason": "within angle threshold",
+      "status": "PASS",
+      "to": "Lelbow_proxy"
+    },
+    {
+      "angle_difference_deg": 2.160712317781332,
+      "direction": "same",
+      "from": "Lelbow_proxy",
+      "reason": "within angle threshold",
+      "status": "PASS",
+      "to": "Lhand_center"
+    }
+  ],
+  "image": {
+    "height": 1254,
+    "sha256": "58851b7b84f5541c6e92f8103d7abc4d085a437face7219ea8473d6886ed77c4",
+    "width": 1254
+  },
+  "joints": [
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 91.74560828575899,
+      "name": "head_center",
+      "position_reason": "position threshold exceeded",
+      "position_status": "FAIL",
+      "status": "FAIL",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 31.953510301152846,
+      "name": "Rshoulder_proxy",
+      "position_reason": "within position threshold",
+      "position_status": "PASS",
+      "status": "PASS",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 24.485998467942498,
+      "name": "Lshoulder_proxy",
+      "position_reason": "within position threshold",
+      "position_status": "PASS",
+      "status": "PASS",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 18.54188317440913,
+      "name": "Lelbow_proxy",
+      "position_reason": "within position threshold",
+      "position_status": "PASS",
+      "status": "PASS",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 18.766333189975615,
+      "name": "Lhand_center",
+      "position_reason": "within position threshold",
+      "position_status": "PASS",
+      "status": "PASS",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 63.246106454602845,
+      "name": "Lknee_proxy",
+      "position_reason": "position threshold exceeded",
+      "position_status": "FAIL",
+      "status": "FAIL",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 52.175694672393355,
+      "name": "Rknee_proxy",
+      "position_reason": "position threshold exceeded",
+      "position_status": "FAIL",
+      "status": "FAIL",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 118.5684240168864,
+      "name": "Lsole_proxy",
+      "position_reason": "position threshold exceeded",
+      "position_status": "FAIL",
+      "status": "FAIL",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 107.36680184717001,
+      "name": "Rsole_proxy",
+      "position_reason": "position threshold exceeded",
+      "position_status": "FAIL",
+      "status": "FAIL",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    }
+  ],
+  "reasons": [
+    "observer saw expected pose; comparison is not blind"
+  ],
+  "status": "FAIL",
+  "version": 1
+}

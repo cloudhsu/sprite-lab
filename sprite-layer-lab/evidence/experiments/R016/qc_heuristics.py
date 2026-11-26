@@ -1,0 +1,10 @@
+from pathlib import Path
+import json,hashlib,subprocess,sys,time
+r=Path(__file__).resolve().parent;p=r.parents[2];sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
+version=sys.argv[1] if len(sys.argv)>1 else 'R016-V001';manifest=json.loads((r/f'composites/{version}/all-frames-manifest.json').read_text(encoding='utf-8'));unique={v['sha256']:p/v['image'] for v in manifest['frames']};dest=r/('checks/'+(sys.argv[2] if len(sys.argv)>2 else 'heuristics-A01'));dest.mkdir(exist_ok=False)
+tool=Path(r'D:\Cloud\cloudbox-skills\.agents\skills\game-art-pipeline\scripts\check_sprite_crop_integrity.py');results=[]
+def run(name,args,scope):
+ start=time.monotonic();proc=subprocess.run([sys.executable,str(tool),*map(str,args)],capture_output=True);(dest/(name+'-stdout.txt')).write_bytes(proc.stdout);(dest/(name+'-stderr.txt')).write_bytes(proc.stderr);lines=proc.stdout.decode('utf-8','replace').splitlines();flags=[x for x in lines if x.startswith(('EDGE-CLIP ','STRAY ','MATTE-RESIDUE ','EDGE-FRINGE ','REGION-FILL ','ANCHOR-DRIFT '))];results.append({'name':name,'exit_code':proc.returncode,'elapsed_seconds':time.monotonic()-start,'tool_sha256':sha(tool),'arguments':[str(x) for x in args],'scope':scope,'flag_lines':flags,'stdout':str((dest/(name+'-stdout.txt')).relative_to(p)),'stderr':str((dest/(name+'-stderr.txt')).relative_to(p))});print(name,proc.returncode,len(flags),flush=True)
+for mode in ['edge-clip','stray-fragment','matte-residue','edge-fringe']:run(mode,[mode,*unique.values()],'56unique actual final PNG;all64logicalframes covered via explicit F08 aliases')
+for d in ['N','NE','E','SE','S','SW','W','NW']:run(d+'-flat-cut',['flat-cut',r/f'exports/{version}/{d}-spritesheet-4x2.png','2','4','--min-border-pixels','2','--json'],'native1254fixedcells,noindependentbboxcrop')
+(dest/'report.json').write_text(json.dumps({'results':results,'limits':'Flags retained for actual image review;generic edge findings are not anatomy or art acceptance.'},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

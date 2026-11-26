@@ -1,0 +1,2880 @@
+{
+  "id": "SPRITE-STAGE-BOARD-v1",
+  "generated_at_utc": "2026-11-19T06:04:38.521613+00:00",
+  "source_authority": "Per-round retained workflow events and explicit frozen legacy imports; UI is read-only.",
+  "actions": [
+    {
+      "id": "idle",
+      "owner_aliases": [
+        "idel"
+      ],
+      "label": "待機",
+      "production_order": 4,
+      "frame_count": null,
+      "frame_count_status": "THREE_FRAME_TRIAL_PROPOSED_NOT_FINAL",
+      "loop": true,
+      "status": "PLANNED",
+      "purpose": "Stable stance and subtle breathing; establishes the shared transition anchor. Existing atk01 F01 can inform the anchor, not substitute for an entire new loop.",
+      "anchor_preparation_milestone": "M0",
+      "full_loop_delivery_milestone": "M4",
+      "proposed_frame_count": 3,
+      "trial_plan": "evidence/experiments/R011/IDLE_THREE_FRAME_TRIAL.md",
+      "completed_approved_directions": 0
+    },
+    {
+      "id": "atk01",
+      "label": "第一段攻擊／目前的揮劍",
+      "production_order": 1,
+      "frame_count": 8,
+      "timeline": "action-timeline.json",
+      "loop": false,
+      "status": "PROTOTYPE_SINGLE_FRAME_WORKFLOW_VERIFIED",
+      "purpose": "Existing overhead slash. Finish NW sequence before remaining directions; retain current accepted-motion scope, unresolved findings and standalone return path.",
+      "completed_approved_directions": 0
+    },
+    {
+      "id": "atk02",
+      "label": "第二段攻擊",
+      "production_order": 2,
+      "frame_count": null,
+      "loop": false,
+      "status": "PLANNED",
+      "purpose": "Connect naturally from atk01 follow-through without resetting to idle. Proposed reverse/side slash is a draft, not a frozen pose contract.",
+      "completed_approved_directions": 0
+    },
+    {
+      "id": "atk03",
+      "label": "第三段攻擊／收尾",
+      "production_order": 3,
+      "frame_count": null,
+      "loop": false,
+      "status": "PLANNED",
+      "purpose": "Connect from atk02, deliver a distinct finishing motion, then recover to the shared idle anchor. Proposed heavy finishing slash remains a draft.",
+      "completed_approved_directions": 0
+    },
+    {
+      "id": "move",
+      "label": "一般移動",
+      "production_order": 5,
+      "frame_count": null,
+      "loop": true,
+      "status": "PLANNED",
+      "purpose": "Complete gait cycle with correct alternating support; walking/running style and cadence to be fixed during its pose design.",
+      "completed_approved_directions": 0
+    },
+    {
+      "id": "dash",
+      "label": "衝刺",
+      "production_order": 6,
+      "frame_count": null,
+      "loop": null,
+      "status": "PLANNED",
+      "purpose": "Distinct push-off, forward lean and recovery; short burst versus sustained sprint and any start/loop/end split to be fixed in its contract.",
+      "completed_approved_directions": 0
+    },
+    {
+      "id": "cast",
+      "label": "施法",
+      "production_order": 7,
+      "frame_count": null,
+      "loop": false,
+      "status": "PLANNED",
+      "purpose": "Right hand keeps holding the sword; anatomically LEFT hand casts without holding a prop. Preparation, release and recovery; gestures, spell type and frame count fixed in its future contract. Magic VFX separate from character.",
+      "completed_approved_directions": 0
+    },
+    {
+      "id": "hurt",
+      "label": "受傷",
+      "production_order": 8,
+      "frame_count": null,
+      "loop": false,
+      "status": "PLANNED",
+      "purpose": "Readable recoil and recovery while retaining character facing and handedness; no implicit death, knockdown or game-world knockback implementation.",
+      "completed_approved_directions": 0
+    }
+  ],
+  "directions": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "stages": [
+    {
+      "id": "design",
+      "label": "動作設計",
+      "scope": "clip",
+      "deliverable": "逐格主題、時長、起終姿、循環／銜接與固定條件"
+    },
+    {
+      "id": "guide",
+      "label": "3D與線稿導引",
+      "scope": "frame",
+      "deliverable": "色塊／線稿、完整手劍、掌指／足向與深度"
+    },
+    {
+      "id": "generate",
+      "label": "部件產圖",
+      "scope": "frame",
+      "deliverable": "實際prompt、有序參考、工具回傳、raw與失敗圖"
+    },
+    {
+      "id": "register",
+      "label": "定位與疊序",
+      "scope": "frame",
+      "deliverable": "含3D定位預覽、錨點、整層變換、遮罩與疊序"
+    },
+    {
+      "id": "compose",
+      "label": "乾淨2D合成",
+      "scope": "frame",
+      "deliverable": "正式圖層、固定座標配方、新透明畫布的最終PNG"
+    },
+    {
+      "id": "frame_review",
+      "label": "逐格檢查",
+      "scope": "frame",
+      "deliverable": "雙手／全臂／劍／足部、深淺底、邊緣、固定pivot與裁切，問題及未知分項記錄"
+    },
+    {
+      "id": "sequence_review",
+      "label": "連播與銜接",
+      "scope": "clip",
+      "deliverable": "同方向完整逐格、循環／連段、節奏、落足／尺度與首尾檢查"
+    },
+    {
+      "id": "archive",
+      "label": "去留與封存",
+      "scope": "clip",
+      "deliverable": "保留／退回原因、使用者接受狀態、完整來源與hash清單；封存不代表合格"
+    }
+  ],
+  "runs": [
+    {
+      "id": "R011",
+      "action": "idle",
+      "direction": "NW",
+      "kind": "RECORDED",
+      "label": "R011／實際步驟紀錄",
+      "frame_ids": [
+        "F01",
+        "F02",
+        "F03"
+      ],
+      "records": [
+        {
+          "event_id": "R011-IDLE-NW-DESIGN-001",
+          "round_id": "R011",
+          "actor": "root",
+          "action": "idle",
+          "direction": "NW",
+          "frame": "CLIP",
+          "stage": "design",
+          "execution": "PLANNED",
+          "verdict": "REVIEW",
+          "operation": "依使用者建議建立idle三張來源姿勢的試驗提案，尚未產圖。",
+          "reason": "先試基本持劍、吸氣微抬、吐氣回落；是否足夠留待實際連播。atk01基準修正與NW八格仍先執行。",
+          "inputs": [
+            {
+              "path": "evidence/decisions/FB-055-stage-visibility.md",
+              "kind": "OWNER_REQUEST",
+              "sha256": "4d851cd887ce9651374dd0b76f2a2e07a202cff57e31de43c7234c1c66c7e3b2",
+              "bytes": 793,
+              "role": "input",
+              "snapshot": "evidence/experiments/R011/step-evidence/4d851cd887ce9651374dd0b76f2a2e07a202cff57e31de43c7234c1c66c7e3b2.md"
+            },
+            {
+              "path": "action-catalog.json",
+              "kind": "PLAN_INDEX",
+              "sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+              "bytes": 5403,
+              "role": "input",
+              "snapshot": "evidence/experiments/R011/step-evidence/8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R011/IDLE_THREE_FRAME_TRIAL.md",
+              "kind": "DESIGN_PROPOSAL",
+              "sha256": "0f4e4ff632232de34698be60ff47625aff3722dd0ea13b37dc74be05c737476f",
+              "bytes": 1240,
+              "role": "output",
+              "snapshot": "evidence/experiments/R011/step-evidence/0f4e4ff632232de34698be60ff47625aff3722dd0ea13b37dc74be05c737476f.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "三格循環自然度",
+              "verdict": "NOT_RUN"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03"
+          ],
+          "catalog_sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-19T03:16:51.004280+00:00",
+          "request_fingerprint": "3b0c7551314c6aa0d4ee59596abf41d192394a5c764c87c9a5bf27cbdf85b936",
+          "summary": "依使用者建議建立idle三張來源姿勢的試驗提案，尚未產圖。",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R011/step-evidence/0f4e4ff632232de34698be60ff47625aff3722dd0ea13b37dc74be05c737476f.md",
+              "kind": "DESIGN_PROPOSAL",
+              "sha256": "0f4e4ff632232de34698be60ff47625aff3722dd0ea13b37dc74be05c737476f",
+              "bytes": 1240,
+              "role": "output",
+              "snapshot": "evidence/experiments/R011/step-evidence/0f4e4ff632232de34698be60ff47625aff3722dd0ea13b37dc74be05c737476f.md",
+              "original_path": "evidence/experiments/R011/IDLE_THREE_FRAME_TRIAL.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R011/step-evidence/4d851cd887ce9651374dd0b76f2a2e07a202cff57e31de43c7234c1c66c7e3b2.md",
+              "kind": "OWNER_REQUEST",
+              "sha256": "4d851cd887ce9651374dd0b76f2a2e07a202cff57e31de43c7234c1c66c7e3b2",
+              "bytes": 793,
+              "role": "input",
+              "snapshot": "evidence/experiments/R011/step-evidence/4d851cd887ce9651374dd0b76f2a2e07a202cff57e31de43c7234c1c66c7e3b2.md",
+              "original_path": "evidence/decisions/FB-055-stage-visibility.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R011/step-evidence/8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585.json",
+              "kind": "PLAN_INDEX",
+              "sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+              "bytes": 5403,
+              "role": "input",
+              "snapshot": "evidence/experiments/R011/step-evidence/8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585.json",
+              "original_path": "action-catalog.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        }
+      ],
+      "clip_stages": {
+        "design": {
+          "event_id": "R011-IDLE-NW-DESIGN-001",
+          "round_id": "R011",
+          "actor": "root",
+          "action": "idle",
+          "direction": "NW",
+          "frame": "CLIP",
+          "stage": "design",
+          "execution": "PLANNED",
+          "verdict": "REVIEW",
+          "operation": "依使用者建議建立idle三張來源姿勢的試驗提案，尚未產圖。",
+          "reason": "先試基本持劍、吸氣微抬、吐氣回落；是否足夠留待實際連播。atk01基準修正與NW八格仍先執行。",
+          "inputs": [
+            {
+              "path": "evidence/decisions/FB-055-stage-visibility.md",
+              "kind": "OWNER_REQUEST",
+              "sha256": "4d851cd887ce9651374dd0b76f2a2e07a202cff57e31de43c7234c1c66c7e3b2",
+              "bytes": 793,
+              "role": "input",
+              "snapshot": "evidence/experiments/R011/step-evidence/4d851cd887ce9651374dd0b76f2a2e07a202cff57e31de43c7234c1c66c7e3b2.md"
+            },
+            {
+              "path": "action-catalog.json",
+              "kind": "PLAN_INDEX",
+              "sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+              "bytes": 5403,
+              "role": "input",
+              "snapshot": "evidence/experiments/R011/step-evidence/8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R011/IDLE_THREE_FRAME_TRIAL.md",
+              "kind": "DESIGN_PROPOSAL",
+              "sha256": "0f4e4ff632232de34698be60ff47625aff3722dd0ea13b37dc74be05c737476f",
+              "bytes": 1240,
+              "role": "output",
+              "snapshot": "evidence/experiments/R011/step-evidence/0f4e4ff632232de34698be60ff47625aff3722dd0ea13b37dc74be05c737476f.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "三格循環自然度",
+              "verdict": "NOT_RUN"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03"
+          ],
+          "catalog_sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-19T03:16:51.004280+00:00",
+          "request_fingerprint": "3b0c7551314c6aa0d4ee59596abf41d192394a5c764c87c9a5bf27cbdf85b936",
+          "summary": "依使用者建議建立idle三張來源姿勢的試驗提案，尚未產圖。",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R011/step-evidence/0f4e4ff632232de34698be60ff47625aff3722dd0ea13b37dc74be05c737476f.md",
+              "kind": "DESIGN_PROPOSAL",
+              "sha256": "0f4e4ff632232de34698be60ff47625aff3722dd0ea13b37dc74be05c737476f",
+              "bytes": 1240,
+              "role": "output",
+              "snapshot": "evidence/experiments/R011/step-evidence/0f4e4ff632232de34698be60ff47625aff3722dd0ea13b37dc74be05c737476f.md",
+              "original_path": "evidence/experiments/R011/IDLE_THREE_FRAME_TRIAL.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R011/step-evidence/4d851cd887ce9651374dd0b76f2a2e07a202cff57e31de43c7234c1c66c7e3b2.md",
+              "kind": "OWNER_REQUEST",
+              "sha256": "4d851cd887ce9651374dd0b76f2a2e07a202cff57e31de43c7234c1c66c7e3b2",
+              "bytes": 793,
+              "role": "input",
+              "snapshot": "evidence/experiments/R011/step-evidence/4d851cd887ce9651374dd0b76f2a2e07a202cff57e31de43c7234c1c66c7e3b2.md",
+              "original_path": "evidence/decisions/FB-055-stage-visibility.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R011/step-evidence/8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585.json",
+              "kind": "PLAN_INDEX",
+              "sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+              "bytes": 5403,
+              "role": "input",
+              "snapshot": "evidence/experiments/R011/step-evidence/8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585.json",
+              "original_path": "action-catalog.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "coverage": 0,
+          "expected": 3
+        },
+        "guide": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 3
+        },
+        "generate": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 3
+        },
+        "register": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 3
+        },
+        "compose": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 3
+        },
+        "frame_review": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 3
+        },
+        "sequence_review": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 3
+        },
+        "archive": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 3
+        }
+      },
+      "journal": "evidence/experiments/R011/workflow-events.jsonl"
+    },
+    {
+      "id": "R012",
+      "action": "atk01",
+      "direction": "NW",
+      "kind": "RECORDED",
+      "label": "R012／左右鞋回饋複查（原R009-V002）",
+      "frame_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "records": [
+        {
+          "event_id": "R012-NW-F05-BOOT-PAIR-REVIEW-001",
+          "round_id": "R012",
+          "actor": "root + astra_art_review (owner wording retained)",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "run_label": "R012／左右鞋回饋複查（原R009-V002）",
+          "amends_subject": {
+            "round": "R009",
+            "version": "R009-V002",
+            "artifact": "evidence/experiments/R009/composites/R009-V002/NW-F05.png",
+            "sha256": "d5a21cecb550276e5bbfdc73c10cf1922a5eb73a5064fd9630bb653a35759aa6"
+          },
+          "operation": "使用者指出原R009-V002兩靴都像左鞋；成對外觀FAIL，各靴鞋楦側別UNKNOWN，後靴不能當RIGHT通過。",
+          "reason": "前次只查圓鞋頭、投影及接縫，漏了左右鞋楦配對。這是舊圖新增複查，沒有新人物圖；主斬與雙手不重評。",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R009/composites/R009-V002/NW-F05.png",
+              "kind": "REVIEWED_OLD_ART",
+              "sha256": "d5a21cecb550276e5bbfdc73c10cf1922a5eb73a5064fd9630bb653a35759aa6",
+              "bytes": 193549,
+              "role": "input",
+              "snapshot": "evidence/experiments/R012/step-evidence/d5a21cecb550276e5bbfdc73c10cf1922a5eb73a5064fd9630bb653a35759aa6.png"
+            },
+            {
+              "path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/raw.png",
+              "kind": "AI_RAW",
+              "sha256": "25c9cf28c439614a3cfaea751812cabdcea24d7d24c040bda31d1e023e15731b",
+              "bytes": 248719,
+              "role": "input",
+              "snapshot": "evidence/experiments/R012/step-evidence/25c9cf28c439614a3cfaea751812cabdcea24d7d24c040bda31d1e023e15731b.png"
+            },
+            {
+              "path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/prompt.txt",
+              "kind": "PROMPT",
+              "sha256": "1d56160cb30367ba1064fd9e3fade1094b95f1d7e1572e944b811936b4ecb710",
+              "bytes": 2270,
+              "role": "input",
+              "snapshot": "evidence/experiments/R012/step-evidence/1d56160cb30367ba1064fd9e3fade1094b95f1d7e1572e944b811936b4ecb710.txt"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R012/BOOT_PAIR_REVIEW.md",
+              "kind": "REVIEW",
+              "sha256": "fe71d8f051285f9712a481da47c99389645c0488b725ec2499211bc3c91c1c12",
+              "bytes": 3566,
+              "role": "output",
+              "snapshot": "evidence/experiments/R012/step-evidence/fe71d8f051285f9712a481da47c99389645c0488b725ec2499211bc3c91c1c12.md"
+            },
+            {
+              "path": "evidence/experiments/R012/reviews/ASTRA-boot-sidedness.md",
+              "kind": "AI_REVIEW",
+              "sha256": "558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe",
+              "bytes": 4020,
+              "role": "output",
+              "snapshot": "evidence/experiments/R012/step-evidence/558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "左右鞋成對外觀",
+              "verdict": "FAIL",
+              "source": {
+                "path": "evidence/decisions/FB-057-boot-pair-sidedness.md",
+                "kind": "RECORD",
+                "sha256": "3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a",
+                "bytes": 1006,
+                "role": "check",
+                "snapshot": "evidence/experiments/R012/step-evidence/3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a.md"
+              }
+            },
+            {
+              "name": "各靴LEFT或RIGHT像素支持",
+              "verdict": "UNKNOWN",
+              "source": {
+                "path": "evidence/experiments/R012/reviews/ASTRA-boot-sidedness.md",
+                "kind": "RECORD",
+                "sha256": "558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe",
+                "bytes": 4020,
+                "role": "check",
+                "snapshot": "evidence/experiments/R012/step-evidence/558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe.md"
+              }
+            }
+          ],
+          "owner_review": {
+            "status": "REJECTED",
+            "scope": "FRAME",
+            "scope_label": "此格雙靴左右腳外觀；不重評主斬與雙手",
+            "source": {
+              "path": "evidence/experiments/R012/step-evidence/3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a.md",
+              "kind": "RECORD",
+              "sha256": "3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a",
+              "bytes": 1006,
+              "role": "owner_review",
+              "snapshot": "evidence/experiments/R012/step-evidence/3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a.md",
+              "original_path": "evidence/decisions/FB-057-boot-pair-sidedness.md",
+              "integrity": "OK",
+              "image": false
+            }
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-19T03:51:36.827359+00:00",
+          "request_fingerprint": "6ed7552e11a0ad77e8c8cc3ce9f4bed05ba7fe54f4930fea85714c116af09248",
+          "summary": "使用者指出原R009-V002兩靴都像左鞋；成對外觀FAIL，各靴鞋楦側別UNKNOWN，後靴不能當RIGHT通過。",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R012/step-evidence/fe71d8f051285f9712a481da47c99389645c0488b725ec2499211bc3c91c1c12.md",
+              "kind": "REVIEW",
+              "sha256": "fe71d8f051285f9712a481da47c99389645c0488b725ec2499211bc3c91c1c12",
+              "bytes": 3566,
+              "role": "output",
+              "snapshot": "evidence/experiments/R012/step-evidence/fe71d8f051285f9712a481da47c99389645c0488b725ec2499211bc3c91c1c12.md",
+              "original_path": "evidence/experiments/R012/BOOT_PAIR_REVIEW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R012/step-evidence/558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe.md",
+              "kind": "AI_REVIEW",
+              "sha256": "558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe",
+              "bytes": 4020,
+              "role": "output",
+              "snapshot": "evidence/experiments/R012/step-evidence/558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe.md",
+              "original_path": "evidence/experiments/R012/reviews/ASTRA-boot-sidedness.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R012/step-evidence/d5a21cecb550276e5bbfdc73c10cf1922a5eb73a5064fd9630bb653a35759aa6.png",
+              "kind": "REVIEWED_OLD_ART",
+              "sha256": "d5a21cecb550276e5bbfdc73c10cf1922a5eb73a5064fd9630bb653a35759aa6",
+              "bytes": 193549,
+              "role": "input",
+              "snapshot": "evidence/experiments/R012/step-evidence/d5a21cecb550276e5bbfdc73c10cf1922a5eb73a5064fd9630bb653a35759aa6.png",
+              "original_path": "evidence/experiments/R009/composites/R009-V002/NW-F05.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R012/step-evidence/25c9cf28c439614a3cfaea751812cabdcea24d7d24c040bda31d1e023e15731b.png",
+              "kind": "AI_RAW",
+              "sha256": "25c9cf28c439614a3cfaea751812cabdcea24d7d24c040bda31d1e023e15731b",
+              "bytes": 248719,
+              "role": "input",
+              "snapshot": "evidence/experiments/R012/step-evidence/25c9cf28c439614a3cfaea751812cabdcea24d7d24c040bda31d1e023e15731b.png",
+              "original_path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/raw.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R012/step-evidence/1d56160cb30367ba1064fd9e3fade1094b95f1d7e1572e944b811936b4ecb710.txt",
+              "kind": "PROMPT",
+              "sha256": "1d56160cb30367ba1064fd9e3fade1094b95f1d7e1572e944b811936b4ecb710",
+              "bytes": 2270,
+              "role": "input",
+              "snapshot": "evidence/experiments/R012/step-evidence/1d56160cb30367ba1064fd9e3fade1094b95f1d7e1572e944b811936b4ecb710.txt",
+              "original_path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/prompt.txt",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R012/step-evidence/3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a.md",
+              "kind": "RECORD",
+              "sha256": "3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a",
+              "bytes": 1006,
+              "role": "check",
+              "snapshot": "evidence/experiments/R012/step-evidence/3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a.md",
+              "original_path": "evidence/decisions/FB-057-boot-pair-sidedness.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R012/step-evidence/558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe.md",
+              "kind": "RECORD",
+              "sha256": "558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe",
+              "bytes": 4020,
+              "role": "check",
+              "snapshot": "evidence/experiments/R012/step-evidence/558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe.md",
+              "original_path": "evidence/experiments/R012/reviews/ASTRA-boot-sidedness.md",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        }
+      ],
+      "clip_stages": {
+        "design": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "guide": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "generate": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "register": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "compose": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "frame_review": {
+          "execution": "IN_PROGRESS",
+          "verdict": "FAIL",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "sequence_review": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "archive": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        }
+      },
+      "journal": "evidence/experiments/R012/workflow-events.jsonl"
+    },
+    {
+      "id": "R013",
+      "action": "atk01",
+      "direction": "NW",
+      "kind": "RECORDED",
+      "label": "R013／非對稱左右鞋楦真實重畫",
+      "frame_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "records": [
+        {
+          "round_id": "R013",
+          "actor": "root + sameLuna (raw) + sameAstra (review)",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "run_label": "R013／非對稱左右鞋楦真實重畫",
+          "event_id": "R013-GUIDE-001",
+          "stage": "guide",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "建立具有內外側差異的一對鞋楦，保留踝位、腿姿及NW相機；Astra允許單次實圖試產。",
+          "reason": "R009兩鞋同側讀法缺少模型證據。新導引仍保留鞋底圖像定位偏差，不能當成品通過。",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R013/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "d700fe173c074c3abdef2810fc5f7e963f5ee94974e972e36ceb834ad6c8b388",
+              "bytes": 1723,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/d700fe173c074c3abdef2810fc5f7e963f5ee94974e972e36ceb834ad6c8b388.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R013/guides/boot-pair-edit-target.png",
+              "kind": "GUIDE_ONLY",
+              "sha256": "34bdf286484993566eeb86602693d34b9fab99371988bfdfcdbdaee0f5146c69",
+              "bytes": 17380,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/34bdf286484993566eeb86602693d34b9fab99371988bfdfcdbdaee0f5146c69.png"
+            },
+            {
+              "path": "evidence/experiments/R013/guides/paired-lasts-multiview.png",
+              "kind": "GUIDE_ONLY",
+              "sha256": "626631eab289ed8f0b58898964622885e92463098235d4ec5448964024e09024",
+              "bytes": 72855,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/626631eab289ed8f0b58898964622885e92463098235d4ec5448964024e09024.png"
+            },
+            {
+              "path": "evidence/experiments/R013/reviews/ASTRA-asymmetric-boot-guide.md",
+              "kind": "AI_REVIEW",
+              "sha256": "9de2a9c05bbfea1556590fdcc018bf6d17ac0d27cb9a03a23c3e0234eed9e834",
+              "bytes": 4181,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/9de2a9c05bbfea1556590fdcc018bf6d17ac0d27cb9a03a23c3e0234eed9e834.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "導引側別與投影",
+              "verdict": "REVIEW"
+            }
+          ],
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-19T05:30:48.416303+00:00",
+          "request_fingerprint": "b64a6bc934741fcf0184fe7b3d971304062e55401053a367be29935b8ba8473e",
+          "summary": "建立具有內外側差異的一對鞋楦，保留踝位、腿姿及NW相機；Astra允許單次實圖試產。",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R013/step-evidence/34bdf286484993566eeb86602693d34b9fab99371988bfdfcdbdaee0f5146c69.png",
+              "kind": "GUIDE_ONLY",
+              "sha256": "34bdf286484993566eeb86602693d34b9fab99371988bfdfcdbdaee0f5146c69",
+              "bytes": 17380,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/34bdf286484993566eeb86602693d34b9fab99371988bfdfcdbdaee0f5146c69.png",
+              "original_path": "evidence/experiments/R013/guides/boot-pair-edit-target.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/626631eab289ed8f0b58898964622885e92463098235d4ec5448964024e09024.png",
+              "kind": "GUIDE_ONLY",
+              "sha256": "626631eab289ed8f0b58898964622885e92463098235d4ec5448964024e09024",
+              "bytes": 72855,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/626631eab289ed8f0b58898964622885e92463098235d4ec5448964024e09024.png",
+              "original_path": "evidence/experiments/R013/guides/paired-lasts-multiview.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/9de2a9c05bbfea1556590fdcc018bf6d17ac0d27cb9a03a23c3e0234eed9e834.md",
+              "kind": "AI_REVIEW",
+              "sha256": "9de2a9c05bbfea1556590fdcc018bf6d17ac0d27cb9a03a23c3e0234eed9e834",
+              "bytes": 4181,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/9de2a9c05bbfea1556590fdcc018bf6d17ac0d27cb9a03a23c3e0234eed9e834.md",
+              "original_path": "evidence/experiments/R013/reviews/ASTRA-asymmetric-boot-guide.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/d700fe173c074c3abdef2810fc5f7e963f5ee94974e972e36ceb834ad6c8b388.json",
+              "kind": "RECORD",
+              "sha256": "d700fe173c074c3abdef2810fc5f7e963f5ee94974e972e36ceb834ad6c8b388",
+              "bytes": 1723,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/d700fe173c074c3abdef2810fc5f7e963f5ee94974e972e36ceb834ad6c8b388.json",
+              "original_path": "evidence/experiments/R013/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "round_id": "R013",
+          "actor": "root + sameLuna (raw) + sameAstra (review)",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "run_label": "R013／非對稱左右鞋楦真實重畫",
+          "event_id": "R013-GENERATE-A01",
+          "stage": "generate",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "同一Luna依實際新導引回傳一張雙靴RGBA；190.4秒，尚待raw與成品美術複查。",
+          "reason": "真正新圖，未用3D渲染代替人物；兩次新上限已用1，原R009失敗預算保留。",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/prompt.txt",
+              "kind": "PROMPT",
+              "sha256": "3637c9f539225fd37c2f833fc7adc28bcd0c5edaacf4f119f96e413ce180206e",
+              "bytes": 2659,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/3637c9f539225fd37c2f833fc7adc28bcd0c5edaacf4f119f96e413ce180206e.txt"
+            },
+            {
+              "path": "evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/inputs.json",
+              "kind": "INPUTS",
+              "sha256": "5a82abcdaab223bb9365280aebb0410ed6a14ea3ec3bb836fcbe02a19cf5461d",
+              "bytes": 1139,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/5a82abcdaab223bb9365280aebb0410ed6a14ea3ec3bb836fcbe02a19cf5461d.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/raw.png",
+              "kind": "AI_RAW",
+              "sha256": "6a18f71d219994d0aeeb562afd05694f9bb615f88494aa2af527f098f30abdbe",
+              "bytes": 196913,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/6a18f71d219994d0aeeb562afd05694f9bb615f88494aa2af527f098f30abdbe.png"
+            },
+            {
+              "path": "evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/execution.json",
+              "kind": "EXECUTION",
+              "sha256": "06d4f702e27cf8737c2ed785852518c3b3693c07fb50e6ad012362ca557e430a",
+              "bytes": 129,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/06d4f702e27cf8737c2ed785852518c3b3693c07fb50e6ad012362ca557e430a.json"
+            },
+            {
+              "path": "evidence/experiments/R013/checks/call-provenance-A01.json",
+              "kind": "CHECK",
+              "sha256": "e347a6318cb226778e8c31b9ed6d3d705b8387f6e6541692f8a40507bb566808",
+              "bytes": 350,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/e347a6318cb226778e8c31b9ed6d3d705b8387f6e6541692f8a40507bb566808.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "精確工具來源hash",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R013/checks/call-provenance-A01.json",
+                "kind": "RECORD",
+                "sha256": "e347a6318cb226778e8c31b9ed6d3d705b8387f6e6541692f8a40507bb566808",
+                "bytes": 350,
+                "role": "check",
+                "snapshot": "evidence/experiments/R013/step-evidence/e347a6318cb226778e8c31b9ed6d3d705b8387f6e6541692f8a40507bb566808.json"
+              }
+            }
+          ],
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-19T05:30:48.499366+00:00",
+          "request_fingerprint": "4109fa191f68582dde809341e94eb8f5f95335373ca0b59fc8a7b0f76d4baa87",
+          "summary": "同一Luna依實際新導引回傳一張雙靴RGBA；190.4秒，尚待raw與成品美術複查。",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R013/step-evidence/6a18f71d219994d0aeeb562afd05694f9bb615f88494aa2af527f098f30abdbe.png",
+              "kind": "AI_RAW",
+              "sha256": "6a18f71d219994d0aeeb562afd05694f9bb615f88494aa2af527f098f30abdbe",
+              "bytes": 196913,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/6a18f71d219994d0aeeb562afd05694f9bb615f88494aa2af527f098f30abdbe.png",
+              "original_path": "evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/raw.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/06d4f702e27cf8737c2ed785852518c3b3693c07fb50e6ad012362ca557e430a.json",
+              "kind": "EXECUTION",
+              "sha256": "06d4f702e27cf8737c2ed785852518c3b3693c07fb50e6ad012362ca557e430a",
+              "bytes": 129,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/06d4f702e27cf8737c2ed785852518c3b3693c07fb50e6ad012362ca557e430a.json",
+              "original_path": "evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/execution.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/e347a6318cb226778e8c31b9ed6d3d705b8387f6e6541692f8a40507bb566808.json",
+              "kind": "CHECK",
+              "sha256": "e347a6318cb226778e8c31b9ed6d3d705b8387f6e6541692f8a40507bb566808",
+              "bytes": 350,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/e347a6318cb226778e8c31b9ed6d3d705b8387f6e6541692f8a40507bb566808.json",
+              "original_path": "evidence/experiments/R013/checks/call-provenance-A01.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/3637c9f539225fd37c2f833fc7adc28bcd0c5edaacf4f119f96e413ce180206e.txt",
+              "kind": "PROMPT",
+              "sha256": "3637c9f539225fd37c2f833fc7adc28bcd0c5edaacf4f119f96e413ce180206e",
+              "bytes": 2659,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/3637c9f539225fd37c2f833fc7adc28bcd0c5edaacf4f119f96e413ce180206e.txt",
+              "original_path": "evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/prompt.txt",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/5a82abcdaab223bb9365280aebb0410ed6a14ea3ec3bb836fcbe02a19cf5461d.json",
+              "kind": "INPUTS",
+              "sha256": "5a82abcdaab223bb9365280aebb0410ed6a14ea3ec3bb836fcbe02a19cf5461d",
+              "bytes": 1139,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/5a82abcdaab223bb9365280aebb0410ed6a14ea3ec3bb836fcbe02a19cf5461d.json",
+              "original_path": "evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/inputs.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/e347a6318cb226778e8c31b9ed6d3d705b8387f6e6541692f8a40507bb566808.json",
+              "kind": "RECORD",
+              "sha256": "e347a6318cb226778e8c31b9ed6d3d705b8387f6e6541692f8a40507bb566808",
+              "bytes": 350,
+              "role": "check",
+              "snapshot": "evidence/experiments/R013/step-evidence/e347a6318cb226778e8c31b9ed6d3d705b8387f6e6541692f8a40507bb566808.json",
+              "original_path": "evidence/experiments/R013/checks/call-provenance-A01.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "round_id": "R013",
+          "actor": "root + sameLuna (raw) + sameAstra (review)",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "run_label": "R013／非對稱左右鞋楦真實重畫",
+          "event_id": "R013-COMPOSE-V001",
+          "stage": "compose",
+          "execution": "DONE",
+          "verdict": "PASS",
+          "operation": "R013-V001在新的透明畫布貼五個正式2D來源層；區外0變動、guide0、重播0、新鞋不裁切。",
+          "reason": "只修雙靴，動作／雙手／BODY區外保留。技術可重播不代表鞋別、投影或接縫已通過。",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R013/composites/R013-V001/NW-F05.json",
+              "kind": "RECIPE",
+              "sha256": "f732b2f78aa9c4394e066f265962af4d18c0cbd914db9d8188e4ba5398121f8b",
+              "bytes": 4824,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/f732b2f78aa9c4394e066f265962af4d18c0cbd914db9d8188e4ba5398121f8b.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R013/composites/R013-V001/NW-F05.png",
+              "kind": "FINAL_TRIAL_NOT_ACCEPTED",
+              "sha256": "d1e3c888b6411c97e8a824a9917c19470756d51d4a458eba87c18e30ec43bfd4",
+              "bytes": 195467,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/d1e3c888b6411c97e8a824a9917c19470756d51d4a458eba87c18e30ec43bfd4.png"
+            },
+            {
+              "path": "evidence/experiments/R013/checks/R013-V001/clean-export-and-replay.json",
+              "kind": "CHECK",
+              "sha256": "e2daa071971a6156a85893777861649faeddd9a6bf6d742e4ebb3506bf5b8047",
+              "bytes": 2621,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/e2daa071971a6156a85893777861649faeddd9a6bf6d742e4ebb3506bf5b8047.json"
+            },
+            {
+              "path": "evidence/experiments/R013/previews/R013-V001/new-top-old-bottom-dark-light.png",
+              "kind": "CONTRAST_PREVIEW",
+              "sha256": "8c3a84adf317b297b55145e1cc873fefd864a91c97f612408c447b5c6252b0d9",
+              "bytes": 101632,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/8c3a84adf317b297b55145e1cc873fefd864a91c97f612408c447b5c6252b0d9.png"
+            }
+          ],
+          "checks": [
+            {
+              "name": "純2D重播與區外不變",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R013/checks/R013-V001/clean-export-and-replay.json",
+                "kind": "RECORD",
+                "sha256": "e2daa071971a6156a85893777861649faeddd9a6bf6d742e4ebb3506bf5b8047",
+                "bytes": 2621,
+                "role": "check",
+                "snapshot": "evidence/experiments/R013/step-evidence/e2daa071971a6156a85893777861649faeddd9a6bf6d742e4ebb3506bf5b8047.json"
+              }
+            }
+          ],
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-19T05:30:48.566517+00:00",
+          "request_fingerprint": "e6665e2416429006960d5a3607266975173efce7c3ef65f81b6e0fe3130ec686",
+          "summary": "R013-V001在新的透明畫布貼五個正式2D來源層；區外0變動、guide0、重播0、新鞋不裁切。",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R013/step-evidence/d1e3c888b6411c97e8a824a9917c19470756d51d4a458eba87c18e30ec43bfd4.png",
+              "kind": "FINAL_TRIAL_NOT_ACCEPTED",
+              "sha256": "d1e3c888b6411c97e8a824a9917c19470756d51d4a458eba87c18e30ec43bfd4",
+              "bytes": 195467,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/d1e3c888b6411c97e8a824a9917c19470756d51d4a458eba87c18e30ec43bfd4.png",
+              "original_path": "evidence/experiments/R013/composites/R013-V001/NW-F05.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/e2daa071971a6156a85893777861649faeddd9a6bf6d742e4ebb3506bf5b8047.json",
+              "kind": "CHECK",
+              "sha256": "e2daa071971a6156a85893777861649faeddd9a6bf6d742e4ebb3506bf5b8047",
+              "bytes": 2621,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/e2daa071971a6156a85893777861649faeddd9a6bf6d742e4ebb3506bf5b8047.json",
+              "original_path": "evidence/experiments/R013/checks/R013-V001/clean-export-and-replay.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/8c3a84adf317b297b55145e1cc873fefd864a91c97f612408c447b5c6252b0d9.png",
+              "kind": "CONTRAST_PREVIEW",
+              "sha256": "8c3a84adf317b297b55145e1cc873fefd864a91c97f612408c447b5c6252b0d9",
+              "bytes": 101632,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/8c3a84adf317b297b55145e1cc873fefd864a91c97f612408c447b5c6252b0d9.png",
+              "original_path": "evidence/experiments/R013/previews/R013-V001/new-top-old-bottom-dark-light.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/f732b2f78aa9c4394e066f265962af4d18c0cbd914db9d8188e4ba5398121f8b.json",
+              "kind": "RECIPE",
+              "sha256": "f732b2f78aa9c4394e066f265962af4d18c0cbd914db9d8188e4ba5398121f8b",
+              "bytes": 4824,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/f732b2f78aa9c4394e066f265962af4d18c0cbd914db9d8188e4ba5398121f8b.json",
+              "original_path": "evidence/experiments/R013/composites/R013-V001/NW-F05.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/e2daa071971a6156a85893777861649faeddd9a6bf6d742e4ebb3506bf5b8047.json",
+              "kind": "RECORD",
+              "sha256": "e2daa071971a6156a85893777861649faeddd9a6bf6d742e4ebb3506bf5b8047",
+              "bytes": 2621,
+              "role": "check",
+              "snapshot": "evidence/experiments/R013/step-evidence/e2daa071971a6156a85893777861649faeddd9a6bf6d742e4ebb3506bf5b8047.json",
+              "original_path": "evidence/experiments/R013/checks/R013-V001/clean-export-and-replay.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R013-REVIEW-V001",
+          "round_id": "R013",
+          "actor": "root + astra_art_review",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "V001左右鞋配對得到中等支持、鞋底斜勢恢復；小腿接縫仍有8／14px收窄，整格暫不採用。",
+          "reason": "同一位置中心只偏約1px，不能靠整層平移補寬；最後一次呼叫限局部calf，保護已改善腳型。",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R013/composites/R013-V001/NW-F05.png",
+              "kind": "FINAL_TRIAL_NOT_ACCEPTED",
+              "sha256": "d1e3c888b6411c97e8a824a9917c19470756d51d4a458eba87c18e30ec43bfd4",
+              "bytes": 195467,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/d1e3c888b6411c97e8a824a9917c19470756d51d4a458eba87c18e30ec43bfd4.png"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R013/reviews/ASTRA-boots-A01.md",
+              "kind": "AI_REVIEW",
+              "sha256": "2adf8101917bd353eebe581f348dabbd6efb9d526cd72ab8a84443e1d18c58a7",
+              "bytes": 3414,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/2adf8101917bd353eebe581f348dabbd6efb9d526cd72ab8a84443e1d18c58a7.md"
+            },
+            {
+              "path": "evidence/experiments/R013/checks/boot-boundary-and-seams-A01.json",
+              "kind": "CHECK",
+              "sha256": "0445740744dfc3c29ade75e7ea043fbc0d53f6bb529547e5a35929474a058ea1",
+              "bytes": 9239,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/0445740744dfc3c29ade75e7ea043fbc0d53f6bb529547e5a35929474a058ea1.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "左右鞋成對外觀",
+              "verdict": "REVIEW"
+            },
+            {
+              "name": "小腿接縫",
+              "verdict": "FAIL",
+              "source": {
+                "path": "evidence/experiments/R013/reviews/ASTRA-boots-A01.md",
+                "kind": "RECORD",
+                "sha256": "2adf8101917bd353eebe581f348dabbd6efb9d526cd72ab8a84443e1d18c58a7",
+                "bytes": 3414,
+                "role": "check",
+                "snapshot": "evidence/experiments/R013/step-evidence/2adf8101917bd353eebe581f348dabbd6efb9d526cd72ab8a84443e1d18c58a7.md"
+              }
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "run_label": "R013／非對稱左右鞋楦真實重畫",
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-19T05:40:28.371226+00:00",
+          "request_fingerprint": "e050b70ab140e1d5b14feea8ccfa9c50e674842b492c8bc41f9ec5d6d2a25d83",
+          "summary": "V001左右鞋配對得到中等支持、鞋底斜勢恢復；小腿接縫仍有8／14px收窄，整格暫不採用。",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R013/step-evidence/2adf8101917bd353eebe581f348dabbd6efb9d526cd72ab8a84443e1d18c58a7.md",
+              "kind": "AI_REVIEW",
+              "sha256": "2adf8101917bd353eebe581f348dabbd6efb9d526cd72ab8a84443e1d18c58a7",
+              "bytes": 3414,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/2adf8101917bd353eebe581f348dabbd6efb9d526cd72ab8a84443e1d18c58a7.md",
+              "original_path": "evidence/experiments/R013/reviews/ASTRA-boots-A01.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/0445740744dfc3c29ade75e7ea043fbc0d53f6bb529547e5a35929474a058ea1.json",
+              "kind": "CHECK",
+              "sha256": "0445740744dfc3c29ade75e7ea043fbc0d53f6bb529547e5a35929474a058ea1",
+              "bytes": 9239,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/0445740744dfc3c29ade75e7ea043fbc0d53f6bb529547e5a35929474a058ea1.json",
+              "original_path": "evidence/experiments/R013/checks/boot-boundary-and-seams-A01.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/d1e3c888b6411c97e8a824a9917c19470756d51d4a458eba87c18e30ec43bfd4.png",
+              "kind": "FINAL_TRIAL_NOT_ACCEPTED",
+              "sha256": "d1e3c888b6411c97e8a824a9917c19470756d51d4a458eba87c18e30ec43bfd4",
+              "bytes": 195467,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/d1e3c888b6411c97e8a824a9917c19470756d51d4a458eba87c18e30ec43bfd4.png",
+              "original_path": "evidence/experiments/R013/composites/R013-V001/NW-F05.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/2adf8101917bd353eebe581f348dabbd6efb9d526cd72ab8a84443e1d18c58a7.md",
+              "kind": "RECORD",
+              "sha256": "2adf8101917bd353eebe581f348dabbd6efb9d526cd72ab8a84443e1d18c58a7",
+              "bytes": 3414,
+              "role": "check",
+              "snapshot": "evidence/experiments/R013/step-evidence/2adf8101917bd353eebe581f348dabbd6efb9d526cd72ab8a84443e1d18c58a7.md",
+              "original_path": "evidence/experiments/R013/reviews/ASTRA-boots-A01.md",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "round_id": "R013",
+          "actor": "root + astra_art_review",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "run_label": "R013／非對稱左右鞋楦真實重畫",
+          "event_id": "R013-GENERATE-A02",
+          "stage": "generate",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "第2／最後一次真實回圖修小腿寬度，175.65秒；最終只採凍結calf bands，腳型保留A01。",
+          "reason": "初稿參考帶含舊鞋面尖翅，Astra攔下後改乾淨原calf片段才呼叫；2/2已滿，不再重產。",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R013/attempts/R013-NW-F05-CALF-JOINS-A02/prompt.txt",
+              "kind": "PROMPT",
+              "sha256": "54b28d4edd5da1bf24234fda593a3c7af1c96055cdfb67a176c8f29bcbb25f51",
+              "bytes": 2143,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/54b28d4edd5da1bf24234fda593a3c7af1c96055cdfb67a176c8f29bcbb25f51.txt"
+            },
+            {
+              "path": "evidence/experiments/R013/attempts/R013-NW-F05-CALF-JOINS-A02/inputs.json",
+              "kind": "INPUTS",
+              "sha256": "da1a156892ec2b97ceef6cea7366ef269356fc9aa0892b4538afbb398587cec1",
+              "bytes": 1006,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/da1a156892ec2b97ceef6cea7366ef269356fc9aa0892b4538afbb398587cec1.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R013/attempts/R013-NW-F05-CALF-JOINS-A02/raw.png",
+              "kind": "AI_RAW",
+              "sha256": "308fe6aac6ac868dd00d03622b6d13735c8b1e0624bd15b8febf668147bef99d",
+              "bytes": 205500,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/308fe6aac6ac868dd00d03622b6d13735c8b1e0624bd15b8febf668147bef99d.png"
+            },
+            {
+              "path": "evidence/experiments/R013/attempts/R013-NW-F05-CALF-JOINS-A02/execution.json",
+              "kind": "EXECUTION",
+              "sha256": "62e077c8ba3c9724435bbf3e525630b8bc15f6d738675d5cb84a8cda410f4056",
+              "bytes": 129,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/62e077c8ba3c9724435bbf3e525630b8bc15f6d738675d5cb84a8cda410f4056.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "精確回圖來源hash",
+              "verdict": "PASS"
+            }
+          ],
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-19T05:53:51.003542+00:00",
+          "request_fingerprint": "715ee8125001d9ceb60550276e91d824c6c1382433866cdc0c0580fea6a4d736",
+          "summary": "第2／最後一次真實回圖修小腿寬度，175.65秒；最終只採凍結calf bands，腳型保留A01。",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R013/step-evidence/308fe6aac6ac868dd00d03622b6d13735c8b1e0624bd15b8febf668147bef99d.png",
+              "kind": "AI_RAW",
+              "sha256": "308fe6aac6ac868dd00d03622b6d13735c8b1e0624bd15b8febf668147bef99d",
+              "bytes": 205500,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/308fe6aac6ac868dd00d03622b6d13735c8b1e0624bd15b8febf668147bef99d.png",
+              "original_path": "evidence/experiments/R013/attempts/R013-NW-F05-CALF-JOINS-A02/raw.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/62e077c8ba3c9724435bbf3e525630b8bc15f6d738675d5cb84a8cda410f4056.json",
+              "kind": "EXECUTION",
+              "sha256": "62e077c8ba3c9724435bbf3e525630b8bc15f6d738675d5cb84a8cda410f4056",
+              "bytes": 129,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/62e077c8ba3c9724435bbf3e525630b8bc15f6d738675d5cb84a8cda410f4056.json",
+              "original_path": "evidence/experiments/R013/attempts/R013-NW-F05-CALF-JOINS-A02/execution.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/54b28d4edd5da1bf24234fda593a3c7af1c96055cdfb67a176c8f29bcbb25f51.txt",
+              "kind": "PROMPT",
+              "sha256": "54b28d4edd5da1bf24234fda593a3c7af1c96055cdfb67a176c8f29bcbb25f51",
+              "bytes": 2143,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/54b28d4edd5da1bf24234fda593a3c7af1c96055cdfb67a176c8f29bcbb25f51.txt",
+              "original_path": "evidence/experiments/R013/attempts/R013-NW-F05-CALF-JOINS-A02/prompt.txt",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/da1a156892ec2b97ceef6cea7366ef269356fc9aa0892b4538afbb398587cec1.json",
+              "kind": "INPUTS",
+              "sha256": "da1a156892ec2b97ceef6cea7366ef269356fc9aa0892b4538afbb398587cec1",
+              "bytes": 1006,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/da1a156892ec2b97ceef6cea7366ef269356fc9aa0892b4538afbb398587cec1.json",
+              "original_path": "evidence/experiments/R013/attempts/R013-NW-F05-CALF-JOINS-A02/inputs.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "round_id": "R013",
+          "actor": "root + astra_art_review",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "run_label": "R013／非對稱左右鞋楦真實重畫",
+          "event_id": "R013-COMPOSE-V002",
+          "stage": "compose",
+          "execution": "DONE",
+          "verdict": "PASS",
+          "operation": "A01配對鞋型加A02指定calf bands，所有band外像素對V001完全相同。",
+          "reason": "生成與採用範圍分開，避免修接縫時改壞鞋別。",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R013/contracts/calf-refinement-v2.json",
+              "kind": "RECORD",
+              "sha256": "cb1b146ea975b4fb2dacc6d4ec8f0f6e1ebb1fb606513d61b7e8ffd416523bb5",
+              "bytes": 1236,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/cb1b146ea975b4fb2dacc6d4ec8f0f6e1ebb1fb606513d61b7e8ffd416523bb5.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R013/composites/R013-V002/NW-F05.png",
+              "kind": "FINAL_TRIAL_NOT_ACCEPTED",
+              "sha256": "a0c2822726a7811436c9e785da2f2653f40f03d919c3b97c84471d305c8033b3",
+              "bytes": 195630,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/a0c2822726a7811436c9e785da2f2653f40f03d919c3b97c84471d305c8033b3.png"
+            },
+            {
+              "path": "evidence/experiments/R013/checks/R013-V002/calf-only-delta.json",
+              "kind": "CHECK",
+              "sha256": "05982899b576a187160fffbda51399cf6105c75250a7b8e6e7272849723931e8",
+              "bytes": 358,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/05982899b576a187160fffbda51399cf6105c75250a7b8e6e7272849723931e8.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "band外不變",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R013/checks/R013-V002/calf-only-delta.json",
+                "kind": "RECORD",
+                "sha256": "05982899b576a187160fffbda51399cf6105c75250a7b8e6e7272849723931e8",
+                "bytes": 358,
+                "role": "check",
+                "snapshot": "evidence/experiments/R013/step-evidence/05982899b576a187160fffbda51399cf6105c75250a7b8e6e7272849723931e8.json"
+              }
+            }
+          ],
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-19T05:53:51.062657+00:00",
+          "request_fingerprint": "0a8b7e566509a086f5a30e131a8dbb5cb65643d61057de477ffbb07373be60fd",
+          "summary": "A01配對鞋型加A02指定calf bands，所有band外像素對V001完全相同。",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R013/step-evidence/a0c2822726a7811436c9e785da2f2653f40f03d919c3b97c84471d305c8033b3.png",
+              "kind": "FINAL_TRIAL_NOT_ACCEPTED",
+              "sha256": "a0c2822726a7811436c9e785da2f2653f40f03d919c3b97c84471d305c8033b3",
+              "bytes": 195630,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/a0c2822726a7811436c9e785da2f2653f40f03d919c3b97c84471d305c8033b3.png",
+              "original_path": "evidence/experiments/R013/composites/R013-V002/NW-F05.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/05982899b576a187160fffbda51399cf6105c75250a7b8e6e7272849723931e8.json",
+              "kind": "CHECK",
+              "sha256": "05982899b576a187160fffbda51399cf6105c75250a7b8e6e7272849723931e8",
+              "bytes": 358,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/05982899b576a187160fffbda51399cf6105c75250a7b8e6e7272849723931e8.json",
+              "original_path": "evidence/experiments/R013/checks/R013-V002/calf-only-delta.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/cb1b146ea975b4fb2dacc6d4ec8f0f6e1ebb1fb606513d61b7e8ffd416523bb5.json",
+              "kind": "RECORD",
+              "sha256": "cb1b146ea975b4fb2dacc6d4ec8f0f6e1ebb1fb606513d61b7e8ffd416523bb5",
+              "bytes": 1236,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/cb1b146ea975b4fb2dacc6d4ec8f0f6e1ebb1fb606513d61b7e8ffd416523bb5.json",
+              "original_path": "evidence/experiments/R013/contracts/calf-refinement-v2.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/05982899b576a187160fffbda51399cf6105c75250a7b8e6e7272849723931e8.json",
+              "kind": "RECORD",
+              "sha256": "05982899b576a187160fffbda51399cf6105c75250a7b8e6e7272849723931e8",
+              "bytes": 358,
+              "role": "check",
+              "snapshot": "evidence/experiments/R013/step-evidence/05982899b576a187160fffbda51399cf6105c75250a7b8e6e7272849723931e8.json",
+              "original_path": "evidence/experiments/R013/checks/R013-V002/calf-only-delta.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "round_id": "R013",
+          "actor": "root + astra_art_review",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "run_label": "R013／非對稱左右鞋楦真實重畫",
+          "event_id": "R013-REVIEW-V002",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "V002前脛改善，後脛仍11px缺寬與外緣跳變，未通過；A01鞋型保留。",
+          "reason": "不以兩次預算用完來放寬接縫標準。只允許有來源的微小零生成接縫重接。",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R013/composites/R013-V002/NW-F05.png",
+              "kind": "FINAL_TRIAL_NOT_ACCEPTED",
+              "sha256": "a0c2822726a7811436c9e785da2f2653f40f03d919c3b97c84471d305c8033b3",
+              "bytes": 195630,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/a0c2822726a7811436c9e785da2f2653f40f03d919c3b97c84471d305c8033b3.png"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R013/reviews/ASTRA-boots-A02-final.md",
+              "kind": "AI_REVIEW",
+              "sha256": "092590f27257eeaef1c217a8f1f3d59ad365cd23aa0e50475b9eb94d3345fc7c",
+              "bytes": 3149,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/092590f27257eeaef1c217a8f1f3d59ad365cd23aa0e50475b9eb94d3345fc7c.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "後脛接縫",
+              "verdict": "FAIL"
+            }
+          ],
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-19T05:53:51.098914+00:00",
+          "request_fingerprint": "a1364a374b8d6b28365a80c44047d0a3b4c8eb21aa23dcb7a32e1898839538f3",
+          "summary": "V002前脛改善，後脛仍11px缺寬與外緣跳變，未通過；A01鞋型保留。",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R013/step-evidence/092590f27257eeaef1c217a8f1f3d59ad365cd23aa0e50475b9eb94d3345fc7c.md",
+              "kind": "AI_REVIEW",
+              "sha256": "092590f27257eeaef1c217a8f1f3d59ad365cd23aa0e50475b9eb94d3345fc7c",
+              "bytes": 3149,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/092590f27257eeaef1c217a8f1f3d59ad365cd23aa0e50475b9eb94d3345fc7c.md",
+              "original_path": "evidence/experiments/R013/reviews/ASTRA-boots-A02-final.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/a0c2822726a7811436c9e785da2f2653f40f03d919c3b97c84471d305c8033b3.png",
+              "kind": "FINAL_TRIAL_NOT_ACCEPTED",
+              "sha256": "a0c2822726a7811436c9e785da2f2653f40f03d919c3b97c84471d305c8033b3",
+              "bytes": 195630,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/a0c2822726a7811436c9e785da2f2653f40f03d919c3b97c84471d305c8033b3.png",
+              "original_path": "evidence/experiments/R013/composites/R013-V002/NW-F05.png",
+              "integrity": "OK",
+              "image": true
+            }
+          ]
+        },
+        {
+          "round_id": "R013",
+          "actor": "root + astra_art_review",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "run_label": "R013／非對稱左右鞋楦真實重畫",
+          "event_id": "R013-COMPOSE-V003",
+          "stage": "compose",
+          "execution": "DONE",
+          "verdict": "PASS",
+          "operation": "零生成：六列已核實舊calf墨線／衣料來源片段作小範圍重接，改85像素。",
+          "reason": "每列來源／整條位移／左側混合都可追溯；沒有畫新鞋、拉骨或移靴；區外像素不變。",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R013/checks/R013-V003/source-strip-provenance.json",
+              "kind": "RECIPE",
+              "sha256": "2528307a2ef50533a9cd0694d645aca13749cfdc1475165f5e552988f3fd88bd",
+              "bytes": 2236,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/2528307a2ef50533a9cd0694d645aca13749cfdc1475165f5e552988f3fd88bd.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R013/composites/R013-V003/NW-F05.png",
+              "kind": "FINAL_TRIAL_NOT_ACCEPTED",
+              "sha256": "978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762",
+              "bytes": 195580,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762.png"
+            },
+            {
+              "path": "evidence/experiments/R013/checks/R013-V003/source-strip-replay.json",
+              "kind": "CHECK",
+              "sha256": "4e8328c5b0c0f19a93a916ae1773a1c48676a68a0ee360c35d2bb40138bc3903",
+              "bytes": 2684,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/4e8328c5b0c0f19a93a916ae1773a1c48676a68a0ee360c35d2bb40138bc3903.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "85像素內修正／重播0／區外0",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R013/checks/R013-V003/source-strip-replay.json",
+                "kind": "RECORD",
+                "sha256": "4e8328c5b0c0f19a93a916ae1773a1c48676a68a0ee360c35d2bb40138bc3903",
+                "bytes": 2684,
+                "role": "check",
+                "snapshot": "evidence/experiments/R013/step-evidence/4e8328c5b0c0f19a93a916ae1773a1c48676a68a0ee360c35d2bb40138bc3903.json"
+              }
+            }
+          ],
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-19T05:53:51.162071+00:00",
+          "request_fingerprint": "3909ffb37a1fc9a05c4846a475b63557ce195b95e617ed28f43831b1903fdf57",
+          "summary": "零生成：六列已核實舊calf墨線／衣料來源片段作小範圍重接，改85像素。",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R013/step-evidence/978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762.png",
+              "kind": "FINAL_TRIAL_NOT_ACCEPTED",
+              "sha256": "978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762",
+              "bytes": 195580,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762.png",
+              "original_path": "evidence/experiments/R013/composites/R013-V003/NW-F05.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/4e8328c5b0c0f19a93a916ae1773a1c48676a68a0ee360c35d2bb40138bc3903.json",
+              "kind": "CHECK",
+              "sha256": "4e8328c5b0c0f19a93a916ae1773a1c48676a68a0ee360c35d2bb40138bc3903",
+              "bytes": 2684,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/4e8328c5b0c0f19a93a916ae1773a1c48676a68a0ee360c35d2bb40138bc3903.json",
+              "original_path": "evidence/experiments/R013/checks/R013-V003/source-strip-replay.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/2528307a2ef50533a9cd0694d645aca13749cfdc1475165f5e552988f3fd88bd.json",
+              "kind": "RECIPE",
+              "sha256": "2528307a2ef50533a9cd0694d645aca13749cfdc1475165f5e552988f3fd88bd",
+              "bytes": 2236,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/2528307a2ef50533a9cd0694d645aca13749cfdc1475165f5e552988f3fd88bd.json",
+              "original_path": "evidence/experiments/R013/checks/R013-V003/source-strip-provenance.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/4e8328c5b0c0f19a93a916ae1773a1c48676a68a0ee360c35d2bb40138bc3903.json",
+              "kind": "RECORD",
+              "sha256": "4e8328c5b0c0f19a93a916ae1773a1c48676a68a0ee360c35d2bb40138bc3903",
+              "bytes": 2684,
+              "role": "check",
+              "snapshot": "evidence/experiments/R013/step-evidence/4e8328c5b0c0f19a93a916ae1773a1c48676a68a0ee360c35d2bb40138bc3903.json",
+              "original_path": "evidence/experiments/R013/checks/R013-V003/source-strip-replay.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "round_id": "R013",
+          "actor": "root + astra_art_review",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "run_label": "R013／非對稱左右鞋楦真實重畫",
+          "event_id": "R013-REVIEW-V003",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "V003後脛尖角／透明缺口已閉合、局部修復可用，左右鞋配對支持保留；仍有投影取樣殘差與極小材質銜接痕。",
+          "reason": "只支持這格的鞋型／局部接縫改善。未宣告完整人物／全方向驗收，原RIGHT軸REVIEW、BODY原布局FAIL及自動fringe旗標不清除。",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R013/composites/R013-V003/NW-F05.png",
+              "kind": "FINAL_TRIAL_NOT_ACCEPTED",
+              "sha256": "978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762",
+              "bytes": 195580,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762.png"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R013/reviews/ASTRA-boots-V003-source-rejoin.md",
+              "kind": "AI_REVIEW",
+              "sha256": "74f4c7a51ba354e3e54d7032e735297e63760aa0301c6929d9d9f60a04239614",
+              "bytes": 1461,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/74f4c7a51ba354e3e54d7032e735297e63760aa0301c6929d9d9f60a04239614.md"
+            },
+            {
+              "path": "evidence/experiments/R013/previews/R013-V003/before-top-after-bottom-dark-light.png",
+              "kind": "CONTRAST_PREVIEW",
+              "sha256": "bc09116100138a14f547e95f244110dc18bb2bc55bf8def8d56f5162d32b3352",
+              "bytes": 21183,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/bc09116100138a14f547e95f244110dc18bb2bc55bf8def8d56f5162d32b3352.png"
+            }
+          ],
+          "checks": [
+            {
+              "name": "後脛外輪廓局部重接",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R013/reviews/ASTRA-boots-V003-source-rejoin.md",
+                "kind": "RECORD",
+                "sha256": "74f4c7a51ba354e3e54d7032e735297e63760aa0301c6929d9d9f60a04239614",
+                "bytes": 1461,
+                "role": "check",
+                "snapshot": "evidence/experiments/R013/step-evidence/74f4c7a51ba354e3e54d7032e735297e63760aa0301c6929d9d9f60a04239614.md"
+              }
+            },
+            {
+              "name": "足底相對原圖像定位",
+              "verdict": "REVIEW"
+            },
+            {
+              "name": "使用者新圖審閱",
+              "verdict": "NOT_RUN"
+            }
+          ],
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-19T05:53:51.209458+00:00",
+          "request_fingerprint": "48b164ab2ac8040ef884c958e5de7cd50aec054352c1dd8aaf5e7332d2e35b15",
+          "summary": "V003後脛尖角／透明缺口已閉合、局部修復可用，左右鞋配對支持保留；仍有投影取樣殘差與極小材質銜接痕。",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R013/step-evidence/74f4c7a51ba354e3e54d7032e735297e63760aa0301c6929d9d9f60a04239614.md",
+              "kind": "AI_REVIEW",
+              "sha256": "74f4c7a51ba354e3e54d7032e735297e63760aa0301c6929d9d9f60a04239614",
+              "bytes": 1461,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/74f4c7a51ba354e3e54d7032e735297e63760aa0301c6929d9d9f60a04239614.md",
+              "original_path": "evidence/experiments/R013/reviews/ASTRA-boots-V003-source-rejoin.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/bc09116100138a14f547e95f244110dc18bb2bc55bf8def8d56f5162d32b3352.png",
+              "kind": "CONTRAST_PREVIEW",
+              "sha256": "bc09116100138a14f547e95f244110dc18bb2bc55bf8def8d56f5162d32b3352",
+              "bytes": 21183,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/bc09116100138a14f547e95f244110dc18bb2bc55bf8def8d56f5162d32b3352.png",
+              "original_path": "evidence/experiments/R013/previews/R013-V003/before-top-after-bottom-dark-light.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762.png",
+              "kind": "FINAL_TRIAL_NOT_ACCEPTED",
+              "sha256": "978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762",
+              "bytes": 195580,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762.png",
+              "original_path": "evidence/experiments/R013/composites/R013-V003/NW-F05.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/74f4c7a51ba354e3e54d7032e735297e63760aa0301c6929d9d9f60a04239614.md",
+              "kind": "RECORD",
+              "sha256": "74f4c7a51ba354e3e54d7032e735297e63760aa0301c6929d9d9f60a04239614",
+              "bytes": 1461,
+              "role": "check",
+              "snapshot": "evidence/experiments/R013/step-evidence/74f4c7a51ba354e3e54d7032e735297e63760aa0301c6929d9d9f60a04239614.md",
+              "original_path": "evidence/experiments/R013/reviews/ASTRA-boots-V003-source-rejoin.md",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R013-ARCHIVE-TRIAL-001",
+          "round_id": "R013",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "stage": "archive",
+          "archive_scope": "TRIAL",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "run_label": "R013／非對稱左右鞋楦真實重畫",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "operation": "整理兩次真實回圖、三版合成及六列來源片段；網頁實測PASS，建立單格試產資料截止清單。",
+          "reason": "封存來源與失敗方便追溯；不把存檔或網頁PASS當成美術驗收或完整八格完成。",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R013/composites/R013-V003/NW-F05.png",
+              "kind": "RECORD",
+              "sha256": "978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762",
+              "bytes": 195580,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762.png"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R013/outcome.json",
+              "kind": "RECORD",
+              "sha256": "af84a86180ac00ae7cf8a1bec5b15cff28af4adc0b5ff64f3b9afb2fb85ee8fb",
+              "bytes": 2167,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/af84a86180ac00ae7cf8a1bec5b15cff28af4adc0b5ff64f3b9afb2fb85ee8fb.json"
+            },
+            {
+              "path": "evidence/experiments/R013/review.json",
+              "kind": "RECORD",
+              "sha256": "a798d8c5aca55261cee568494e2fa45ce4645bfd4c6d2e039fb64a8f6c7e713f",
+              "bytes": 1451,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/a798d8c5aca55261cee568494e2fa45ce4645bfd4c6d2e039fb64a8f6c7e713f.json"
+            },
+            {
+              "path": "evidence/experiments/R013/STATISTICS.md",
+              "kind": "RECORD",
+              "sha256": "ed893c17b3fcb444cfecc64ecc18fea2065e25a4aba3f733c24279c06318158f",
+              "bytes": 2649,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/ed893c17b3fcb444cfecc64ecc18fea2065e25a4aba3f733c24279c06318158f.md"
+            },
+            {
+              "path": "evidence/experiments/R013/WORKFLOW.md",
+              "kind": "RECORD",
+              "sha256": "9e32702a4dbc0b8edb898942f0171820bc626c66e79f9ebb2b23111402c77fb8",
+              "bytes": 3907,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/9e32702a4dbc0b8edb898942f0171820bc626c66e79f9ebb2b23111402c77fb8.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "actual_browser_display_and_source_links",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R013/checks/browser-final-art-A01.json",
+                "kind": "RECORD",
+                "sha256": "bda9e56bddd04c12ce321c2f6365b8116150288cec50037a2c11f876c4b88e54",
+                "bytes": 418,
+                "role": "check",
+                "snapshot": "evidence/experiments/R013/step-evidence/bda9e56bddd04c12ce321c2f6365b8116150288cec50037a2c11f876c4b88e54.json"
+              }
+            },
+            {
+              "name": "projection_sampling",
+              "verdict": "REVIEW"
+            },
+            {
+              "name": "owner_new_art_review",
+              "verdict": "NOT_RUN"
+            }
+          ],
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-19T06:04:19.684364+00:00",
+          "request_fingerprint": "efa486f6b9fb605edfe205d55fe258b9e95dc8fa4d3983a7f504cc2a951a9853",
+          "summary": "整理兩次真實回圖、三版合成及六列來源片段；網頁實測PASS，建立單格試產資料截止清單。",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R013/step-evidence/af84a86180ac00ae7cf8a1bec5b15cff28af4adc0b5ff64f3b9afb2fb85ee8fb.json",
+              "kind": "RECORD",
+              "sha256": "af84a86180ac00ae7cf8a1bec5b15cff28af4adc0b5ff64f3b9afb2fb85ee8fb",
+              "bytes": 2167,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/af84a86180ac00ae7cf8a1bec5b15cff28af4adc0b5ff64f3b9afb2fb85ee8fb.json",
+              "original_path": "evidence/experiments/R013/outcome.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/a798d8c5aca55261cee568494e2fa45ce4645bfd4c6d2e039fb64a8f6c7e713f.json",
+              "kind": "RECORD",
+              "sha256": "a798d8c5aca55261cee568494e2fa45ce4645bfd4c6d2e039fb64a8f6c7e713f",
+              "bytes": 1451,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/a798d8c5aca55261cee568494e2fa45ce4645bfd4c6d2e039fb64a8f6c7e713f.json",
+              "original_path": "evidence/experiments/R013/review.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/ed893c17b3fcb444cfecc64ecc18fea2065e25a4aba3f733c24279c06318158f.md",
+              "kind": "RECORD",
+              "sha256": "ed893c17b3fcb444cfecc64ecc18fea2065e25a4aba3f733c24279c06318158f",
+              "bytes": 2649,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/ed893c17b3fcb444cfecc64ecc18fea2065e25a4aba3f733c24279c06318158f.md",
+              "original_path": "evidence/experiments/R013/STATISTICS.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/9e32702a4dbc0b8edb898942f0171820bc626c66e79f9ebb2b23111402c77fb8.md",
+              "kind": "RECORD",
+              "sha256": "9e32702a4dbc0b8edb898942f0171820bc626c66e79f9ebb2b23111402c77fb8",
+              "bytes": 3907,
+              "role": "output",
+              "snapshot": "evidence/experiments/R013/step-evidence/9e32702a4dbc0b8edb898942f0171820bc626c66e79f9ebb2b23111402c77fb8.md",
+              "original_path": "evidence/experiments/R013/WORKFLOW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762.png",
+              "kind": "RECORD",
+              "sha256": "978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762",
+              "bytes": 195580,
+              "role": "input",
+              "snapshot": "evidence/experiments/R013/step-evidence/978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762.png",
+              "original_path": "evidence/experiments/R013/composites/R013-V003/NW-F05.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R013/step-evidence/bda9e56bddd04c12ce321c2f6365b8116150288cec50037a2c11f876c4b88e54.json",
+              "kind": "RECORD",
+              "sha256": "bda9e56bddd04c12ce321c2f6365b8116150288cec50037a2c11f876c4b88e54",
+              "bytes": 418,
+              "role": "check",
+              "snapshot": "evidence/experiments/R013/step-evidence/bda9e56bddd04c12ce321c2f6365b8116150288cec50037a2c11f876c4b88e54.json",
+              "original_path": "evidence/experiments/R013/checks/browser-final-art-A01.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        }
+      ],
+      "clip_stages": {
+        "design": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "guide": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "generate": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "register": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "compose": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "frame_review": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "sequence_review": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "archive": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        }
+      },
+      "journal": "evidence/experiments/R013/workflow-events.jsonl"
+    },
+    {
+      "id": "R009",
+      "action": "atk01",
+      "direction": "NW",
+      "kind": "HISTORICAL_IMPORT",
+      "label": "R009／歷史F05：新增使用者否決，見逐格檢查",
+      "frame_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "records": [
+        {
+          "event_id": "IMPORT-R009-design",
+          "record_type": "HISTORICAL_IMPORT",
+          "frame": "F05",
+          "stage": "design",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "summary": "沿用NW/F05主斬動作；使用者動作正評不擴成完整八格驗收。",
+          "reason": "來自R009凍結紀錄；非本輪新產圖，未改寫原紀錄。",
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R009/reviews/OWNER-FB049-FB050.md",
+              "sha256": "6a2fba47ff6a9d81004510bba3b0cfe4fec66bd604a220b7917dcd179d81bf67",
+              "kind": "RECORD",
+              "original_path": "evidence/experiments/R009/reviews/OWNER-FB049-FB050.md",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "checks": [],
+          "source_round": "R009"
+        },
+        {
+          "event_id": "IMPORT-R009-guide",
+          "record_type": "HISTORICAL_IMPORT",
+          "frame": "F05",
+          "stage": "guide",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "summary": "有3D與掌指導引；這格與其他相位的缺口仍保留。",
+          "reason": "來自R009凍結紀錄；非本輪新產圖，未改寫原紀錄。",
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R008/guide-variants/V02/guides/F05-full-guide.png",
+              "sha256": "767e5be688559548cd3066637719e46b08f4de776f32ca0a14323bd5773348df",
+              "kind": "GUIDE_ONLY",
+              "original_path": "evidence/experiments/R008/guide-variants/V02/guides/F05-full-guide.png",
+              "integrity": "OK",
+              "image": true
+            }
+          ],
+          "checks": [],
+          "source_round": "R009"
+        },
+        {
+          "event_id": "IMPORT-R009-generate",
+          "record_type": "HISTORICAL_IMPORT",
+          "frame": "F05",
+          "stage": "generate",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "summary": "兩次雙靴回圖均改善方角，但投影未通過；呼叫回圖成功不等於美術成功。",
+          "reason": "來自R009凍結紀錄；非本輪新產圖，未改寫原紀錄。",
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A01/raw.png",
+              "sha256": "e4d6ada0eebe8b1692cf9d12165d1a4e1e7e1cc4f741a1d8a6815b01fc93c3a0",
+              "kind": "AI_RAW",
+              "original_path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A01/raw.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/raw.png",
+              "sha256": "25c9cf28c439614a3cfaea751812cabdcea24d7d24c040bda31d1e023e15731b",
+              "kind": "AI_RAW",
+              "original_path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/raw.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/prompt.txt",
+              "sha256": "1d56160cb30367ba1064fd9e3fade1094b95f1d7e1572e944b811936b4ecb710",
+              "kind": "PROMPT",
+              "original_path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/prompt.txt",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/inputs.json",
+              "sha256": "f03dc713ab071fd2b3e72b9d5c00beaeefe9d03c3dde146f8d4a4d152f4d4a26",
+              "kind": "INPUTS",
+              "original_path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/inputs.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/execution.json",
+              "sha256": "668f0ac572e0216472950325b6b9feb17ff3b91247f27e2e4eed364192ccf535",
+              "kind": "EXECUTION",
+              "original_path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/execution.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A01/prompt.txt",
+              "sha256": "f64ab7a6d1f2dbbf9a556d5c086e91a668274b29f0143bdc7853c7c65491e551",
+              "kind": "PROMPT",
+              "original_path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A01/prompt.txt",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A01/inputs.json",
+              "sha256": "d8406e1083f72d21bed19373588d5fdc0cd5c8e7085c430aa83f2d473f986030",
+              "kind": "INPUTS",
+              "original_path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A01/inputs.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A01/execution.json",
+              "sha256": "9a782b8f76762fe0551c3827c3c64cadaca42d63c7b25e7b33d84b103688e0b9",
+              "kind": "EXECUTION",
+              "original_path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A01/execution.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R009/STATISTICS.md",
+              "sha256": "a64beede8219d8df1ae9003edbc7e224133d7ad6482f478059d6f269264ad419",
+              "kind": "STATISTICS",
+              "original_path": "evidence/experiments/R009/STATISTICS.md",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "checks": [],
+          "source_round": "R009"
+        },
+        {
+          "event_id": "IMPORT-R009-register",
+          "record_type": "HISTORICAL_IMPORT",
+          "frame": "F05",
+          "stage": "register",
+          "execution": "DONE",
+          "verdict": "PASS",
+          "summary": "固定局部裁圖與非零座標；含3D預覽只供定位，不作成果。",
+          "reason": "來自R009凍結紀錄；非本輪新產圖，未改寫原紀錄。",
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R009/previews/R009-V002/registration-preview-WITH-GUIDE.png",
+              "sha256": "9077215495535a769b7e2440689fe3dab5b8afa46d860f1ea53de4f581ba38e4",
+              "kind": "REGISTRATION_PREVIEW",
+              "original_path": "evidence/experiments/R009/previews/R009-V002/registration-preview-WITH-GUIDE.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R009/previews/R009-V002/locked-coordinates-DEBUG.png",
+              "sha256": "76cc74064ab60a19ad83f5826cc802714b56f033bb6fa2249140963194552084",
+              "kind": "COORDINATES",
+              "original_path": "evidence/experiments/R009/previews/R009-V002/locked-coordinates-DEBUG.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R009/composites/R009-V002/NW-F05.json",
+              "sha256": "c30a36c0dbacf8f43b2dfadce3777ecb20a2d07b71cd881eac47e8a4c322acf4",
+              "kind": "RECIPE",
+              "original_path": "evidence/experiments/R009/composites/R009-V002/NW-F05.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "checks": [],
+          "source_round": "R009"
+        },
+        {
+          "event_id": "IMPORT-R009-compose",
+          "record_type": "HISTORICAL_IMPORT",
+          "frame": "F05",
+          "stage": "compose",
+          "execution": "DONE",
+          "verdict": "PASS",
+          "summary": "新透明畫布只讀正式五層；guide像素0、重播差異0、靴區外差異0。這是技術結果。",
+          "reason": "來自R009凍結紀錄；非本輪新產圖，未改寫原紀錄。",
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R009/composites/R009-V002/NW-F05.png",
+              "sha256": "d5a21cecb550276e5bbfdc73c10cf1922a5eb73a5064fd9630bb653a35759aa6",
+              "kind": "FINAL_TRIAL_NOT_ACCEPTED",
+              "original_path": "evidence/experiments/R009/composites/R009-V002/NW-F05.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R009/checks/R009-V002/clean-export-read-log.json",
+              "sha256": "f8181a1e473b62e45c1f79d9ca99f6732349bf8fede010dfa9332f90c3f15696",
+              "kind": "CHECK",
+              "original_path": "evidence/experiments/R009/checks/R009-V002/clean-export-read-log.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R009/checks/R009-V002/recomposition.json",
+              "sha256": "1cb6fe7e700a0e1ea1d1f33ea72e7cad6eaecb868eb234e33fb935c43c1d3295",
+              "kind": "CHECK",
+              "original_path": "evidence/experiments/R009/checks/R009-V002/recomposition.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R009/formal-layers/R009-V002/NW-F05/RIGHT-ARM.png",
+              "sha256": "e4a296ab6b6db4b43a1886e02c6df934429b648bc025361222a33d2b13a1a2dc",
+              "kind": "FORMAL_LAYER",
+              "original_path": "evidence/experiments/R009/formal-layers/R009-V002/NW-F05/RIGHT-ARM.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R009/formal-layers/R009-V002/NW-F05/BODY.png",
+              "sha256": "346a3055e1a3c8fee66fba7fae86997b6a8f707c749424cfc7eebb0cd7dbdcce",
+              "kind": "FORMAL_LAYER",
+              "original_path": "evidence/experiments/R009/formal-layers/R009-V002/NW-F05/BODY.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R009/formal-layers/R009-V002/NW-F05/LEFT-HAND.png",
+              "sha256": "d409801ddae8687b4d70a54c228994f6eb5e0a6d5d579c9304adcdb69a72acae",
+              "kind": "FORMAL_LAYER",
+              "original_path": "evidence/experiments/R009/formal-layers/R009-V002/NW-F05/LEFT-HAND.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R009/formal-layers/R009-V002/NW-F05/L-BOOT.png",
+              "sha256": "9b1786c6749a84139261bca13a23b55dfaddfeb036e5e1ebe3edf769b83191c7",
+              "kind": "FORMAL_LAYER",
+              "original_path": "evidence/experiments/R009/formal-layers/R009-V002/NW-F05/L-BOOT.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R009/formal-layers/R009-V002/NW-F05/R-BOOT.png",
+              "sha256": "3e0093ca08b5282dc4239cb83efeb578e08c9147bacc7115b37f0b7716b2170f",
+              "kind": "FORMAL_LAYER",
+              "original_path": "evidence/experiments/R009/formal-layers/R009-V002/NW-F05/R-BOOT.png",
+              "integrity": "OK",
+              "image": true
+            }
+          ],
+          "checks": [],
+          "source_round": "R009"
+        },
+        {
+          "event_id": "IMPORT-R009-frame_review",
+          "record_type": "HISTORICAL_IMPORT",
+          "frame": "F05",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "summary": "Astra發現鞋底斜向不符；仍保留edge-fringe等旗標，使用者未驗收新圖。",
+          "reason": "來自R009凍結紀錄；非本輪新產圖，未改寫原紀錄。",
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R009/reviews/ASTRA-boots-A02.md",
+              "sha256": "f15940db2e4639878c900c8ecdc0e91eceb6cd6baad6fc8624a6d35ce4290c22",
+              "kind": "AI_REVIEW",
+              "original_path": "evidence/experiments/R009/reviews/ASTRA-boots-A02.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R009/checks/actual-foot-dark-light.png",
+              "sha256": "9f2d99b0edcd4e5d7b253ccd71602cc1d7f813059434ceff159c02b98d8264ae",
+              "kind": "CONTRAST_PREVIEW",
+              "original_path": "evidence/experiments/R009/checks/actual-foot-dark-light.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R009/checks/technical-A01/report.json",
+              "sha256": "1b21e1f63689efdc00e2c2c7a3dd55c062eac539f0d37d29d085fc6b5c253f2f",
+              "kind": "AUTOMATIC_QC",
+              "original_path": "evidence/experiments/R009/checks/technical-A01/report.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "checks": [],
+          "source_round": "R009"
+        },
+        {
+          "event_id": "IMPORT-R009-sequence_review",
+          "record_type": "HISTORICAL_IMPORT",
+          "frame": "F05",
+          "stage": "sequence_review",
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "這份試驗只有單格，沒有完整八格連播結果。",
+          "reason": "來自R009凍結紀錄；非本輪新產圖，未改寫原紀錄。",
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "artifacts": [],
+          "checks": [],
+          "source_round": "R009"
+        },
+        {
+          "event_id": "IMPORT-R009-archive",
+          "record_type": "HISTORICAL_IMPORT",
+          "frame": "F05",
+          "stage": "archive",
+          "execution": "DONE",
+          "verdict": "NOT_APPLICABLE",
+          "summary": "失敗試驗已封存，來源與中間產物保留；封存不等於採用。",
+          "reason": "來自R009凍結紀錄；非本輪新產圖，未改寫原紀錄。",
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R009/00_README.md",
+              "sha256": "632da097841f6b18a21d5b0ffa67c81eb2092038a5cca6b1490b9c720d50b5f6",
+              "kind": "RECORD",
+              "original_path": "evidence/experiments/R009/00_README.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R009/SOURCE_CHAIN.md",
+              "sha256": "2ca00915396f2b5b5187fe7396610159581738bddcd56852d8ddef053aaa83e2",
+              "kind": "RECORD",
+              "original_path": "evidence/experiments/R009/SOURCE_CHAIN.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R009/checkpoints/C001/inventory.json",
+              "sha256": "e35795cfc85df47b5283849f1da04f1ded5f29d53406d777d8f6c199ac3338a4",
+              "kind": "FROZEN_INVENTORY",
+              "original_path": "evidence/experiments/R009/checkpoints/C001/inventory.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "checks": [],
+          "source_round": "R009"
+        },
+        {
+          "event_id": "R012-NW-F05-BOOT-PAIR-REVIEW-001",
+          "round_id": "R012",
+          "actor": "root + astra_art_review (owner wording retained)",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "run_label": "R012／左右鞋回饋複查（原R009-V002）",
+          "amends_subject": {
+            "round": "R009",
+            "version": "R009-V002",
+            "artifact": "evidence/experiments/R009/composites/R009-V002/NW-F05.png",
+            "sha256": "d5a21cecb550276e5bbfdc73c10cf1922a5eb73a5064fd9630bb653a35759aa6"
+          },
+          "operation": "使用者指出原R009-V002兩靴都像左鞋；成對外觀FAIL，各靴鞋楦側別UNKNOWN，後靴不能當RIGHT通過。",
+          "reason": "前次只查圓鞋頭、投影及接縫，漏了左右鞋楦配對。這是舊圖新增複查，沒有新人物圖；主斬與雙手不重評。",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R009/composites/R009-V002/NW-F05.png",
+              "kind": "REVIEWED_OLD_ART",
+              "sha256": "d5a21cecb550276e5bbfdc73c10cf1922a5eb73a5064fd9630bb653a35759aa6",
+              "bytes": 193549,
+              "role": "input",
+              "snapshot": "evidence/experiments/R012/step-evidence/d5a21cecb550276e5bbfdc73c10cf1922a5eb73a5064fd9630bb653a35759aa6.png"
+            },
+            {
+              "path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/raw.png",
+              "kind": "AI_RAW",
+              "sha256": "25c9cf28c439614a3cfaea751812cabdcea24d7d24c040bda31d1e023e15731b",
+              "bytes": 248719,
+              "role": "input",
+              "snapshot": "evidence/experiments/R012/step-evidence/25c9cf28c439614a3cfaea751812cabdcea24d7d24c040bda31d1e023e15731b.png"
+            },
+            {
+              "path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/prompt.txt",
+              "kind": "PROMPT",
+              "sha256": "1d56160cb30367ba1064fd9e3fade1094b95f1d7e1572e944b811936b4ecb710",
+              "bytes": 2270,
+              "role": "input",
+              "snapshot": "evidence/experiments/R012/step-evidence/1d56160cb30367ba1064fd9e3fade1094b95f1d7e1572e944b811936b4ecb710.txt"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R012/BOOT_PAIR_REVIEW.md",
+              "kind": "REVIEW",
+              "sha256": "fe71d8f051285f9712a481da47c99389645c0488b725ec2499211bc3c91c1c12",
+              "bytes": 3566,
+              "role": "output",
+              "snapshot": "evidence/experiments/R012/step-evidence/fe71d8f051285f9712a481da47c99389645c0488b725ec2499211bc3c91c1c12.md"
+            },
+            {
+              "path": "evidence/experiments/R012/reviews/ASTRA-boot-sidedness.md",
+              "kind": "AI_REVIEW",
+              "sha256": "558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe",
+              "bytes": 4020,
+              "role": "output",
+              "snapshot": "evidence/experiments/R012/step-evidence/558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "左右鞋成對外觀",
+              "verdict": "FAIL",
+              "source": {
+                "path": "evidence/decisions/FB-057-boot-pair-sidedness.md",
+                "kind": "RECORD",
+                "sha256": "3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a",
+                "bytes": 1006,
+                "role": "check",
+                "snapshot": "evidence/experiments/R012/step-evidence/3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a.md"
+              }
+            },
+            {
+              "name": "各靴LEFT或RIGHT像素支持",
+              "verdict": "UNKNOWN",
+              "source": {
+                "path": "evidence/experiments/R012/reviews/ASTRA-boot-sidedness.md",
+                "kind": "RECORD",
+                "sha256": "558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe",
+                "bytes": 4020,
+                "role": "check",
+                "snapshot": "evidence/experiments/R012/step-evidence/558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe.md"
+              }
+            }
+          ],
+          "owner_review": {
+            "status": "REJECTED",
+            "scope": "FRAME",
+            "scope_label": "此格雙靴左右腳外觀；不重評主斬與雙手",
+            "source": {
+              "path": "evidence/experiments/R012/step-evidence/3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a.md",
+              "kind": "RECORD",
+              "sha256": "3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a",
+              "bytes": 1006,
+              "role": "owner_review",
+              "snapshot": "evidence/experiments/R012/step-evidence/3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a.md",
+              "original_path": "evidence/decisions/FB-057-boot-pair-sidedness.md",
+              "integrity": "OK",
+              "image": false
+            }
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "8cfc11bf91469168fe2943bb97d9939314c5d3083bd83a6256a3c3f2fa929585",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-19T03:51:36.827359+00:00",
+          "request_fingerprint": "6ed7552e11a0ad77e8c8cc3ce9f4bed05ba7fe54f4930fea85714c116af09248",
+          "summary": "新增回饋（R012，原R009-V002）：使用者指出原R009-V002兩靴都像左鞋；成對外觀FAIL，各靴鞋楦側別UNKNOWN，後靴不能當RIGHT通過。",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R012/step-evidence/fe71d8f051285f9712a481da47c99389645c0488b725ec2499211bc3c91c1c12.md",
+              "kind": "REVIEW",
+              "sha256": "fe71d8f051285f9712a481da47c99389645c0488b725ec2499211bc3c91c1c12",
+              "bytes": 3566,
+              "role": "output",
+              "snapshot": "evidence/experiments/R012/step-evidence/fe71d8f051285f9712a481da47c99389645c0488b725ec2499211bc3c91c1c12.md",
+              "original_path": "evidence/experiments/R012/BOOT_PAIR_REVIEW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R012/step-evidence/558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe.md",
+              "kind": "AI_REVIEW",
+              "sha256": "558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe",
+              "bytes": 4020,
+              "role": "output",
+              "snapshot": "evidence/experiments/R012/step-evidence/558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe.md",
+              "original_path": "evidence/experiments/R012/reviews/ASTRA-boot-sidedness.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R012/step-evidence/d5a21cecb550276e5bbfdc73c10cf1922a5eb73a5064fd9630bb653a35759aa6.png",
+              "kind": "REVIEWED_OLD_ART",
+              "sha256": "d5a21cecb550276e5bbfdc73c10cf1922a5eb73a5064fd9630bb653a35759aa6",
+              "bytes": 193549,
+              "role": "input",
+              "snapshot": "evidence/experiments/R012/step-evidence/d5a21cecb550276e5bbfdc73c10cf1922a5eb73a5064fd9630bb653a35759aa6.png",
+              "original_path": "evidence/experiments/R009/composites/R009-V002/NW-F05.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R012/step-evidence/25c9cf28c439614a3cfaea751812cabdcea24d7d24c040bda31d1e023e15731b.png",
+              "kind": "AI_RAW",
+              "sha256": "25c9cf28c439614a3cfaea751812cabdcea24d7d24c040bda31d1e023e15731b",
+              "bytes": 248719,
+              "role": "input",
+              "snapshot": "evidence/experiments/R012/step-evidence/25c9cf28c439614a3cfaea751812cabdcea24d7d24c040bda31d1e023e15731b.png",
+              "original_path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/raw.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R012/step-evidence/1d56160cb30367ba1064fd9e3fade1094b95f1d7e1572e944b811936b4ecb710.txt",
+              "kind": "PROMPT",
+              "sha256": "1d56160cb30367ba1064fd9e3fade1094b95f1d7e1572e944b811936b4ecb710",
+              "bytes": 2270,
+              "role": "input",
+              "snapshot": "evidence/experiments/R012/step-evidence/1d56160cb30367ba1064fd9e3fade1094b95f1d7e1572e944b811936b4ecb710.txt",
+              "original_path": "evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/prompt.txt",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R012/step-evidence/3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a.md",
+              "kind": "RECORD",
+              "sha256": "3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a",
+              "bytes": 1006,
+              "role": "check",
+              "snapshot": "evidence/experiments/R012/step-evidence/3a9ce883516aff628b29c85bd230fd48b4514e73a938e6cc9f241bf78d3edf4a.md",
+              "original_path": "evidence/decisions/FB-057-boot-pair-sidedness.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R012/step-evidence/558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe.md",
+              "kind": "RECORD",
+              "sha256": "558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe",
+              "bytes": 4020,
+              "role": "check",
+              "snapshot": "evidence/experiments/R012/step-evidence/558073aa4fd6a08e40dcfff3fefedb8f8e57c448a8f222f6c88fbebbe992e3fe.md",
+              "original_path": "evidence/experiments/R012/reviews/ASTRA-boot-sidedness.md",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        }
+      ],
+      "clip_stages": {
+        "design": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "guide": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "generate": {
+          "execution": "IN_PROGRESS",
+          "verdict": "FAIL",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "register": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "compose": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "frame_review": {
+          "execution": "IN_PROGRESS",
+          "verdict": "FAIL",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "sequence_review": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "archive": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        }
+      },
+      "journal": "evidence/experiments/R009/checkpoints/C001/inventory.json",
+      "art_view": "?view=art#version=R009-V002&direction=NW&frame=0&inspection=final"
+    }
+  ],
+  "warnings": [],
+  "sources": [
+    {
+      "path": "evidence/experiments/R011/workflow-events.jsonl",
+      "sha256": "fe4badc361cebcc0812927d2a242754489c925224f6ddf40bc4e0de84e7134fb",
+      "kind": "CANONICAL_STAGE_EVENTS"
+    },
+    {
+      "path": "evidence/experiments/R012/workflow-events.jsonl",
+      "sha256": "33a20b0fea8b741181a9332520b66deb48cc4df27ad1eedeaca44fdc55e284d3",
+      "kind": "CANONICAL_STAGE_EVENTS"
+    },
+    {
+      "path": "evidence/experiments/R013/workflow-events.jsonl",
+      "sha256": "e0637a3fd90cd1d2812f1cbb06606681cbe66c17ccd557c59a88a0a9711a847e",
+      "kind": "CANONICAL_STAGE_EVENTS"
+    },
+    {
+      "path": "evidence/experiments/R009/checkpoints/C001/inventory.json",
+      "sha256": "e35795cfc85df47b5283849f1da04f1ded5f29d53406d777d8f6c199ac3338a4",
+      "kind": "FROZEN_HISTORICAL_IMPORT"
+    }
+  ],
+  "summary": {
+    "planned_directional_clips": 64,
+    "accepted_completed_clips": 0,
+    "accepted_with_flaws_clips": 0,
+    "note": "已留存／技術通過／使用者接受分開記。歷史單格不算完整方向動畫。"
+  }
+}

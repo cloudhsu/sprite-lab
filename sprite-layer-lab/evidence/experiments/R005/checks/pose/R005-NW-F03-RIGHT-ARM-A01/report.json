@@ -1,0 +1,120 @@
+{
+  "attachments": [
+    {
+      "expected_joint": "Rhand",
+      "name": "weapon",
+      "observed_joint": null,
+      "reason": "attachment is unknown",
+      "status": "REVIEW"
+    }
+  ],
+  "case_id": "R005-NW-F03-RIGHT-ARM-A01",
+  "counts": {
+    "checked": 5,
+    "fail": 3,
+    "pass": 2,
+    "review": 6,
+    "skipped": 0
+  },
+  "edges": [
+    {
+      "angle_difference_deg": null,
+      "direction": null,
+      "from": "Rshoulder",
+      "reason": "edge is unknown",
+      "status": "REVIEW",
+      "to": "Relbow"
+    },
+    {
+      "angle_difference_deg": null,
+      "direction": null,
+      "from": "Relbow",
+      "reason": "edge is unknown",
+      "status": "REVIEW",
+      "to": "Rhand"
+    },
+    {
+      "angle_difference_deg": 11.870001227160458,
+      "direction": "same",
+      "from": "Rhand",
+      "reason": "within angle threshold",
+      "status": "PASS",
+      "to": "guard"
+    },
+    {
+      "angle_difference_deg": 2.305200481647944,
+      "direction": "same",
+      "from": "guard",
+      "reason": "within angle threshold",
+      "status": "PASS",
+      "to": "tip"
+    }
+  ],
+  "image": {
+    "height": 1254,
+    "sha256": "9b5f28a988f448b0850bc583494b91a1ff4723c8656cfe6eb2a373701665a293",
+    "width": 1254
+  },
+  "joints": [
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": null,
+      "name": "Rshoulder",
+      "position_reason": "joint is unknown",
+      "position_status": "REVIEW",
+      "status": "REVIEW",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": null,
+      "name": "Relbow",
+      "position_reason": "joint is unknown",
+      "position_status": "REVIEW",
+      "status": "REVIEW",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 94.45173831836077,
+      "name": "Rhand",
+      "position_reason": "position threshold exceeded",
+      "position_status": "FAIL",
+      "status": "FAIL",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 66.01522161913222,
+      "name": "guard",
+      "position_reason": "position threshold exceeded",
+      "position_status": "FAIL",
+      "status": "FAIL",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 160.05208388863372,
+      "name": "tip",
+      "position_reason": "position threshold exceeded",
+      "position_status": "FAIL",
+      "status": "FAIL",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    }
+  ],
+  "reasons": [
+    "observer saw expected pose; comparison is not blind"
+  ],
+  "status": "FAIL",
+  "version": 1
+}

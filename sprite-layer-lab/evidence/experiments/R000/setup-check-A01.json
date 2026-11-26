@@ -1,0 +1,12 @@
+{
+  "record_type": "document_setup_check_attempt",
+  "attempt_id": "R000-SETUP-A01",
+  "status": "FAIL",
+  "stage": "relative_link_check_before_report_creation",
+  "error": "AssertionError: ('evidence/experiments/R000/SUMMARY.md', 'verification.json', 'missing link')",
+  "cause": "The setup command checked the summary link to its own verification report before that report had been created.",
+  "affected_scope": "Documentary integrity check ordering only; no image generation or art checks ran.",
+  "recovery": "Retain existing snapshots/provenance/outcome, create the verification report after input checks, then check every link including that report before freezing the inventory.",
+  "origin_kind": "PROJECT_SOURCE",
+  "origin_basis": "DOCUMENTED"
+}

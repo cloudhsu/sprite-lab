@@ -1,0 +1,889 @@
+{
+  "R001": {
+    "00_README.md": "# R001 產圖實驗資料夾\n\n輪次 ID：R001｜文件版本：1｜狀態：AWAITING_OWNER_REVIEW｜日期：2026-11-18（Asia/Taipei）\n維護：主代理｜產圖預定執行：Luna｜審查：沿用 Astra｜美術接受：使用者\n\n本輪以線稿＋色塊陰影試驗分層生成。圖層數與生成分組依每格需要決定，最終合成正確率為主要目標。沒有產出的圖片與方向不會假裝完成。\n\n已產出 5 張原始圖：1 張角色參考、1 張身體含空左手來源、3 張右臂／手／劍來源。4 個實際來源圖層組成 NW 的 3 個關鍵姿勢，保留 V001、V002、V003 三版，共 9 張合成 PNG。後兩版沒有新增產圖，沿用同批來源測試整層平移。每版另有逐格總覽、3 格 GIF 與深淺底預覽。\n\n本機入口：[統一檢視器](http://127.0.0.1:8765/viewer/#version=R001-V003&direction=NW&frame=0)。版本選單可比較首次原位合成、接點對位，以及袖口覆蓋調整。來源圖層、提示詞、回傳模型資訊、姿勢契約與遮罩都可從選取格連回。\n\n實際觀察：整層平移改善肩膀連接與 K01 的握點遮擋。V003 K03 仍有前後遮罩分界形成的水平接縫，K01 有少量護臂外露；保留候選供討論，未宣稱整套已通過。K03 額外保存全臂後景的深度診斷，未把這個不同遮擋假設默認為最終方案。\n\n三個姿勢仍有明顯動作跳變，身體、腿與空左手共用靜態來源。本輪用於隔離部件對位／遮擋問題，不當成完整六／八格動作驗證。所有格的使用者美術接受仍 PENDING，原始導引的精確腕／劍尖目標未宣稱通過。\n\n| 目錄 | 保留內容 |\n| --- | --- |\n| preflight | CLI／代理／產圖能力檢查及錯誤，不計為產圖成功 |\n| contracts | 本輪凍結的方法、姿勢、交付格清單與驗收判準 |\n| references | 實際提供的角色與劍參考及來源 |\n| guides | 姿勢底稿、接點、前後關係與允畫區 |\n| attempts | 每次實際送出的提示詞、參數、呼叫回傳、原始圖與錯誤 |\n| layers | 實際參與合成的透明圖層，連回原始 attempt |\n| masks | 本格實際使用的遮罩及其版本 |\n| composites | 每次合成成果、來源清單、變換、順序與參數 |\n| previews | 方向逐格、動畫及關閉遮擋的預覽 |\n| checks | 機械檢查數值、版本及範圍 |\n| reviews | 使用者相關原話、審查、接受與下一輪改動理由 |\n\n統一檢視器為專案根目錄 viewer，所有版本共用，不另外複製網頁。產物以穩定 ID 與內容 hash 追溯，既有圖層與合成成果不覆寫。\n\nLuna 能力預檢 A01 在建立 session 前遇到 Windows access denied；原始 stderr 保留於 preflight/LUNA-A01。A02 在受核准的執行範圍成功建立並檢查能力，後續全部沿用該 session。此事件不證明模型無產圖能力，也不計為產圖失敗格。\n\n產圖工具為 image_gen__imagegen，底層模型未公開。技能 Python 的 CLI 預設 gpt-image-2，該 API 程式不是本輪圖像的執行路徑；[MODEL_INFORMATION.json](MODEL_INFORMATION.json) 分開保存來源與限制。\n\n機械檢查的裁邊、孤立片段與序列邊界項未標記問題；灰白殘留檢查對白髮／銀甲／劍身有警示，K03 有邊緣色彩警示。原始 FAIL 紀錄保留。Astra 看過兩版全部受標記格的深淺底，未見棋盤紋；V003 K03 飽和藍底未見明顯連續灰邊。這些人工判讀不把工具 FAIL 改寫成 PASS，亦不代替美術接受。\n"
+  },
+  "R002": {
+    "00_README.md": "# R002 右手解剖、完整臂長與方向遮擋修正\n\n輪次 ID：R002｜版本：2｜狀態：COMPOSITED_WITH_KNOWN_FLAWS／OWNER_REVIEW_PENDING｜日期：2026-11-18（Asia/Taipei）\n維護：主代理｜審查：沿用 Astra｜原始產圖：沿用 Luna session｜接受：使用者\n\n本輪依使用者否定第一輪持劍手的手指方向、臂長及胸背遮擋，修正 NW 三個關鍵姿勢。R001 全部原圖與 C001 檢查點保持不動。網頁仍是同一個 viewer。\n\n製作順序是：**先生成完整、同尺度、解剖正確的右臂／右手／劍 → 在未被身體遮住時驗證 → 整層平移擺位 → 依方向疊上身體與近側部件**。不得只接到右肩便判為右手，也不能先遮住錯誤再說已通過。\n\n由底到頂的已確認規則：NW 是持劍右臂／劍先、身體後；SE 是身體先、持劍右臂／劍後。其餘六方向未驗證，不共用固定順序。生成順序與合成順序分開記錄。\n\n本輪先做右手握柄與全臂尺度校準，檢查拇指根、虎口、食指、其餘手指、掌背方向，以及上臂／前臂／手與劍的完整比例。校準原圖通過審查後才產動作部件；若失敗，保留並針對同一原因重產。\n\n來源與回饋見 feedback.json；實際提示詞與呼叫在 attempts；每個部件、未遮擋擺位診斷、最後合成及其配方都另存。底層模型未公開的部分持續標記未知，不推測。\n\n## 本次可看的結果\n\n[開啟同一本機檢視器：FP02／NW／F04](http://127.0.0.1:8765/viewer/#version=R002-FP02&direction=NW&frame=3)。版本選單保留 R001 失敗對照、右手校準、FP01 與 FP02；沒有另外建立版本網頁。\n\n右側「檢視階段」可切換最終合成、完整手劍擺位／身體半透明、骨架長度與左臂參考、右手握柄放大、完整手劍／無身體。下面顯示本格實際擺位後的五個 RGBA 圖層，由底到頂排列；原始部件、有效 alpha 遮罩與配方有各自連結。左側播放最終合成，也保留 GIF、逐格總覽。\n\n| 階段 | 實際結果與限制 | 證據 |\n| --- | --- | --- |\n| A01、A03 校準 | 產圖工具拒絕，未返回圖片；不算解剖失敗樣本 | attempts 內 call-status、events、request |\n| A02 孤立手臂 | 依作者寫反的拇指側規則生成左手，淘汰；作者錯誤已更正 | disposition、原圖、calibration-v1／v2 |\n| A04 完整人物校準 | 提供較可讀的右手解剖依據；不作 NW 尺度或劍長權威 | ASTRA_CALIB_A04、calibration-selection |\n| K01／K02／K03 NW 完整來源 | 都返回圖片，但部件比例漂移；K01 手形證據不足，K02 右手較可讀並選作固定模組來源 | NW-source-selection、各原圖與提示詞 |\n| FP01 八格 | 一次校準上臂、前臂、手握柄組、劍刃，再旋轉平移；NW 身體最後覆上。肘部有三角接縫 | fixed-parts-v1、FP01-ASTRA |\n| FP02 八格 | 只修肘部遮罩，保留同一手形、尺度、骨架及順序；尖角減少，仍有圓凸、凹口及平切邊 | FP02-mask-change、fixed-parts-v2、FP02-ASTRA |\n\nFP01／FP02 是另外凍結的固定部件方法候選，並非原先只平移的整臂生成方法已通過。每版八格、每格五個實際圖層與五張有效 alpha 遮罩：共保存 80 個擺位後圖層、80 張有效 alpha、16 張最終 PNG，另有原始部件、來源遮罩、所有診斷與播放成果。圖層數不是未來固定規定。\n\n設定臂段為上臂 186／前臂 143 px，對照來源是左臂人工估點；完整劍刃設為 430 px。這些是宣告骨架端點的距離，來源關節中心約有 ±15 px 人工定位不確定性，不是自動辨識的三維臂長。右手來源未鏡射；不證明所有三維腕角皆正確。\n\n## 檢查與尚未通過的項目\n\n- 所有 16 格可由保留的擺位圖層逐像素重組，見各版 recomposition 記錄。\n- 既有 Skill 檢查器的 edge-clip、stray-fragment、edge-fringe、sequence-qc 在兩版均未報旗標。matte-residue 兩版各八格均有旗標，原始 exit code、stdout／stderr 完整保留；不能統稱 QC 全通過。\n- 主代理檢視 FP02 八格深／淺／藍背景總覽：警示範圍與白髮、銀灰甲、劍刃重疊，總覽未見大面積烘焙棋盤。這是人工判讀，不改寫工具 FAIL，也不保證放大後所有邊緣色點完美。\n- Astra 檢視未遮擋來源及 F04 前後深度；右手／遮擋讀法改善。肘縫仍在，身體與腳未連動，完整動作的重量感未驗收。\n- 實際 Chrome 檢查六個版本選項、八方向控制、八格播放／定位、40 張檢視圖與逐格擺位圖層；桌機與手機無橫向溢出。NW／SE 文字疊序正確，未產出方向保持空白。見 checks/viewer-browser.json。\n\n不報一般正確率，也不聲稱優於整圖生成。七個產圖工作五個返回原圖、兩個無圖；可見費用沒有回傳，保持未知。沿用 Luna 的請求代理模型為 gpt-6-luna，實際產圖呼叫為 image_gen__imagegen，底層影像模型沒有公開，詳見專案 actors.json。\n\n## 下一次要討論與比較\n\n先看未遮擋擺位，再看最終圖，確認手、臂、劍的來源與遮擋是否符合需求。固定模組能保持尺度，但單純旋轉帶來肘縫；下一個候選是以同一骨架／尺度底稿生成完整連續袖肘的整臂來源，先以 F01／F04／F06 比較。必要時多生成候選，不以藏住缺陷當通過。\n\nNW 已有八格試驗；SE 只有使用者指定的相反疊序，尚未產圖。其他六方向的切法、層序與相位仍需各自驗證。本輪的使用者美術接受為 PENDING，正式 Skill 檔未修改；目前方法 0.7 僅整理本次結果和後續候選，實際生成與合成仍引用凍結的 0.6＋各 variant 契約。\n\n本輪查找順序：feedback → contracts／attempts → fixed-parts／frame-layers → composites／previews → reviews／checks → outcome／checkpoints。原 R001-C001 檢查點保持不動；R002-C001 封存本次截點，日後回饋以新檔／新事件追加。\n",
+    "outcome.json": {
+      "round_id": "R002",
+      "review_point": "C001",
+      "timestamp_utc": "2026-11-18T04:41:32.362736+00:00",
+      "production_state": "COMPOSITED_WITH_KNOWN_FLAWS",
+      "owner_acceptance": "PENDING",
+      "method_status": "0.7 PROPOSED after review; actual generations used frozen0.6, fixed-part variants separately frozen.",
+      "scope": "NW8-frame fixed-source feasibility and direction-dependent composition. Not complete eight-direction art delivery.",
+      "attempts": [
+        {
+          "id": "R002-NW-K01-ARM-A01",
+          "status": "IMAGE_RETURNED",
+          "raw_sha256": "8a75aef40a20307d05a0206d0b7dc1a5d1fa0aa5761292a517be52508effe6e1",
+          "execution": {
+            "exit_code": 0,
+            "end_utc": "2026-11-18T04:01:48.332579+00:00",
+            "elapsed_seconds": 148.192434,
+            "raw_exists": true
+          }
+        },
+        {
+          "id": "R002-NW-K02-ARM-A01",
+          "status": "IMAGE_RETURNED",
+          "raw_sha256": "b4233a03075a01ab87e6bea6f449267314f749061c3b5c9eab9b6321b6042c49",
+          "execution": {
+            "exit_code": 0,
+            "end_utc": "2026-11-18T04:04:09.027477+00:00",
+            "elapsed_seconds": 140.498068,
+            "raw_exists": true
+          }
+        },
+        {
+          "id": "R002-NW-K03-ARM-A01",
+          "status": "IMAGE_RETURNED",
+          "raw_sha256": "cea798e88059dddb7e6417b4b1d7969e3b7fb3abd607208236564f0b68a16a34",
+          "execution": {
+            "exit_code": 0,
+            "end_utc": "2026-11-18T04:06:32.556486+00:00",
+            "elapsed_seconds": 143.322588,
+            "raw_exists": true
+          }
+        },
+        {
+          "id": "R002-RIGHT-CONTEXT-CALIB-A04",
+          "status": "IMAGE_RETURNED",
+          "raw_sha256": "a99aca71a70e32ad9985f0d727ee57bac54935e379562bf9c815f3b4870b20a4",
+          "execution": {
+            "exit_code": 0,
+            "end_utc": "2026-11-18T03:55:52.926090+00:00",
+            "elapsed_seconds": 117.241599,
+            "raw_exists": true
+          }
+        },
+        {
+          "id": "R002-RIGHT-HAND-CALIB-A01",
+          "status": "CALL_REJECTED_BEFORE_OUTPUT",
+          "raw_sha256": null,
+          "execution": {
+            "exit_code": 0,
+            "end_utc": "2026-11-18T03:37:53.178152+00:00",
+            "elapsed_seconds": 90.935577,
+            "raw_exists": false
+          }
+        },
+        {
+          "id": "R002-RIGHT-HAND-CALIB-A02",
+          "status": "IMAGE_RETURNED",
+          "raw_sha256": "4797976e56a68bb5110e0fb4f596159ef06797c16c3edae1d29e3e970a6ce0ac",
+          "execution": {
+            "exit_code": 0,
+            "end_utc": "2026-11-18T03:42:26.335433+00:00",
+            "elapsed_seconds": 130.16164,
+            "raw_exists": true
+          }
+        },
+        {
+          "id": "R002-RIGHT-HAND-CALIB-A03",
+          "status": "CALL_REJECTED_BEFORE_OUTPUT",
+          "raw_sha256": null,
+          "execution": {
+            "exit_code": 0,
+            "end_utc": "2026-11-18T03:49:55.873098+00:00",
+            "elapsed_seconds": 98.029769,
+            "raw_exists": false
+          }
+        }
+      ],
+      "generation_calls": 7,
+      "raw_images_returned": 5,
+      "calls_without_image": 2,
+      "generated_composite_variants": [
+        "R002-FP01",
+        "R002-FP02"
+      ],
+      "frames_per_variant": 8,
+      "final_composite_pngs": 16,
+      "placed_RGBA_layers": 80,
+      "placed_effective_alpha_masks": 80,
+      "native_modules_per_variant": 4,
+      "recomposition": "All16 final images equal RGBA recomposition from retained placed layers, as checked in version-specific reports.",
+      "hand_source": "K02 selected against A04 right-hand anatomy reference. No per-frame regenerated or mirrored fingers; positive uniform affine resampling uses bicubic interpolation, so transformed pixel values are resampled, not byte-identical to native pixels.",
+      "scale_evidence": "186/143/430px are declared2D rig distances. Left arm guide is manual with joint-center uncertainty, not automated image anatomy measurement.",
+      "direction_order_authority": "NW RIGHT_ARM_HAND_SWORD then BODY; SE BODY then RIGHT_ARM_HAND_SWORD. Other six UNVERIFIED. Only NW has generated frames.",
+      "improvements_supported": [
+        "F04 right hand/grip visible source relation independently reviewed.",
+        "NW body/near left arm overlay changes prior back-side sword read.",
+        "FP02 reduces F01/F06 triangular elbow artifacts relative to FP01."
+      ],
+      "remaining_defects": [
+        "Elbow seams remain in complete unoccluded sources; do not accept merely because body occludes them.",
+        "Fixed body and feet lack natural motion/weight transfer.",
+        "Fine colored edge pixels can be seen in enlarged hand diagnostics; not treated as perfect production edges."
+      ],
+      "mechanical_qc": {
+        "edge_clip": "NO_FLAGS in both variants",
+        "stray_fragment": "NO_FLAGS in both variants",
+        "edge_fringe": "NO_FLAGS in both variants",
+        "sequence_qc": "NO_FLAGS in both variants",
+        "matte_residue": "FLAGGED all8 in each variant; original exit1/logs retained, human interpretation separate."
+      },
+      "browser_qa": {
+        "report": "checks/viewer-browser-A02.json",
+        "status": "PASS",
+        "actual_diagnostic_images_loaded": 40,
+        "placed_layers_per_frame": 5,
+        "desktop_and_mobile_layout": true,
+        "reference_card_image_containment": true
+      },
+      "review_records": [
+        "reviews/R002-FP01-ASTRA.md",
+        "reviews/R002-FP02-ASTRA.md",
+        "reviews/QC-interpretation.json"
+      ],
+      "visible_generation_cost": null,
+      "cost_evidence": "Tool did not expose billing; no estimated amount invented. Individual visible execution durations retained in attempts.",
+      "model_metadata": "Project actors.json: requested agent gpt-6-luna; tool image_gen__imagegen; backing image model not exposed.",
+      "next_candidate": "Generate continuous complete-arm sources against fixed pose/scale guides; compare F01/F04/F06 before body occlusion. Not executed yet.",
+      "skill_files_modified": false,
+      "skill_adoption": "NOT_PROPOSED",
+      "formal_exchange_bundle": "NOT_EXPORTED",
+      "local_url": "http://127.0.0.1:8765/viewer/#version=R002-FP02&direction=NW&frame=3"
+    }
+  },
+  "R003": {
+    "00_README.md": "# R003 全身姿態2D探索\n\n輪次ID：R003｜版本：2｜狀態：GENERATED_EXPLORATION／SUPERSEDED_METHOD｜2026-11-18\n維護：主代理｜產圖：沿用Luna｜接受：使用者PENDING\n\n依使用者指出前版沒有抬手與全身揮砍，產出RAISE、STEP、LUNGE、RECOVER四張身體原圖，實際提示詞、2D導引、輸入、呼叫、raw及來源雜湊皆保留；四圖已在統一網頁的R003版本可看。完整8格合成沒有執行，不補假圖。\n\n工作期間使用者進一步明確要求：同一3D物件／動作從不同視角對應2D。方法轉入R004共同3D動作；本批只算手工2D導引探索，不追認為3D控制成功。白髮服裝風格可作後續參考，姿勢和相機仍須依新的3D基準重新比對。\n\n四次呼叫均返回圖片，已將各raw與工具明確來源路徑逐檔比對相同sha256。實際底層影像模型／費用未提供，保持未知。詳見outcome.json；C001保存本次截點，後續以新資料追加。\n",
+    "outcome.json": {
+      "round_id": "R003",
+      "timestamp_utc": "2026-11-18T05:28:38.202226+00:00",
+      "status": "GENERATED_2D_EXPLORATION_NOT_ASSEMBLED",
+      "owner_acceptance": "PENDING",
+      "actual_image_calls": 4,
+      "raw_images": 4,
+      "attempts": [
+        {
+          "id": "R003-NW-LUNGE-BODY-A01",
+          "raw_sha256": "4e0ac06f53bc308f8839da904fa1f9d8745629db2957f81bc6b9fb91e42460d5",
+          "exact_call_source_sha256_matches": true,
+          "call_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-2ba85820-0bf3-4f6f-92f2-c3d5cba9e6b8.png",
+          "execution": {
+            "exit_code": 0,
+            "end_utc": "2026-11-18T04:58:29.807037+00:00",
+            "elapsed_seconds": 177.353578,
+            "raw_exists": true
+          }
+        },
+        {
+          "id": "R003-NW-RAISE-BODY-A01",
+          "raw_sha256": "ccc787fcba46faf2f19a44acadb2f83c58885cc798b1ea57945129fb25e7b324",
+          "exact_call_source_sha256_matches": true,
+          "call_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-c74f130a-bddf-4204-8b87-43f357ac7340.png",
+          "execution": {
+            "exit_code": 0,
+            "end_utc": "2026-11-18T04:53:05.492148+00:00",
+            "elapsed_seconds": 148.387104,
+            "raw_exists": true
+          }
+        },
+        {
+          "id": "R003-NW-RECOVER-BODY-A01",
+          "raw_sha256": "6a886292b60ea0d7356e0a1ad613702d4ea069d9eee07f637ec20e7548c6fea6",
+          "exact_call_source_sha256_matches": true,
+          "call_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-4eda80b9-b066-4db8-954d-41e19db8883d.png",
+          "execution": {
+            "exit_code": 0,
+            "end_utc": "2026-11-18T05:01:48.339723+00:00",
+            "elapsed_seconds": 198.333865,
+            "raw_exists": true
+          }
+        },
+        {
+          "id": "R003-NW-STEP-BODY-A01",
+          "raw_sha256": "fba80a20a4dd049da72e0ba0996c4f6de129593c88bbaa48fec1ad91ffa00e69",
+          "exact_call_source_sha256_matches": true,
+          "call_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-0ac7493a-5cf6-4de7-a257-a9bf225af5b2.png",
+          "execution": {
+            "exit_code": 0,
+            "end_utc": "2026-11-18T04:55:32.174623+00:00",
+            "elapsed_seconds": 146.49047,
+            "raw_exists": true
+          }
+        }
+      ],
+      "result": "Raised-shoulder,stepping,lunging,recovery body sources returned and are visible in same viewer. No complete eight-frame final composition produced for this2D exploration.",
+      "method_change": "Owner clarified common3D pose viewed from different angles while calls were running. These2D manual-guide images are retained without attributing them to R0043D control.",
+      "models": "Same Luna session/requested agent gpt-6-luna; actual image_gen__imagegen backing image model not exposed.",
+      "cost": null,
+      "next": "Use selected3D action guide for later AI layered art tests.",
+      "source_mapping_verified": true
+    }
+  },
+  "R004": {
+    "00_README.md": "# R004 同一3D動作的八方向導引\n\n輪次ID：R004｜版本：1｜狀態：IN_PROGRESS｜2026-11-18\n維護：主代理｜審查：沿用 Astra｜接受：使用者 PENDING\n\n以共同三維人體與劍完成八格，再用八個相機方位產2D線稿／色塊／深度／部件遮罩。這是3D姿勢導引，不是完成的白髮劍士美術。R003的2D探索保留，不當作3D控制成功。",
+    "outcome.json": {
+      "round_id": "R004",
+      "timestamp_utc": "2026-11-18T05:28:38.202226+00:00",
+      "production_state": "GENERATED_GEOMETRY_GUIDES",
+      "latest": "R004-G3D-V05",
+      "variants_retained": 5,
+      "latest_view_count": 8,
+      "latest_frames_per_view": 8,
+      "latest_guide_sets": 64,
+      "all_variant_guide_sets": 320,
+      "artifact_kind": "SIMPLIFIED_3D_POSE_GUIDE_NOT_FINAL_GAME_ART",
+      "method_version": "0.9 PROPOSED",
+      "owner_acceptance": "PENDING_FINAL_ART; V05 rest correction pending review",
+      "actual_AI_image_calls_in_R004": 0,
+      "R003_AI_body_calls_retained_separately": 4,
+      "guide_outputs": [
+        "color/shading",
+        "lineart",
+        "complete unoccluded right arm+sword",
+        "complete body",
+        "xray",
+        "depth16",
+        "semantic partID16/preview",
+        "per-pixel floating depth/IDs NPZ",
+        "actual composition layers/alpha masks",
+        "OBJ/mesh JSON/rig",
+        "per-viewGIF/contact"
+      ],
+      "geometry_validation": "variants/V04/checks/geometry-validation.json",
+      "depth_unit_tests": {
+        "framework": "Python unittest",
+        "tests": 2,
+        "status": "PASS",
+        "scope": "Crossed surfaces and submission order invariance; orthonormal projection and NW/SE heading",
+        "evidence_source": "Root exec output during prepare_contract.py invocation; test file and renderer hashes frozen in checkpoint."
+      },
+      "browser_report": "checks/browser-A04.json",
+      "browser_result": {
+        "status": "PASS",
+        "scope": "Actual local viewer and generated assets",
+        "timestamp": "2026-11-18T05:36:14.305Z",
+        "versionOptions": 12,
+        "directions": 8,
+        "frameCount": 8,
+        "visibleImages": 14,
+        "playback": "PASS_PLAY_PAUSE_NEXT_PREVIOUS_THUMBNAIL",
+        "errors": [],
+        "desktopNoHorizontalOverflow": true,
+        "guides3d": {
+          "viewCount": 8,
+          "framesPerView": 8,
+          "guideImagesDecoded": 72,
+          "WebGL3D": "PASS_RENDER_ORBIT_RESET_WIREFRAME",
+          "phasePreservedOnDirectionSwitch": true,
+          "oldSecondVersionXrayPreserved": true,
+          "inspectionDeepLink": true
+        },
+        "mobileNoHorizontalOverflow": true
+      },
+      "past_browser_failure": "checks/browser-A02-failure.json",
+      "review": "reviews/ASTRA-review.md",
+      "remaining_limits": [
+        "Hand proxy has no fingers/thumb, not anatomical grip certification",
+        "E view resting blade close to shin; actual art/size legibility pending",
+        "No full-body collision solver or dynamics/COM physical simulation",
+        "NoAI redraw conditioned on these3D guides yet"
+      ],
+      "camera_variant_note": "Each variant shares one pitch/scale/root across64 images. Auto-fit framing may differ betweenvariants; V02-V04 have the same actual scale/origin, V01 differs. Pose world units never stretched for view.",
+      "image_model": null,
+      "image_model_note": "NoAI generation inR004. R003/R002 actual tool did not expose backing image model.",
+      "formal_skill_changes": false,
+      "formal_skill_exchange_export": "NOT_EXPORTED",
+      "local_url": "http://127.0.0.1:8765/viewer/#version=R004-G3D-V05&direction=E&frame=0&inspection=lineart",
+      "record_revision": 2,
+      "supersedes_sha256": "a8bba3f84950ed393c889a3bd02f6be29ec5cf119a32a685f3e1ad8291ad59fd",
+      "supersedes_snapshot": "history/outcome-before-FB034.json",
+      "revision_reason": "Open round received further owner feedback before checkpoint; source artifacts immutable, previous summary bytes retained.",
+      "method_used_for_generation": "0.9 plus V05 separately frozen rest-pose correction",
+      "current_method_after_discussion": "0.10 PROPOSED",
+      "owner_motion_feedback": "POSITIVE_ON_GUIDE_MOTION_AND_STEP",
+      "owner_followup": "feedback-followup-001.json",
+      "rest_change_validation": "checks/V05-isolated-rest-change.json",
+      "full_stage_browser_report": "checks/browser-A03.json",
+      "AI_redraw_adherence": "NOT_RUN; no hard skeleton/depth conditioning interface exposed",
+      "running_sprinting": "NOT_CREATED_OR_VALIDATED"
+    }
+  },
+  "R005": {
+    "00_README.md": "# R005 正式2D人物分層試產\n\n**目前處置：V003/F05與V004/F05皆遭使用者否決。原始判讀與更正並存；正式人物候選0。**\n\n[最新否決](reviews/OWNER-V004-WRIST-002.md)\n\n輪次ID：R005｜版本：1｜狀態：IN_PROGRESS｜2026-11-18\n維護：主代理｜產圖：沿用Luna｜觀測/審查：沿用Astra｜接受：使用者PENDING\n\n先試NW F03過頭、F05弓步主斬兩個非相鄰關鍵格。每格BODY與完整RIGHT-ARM來源各一張。先觀測原圖，再比較3D投影，再登錄整層平移及NW合成。全部S01至S08步驟、輸入/操作/輸出/評估標準見workflow.json；實際事件逐筆追加workflow-events.jsonl。未執行不寫成已改善。\n",
+    "WORKFLOW.md": "# R005 正式人物試產：逐步工作流程\n\n文件ID：DOC-R005-WORKFLOW｜版本：持續工作紀錄｜狀態：IN_PROGRESS\n\n本輪只試NW F03「過頭」與F05「主斬」兩個非相鄰關鍵格。完整8格連續性及其他方向未測。資料來源為凍結契約、實際事件與原始產物。\n\n```mermaid\nflowchart LR\n  s1[\"1｜凍結試產契約\"]\n  s2[\"2｜準備3D導引\"]\n  s3[\"3｜產正式2D圖層\"]\n  s4[\"4｜實際像素觀測\"]\n  s5[\"5｜骨架/解剖比較\"]\n  s6[\"6｜整層登錄/合成\"]\n  s7[\"7｜視覺與QC檢查\"]\n  s8[\"8｜分步改善評估\"]\n  s1 --> s2\n  s2 --> s3\n  s3 --> s4\n  s4 --> s5\n  s5 --> s6\n  s6 --> s7\n  s7 --> s8\n  s5 -.-> s3\n```\n\n## 目前狀態\n\n| 步驟 | 工作 | 實際狀態 |\n| --- | --- | --- |\n| S01 | 凍結試驗契約 | 完成 |\n| S02 | 準備3D導引與預期控制點 | 完成 |\n| S03 | Luna產正式2D來源 | 初輪4/4；策略修正2/2；新人工回饋修正1張 |\n| S04 | 從實際圖片獨立觀測 | 已保存7個case觀測 |\n| S05 | 比較姿勢、投影長度與解剖 | 已輸出6份比較 |\n| S06 | 整層對齊與深度合成 | 已保存7個合成配方 |\n| S07 | 逐格視覺與機械檢查 | 已保存技術QC；網頁檢查見checks |\n| S08 | 分步結論與後續決策 | 有評估記錄 |\n\n## S01 凍結試驗契約\n\n**輸入**：使用者需求、METHOD0.11、R004V05、ART_BRIEF\n\n**操作**：選NW F03/F05；凍結風格、相機、輸出尺寸、四次呼叫與門檻\n\n**輸出**：contracts/formal-trial-v1.json、來源快照\n\n**實際狀態**：完成\n\n**改善/成果**：固定兩個困難相位、3D導引、相機、原始觀測與比較門檻，實際事件可追到各attempt。\n\n**不足/未測**：兩格小樣本不驗證八方向或連續動作；初始規範未把空左手的獨立手別與腕掌證據列清楚。\n\n- 證據：[contracts/formal-trial-v1.json](contracts/formal-trial-v1.json)\n\n- 證據：[workflow-events.jsonl](workflow-events.jsonl)\n\n## S02 準備3D導引與預期控制點\n\n**輸入**：同一3D動作的完整BODY/R_ARM、全圖線稿和相機\n\n**操作**：按固定512→1254整張映射製作導引，不逐部件自動fit\n\n**輸出**：inputs、guides、guide-map.json\n\n**實際狀態**：完成\n\n**改善/成果**：以同一真3D人體、固定長度控制鏈與深度投影提供色塊、線稿和完整部件，保留正確遮擋。\n\n**不足/未測**：簡化3D手塊沒有手指與腕掌關節，控制鏈長度固定不保證拇指手別、腕姿或完整人體工學；2D生成也沒有硬姿勢條件介面。\n\n- 證據：[contracts/guide-map.json](contracts/guide-map.json)\n\n- 證據：[guides/F03/color-shading.png](guides/F03/color-shading.png)\n\n- 證據：[guides/F05/complete-body.png](guides/F05/complete-body.png)\n\n## S03 Luna產正式2D來源\n\n**輸入**：每工作固定prompt、有序參考與hash\n\n**操作**：沿用既有Luna session，逐次一張raw；不自動後製\n\n**輸出**：四個attempt的prompt/request/events/raw/response\n\n**實際狀態**：初輪4/4；策略修正2/2；新人工回饋修正1張\n\n**改善/成果**：首輪4張、F03策略修正2張及新人工回饋局部修正1張全部保留。3D作編輯目標加裁切風格參考，F03的原圖位置漂移大幅縮小。\n\n**不足/未測**：F03改善伴隨缺左護臂與刃柄折角；提示詞仍不能保證部件尺寸/解剖。策略組合變更不能單獨歸因某一句話。\n\n- 證據：[contracts/targeted-edits-v2.json](contracts/targeted-edits-v2.json)\n\n- 證據：[contracts/owner-left-hand-repair-v1.json](contracts/owner-left-hand-repair-v1.json)\n\n- 證據：[attempts/R005-NW-F05-BODY-A02/prompt.txt](attempts/R005-NW-F05-BODY-A02/prompt.txt)\n\n## S04 從實際圖片獨立觀測\n\n**輸入**：未改raw、caseID、hash、尺寸和點定義\n\n**操作**：Astra標實際可見點/鏈/握持，遮住或不確定留unknown；不供expected座標\n\n**輸出**：observations原始回覆與derived JSON\n\n**實際狀態**：已保存7個case觀測\n\n**改善/成果**：實際raw像素由沿用Astra標點，帶信心、估點誤差與不可見狀態，綁定圖片SHA；服裝/鞋底代理未冒充真骨關節。\n\n**不足/未測**：不是自動骨架偵測，也不是嚴格盲測。原審查漏看空手拇指/虎口與腕姿，後由使用者補出。\n\n- 證據：[observations/raw/ASTRA-batch-A02.json](observations/raw/ASTRA-batch-A02.json)\n\n- 證據：[observations/raw/OWNER-F05-supplement-ASTRA.json](observations/raw/OWNER-F05-supplement-ASTRA.json)\n\n- 證據：[reviews/OWNER-F05-FREE-HAND-001.md](reviews/OWNER-F05-FREE-HAND-001.md)\n\n## S05 比較姿勢、投影長度與解剖\n\n**輸入**：相同image綁定的expected/observed\n\n**操作**：用既有guide3d_pose_compare及源圖檢查，保留FAIL/REVIEW及overlay\n\n**輸出**：checks與reviews\n\n**實際狀態**：已輸出6份比較\n\n**改善/成果**：原圖比較與整層對位分開。F03 BODY最大直接/代理位置差由208.28px降至16.65px；ARM由227.64px降至31.51px。武器另用實際柄尾、護手、劍尖確認折角。\n\n**不足/未測**：這些最大值含圖像代理、不是骨關節精度。修正BODY僅REVIEW，ARM仍FAIL；幾何位置、手別與腕姿不能相互替代。R005補充武器量測不是回寫原凍結判準。\n\n- 證據：[checks/pose/R005-NW-F03-BODY-A02/MEASUREMENT.md](checks/pose/R005-NW-F03-BODY-A02/MEASUREMENT.md)\n\n- 證據：[checks/pose/R005-NW-F03-RIGHT-ARM-A02/MEASUREMENT.md](checks/pose/R005-NW-F03-RIGHT-ARM-A02/MEASUREMENT.md)\n\n- 證據：[observations/raw/weapon-axis-supplement.json](observations/raw/weapon-axis-supplement.json)\n\n## S06 整層對齊與深度合成\n\n**輸入**：原BODY/完整ARM、觀測錨點及方向深度\n\n**操作**：只做可記錄的整層平移；不縮短刀/換手/逐關節fit；NW先手劍後BODY\n\n**輸出**：所有實際圖層/alpha/recipe/unoccluded/composite\n\n**實際狀態**：已保存7個合成配方\n\n**改善/成果**：整層肩甲附接對位改善原先從腰部冒出的手臂；來源與變換分開保存，六張早期合成和V004局部三層可逐像素重組。\n\n**不足/未測**：附接錨點是肩甲圖像特徵；平移無法修好錯手、部件比例或劍軸。F03與F05體型不一致，不能當八格連續動畫。\n\n- 證據：[contracts/registration-v1.json](contracts/registration-v1.json)\n\n- 證據：[checks/recomposition.json](checks/recomposition.json)\n\n- 證據：[composites/R005-V004/NW-F05.json](composites/R005-V004/NW-F05.json)\n\n## S07 逐格視覺與機械檢查\n\n**輸入**：兩格來源/最終/色塊/線稿/比較overlay\n\n**操作**：查持劍、腳、握持、遮擋與邊界；同一網頁展示全部中間產物\n\n**輸出**：review與QC日誌、viewer版本\n\n**實際狀態**：已保存技術QC；網頁檢查見checks\n\n**改善/成果**：完成V004局部重畫與區外像素不變驗證，但Astra所稱腕姿改善其後被使用者否決，該結論撤回；舊判讀及兩筆人工回饋分別保留。自動QC保留所有旗標與非零退出碼。\n\n**不足/未測**：V003與V004共2張實際審圖、3項逐圖問題，基本手別與旋轉檢查失效。13個唯一來源/合成PNG中4張觸發邊緣色污染啟發式，尚未逐項確認。新腕掌模型未實作，人物候選數0。\n\n- 證據：[OWNER_REPAIR_WORKFLOW.md](OWNER_REPAIR_WORKFLOW.md)\n\n- 證據：[reviews/OWNER-V004-WRIST-002.md](reviews/OWNER-V004-WRIST-002.md)\n\n- 證據：[checks/technical-A01/report.json](checks/technical-A01/report.json)\n\n- 證據：[../R006/reviews/ASTRA-review-process-audit.md](../R006/reviews/ASTRA-review-process-audit.md)\n\n## S08 分步結論與後續決策\n\n**輸入**：各步實際結果、耗時、失敗與使用者回饋\n\n**操作**：標改善/不足/未測與證據強度，保存全部檔案與checksum\n\n**輸出**：WORKFLOW.md、step-assessment.json、outcome、checkpoint\n\n**實際狀態**：有評估記錄\n\n**改善/成果**：每步輸入、操作、產物、改善與不足都有MD與統一HTML入口；追加人工更正及新attempt，不把失敗紀錄改成通過。另開R006做匹配A/B，不混入R005探索結果。\n\n**不足/未測**：尚未得出八方向完整人物成功率；不宣稱技能已優化或A/B有普遍優勝者。後續討論須依新缺陷追加記錄。\n\n- 證據：[WORKFLOW.md](WORKFLOW.md)\n\n- 證據：[OWNER_REPAIR_WORKFLOW.md](OWNER_REPAIR_WORKFLOW.md)\n\n- 證據：[../R006/contracts/ab-v1.json](../R006/contracts/ab-v1.json)\n\n## 原始產圖與比較\n\n| Case | 原始圖片 | 提示詞 | 比較 |\n| --- | --- | --- | --- |\n| R005-NW-F03-BODY-A01 | [raw PNG](attempts/R005-NW-F03-BODY-A01/raw.png) | [實際提示詞](attempts/R005-NW-F03-BODY-A01/prompt.txt) | [骨架量測](checks/pose/R005-NW-F03-BODY-A01/MEASUREMENT.md) |\n| R005-NW-F03-BODY-A02 | [raw PNG](attempts/R005-NW-F03-BODY-A02/raw.png) | [實際提示詞](attempts/R005-NW-F03-BODY-A02/prompt.txt) | [骨架量測](checks/pose/R005-NW-F03-BODY-A02/MEASUREMENT.md) |\n| R005-NW-F03-RIGHT-ARM-A01 | [raw PNG](attempts/R005-NW-F03-RIGHT-ARM-A01/raw.png) | [實際提示詞](attempts/R005-NW-F03-RIGHT-ARM-A01/prompt.txt) | [骨架量測](checks/pose/R005-NW-F03-RIGHT-ARM-A01/MEASUREMENT.md) |\n| R005-NW-F03-RIGHT-ARM-A02 | [raw PNG](attempts/R005-NW-F03-RIGHT-ARM-A02/raw.png) | [實際提示詞](attempts/R005-NW-F03-RIGHT-ARM-A02/prompt.txt) | [骨架量測](checks/pose/R005-NW-F03-RIGHT-ARM-A02/MEASUREMENT.md) |\n| R005-NW-F05-BODY-A01 | [raw PNG](attempts/R005-NW-F05-BODY-A01/raw.png) | [實際提示詞](attempts/R005-NW-F05-BODY-A01/prompt.txt) | [骨架量測](checks/pose/R005-NW-F05-BODY-A01/MEASUREMENT.md) |\n| R005-NW-F05-BODY-A02 | [raw PNG](attempts/R005-NW-F05-BODY-A02/raw.png) | [實際提示詞](attempts/R005-NW-F05-BODY-A02/prompt.txt) | 觀測/比較中 |\n| R005-NW-F05-RIGHT-ARM-A01 | [raw PNG](attempts/R005-NW-F05-RIGHT-ARM-A01/raw.png) | [實際提示詞](attempts/R005-NW-F05-RIGHT-ARM-A01/prompt.txt) | [骨架量測](checks/pose/R005-NW-F05-RIGHT-ARM-A01/MEASUREMENT.md) |\n\n## 每步評估的界線\n\n- 原始觀測中的衣服/鞋底代理點保留，不冒充實際骨關節或承重真值。\n- 預期投影與實際像素觀測綁同一圖hash/尺寸；Astra曾見過3D姿勢概念，如實標expected_pose_seen=true。\n- 對齊前原圖誤差和整層平移後結果分開；沒有逐關節fit或縮劍來掩蓋錯誤。\n- 初輪與修正同時保留。修正採3D作edit target與裁切style atlas，是策略組合變更，不能單獨歸因某一字句。\n- 視覺、骨架、alpha/QC、動作連續性與使用者接受是不同狀態。\n\n## 產圖流程說明圖\n\n下圖為產圖工具製作的流程示意，另存提示詞/原圖；它不是實測結果。\n\n![流程示意圖](attempts/R005-DOC-WORKFLOW-A01/raw.png)\n\n## 使用者補出的漏檢與局部修正\n\nF05空手手別與腕姿由使用者補出，先前骨架/視覺審查未抓到。V004局部修正亦被使用者否決，因腕掌旋轉仍不自然。先前AI的LEFT支持與輪廓連續只留歷史判讀，不能當人體可達性證據。原右臂與區外像素不變為機械事實，不構成解剖合格。\n\n[第一筆使用者回饋](reviews/OWNER-F05-FREE-HAND-001.md) · [V004再否決](reviews/OWNER-V004-WRIST-002.md) · [局部修正歷程](OWNER_REPAIR_WORKFLOW.md)\n\n## 追溯入口\n\n[凍結契約](contracts/formal-trial-v1.json) · [原始實際事件](workflow-events.jsonl) · [原始使用者要求](feedback.json) · [全輪入口](00_README.md)\n",
+    "ASSESSMENT.md": "# R005：改善、漏檢與仍不足的部分\n\n文件ID：DOC-R005-ASSESSMENT｜版本：1｜狀態：診斷試產有剩餘缺陷｜2026-11-18\n\n**最新更正：V004亦被使用者否決。** 先前「輪廓連續／LEFT支持」不能證明腕掌旋轉合理；相關改善結論撤回，原圖、AI審查及兩筆使用者回饋分別保留。V003/F05與V004/F05共2張實際審圖、3個逐圖問題實例；不混入R006群組回饋。[V004原文](reviews/OWNER-V004-WRIST-002.md)。\n\n本輪是NW F03過頭與F05主斬兩個關鍵格，尚無完成的八格人物動作。每步細節與證據見[完整流程](WORKFLOW.md)，機器索引見[逐步評估資料](step-assessment.json)。\n\n| 步驟 | 實際改善 | 仍不足 |\n| --- | --- | --- |\n| 1 凍結契約 | 固定兩個相位、導引與原圖比較規則 | 初始未把空左手的獨立解剖證據寫清楚 |\n| 2 真3D導引 | 同一長度控制鏈、正交投影、深度遮擋與線稿/色塊 | 沒有手指與腕掌關節，不能保證手別/腕姿；產圖介面無硬姿勢控制 |\n| 3 來源產圖 | 將3D設為編輯目標、風格改成局部atlas後，F03布局更接近導引 | 缺左護臂、劍軸彎折；組合變更不能單獨歸因提示詞字句 |\n| 4 原圖觀測 | 綁圖SHA、可見性、代理特徵、信心與誤差 | 非自動偵測、非盲測；先前漏查空手手別與腕姿 |\n| 5 幾何比較 | F03 BODY最大直接/代理位置差208.28→16.65px；ARM227.64→31.51px | 指標含代理估點，並非骨關節精度；BODY仍REVIEW、ARM仍FAIL；劍刃柄另量出約16.9°折角 |\n| 6 平移合成 | 手臂附接改善；全圖層與配方可像素重建 | 平移修不了錯手、比例與劍軸；兩格角色體型不一致 |\n| 7 使用者補漏／局部修正 | 完成局部重畫與來源留存；但腕姿改善結論其後遭使用者否決，已撤回 | V003與V004共2張人工審圖、3個逐圖問題；13個唯一PNG中4個有edge-fringe啟發式旗標待確認 |\n| 8 記錄與下一輪 | 保留失敗、人工更正、原始提示詞/來源/遮罩/合成；另開匹配A/B | 未證明八方向普遍成功率，尚未修改技能 |\n\n人物產圖共7次回圖，另1次為文件流程示意圖；全部精確工具來源hash已核對。這是「工具回圖」統計，不是7張美術驗收成功。初輪4張原圖幾何比較皆FAIL；F03兩張策略修正分別REVIEW與FAIL。新F05局部修正只判空手與腕姿，沒有清除整體姿勢/尺度舊問題。\n\n人工審查是使用者本人：精確URL上的V003/F05為1張、2個新問題；V001/V002亦共用該來源，不能灌成3次人工審圖。Astra是AI視覺審查，兩者分開。[使用者原文](reviews/OWNER-F05-FREE-HAND-001.md) · [局部修正流程](OWNER_REPAIR_WORKFLOW.md) · [QC與來源核對](checks/technical-A01/report.json)\n\n下一個有意義的改善是雙手都檢查拇指根、虎口、掌背與肩肘腕掌整鏈，並依部件使用正確側的解剖參考。固定3D骨長有助於投影基準，不能取代這項檢查。\n"
+  },
+  "R006": {
+    "00_README.md": "# R006 A/B比較入口\n\n**目前處置：初輪A/B各2格的空手遭使用者群組否決；9次已回圖，下一個呼叫前受控停止。正式人物候選0。**\n\n[Astra失效稽核](reviews/ASTRA-review-process-audit.md) · [恢復門檻](REVIEW_RECOVERY.md)\n\n狀態：IN_PROGRESS｜日期：2026-11-18\n\n[完整逐步流程](WORKFLOW.md)；初輪6呼叫，最多12呼叫，主要分母每方法2個最終格。工具回圖、幾何/QC、Astra視覺、使用者人工分開。MD為閱讀資料，統一HTML方法頁呈現。\n",
+    "WORKFLOW.md": "# R006 分層與整圖：匹配姿勢A/B流程\n\n**目前處置：保留初輪與3張已回修正raw，下一個呼叫在工具前hold。以下為原設計流程，並非已全部通過。**\n\n[Astra失效稽核](reviews/ASTRA-review-process-audit.md) · [恢復門檻](REVIEW_RECOVERY.md)\n\n文件ID：DOC-R006-WORKFLOW｜版本：1｜狀態：PREREGISTERED／IN_PROGRESS｜2026-11-18\n\n```mermaid\nflowchart LR\n  s1[\"1｜凍結A/B條件\"]\n  s2[\"2｜交錯產6張來源\"]\n  s3[\"3｜雙手/圖像點觀測\"]\n  s4[\"4｜投影/QC比較\"]\n  s5[\"5｜組層或整格輸出\"]\n  s6[\"6｜有界修正與複核\"]\n  s7[\"7｜分開統計/評估\"]\n  s1 --> s2\n  s2 --> s3\n  s3 --> s4\n  s4 --> s5\n  s5 --> s6\n  s6 --> s7\n```\n\n## 第一步：凍結比較\n\n同一NW F03/F05、1254畫布、相機/3D相位、風格atlas與右手參考。A拆BODY/ARM，B整張直接編輯3D底圖。初輪A四次、B兩次；每方法每格總上限三次，修正亦計。R005探索不混入。\n\n## 第二步：依交錯順序產圖\n\nF03先B後A；F05先A後B。沿用Luna，每次只送固定prompt與有序參考，保存raw/呼叫/來源映射。圖有返回不等於驗收成功。\n\n## 第三步：原圖觀測與品質檢查\n\n實際像素標點與3D投影對比，區分真關節、服裝/鞋底代理與不可觀測。上臂/前臂各用自己的投影比例估等效長度，q<0.25標不可靠。手別、虎口、服裝、柄刃同軸另行視覺檢查。完整A來源的額外發現與最終格缺陷分開。\n\n## 第四步：組圖與整格比較\n\nA只作登錄的整層平移與遮擋，B直接整格；兩組最終1254畫布一致，不逐關節fit、鏡射或伸縮。對齊前與後都保留。正確遮擋不判缺肢，B不可見的源長度保留未知。\n\n## 第五步：有限修正\n\n先記初輪結果，再於每格三次呼叫上限內按最嚴重缺陷修正。A可只重畫部件；B重畫整張。所有失敗與重試均計入，不以只挑最好圖隱藏投入。\n\n## 第六步：分開統計與評估\n\n以每方法兩個最終格作主要分母，另列source/API統計。自動QC、以標點算幾何、Astra視覺、使用者人工四路分開；去重相同圖+設定+缺陷。未知/未審不算成功或零問題。報呼叫數、修正、generation耗時與合格格/呼叫；費用未暴露則留未知。\n\n## 第七步：MD、HTML與後續決策\n\n本文件及後續STATISTICS.md、ASSESSMENT.md為人類閱讀來源，HTML由MD產生。逐步標改善/不足與證據；小樣本只支持本輪，不宣稱普遍哪方法最佳。\n\n初始記錄：[凍結契約](contracts/ab-v1.json) · [共同提示詞](prompts/common-v1.txt) · [使用者要求](feedback.md)。\n",
+    "STATISTICS.md": "# R006：分層A／整圖B統計\n\n文件ID：DOC-R006-STATISTICS｜狀態：工作紀錄｜更新UTC：2026-11-18T07:55:45.314912+00:00\n\n主要分母為每方法F03/F05共2張最終格。初輪與修正、工具返回與美術品質、原始來源與合成格、AI審圖與使用者人工均分開。樣本很小，沒有一般成功率或優勝者結論。\n\n## 呼叫與投入\n\n| 方法 | 初輪回圖/呼叫 | 修正回圖/已完成呼叫 | 累計未回圖 | 累計生成秒 | 每格總上限 |\n| --- | --- | --- | --- | --- | --- |\n| A | 4/4 | 1/1 | 0 | 873.3 | 3 calls（含初輪） |\n| B | 2/2 | 2/2 | 0 | 752.7 | 3 calls（含初輪） |\n\n未完成的排隊/執行中呼叫不算失敗；未回圖屬操作結果，不能當成解剖不合格。生成秒為執行記錄的序列耗時，沒有計入主代理文件/審查工時；費用與底層影像模型未公開。\n\n## 初輪最終可見品質（固定保留）\n\n| 方法 | 審查格數 | PASS | FAIL | REVIEW |\n| --- | --- | --- | --- | --- |\n| A | 2/2 | 0 | 1 | 1 |\n| B | 2/2 | 0 | 0 | 2 |\n\n初輪A/F03確認劍尖裁切及跨格體型不一致；其餘三格尚有空手手別與武器軸不確定。REVIEW不算成功，也不硬算失敗。此表是Astra的可見圖審查，不是使用者驗收。\n\n## 目前最新合成V001的可見審查\n\n| 方法/格 | AI視覺結果 | 使用者人工 |\n| --- | --- | --- |\n| A/F03 | FAIL（歷史AI判讀） | REJECTED |\n| A/F05 | REVIEW（歷史AI判讀） | REJECTED |\n| B/F03 | REVIEW（歷史AI判讀） | REJECTED |\n| B/F05 | REVIEW（歷史AI判讀） | REJECTED |\n\n**目前處置：A/B初輪四格均遭使用者否決。** 使用者指出非持劍手掌指方向屬右手，應為左手。AI原UNKNOWN不能當可驗收候選；原稿保留為漏檢。新生成暫停，先補完整腕掌／前臂旋轉契約。\n\n[使用者群組回饋與範圍](reviews/OWNER-AB-FREE-HANDS-001.md)。這是1次群組回饋涵蓋4張圖，缺陷類型1種、逐圖實例4項，不是4次獨立審查事件。\n\n## 原圖檢查（含修正、各路分開）\n\n| Case | Astra原圖 | 標點推導幾何 | 柄尾→護手→尖端 |\n| --- | --- | --- | --- |\n| R006-A-NW-F03-BODY-A01 | REVIEW | FAIL | UNKNOWN |\n| R006-A-NW-F03-BODY-A02 | REVIEW | FAIL | UNKNOWN |\n| R006-A-NW-F03-RIGHT-ARM-A01 | REVIEW | FAIL | FAIL |\n| R006-A-NW-F05-BODY-A01 | REVIEW | REVIEW | UNKNOWN |\n| R006-A-NW-F05-RIGHT-ARM-A01 | REVIEW | FAIL | REVIEW |\n| R006-B-NW-F03-FULL-A01 | REVIEW | FAIL | REVIEW |\n| R006-B-NW-F03-FULL-A02 | NOT_REVIEWED | NOT_CHECKED | NOT_CHECKED |\n| R006-B-NW-F05-FULL-A01 | REVIEW | FAIL | REVIEW |\n| R006-B-NW-F05-FULL-A02 | NOT_REVIEWED | NOT_CHECKED | NOT_CHECKED |\n\n原圖幾何結果保留在對位前；程式計算依賴Astra提供的實圖標點，**不是自動骨架偵測**。圖像肩甲/鞋底代理也不等於真骨關節/地面接觸。幾何REVIEW可能來自遮擋或非盲觀測，不等於新增缺陷。已知相機與3D段方向的條件長度估計各存MEASUREMENT.md；q<0.25不報可靠等效長度。\n\n## 程式自動QC\n\n本次來源/合成唯一PNG 13張；至少一個旗標的唯一圖片 8張。相同hash的重複版本以alias保留，不重算主要圖片分母。\n\n| 檢查 | 唯一PNG分母 | 有旗標的圖片 | 程式退出碼 |\n| --- | --- | --- | --- |\n| edge-clip | 13 | 1 | 1 |\n| stray-fragment | 13 | 0 | 0 |\n| matte-residue | 13 | 0 | 0 |\n| edge-fringe | 13 | 7 | 1 |\n\n[完整QC、設定hash、原始log與精確工具來源核對](checks/technical-A02/report.json)。邊緣啟發式旗標需另複核；非零退出碼保留，不能寫成全通過。程式「執行幾次」與「幾張圖有問題」分開，未把同一旗標重跑灌成新缺陷。\n\n## 人工／AI發現與重複問題\n\n- 使用者本人：1次群組回饋涵蓋目前A/B共4張最終圖，均指出空左手誤畫右掌。4個逐圖實例、1個缺陷類型；不是4次獨立人工事件。R005另有V003與V004否決，不混入本輪。\n- Astra原圖：每張來源獨立審查；左右手證據與腕臂自然度分開。空手可見但拇指/虎口不清是未確定，不能因接左肩就當左手。\n- Astra最終圖：每方法每階段最多2張。A的完整來源能額外看到隱藏部分，這些來源問題另列，不灌成最終缺陷。B被遮骨長與手形無證據則保持未知。\n- 初輪最終A/F03的劍尖裁切可由合成器像素流失與視覺同時發現；它是一項實體缺陷、多個detector。體型不一致為另一項。\n- 自動QC用imageSHA＋configSHA＋issue code去重；跨路合併時須對應相同物理缺陷，不直接把所有數字相加。完整機器記錄保留未合併證據。\n\n## 效益的可用結論\n\n目前可量化呼叫投入、局部重畫範圍、原圖幾何與最終可見缺陷；不能用工具便宜或外觀較好，跳過未知手別。合格格/呼叫要在所有適用關卡通過後才有意義；目前沒有使用者接受的完整人物格，不報生產成功率。\n\n[實驗逐步流程](WORKFLOW.md) · [初輪最終審查](reviews/ASTRA-final-initial.md) · [有限修正契約](contracts/repair-v2.json) · [原始事件](workflow-events.jsonl)\n",
+    "ASSESSMENT.md": "# R006：初輪比較與審查失效評估\n\n文件ID：DOC-R006-ASSESSMENT｜版本：1｜日期：2026-11-18｜狀態：初輪遭否決／有限修正受控停止\n\n| 步驟 | 執行與有用證據 | 不足與判斷 |\n| --- | --- | --- |\n| 1 匹配條件 | 相同NW F03/F05、1254畫布、3D、風格atlas、Luna與初始共用提示詞；A初輪4calls、B初輪2calls | 同一持續session有上下文，小樣本；初始共用RIGHT-only參考包含對BODY不相關的手，可能干擾，未證因果 |\n| 2 初輪生成 | 6次均返回原圖；精確工具來源與每次提示詞可核對 | 返回不等於人體正確；兩法空左手均被使用者指出畫成右掌 |\n| 3 原圖觀測 | 6張原始標點、可見性、誤差、掌指敘述保留；有條件投影長度可讀 | 幾何依賴AI標點，非自動偵測；UNKNOWN未攔下候選，掌背／指序反證不足 |\n| 4 登錄合成 | 共4格，同畫布且全圖層像素可重組；原始與平移後都在 | A/F03偏大BODY對位後導致1745個arm來源非透明像素越界，最終劍尖被切；可重組不代表沒有裁切 |\n| 5 初輪審查 | AI原判A 0 PASS/1 FAIL/1 REVIEW、B 0 PASS/0 FAIL/2 REVIEW | 使用者後續群組否決4格空手，原AI判讀保留為漏檢；目前可接受人物格0 |\n| 6 有限修正 | 完成A/F03 BODY-A02、B/F03 FULL-A02、B/F05 FULL-A02共3次回圖，原始產物保留 | 新人體問題未靠同類提示詞解決；A/F03 BODY-A02仍有反側手形風險與尺寸漂移。B兩張A02未完成常規審查，不能當成功 |\n| 7 受控停止與治理 | 當前呼叫完成後，A/F05 BODY-A02在工具呼叫前被hold；未呼叫不計失敗。使用者否決、AI原稿、稽核、統計、候選阻擋皆可追溯 | 新完整腕掌／前臂旋轉導引仍未實作，不能宣稱已修好。先驗單一F05，再決定是否擴大 |\n\n本輪可確認兩種方法共用的手部規範與審查有缺口。A分層保留隱藏來源、可局部修，亦增加尺度與登錄風險；B整張能減少附接步驟，隱藏來源無法驗長。本輪沒有任何一法得到合格手部成果，不能宣布哪個整體效益較好。\n\n詳細分母、時間、旗標、人工與AI分開統計，見[統計](STATISTICS.md)。後續先依[Astra失效稽核](reviews/ASTRA-review-process-audit.md)與[恢復門檻](REVIEW_RECOVERY.md)補證；維持新產圖hold，原始資料不刪除、不覆寫為已通過。\n",
+    "outcome.json": {
+      "recorded_at_utc": "2026-11-18T07:55:35.239486+00:00",
+      "status": "INITIAL_ART_OWNER_REJECTED_REPAIRS_STOPPED",
+      "initial": {
+        "returned_calls": {
+          "A": 4,
+          "B": 2
+        },
+        "owner_rejected_final_frames": {
+          "A": 2,
+          "B": 2
+        },
+        "primary_accepted_frames": {
+          "A": 0,
+          "B": 0
+        }
+      },
+      "completed_repair_calls": {
+        "A": 1,
+        "B": 2
+      },
+      "total_returned_calls": {
+        "A": 5,
+        "B": 4
+      },
+      "unreviewed_repair_raws": [
+        "R006-B-NW-F03-FULL-A02",
+        "R006-B-NW-F05-FULL-A02"
+      ],
+      "held_before_call": "R006-A-NW-F05-BODY-A02",
+      "held_call_counted_as_generation_failure": false,
+      "exact_call_source_hash_matches": true,
+      "all_returned_submitted_prompts_match_authored": true,
+      "final_review_candidates": 0,
+      "underlying_image_model": null,
+      "image_model_reason": "not exposed by built-in tool",
+      "Astra_audit": "reviews/ASTRA-review-process-audit.md",
+      "recovery_contract": "REVIEW_RECOVERY.md",
+      "new_articulated_hand_guide_implemented": false,
+      "comparison_conclusion": "No accepted hand results in either method; efficacy winner unsupported.",
+      "next_step": "Validate one full F05 left-arm/palm orientation chain with credible matched-pose evidence before new generation.",
+      "skill_files_modified": false
+    }
+  },
+  "R007": {
+    "00_README.md": "# R007：手部prompt優化草案\n\n文件ID：DOC-R007-ENTRY｜版本：1｜日期：2026-11-18｜狀態：PROMPT_REVIEW_ONLY／產圖0次\n\n使用者：「既然都不行,那接下來優化promot?」\n\n本輪先交付可審查的提示詞、輸入要求與下一個最小對照。沿用Astra審查，Luna角色不更換。舊產圖hold維持；完整腕掌旋轉導引未就緒，不把提示詞寫好當成人體已驗證。\n\n[逐步流程](WORKFLOW.md) · [新版prompt](prompts/F05-BODY-left-hand-v3.txt) · [改動與理由](PROMPT_CHANGES.md) · [產圖前輸入要求](INPUT_READINESS.md) · [Astra審查](reviews/ASTRA-prompt-review.md)\n",
+    "WORKFLOW.md": "# R007：先優化prompt，再做單一困難格\n\n文件ID：DOC-R007-WORKFLOW｜版本：1｜狀態：PROMPT_REVIEW_ONLY／實際產圖0次\n\n```mermaid\nflowchart LR\n  s1[\"1｜回溯錯誤誘因\"]\n  s2[\"2｜寫明輸入與掌指關係\"]\n  s3[\"3｜Astra反證審查\"]\n  s4[\"4｜補足同姿勢腕掌導引\"]\n  s5[\"5｜固定輸入試F05\"]\n  s6[\"6｜局部與整鏈驗收\"]\n  s7[\"7｜記錄效果與下一版\"]\n  s1 --> s2\n  s2 --> s3\n  s3 --> s4\n  s4 --> s5\n  s5 --> s6\n  s6 --> s7\n  s6 -.-> s2\n```\n\n| 步驟 | 輸入／操作／產物 | 實際改善與不足 |\n| --- | --- | --- |\n| 1 | 使用者否決與Astra稽核→列出錯手、強扭掌向、參考不匹配 | 有具體錯誤來源；尚不能量化每個誘因的因果 |\n| 2 | 產出[v3提示詞](prompts/F05-BODY-left-hand-v3.txt)、[改動表](PROMPT_CHANGES.md) | 更明確約束掌背、指序與整鏈；未有新回圖，不宣稱改善品質 |\n| 3 | 沿用Astra對文字及輸入規範挑錯 | 審查結果另存；這是方法審查，不是人體已驗證 |\n| 4 | 建立與驗證[輸入條件](INPUT_READINESS.md) | 尚缺完整腕掌導引，舊hold維持 |\n| 5 | 導引過關後，只試NW F05 BODY；可固定同一新輸入，舊式規範/v3各1call作最小文字對照 | 尚未執行。小樣本僅看是否解除已知缺陷，不推普遍成功率 |\n| 6 | 保存無側別局部判讀、整圖旋轉反證、程式與視覺紀錄 | 可見手別或旋轉證據不確定即阻擋，不交給使用者當基本解剖排錯 |\n| 7 | 記所有prompt、輸入hash、raw、圖層、失敗與步驟評估 | 產圖0次，成功/失敗為未測，不能填0缺陷 |\n\n不擴大八方向，直到單一困難格的手別、掌指方向與整鏈可達性得到足夠證據。使用者的風格／動作意見保留在候選通過基本自檢之後。\n\n[本輪入口](00_README.md) · [前輪失效稽核](../R006/reviews/ASTRA-review-process-audit.md) · [前輪恢復門檻](../R006/REVIEW_RECOVERY.md)\n"
+  },
+  "R008": {
+    "00_README.md": "# R008：實際NW F05腕掌導引試產\n\n**目前已完成2次真實回圖與V001/V002合成。最新版是R008-V002；左手有像素支持，仍保留未解缺陷，不列正式候選。**\n\n[統計](STATISTICS.md) · [逐步評估](ASSESSMENT.md) · [實際新圖](http://127.0.0.1:8765/viewer/#version=R008-V002&direction=NW&frame=0&inspection=final)\n\n狀態：導引已建立／模型試產前審查｜日期：2026-11-18\n\n使用者問「所以新版的圖在哪?」。本輪必須保存真實回圖與合成，不把prompt草稿當產圖成果。只試一個F05；原始參考、提示詞、左右手審查與失敗均保留。\n\n[流程](WORKFLOW.md) · [實際提示詞](attempts/R008-NW-F05-BODY-A01/prompt.txt) · [V02導引](guide-variants/V02/guides/F05-BODY-target.png) · [掌指多視角](guide-variants/V02/guides/LEFT-hand-multiview.png)\n",
+    "WORKFLOW.md": "# R008：從新版prompt做到一張真實F05試產\n\n**目前已完成2次真實回圖與V001/V002合成。最新版是R008-V002；左手有像素支持，仍保留未解缺陷，不列正式候選。**\n\n[統計](STATISTICS.md) · [逐步評估](ASSESSMENT.md) · [實際新圖](http://127.0.0.1:8765/viewer/#version=R008-V002&direction=NW&frame=0&inspection=final)\n\n文件ID：DOC-R008-WORKFLOW｜版本：1｜日期：2026-11-18｜狀態：執行中\n\n```mermaid\nflowchart LR\n  s1[\"1｜補掌指與旋轉模型\"]\n  s2[\"2｜拒絕舊肩軸轉底稿\"]\n  s3[\"3｜正向關節與多視角\"]\n  s4[\"4｜Astra審一次試產\"]\n  s5[\"5｜Luna實際回圖\"]\n  s6[\"6｜雙手與整鏈複查\"]\n  s7[\"7｜保留圖層並合成\"]\n  s8[\"8｜同網頁呈現與記錄\"]\n  s1 --> s2\n  s2 --> s3\n  s3 --> s4\n  s4 --> s5\n  s5 --> s6\n  s6 --> s7\n  s7 --> s8\n```\n\n| 步驟 | 實際操作與證據 | 改善／不足 |\n| --- | --- | --- |\n| 1 | 左手建立掌面法向、拇指根、四指掌指根／指節、指甲；腕掌與前臂共用方向 | 補舊方塊缺失；仍是簡化人體，不是醫學模型 |\n| 2 | 沿原肩肘手中心建V01，測出肩相對shortest-swing軸轉-153.9度；拒絕 | 揭露只驗腕位置不夠；該底稿未送模型 |\n| 3 | V02由中立姿勢正向建立：肩extension20/abduction20、肘110、額外旋前與腕屈偏0；保存同模型多視角 | 肩相對shortest-swing軸轉-3.56度；只改空左臂，其他主斬/腿/右臂保留 |\n| 4 | root與沿用Astra看實際導引與關節資料；只決定MODEL_TRIAL資格 | 不等於最終候選或人體全面認證 |\n| 5 | v3.1與四個明確輸入；沿用Luna一次raw工具呼叫 | 以實際execution/response為準；未回圖不寫成功 |\n| 6 | 原始圖實際掌背／拇指／指序、腕臂連續與相位；不讀層名就當左手 | UNKNOWN維持阻擋；模型可偏離導引 |\n| 7 | BODY與保留RIGHT臂整層對位、遮擋、mask、recipe、最終PNG | 先前RIGHT來源的劍軸REVIEW另列，不會因左手試產清除 |\n| 8 | 統一viewer新增版本，保留新raw、色塊/多視角、左手放大與審查 | 不填滿其他方向或假造完整8格動畫 |\n\n導引建置遇Pillow MaxFilter(1)原生崩潰兩次，已記錄及修正，非產圖模型失敗。[建置失敗](checks/build-failure-record.md)。座標框架的三項標準unittest通過，仍需看實際圖與整鏈。\n\n[實際prompt](attempts/R008-NW-F05-BODY-A01/prompt.txt) · [輸入及hash](attempts/R008-NW-F05-BODY-A01/inputs.json) · [試產契約](contracts/trial-v1.json) · [關節資料](guide-variants/V02/model/F05-left-hand-rig.json)\n",
+    "STATISTICS.md": "# R008實際產圖與檢查統計\n\n文件ID：DOC-R008-STATISTICS｜版本：1｜日期：2026-11-18｜狀態：實際完成2次回圖／仍為單格試產\n\n| 項目 | 實際結果 | 界線 |\n| --- | --- | --- |\n| 產圖呼叫 | 2次、2次回圖、0次未回圖；生成耗時合計356.3秒 | BODY1次＋局部手部風格1次，不是2張最終格成功 |\n| 來源映射 | 2份精確工具output來源hash一致；prompt1份逐字相同、另1份僅回報少末尾換行 | 僅比較executor回報；兩份正文一致，原稿與回報皆保留。底層影像模型未公開 |\n| BODY原圖A01 | LEFT_SUPPORTED高信心；布局FAIL、手部簡模畫風FAIL | 右手不在BODY來源；不能算完整人物通過 |\n| 局部A02 | LEFT_SUPPORTED高信心；機械線減少，未見新翻掌／折腕 | 小指最大輪廓位移約3.6個原生裁圖像素；非完全不變輪廓 |\n| 最終格分母 | 1個NW/F05，保留V001/V002共2版 | 不能當2個獨立成功格或8格動畫 |\n| Astra最終複查 | 左手有像素證據、持劍手支持右手、腕口未見補丁邊 | 遠側肩肘被遮保持未知；保留RIGHT劍軸REVIEW；候選0 |\n| 使用者人工 | 本輪未審查 | 問題數未評估，不填0缺陷；不混入R005/R006人工統計 |\n| 自動QC | 4個唯一PNG，至少一旗標3張 | STYLE局部raw的護臂按上下文裁圖延伸到右邊，是預期tile邊界；最終兩圖無裁切旗標。兩個合成圖有edge-fringe啟發式待複核，非全通過 |\n| 導引程式 | 2次Pillow原生崩潰後修正；V01肩軸轉檢查被否決，V02正向模型准許單次試產 | 建置錯誤、導引否決、API回圖失敗與美術缺陷分開 |\n| 機械重組 | V001兩層、V002三層均逐像素可重組；V002手區外與原RIGHT不變 | 這是可追溯性，不替代人體/畫風驗收 |\n\n自動QC各模式旗標／分母：edge-clip 1/4, stray-fragment 0/4, matte-residue 0/4, edge-fringe 2/4。[原始log、退出碼與去重](checks/technical-A01/report.json)。\n\nBODY模型未保留原比例，因此用了後見的全BODY等比校準：s=0.590291，translation=[np.float64(223.0), np.float64(298.33)]。只有整層scale/translation，沒有鏡射、旋轉、逐骨拉長。三個擬合錨點為root的head/雙sole圖像估點。Astra另觀測的左肩/肘/腕口/掌心未參與擬合，校準後到導引差依序為[18.9, 12.8, 10.5, 12.5]px。衣物估點不冒充骨關節；[完整投影與條件長度資料](checks/registered-left-proxy-checks.json)。\n\n本輪同時更換完整腕掌模型、左臂姿勢、參考分工與prompt，不能歸因單一句prompt有效，也不混入R006匹配A/B。沒有完整人物生產成功率主張。\n",
+    "ASSESSMENT.md": "# R008步驟改善與不足\n\n| 步驟 | 實際改善 | 仍不足 |\n| --- | --- | --- |\n| 定義掌指 | 補上掌面、橈尺側、拇指根、指序及甲面；可提出右手讀法與五甲面矛盾 | 簡化人體仍非完整肌腱／關節組織模型 |\n| 檢查全臂 | 沿舊點位的V01肩軸轉過大而拒絕；V02從中立正向建立，避免只轉腕口 | 只驗單一F05；其他七格/方向未驗 |\n| 正式BODY生成 | 真實新raw中左手有強像素支持，未見腕翻面 | 未遵守全角色比例；手套用簡模方掌/環線 |\n| 全BODY校準 | 全層等比與平移恢復場景大小；原始FAIL不覆寫 | 後見補救、非prompt輸出直接成功；不證明3D骨長已還原 |\n| 局部風格編輯 | 原生已辨LEFT作唯一手形目標；環帶改短皺褶、保留五甲面與指序 | 輪廓有小幅位移，指向仍需實圖複核；不能只因以正確手作底就放行 |\n| 來源與合成 | 三個實際層、兩次raw、局部mask、全部變換可重建；區外及RIGHT像素不變 | 保留RIGHT軸REVIEW與最終edge-fringe旗標，正式候選0 |\n| 團隊複核 | root與沿用Astra先檢雙手、腕臂與接縫，未把基本解剖排錯作為使用者工作 | 非嚴格盲測；被遮遠肩肘不補造結論 |\n\n目前可支持的是這張試產左手的本體手別與皮膚畫風改善；不能推論整個八向揮劍已成功。原始提示詞、參考、多視角、raw、失敗與後見補救都保留。\n",
+    "outcome.json": {
+      "recorded_at_utc": "2026-11-18T10:32:25.776774+00:00",
+      "status": "ACTUAL_F05_MODEL_TRIAL_WITH_REMAINING_DEFECTS",
+      "image_calls": 2,
+      "image_returns": 2,
+      "image_no_return": 0,
+      "distinct_final_frames": 1,
+      "versions": [
+        "R008-V001",
+        "R008-V002"
+      ],
+      "ready_candidates": 0,
+      "new_left_hand": "LEFT_SUPPORTED_HIGH",
+      "local_style": "IMPROVED",
+      "new_visible_wrist_flip": false,
+      "source_BODY_layout": "FAIL_RETAINED",
+      "post_hoc_uniform_BODY_calibration": true,
+      "retained_RIGHT_weapon_axis": "REVIEW",
+      "final_QC_edge_fringe": "FLAGGED_PENDING_ADJUDICATION",
+      "actual_user_review": "NOT_REVIEWED",
+      "underlying_image_model": null,
+      "step_attribution": "Combinednewanatomicalguide/pose/reference/promptstrategy;notprompt-onlycausality.",
+      "full_8_frames_or_8_views_complete": false,
+      "skill_files_modified": false
+    }
+  },
+  "R009": {
+    "00_README.md": "# R009：單格貼圖流程、像素來源與雙靴試驗\n\n文件ID：DOC-R009-ENTRY｜版本：1｜日期：2026-11-19｜狀態：有界試驗結束／美術投影未通過\n\n範圍只有NW／F05，依使用者動作正評保留主斬、弓步、雙手與軀幹。R008-V002方靴已在AI BODY來源，不是最終合成漏出3D底。兩次局部真實產圖改善方角，卻未兼顧原投影；失敗全部保留，不作正式候選。\n\n- [單格八步說明](../../../SINGLE_FRAME_WALKTHROUGH.md) · [統一可讀HTML](http://127.0.0.1:8765/viewer/?view=workflow)\n- [實際工作流程](WORKFLOW.md) · [統計](STATISTICS.md) · [改善與不足](ASSESSMENT.md) · [64格後續順序](ROADMAP.md)\n- [使用者原話與解讀分離](reviews/OWNER-FB049-FB050.md) · [Astra來源查核](reviews/ASTRA-boot-provenance-and-frame-workflow.md) · [A01複核](reviews/ASTRA-boots-A01.md) · [A02複核](reviews/ASTRA-boots-A02.md)\n- [V001實際圖層配方](composites/R009-V001/NW-F05.json) · [V002實際圖層配方](composites/R009-V002/NW-F05.json)\n- [兩次raw、prompt、輸入、呼叫事件](attempts) · [定位與座標中間圖](previews) · [正式分層及alpha](formal-layers) · [檢查資料](checks)\n- [成品→配方→裁圖→原始AI來源](SOURCE_CHAIN.md)\n\n目前網頁中的R009-V002是可追溯的失敗診斷版，沒有取代R008動作基準為合格美術。所有版本仍在同一viewer；無新增每版本網頁。Luna是請求的執行代理，底層影像模型未公開。\n",
+    "WORKFLOW.md": "# R009實際工作流程\n\n文件ID：DOC-R009-WORKFLOW｜版本：1｜日期：2026-11-19｜狀態：兩次試驗完成，投影FAIL保留\n\n規則來源：生成前[round-v1](contracts/round-v1.json)、[tile座標](contracts/boot-tile-layout-v1.json)；閱讀版：[單格完整情境](../../../SINGLE_FRAME_WALKTHROUGH.md)。本紀錄依實際檔案整理，不把後見的原因推測冒充生成前已知。\n\n```mermaid\nflowchart LR\n  s1[\"1｜記錄原話與固定動作\"]\n  s2[\"2｜重播查方靴像素來源\"]\n  s3[\"3｜固定雙靴局部座標\"]\n  s4[\"4｜A01自然皮靴產圖\"]\n  s5[\"5｜原圖及合成複核\"]\n  s6[\"6｜A02位置點有界修正\"]\n  s7[\"7｜新透明畫布輸出\"]\n  s8[\"8｜保留FAIL與後續缺口\"]\n  s1 --> s2\n  s2 --> s3\n  s3 --> s4\n  s4 --> s5\n  s5 --> s6\n  s6 --> s7\n  s7 --> s8\n```\n\n| 步驟 | 實際操作／輸入 | 留存輸出／結果 |\n| --- | --- | --- |\n| 1 | 拆開使用者「方靴」觀察、「3D露底」原因假設，以及對主斬動作正評 | [原話](reviews/OWNER-FB049-FB050.md)；凍結雙靴區外不變，不將動作正評擴成全圖驗收 |\n| 2 | 從透明畫布只貼R008正式三層；另從原始AI BODY重算同一全層變換 | [guide-free-replay](checks/guide-free-replay.json)整張0差異；雙靴可見RGBA也是AI BODY來源；推測模型模仿方塊，未證明其內部機制 |\n| 3 | 固定兩個180×180原生局部圖，各放大至627×627排成1254工作圖；固定採用ROI與反向映射 | [tile契約](contracts/boot-tile-layout-v1.json)與[目標圖](inputs/boot-edit-target.png)；補丁下緣用替換透明清除舊角，不只alpha疊加 |\n| 4 | root寫prompt，同一Luna執行A01；原方靴作編輯目標，既有自然靴作材質參考 | [A01](attempts/R009-NW-F05-BOOT-STYLE-A01/raw.png)；真實回圖成功，方角改善，但鞋底投影變平 |\n| 5 | root／Astra檢原始工作圖與V001實際成品；查脛部、鞋底代理點、接縫與區外像素 | [Astra A01](reviews/ASTRA-boots-A01.md)；脛接點大致保留，後脛接縫約3px階差，不能作投影合格 |\n| 6 | 保留A01材質，改用沒有靴外形的位置點圖；固定鞋底三點與脛中線，第二次亦是最後一次呼叫 | [新輸入圖](inputs/sole-and-shin-position-guide.png)與[A02契約](contracts/orientation-retry-v2.json)；初版未送出的導引曾修正脛取樣位置，舊稿另存history/input-drafts；A02未恢復原投影 |\n| 7 | 同一publisher按revision產生V001／V002；完整舊靴ROI清除，保存正式五層裁圖／mask，鎖定非零座標，新建透明畫布輸出 | [V002配方](composites/R009-V002/NW-F05.json)、[像素讀取](checks/R009-V002/clean-export-read-log.json)；只讀5正式層，guide0，重播差異0，靴區外差異0 |\n| 8 | 跑既有4種sprite QC、真正3D注入拒絕反例、3項標準unittest、實圖深淺底與viewer檢查；分開列結果 | [統計](STATISTICS.md)與[評估](ASSESSMENT.md)；兩次回圖不等於兩次美術成功。關閉本輪生成許可，64格仍是後續工作 |\n\n來源檢查曾把alpha=0下不可見RGB差異也算成靴來源不符，後來改為可見／半透明像素比較：左12、右3個完全透明像素的隱藏RGB差異另報，雙靴可見像素差異0。整張正式圖層重播仍是嚴格完整RGBA比較，差異0；沒有放寬合成驗證以掩蓋3D露底。\n\n專案新增的[export_locked_frame.py](../../../tools/export_locked_frame.py)只補「正式圖層來源角色、hash與鎖定座標」的具體缺口，繼續使用Pillow合成與既有Skill QC；沒有改Skill、沒有將3D方塊程序渲染冒充AI人物。\n",
+    "STATISTICS.md": "# R009實際產圖、機械檢查與視覺判讀統計\n\n文件ID：DOC-R009-STATISTICS｜版本：1｜日期：2026-11-19｜範圍：NW/F05一格的雙靴試驗\n\n| 項目 | 次數／結果 | 分母與界線 |\n| --- | --- | --- |\n| 真實產圖 | 呼叫2、回圖2、未回圖0；工具耗時合計330.1秒 | 兩次局部雙靴，不是兩個完整格成功；非端到端工時 |\n| 呼叫來源 | 2/2 raw與工具output來源hash一致；2/2回報prompt與作者正文及換行完全相同 | 保留原稿／實際回報／事件；底層影像模型2次均null，未公開 |\n| 最終情境 | 1個NW/F05，保留2個合成修訂 | 不能算2個獨立成功格，也不是八方向動畫 |\n| 原始目標來源 | 舊版三正式層乾淨重播全RGBA0差異；雙靴可見RGBA與AI BODY一致 | 方角缺陷在正式AI來源，不是3D合成漏底 |\n| A01美術 | 方角／材質改善，鞋底投影未通過；後脛約3px階差 | 1次有回圖，完整修靴成功0次 |\n| A02美術 | 方角／材質改善，鞋底斜向仍FAIL；後脛階差縮至約1px | 1次有回圖，完整修靴成功0次；停止再生 |\n| 合成來源／重播 | 2/2版各正式層5、guide像素讀取0、重播全RGBA差異0、靴區外差異0 | 機械可重建，不等於解剖／造型通過 |\n| 安全邊界反例 | 真正注入3D圖層遭拒2/2版；標準unittest 3項通過 | 測role拒絕、已知guide hash重標仍拒絕、非零座標貼圖 |\n| 既有自動QC | 4唯一PNG；edge-clip 0/4、stray-fragment 2/4、matte-residue 0/4、edge-fringe 2/4 | 有旗標唯一圖4/4；不是4次人工確認缺陷 |\n| 自動旗標解讀 | stray兩張是設計為兩個分離部件的raw工作圖；fringe兩張是完整合成，仍保留待判 | 原始退出碼與工具預設不改，不把預期分離部件算多肢體 |\n| root／Astra視覺 | 審查兩份raw與兩版final，主動找出兩次投影不足；A01／A02各有原始報告 | AI團隊判讀，不混入使用者人工數據，不做一般成功率推論 |\n| 實際使用者 | 本輪依據2則原話；對R008方靴1類問題、當前動作正評；R009新圖未驗收 | 新圖人工缺陷數未知，不能填0缺陷或算接受 |\n| 正式候選／完整序列 | 0／0 | 64個邏輯交付格尚未完成，使用者正評不擴成其他63格接受 |\n| 真正瀏覽器檢查 | PASS；5個正式層、8張檢查圖、13個來源連結、5個方法區塊及36個文件連結 | 桌面／390px手機無溢出、單格禁播放、不虛構其他方向、投影FAIL可見；不是美術驗收 |\n\n[工具原始log及去重](checks/technical-A01/report.json) · [Astra A01](reviews/ASTRA-boots-A01.md) · [Astra A02量測](reviews/ASTRA-boots-A02.md) · [輸出邊界測試](test_export_boundary.py)\n\n[實際瀏覽器結果](checks/browser-single-frame-A01.json) · [標準unittest輸出](checks/export-boundary-unittest.txt) · [兩版成品靴部深淺底2倍檢視](checks/actual-foot-dark-light.png)。root已看該實際成品對照，未見舊方角／3D方塊露出；投影不符與A01接縫仍按原判保留，完整人物的edge-fringe啟發式也未清除。\n\nA02固定x鞋底下緣取樣，工作圖y向下：前靴原[670,712,718]→A02[678,669,661]；後靴原[733,771,776]→A02[759,762,749]。原首末差+48／+43，A02變−17／−10。點是alpha邊界代理，不是骨點、真接地或腳骨角度；不能因這些值聲稱還原了人體承重。\n\n這不是A/B方法效益比較：本輪只有既有分層流程的有界局部修補。R006匹配A/B原始投入與否決另存，不混在本輪分母。\n",
+    "ASSESSMENT.md": "# R009哪些步驟改善，哪些仍不足\n\n文件ID：DOC-R009-ASSESSMENT｜版本：1｜日期：2026-11-19\n\n| 步驟 | 改善與證據 | 不足／範圍 |\n| --- | --- | --- |\n| 診斷來源 | 實際全圖重播0RGBA差異，獨立AI BODY可見靴區0差異，定位問題從合成露底改為正式來源造型 | 不能由像素相同證明生成模型內部為何仿方靴；保留使用者原始觀察 |\n| 分離定位與輸出 | 預覽允許看3D；final只讀正式圖層。role與已知guide hash雙重拒絕、實際反例通過 | 來源乾淨無法阻止AI本身畫成方塊；美術仍要看實圖 |\n| 局部完整替換 | 清除舊靴採用範圍後貼入新alpha，沒有留下方角；修補區外0像素改動 | A01後脛有約3px階差接縫，不能以放大alpha混合就宣稱解決 |\n| A01材質編輯 | 方鞋頭／厚方底變成圓皮靴，踝褶自然 | 同時帶入材質參考鞋型與側面傾向，鞋底投影被改平；不支持兼得原姿勢 |\n| A02坐標點導引 | 移除外部整靴姿勢參考，保留已改善材質；脛位置接近原圖 | 模型未遵守鞋底斜向，仍未通過。僅提示數字與點圖不足以可靠控制此次投影 |\n| 團隊自檢 | root／沿用Astra主動抓到兩次投影退步，未要求使用者再逐張發現這項錯誤 | 非盲測；圖像底緣點不是真骨關節、足底接觸或物理承重 |\n| 可重播來源 | 正式裁圖、mask、坐標、raw/inputs/prompt、工具事件、舊草稿、兩版final均保留 | 尚無可擴成全套64格的美術成功率；RIGHT劍軸REVIEW與既有原布局FAIL仍在 |\n\n本輪能確認的是「分開定位畫布與最終畫布」及來源追蹤流程。仍不能確認生成模型會自動遵循3D足部或指掌。下一步應先補基準缺口與八格導引，再整段檢查NW，接著逐方向擴大；不是再無限修改同一張prompt。\n\n零生成的可行準備包括：對完整八格檢查真實投影、雙手指掌模型、完整劍剛直軸與方向遮擋；將腳部正式外形導引改成圓滑的鞋楦輪廓而非方塊或單獨三點，先審過實際導引。這是後續方案，尚未以實圖證明成功。\n"
+  },
+  "R010": {
+    "00_README.md": "# R010：全動作規劃與準備度盤點\n\n文件ID：DOC-R010-ENTRY｜版本：1｜日期：2026-11-19｜狀態：PLANNING／本輪生成0次\n\n使用者新增idle、move、dash、atk02／03、cast、hurt並要求先排規劃。本輪建立完整動作索引、三段銜接與里程碑，盤點既有atk01的幾何及手部資料。不以規劃文件充當新人物圖。\n\n[整體規劃](../../../ACTION_PRODUCTION_PLAN.md) · [動作索引](../../../action-catalog.json) · [原始需求](../../decisions/FB-052-054-action-planning.md) · [逐步紀錄](WORKFLOW.md) · [準備度](READINESS.md)\n\n這輪新增的是規劃與盤點。R009-C001及以前凍結資料均保留；後續真正執行產圖另凍結具體輸入、提示詞與判準，不重設同缺陷兩次失敗的停止條件。\n",
+    "WORKFLOW.md": "# R010逐步紀錄：全動作規劃\n\n文件ID：DOC-R010-WORKFLOW｜版本：1.1｜日期：2026-11-19｜維護：root｜狀態：規劃完成／已審查及發布檢查；本輪無產圖\n\n本輪只規劃。生成呼叫0、無新raw／人物層／最終格；不建立假attempt冒充實作。步驟原始事件：[workflow-events.jsonl](workflow-events.jsonl)。\n\n| 步驟 | 工作／目的 | 實際輸出與檢查 | 狀態及不足 |\n| --- | --- | --- | --- |\n| R010/S01 | 保留新原話，將目前攻擊定名atk01，登記後續7種動作 | [回饋](../../decisions/FB-052-054-action-planning.md)、[動作索引](../../../action-catalog.json)；idel保留別名，其他動作格數不猜填 | DONE；未把新需求當美術已接受 |\n| R010/S02 | 盤點八方向八相位，分清一般3D與細化雙手資料 | [準備度](READINESS.md)、[逐項hash](checks/readiness-v1.json) | DONE；64組一般幾何檔存在，僅NW/F05有細化空左手審查；新生成準備0格 |\n| R010/S03 | 排里程碑、前置缺口、共用錨點、各動作與三段接續 | [完整規劃](../../../ACTION_PRODUCTION_PLAN.md)；三段分支不刪改現有atk01單段收回尾格 | DONE；精確接點、其他動作時長與幀數在對應實作再定 |\n| R010/S04 | 沿用Astra審查相依與銜接，不重建代理會話 | [實際審查](reviews/ASTRA-production-plan.md)；修正idle全套排序、cast手別、正式時長與連接資料預留 | DONE；規劃可採用，不是新人物圖審查或使用者美術接受 |\n| R010/S05 | 依審查修正、更新根入口／實驗計畫與統一HTML，檢JSON／連結後封存 | [審查變更](REVIEW_CHANGES.md)、[實際檢查](checks/planning-verification.json)、[結果](outcome.json) | DONE；新人物圖0 |\n\n已知改善：新需求有了同一份動作清單，64段與64格分開；先完成atk01並保留單格缺陷，不同時啟動所有動作。尚不足：這是製作規劃，不證明連段自然，也沒有新64格人物成果。後續實際生成須另有已審輸入／有界試驗。\n",
+    "outcome.json": {
+      "id": "R010-OUTCOME-v1",
+      "status": "PLANNING_COMPLETE",
+      "image_calls": 0,
+      "new_character_images": 0,
+      "approved_completed_clips": 0,
+      "requested_actions": [
+        "idle",
+        "atk01",
+        "atk02",
+        "atk03",
+        "move",
+        "dash",
+        "cast",
+        "hurt"
+      ],
+      "next_implementation": "M0baseline corrections and idle anchor; M1 NW atk01 eight-frame sequence, then remaining directions.",
+      "AI_plan_review": "COMPLETED_NO_NEW_ART_ACCEPTANCE",
+      "checks": "checks/planning-verification.json",
+      "art_defects_cleared": false,
+      "known_limits": [
+        "R009boots projectionFAIL",
+        "RIGHTbladeAxisREVIEW",
+        "R008rawBODYlayoutFAIL retained",
+        "OnlyNW/F05detailedLEFT reviewed",
+        "Otheraction framecounts and precise combohandoffs unspecified"
+      ],
+      "cost": null,
+      "skill_files_modified": false,
+      "note": "No new generation permission was requested; the user explicitly requested planning first."
+    }
+  },
+  "R011": {
+    "00_README.md": "# R011：可見階段流程與逐步保存\n\n文件ID：DOC-R011-ENTRY｜版本：1｜日期：2026-11-19｜維護：root｜狀態：工具與檢視完成／產圖0次\n\n本輪回應idle三格提案及每階段可見需求。新增同一viewer內的製作進度、共用階段、事件記錄與快照；以R009真實失敗例展示來源、成品與判讀，以本輪idle提案驗證新記錄路徑。沒有新人物圖。\n\n[使用方式](../../../WORKFLOW_VISIBILITY.md) · [本輪逐步紀錄](WORKFLOW.md) · [idle三格提案](IDLE_THREE_FRAME_TRIAL.md) · [原始回饋](../../decisions/FB-055-stage-visibility.md)\n\n[實際最終檢查](checks/final-verification.json) · [本輪結論](outcome.json)\n",
+    "WORKFLOW.md": "# R011逐步紀錄\n\n文件ID：DOC-R011-WORKFLOW｜版本：2｜日期：2026-11-19｜維護：root｜狀態：COMPLETE／本輪工具與檢視完成，人物新圖0\n\n| 步驟 | 目的與實際工作 | 輸出／檢查 | 狀態 |\n| --- | --- | --- | --- |\n| R011/S01 | 讀現有viewer／事件格式及治理規則，保留原話與三格試案 | [FB-055](../../decisions/FB-055-stage-visibility.md)、[idle提案](IDLE_THREE_FRAME_TRIAL.md)；既有工具缺共用階段／固定收據／涵蓋度檢視 | DONE |\n| R011/S02 | 共用八階段、保留多條狀態，新增可重送記錄器與證據快照 | [規則](../../../WORKFLOW_VISIBILITY.md)、[工具](../../../tools/record_workflow_step.py)；以idle提案實際寫入，無新人物圖 | DONE |\n| R011/S03 | 同一viewer增進度頁，以舊R009為明確歷史案例 | [目前進度閱讀視圖](../../../PRODUCTION_PROGRESS.md)；原話／prompt／raw／圖層／成品與失敗均可追溯 | DONE |\n| R011/S04 | 行為測試、真瀏覽器與沿用Astra檢查並修正 | [19項unittest／4份JS檢查](checks/code-A01/code-checks.json)、[瀏覽器A03 PASS](checks/browser-stage-A03.json)、[審查](reviews/ASTRA-stage-workflow.md) | DONE；不是美術通過 |\n| R011/S05 | 納入使用者追加的動畫位移、地面線與Skill適用檢查 | [FB-056](../../decisions/FB-056-motion-ground-reference.md)、[逐項檢查表](../../../ANIMATION_REVIEW.md)、[技能來源hash](checks/skill-source-receipts.json)；以既有3D八格驗固定地面與pivot | DONE；來源宣告不是實圖量測PASS，世界位移未載入／未套用 |\n\n本輪產圖呼叫0，無新人物raw。程式／資料工具驗證與美術驗收分開。R008～R010既有凍結資料不覆寫。\n\n## 審查、修正與不足\n\n- 初版曾把未做連播的F05算作整段1/8進行中；現正確為0/8未執行。事件也不能自行縮幀數分母，後來單格FAIL會覆蓋舊整段PASS。\n- 整段需完整有序來源manifest、真實格圖／時長、附來源的sequence_playback判讀；不適用不算已看。重曝另列播放表；atk01維持原八相位順序。\n- 封存試驗／完整方向與原始使用者決策範圍分開。最新明確整段否決可撤目前接受計數；現況0/64，沒有新人物候選。\n- 每筆journal可回當時的prompt／raw／原話，A01與A02各自完整列出；來源快照防止日後mutable文件改動破壞追溯。\n- 瀏覽器A01因深連結／疑似舊資源快取未進新頁籤，加入資源版本後修正。A02讀到前一版本的非同步地面疊圖；切換期間隱藏舊基準、標記新版本／格後修正，A03通過。兩份失敗報告仍保存，不當產圖失敗計數。\n- 早期讀檔路徑、patch匹配與Windows內嵌Python引號失敗均未更動人物證據；改用正確路徑、精確patch與既存／保存腳本後繼續。尚未執行新的正式人物QC、遊戲尺寸與動態可讀性，保留待驗。\n\n本輪正在建置記錄機制，軟體實作摘要依實際工具結果回填並標記；idle設計這筆已透過記錄器當場保存，後續人物流程沿用同一筆事件→Markdown收據→進度資料的路徑，不另手填第二份進度。\n",
+    "outcome.json": {
+      "id": "R011-OUTCOME-v1",
+      "status": "WORKFLOW_VIEW_IMPLEMENTED_AND_VERIFIED",
+      "new_image_calls": 0,
+      "new_character_images": 0,
+      "idle_proposed_sources": 3,
+      "idle_final_frames": null,
+      "unit_tests_passed": 19,
+      "browser_PASS": "checks/browser-stage-A03.json",
+      "workflow": "WORKFLOW_VISIBILITY.md",
+      "motion_review": "ANIMATION_REVIEW.md",
+      "owner_new_art_acceptance": "NOT_REVIEWED",
+      "ground_overlay": "Declaredcamera/rootreference;noimagepixelsmoved;notanindependentmeasurementPASS",
+      "world_motion_preview": "NOT_APPLIED;dataunprovided",
+      "old_evidence_preserved": {
+        "R008": 140,
+        "R009": 146,
+        "R010": 17
+      },
+      "skill_files_modified": false,
+      "skill_exchange_export": "NOT_PERFORMED",
+      "next": "M0baselineandNWfullatk01;usenewroundfortheactualartstageevents"
+    }
+  },
+  "R012": {
+    "00_README.md": "# R012：雙靴左右腳的新增回饋與診斷\n\n文件ID：DOC-R012-ENTRY｜版本：1｜日期：2026-11-19｜維護：root｜狀態：複查已記錄／本輪產圖0次\n\n這輪只補記使用者對原R009-V002/NW/F05的雙靴外觀否決，檢查鞋楦內外側與3D導引缺口。原R009及R011已凍結檔不覆寫；回饋附在新輪並連回原圖，不冒充本輪新人物圖。\n\n[原話](../../decisions/FB-057-boot-pair-sidedness.md) · [查核與下一次前置條件](BOOT_PAIR_REVIEW.md) · [Astra判讀](reviews/ASTRA-boot-sidedness.md)\n\n[逐步紀錄](WORKFLOW.md) · [最終檢查](checks/final-verification.json) · [結論](outcome.json)\n",
+    "WORKFLOW.md": "# R012逐步紀錄：鞋別漏檢複查\n\n文件ID：DOC-R012-WORKFLOW｜版本：1｜日期：2026-11-19｜維護：root｜狀態：REVIEW_COMPLETE／本輪產圖0\n\n| 步驟 | 實際工作 | 成果與不足 |\n| --- | --- | --- |\n| S01 | 綁定使用者原話與剛開啟R009-V002/NW/F05的hash | [FB-057](../../decisions/FB-057-boot-pair-sidedness.md)，只否決雙靴外觀，不擴到動作與雙手 |\n| S02 | root／既有Astra看final、A01／A02 raw、舊方靴；查prompt、tile映射與rig／mesh | [查核](BOOT_PAIR_REVIEW.md)及[原始審查](reviews/ASTRA-boot-sidedness.md)：成對FAIL、各鞋側別UNKNOWN；同形方塊無左右鞋楦證據 |\n| S03 | 使用同一記錄器保存原始圖片／prompt／回饋與review快照，再追加新事件 | [事件](workflow-events.jsonl)、[Markdown收據](steps/R012-NW-F05-BOOT-PAIR-REVIEW-001.md)；不修改R009原檔 |\n| S04 | 新回饋按原成品hash附到進度頁，原判讀另存；更新目前方法0.16與足部檢查項 | [回饋可見檢查](checks/amendment-visibility.json)；新事件在原範例只出現一次，完整接受方向仍0 |\n\n改善：把左右鞋本體／成對辨識從接腿與投影獨立出來，保留使用者判讀和團隊UNKNOWN的不同範圍。不足：尚無新非對稱鞋楦導引，也沒有修好雙靴或完成新動畫。下一步需先補足部模型與獨立側別證據，不再只強化prompt的L/R標籤。\n",
+    "outcome.json": {
+      "id": "R012-OUTCOME-v1",
+      "status": "SCOPED_OWNER_REJECTION_RECORDED",
+      "subject": "R009-V002/NW/F05",
+      "pair_readability": "FAIL",
+      "left_shoe_anatomical_side": "UNKNOWN",
+      "right_shoe_anatomical_side": "UNKNOWN",
+      "new_image_calls": 0,
+      "generation_retry_reset": false,
+      "motion_hands_reassessed": false,
+      "method_version": "0.16",
+      "next": "Create anatomically distinguishable left/right foot lasts and validate projected pair before any new bounded generation trial."
+    }
+  },
+  "R013": {
+    "00_README.md": "# R013：非對稱左右鞋楦的新導引試產\n\n文件ID：DOC-R013-ENTRY｜版本：2｜日期：2026-11-19｜維護：root｜審查：同一Astra｜狀態：2次真實回圖與V003局部修復完成；單格試產／使用者未審\n\n使用者詢問修好了嗎；上一輪只有診斷，沒有新圖。本輪開始實作新的左右鞋楦，沿同一F05踝位／腿姿與NW鏡頭投影；正式人物由同一Luna做真實產圖，未用程序渲染當成成品。\n\n與R009的差異是新的實際非對稱3D edit target及無鞋的風格參考，不是替舊prompt換輪次重跑。兩次新呼叫為上限，原判準不放寬，R009失敗與上限照留。\n\n[新契約](contracts/trial-v1.json) · [導引建置](checks/guide-build.json) · [實際guide](guides/boot-pair-edit-target.png) · [左右鞋楦多視角](guides/paired-lasts-multiview.png) · [Astra](reviews/ASTRA-asymmetric-boot-guide.md)\n\n\n最新實圖：[R013-V003／NW／F05](http://127.0.0.1:8765/viewer/#version=R013-V003&direction=NW&frame=0&inspection=final)。左右配對鞋型有支持、後脛局部接縫可用；投影殘差、微小材質痕及自動fringe旗標保留。尚無完整八格動畫。\n\n[逐步流程](WORKFLOW.md) · [統計](STATISTICS.md) · [改善與不足](ASSESSMENT.md) · [整體結果](outcome.json) · [原始審查來源](review.json)。\n",
+    "WORKFLOW.md": "# R013逐步紀錄：新鞋楦導引與真實人物鞋圖\n\n文件ID：DOC-R013-WORKFLOW｜版本：2｜日期：2026-11-19｜維護：root｜狀態：兩次回圖及局部重接完成，本機網頁驗證PASS；單格試產未驗收\n\n使用者詢問「好了嗎」時，原案只有診斷而未修鞋。本輪才開始真正的新導引及產圖，沒有把前輪紀錄當完成修正。\n\n| 步驟 | 實際工作 | 輸出／改善與不足 |\n| --- | --- | --- |\n| S01 | 回讀R012否決、F05 rig／mesh、原相機與採用ROI | 原兩個8頂點方靴沒有手性；保留腿與相機、圖層合成來源 |\n| S02 | 以足前向／內側／向上建立一對非對稱鞋楦，沿原脛軸作shaft | 每鞋227頂點；內側鞋腰與拇趾側可對照；原生重投影627tile；只是導引不是最終人物 |\n| S03 | root查出未送出的首稿TOP方向／標題反向、低解析鋸齒與面繞序風險，保存舊稿後修正 | [舊稿](history/guide-draft-v1)、[實際導引](guides/boot-pair-edit-target.png)；模型signedvolume正值、形狀平滑，不以色標證明鞋別 |\n| S04 | 同一Astra實看無標記／多視角／全身後准許單張試產，凍結原位殘差 | [複核](reviews/ASTRA-asymmetric-boot-guide.md)；後鞋一固定x代理約+11.8成品px，未宣告同位置PASS |\n| S05 | root凍結新prompt、三種參考角色、最多2次新呼叫；同一Luna執行1次 | [A01raw](attempts/R013-NW-F05-PAIRED-BOOTS-A01/raw.png)、[prompt](attempts/R013-NW-F05-PAIRED-BOOTS-A01/prompt.txt)；190.4秒真回圖，底層影像模型未知 |\n| S06 | 重用固定tile反向映射／ROI替換，五正式2D層從新透明畫布合成 | [V001](composites/R013-V001/NW-F05.png)、[配方](composites/R013-V001/NW-F05.json)、[來源／重播](checks/R013-V001/clean-export-and-replay.json)；區外0、重播0、guide0、裁切旗標0 |\n| S07 | root及同一Astra複查raw與成品、左右鞋／投影／接縫／深淺底；報舊代理、新guide及實際raw數值 | [圖像邊界／接縫列](checks/boot-boundary-and-seams-A01.json)；原始像素而非骨點／承重，審查完成後追加 |\n\n補丁外的主斬／雙手不改。新圖只代表NW/F05這一格，沒有宣稱完整8格或8方向完成。每次來源／guide／prompt／最終分層與原失敗皆保留。呼叫回圖、技術可重播與人眼美術判斷分開。\n\n\n## 最終兩步與實測結論\n\nS08：A02僅採指定小腿區，前脛8→3px改善、後脛14→11px仍FAIL；原參考帶曾混入舊鞋面，產前更正後才耗用最後一call。\n\nS09：依Astra確認的乾淨小腿來源逐列移貼6列，左側4px混合，重接原缺口；僅85像素改動，新增生成0次。V003在深淺底沒有雙輪廓／透明楔形，局部可用；高倍材質小痕與原投影殘差照留。\n\n[V003成品](composites/R013-V003/NW-F05.png) · [來源片段座標](checks/R013-V003/source-strip-provenance.json) · [實圖複核](reviews/ASTRA-boots-V003-source-rejoin.md) · [統計](STATISTICS.md) · [改善與不足](ASSESSMENT.md)。使用者未審新圖，尚未做完整連播。\n\n\n## 可讀流程圖與網頁驗證\n\n```mermaid\nflowchart LR\n  s1[\"1｜回讀雙鞋否決與原rig\"]\n  s2[\"2｜非對稱左右鞋楦導引\"]\n  s3[\"3｜Astra查guide與凍結prompt\"]\n  s4[\"4｜Luna回圖A01\"]\n  s5[\"5｜純2D組層與接縫FAIL\"]\n  s6[\"6｜乾淨calf參考與A02\"]\n  s7[\"7｜局部採用後脛仍FAIL\"]\n  s8[\"8｜6列來源重接新增生成0\"]\n  s9[\"9｜Astra實圖與網頁驗證\"]\n  s1 --> s2\n  s2 --> s3\n  s3 --> s4\n  s4 --> s5\n  s5 --> s6\n  s6 --> s7\n  s7 --> s8\n  s8 --> s9\n```\n\nS10：實際瀏覽器驗證新版F05、6正式層、9檢視影像、20來源連結、3D網格拖曳與手機版顯示，JavaScript錯誤0。[原始結果](checks/browser-final-art-A01.json)。本輪只封存單格試產，不是整段動畫完成或美術接受。\n",
+    "STATISTICS.md": "# R013產圖與修正統計\n\n文件ID：DOC-R013-STATISTICS｜版本：1｜日期：2026-11-19｜維護：root｜範圍：一個NW/F05雙靴情境\n\n| 項目 | 實際結果 | 分母與限制 |\n| --- | --- | --- |\n| 產圖 | 2次呼叫，2張回圖，0次完成但無圖；耗時合計366.0秒 | 同一Luna內建產圖，A01鞋型＋A02局部calf，不是兩個完成格；底層影像模型未公開 |\n| 合成 | V001／V002／V003共3修訂，仍只有1個邏輯格 | V003是零生成來源片段組合，不灌為第三次產圖 |\n| A01 | 左右鞋配對有中等支持、鞋底右下斜勢恢復 | 前／後脛收窄8／14px，成品接縫FAIL |\n| A02 | 前脛缺寬8→3px | 後脛14→11px仍FAIL；兩個calf band外0像素改動，A01鞋型保留 |\n| V003 | 後脛尖角／半透明楔形閉合，局部重接可用 | 只85像素改動；高倍仍有數像素材質痕；不是整格／全方向已驗收 |\n| 來源／重播 | 三版新透明畫布只讀正式2D層；guide像素0，重播全RGBA差異0，原靴ROI外0 | V001／2各5層，V003多一個既有AI來源片段層；正式層與全部mask保留 |\n| 使用者人工 | 新R013尚未審圖 | 不填0人工缺陷，不把R009原雙靴否決移成新圖人工判決 |\n| 完整動畫 | 0段完成驗收，0/8方向 | 本例F05單格，不製造重複格填滿動畫 |\n\n自動QC以2份raw＋3份合成、共5個唯一PNG去重：edge-clip 0/5、stray-fragment 2/5、matte-residue 0/5、edge-fringe 3/5。stray是兩件分離靴子的raw工作圖；三份合成fringe啟發式仍保留，不宣稱全圖QC全過。[完整工具輸出／設定／source綁定](checks/technical-A03/report.json)。\n\n固定x、alpha≥160的工作圖下緣：原前[670,712,718]→A01[691,717,733]；原後[733,771,776]→A01[736,752,804]，首末差+42／+68。最大相對原圖約8個成品像素。它們是輪廓代理而非腳骨／承重；新鞋楦實際形狀和原方靴不同，殘差保留為REVIEW，沒有因新guide存在就改PASS。[實際數值及接縫](checks/boot-boundary-and-seams-A01.json)。\n\n兩次raw的精確call output來源hash已核對；prompt原稿、Luna回報與工具事件全部保留，逐字差異依[技術來源報告](checks/technical-A03/report.json)如實列示，不以執行代理名冒充底層影像模型。這是新導引與多步修復的一個探索案例，不能歸因某一句prompt或報八方向一般成功率。\n\n本機網頁A01實測PASS：6層、9張檢視影像解碼、20來源連結、3D拖曳、手機版無水平溢出、JS錯誤0。[瀏覽器紀錄](checks/browser-final-art-A01.json)。只驗證顯示與連結，不代替美術判斷。\n",
+    "ASSESSMENT.md": "# R013步驟改善與不足\n\n文件ID：DOC-R013-ASSESSMENT｜版本：1｜日期：2026-11-19｜維護：root｜審查：Astra｜分類：本機試產\n\n| 步驟 | 支持的改善 | 不足／保留 |\n| --- | --- | --- |\n| 實際非對稱鞋楦 | 無標記圖即可見前靴外緣與後靴內腰差異，多視角支持左右配對；比同形方塊多了可驗證形狀資訊 | 近似鞋楦不是醫學真值；新舊輪廓固定x代理有殘差，部分點落出新輪廓 |\n| A01真實重畫 | 原圖與成品有成對讀法，鞋底恢復右下斜勢；不再只靠L/R文字 | 軀幹／小腿像素表面寬度與guide shaft不匹配，8／14px接縫；正確骨點不足以保證部件體積銜接 |\n| A02局部重畫 | 前脛缺寬8→3px，保留A01腳型；原錯鞋面混入參考帶被Astra產前抓出並清除 | 後脛14→11px，仍FAIL；此呼叫未單獨解決所有接縫，不升格為完整成功 |\n| 六列來源片段重接 | 0新生成、只85像素，尖角與半透明楔形閉合、無雙重外輪廓；來源／位移可重播 | 放大仍有數像素偏平材質紋理；整格尺度不顯眼，保留為已知小痕，不宣稱全圖零瑕疵 |\n| 團隊自檢 | 先抓原始guide視角標題、面繞序、接縫與舊鞋參考污染，均保存草稿／失敗 | 非盲測、單格探索；正式8方向成功率未測；原RIGHT刃柄軸及BODY後見校準限制仍在 |\n\n新版能支持的是這一格鞋子配對與局部接縫的改善。投影圖像採樣殘差、實際遊戲尺寸與完整動態可讀性尚未清除；使用者尚未審新圖。沒有改Skill，也沒有把專案試驗當一般成功率證據。\n",
+    "outcome.json": {
+      "id": "R013-OUTCOME-v1",
+      "recorded_at_utc": "2026-11-19T06:04:19.602744+00:00",
+      "status": "SCOPED_SHOE_AND_CALF_REPAIR_PROTOTYPE_NOT_FINAL_ACCEPTANCE",
+      "subject": "R013-V003/NW/F05",
+      "method_version_used": "0.16",
+      "new_image_calls": 2,
+      "raw_returned": 2,
+      "no_image_calls": 0,
+      "elapsed_generation_seconds": 366.039266,
+      "logical_frame_cases": 1,
+      "composite_revisions": 3,
+      "formal_layers_in_latest": 6,
+      "zero_generation_rejoin_changed_pixels": 85,
+      "backing_image_model": null,
+      "backing_image_model_reason": "not exposed by actual tool",
+      "submitted_prompt_exact_matches_authored": {
+        "R013-NW-F05-CALF-JOINS-A02": false,
+        "R013-NW-F05-PAIRED-BOOTS-A01": false
+      },
+      "exact_call_raw_source_hash_matches": true,
+      "pair_visual_verdict": "SUPPORTED_MEDIUM_CONFIDENCE",
+      "rear_calf_seam": "LOCAL_REPAIR_USABLE",
+      "projection_sampling_residual": "REVIEW",
+      "replay_RGBA_difference_pixels": 0,
+      "guide_raster_reads_in_final": 0,
+      "browser": "A01_PASS",
+      "owner_acceptance": "NOT_REVIEWED",
+      "accepted_full_direction_clips": 0,
+      "retained_limits": [
+        "Tiny enlarged calf texture join mark.",
+        "Final composites edge-fringe heuristic flags remain.",
+        "Inherited right-arm blade/handle axis REVIEW remains.",
+        "Inherited BODY raw-layout FAIL and posthoc fitting remain.",
+        "One F05 only; actual NW eight-frame animation and other directions not completed."
+      ],
+      "old_frozen_rounds": {
+        "R008": {
+          "unchanged_files": 140,
+          "status": "PASS"
+        },
+        "R009": {
+          "unchanged_files": 146,
+          "status": "PASS"
+        },
+        "R010": {
+          "unchanged_files": 17,
+          "status": "PASS"
+        },
+        "R011": {
+          "unchanged_files": 39,
+          "status": "PASS"
+        },
+        "R012": {
+          "unchanged_files": 25,
+          "status": "PASS"
+        }
+      },
+      "Skill_modified": false,
+      "Skill_evidence_export": "NOT_DONE",
+      "next": "Preserve this scoped repair and use the new paired-last plus calf-boundary constraints in the next NW8 trial; retain per-phase steps and test actual sequence registration/ground/loop before seven further directions."
+    }
+  },
+  "R014": {
+    "00_README.md": "# R014：NW atk01八格完整試作\n\n文件ID：DOC-R014-ENTRY｜版本：2｜日期：2026-11-20｜維護：root｜審查：同一Astra｜狀態：COMPOSITED_8／ART_REVIEW／使用者NOT_REVIEWED｜分類：本機實驗\n\n[最新V007統一網頁](http://127.0.0.1:8765/viewer/#version=R014-V007&direction=NW&frame=0&inspection=final)可逐格、播放、看圖層及線稿色塊。八相位完整、APNG745ms，F05保留R013、F08明確重用F01。新六相位有完整RIGHT來源，不把FULL可見分片冒充隱藏層。\n\n原生右手細節UNKNOWN、部分鞋別／柄軸、F06護手近空手、回收偏急及F01微肩緣台階仍列REVIEW，不宣稱全美術驗收。來源重播／網頁通過不是人體正確率。\n\n[逐步流程](WORKFLOW.md) · [成功／失敗統計](STATISTICS.md) · [改善與不足](ASSESSMENT.md) · [實際審查](reviews/ASTRA-final-NW-eight.md) · [序列來源](composites/R014-V007/sequence.json) · [call原稿／來源](checks/final-call-provenance.json) · [結果](outcome.json)。\n",
+    "WORKFLOW.md": "# R014逐步工作流程\n\n文件ID：DOC-R014-WORKFLOW｜版本：2｜狀態：八格試作已組合／整段REVIEW｜日期：2026-11-20｜維護：root｜美術接受：使用者\n\n```mermaid\nflowchart LR\n  a[\"1｜凍結NW八相位與來源\"]\n  b[\"2｜沿用掌指與鞋楦建guide\"]\n  c[\"3｜Astra查相位遮擋\"]\n  d[\"4｜Luna產BODY與完整右臂劍\"]\n  e[\"5｜固定格切層與座標登錄\"]\n  f[\"6｜逐格純2D合成與查缺陷\"]\n  g[\"7｜有界局部修正\"]\n  h[\"8｜連播定位地面首尾檢查\"]\n  i[\"9｜同網頁與凍結紀錄\"]\n  a --> b\n  b --> c\n  c --> d\n  d --> e\n  e --> f\n  f --> g\n  g --> h\n  h --> i\n```\n\nS01：回讀目前方法0.16、timeline745ms、R013修鞋／R008左掌框架與產圖來源。\n\nS02：右臂／劍與身體腿姿沿R004-V05；空左臂由中立FK平順取70/90/105/110/110/112/85/70度肘屈、肩extension20/abduction20、腕與額外roll0。R013鞋楦按踝位移植、shaft沿新脛軸且加寬接腿；僅導引不是美術或人體真值。F05正式圖保持原樣。\n\n待實際執行逐步追加，未生成不得寫成功。原圖尺寸不預先假設；圖集若無法按3×2等分正方格即停止切圖診斷。\n\n\nS03–S05實測：BODY與RIGHT各回圖一張，1536×1024真RGBA。BODY姿勢可分但三格左手別UNKNOWN；RIGHT獨立部件被放大1.71–2.53倍並改肘形／加肩甲，原位V001八格組合保留為FAIL，不逐骨縮放。灰霧疑慮經真alpha深淺底排除大片可見雲，保留alpha微值。S06：按Astra實圖建議，改做一次整身上下文FULL六格；完整隱藏2D部件仍另列缺件，不以可見拆層冒充原完整層契約通過。\n\n[初輪複核](reviews/ASTRA-initial-atlas-and-context.md) · [失敗八格](previews/R014-V001/NW-contact-light.png) · [介入契約](contracts/context-intervention-v1.json)。\n\n\n## S07至S18：實際執行與成果\n\n| 步驟 | 實際工作與輸出 | 改善／不足 |\n| --- | --- | --- |\n| S07 | 帶純洋紅BODY上下文、完整RIGHT在其前，實際回圖一次 | 肢體比例／舉肘改善，肩甲不混層；與BODY有清楚責任邊界 |\n| S08 | 既有shared key_magenta(90,160)，保留raw/去色mask/每格來源；282殘紫點中240以同材質鄰近RGB回貼 | 原alpha不變，42點保留；不是用放寬閾值剃掉刀刃 |\n| S09 | 高解析RIGHT近景無圖失敗；LEFT近景真回圖；原96crop→512detail→原位96逆映射 | 只採新舊skin輪廓union+2px；F06新LEFT不用；RIGHT證據缺口不隱藏 |\n| S10 | 新BODY同scale .8631857661890189，依後鞋heel/sole圖像代理平移；RIGHT以實際袖根／遠肩甲代理整層平移 | 代理與真肩／真踝分開；原布局FAIL、前後差異與不確定度保留 |\n| S11 | F06用F05 BODY+LEFT+靴+後脛修補來源保持95ms，新RIGHT隨揮 | 不再讓前腳滑走；原細小lean變化省略，作明確采樣修訂 |\n| S12 | 本格Z分類擴到實際RIGHT輪廓，前後拆片；final重新建立透明畫布，只讀AI正式層 | 完整源、alpha可見mask、登錄座標與重播報告皆留；guide不是最終RGB |\n| S13 | 依實際BODY肩緣遮掉F06錯露袖帽，F01游離點局部清除 | V005/6/7逐次留存，區外0；F01微台階、部件殘紫、握手近護臂保留REVIEW |\n| S14 | 8個1254 PNG、4×2原尺寸圖集、512 review strip、GIF及精準APNG | F05原圖不變、F08=F01，7份unique PNG；APNG745ms，GIF有10ms量化 |\n| S15 | 全8格跑原有edge/stray/matte/fringe/region-fill/sequence/anchor/grid/flat-cut/ground工具 | 非全過；fringe、anchor代理flag保留與相位解釋；後右鞋代理對參考差0不當骨架合格 |\n| S16 | 真瀏覽器逐格、44檢視影像、43來源連結、8hash、F06新guide、手機版、真2循環 | 修排程後750.3/747.5ms；APNG精確745，非遊戲引擎效能保證 |\n| S17 | 整合MD→同一HTML、逐步journal及immutable evidence snapshots | 部分stage摘要是整合時追加，實際call時間仍看execution，不回填假時間 |\n| S18 | 本機校驗清單／checkpoint封存、演化事件；不修改Skill或匯出 | 保存不等於使用者接受；下一方向／其他動作仍未生成 |\n\n### 本輪的最短回放路徑\n\n[V007序列與來源](composites/R014-V007/sequence.json) · [八格淺底](previews/R014-V007/NW-contact-light.png) · [深底](previews/R014-V007/NW-contact-dark.png) · [精準APNG](previews/R014-V007/NW-cycle.apng) · [原尺寸圖集](composites/R014-V007/NW-spritesheet-4x2.png) · [統計](STATISTICS.md) · [步驟改善與不足](ASSESSMENT.md) · [最終Astra判讀](reviews/ASTRA-final-NW-eight.md) · [工具問題](checks/execution-incidents.md)。\n\n未採用的FULL路徑V002、獨立層FAIL V001、未修手基準V003和後續V004/5/6均可在同一viewer選。所有attempt prompt/inputs/request/events/stderr/response/execution/raw、formal layers、mask、轉換與來源點都有保存。高解析RIGHT無圖不造raw占位。底層影像模型未公開。\n\n\n最後補充：F06 dropdown保留「原始F06」色塊／線稿對照，採用的BODY hold見同格可旋轉3D及[採用色塊](guides/variants/F06-body-hold.png)。[飽和青藍底全8格](previews/R014-V007/NW-contact-saturated-teal.png)供edge-fringe複核；[128畫布縮圖](previews/R014-V007/NW-thumbnail-canvas128.png)是小尺寸預覽，實際遊戲尺寸仍未提供，不據此宣稱runtime legibility合格。\n",
+    "STATISTICS.md": "# R014 NW八格的實際統計\n\n文件ID：DOC-R014-STATISTICS｜版本：1｜日期：2026-11-20｜維護：root｜範圍：atk01/NW八個邏輯相位\n\n| 類別 | 實際數值 | 分母／限制 |\n| --- | --- | --- |\n| 產圖工具 | 6次已執行呼叫，5張raw回圖，1次無圖 | 無圖是RIGHT近景input moderation violence，錯誤原文及request ID保留，未重送；不是6張成品 |\n| 工具回圖率 | 5/6（83.3%） | 只代表有PNG，不代表人體或美術成功 |\n| 生成耗時 | 1155.702秒 | 逐job elapsed相加，非總人工作業時長；實際費用未公開，留null |\n| 最終邏輯格 | 8格，7份唯一最終PNG | F08明確重用F01；F05保留R013；新六相位並非六次獨立呼叫 |\n| 合成演化 | V001至V007共7修訂 | 同一8格情境的修訂，不能灌成56個成功格 |\n| 原分層初輪 | RIGHT atlas六格比例／肘形／肩甲FAIL | 零通過初輪RIGHT來源；BODY3格手別UNKNOWN。不是完整分層方法的一般失敗率 |\n| 上下文介入 | FULL一次、keyedRIGHT一次，後者接近guide且保留完整來源 | FULL的待機遮擋與F06跨距不合，未直接當最終；LEFT細節另回圖一次 |\n| 局部來源copy | 240/282殘紫點作RGB來源回貼，42點保留 | 未改輪廓alpha，未把刀身真邊緣當背景剃掉 |\n| 原始／程式QC | technical-A01：29唯一raw/歷史合成，edge1、stray7、matte0、fringe28有旗標 | 這個截止只含當時V001–V004，不與最後8格混分母 |\n| 最後8格QC | edge-clip0/8、stray0/8、matte0/8、region-fill0/8旗標；edge-fringe8/8旗標保留 | 7唯一PNG、8曝光，非全部程式檢查全過 |\n| anchor-drift | 5/8被通用圖像底部代理旗標 | 前踏/抬腳/弓步改變可見底部重心；原數值不清掉，不以此推真骨盆；與固定pivot分項 |\n| 地面／定位 | 後右鞋heel/sole圖像代理X/Y對F05差0；8格ground-proxy全395/395 | 該代理曾用於登錄，屬重測不是獨立解剖證明。世界原點投影不是所有腳同一Y |\n| sequence-qc | 8/8有內容、edge_touch0，scaleCV=.0423，heightCV=.1938 | 未給限制的原工具只報數字，不把exit0當品質PASS；phase變化保留 |\n| 原生逐格AI審查 | 同一Astra檢視8格與連續相位 | 非盲測，人類新圖審閱尚未進行；RIGHT6新姿勢手別UNKNOWN不列成功 |\n| 人類使用者檢查 | 新R014審閱0格；缺陷數未測 | 不填0個人工缺陷；FB-057舊鞋否決留在R012，不移成新圖的已接受 |\n| 動畫時長 | HTML/APNG宣告745ms，APNG逐格實讀總745ms | GIF格式10ms量化，不能把GIF說成精準745ms |\n| 網頁實測 | 8張正式hash、44檢視圖、43來源連結、手機版無水平溢出、JS錯誤0 | 實際播放18次相位轉換，排程改良後兩循環750.3/747.5ms；非遊戲引擎效能 |\n| 正式接受 | 0段使用者驗收完成 | 製作與可播放已完成，整段美術維持REVIEW |\n\n[全部call來源與prompt比對](checks/final-call-provenance.json) · [歷史QC原始輸出](checks/technical-A01/report.json) · [最後8格QC](checks/selected-V007-A01/report.json) · [瀏覽器實測](checks/browser-NW-eight-A03.json)。底層影像模型未公開；Luna是請求的執行代理，不能當影像模型名。本輪多因素逐步修復，沒有受控A/B因果比較或8方向成功率。\n",
+    "ASSESSMENT.md": "# R014哪一步改善、哪一步仍不足\n\n文件ID：DOC-R014-ASSESSMENT｜版本：1｜日期：2026-11-20｜維護：root｜分類：本機試產，不是Skill一般收益證據\n\n| 步驟 | 實測改善 | 不足／下一步 |\n| --- | --- | --- |\n| 共享8相位及固定格圖集 | 由單格走到可讀的完整揮砍；F08重用使首尾同圖 | 只NW；其他7向、idle/move/dash/atk02/03/cast/hurt都未生成 |\n| 獨立BODY/RIGHT | 來源可拆驗、保留完整隱藏臂劍 | 孤立RIGHT被放大1.71–2.53倍並改肘/加肩甲；原位V001 FAIL，不能縮骨硬救 |\n| FULL上下文 | 完整人物約束讓比例和肩握點改善 | 仍改了待機遮擋，F06兩手接近與跨距偏大；未直接取代分層交付 |\n| 洋紅BODY上下文＋完整RIGHT在前 | 同時保有整體尺度與未遮擋源，比孤肢容易核對；肩甲不再重複 | 單色去除不能唯一還原半透明邊緣，282殘紫點；六手原生太小，手別UNKNOWN |\n| 高解析手源 | LEFT-F02/F04/F06的指甲/掌背/拇指根可判，局部貼回保持腕向 | F01/F03/F07因遮疊仍UNKNOWN；RIGHT近景被工具拒絕無圖。不能用放大舊圖當新增證據 |\n| 常數尺度／整層登錄 | 六格新BODY用同一scale .8631857661890189；肩袖代理只整層平移，不縮臂縮劍 | 原raw布局FAIL保留，heel代理被擬合不算獨立人體證明；真關節、完整2D→3D骨長反推未測 |\n| F06 bodyhold | 保留F05已踩穩的腳、正確LEFT與修靴，只讓新RIGHT下揮；前足不再滑走 | 省略原微小軀幹lean；護手靠左護臂，回收至F07仍急，後續可加曝光/相位但本輪沒有偷改8格時間 |\n| 真實輪廓遮擋修補 | F06袖帽突塊閉合，F01游離灰點清除，完整來源不改，區外RGBA0 | F01肩緣還有5px小台階；42個真部件邊的紫污染不刪，fringe旗標保留 |\n| 純2D新透明畫布 | 最後逐格只讀正式AI來源，0guide raster，重播一致；圖層/遮罩/座標保留 | 純淨來源與可重播不等於解剖正確或美術接受 |\n| 連播／Web實測 | 真實8格與745ms APNG、sourcehash/連結/手機版皆驗證；deadline排程減少累積延遲 | 實際遊戲尺寸/引擎位移/碰撞中心未提供；縮小可讀性與完整鞋別未達正式接受 |\n| 紀錄時效 | attempt request/events/execution完成時自動留UTC；每版/每步留原始與失敗 | 部分canonical stage摘要在整合時才追加，時間如實保留；後續可把原始call完成自動映射stage，減少看板延遲 |\n\n本輪沒有修改Skill，也沒有匯出或採用Skill證據包。完整專案與本輪來源先保存在本機；後續優化須保留來源crosswalk與雜湊，另依既有developing-eval格式選取／受檢，不把本案試產當一般正確率。\n",
+    "outcome.json": {
+      "id": "R014-OUTCOME-v1",
+      "recorded_at_utc": "2026-11-20T04:41:11.624586+00:00",
+      "status": "NW8_PROTOTYPE_DELIVERED_ART_REVIEW_NOT_OWNER_ACCEPTED",
+      "version": "R014-V007",
+      "action": "atk01",
+      "direction": "NW",
+      "logical_frames": 8,
+      "unique_final_images": 7,
+      "total_duration_ms": 745,
+      "requested_image_calls": 6,
+      "raw_returned": 5,
+      "no_image_calls": 1,
+      "composite_revisions": 7,
+      "same_Luna_session": true,
+      "same_Astra_reviewer": true,
+      "backing_image_model": null,
+      "actual_cost": null,
+      "F05_source_byte_identical": true,
+      "F08_F01_byte_identical": true,
+      "full_new_RIGHT_sources_retained": 6,
+      "source_RIGHT_anatomical_hand_side": "UNKNOWN",
+      "partial_LEFT_support": [
+        "F02",
+        "F04"
+      ],
+      "LEFT_source_F01_F03_F07": "UNKNOWN",
+      "F06_LEFT": "retainedF05",
+      "body_constant_scale": 0.8631857661890189,
+      "actual_pivot_canonical": [
+        627.0,
+        959.7679596858778
+      ],
+      "replay_RGBA_difference": 0,
+      "guide_raster_reads": 0,
+      "selected_checks": "evidence/experiments/R014/checks/selected-V007-A01/report.json",
+      "browser": "A03_PASS",
+      "canonical_APNG_duration_ms": 745,
+      "browser_measured_cycle_ms": [
+        750.3,
+        747.5
+      ],
+      "art_review": "REVIEW",
+      "owner_acceptance": "NOT_REVIEWED",
+      "accepted_full_direction_clips": 0,
+      "retained_flaws": [
+        "RIGHT6newposeshandshapeandhilt/pommel/axisnotindependentlyresolved",
+        "42sourcepurpleedgepixelsretainalpha",
+        "edge-fringe8/8flags",
+        "genericanchor5/8flagsinterpretedwithphase",
+        "F06guardnearLEFTbracer",
+        "F06toF07recoveryabrupt",
+        "F01shoulder5pxmicrostep",
+        "pairedshoelastindependentpixelprooflimited",
+        "inheritedF05rawlayout/axis/bootprojectionlimits"
+      ],
+      "world_displacement": "runtimeowned;enginevectorunprovided/notapplied",
+      "collision_center": "UNKNOWN",
+      "full2Dto3Danatomical_skeleton_reconstruction": "NOT_RUN",
+      "Skill_modified": false,
+      "Skill_export": "NOT_DONE",
+      "source_bundle_status": "LOCAL_FROZEN_C001",
+      "next": "ReviewthisNW8prototypeagainstknownflaws;noother7directionsorotheractionsclaimedcomplete.",
+      "checkpoint": "evidence/experiments/R014/checkpoints/C001/inventory.json"
+    }
+  },
+  "R015": {
+    "00_README.md": "# R015：atk01 八方向試產整合\n\n文件ID：DOC-R015-ENTRY｜版本1.2｜2026-11-20｜維護root｜審查同一Astra｜狀態TRIAL_COMPLETE／ART REVIEW｜使用者接受NOT_REVIEWED。\n\n[統一網頁R015-V001](http://127.0.0.1:8765/viewer/#version=R015-V001&direction=SE&frame=0&inspection=final)：每向八格，可看逐格、連播、正式圖層、完整來源、色塊、線稿與3D。七個新方向56格；NW沿用R014-V007八格。每向745ms、F06身體沿F05、F08同F01。\n\n[逐步流程與演進](WORKFLOW.md) · [統計](STATISTICS.md) · [方法評估](ASSESSMENT.md) · [選版契約](contracts/selected-directions-v1.json) · [最終Astra](reviews/ASTRA-final-eight-directions.md) · [64格manifest](composites/R015-V001/all-frames-manifest.json) · [原尺寸圖集輸出](exports/R015-V001/atlas.json) · [本機封存清單](checkpoints/C001/inventory.json)。\n\n原圖18份、所有提示詞、mask與失敗版本均保留；有回圖不等於美術通過。手指／鞋別UNKNOWN及各向接縫／足距／回收等REVIEW見選版契約。Skill尚未修改或匯出。後續更正應開新輪並引用本C001，不覆寫封存。\n",
+    "WORKFLOW.md": "# R015七方向逐步流程\n\n文件ID：DOC-R015-WORKFLOW｜版本：1｜日期：2026-11-20｜維護：root｜狀態：IN_PROGRESS／逐步追加｜美術接受：使用者\n\n```mermaid\nflowchart LR\n a[\"1｜凍結共用八相位\"]\n b[\"2｜七相機與裁切包絡\"]\n c[\"3｜SE先試BODY及完整RIGHT\"]\n d[\"4｜逐向來源審查與登錄\"]\n e[\"5｜深度分片純2D合成\"]\n f[\"6｜有界局部修正\"]\n g[\"7｜八格播放與定位QC\"]\n h[\"8｜統一網頁及封存\"]\n a --> b\n b --> c\n c --> d\n d --> e\n e --> f\n f --> g\n g --> h\n```\n\nS01：回讀R014實際投入／FAIL／UNKNOWN，沿用同一Luna/Astra及共享方法0.16；NW保持凍結。\n\nS02：載入同一組R014網格，F06用已存在BODYhold variant；N/NE/E/SE/S/SW/W只換yaw，pitch30/尺度/pivot相同。完整RIGHT和BODY逐像素Z保存。BODY六格(F01/02/03/04/05/07)；RIGHT七格(F01..07)。RIGHT四乘二、每格384×512工作窗，同一方向全部用相同x0，先量全身＋完整臂劍聯集及12px餘裕；不是按各格bbox裁圖。逆映射只作等比＋固定crop原點。\n\n後續每個call的原稿／有序參考／UTC／結果都留在attempt，完成或失敗即記錄，再追加每格來源與合成步驟。手別、幾何、機器旗標與使用者接受分項；未執行不填成功。\n# 逐步執行補記（同一工作檔，原始契約另行凍結）\n\n以下記錄實際方法演進；每次原圖、遮罩、座標和輸出各有獨立檔案，舊版不覆寫。當下仍在產圖的方向，不能由已完成的SE結果推定完成。\n\n| 步驟 | 實際做法與中間產物 | 本輪已知改善／限制 |\n| --- | --- | --- |\n| 1 鎖定動作 | `contracts/production-v1.json`、共用八格mesh、同一745ms相位 | F06統一採F05身體hold加獨立右臂；F08重用F01。沒有各向自行改動作。 |\n| 2 轉相機 | `model/camera.json`、各向各格`color-shading/lineart/depth-ids/landmarks` | 正交pitch30度，真實換yaw；不鏡射，遮擋每格算。右手proxy不證明解剖。 |\n| 3 定圖集 | BODY六格3×2；完整RIGHT七格4×2 | BODY第六格F07、RIGHT第六格F06；以ID對應。RIGHT384×512固定矩形裁切，各向只有一個x0。 |\n| 4 寫提示詞與預審 | `attempts/*/prompt.txt`、`inputs.json`、`reviews/ASTRA-preflight-SE.md` | 輸入逐一記hash與用途；正面只引臉髮，材料參考不授予姿勢權威。 |\n| 5 Luna串行產圖 | `request/submitted-wrapper/events/execution/response/raw` | 沿用同一session，單次只一圖，錯誤不自動重試。底層影像模型未公開，不能把Luna誤記成影像模型。 |\n| 6 檢查實圖 | 原圖alpha、格位、預期與觀測點分開 | SE BODY六格放大約1.69倍，原始固定格合成V001作失敗對照；不能因影像尺寸1536×1024正確就說定位正確。 |\n| 7 提取來源 | 去magenta、移除距高alpha輪廓4px以外的低alpha霧光、保存移除mask | 不拿3D外框剪人物。RIGHT邊緣污染另以同部件附近4px原圖RGB補色，alpha保持不變；不是找回原始真色。 |\n| 8 登錄位置 | 各向BODY六格共用一個等比scale，每格只整層translation；完整RIGHT用固定viewport回投 | SE共用scale0.5917687142，後腳鞋底是圖像代理、不是骨關節真值；未擬合頭、空手、前腳仍須查。禁止逐骨拉伸或縮劍。 |\n| 9 分前後並合成 | 完整RIGHT依逐格深度分類成back/front，BODY居中；`export_locked_frame`從透明新畫布輸出 | 正式RGB只來自AI圖層，保留完整未遮擋來源；深度輪廓延伸不等於美術接縫已通過。 |\n| 10 組動作 | 八PNG、原尺寸4×2sheet、深淺與飽和底contact、APNG、GIF | APNG讀回745ms；GIF10ms量化另註。固定1254²與pivot，根位移由runtime負責。 |\n| 11 各層檢查 | 原圖／合圖的程式旗標、root與Astra圖像審查、逐格和連播分列 | 手別看不清維持UNKNOWN；鞋別、柄刃共軸、接縫等缺陷不得因重播可重現而消失。真正使用者回饋獨立列帳。 |\n| 12 發布與歸檔 | 同一`viewer/`頁切版本／方向／階段；完成後hash inventory | 中間版本和失敗都保留；正式接受待使用者實際判斷，本輪不更新Skill。 |\n\n## SE 版本演進\n\n1. V001：原始固定格，保留BODY放大造成的比例與接縫失敗。\n2. V002：BODY共用縮尺＋後腳鞋底代理平移，RIGHT保留原始尺度，完成八相位。\n3. V003：第一版來源RGB去紫邊，仍有淡色污染；程式保留於`history/source_edge_rejoin-v1.py`。\n4. V004：擴充淡污染判定，僅複用同部件附近乾淨RGB，透明度與輪廓保持；每像素對應、遮罩與未能修補座標均保留。不是新產圖，不計四次成功call。\n\n## 目前判讀的界線\n\nSE BODY F04/F05左手形狀與LEFT相容，但不足獨立認證；其他側視空手和所有RIGHT細節仍有UNKNOWN。SE RIGHT F05護手至尖實測約70px、導引65px，記約5px差異，不宣稱精準還原3D。N BODY首輪F05疑似受NW材料參考姿勢影響，已列為定向複查，不把它混算成功。\n\n## 實圖帶來的後續演進\n\n5. SE V005：二元「proxy內前後類別」往外擴張會把實際較寬的刃面切碎；改把BODY與RIGHT的最近3D表面Z各自轉移到實圖alpha，再比較深度。Astra確認F01/08膝前、F06脛前刃恢復連續，F04額髮不再切入護臂。幾何只當標量資料，正式RGB仍不讀導引。\n6. SE V006：局部ROI上／下弧遮罩修了銀甲孤島，卻在F04/05造成直角／水平接縫。V007改完整真實銀甲連通輪廓（含墨線）覆袖根，Astra同位放大後選用；NE V003沿用同方法亦改善碎甲。這是合成方法改進，不是增加產圖成功次數。\n7. E V003：相同真銀甲方法修了F02/03/05/06浮塊；F04小幅改、F07肩區與前版相同，局部亮邊保留REVIEW，不寫「全清零」。F01/F07低劍尖各有約11/16px投影位置殘差。\n8. S V003→V004：幾何肩甲搜索seed在F02/03不可靠，因正式BODY銀甲沒有隨舉臂抬升。改用Astra實際銀甲bbox[222,235,240,254)限定材質搜索，但這只能修層序，不能補出缺失的上胸／肩帶姿勢。F03袖根只有約2原生像素接甲，另排一次局部BODY新來源，RIGHT護手／刃位置保留。\n9. N兩項定向新來源：BODY/F05換只含同N材料參考的正背深度踏步；RIGHT另明列83/88/61/95/72/38/83px逐格刀刃投影長，驗證F03/F06縮短，不能以等長物體誤要求等長2D刃。\n\n## 技術檢查的誤報與真問題\n\n第一批`checks/technical-A01`按不變Skill預設檢查125個unique圖hash：裁邊0、底色0、碎片12、邊緣124；它包含圖集與歷史失敗版，不能拿比例當最終成品錯誤率。多格raw圖集被單主體碎片規則標出屬範圍誤配，N錯姿F05導致手臂與身體斷離的合成旗標才是實際問題之一。最終選版會另跑單格檢查。\n\n瀏覽器A01把前一格留下的512遮罩選項誤當最終1254圖片而FAIL；A02更正測試前置條件後，SE八格hash、56個對照影像、41個來源連結、3D對照、手機寬度及實際兩輪播放均通過。兩輪約755.5/744.8ms；745ms是時間軸/APNG權威。保留原失敗程式與判讀，不改產品去迎合測試。\n\n",
+    "STATISTICS.md": "# R015 最終實驗統計\n\n文件狀態：TRIAL_COMPLETE／ART REVIEW｜日期2026-11-20\n\n| 單位 | 實測 |\n| --- | --- |\n| 實際產圖呼叫 | 18＝14初輪＋4定向修正 |\n| 有回原圖／無圖 | 18／0 |\n| 原始相位來源格 | 101；不是101次call |\n| 新方向 | 7向×8格＝56格／49unique PNG |\n| 沿用NW | 8格／7unique PNG，不當本輪新產 |\n| 最終整合 | 8向×8格＝64格／56unique PNG |\n| 呼叫耗時合計 | 4234.9秒（非費用） |\n| 機械重播與圖集 | 64/64 RGBA相同、正式讀導引0、8向APNG745ms |\n| 瀏覽器 | 64格hash、436對照圖、8向各兩輪、手機不溢出 |\n| 選版裁邊／碎片／底色 | 56unique各0旗標 |\n| 選版邊緣 | 56/56unique有fringe旗標，保留REVIEW |\n| 填色一致性 | 2向3格旗標；已逐格看圖並用獨立BODY白髮ROI複核，非缺平塗 |\n| 通用bbox錨點 | 8/8方向旗標；pivot固定，不能當腳底／世界位移真值 |\n| AI視覺／流程發現 | 15個議題組，見逐筆ledger；不等於15失敗call |\n| 真人本輪新發現／正式接受 | 0／0，尚未收到本輪驗收 |\n\n有回原圖是工具成功，美術接受仍NOT_REVIEWED；不計「18/18美術正確」。原圖全部保留；N錯向格與原投影、SE二元遮擋失敗、局部mask失敗、兩次瀏覽器檢查前置條件錯誤及未完成合成也都保留。\n\n[實際呼叫與hash](checks/current-production-status.json) · [機械64格](checks/selected-set-A01/replay-and-atlas.json) · [機器旗標](checks/selected-set-A01/heuristic-report.json) · [填色／邊緣判讀](checks/selected-set-A01/QC-DISPOSITION.json) · [AI逐項發現](reviews/issue-ledger.json) · [瀏覽器](checks/browser-all-A02/report.json)\n",
+    "ASSESSMENT.md": "# R015 方法評估與剩餘限制\n\n文件狀態：試產選版完成，使用者美術接受NOT_REVIEWED。METHOD仍0.16，未把這輪變成普遍成功規則。\n\n| 步驟／變更 | 實際改善 | 不足／下輪可驗 |\n| --- | --- | --- |\n| 同一3D動作換七相機 | 八方向相位與相機有共同來源，不鏡射 | 不能保證AI保住肩、腳、掌與投影 |\n| BODY6＋完整RIGHT7 | 保存遮住前的全臂／全刃，能獨立定位與重組 | BODY常自行放大；需原生觀測、整層登錄。手指證據不足 |\n| 窄工作格固定crop | SE實測無系統橫壓，肩肘護手尖能回投 | 畫布尺寸正確仍可能局部改投影；N短刃需另修 |\n| 洋紅bodycontext | 右臂尺度較isolated來源穩；身體RGB不進正式圖 | chroma spill需處理；去key不是解剖認證 |\n| 最近表面Z | 避免SE膝／脛處刃心斷裂與髮切護臂 | AI形狀不等於3D面；肩甲需實圖曲線override |\n| 全真銀甲曲線覆袖根 | 比部分ROI硬切連續，SE/NE/E已有實圖比較 | 規則不是任意角度的完整人體排序；S缺肩帶姿勢不能只修mask |\n| 定向來源修正 | N正背步與投影改善，S抬肩、SW收肘改善 | 單張尺寸未照要求、局部定位仍要整片平移；S頸接縫等仍REVIEW |\n| F01整臂剛性reuse預試 | 在產圖前以殘差25px拒絕不適合的SW F07替換 | 有一張合理來源不代表所有相位能靠位移得到 |\n| 機器＋AI實圖分工 | 程式抓到來源UUID／alpha區外異動／連通碎片等；AI找到錯向與肩缺失 | bbox錨點、填色ROI會誤報；finger/鞋別不能由命名通過 |\n\n每向選版與具體殘差見[選擇契約](contracts/selected-directions-v1.json)、[Astra最終複核](reviews/ASTRA-final-eight-directions.md)、[15議題ledger](reviews/issue-ledger.json)。手別／鞋楦證據不足一律UNKNOWN，不以右手字樣當解剖證明。\n\n完整2D骨架重建與3D骨長獨立比對尚未執行；這輪做的是實圖代理點、整層變換與depth metadata，不宣稱線代能從單視圖唯一還原隱藏肢體。遊戲真正顯示尺寸、collision center及移動向量未提供；128/256/512為review顯示，root motion由runtime負責。底層影像模型未公開。\n\n本輪保存整套提示詞、引用hash、原圖、失敗、圖層、mask、配方與討論演進，供後續討論／技能優化。沒有修改或匯出Skill；目前只是本機證據，不是成效因果證明或已接受release。\n",
+    "outcome.json": {
+      "id": "R015-OUTCOME-v1",
+      "status": "TRIAL_COMPLETE_ART_REVIEW",
+      "version": "R015-V001",
+      "action": "atk01",
+      "logical_frames": 64,
+      "new_frames": 56,
+      "retained_NW_frames": 8,
+      "unique_final_hashes": 56,
+      "new_unique_final_hashes": 49,
+      "actual_image_invocations": 18,
+      "returned_raw_calls": 18,
+      "no_image_calls": 0,
+      "initial_calls": 14,
+      "directed_repair_calls": 4,
+      "generated_phase_source_cells": 101,
+      "actual_call_seconds_sum": 4234.89276,
+      "backing_image_model": null,
+      "requested_luna_orchestrator": "gpt-6-luna",
+      "same_Luna_and_Astra_sessions": true,
+      "method_used": "0.16",
+      "method_recipe_promoted": false,
+      "art_review": "REVIEW",
+      "owner_acceptance": "NOT_REVIEWED",
+      "accepted_complete_directions": 0,
+      "Skill_modified": false,
+      "exported_to_Skill": false,
+      "source_bundle_status": "LOCAL_FROZEN_C001",
+      "cutoff": "evidence/experiments/R015/checkpoints/C001/inventory.json"
+    }
+  },
+  "R016": {
+    "00_README.md": "# R016：獨立肩甲覆袖根\n\n文件ID：DOC-R016-ENTRY｜版本2｜2026-11-20｜維護root｜審查同一Astra｜狀態TRIAL_COMPLETE／ART REVIEW｜使用者接受NOT_REVIEWED。\n\n[開啟R016-V002統一網頁](http://127.0.0.1:8765/viewer/#version=R016-V002&direction=NE&frame=2&inspection=final)：八方向各八格，六向肩甲修正，W/SW原PNG保留。逐格、連播、正式圖層、完整新甲／袖座、修正前、mask、線稿／色塊與3D仍在同一頁。\n\n[逐步流程與演化](WORKFLOW.md) · [統計](STATISTICS.md) · [改善與不足](ASSESSMENT.md) · [來源選版v2](contracts/selected-directions-v2.json) · [64格manifest](composites/R016-V002/all-frames-manifest.json) · [原生圖集](exports/R016-V002/atlas.json) · [C001封存清單](checkpoints/C001/inventory.json)。\n\n7次實際呼叫、7份exact原圖，含NE錯側拒選、NW錯路徑交付恢復、全部合成失敗與中間source／mask／定位。NE雙銀邊、NW墨線等仍REVIEW，不宣稱全美術正確。底層影像模型未公開；Skill尚未修改或匯出。後續回饋應開新輪引用本輪來源，不覆寫已封存結果。\n",
+    "WORKFLOW.md": "# R016 逐步流程\n\n文件ID：DOC-R016-WORKFLOW｜版本3｜日期2026-11-20｜維護root｜審查同一Astra｜狀態TRIAL_COMPLETE／ART REVIEW｜美術接受使用者。適用本輪atk01六向肩甲局部修正；METHOD仍0.16。\n\n```mermaid\nflowchart LR\n a[\"1｜綁使用者漏檢與舊版hash\"]\n b[\"2｜分出實際BODY/完整RIGHT與舊甲\"]\n c[\"3｜同格裁窗+3D新甲導引\"]\n d[\"4｜S/SE先試獨立甲與袖座\"]\n e[\"5｜清舊甲、BODY/袖座/右臂/新甲\"]\n f[\"6｜看單肩峰、接合、放大與連播\"]\n g[\"7｜其餘4向與W/SW保留\"]\n h[\"8｜同一網頁、統計、封存\"]\n a --> b\n b --> c\n c --> d\n d --> e\n e --> f\n f --> g\n g --> h\n```\n\n本輪更正R015把灰甲留BODY並以袖根mask補接的不足；使用者明確要求額外肩甲貼圖蓋在近端袖根上。新來源先保留完整組件，再拆出navy袖座與gray甲面：袖座在近端手臂下，肩甲在袖根上；髮/臉與真正穿過前景的遠端肢體另保護。原身體、手臂、劍和腳不逐骨縮放。裁窗由3D肩點預先定義96×128native，各格4倍到384×512，回到固定1254畫布不依圖bbox重置角色。\n\n舊甲逐區分類：被新甲覆蓋、應回衣料、應透明，不能把舊肩峰全塗navy。正式RGB只用AI來源，3D只作導引/座標；前後原圖、來源、mask、位移與失敗都保留。機器檢查與AI評估不代替使用者接受。先看S/SE高舉與下揮，再展其餘4向。\n\n## 1. 先把回饋綁到修正範圍\n\n輸入為[使用者兩則原話](feedback.json)與R015-V001。使用者沒有提供逐格清單；「S、SE、N、NE、E、NW各八格」是root對需求的製作範圍解讀，不是48筆使用者獨立缺陷。W、SW明確保留。原R015已封存，不回寫；新舊圖以來源hash及配方連接。R015先前的代理審查漏掉接合問題，不能作為本輪通過證明。\n\n輸出：[凍結試作契約](contracts/production-v1.json)、[技能與工具來源收據](contracts/source-receipt.json)。改善是把接合及疊放順序列成真正要觀察的結果；不足是尚無使用者逐格接受，亦沒有把本輪變成普遍人體正確率。\n\n## 2. 從真正來源分出身體、右臂及舊甲\n\n以`prepare.py`重播原配方，分離BODY與完整RIGHT；不把已被身體遮短的可見臂當作全臂。固定1254畫布及pivot，工作量測使用512尺度。每格的`inputs/<方向>/Fxx/`保存原BODY、RIGHT、舊甲核心／清理mask、髮臉保護mask、3D支撐mask與深度資料。舊甲從實圖藍灰色連通區定位，不能從「RIGHT」檔名推定解剖。\n\nNW/F02等格缺乏可見舊甲色塊時，準備步驟曾停止；[記錄](checks/prepare-NW-A01.md)保留。修正為空mask＋UNOBSERVED後繼續準備，沒有虛構可見肩甲，這次停止不是產圖失敗。\n\n## 3. 先固定裁窗，再做線稿／色塊導引\n\n由共用3D肩點事先設定每格96×128工作裁窗，放大四倍至384×512。每向七相位排成4×2；第八格留空，F08精確沿用F01。`contracts/layout-<方向>.json`保存來源圖hash、肩點、裁窗左上與預期頭點。回貼只用這些座標，不以新圖bbox自動重置角色。\n\n每次真正送入三張有序參考：洋紅人物輪廓＋肩甲／袖座目標、同位置的實際角色裁圖、完整3D甲片角度。第一張提供姿勢位置，第二張提供畫風及衣領接合，第三張只提供立體角度。輸出RGB不含3D層。原線稿／色塊與各層仍可從統一viewer檢視。\n\nS先試v1；Astra指出其他向的袖座導引太矩形，於其餘五向尚未呼叫前改為v2窄曲帶。原v1導引、prompt與inputs在`history/guide-v1-<方向>/`，實際呼叫使用各attempt當時的`inputs.json`及hash，不以新版提示詞覆寫已送出的S。\n\n## 4. 同一Luna只產肩甲與短袖座\n\n每向一次、七相位來源格。實際提示詞、wrapper、request、事件、response、execution及raw在`attempts/R016-<方向>-PAULDRON-A01/`。使用同一既有Luna session，請求的協作模型是gpt-6-luna；實際影像工具是image_gen，底層影像模型未公開，記null。不能從Luna名稱推定影像模型。呼叫次數、回圖、無圖、採用與美術問題分帳。\n\nS、SE完成實圖複核後，[Astra准許其餘四向來源試作](reviews/ASTRA-S004-SE003-actual.md)，相應hash綁定於`contracts/preflight-N-NE-E-NW.json`。這是內部避免盲目重試的作業約束，不是新增使用者核准關卡，也不等於四向成品通過。\n\n## 5. 清舊甲，再將新甲蓋在袖根上\n\n`compose_caps.py`先保留完整新來源，去除洋紅context後拆成灰鋼甲與深藍袖座。舊BODY甲片核心擴及同一連通片的中性亮面及墨緣；保護實際頭髮／臉。回衣料只從同一BODY真正深藍衣料最多14個工作像素內取RGB，每一筆來源／目的座標都在`BODY-old-cap-cloth-restoration.json`。不以平塗矩形補胸，不移骨架，不縮短手或劍。\n\n正式順序為：遠臂 → 清理舊甲後的BODY → 短袖座 → 前臂來源 → **新獨立肩甲**。新甲只壓近端袖根；臉髮及必要的前景交叉另檢查。所有實際參與的source、mask、裁窗、paste_xy、順序及hash在逐格JSON。完整source與被裁scope的派生層都保留。\n\n最後在1254畫布建立明確局部修正mask：mask外直接保留R015原RGBA，mask內以既有`compose_locked`重播有序圖層。這使肩甲之外的劍、身體、腳、地面基準與位移可逐像素驗證。W、SW原PNG整份複製，另驗證byte hash一致。\n\n## 6. 合成演化與失敗沒有丟棄\n\n| 合成版本 | 實際結果 | 後續選擇 |\n| --- | --- | --- |\n| S-V001 | 新甲可覆袖根，但F02舊低肩甲轉成過寬深藍凸布 | 保留成圖及配方；先改清理，不再產圖 |\n| S-V002／SE-V001 | 縮限舊甲回填範圍後，胸側被清出直角透底；BODY仍有亮銀殘弧 | 拒選；Astra按同座標放大指出S/F02、SE/F02/F03，不能以機器區外0變更稱為美術通過 |\n| S-V003／SE-V002 | 擴中性亮面舊甲mask，恢復完整AI袖座 | 清殘甲有改善，胸側的嚴格衣料邊界仍不足 |\n| S-V004／SE-V003 | 恢復必要胸側衣料；S/F02只對有記錄的外側凸布作有界trim | Astra確認三個透底缺口已閉，高舉與主斬能讀成單一肩峰；S/F02小尖角、SE深色斑仍REVIEW |\n\n以上各版使用同兩次S／SE原始產圖，**不是七次產圖呼叫**。各版保留當時`compose_caps.snapshot.py`，避免今日程式被誤當舊版配方。S/F02 trim在[獨立契約](contracts/outer-cloth-trim-v1.json)，只交集舊甲mask，不把整個缺口框填滿。[同座標新舊比較](checks/S004-SE003-joins-before-after.png)。\n\n## 7. 其餘四向各自看實圖\n\nN、NE、E、NW依同流程製作。新向不能只靠S／SE的成功推定正確；需各自看低持、高舉、前斬、主斬與隨揮的肩峰、袖根及髮／身體遮擋。NW原遠肩不可見時保持UNOBSERVED，不能強迫整片灰甲露出。實際選版與限制在完成後的`contracts/selected-directions-v1.json`及Astra逐向審查，尚未完成項不預填通過。\n\n## 8. 同一網頁、技術檢查、統計及封存\n\n統一viewer增加資料版本，保留修正前圖、完整肩甲、袖座、舊甲mask、修正scope、原線稿／色塊及3D視圖。每向維持八格與745ms節奏；F01與F08同一PNG。最終另輸出固定4×2原生圖集和APNG。\n\n技術驗證量測配方重播、圖集裁格、APNG時間、48格scope外RGBA、W／SW16格byte相同、guide正式讀取0及cap在arm來源之後。機器crop／alpha旗標保留並實看，不把機械PASS當肩峰美感通過。統計分原圖呼叫、合成版本、機器問題、root／Astra發現、真人原話與正式接受。\n\n結輪後在C001保存全輪檔案清單及當前權威／viewer快照，逐檔回讀hash；R008至R015既有封存重新核對。後續討論另輪追加，不改原始prompt、raw或舊缺陷結論。本輪尚未修改或匯出Skill。\n\n## 實圖結果促成的後半段演化\n\n初版裁窗只解決座標傳遞，**沒有保證模型在裁窗內畫對位置或朝向**。以下按實際發現追加，前面是初始流程，不回寫成一開始就知道答案。\n\n| 實際發現 | 改什麼／結果 | 證據 |\n| --- | --- | --- |\n| N/F04、F05新來源有亮洋紅邊 | 用R015既有同部件4px內乾淨RGB規則，限定兩個已觀察小ROI修色，alpha／形狀不動，N-V002保留 | [N實圖](reviews/ASTRA-N-actual.md)、[後續確認](reviews/ASTRA-NE-actual.md) |\n| NE/A01畫在對側肩，不能以平移修朝向 | NE-V002保留整片平移診斷；F01–F04細帶仍朝外，拒選。A02移除整人及對側肩參考，只給RIGHT甲面、孤立目標及角度；一次定向重產 | [錯側與平移](reviews/ASTRA-NE002-E001-actual.md)、[A02預檢](reviews/ASTRA-NE-A02-preflight.md) |\n| NE/A02方向改善但放大且帶白陰影，alpha最小值1 | raw照原樣保留；用其真實墨線封閉輪廓隔離背景，依七格量測凍結共同0.5等比尺度，保存隔離mask與縮放／位移；不逐骨fit | [初始選源與量測](contracts/source-selection-v1.json)、[後續採用](contracts/source-selection-v2.json) |\n| E/F03來源金屬是圓弧，卻被局部mask截直 | 保留完整金屬component外緣併入修正scope；F01/F04/F07只恢復已觀察內側衣料，E-V002可保留 | [E/NW實看](reviews/ASTRA-E002-NW002-actual.md) |\n| NW小來源圖有非零paste_xy，首個合成版本尺寸假設錯 | NW-V001停止，不能算完成；將每層先按原paste_xy投到1254畫布再套scope，NW-V002繼續實看 | [停止與修法](checks/NW-V001-stopped.json) |\n| NW-V002按3D肩點貼成雙遠甲／後頸第三甲；NE-V003清舊甲又挖上背 | 改以**真正人物圖的甲面與袖根**登錄，完整新source保留；原BODY、髮、頸遮住實際不可見部分。NW依逐格實看seed，NE依完整BODY右甲；保留重合的原甲底與原衣料，不強制挖掉可信像素。NW-V003／NE-V004可保留，仍有墨邊／雙銀邊STYLE REVIEW | [NW實圖肩位契約](contracts/NW-actual-far-cap-v1.json)、[NW結果](reviews/ASTRA-NW003-actual.md)、[NE結果](reviews/ASTRA-NE004-actual.md) |\n| NW呼叫回圖卻被worker寫入N舊路徑 | 原execution的raw_exists=false及錯誤response不改。依兩次各自exact-call artifact核hash，取回NW並恢復N原raw，沒有重產；另將既有raw暫設唯讀保護，完成後驗hash並恢復原模式。dispatcher加本次唯一目的路徑首尾提示 | [交付錯誤與恢復](checks/N-NW-raw-delivery-recovery.json)、[保護恢復](checks/raw-protection-restored.json) |\n| R016-V001機器抓到NW/F05、F06新增小碎片 | 每格只移除9＋4＝13個新增component像素，原主輪廓RGBA零異動；保留V001與NW003，選NW004組成R016-V002 | [精確清理](checks/NW-new-stray-cleanup.json) |\n\n最終[選版v2](contracts/selected-directions-v2.json)是本輪實際採用；不把初始「所有舊甲都清掉」誤寫成最後每向相同規則。**金屬在近端袖根之上**是共通約束；該相機下頭髮、頸／胸與遠肩的可見性要依實圖處理。各版本真正可精確重播的是保留的逐格source／mask／paste配方；當時driver snapshot、選源v1/v2及定位JSON也一併保留。\n",
+    "STATISTICS.md": "# R016 實際統計\n\n文件ID：DOC-R016-STATS｜版本1｜2026-11-20｜維護root｜狀態TRIAL_COMPLETE／ART REVIEW｜使用者接受NOT_REVIEWED。\n\n| 單位 | 實測 |\n| --- | --- |\n| 實際產圖呼叫 | 7＝六向初輪6＋NE定向修正1 |\n| 工具回原圖／工具無圖 | 7／0；不等於美術7次成功 |\n| 首次正確存檔／錯誤存檔 | 6／1；NW exact artifact恢復，不新增call |\n| 最終採用來源call／未選 | 6／1；NE/A01錯側保留拒選 |\n| 生成相位來源格／採用來源格 | 49／42；不是49次call |\n| 最終整合 | 64 logical／56 unique PNG；六向48格修正，W/SW16格byte相同 |\n| 呼叫耗時合計 | 1722.9秒；費用未公開，不換算費用 |\n| 程式發現議題 | 4個議題組；詳ledger，不把每次traceback當一張美術失敗 |\n| root／Astra實圖發現 | 9個議題組；不冒充真人檢視 |\n| 真人原話／缺陷組／正式接受 | 2則／1組／0；六向48格是製作範圍，不是48筆真人缺陷 |\n| RGBA重播／mask外變更／正式guide讀取 | 64/64相同／0／0 |\n| 原生4×2圖集／每向APNG | 8向裁格一致；745ms、固定1254畫布及pivot，F08精確複用F01 |\n| 網頁 | 64格hash、724次對照圖decode，8向各實播兩輪，手機無溢出、JS錯誤0 |\n| 初選游離碎片／最終 | 2格旗標／0；每格清13個新增像素、主輪廓RGBA0異動 |\n| 最終裁邊／底色／fringe | 0／0／56 unique旗標；fringe保留REVIEW |\n\n[原始呼叫與分母](statistics.json) · [逐筆議題](reviews/issue-ledger.json) · [最終機械驗證](checks/selected-set-A02/replay-locality-export.json) · [機器原始旗標](checks/heuristics-A02/report.json) · [旗標判讀](checks/heuristics-A02/DISPOSITION.json) · [網頁驗證](checks/browser-all-A02/report.json)。\n\nNE/A02雖RGBA，原alpha僅1..254且帶白陰影，未符合完全透明要求；保留raw與隔離步驟，不當作原圖透明合規。最後PNG由新透明畫布輸出。底層image model未公開；gpt-6-luna是請求的協作模型。圖像來源採用與使用者接受分開，不能報「7/7美術正確」。\n",
+    "ASSESSMENT.md": "# R016 方法評估與保留限制\n\n文件ID：DOC-R016-ASSESS｜版本1｜2026-11-20｜維護root｜審查同一Astra｜狀態ART REVIEW｜接受使用者。\n\n六向已使用獨立肩甲蓋住近端袖根，W/SW保留原PNG；改善的是肩臂接合及金屬／袖子疊序，不宣告64格所有人體細節正確。\n\n| 步驟 | 證據支持的改善 | 不足／適用界線 |\n| --- | --- | --- |\n| 固定裁窗＋完整source | 可單獨位移甲片，保留遮住的部分，不重畫整人或縮手／劍 | 模型仍能在crop內畫錯位置、錯側或放大；NE/A01證明不能只信prompt |\n| 拆金屬與袖座 | 明確使新金屬在近端袖根之上，袖座在袖子下 | 所有相機不能共用一張固定前後遮罩；髮、頸、胸需要保護 |\n| 清舊甲與真實衣料補接 | S/SE胸側接回、E外弧與小洞恢復 | 過度依3D support清理，會挖掉上背或留下尖布；失敗版本全保留 |\n| NE孤立RIGHT參考 | 排除另一側肩甲誘導，A02方向改善 | A02仍放大且帶白陰影，需要實際墨線隔離和共同尺度；這是組合改法，不能把成功單獨歸因某個詞 |\n| 實圖肩位登錄＋原BODY遮擋 | NE不再挖胸，NW不再浮雙遠甲或壓後頸第三甲 | 3D是姿勢與長度基準，不能強吸已有繪圖偏差的甲面；遠肩未見部分仍UNKNOWN |\n| 程式重播與區外RGBA | 可確認W/SW沒變、其他部位與地面基準沒被肩甲修圖帶動 | 配方能精確重播錯誤畫面；機械PASS不是美術PASS |\n| checker＋Astra實圖 | 機器找到新增微碎片；Astra找到錯側、截直、缺口與第三甲 | fringe仍56/56unique，實看後保留REVIEW；真實使用者接受仍0 |\n\nNE-V004在F01–F04/F07放大有雙道銀邊，部分上緣小凹；NW-V004沿用NW003的局部墨線不足／淺色階梯，僅清了13px新碎片，未假稱已重新繪好外墨線。S/F02仍有小尖布角，SE胸側深色斑及甲體厚度仍REVIEW。[選版v2](contracts/selected-directions-v2.json)、[NE審查](reviews/ASTRA-NE004-actual.md)、[NW審查](reviews/ASTRA-NW003-actual.md)保存細節。\n\nR015原手指、鞋別、個別落足／收回殘差仍保留，不以本輪肩甲檢查重新認證。沒有單視圖唯一重建隱藏骨長、沒有改動METHOD0.16、沒有修改或匯出Skill。完整資料可供後續逐步討論；這輪不是方法普遍成功率或Skill因果收益證明。\n",
+    "outcome.json": {
+      "id": "R016-OUTCOME-v1",
+      "status": "TRIAL_COMPLETE_ART_REVIEW",
+      "version": "R016-V002",
+      "action": "atk01",
+      "method_used": "0.16",
+      "recipe_promoted": false,
+      "logical_frames": 64,
+      "repaired_frames": 48,
+      "W_SW_retained_frames": 16,
+      "actual_image_calls": 7,
+      "returned_exact_images": 7,
+      "provider_no_image": 0,
+      "delivery_recovery_incidents": 1,
+      "mechanical": "64_EXACT_RGBA_REPLAYS_SCOPE_LOCALITY_AND_ATLAS_PASS",
+      "guide_raster_reads": 0,
+      "browser": "PASS_64_HASHES_724_INSPECTIONS_8DIRECTIONS_2CYCLES",
+      "art": "REVIEW_NE_DOUBLE_RIM_NW_EDGE_STYLE_S_SMALL_POINT_SE_CLOTH",
+      "owner_acceptance": "NOT_REVIEWED",
+      "source_bundle_status": "LOCAL_FROZEN_C001",
+      "Skill_modified": false,
+      "Skill_exported": false,
+      "browser_inspections_decoded": 724
+    }
+  },
+  "METHOD.md": "# 八方向揮劍的分層生成方法\n\n\n\n文件 ID：DOC-METHOD｜版本：0.16｜狀態：WORKING／貼圖流程已驗證、完整人物候選0｜日期：2026-11-19（Asia/Taipei）\n\n用途：單格分層方法與八方向八格製作規則｜維護：主代理｜審查：Astra｜接受：使用者，尚待審閱｜分類：本機專案方法草案\n\n適用：白髮、右手持劍、八方向揮劍；每方向八格，以action-timeline.json為當前相位權威。來源：[R000 需求記錄](evidence/experiments/R000/inputs.json)；版本演化：[evolution.jsonl](evolution.jsonl)。\n\n\n\n## 1. 為什麼要分層\n\n\n\n當前狀態：R009核對了單格NW/F05：3D只作定位，最終在新透明畫布貼正式2D圖層，兩版guide像素輸入0／重播差異0／靴區外差異0。方靴在AI BODY來源，兩次局部修補改善造型但投影仍FAIL；不列為正式候選。使用者認為當前動作沒有明顯問題，保留主斬姿勢；這不是其他63格或全部美術接受。RIGHT劍軸REVIEW、R008原始BODY布局FAIL及R005/R006否決都保留。[單格八步閱讀版](SINGLE_FRAME_WALKTHROUGH.md) · [R009實際流程](evidence/experiments/R009/WORKFLOW.md)。\n\n\n右手的身分由「右肩 → 右肘 → 右腕 → 握柄」這條關係決定，不由它落在畫面左半或右半決定。劍的設計長度、姿勢投影長度、被遮住後的可見長度是三件事。\n\n\n\n這條身體連接鏈只是必要條件。還必須獨立檢查手本身的拇指根、虎口、食指、其餘手指與掌背方向；接到右肩的左手仍是錯誤。R001 遺漏此檢查，使用者已否定持劍手；原先「未見換手」的代理判斷已撤回，見 [R002 回饋](evidence/experiments/R002/feedback.json)。\n\n\n\n本方法把每格拆成三種資料：**姿勢與部件關係、部件原圖、可見性與合成**。右手可以完整存在於工作圖層而在成品中完全被遮住。checker 不得因它看不見就要求改到另一側；劍尖露出一小段也不表示整把劍畫短了。\n\n\n\n圖層能讓遮擋可控，但不能保證生成模型理解正確左右手。分開生成還可能增加對齊、接縫和畫風漂移；是否比整圖生成可靠，要靠同條件小試產評估。\n\n\n\n## 2. 沿用技能與新增方法\n\n\n\n| 來源 | 可沿用的規則／工具 | 本案補上的設計 |\n\n| --- | --- | --- |\n\n| game-art-pipeline | 風格權威、先做代表性試產、人類美術接受與機械 QC 分開、保存失敗／改善證據 | 完整部件生成與逐格合成契約 |\n\n| game-2d-art-pipeline | 固定角色識別段、效果分離、固定格座標／pivot、正確遮住的手不必顯示、局部修復與重試邊界 | 每個身體部件的來源、肩腕握柄連接與可見遮罩 |\n\n| guide3d 工具 | 姿勢投影、hidden-part／tip-only 導引、外部觀測 landmark 比對 | 用來提出／檢視姿勢；不當成實際圖像 landmark 或精確遮擋偵測 |\n\n| 既有 sprite2d／crop 工具 | 格切割、邊界、matte、registration 等適用檢查 | 原圖層與合成圖的檢查分工，及合成 lineage |\n\n\n\n新增方法尚無實測成功率。現有工具未被假定能自動抽出正確身體遮罩、識別左右手或直接產出此分層工作流；如需工具實作，先查現有 API，再只補具體缺口。\n\n\n\n## 3. 先確立生成前的共用契約\n\n\n\n先確認風格／角色與劍參考、鏡頭俯視角、八方向定義、服裝比例與陰影處理。缺少風格權威時先做角色風格確認，不把代理猜測寫成正式生產規格。\n\n\n\n每格的最終合成共用同一畫布、世界 root／pivot、尺度與光源；部件原圖可以保有自己的局部畫布與座標。肩、肘、腕、握柄、劍尖是姿勢資料。姿勢底稿與前後關係先審過，再作為各部件共同條件。區分 root、接地點與人物解剖位置，不用 alpha 包圍盒中心代表骨盆。最終畫布須覆蓋完整揮劍軌跡，不能從待機圖尺寸推定攻擊也放得下。\n\n\n\n先從本角色身體原圖建立另一隻完整手臂的尺度參考，分開記錄肩到肘、肘到腕、手掌與手指，以及劍刃／握柄的完整比例；未直接可見的關節和透視深度保留不確定性。生成部件在尚未被身體遮住時就要檢查同尺度、完整臂長與劍長。若當格有透視縮短，依該姿勢的獨立導引判斷，不因成品露得少就縮短來源，也不以平移掩蓋原圖過短。\n\n\n\n世界位移交由遊戲引擎，本地揮劍的弓步、髖轉與重心位移留在格內；固定pivot不等於把腳釘死。當前採八格：平常持劍、抬肘蓄力、舉劍過頭、前踏啟斬、主斬、隨揮、回收、回原站姿。相位與時長唯一權威為[action-timeline.json](action-timeline.json)。初始六／八格討論留在歷史版本，不再當目前未決；若日後比較幀數，另凍結同總時長試驗。\n\n\n\n不以左右鏡像代替方向生成：鏡像會改變非對稱服裝與持劍側。八方向可共用同一時間相位，但每方向的投影與遮擋需要各自核對。\n\n\n\n## 4. 部件與圖層\n\n\n\n**每格的圖層數量、分組與生成次數都不固定。主要目標是提高最終合成的正確率，不以最少圖層或固定三組作為目標。** 依本格的姿勢、握持、前後交接與接縫風險，在生成前決定哪些合畫、哪些細分；不必等失敗後才增加圖層。不同格可以用不同拆法。\n\n\n\n以下僅說明可追蹤的身分關係，不是必須生成的三張圖，也不限制實際圖層清單：\n\n\n\n| 邏輯部件 | 內容與身分 | 連接／排除 |\n\n| --- | --- | --- |\n\n| ARM_R_WEAPON | 解剖學右臂、右手與其持有的劍 | 共用肩肘腕握柄鏈；排除左手、身體、劍氣、拖影、地面與投影 |\n\n| BODY | 軀幹、頭髮與腿；必要時把頭髮／衣襬分成可前後遮擋區 | 肩接點留可遮住的重疊量；排除雙臂、武器與特效 |\n\n| ARM_L | 左臂與空左手 | 連到左肩；排除劍、右手、身體與特效 |\n\n\n\n右上臂、右前臂、握劍手、劍、頭髮前後片、衣襬、左右腿等都可以依需要分層；也可將握劍手與劍合畫。手與劍分畫時，共用當格姿勢及腕／握柄契約，不能各自隨機生成後只用平移硬湊。邏輯部件、一次生成的工作單元，以及最後參與合成的顯示層，數量可以不同。劍有固定設計參考；換角度時按姿勢重畫透視，不能一律旋轉或拉伸同一張圖。\n\n\n\n拆層是控制錯誤的手段，不假定越多越好。若細分增加接縫或姿勢漂移，就在共享姿勢不變的條件下調整分組，依最終合成及動態結果比較。已合畫的實際來源只保留原件即可，不為滿足虛構清單而補造從未使用的手層或劍層。\n\n\n\n每個部件應保存：`part_id、view、frame、method/pose/reference IDs、原圖 hash、肩／腕／握柄觀測值、變換、遮罩、合成順序、驗收狀態`。每張最終合成另保存實際使用的圖層清單與分組理由。保留所有實際圖層、遮罩及各次合成成果；跨格重用可只存一份來源，但各格索引必須引用該檔案與 hash。檔名中的 ARM_R 是聲明，仍須以肩肘腕鏈查驗。\n\n\n\n部件工作原圖盡量畫完整的當格投影，包含將被遮住的必要延伸，方便檢視接點。完全被遮住且不影響接縫的部分可只保存結構導引，毋須浪費生成；未畫的隱藏解剖細節標 UNKNOWN，不假裝已驗證。\n\n\n\n## 5. 生成順序與合成順序分開\n\n\n\n**生成時**：先確定本格姿勢和部件接點，再讓 Luna 依共用參考生成各部件。右手持劍層可先作困難部件，但身體與左右肩的座標已在導引中確定。每次提供同一版角色、同一格姿勢圖，以及需要連接的已接受部件；提示詞分開標示「風格參考、姿勢／座標參考、既有部件參考」，不得把參考物也畫進輸出。\n\n\n\n**先讓每張部件圖本身合理，再整層平移、組合。** 生成時優先維持解剖、握持、相對骨架、比例與畫風，不把精確落在最終全局座標當成必要的模型能力。保留原始透明圖、局部座標、已觀測的部件錨點與預定合成接點；先用 `位移量 = 合成接點 − 部件局部錨點` 對位。局部畫布與最終共同畫布分開管理，原圖不以新位置覆寫。\n\n\n\n執行順序固定為：完整部件的手形／臂長／劍長審查 → 未遮擋擺位 → 方向深度合成 → 最終圖與動態審查。保留未遮擋的完整右臂與劍、擺位圖和最終圖；不能先用身體遮住短臂或錯手，才宣告來源合理。\n\n\n\n平移會保留部件內部所有相對位置。移動量大本身不算姿勢錯；對位後若肩、肘、腕及握柄的必要關係仍不相容，才判為部件形狀／姿勢問題。多接點必須用同一位移量共同滿足，不能各點分別拉動。預設不旋轉、不縮放、不變形湊接點；如另需這些變換，必須成為有來源與判準的獨立實驗。肩與袖口保留可被遮住的重疊。\n\n\n\n固定畫布規則適用於最終動畫格，不能誤用為「每張獨立部件必須生成在最終畫布的精確位置」。原圖若有局部裁切，須保留其偏移；alpha 包圍盒中心仍不是肩膀或握柄錨點。模型實際 alpha、尺寸、內部比例和姿勢仍須檢查。\n\n\n\n依 Astra 審查，遮罩要明確分成三種：**允畫區**是產圖／局部編輯可改動的區域；**部件 alpha**是模型實際交付的覆蓋；**可見遮罩**決定合成後哪些部件像素顯示。只有產圖工具確實支援 mask 時，才能把允畫區當作工具參數；否則它只是參考導引，不能宣稱限制已被強制執行。身體輪廓改版後，要重算／重描相關可見邊緣。\n\n\n\n**合成時**：用已確認部件的 alpha 與本格前後關係決定顯示區；用獨立遮罩保留修改能力。導引只提出遮擋意圖，精確像素遮罩須對實際部件輪廓校正並審閱，不從「NW」或膚色自動猜左右手。\n\n\n\n八方向的權威順序集中在 [direction-layers.json](direction-layers.json)，陣列由底到頂。使用者已確認本鏡頭下 NW 是持劍右臂／劍先、身體後；SE 是身體先、持劍右臂／劍後。其餘六方向尚待逐一核對。NW 的手臂在角色胸前運動時位於遠側，應被可見背部及近側左臂遮住；不得為了顯示握點而把前臂疊在角色背面。生成先後與合成先後是不同資料。\n\n\n\n若整隻右臂及劍均在身後，先畫 ARM_R_WEAPON，再畫 BODY，最後畫近側 ARM_L 即可。不必事先擦掉所有被遮住的右臂像素；正常 alpha 疊圖會遮住它們。\n\n\n\n若劍或手臂同一格同時跨到身體前後，從**同一張來源部件**切出前／後顯示區，分別合成；不要重生兩把劍，也不要把整個右手群永遠放後方。用二值歸屬區分前後，消除漏縫和雙重覆蓋；若有抗鋸齒邊緣，另外規定 alpha 合成方式，不能把任意兩張半透明遮罩當成互補。最後用可重放的 alpha 合成輸出 PNG；不把已合成成品再送模型整張美化，避免重新改掉持劍身分與遮擋。\n\n\n\n例：只針對「本格右手在軀幹後方、劍尖從肩外露出」這個已確認姿勢，成品可為：\n\n\n\n```text\n\n最前方  左臂與空左手\n\n        身體、頭、腿（覆蓋右手與部分劍）\n\n最後方  完整右臂＋右手持劍來源層\n\n```\n\n\n\n這是使用者描述的 NW 情境示例，不是所有 NW 格的固定規則。鏡頭、軀幹轉動及揮劍相位改變時，必須重看近遠與遮擋。若劍尖實際轉到軀幹前方，另外顯示同源劍的前景片段。\n\n\n\n## 6. 檢查各負其責\n\n\n\n| 階段 | 要檢查 | 不可據此推論／修正 |\n\n| --- | --- | --- |\n\n| 結構／姿勢 | 右肩肘腕握柄連接、左右身分、各方向投影、逐格深度關係 | 畫面左邊的手就是左手；NW 右手必定在遠側 |\n\n| 原始部件 | 拇指根／虎口／食指與掌背、完整上臂／前臂／手的尺度、完整劍刃／握柄、身分／服裝／線條、真 alpha、接點與來源 | 未觀測隱藏點填成目標座標；只靠檔名或右肩連接確認手別 |\n\n| 遮罩／合成 | 正確覆蓋、接縫、缺洞／雙手／雙劍、前後交接、未改部件的 hash | 右手看不見就是生成遺漏；可見劍短就是劍設計變短 |\n\n| 完成格／動畫 | 淺／深場景背景下的 matte／halo／separator、裁切、固定格與 pivot、身體尺度、相鄰格節奏及八方向一致性 | 以每格 alpha bbox 自動裁切／置中，或縮小人物塞進格子 |\n\n\n\n劍的設計長度參考角色比例；投影長度對當格姿勢與視角檢查；最終可見長度只對當格遮擋期待檢查。若只看得到劍尖且缺少獨立原圖或幾何證據，完整長度的檢查結果是 UNKNOWN，不可為通過量測補出整把劍。\n\n\n\n檢查輸出須列出實際觀測與其限制。骨架上的預期點不是產圖中的量測點。先停格、再慢播、再以預定遊戲大小播放；美術接受仍由使用者判斷。R001 已有實際素材，但其手形、臂長和 K02/K03 深度已被使用者否定；機械裁切與重放成功不驗證這些語義。\n\n\n\n主要交付指標是 `最終合成驗收通過率 = 已通過所有適用必要判準的完成格數 / 本輪事先列定的交付格數`。另報同一分母的首次合成通過率，觀察方法是否減少返工。失敗、缺格、未審閱與必要證據不足分開列出，不從分母刪除或算通過；三格試驗與八方向全批分開報。合理遮擋且來源可確認的握持可以通過，不能因成圖看不到握點就一律判 UNKNOWN。部件各自通過不能取代最終圖及相鄰格的驗收；圖層數、工時與成本是次要觀察資訊，不是品質代理指標。\n\n\n\n## 7. 修復順序與停止\n\n\n\n先判斷缺陷來源：提示詞／參考矛盾、生成解剖錯、對齊錯、遮罩錯、合成順序錯，或 checker 錯。每輪針對一個主要原因，保存原圖與前後比較。\n\n\n\n遮罩錯只改遮罩，順序錯只改合成，部件錯才修該部件；不重新生成已接受的兄弟部件。局部圖像修復仍交給產圖工具，確定性遮罩與疊圖由主代理控制。兩次針對性重產仍失敗，就停止重抽，討論維持正確遮擋、改用局部修繪或簡化姿勢。不得擅自換手或擴大修改範圍。\n\n\n\n使用者明確偏好正確率優先，必要時可增加產圖候選。不要為少呼叫幾次而勉強沿用不合理部件或投入長串修補；先判斷缺陷屬於生成、對位或遮擋，再選擇多產候選或確定性修正。記錄實際圖量、成本與採用／淘汰理由，不從此偏好推定實際價格、無限預算或一般成本優勢。\n\n\n\n## 8. 尚待確認\n\n\n\n線稿＋色塊陰影、同一 Luna session 與內建產圖能力已用於試驗；角色身體可作材料與尺度參考，錯誤持劍手不可作解剖參考。遊戲實際顯示大小、正式人物八格連續性、其餘六方向疊序及最終角色美術接受仍未定。底層產圖模型名稱未公開。\n\n\n\n## 9. 版本沿革\n\n\n\n0.1：主代理初稿，保存於 R000/intermediate/METHOD-root-initial.md；提出部件身分與可見性分離。\n\n\n\n0.2：納入 Astra 審查，補三種遮罩、先審共同姿勢、合成端直接輸出，以及六／八格建議差異。這是審查後的提案修訂，尚無圖像實測，不代表使用者接受或方法效益已驗證。\n\n\n\n0.3：依使用者澄清取消三組先行／最少拆層預設；每格可變拆層，以最終正確率與首次通過率為主，保留實際圖層與各次合成。Astra 補充合理遮擋可通過、無須補造未用圖層；舊 R000 保持凍結。\n\n\n\n0.4：依使用者「單張圖合理後，位移後再組合」澄清，區分部件局部座標與最終全局畫布。先驗部件內部合理性，再以錨點對整層平移，不強迫生成器精確落在全局位置。R001 的 0.3 原始產圖與 V001／V002 合成已發生，不改寫其契約；0.4 的後續提示詞採用尚待下一次實際工作記錄。\n\n\n\n0.5：加入使用者明確允許必要時增加產圖候選的投入偏好，正確率優先，不以少呼叫為目標。V003 實際使用的 0.4 方法 bytes 已按當時 recipe 的 hash 留在 R001/contracts/source-snapshots；0.5 尚無新產圖工作，不追認成先前成果的來源。\n\n\n\n0.6：依使用者對手指、短臂與胸背位置的糾正，增加獨立手部解剖與完整尺度前置檢查；先擺放完整手劍來源，再疊身體。新增逐方向疊序權威，NW／SE 以使用者規則為準。保留 R001 的失敗與早期誤判，R002 專門驗證此修正。\n\n\n\n\n\n## R002 實測後的方法候選（0.7）\n\n\n\n本節整理已發生的試驗與下一步，並不回寫產圖時的 0.6 契約。校準 A02 的掌面拇指側寫反是提示詞作者錯誤；A04 才作為右手解剖參考。掌面朝向觀者、腕在下、指軸朝上且不鏡像時，右拇指根在畫面右側。手背或其他腕角不得套用同一畫面側口訣。\n\n\n\n三張完整 NW 手劍來源仍有尺度漂移，K01 的手形無足夠可見證據；K02、K03 的右手特徵較可讀。來源還沒通過同尺度檢查，就不能以整層平移當成已解決臂長。\n\n\n\n另行實施 FP01 固定部件試驗：從 K02 原圖保留上臂、前臂、右手／握柄／護手、完整劍刃，部件各校準一次；八格只旋轉與平移，不鏡射、不逐格改尺度。186／143 px 的臂段目標來自可見左臂人工估點；430 px 劍刃是試驗設定，並非量測的三維真值。所有擺位後 RGBA 圖層與有效 alpha 另存，重新疊回與成果逐像素核對。\n\n\n\nFP02 僅修肘部遮罩，尖角減少但仍有圓凸、凹口與平切邊，故保留為候選，尚不把固定部件旋轉當成正式生產方法。它只測同一平面視角；不證明三維縮短、腕部轉面或其他方向正確。身體未連動，也不代表完整揮劍的重量感已通過。\n\n\n\n下一步優先比較「同一完整骨架底稿，生成完整連續袖肘的整臂來源」與本固定部件試驗。必要時多產候選；先驗完整手臂、手形與劍長，再平移擺位並覆身體。不要為藏住接縫而把有問題的來源判為通過。方向由各自契約決定疊序，NW 與 SE 不能共用一份全局順序。詳見 [R002 結果](evidence/experiments/R002/00_README.md)。\n\n\n\n\n\n## R003 每格動作先於拆層（0.8）\n\n\n\n使用者確認前版有分層和遮擋，但看不到揮砍。每格先定義全身動作要點，再選來源、切層與層序；最後用逐格動畫檢查整串動作，不能用劍尖角度有變代替攻擊動作。F01 正常持劍，F02 抬肘蓄力，F03 握拳／護手越過頭頂，F04 前踏啟斬，F05 向 NW 主斬，F06 隨揮，F07 回收，F08 回 F01。身體需配合側身／肩腰扭轉、重心與前腳弓步，空手用於平衡。F08 與 F01 共用相同姿勢，避免接縫跳位；兩格待機停留合計一次曝光。\n\n\n\nR002 上臂八格均朝下且身體固定，是動作設計失敗；機械重組通過不提供動作有效性的證據。R003 保留已辨認的右手來源與尺度參考，重新製作身體姿勢並重新標右肩接點。每格上臂、前臂與握柄劍三軸分別設計；刀與柄保持同軸，腕角不靠反折達標。過頭判斷看握點／護手及肘部，不只看劍尖。\n\n\n\n比較完整未遮擋來源與最終剪影。NW 原則仍先持劍臂後身體，不為露出手而放到背面。前腳相對其起點往地面左上跨出，主斬與隨揮保留同一落點；軀幹角度和骨盆跟進，但不把整張平移當作踏步。完整序列與首尾銜接需另外看動畫。姿勢導引是設計輸入，不是生成後偵測或人體動力學驗證。\n\n\n\n\n\n## R004 共用3D動作與八視角導引（0.9）\n\n\n\n八方向共用 action-timeline.json 的同一八格主題，以及每格同一個3D姿勢。右手、骨段、劍長與前腳身分在世界座標保持一致，只改相機方位，不為各方向各猜一套2D姿勢。先用簡化3D實體、兩段肢體IK與固定尺寸武器建立動作，再以固定30度俯角的正交相機渲染；正交仍有投影縮短與遮擋，不聲稱是近大遠小的透視相機。\n\n\n\n既有 guide3d_project 的 y=-h+tilt*d 是仿射導引。R004 設 tilt=tan(alpha)，再將 y乘cos(alpha)，並用 cameraDepth=d*cos(alpha)+h*sin(alpha)，得到真正傾斜正交相機的螢幕Y與深度。保留原輸出與換算結果。既有 guide3d_render 用部件平均深度排序，無法當逐像素遮擋真值；本案另用三角形內插深度的Z-buffer渲染簡化實體，保存完整分件、深度、最近部件ID及可見遮罩。\n\n\n\n3D導引是生成輸入，不等於生成後的人體觀測或最後美術驗收。手部目前是握持位置代理形體，不含正確手指／拇指的證明；仍需A04等可辨的解剖參考。R003已送出的2D姿勢探索另存，不追認為3D共同姿勢控制的產物。\n\n\n\n\n\n## 0.10：自然姿勢、幾何可驗證與產圖跟隨分開\n\n\n\n使用者對共同3D動作與踏步給予正向回饋，並指出F01/F08劍向外歪。V03/V04為增加NW待機刀刃可見度而向角色右側張開，犧牲了自然低位持劍；這是姿勢設定偏差。V05恢復3D刀軸[0,0,−1]、降低並內收持劍腕點、調整待機／回收肘部pole；F02–F06的全部40張八方向攻擊圖及3D網格與V04逐檔相同。自然姿勢與真實遮擋優先，不能為露出完整刀刃強迫外張、縮短刀或換手。NW待機可能被身體／腿遮住，完整來源仍保留。\n\n\n\n本輪3D色塊由程式建立簡化三角網格，固定骨長與劍長、手工每相位目標、兩段IK求肘膝，再由相機投影和Z-buffer渲染。Python／NumPy計算幾何和深度，Pillow保存圖與導引線；網頁WebGL展示同一網格，可旋轉與看網格線。表面方向與簡化光源產生明暗，不是AI模型猜出的3D，也不是完整材質、關節限制或人體動力學模擬。\n\n\n\n三個不同問題分開驗證：①共同3D幾何／相機／遮擋是否一致；②該3D動作本身是否自然；③AI美術重繪是否忠實跟隨。前者的可重現數值不能保證後兩者。本次image_gen參考圖介面沒有暴露強制骨架／深度鎖定，AI仍可能改腳、手形、透視或遮擋；每格要以實際圖像獨立觀測和比對，失敗重做該部件。沒有實驗數據便不報遵循率或成功保證。\n\n\n\n跑步、衝刺可沿用同一方法，但要先有各自正確3D動作：跑步檢查支撐／騰空、左右交替、反向擺臂、腳底滑動；衝刺另外檢查前傾、蹬地、重心轉移和起步／高速銜接。8格不是所有動作固定適用的採樣數；需按動作相位和循環長度決定。若需要逐格嚴格遵循已驗證的幾何，直接渲染綁定好的角色最可控；AI外觀重繪需要另外的遵循度驗證。本案尚未製作跑步／衝刺，也尚未執行R004導引→AI的受控重繪試驗。\n\n\n\n\n\n## 0.11 正式人物圖：分步觀測、比較及改善評估\n\n\n\n每次實驗在開始前凍結有序步驟：契約→3D導引→原始產圖→實際圖像觀測→投影/解剖比較→整層對齊與深度合成→視覺/QC→分步評估封存。各步保留輸入、操作、輸出、執行狀態、失敗及後續，不只留提示詞與最後好圖。改善要連到實際證據，沒有匹配對照不報因果或一般正確率。\n\n\n\n第一輪正式人物樣本R005選NW F03過頭及F05主斬，身體與完整持劍右臂/劍各一張來源。使用共同1254畫布的3D導引；實際原圖保持不變，先觀測再比較。既有guide3d_pose_compare不自動辨骨，expected和observed綁同一圖片SHA/尺寸。Astra沿用既有角色，雖不給預期座標，它已看過3D姿勢概念，因此如實標expected_pose_seen=true，工具REVIEW不改成PASS。\n\n\n\n簡化人偶的Rwrist同時是手塊/握點中心，沒有分開的腕掌指骨。R005將此比較點明確命名Rhand（握柄手中心），肩肘手鏈長是導引控制鏈投影，不當作精確人體前臂骨長。另獨立觀測真正腕口、拇指、虎口與柄的合理關係。被遮住或無法辨認的關節保持unknown；合成前先驗完整部件，成圖只驗可見部分和遮擋。\n\n\n\n允許一次整層平移登錄來源錨點，但保留對齊前誤差，不逐關節挪點或動態縮放來達標。AI畫錯尺度、換手或握持不通過時，回到該來源重做；失敗來源若需合成供診斷，標明DIAGNOSTIC_ONLY。兩個非相鄰關鍵格不證明完整8格動作連續性。\n\n\n\n\n\n## 0.12 匹配姿勢A/B與投影縮短條件估計\n\n\n\nR006以同一NW F03/F05、相同相機/1254畫布、裁切風格參考和右手參考，比較A分BODY+完整ARM後合成，B整張3D底圖直接編輯成人物。每方法兩個最終格，先固定初輪A四呼叫/B兩呼叫；每方法每格總上限三次，包含修正。A可只重作問題部件，B重作整張，實際投入與最終格分母一起報，不用來源圖張數充當最終成功格數。R005探索結果不混入此匹配比較。\n\n\n\n統計分工具返回、原始/最終圖驗收、程式自動QC、依視覺標點推導的幾何檢查、Astra視覺、使用者人工。未審查/未知不是零缺陷；同圖同設定重測不增加主要問題圖片數。A有更多來源、能看到被遮部分，額外來源問題另列，主要比較仍用相同兩個最終格。標點者與3D概念並非完全盲測，不報嚴格盲測或一般成功率。\n\n\n\n正交相機中，骨段單位方向u、視線單位n、尺度s時，投影比例q=sqrt(1-(u·n)^2)，條件長度估計L=ell2D/(s*q)。每骨段各算，不以整個身體朝向代替。q<0.25時標為不穩定，不給可靠骨長判斷。這是在假設AI保留該3D骨段方向下的等效長度；2D標點誤差可除以s*q傳播，但不涵蓋AI改方向的未知誤差。代理衣服點/手塊不當成生物學骨長真值，隱藏關節不補造。\n\n\n\nR006先把可見鞋底/肩甲/彎肢等代理特徵明確命名，與不可見真關節分開。武器剛性使用柄尾→護手→刀尖，不把手掌中心到護手方向當作精確柄軸。事後補充量測不回寫R005凍結判準；新A/B共用事前定義。\n\n\n\n## 0.14 實際腕掌導引與局部畫風試產\n\n完整手模從中立姿勢定義LEFT掌面、橈尺側、拇指根、指序與指甲，再以肩／肘正向旋轉建立單一姿勢，腕屈伸與額外前臂roll明列為0。伸直肘保留靜止軸，不能用不穩定叉積翻掌；反推既有點位亦不當作可達性證明。原F05手中心控制點C與真腕點W=C-.035d分開記錄。V01沿舊肘平面的肩軸轉過大已否決，V02的改動僅空左臂；主斬／身體／雙腳保留。\n\n模型若放大整個BODY，可另存後見的全層等比scale與translation作診斷校準，原圖FAIL維持；不旋轉、鏡射或逐骨拉長。校準用少數圖像錨點，額外左臂點須另列檢查，不能把擬合點的接近當成驗證全部人體。\n\n當實際回圖手別有足夠像素支持但過度複製簡模線條，可以該原生手為唯一手形target作一次表面風格修補。保持甲面、拇指根、指序及腕口，不為露虎口加旋轉。採用範圍／crop逆映射、區外像素及實際多層重組都要保存驗證。回圖再看，不能因正確來源就自動通過。\n\n上述是單格局部成果，未驗證完整八格動力學或全部方向；亦不能單獨歸因prompt改字有效。兩次產圖的raw、實際prompt、模型可見資訊與未解問題皆保留。\n\n\n## 0.15 定位預覽與正式像素分離\n\n定位預覽可以含3D色塊、骨架、深度或座標字樣。登錄完成後，每層凍結原始來源hash、裁圖原點、完整變換、實際錨點／不確定性、alpha／可見遮罩及疊序。正式輸出另建全透明畫布，只讀正式2D部件、已驗證的mask與座標；拒絕guide/debug raster角色及已知guide hash。不能以含3D的定位預覽直接輸出，也不能將AI來源本身仿出的方塊風格誤判為3D露底。\n\n補丁須清除整個採用範圍的舊RGBA，連同新輪廓外透明一起替換；不得只alpha覆蓋而留下舊角。深度遮罩只解決部件前後，不把正式輪廓硬剪成方塊。圖層數不限，疊序逐方向／逐相位取得，交叉時必要拆層或用驗證過的可見遮罩。\n\n最終圖需記錄實際像素讀取來源與輸出hash、全RGBA重播、補丁區外不變、已知guide注入拒絕、深淺背景接縫／alpha與原生尺寸可讀性。這些機械通過與動作、手別、投影、自然度、造型、使用者接受分開。不用角色來源純淨的PASS代替美術FAIL；兩次針對性生成失敗後停止該試驗，先診斷導引，不無限改prompt。\n\nR009只驗單格流程，未完成新一套動作。下一階段依[EXPERIMENT_PLAN.md](EXPERIMENT_PLAN.md)先完成NW八格並檢查首尾，再逐方向擴成64邏輯格。F08若共用F01如實計數，不冒充獨立生成；不以鏡像變出右手持劍的另一方向。\n\n\n## 0.16 左右鞋本體與成對辨識\n\nFB-057補出R009-V002兩靴看起來都像左鞋。成對外觀FAIL，各靴鞋楦側別UNKNOWN，後靴不得當RIGHT通過。左右腿接點、檔名、鞋尖朝向或可重播不能代替鞋型側別。下一次導引須標各腳局部軸、拇趾側／第五趾側、內足弓、跟中心與踝軸，先驗一左一右本體再投影，不能只加L/R字樣或鏡像2D鞋補證。足部本體／成對、接腿位置、朝向／投影、脛踝可達性、尺度、接縫與落足分項記錄，raw與成品均須看。此輪只診斷，不重設R009兩次重產上限。[查核](evidence/experiments/R012/BOOT_PAIR_REVIEW.md)。\n",
+  "ART_BRIEF.md": "# 線稿與色塊陰影試驗基準\n\n文件 ID：DOC-ART｜版本：0.2｜狀態：EXPERIMENTAL｜日期：2026-11-18（Asia/Taipei）\n用途：R001 共用視覺基準，非遊戲正式美術定案｜維護：主代理｜美術接受：使用者，PENDING\n\n使用者需求：白髮、解剖學右手持劍、八方向揮劍；第一輪採清晰線稿＋色塊陰影。畫風目的為清楚檢視關節、握持、遮擋與接縫。\n\n以下為供試驗的暫定值，不宣稱由使用者選定：同一白髮青年劍士、約五頭身、深藍短外套、灰色輕甲、棕色腰帶、深色長褲與靴、單手直劍；固定中性光、俐落一致的外輪廓與兩階色塊陰影、無厚塗筆觸。角色識別段一旦首張參考選定，即逐字共用並以來源 hash 綁定。\n\n暫定鏡頭為固定正交斜俯視；方向定義採畫面 N=上、E=右、S=下、W=左，NW 朝左上且能看見背側。不由方向標籤推定右手近遠，逐格按軀幹與姿勢導引確認。精確投影與像素接點在產圖前的 pose contract 中設定。\n\n原圖要求真透明，角色、特效與陰影分開；輸出是否真的有 alpha 必須量測。各部件共用尺度與光源，可以有局部畫布，最終合成共用固定畫布；每格圖層數可變。先檢查最大揮劍範圍，再鎖定批次格尺寸，不縮小個別格的人物來容納劍。\n\n本文件是本次試驗的共享風格權威。R001 身體來源可供材料與尺度參考，原持劍手已因手指／左右手辨識被否定，不能作為新手形參考。角色比例較暫定五頭身修長的差異仍保留；最終角色美術尚未由使用者接受。R002 必須先檢查正確右手與完整臂長，再做方向合成。\n",
+  "GOVERNANCE.md": "# 分層精靈圖實驗紀錄管理\n\n文件 ID：DOC-GOV｜版本：0.5｜狀態：WORKING｜日期：2026-11-19（Asia/Taipei）\n用途：管理方法、實驗證據與討論演化｜維護：主代理｜決策接受：使用者｜分類：本機專案工作紀錄\n來源：[R000 需求記錄](evidence/experiments/R000/inputs.json)、CloudBox document-governance 與 developing-eval；載入來源見 R000 provenance。\n\n## 1. 管理原則\n\n採用一份目前方法、一份追加式演化記錄，以及每輪凍結的實驗資料。不要為每次意見複製一整套可編輯的規格；歷史資料可以完整留存，但不與目前方法爭奪權威。\n\n使用者要求實驗記錄與文件治理，已授權建立本機記錄。這不等於接受尚未審閱的美術、方法或測試門檻。主代理負責整合與記錄，Astra 提供審查，Luna 的預定責任是執行已確定提示詞的原始產圖；接受權屬於使用者。\n\n## 2. 四類資料各管什麼\n\n| 資料 | 權威範圍 | 更新方式 |\n| --- | --- | --- |\n| METHOD.md | 目前方法、假設、已接受規則、未解問題 | 修改時升版並連到演化事件；已執行輪次仍引用舊快照 |\n| EXPERIMENT_PLAN.md | 接下來怎麼試、要比較什麼、停止條件 | 執行前凍結為該輪 contract；事後改標準另記版本 |\n| evidence/experiments/Rnnn | 當時的提示詞、輸入、輸出、檢查與回饋 | 結輪後不可覆寫；補充／更正另加記錄並引用舊雜湊 |\n| evolution.jsonl | 誰提出什麼、依據哪個結果、為什麼改或不改 | 只追加事件；新事件用 supersedes／amends 連到舊事件 |\n\n每份受控文件至少有 ID、版本、狀態、維護角色、接受角色、日期、用途、來源與適用範圍。不以檔名最大版本號推定已接受。當前方法改版不能改掉過去輪次使用的版本。\n\n## 3. 每輪最小紀錄\n\n每輪使用穩定 ID `R001`、`R002`；每次生成使用 `R001-NW-F03-ARM_R-A01` 等 attempt ID。主代理配置 ID，避免多人重號。每輪保存：\n\n1. `contract.json`：方法快照雜湊、目的、假設、方向與格數、部件、比較方式、固定條件、改動、門檻、呼叫／重試預算與停止條件。\n2. `inputs/`：實際提供的角色／劍參考、姿勢圖、部件圖、遮擋表與版本。記下有序參考圖的角色及雜湊。\n3. `attempts/<ID>/prompt.txt` 與 `request.json`：實際送出的完整文字和可見參數。範本與送出文字分開；送出後不以新提示詞覆寫舊檔。\n4. `attempts/<ID>/raw/`：原始產圖與可見呼叫結果／錯誤。保留失敗、空輸出及中止狀態，不把它們當成成功圖片。\n5. `layers/`、`masks/`、`composites/`：保留每次實驗所有實際圖層、遮罩、對齊變換、合成順序及各次合成成果，包含被淘汰的合成版本；每項連到來源 attempt。圖層數與分組不固定；保留部件局部座標、局部錨點、整層位移量，以及最終共同畫布的位置。可按 hash 共用同一來源，不得只留下無法取回檔案的 hash，也不為清單補造未用圖層。\n6. `checks/`：工具／設定／判準版本、實際數值、執行範圍、stdout／stderr／exit code 與未執行項。機械檢查與美術接受分開。\n7. `review.json`：使用者與審查者的相關原話、來源輪次／圖片／格／觀看條件；另列代理解讀、缺陷是否仍在、新問題及尚未審閱範圍。\n8. `outcome.json` 與 `SHA256SUMS`：本輪結論、保留缺點、下一步與完整檔案清單。記錄實際耗時和可見成本；未提供的資料留 null。\n\n不保存完整對話或無關個人資料；保留的是足以理解決策的相關回饋及其來源。封存前先確認目錄可存取，逐檔回讀並核對雜湊。\n\n## 4. 討論如何推動下一版\n\n每個回饋使用 `FB-xxx`，缺陷使用 `DEFECT-xxx`，假設使用 `HYP-xxx`，演化事件使用 `EV-xxx`。一列演化事件至少回答：\n\n`哪個版本／結果有問題？ → 使用者說了什麼？ → 我們如何解讀？ → 改哪一個主要因素？ → 其他條件固定什麼？ → 怎麼判斷改善？ → 實測結果？ → 接受、保留實驗或停止？`\n\n一輪審閱集中成一輪修正，避免每個留言都產生整套新圖。若只是遮擋順序錯，先改合成資料；若只是 checker 把遮住當成畫錯，先改 checker 解讀。不得為通過量測而移手、換手、縮劍或重畫整格。\n\n新方法至少要有受影響格與相鄰／未受影響格的證據，才能討論採用。一次挑到好圖只支持那次結果。確認採用時，記下採用值、日期、來源與適用範圍；下一個實際工作還要記下是否確實使用該版本。\n\n## 5. 狀態分開記\n\n| 軸 | 狀態範例 |\n| --- | --- |\n| 方法提案 | DRAFT／PROPOSED／ACCEPTED／REJECTED／SUPERSEDED |\n| 產物製作 | NOT_STARTED／IN_PROGRESS／GENERATED／COMPOSITED |\n| 檢查 | NOT_RUN／PASS／FAIL／UNKNOWN／NOT_APPLICABLE |\n| 使用者接受 | PENDING／SELECTED_FOR_TRIAL／ACCEPTED_WITH_FLAWS／ACCEPTED／REJECTED |\n| 技能採用 | NOT_PROPOSED／CANDIDATE／REVIEWED／ADOPTED／VERIFIED_IN_LATER_JOB |\n| 保存與交付 | LOCAL_WORKING／LOCAL_FROZEN／EXPORTED_CHECKED／DESTINATION_RECEIVED |\n\n正確遮住的手可在可見性檢查標為 NOT_APPLICABLE；其未觀測的真實解剖狀態仍是 UNKNOWN。不能靠導引圖存在或檔名為 ARM_R 就宣告產圖的右手正確。\n\n必要握持關係若已由保留的來源層確認，且最終合成符合預定遮擋，整格可以通過。只有適用必要項缺證據時才列待確認。通過率引用該輪凍結的交付清單；首次與最終通過率都用此分母，不靠增加圖層、隱藏失敗或縮減交付清單提高數字。\n\n## 6. 同步與漂移檢查\n\n| 共享事實 | 唯一權威 | 維護／觸發 | 依賴位置與檢查 |\n| --- | --- | --- | --- |\n| 當前方法版本與狀態 | METHOD.md 內部 metadata | 主代理／方法變更 | 入口、演化事件、下輪 contract 必須一致 |\n| 一輪實際執行的規則 | 該輪 contract 與方法快照 | 主代理／執行前凍結 | prompt、檢查結果均引用同一 contract 雜湊 |\n| 原始圖片身分與處理關係 | 該 attempt 呼叫資料＋產物雜湊＋處理資料 | 主代理／生成或處理 | 合成每個部件都能回溯，不能用另一輪最新圖片代替 |\n| 使用者接受 | 該版本的 review／決策事件 | 使用者決定，主代理記錄 | 入口／方法不得以審查者稱讚取代接受 |\n| 技能來源 | 當輪 provenance 的版本、路徑、雜湊 | 主代理／讀取或來源改版 | 不用今日技能補寫昨日載入內容 |\n| 本輪結論 | outcome.json | 主代理／結輪 | 演化記錄引用結果；摘要不能提高證據強度 |\n\n## 7. 整包交付與技能優化\n\n完整專案包包含方法、歷史快照、提示詞、參考圖、中間產物、原始與合成圖、檢查、回饋、決策及雜湊。優先維持可直接閱讀的目錄。正式技能證據交付沿用 `developing-eval` 的 `cloudbox-evidence-handoff-1`，不另造交換 schema；純證據可用 PROJECT_EVIDENCE，不能偽造技能收益紀錄。\n\n一般專案產物標 PROJECT_SOURCE，刻意設計的模型試驗輸出標 MODEL_EXPERIMENT，後續從實驗提煉的泛用候選才是 FIELD_DISTILLED；每項另記 origin_basis。這些來源標籤不代表已驗證、接受或允許訓練。\n\n實際輸入的技能來源以版本、相對路徑、內容雜湊及可用 commit 記錄，不複製整份技能文字。專案圖片與角色提示詞留在專案包，技能候選只帶必要的可泛用方法與證據連結。後續先選取、檢查、整理，再交付；尚未匯出、收到、採用的步驟不可寫成完成。\n\n既有整包工具目前限制 128 檔、64 MiB 證據及 66 MiB ZIP。若完整圖層實驗超過限制，保留完整專案目錄，另規劃受檢的選取／分批交付，不改大工具限制，也不把精簡證據包稱為全部素材。\n\n## 8. 歷史檢查範圍：R000\n\nR000 只驗證檔案保存、JSON、相對連結、快照與雜湊一致性。沒有圖像機械 QC、動畫觀看、產圖比較或技能效益驗證。Git commit 與遠端封存未執行；目前工作目錄未偵測到 Git repository。\n\n## 9. 統一檢視網頁與模型資訊\n\n本機檢視器固定使用同一個入口，版本、方向、逐格、動畫、圖層與來源連結由一份檢視索引提供。新版本增加資料，不複製新網頁；網頁是證據的檢視，不是接受決策的權威。尚未產出的方向／格應顯示未產出，不能用複製格假裝完整動畫。\n\n每次呼叫分開記錄 requested／selected／provider-returned orchestration model、實際產圖工具、底層 image model、來源欄位／回傳證據與工具呼叫身分。底層未公開記 not_exposed，未知記 null 並附原因，不從 Luna 名稱、檔名或生成者自述推測。\n\n## 10. 每一步完成即記錄（FB-051）\n\n來源：[使用者確認](evidence/decisions/FB-051-step-recording.md)。從後續準備工作開始，每輪步驟使用穩定ID（例如R010/S01），每次執行連到實際attempt與產物。步驟完成、失敗、停止或改案時即追加workflow-events.jsonl，再更新該輪WORKFLOW.md；不等整段動畫結束才憑記憶重建。\n\n每步最少記錄：時間與執行角色、目的、輸入路徑／版本／hash、實際操作與參數或prompt連結、輸出及中間產物、檢查範圍與原始結果、改善／不足／未知、採用或退回原因、下一步。原圖、圖層、mask、定位座標、含3D預覽與純2D成品均按各自用途保存。尚未開始的步驟列NOT_STARTED，不填入結果。\n\n程式檢查、root／Astra視覺判讀與真正使用者回饋分開記；成功與失敗均保留，不以新版自動取代舊版結論。Markdown為來源，統一HTML隨實際步驟更新；不建立每版獨立網頁。已凍結輪次的補充用新事件連到舊hash，不覆寫原證據。\n\n## 11. 可見階段與紀錄投影（FB-055）\n\n共用階段名稱由workflow-stages.json維護。新增實際階段事件仍追加各輪workflow-events，不另維護一份手填進度；每筆保存執行狀態、檢查判讀、使用者接受及原始依據，並保留輸入／輸出當時bytes與hash。相同事件ID重送不可重複計數，衝突用新事件更正。已凍結輪次不再追加，補充另輪引用。\n\nPRODUCTION_PROGRESS.md與viewer/progress.json是唯讀衍生視圖，不是第二個接受權威。舊紀錄不能冒充新格式逐步事件；匯入須標歷史範例／來源輪次與凍結hash。單格完成不能使整段完成，封存與機械重播不能使美術接受。原動作索引只管規劃，實際完整方向接受依明確整段審閱來源計數。\n\n網頁不執行產圖或代替使用者審閱。團隊按已授權範圍繼續工作，不設逐階段使用者核准關卡；未定且影響後續的選擇再集中詢問。[使用方式與工具邊界](WORKFLOW_VISIBILITY.md)。\n\n\n## R015 製作補記\n\nR015以選版契約、逐次raw/inputs/prompt/hash、workflow-events、source/mask/配方、技術旗標與AI/owner分帳，完成後C001封存。W來源UUID誤植以同次copy/hashamendment補證，原回覆不改。S/初次SW工具未完成版保留且不算成品。下一輪只能追加amendment，不覆寫本輪。詳見[R015流程](evidence/experiments/R015/WORKFLOW.md)。\n\n## R016 肩甲接合補記\n\nR016-V002完成六向48格獨立肩甲覆袖根試作；W/SW16格原PNG保留。METHOD仍0.16，NE/NW等畫風殘差保留REVIEW，使用者接受0。來源、失敗、逐步變更與統計以[R016流程](evidence/experiments/R016/WORKFLOW.md)及[outcome](evidence/experiments/R016/outcome.json)為準，不覆寫R015已封存資料；本輪未修改或匯出Skill。\n",
+  "ANIMATION_REVIEW.md": "# 動畫位移、地面基準與完整檢查表\n\n文件ID：DOC-ANIMATION-REVIEW｜版本：1.1｜日期：2026-11-19｜狀態：WORKING／準備與驗證規則，不代表已完成美術檢查\n用途：階段6／7執行清單｜維護：root｜審查：Astra｜美術接受：使用者｜分類：本機專案\n\n來源：[FB-056](evidence/decisions/FB-056-motion-ground-reference.md)、game-2d-art-pipeline主流程step4及sprite-sheet-qc-gate、game-art-pipeline動態／可讀性要求；已讀來源路徑與hash留在R011。工具沿用既有sprite QC及位移／投影資料，不新增另一套影像測量框架。\n\n| 檢查 | 如何看／記錄 | 不得替代為 |\n| --- | --- | --- |\n| 絕對位置 | 同一畫布記各格明確錨點X/Y與來源、預期絕對位置／容差，畫面中心與碰撞中心分開 | alpha/bbox中心不代表骨盆；零變異不代表絕對位置正確 |\n| 跨格位移 | 記相鄰格ΔX/ΔY、首尾差異、相位例外；以真實來源觀測點與固定pivot對照 | 不能每格置中、每格縮放來掩蓋跳位；修正後須量實際輸出 |\n| 地面與落足 | 世界原點地面投影作固定視覺基準；支撐／抬腳／前踏／空中分相位，獨立觀測腳點 | 地面平面不是所有腳同一畫面Y；鞋底alpha代理不是骨點／實際承重 |\n| 圖內／世界位移 | 弓步、髖轉留格內；引擎位移或烘焙root motion先聲明，數值／單位／來源及播放套用分開 | 沒有世界位移資料不推測0測量值，不重複加位移，也不把姿勢內部動作消掉 |\n| 固定格與包絡 | 動作各類別實際輸出程式驗extent、安全邊界、同格尺寸；裁切依宣告格座標，root/pivot保持一致 | idle尺寸不能證明dash／攻擊也放得下；導引檔存在不算正式圖檢查 |\n| 每格圖像QC | 所有輸出格跑適用edge-clip、stray-fragment、grid-gutter、matte-residue、scale-consistency、region-fill-consistency與sequence-qc；有grid截斷風險另用flat-cut | 保留stdout／stderr／退出碼、設定／輸入hash及涵蓋；無檢查、崩潰或空結果不得PASS |\n| 所有旗標 | region-fill每一個被旗標的格都直接看，與相位／身體轉向分開判讀；其餘旗標亦保留處置 | 不抽樣、不自行用信心分數排掉；啟發式flag不自動當人工缺陷 |\n| 深淺背景 | 每格分別記可見背景、烘焙底色、分隔線、邊緣halo與接縫 | 真alpha或四角透明不等於無殘底 |\n| 解剖與武器 | 每格本體手別、全臂可達性、完整劍長／刃柄剛直、衣著比例、遮擋與腳向分項 | 被正確遮住不要求露出；未觀測仍未知 |\n| 真正連播 | 實際幀序、曝光、相鄰格、首尾、落足／腳滑、遮擋切換；atk01正式8格總745ms | 單格預覽160ms不當正式F05的65ms；不能用僅完整幀集合代替正確順序 |\n| 連段與重曝 | atk01/02/03接點比軀幹、肩肘腕、握點、劍、雙腳與運動方向；重曝單獨播放表並指向原來源格 | 不經idle硬跳；來源格數與播放曝光數分開，不把重複圖算新產圖 |\n| 可讀性 | 遊戲最小實際顯示尺寸、動態、色覺模擬加低對比；資訊不只靠顏色 | 靜圖大尺寸與技術PASS不能宣稱全動態可讀；未定顯示尺寸填待驗 |\n\n本輪只新增唯讀疊圖：從來源宣告的畫布／pivot及root-ground相機顯示固定地面投影與pivot相對首格的差，沒有移動或重新裁切人物像素。缺座標就顯示資料不足，不估bbox原點。世界位移未提供就不套用；數字是來源宣告，仍須獨立實圖觀測與上表適用檢查，不自稱量測通過。\n\n未來整段DONE需完整按序的來源格manifest、每格圖像／時長及實際連播檢查來源；非適用狀態不能當已檢查。若重曝，來源清單保持唯一有序，曝光表另外列；atk01初版維持權威八相位順序。\n\n\nFB-057新增：左右鞋成對／內外側／拇趾側與投影分項檢查，原R009-V002成對外觀FAIL／各鞋側別UNKNOWN，不得以接到正確腿當鞋型通過。[原始判讀](evidence/experiments/R012/BOOT_PAIR_REVIEW.md)。\n",
+  "ACTION_PRODUCTION_PLAN.md": "# 白髮劍士：八方向完整動作製作規劃\n\n文件ID：DOC-ACTION-PRODUCTION｜版本：1.5｜日期：2026-11-20｜狀態：WORKING／整體規劃已排，新增動作尚未產圖\n用途：安排製作順序、相依、連段銜接與交付｜維護：root｜審查：沿用Astra｜美術接受：使用者｜分類：本機專案\n\n目前atk01八方向各8格試作R015-V001已齊，正式美術接受仍0；單格、來源與遮擋限制繼續留存。先補目前基準問題並完成atk01；其餘動作已列入後續，不在這輪同時開工。原始需求與範圍解讀見[FB-052～054](evidence/decisions/FB-052-054-action-planning.md)。\n\n## 1. 範圍與製作順序\n\n動作ID、順序與狀態唯一索引是[action-catalog.json](action-catalog.json)，本文件解釋製作安排。`idel`先記作`idle`的使用者別名；目前不存在需改名的正式資產。\n\n| 動作 | 八方向要表達什麼 | 順序與相依 | 格數／目前狀態 |\n| --- | --- | --- | --- |\n| idle | 穩定持劍、自然呼吸、可循環待機 | 先固定起終姿錨點，與atk01並行準備；不等整套idle完成才做atk01 | 先試3格，待實際循環判斷是否足夠；PLANNED |\n| atk01 | 現有舉劍過頭→前踏→主斬→隨揮→回站姿 | 第一個完整動作交付：先NW八格，再SE及其餘方向 | 每方向8格；8方向試作已齊，正式接受0 |\n| atk02 | 接第一段收勢的第二段出劍 | atk01後；先做NW銜接，再擴方向 | 格數待定；PLANNED |\n| atk03 | 接第二段、具收尾感的第三段攻擊，再回待機 | atk02後；先驗NW三段連播，再擴方向 | 格數待定；PLANNED |\n| move | 正常移動，交替支撐、抬腳、落腳，循環不滑步 | 共用idle錨點；三段攻擊後製作 | 步行／跑步風格及格數待定；PLANNED |\n| dash | 與move可辨的蹬地、前傾、衝出及收勢 | move後；先定短衝或持續衝刺，再決定是否拆起步／循環／停止 | 格數及循環形式待定；PLANNED |\n| cast | 準備→施放→回收；右手全程持劍、左手不持物施法 | 移動組後；魔法特效與人物分開 | 格數、手勢與法術類型待定；PLANNED |\n| hurt | 受擊回縮→恢復，受擊方向與人物面向分開 | cast後；先做能回待機的基本受擊 | 格數、受擊向量待定；PLANNED |\n\n8種動作×8方向＝**64段方向動畫**。目前只有atk01確定每方向8格，因此atk01本身是64個邏輯格；全部動作總格數還不能填。圖層數、獨立來源圖數與最終格數分開計，F08若共用F01會註明。\n\n## 2. 里程碑與出口條件\n\n```mermaid\nflowchart LR\n  s1[\"M0｜基準修正與idle錨點\"]\n  s2[\"M1｜atk01的NW完整八格\"]\n  s3[\"M2｜atk01其餘七方向\"]\n  s4[\"M3｜atk02及atk03連段\"]\n  s5[\"M4｜move與dash\"]\n  s6[\"M5｜cast與hurt及整包\"]\n  s1 --> s2\n  s2 --> s3\n  s3 --> s4\n  s4 --> s5\n  s5 --> s6\n```\n\n| 里程碑 | 具體交付 | 進下一階段前確認 |\n| --- | --- | --- |\n| M0 | 原問題清單、修正導引、共同idle起終錨點、atk01八相位生成前資料 | 靴型／左右鞋成對／投影、RIGHT刃柄軸與alpha接縫各自有處置；不拿R009失敗新靴當基準；雙手本體與全臂、完整劍均有可查來源 |\n| M1 | NW的atk01八格、逐層來源與連播 | 真正舉過頭與前踏、相鄰格尺度／足底連續、遮擋交接、F08→F01、無3D像素；失敗在團隊內先抓出 |\n| M2 | atk01全部八方向、逐格／動畫／sheet | 同相位同一動作，SE先驗反向遮擋，再E、W、N、S、NE、SW；不鏡像換手；每方向獨立判讀 |\n| M3 | NW三段連播與單段回待機路徑，再完成atk02／03八方向 | 不經idle硬重置、不瞬移手劍／雙腳、刃柄剛直與右手一致；單段與連段兩路都檢查 |\n| M4 | idle完整循環、move、dash八方向 | idle錨點沿用；步態／支撐與腳滑、短衝或持續衝刺語意、進出動作不跳位；最終遊戲尺寸可讀 |\n| M5 | cast、hurt八方向，完整資產與紀錄包 | 施法前後持劍一致、人物與特效分離、受擊姿勢自然；全清單對得上實際檔案，未製作／未審不填通過 |\n\n未指定日期與成本不捏造。每次實際呼叫記耗時／可見費用，先完成代表方向估計返工量，再估後續投入；使用者允許增加來源圖，但仍維持同缺陷兩次針對性重產後先診斷的界線，不藉新輪次無限重試。\n\n## 3. atk01／02／03如何接起來\n\n現有[action-timeline.json](action-timeline.json)繼續作atk01八格相位與時長權威，這輪不改已討論的主斬，也不刪F08回站姿。正式單段共745ms，F05為65ms；R009單格診斷索引的160ms留作歷史，不複製到正式clip。額外規劃連段分支：\n\n- 單段：idle→atk01→原本回收尾段→idle。\n- 兩段：idle→atk01隨揮／連接姿勢→atk02→其回收尾段→idle。\n- 三段：idle→atk01→atk02→atk03收尾→idle，中途不先播回idle。\n\natk02建議由第一段收勢借勢接反向／橫向斬；atk03建議短蓄勢接收尾重斬。這是待姿勢導引實測的設計草案，不是已凍結的出劍軌跡。先在同一方向驗實際接續，再以同一3D動作轉其他視角。\n\n每個接點要比較軀幹／骨盆朝向、肩肘腕與握點、完整劍朝向、雙腳位置與支撐、重心和運動方向。M1在製作atk01隨揮／收勢時即保存可接續的完整姿勢與運動方向，供M3設計使用；這不代表現在已決定格號。第一版同面向連段；跨方向轉身連段屬後續遊戲規則，不在這輪默認。若兩段現有端點無法順接，保留尾段並新增可追溯連接姿勢，不靠重新置中、鏡像或硬旋腕湊接。連接用補格另計，不硬塞進原本八格，也不隱藏成獨立成功格。\n\n連段輸入緩衝、取消窗口、命中判定與傷害值尚未指定，本案先做視覺銜接。接點格號與毫秒要等實際姿勢連播後凍結，現在不捏造精確窗口。人物朝向的八方向與受擊來源的方向分開。\n\n## 4. 共用資產規格\n\n白髮、服裝／材質、身體及劍的尺度沿現有[ART_BRIEF.md](ART_BRIEF.md)試驗設定；解剖學右手始終持劍，空手為左手。相機採既有正交俯視30度與既有方向定義，所有動作維持同一角色尺度與root/pivot。\n\ncast先按右手持劍、左手不持物施法設計；左手施法不改變其解剖手別。若未來要雙手施法／收劍，需要另有明確過渡契約，不從目前規劃暗自改掉持劍設定。\n\n最終1254是目前試驗格尺寸，正式遊戲顯示尺寸尚未定稿。M0先檢八相位的整體範圍；新增dash、cast等範圍更大時也先查完整包絡，不為保住固定格而縮劍／縮人。若真的需要較大格，作有紀錄的共同畫布遷移，不能逐格縮放或以alpha包圍盒置中。\n\n暫採角色世界移動交由引擎、動畫保留肢體內部運動。move的步幅／節奏與實際移速匹配值待後續契約；dash的位移、hurt的擊退亦不從PNG自行推定。純角色與魔法、劍氣、殘影、地面陰影分開，避免把效果遮擋誤當肢體缺陷。\n\n## 5. 每格製作與檢查\n\n沿用[單格八步流程](SINGLE_FRAME_WALKTHROUGH.md)：凍結動作→完整3D姿勢與手足導引→正式部件→觀測檢查→定位預覽→鎖座標／遮罩／深度→新透明畫布只貼正式2D→查實際PNG。圖層數不限，切法與疊序隨方向與相位重定。\n\n逐格檢雙手本體、全臂可達性、完整劍長與刃柄軸、足部投影、接縫／alpha、來源純淨、完整畫布。逐段檢跨格尺度、足底／pivot、肢體軌跡、遮擋切換、節奏與首尾。跨動作再檢上述交接姿勢。\n\nroot寫prompt／整合與執行權威檢查，同一Luna執行產圖，同一Astra複核；不換新角色會話。程式PASS、AI審查、實際使用者接受分欄，人工未看填未審。底層影像模型未公開仍記null，不以Luna名稱猜測。\n\n## 6. 記錄與同一網頁交付\n\n每步完成即追加當輪workflow-events，留下目的／輸入hash／操作或prompt／中間產物／檢查／改善不足／去留理由。raw、正式層、mask、全部座標、含3D定位預覽、無3D最終PNG、被否決版、連播與sheet均保存。\n\n每種動作交付可按action→version→direction→frame查閱的索引。後續擴充既有viewer的動作選擇，仍共用一個網站；這輪只把規劃加入方法頁，不放空白格冒充成果。未生成的方向、動作或連段必須顯示未製作。\n\n全套統計另外列：呼叫回圖／無圖、初次合成／修正後結果、自動QC旗標、root與Astra缺陷、真正使用者缺陷／接受、共用素材與獨立格。按各輪凍結的分母計算，不把64段方向動畫、atk01的64格或圖層張數混在一起。\n\n## 7. 現在到哪裡、下一步是什麼\n\n本次R010只做規劃與既有資料盤點，生成呼叫0。現有R004幾何底稿覆蓋八方向八相位；只有NW/F05另有R008細化空左臂／指掌證據，並非其餘63格都已準備好。R009兩次修靴仍FAIL、既有RIGHT軸REVIEW與BODY原布局FAIL照常保留。\n\n接下來的實作是M0→M1：補目前缺口、固定idle錨點與NW八格完整導引，審過實際輸入後才開新產圖。這不是因為缺少使用者再授權，而是避免把既知錯誤複製到64格。其餘動作參數在輪到該動作時才凍結，前面可獨立進行。\n\n規則分工：[action-catalog.json](action-catalog.json)管動作清單與順序；[action-timeline.json](action-timeline.json)管atk01相位；[METHOD.md](METHOD.md)管產圖合成；[EXPERIMENT_PLAN.md](EXPERIMENT_PLAN.md)管試驗；[GOVERNANCE.md](GOVERNANCE.md)管記錄；這份是跨動作的閱讀與協調視圖。\n\n[本次實際步驟](evidence/experiments/R010/WORKFLOW.md) · [既有資料準備度](evidence/experiments/R010/READINESS.md) · [統一網頁](http://127.0.0.1:8765/viewer/?view=workflow)\n\n\n## 每階段可見與逐步保存（FB-055）\n\n從[製作進度](http://127.0.0.1:8765/viewer/?view=progress)依動作／方向／實驗／格／階段選取；[可見流程規則](WORKFLOW_VISIBILITY.md)說明每步的產物、紀錄與判讀。idle新增3格試案，不改atk01八格。實際完成／接受來自逐步事件與原始審閱，不由規劃索引猜測；此輪無新人物圖。\n\n\n## 2026-11-20製作狀態補記（R014）\n\natk01/NW八格已形成可播放分層試作R014-V007，8邏輯格／7unique PNG，正式使用者接受仍0。F05沿R013，F08重用F01，F06採F05 BODYhold加新RIGHT隨揮。原門檻未清除：RIGHT手別／柄軸、部分鞋別、殘邊與回收節奏仍REVIEW。其他7方向與後續動作沒有產圖或完成宣告；展開前須沿同一相位定義決定是否保留F06 bodyhold採樣，不能各方向自由猜姿勢。\n\n\n## 2026-11-20 R015 八向試產狀態\n\n使用者「那剩下方向也做一做」後，七向新製56格，NW沿R014-V007，整合R015-V001共64格；選版／瑕疵與完整紀錄見[R015](evidence/experiments/R015/00_README.md)。18calls全部回圖，這是試產完成，不是8方向美術驗收。後續idle、move、dash、atk02/03、cast、hurt仍PLANNED。\n\n## R016 肩甲接合補記\n\nR016-V002完成六向48格獨立肩甲覆袖根試作；W/SW16格原PNG保留。METHOD仍0.16，NE/NW等畫風殘差保留REVIEW，使用者接受0。來源、失敗、逐步變更與統計以[R016流程](evidence/experiments/R016/WORKFLOW.md)及[outcome](evidence/experiments/R016/outcome.json)為準，不覆寫R015已封存資料；本輪未修改或匯出Skill。\n",
+  "action-timeline.json": {
+    "id": "ACTION-OVERHEAD-SLASH-v1",
+    "status": "WORKING_POSE_DESIGN_NOT_OWNER_ART_ACCEPTANCE",
+    "purpose": "Shared phase authority for all eight directions; each phase is one whole-body3D pose, decomposition depends on view/occlusion.",
+    "axis_convention": {
+      "f": "local forward",
+      "r": "anatomical right",
+      "h": "up"
+    },
+    "anatomical_weapon_hand": "RIGHT",
+    "leading_foot": "LEFT (trial choreography, not user-mandated universal leg rule)",
+    "frame_count": 8,
+    "frames": [
+      {
+        "id": "F01",
+        "phase": "平常持劍",
+        "duration_ms": 90,
+        "focal": "握點在身側，低於肩；穩定站姿。"
+      },
+      {
+        "id": "F02",
+        "phase": "抬肘／蓄力",
+        "duration_ms": 90,
+        "focal": "拳由腰側升至頭側，肩背與髖預備，前腳卸重。"
+      },
+      {
+        "id": "F03",
+        "phase": "舉劍過頭",
+        "duration_ms": 140,
+        "focal": "右肘高於右肩，手／護手在3D中越過頭頂；軀幹蓄勢。"
+      },
+      {
+        "id": "F04",
+        "phase": "前踏／啟斬",
+        "duration_ms": 65,
+        "focal": "解剖學左前腳向角色前方跨出，手劍從高處向前行。"
+      },
+      {
+        "id": "F05",
+        "phase": "主斬／弓步承重",
+        "duration_ms": 65,
+        "focal": "前膝彎、後腿支撐，髖前移、肩腰扭轉；劍刃在角色面朝方向揮出。"
+      },
+      {
+        "id": "F06",
+        "phase": "隨揮／壓低收勢",
+        "duration_ms": 95,
+        "focal": "保留前腳落點，手與刃向前下方繼續；空手平衡。"
+      },
+      {
+        "id": "F07",
+        "phase": "回重心／收劍",
+        "duration_ms": 110,
+        "focal": "髖回支撐區，前腳回收、前膝漸伸，持劍手回身側。"
+      },
+      {
+        "id": "F08",
+        "phase": "回到原站姿",
+        "duration_ms": 90,
+        "focal": "共用F01完整3D姿勢，首尾銜接無幾何跳位。"
+      }
+    ],
+    "directions": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+    ],
+    "direction_specific": [
+      "foreshortened joint projections",
+      "visible faces/silhouette",
+      "occlusion and layer split/order",
+      "source views for hand and body"
+    ],
+    "fixed_across_directions": [
+      "same3D pose at same frame",
+      "same3D limb and blade lengths",
+      "same right-hand weapon attachment",
+      "same timing",
+      "same camera pitch/scale/root convention"
+    ],
+    "projection": {
+      "type": "ORTHOGRAPHIC",
+      "pitch_degrees_above_horizontal": 30,
+      "note": "Orthographic projection still has axis foreshortening and depth occlusion. No distance-based perspective magnification is claimed."
+    },
+    "limits": [
+      "Simplified geometry is a pose/depth guide, not finished sprite art.",
+      "Hand proxy has no anatomical finger rig; cannot certify thumb/palm from proxy alone.",
+      "Kinematic plausibility and animation readability still require visual review.",
+      "AI redraws require independent observed-image checks; guide coordinates are not automatically actual art landmarks."
+    ]
+  },
+  "direction-layers.json": {
+    "record_type": "project_direction_specific_layer_authority",
+    "version": "0.1",
+    "order_convention": "source-over composition, array is bottom to top",
+    "source_ref": "evidence/experiments/R002/feedback.json#FB-024",
+    "directions": {
+      "N": {
+        "status": "NOT_VERIFIED",
+        "default_order": null
+      },
+      "NE": {
+        "status": "NOT_VERIFIED",
+        "default_order": null
+      },
+      "E": {
+        "status": "NOT_VERIFIED",
+        "default_order": null
+      },
+      "SE": {
+        "status": "OWNER_CONFIRMED_DEFAULT",
+        "default_order": [
+          "BODY",
+          "RIGHT_ARM_HAND_SWORD"
+        ],
+        "note": "Near-side weapon arm is applied after the body for the specified camera."
+      },
+      "S": {
+        "status": "NOT_VERIFIED",
+        "default_order": null
+      },
+      "SW": {
+        "status": "NOT_VERIFIED",
+        "default_order": null
+      },
+      "W": {
+        "status": "NOT_VERIFIED",
+        "default_order": null
+      },
+      "NW": {
+        "status": "OWNER_CONFIRMED_DEFAULT",
+        "default_order": [
+          "RIGHT_ARM_HAND_SWORD",
+          "BODY"
+        ],
+        "note": "The far-side weapon arm works on the character's chest side, not across the visible back. Body and near-side left arm occlude it. Preserve the complete unoccluded source."
+      }
+    },
+    "exceptions": "A later pose-specific split requires independently justified depth evidence. Do not invent a front segment merely to show the hand or a full-length blade."
+  },
+  "preview": {
+    "id": "R016-A002-IMPLEMENTATION-v1",
+    "recorded_at_utc": "2026-11-23T01:37:17.778023+00:00",
+    "status": "IMPLEMENTED_BROWSER_VERIFIED",
+    "owner_acceptance": "NOT_REVIEWED",
+    "default_opacity": 0.5,
+    "opacity_range": [
+      0.1,
+      1
+    ],
+    "default_layer_xray": true,
+    "source_policy": "unscoped_source_layers when available,else actual positioned recipe layers;never flatten ORIGINAL-outside-repair over the xray",
+    "fixed_paste_coordinates": true,
+    "original_downloads_unchanged": true,
+    "left_animation_unchanged": true,
+    "diagnostic_opacity_unchanged": true,
+    "new_image_calls": 0,
+    "frozen_R016_files_read_back_unchanged": 5101,
+    "browser_check": "browser-check.json",
+    "workflow_html_section_verified": "method-R016-A002-preview",
+    "after_files": [
+      {
+        "path": "viewer/index.html",
+        "sha256": "72cd38450e69fb0de6ba296fa24ad71bbac7c34ccaa7b7586c9b8ca5b9f0b197",
+        "snapshot": "after/viewer/index.html"
+      },
+      {
+        "path": "viewer/app.js",
+        "sha256": "1419d1454dfef2db0012b71af964ddbbd1d44f79ec02b51e8964dfa4f335efdb",
+        "snapshot": "after/viewer/app.js"
+      },
+      {
+        "path": "viewer/style.css",
+        "sha256": "d49ad9cf430e2392175bbd6931799c5310ae1a85fd7d63e30d5c9e6a628dc626",
+        "snapshot": "after/viewer/style.css"
+      },
+      {
+        "path": "viewer/composite-preview.js",
+        "sha256": "807ed0032996fa46f0946a562793d111965d82c804aec1fb0723447ec0c876c8",
+        "snapshot": "after/viewer/composite-preview.js"
+      },
+      {
+        "path": "tools/build_workflow_report.py",
+        "sha256": "f92220a20bcbda755777d624a5fedb141b6416ea8db0c24f9f3089367df787ee",
+        "snapshot": "after/tools/build_workflow_report.py"
+      },
+      {
+        "path": "00_START_HERE.md",
+        "sha256": "2895106feddc430a706c950840fa9d4e4fff6ce4e5744e9d7710e8a2fefd7f38",
+        "snapshot": "after/00_START_HERE.md"
+      }
+    ]
+  }
+}

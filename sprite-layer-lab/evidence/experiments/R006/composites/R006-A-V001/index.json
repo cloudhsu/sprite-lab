@@ -1,0 +1,199 @@
+{
+  "id": "R006-A-V001",
+  "label": "R006-A-V001 · A分層合成",
+  "artifact_kind": "MODEL_ART_DIAGNOSTIC",
+  "status": "DIAGNOSTIC_REVIEW",
+  "method_version": "0.12",
+  "record": "../evidence/experiments/R006/WORKFLOW.md",
+  "scene_camera": "../evidence/experiments/R004/variants/V05/projection/camera.json",
+  "note": "匹配NW F03/F05兩格；相同1254畫布、導引與共用參考。非完整8格，無使用者驗收。",
+  "models": {
+    "orchestrator": "gpt-6-luna（請求值）",
+    "tool": "image_gen__imagegen",
+    "image_model": null,
+    "note": "底層影像模型未公開；呼叫與來源逐筆保留。"
+  },
+  "directions": {
+    "NW": {
+      "status": "DIAGNOSTIC_REVIEW",
+      "frames": [
+        {
+          "id": "F03",
+          "phase": "過頭預備",
+          "duration_ms": 160,
+          "image": "../evidence/experiments/R006/composites/R006-A-V001/NW-F03.png",
+          "composition_record": "../evidence/experiments/R006/composites/R006-A-V001/NW-F03.json",
+          "layers": [
+            {
+              "id": "01-ARM",
+              "label": "01-ARM／R006-A-NW-F03-RIGHT-ARM-A01",
+              "image": "../evidence/experiments/R006/frame-layers/R006-A-V001/F03/01-ARM.png",
+              "alpha": "../evidence/experiments/R006/frame-layers/R006-A-V001/F03/01-ARM-alpha.png",
+              "sha256": "8714a6bafd6ee4e9c454166fa35971e1f75aa2898e993f2b2d66f65f4ce104ff"
+            },
+            {
+              "id": "02-BODY",
+              "label": "02-BODY／R006-A-NW-F03-BODY-A01",
+              "image": "../evidence/experiments/R006/frame-layers/R006-A-V001/F03/02-BODY.png",
+              "alpha": "../evidence/experiments/R006/frame-layers/R006-A-V001/F03/02-BODY-alpha.png",
+              "sha256": "c5e11d0f3da333d5bc456da3aa6efb93c39ad2738280daacb321a248d015c490"
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "before-registration",
+              "label": "原始座標直疊／登錄前",
+              "image": "../evidence/experiments/R006/previews/R006-A-V001/NW-F03-before-registration.png"
+            },
+            {
+              "id": "guide-color-shading",
+              "label": "共同3D色塊陰影",
+              "image": "../evidence/experiments/R005/guides/F03/color-shading.png"
+            },
+            {
+              "id": "guide-lineart",
+              "label": "共同3D線稿",
+              "image": "../evidence/experiments/R005/guides/F03/lineart.png"
+            },
+            {
+              "id": "unoccluded",
+              "label": "完整手劍／半透明BODY",
+              "image": "../evidence/experiments/R006/previews/R006-A-V001/NW-F03-unoccluded.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "R006-A-NW-F03-BODY-A01 raw",
+              "path": "../evidence/experiments/R006/attempts/R006-A-NW-F03-BODY-A01/raw.png"
+            },
+            {
+              "label": "R006-A-NW-F03-BODY-A01 實際提示詞",
+              "path": "../evidence/experiments/R006/attempts/R006-A-NW-F03-BODY-A01/prompt.txt"
+            },
+            {
+              "label": "R006-A-NW-F03-BODY-A01 原圖標點推導MD",
+              "path": "../evidence/experiments/R006/checks/pose/R006-A-NW-F03-BODY-A01/MEASUREMENT.md"
+            },
+            {
+              "label": "R006-A-NW-F03-RIGHT-ARM-A01 raw",
+              "path": "../evidence/experiments/R006/attempts/R006-A-NW-F03-RIGHT-ARM-A01/raw.png"
+            },
+            {
+              "label": "R006-A-NW-F03-RIGHT-ARM-A01 實際提示詞",
+              "path": "../evidence/experiments/R006/attempts/R006-A-NW-F03-RIGHT-ARM-A01/prompt.txt"
+            },
+            {
+              "label": "R006-A-NW-F03-RIGHT-ARM-A01 原圖標點推導MD",
+              "path": "../evidence/experiments/R006/checks/pose/R006-A-NW-F03-RIGHT-ARM-A01/MEASUREMENT.md"
+            },
+            {
+              "label": "匹配A/B契約",
+              "path": "../evidence/experiments/R006/contracts/ab-v1.json"
+            },
+            {
+              "label": "本版平移／疊序規則",
+              "path": "../evidence/experiments/R006/contracts/composition-v1.json"
+            },
+            {
+              "label": "A/B統計Markdown",
+              "path": "../evidence/experiments/R006/STATISTICS.md"
+            }
+          ],
+          "verdict": "匹配A/B試驗／未驗收",
+          "note": "原圖與登錄後分開；手部/武器/姿勢仍需審查。",
+          "scene_mesh": "../evidence/experiments/R004/variants/V05/model/F03-mesh.json"
+        },
+        {
+          "id": "F05",
+          "phase": "弓步主斬",
+          "duration_ms": 160,
+          "image": "../evidence/experiments/R006/composites/R006-A-V001/NW-F05.png",
+          "composition_record": "../evidence/experiments/R006/composites/R006-A-V001/NW-F05.json",
+          "layers": [
+            {
+              "id": "01-ARM",
+              "label": "01-ARM／R006-A-NW-F05-RIGHT-ARM-A01",
+              "image": "../evidence/experiments/R006/frame-layers/R006-A-V001/F05/01-ARM.png",
+              "alpha": "../evidence/experiments/R006/frame-layers/R006-A-V001/F05/01-ARM-alpha.png",
+              "sha256": "1156778884d56f6beb37bad3f1c31e2a2366f50f628dedb173902f6dbf71134b"
+            },
+            {
+              "id": "02-BODY",
+              "label": "02-BODY／R006-A-NW-F05-BODY-A01",
+              "image": "../evidence/experiments/R006/frame-layers/R006-A-V001/F05/02-BODY.png",
+              "alpha": "../evidence/experiments/R006/frame-layers/R006-A-V001/F05/02-BODY-alpha.png",
+              "sha256": "bad661e3d5a56421fd70352b259f02b3be34b9917b5b0b9c80788e4b01257865"
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "before-registration",
+              "label": "原始座標直疊／登錄前",
+              "image": "../evidence/experiments/R006/previews/R006-A-V001/NW-F05-before-registration.png"
+            },
+            {
+              "id": "guide-color-shading",
+              "label": "共同3D色塊陰影",
+              "image": "../evidence/experiments/R005/guides/F05/color-shading.png"
+            },
+            {
+              "id": "guide-lineart",
+              "label": "共同3D線稿",
+              "image": "../evidence/experiments/R005/guides/F05/lineart.png"
+            },
+            {
+              "id": "unoccluded",
+              "label": "完整手劍／半透明BODY",
+              "image": "../evidence/experiments/R006/previews/R006-A-V001/NW-F05-unoccluded.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "R006-A-NW-F05-BODY-A01 raw",
+              "path": "../evidence/experiments/R006/attempts/R006-A-NW-F05-BODY-A01/raw.png"
+            },
+            {
+              "label": "R006-A-NW-F05-BODY-A01 實際提示詞",
+              "path": "../evidence/experiments/R006/attempts/R006-A-NW-F05-BODY-A01/prompt.txt"
+            },
+            {
+              "label": "R006-A-NW-F05-BODY-A01 原圖標點推導MD",
+              "path": "../evidence/experiments/R006/checks/pose/R006-A-NW-F05-BODY-A01/MEASUREMENT.md"
+            },
+            {
+              "label": "R006-A-NW-F05-RIGHT-ARM-A01 raw",
+              "path": "../evidence/experiments/R006/attempts/R006-A-NW-F05-RIGHT-ARM-A01/raw.png"
+            },
+            {
+              "label": "R006-A-NW-F05-RIGHT-ARM-A01 實際提示詞",
+              "path": "../evidence/experiments/R006/attempts/R006-A-NW-F05-RIGHT-ARM-A01/prompt.txt"
+            },
+            {
+              "label": "R006-A-NW-F05-RIGHT-ARM-A01 原圖標點推導MD",
+              "path": "../evidence/experiments/R006/checks/pose/R006-A-NW-F05-RIGHT-ARM-A01/MEASUREMENT.md"
+            },
+            {
+              "label": "匹配A/B契約",
+              "path": "../evidence/experiments/R006/contracts/ab-v1.json"
+            },
+            {
+              "label": "本版平移／疊序規則",
+              "path": "../evidence/experiments/R006/contracts/composition-v1.json"
+            },
+            {
+              "label": "A/B統計Markdown",
+              "path": "../evidence/experiments/R006/STATISTICS.md"
+            }
+          ],
+          "verdict": "匹配A/B試驗／未驗收",
+          "note": "原圖與登錄後分開；手部/武器/姿勢仍需審查。",
+          "scene_mesh": "../evidence/experiments/R004/variants/V05/model/F05-mesh.json"
+        }
+      ],
+      "playback_allowed": false,
+      "sequence_label": "2個非相鄰關鍵格／停用循環播放",
+      "contact_sheet": "../evidence/experiments/R006/previews/R006-A-V001/NW-contact.png"
+    }
+  },
+  "owner_acceptance": "PENDING"
+}

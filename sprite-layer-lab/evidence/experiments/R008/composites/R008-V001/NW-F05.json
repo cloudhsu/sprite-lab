@@ -1,0 +1,89 @@
+{
+  "version": "R008-V001",
+  "frame": "F05",
+  "status": "MODEL_TRIAL_NOT_REVIEW_CANDIDATE",
+  "layers": [
+    {
+      "id": "01-RIGHT-ARM",
+      "label": "保留的完整持劍右臂／劍（先）",
+      "image": "../evidence/experiments/R008/frame-layers/R008-V001/F05/01-RIGHT-ARM.png",
+      "alpha": "../evidence/experiments/R008/frame-layers/R008-V001/F05/01-RIGHT-ARM-alpha.png",
+      "sha256": "039a9d4073c215d61af09b8b32ef0f2c54ea8bb3dcf810feb894e69f17b07ee5"
+    },
+    {
+      "id": "02-BODY",
+      "label": "本次新BODY／新空左臂（後）",
+      "image": "../evidence/experiments/R008/frame-layers/R008-V001/F05/02-BODY.png",
+      "alpha": "../evidence/experiments/R008/frame-layers/R008-V001/F05/02-BODY-alpha.png",
+      "sha256": "22ec638b6c38be3d56efa99eeda7d6a26531f3875944e00f7a14454210fd22bf"
+    }
+  ],
+  "cell": [
+    1254,
+    1254
+  ],
+  "BODY_raw": "../evidence/experiments/R008/attempts/R008-NW-F05-BODY-A01/raw.png",
+  "BODY_raw_sha256": "b5da2232437440cfe6498bb7ba71aa57749ed5facb46162ca88308574c6e5c76",
+  "BODY_global_calibration": {
+    "status": "POST_HOC_GLOBAL_FRAMING_CALIBRATION",
+    "raw_layout_status": "FAIL_MODEL_RESCALED_BODY",
+    "source_image_sha256": "b5da2232437440cfe6498bb7ba71aa57749ed5facb46162ca88308574c6e5c76",
+    "fit_names": [
+      "head_center",
+      "Lsole_proxy",
+      "Rsole_proxy"
+    ],
+    "source_graphic_points": [
+      [
+        532.0,
+        327.0
+      ],
+      [
+        345.0,
+        1029.0
+      ],
+      [
+        791.0,
+        1112.0
+      ]
+    ],
+    "expected_graphic_points": [
+      [
+        523.0492687001914,
+        494.0249376658335
+      ],
+      [
+        431.0095586951527,
+        900.7542632704906
+      ],
+      [
+        699.5489478863246,
+        957.0609093912202
+      ]
+    ],
+    "uniform_scale": 0.5902911503456402,
+    "translation": [
+      223.00071216838023,
+      298.33385042483474
+    ],
+    "fitted_residuals_px": [
+      14.23813545727513,
+      6.624769673626168,
+      9.904285412943175
+    ],
+    "fit_scope": "Singleuniformscale+translation ofwholeBODY only. No rotation,reflection,per-bone resizing. Bodyarm/palm directions unchanged.",
+    "source_observation": "observations/root-framing-A01.json",
+    "post_hoc_not_preregistered_prompt_success": true,
+    "normalization_does_not_clear_hand_style_or_anatomy_gate": true
+  },
+  "RIGHT_raw": "../evidence/experiments/R006/attempts/R006-A-NW-F05-RIGHT-ARM-A01/raw.png",
+  "RIGHT_raw_sha256": "65f0603b5dda1bf7ab79fed360e2da88e44bfb050703d41bb41cc081688ba172",
+  "RIGHT_translation": [
+    16,
+    36
+  ],
+  "RIGHT_source_weapon_axis_status": "REVIEW_RETAINED",
+  "alpha_policy": "alpha<8 removed only in derivatives;raw unchanged",
+  "recomposition_pixels_equal": true,
+  "final_sha256": "8bf0649238794b0efab23f783bcdfb8bab4a7dc8c46e44c28b4fd14262470898"
+}

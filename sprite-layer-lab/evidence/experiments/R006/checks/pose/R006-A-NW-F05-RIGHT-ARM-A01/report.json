@@ -1,0 +1,115 @@
+{
+  "attachments": [],
+  "case_id": "R006-A-NW-F05-RIGHT-ARM-A01",
+  "counts": {
+    "checked": 9,
+    "fail": 2,
+    "pass": 7,
+    "review": 1,
+    "skipped": 0
+  },
+  "edges": [
+    {
+      "angle_difference_deg": 59.667385828565216,
+      "direction": "same",
+      "from": "Rshoulder_proxy",
+      "reason": "angle threshold exceeded",
+      "status": "FAIL",
+      "to": "Relbow_proxy"
+    },
+    {
+      "angle_difference_deg": 15.039635148819258,
+      "direction": "same",
+      "from": "Relbow_proxy",
+      "reason": "within angle threshold",
+      "status": "PASS",
+      "to": "Rhand_center"
+    },
+    {
+      "angle_difference_deg": 0.3208952603162061,
+      "direction": "same",
+      "from": "guard_center",
+      "reason": "within angle threshold",
+      "status": "PASS",
+      "to": "blade_tip"
+    }
+  ],
+  "image": {
+    "height": 1254,
+    "sha256": "65f0603b5dda1bf7ab79fed360e2da88e44bfb050703d41bb41cc081688ba172",
+    "width": 1254
+  },
+  "joints": [
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 35.771101104274344,
+      "name": "Rshoulder_proxy",
+      "position_reason": "within position threshold",
+      "position_status": "PASS",
+      "status": "PASS",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 67.46757420603248,
+      "name": "Relbow_proxy",
+      "position_reason": "position threshold exceeded",
+      "position_status": "FAIL",
+      "status": "FAIL",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 6.571002281795494,
+      "name": "Rhand_center",
+      "position_reason": "within position threshold",
+      "position_status": "PASS",
+      "status": "PASS",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 4.299701315343456,
+      "name": "guard_center",
+      "position_reason": "within position threshold",
+      "position_status": "PASS",
+      "status": "PASS",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 20.26733166992611,
+      "name": "pommel_center",
+      "position_reason": "within position threshold",
+      "position_status": "PASS",
+      "status": "PASS",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    },
+    {
+      "comparison": "position-and-visibility",
+      "distance_px": 9.320782194345366,
+      "name": "blade_tip",
+      "position_reason": "within position threshold",
+      "position_status": "PASS",
+      "status": "PASS",
+      "visibility": "any",
+      "visibility_reason": "no explicit visibility expectation",
+      "visibility_status": "SKIP"
+    }
+  ],
+  "reasons": [
+    "observer saw expected pose; comparison is not blind"
+  ],
+  "status": "FAIL",
+  "version": 1
+}

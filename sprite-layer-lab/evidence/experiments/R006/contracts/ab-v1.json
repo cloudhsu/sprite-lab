@@ -1,0 +1,79 @@
+{
+  "id": "R006-AB-v1",
+  "created_at_utc": "2026-11-18T06:47:28.537834+00:00",
+  "method_version": "0.12",
+  "method_sha256": "42e99b2a5ce0a4633d38b99357a00dda21d7abe6b2f26b556cb37651aa4deae6",
+  "sample": "NW F03,F05;two finalframes per arm",
+  "arms": {
+    "A": "BODY+completeRIGHTARM sources,whole-layertranslation/masks/composition",
+    "B": "Directwhole-charactereditofsame3Dphase"
+  },
+  "shared": [
+    "3Dpose/camera/canvas",
+    "character/styleatlas/anatomyref",
+    "commonprompt",
+    "Lunapersistentsession/requestedmodel/tool",
+    "reviewrules/thresholds",
+    "postprocessingalpha<8noisehandling",
+    "max3imagecalls per method per frame includingrepair"
+  ],
+  "initial_calls": {
+    "A": 4,
+    "B": 2
+  },
+  "maximum_calls": {
+    "A": 6,
+    "B": 6
+  },
+  "initial_job_order": [
+    "R006-B-NW-F03-FULL-A01",
+    "R006-A-NW-F03-BODY-A01",
+    "R006-A-NW-F03-RIGHT-ARM-A01",
+    "R006-A-NW-F05-BODY-A01",
+    "R006-A-NW-F05-RIGHT-ARM-A01",
+    "R006-B-NW-F05-FULL-A01"
+  ],
+  "repair_policy": "Afterinitialreview,repaironly failedtarget;A chooses one highestseverityfailedpart ifbudgetremaining,B reviseswholeimage. Preserve everyattempt.Stopwhenno knownrequireddefectorcallcap. Noretriesfor merelyhiddenexpectedparts.",
+  "primary_unit": "Finalframe,denominator2 per method; sourceimage metrics reported separately.",
+  "registration": "Fixed1254finalcanvas;atmost whole-image/bodyroottranslation plusA armattachmenttranslation. Rawbefore/after separately,nomirror,scale,per-jointfit.",
+  "program_thresholds": {
+    "position_px": 36,
+    "angle_deg": 18,
+    "min_confidence": 0.6,
+    "weapon_axis_tolerance_deg": 10,
+    "notes": "Exploratory,preregistered;weaponuncertaintyinterval crossingthreshold=REVIEW,unknownnotFAIL. NomodificationtoR005previousreports."
+  },
+  "projective_length_estimate": {
+    "formula": "q=sqrt(1-(u dot n)^2),L_est=observed_2D_length/(pixel_scale*q)",
+    "min_reliable_q": 0.25,
+    "assumption": "AI retains expected3Dsegmentdirection;2Duncertaintyonlydoesnotcover changed3Ddirection",
+    "anatomy_caveat": "Proxyhand/clothingpointsarecontrol-chainestimates,notbiologicalbonegroundtruth"
+  },
+  "quality_criteria": [
+    "matchingNWphase/leadingfoot/bodyturn",
+    "right-handownershipwhenobservable",
+    "correctgrip/rigidswordaxiswhenobservable",
+    "requiredvisiblewardrobeincludinggrayleftbracer",
+    "nocrop/extra/missingvisiblelimbs",
+    "sourcevisibleposefollowsprojectedguide"
+  ],
+  "visibility_policy": "Correctlyoccludedpartsnotforcedvisible. Bhiddenanatomy/lengthremainsunobservable,reportedcoverage;Afullsourcereviewaddsevidencebutadditional-sourceproblemsnotinflatedintofinalframecount.",
+  "statistics": [
+    "toolcallsreturned/failed",
+    "rawimagequalitypass/fail/review",
+    "finalframequalitypass/fail/review",
+    "automaticQCflaggedimagesandissues",
+    "annotation-derivedgeometryflaggedimagesandissues",
+    "Astrareviewedimages/visualissues/manual-onlyfindings",
+    "userhumanreviewedimages/issues;NOT_REVIEWEDisnotzeroissues",
+    "generationelapsed/retries/acceptedframespercall;costunknownunlessexposed"
+  ],
+  "dedup": "PrimarydefectcountskeyedbyimageSHA+checkconfigSHA+issuecode;retestingidenticalimage/settingsnotnewfailedimage. SourcevsfinalandAstra-vsuserseparate.",
+  "limits": [
+    "n=2perarm,nogeneralsuccessrateclaim",
+    "samepersistentsessionmaycarrycontext;notindependentmodelreplicates",
+    "exactbackingimagemodelnotexposed",
+    "Astrahasseen3Dconcepts,nonstrictblind;userhumanacceptancepending"
+  ],
+  "owner_acceptance": "PENDING"
+}

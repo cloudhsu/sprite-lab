@@ -1,0 +1,54 @@
+{
+  "round_id": "R001",
+  "checkpoint": "C001",
+  "status": "AWAITING_OWNER_REVIEW",
+  "timestamp_utc": "2026-11-18T03:14:17.078711+00:00",
+  "raw_outputs": 5,
+  "unique_composition_sources": 4,
+  "versions": [
+    "R001-V001",
+    "R001-V002",
+    "R001-V003"
+  ],
+  "completed_key_pose_composites": 9,
+  "direction": "NW",
+  "key_poses_per_version": 3,
+  "full_six_or_eight_frame_animation": false,
+  "other_seven_directions": "NOT_GENERATED",
+  "source_generation_method_version": "0.3",
+  "v3_composition_method_version": "0.4",
+  "current_method_version": "0.5",
+  "models_record": "MODEL_INFORMATION.json",
+  "observed_improvements": [
+    "Whole-layer translation connected the previously floating shoulder without warping source anatomy.",
+    "Hidden right-hand grip remains verifiable from the preserved arm source.",
+    "All sources, masks, transforms and ordered operations reproduce each of nine actual composites pixel-for-pixel."
+  ],
+  "known_flaws": [
+    "K01 still exposes a small armor/guard fragment near the collar.",
+    "V003 K03 has a horizontal front/rear mask boundary seam around (865-906,725).",
+    "K03 blade can obscure the left fingertips at small scale.",
+    "Three key poses produce a large K01-to-K02 jump; body and empty left arm are static.",
+    "Original exact wrist/tip guide coordinates were not fully matched.",
+    "Reference proportions are more slender than the provisional five-head target."
+  ],
+  "machine_results": {
+    "edge_clip": "NO_FLAGS",
+    "stray_fragment": "NO_FLAGS",
+    "sequence_edge_touch": "NO_FLAGS",
+    "matte_residue": "FLAGS_RETAINED_ALL_VERSIONS",
+    "edge_fringe": "K03_FLAGS_RETAINED_ALL_VERSIONS"
+  },
+  "manual_flag_review": "Astra inspected all flagged frames on light/dark backgrounds; no visible checkerboard. V003 K03 saturated-blue preview shows no obvious continuous gray fringe. Tool flags are not erased.",
+  "metrics": {
+    "required_frame_denominator": 3,
+    "first_composite_pass_count": null,
+    "final_composite_pass_count": null,
+    "reason": "Full required pose/seam checks and owner acceptance not completed; no success percentage claimed."
+  },
+  "human_art_acceptance": "PENDING",
+  "skill_benefit": "NOT_ESTABLISHED",
+  "skill_edit": "NOT_PERFORMED",
+  "future_generation_preference": "Accuracy first; additional candidates allowed when needed, each retained and traceable. No universal cheap-price claim.",
+  "next_decision": "Review the three poses and the K03 occlusion alternative before selecting the next frame/pose repair or full animation expansion."
+}

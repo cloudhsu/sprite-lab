@@ -1,0 +1,26 @@
+{
+  "actual_submitted_prompt": "Use case: stylized-concept\nAsset: isolated anatomical RIGHT arm, right hand and its single sword for NW key pose K02 (主斬／穿越前後).\nHandedness invariant: only the anatomical RIGHT hand holds the sword. Trace RIGHT shoulder to elbow to wrist to grip. The left hand is NOT in this output.\nIdentity block: Short layered silver-white hair; the same navy fitted short coat, cool-gray simple armor, brown belt, dark trousers and boots as the character reference. Crisp consistent dark outlines, complete flat color fills and restrained two-step cel shading. Identical finish and lighting. No gradients, no painterly texture, no sketch lines.\n\nInput image 1 (identity/style reference, not an edit target): D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\attempts\\R001-REF-NW-A01\\raw.png\nInput image 2 (pose/coordinate guide only): D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\guides\\K02-target.png\nInspect both actual images. The pale torso/head/legs and colored guide marks in image 2 are reference geometry only, NOT part of the output.\n\nRender one complete isolated RIGHT upper arm, forearm, gauntlet, right hand gripping the same sword, including the portions that will later be hidden by the separate body layer. Its navy sleeve and cool gray forearm armor match image 1. Keep a short overlap extension at the shoulder, but omit the shoulder plate because that is owned by BODY_BASE. Preserve the same single straight blade, simple crossguard and dark grip design. This is one connected source group, not separate newly invented blades for front/back fragments.\n\nUse the FULL 1254 by 1254 canvas coordinates shown in the guide. Do not enlarge or center the isolated arm to fill the canvas. Target projected points in pixels are shoulder=[650, 360], elbow=[710, 480], wrist=[515, 535], grip=[510, 525], tip=[200, 675]. These are image-plane projection targets for THIS pose, not an instruction to change the sword's design length. Follow the red anatomical chain and the blue sword axis; include none of the guide lines or lettering in the result.\n\nFinal composition intent: Upper arm behind body, forearm/hand and blade cross in front. Use the same arm source for rear and front regions. Do NOT pre-erase the arm or blade where the body will occlude it. Do NOT move an anatomically hidden hand into view. This is the unoccluded working source layer; body occlusion is applied later by a separate reproducible composition recipe. Natural finger-over-grip overlap within this arm group is allowed.\n\nOutput exactly one genuinely transparent RGBA image of only the declared right-arm/hand/sword group, on the shared full canvas. No torso, head, left arm, legs, floor, cast shadow, colored guide marks, text, extra hands, extra sword, slash arc, trail, glow or impact effects. Keep the complete arm and blade inside the canvas with transparent margin.",
+  "tool_call_identity": {
+    "tool": "image_gen__imagegen",
+    "call_id": null,
+    "exact_call_mapping": "The tool output_hint tied this source path to the single generation call."
+  },
+  "raw_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-bb60fc0b-38e9-402c-bb2c-2d428ca0f938.png",
+  "raw_destination": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\attempts\\R001-NW-K02-ARM-A01\\raw.png",
+  "dimensions": {
+    "width": 1254,
+    "height": 1254
+  },
+  "alpha": {
+    "mode": "RGBA",
+    "extrema": [0, 255]
+  },
+  "byte_copy_sha256_match": true,
+  "requested_orchestration_model": null,
+  "returned_orchestration_model": "GPT-6",
+  "exact_backing_image_model_if_exposed": null,
+  "limits": [
+    "No tool call ID or backing image model was exposed; the output_hint provides the exact source path.",
+    "The raw result is 1254 by 1254 and was byte-copied unchanged."
+  ]
+}

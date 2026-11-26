@@ -1,0 +1,782 @@
+[
+  {
+    "id": "R005-V001",
+    "label": "R005-V001 · 原始來源直疊／未登錄",
+    "artifact_kind": "MODEL_ART_DIAGNOSTIC",
+    "status": "DIAGNOSTIC_REVIEW",
+    "method_version": "0.11",
+    "record": "../evidence/experiments/R005/WORKFLOW.md",
+    "scene_camera": "../evidence/experiments/R004/variants/V05/projection/camera.json",
+    "note": "正式人物試產兩個非相鄰關鍵格；來源/投影/服裝或武器線形仍有問題。保留全圖層、原圖與骨架對照，尚非完整8格或正式交付。",
+    "models": {
+      "orchestrator": "gpt-6-luna（請求值）",
+      "tool": "image_gen__imagegen",
+      "image_model": null,
+      "note": "底層影像模型未公開；6人物raw+1流程說明圖，本版僅採指定來源。"
+    },
+    "directions": {
+      "NW": {
+        "status": "DIAGNOSTIC_REVIEW",
+        "frames": [
+          {
+            "id": "F03",
+            "phase": "舉劍過頭",
+            "duration_ms": 160,
+            "image": "../evidence/experiments/R005/composites/R005-V001/NW-F03.png",
+            "composition_record": "../evidence/experiments/R005/composites/R005-V001/NW-F03.json",
+            "verdict": "診斷草案／未驗收",
+            "note": "首輪來源姿勢/尺度未通過；F03手別未定，其他視覺項另見記錄",
+            "diagnostics": [
+              {
+                "id": "guide-color-shading",
+                "label": "3D色塊基準",
+                "image": "../evidence/experiments/R005/previews/R005-V001/NW-F03-guide-color-shading.png"
+              },
+              {
+                "id": "guide-lineart",
+                "label": "3D線稿基準",
+                "image": "../evidence/experiments/R005/previews/R005-V001/NW-F03-guide-lineart.png"
+              },
+              {
+                "id": "unoccluded",
+                "label": "完整手劍／半透明身體",
+                "image": "../evidence/experiments/R005/previews/R005-V001/NW-F03-unoccluded.png"
+              },
+              {
+                "id": "complete",
+                "label": "完整持劍臂／無身體",
+                "image": "../evidence/experiments/R005/previews/R005-V001/NW-F03-complete-arm.png"
+              },
+              {
+                "id": "registered-pose",
+                "label": "登錄後預期/觀測代理點",
+                "image": "../evidence/experiments/R005/previews/R005-V001/NW-F03-registered-points.png"
+              },
+              {
+                "id": "hand",
+                "label": "實際持劍手放大",
+                "image": "../evidence/experiments/R005/previews/R005-V001/NW-F03-hand.png"
+              },
+              {
+                "id": "body-pose",
+                "label": "BODY原圖骨架比較",
+                "image": "../evidence/experiments/R005/checks/pose/R005-NW-F03-BODY-A01/overlay.png"
+              },
+              {
+                "id": "arm-pose",
+                "label": "ARM原圖骨架比較",
+                "image": "../evidence/experiments/R005/checks/pose/R005-NW-F03-RIGHT-ARM-A01/overlay.png"
+              }
+            ],
+            "layers": [
+              {
+                "id": "01-ARM",
+                "label": "完整持劍右臂／劍（先）",
+                "image": "../evidence/experiments/R005/frame-layers/R005-V001/F03/01-ARM.png",
+                "sha256": "384efc0f3817e76d148ba8a0c585eb1001b70d5f53b3c83a0096b2f9a1091b1e",
+                "alpha": "../evidence/experiments/R005/frame-layers/R005-V001/F03/01-ARM-alpha.png",
+                "source_raw_sha256": "9b5f28a988f448b0850bc583494b91a1ff4723c8656cfe6eb2a373701665a293",
+                "translation": [
+                  141,
+                  251
+                ]
+              },
+              {
+                "id": "02-BODY",
+                "label": "身體／空左臂／雙腿（後）",
+                "image": "../evidence/experiments/R005/frame-layers/R005-V001/F03/02-BODY.png",
+                "sha256": "9f7336d679ca04a3aa8e4b02d94cce4af23dbd06b4cb006aba9f0af5b6158ea9",
+                "alpha": "../evidence/experiments/R005/frame-layers/R005-V001/F03/02-BODY-alpha.png",
+                "source_raw_sha256": "30795bbe3665217b93df90a1e654a1afb3bf08310774aafd5ac16b1c6e0a0342",
+                "translation": [
+                  141,
+                  251
+                ]
+              }
+            ],
+            "scene_mesh": "../evidence/experiments/R004/variants/V05/model/F03-mesh.json",
+            "sources": [
+              {
+                "label": "BODY原始PNG",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F03-BODY-A01/raw.png"
+              },
+              {
+                "label": "ARM原始PNG",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F03-RIGHT-ARM-A01/raw.png"
+              },
+              {
+                "label": "BODY實際提示詞",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F03-BODY-A01/prompt.txt"
+              },
+              {
+                "label": "ARM實際提示詞",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F03-RIGHT-ARM-A01/prompt.txt"
+              },
+              {
+                "label": "完整逐步流程Markdown",
+                "path": "../evidence/experiments/R005/WORKFLOW.md"
+              },
+              {
+                "label": "登錄與遮擋規則",
+                "path": "../evidence/experiments/R005/contracts/registration-v1.json"
+              },
+              {
+                "label": "背景alpha遮罩規則",
+                "path": "../evidence/experiments/R005/contracts/alpha-mask-v1.json"
+              },
+              {
+                "label": "BODY量測MD",
+                "path": "../evidence/experiments/R005/checks/pose/R005-NW-F03-BODY-A01/MEASUREMENT.md"
+              },
+              {
+                "label": "ARM量測MD",
+                "path": "../evidence/experiments/R005/checks/pose/R005-NW-F03-RIGHT-ARM-A01/MEASUREMENT.md"
+              }
+            ]
+          },
+          {
+            "id": "F05",
+            "phase": "弓步主斬",
+            "duration_ms": 160,
+            "image": "../evidence/experiments/R005/composites/R005-V001/NW-F05.png",
+            "composition_record": "../evidence/experiments/R005/composites/R005-V001/NW-F05.json",
+            "verdict": "診斷草案／未驗收",
+            "note": "首輪來源姿勢/尺度未通過；F03手別未定，其他視覺項另見記錄",
+            "diagnostics": [
+              {
+                "id": "guide-color-shading",
+                "label": "3D色塊基準",
+                "image": "../evidence/experiments/R005/previews/R005-V001/NW-F05-guide-color-shading.png"
+              },
+              {
+                "id": "guide-lineart",
+                "label": "3D線稿基準",
+                "image": "../evidence/experiments/R005/previews/R005-V001/NW-F05-guide-lineart.png"
+              },
+              {
+                "id": "unoccluded",
+                "label": "完整手劍／半透明身體",
+                "image": "../evidence/experiments/R005/previews/R005-V001/NW-F05-unoccluded.png"
+              },
+              {
+                "id": "complete",
+                "label": "完整持劍臂／無身體",
+                "image": "../evidence/experiments/R005/previews/R005-V001/NW-F05-complete-arm.png"
+              },
+              {
+                "id": "registered-pose",
+                "label": "登錄後預期/觀測代理點",
+                "image": "../evidence/experiments/R005/previews/R005-V001/NW-F05-registered-points.png"
+              },
+              {
+                "id": "hand",
+                "label": "實際持劍手放大",
+                "image": "../evidence/experiments/R005/previews/R005-V001/NW-F05-hand.png"
+              },
+              {
+                "id": "body-pose",
+                "label": "BODY原圖骨架比較",
+                "image": "../evidence/experiments/R005/checks/pose/R005-NW-F05-BODY-A01/overlay.png"
+              },
+              {
+                "id": "arm-pose",
+                "label": "ARM原圖骨架比較",
+                "image": "../evidence/experiments/R005/checks/pose/R005-NW-F05-RIGHT-ARM-A01/overlay.png"
+              }
+            ],
+            "layers": [
+              {
+                "id": "01-ARM",
+                "label": "完整持劍右臂／劍（先）",
+                "image": "../evidence/experiments/R005/frame-layers/R005-V001/F05/01-ARM.png",
+                "sha256": "c61ad45ecfe99b880f816208dfd879df359de47c1793ba0ba8cdb4eee2304082",
+                "alpha": "../evidence/experiments/R005/frame-layers/R005-V001/F05/01-ARM-alpha.png",
+                "source_raw_sha256": "e7d57cc92aad59c939d89b25ab25218794d9ca22706541c1f9ae326690e45733",
+                "translation": [
+                  141,
+                  251
+                ]
+              },
+              {
+                "id": "02-BODY",
+                "label": "身體／空左臂／雙腿（後）",
+                "image": "../evidence/experiments/R005/frame-layers/R005-V001/F05/02-BODY.png",
+                "sha256": "abc3b98ee0e5340e5d489f03166422597fb456f00eebafbac2a15be5333d4ed9",
+                "alpha": "../evidence/experiments/R005/frame-layers/R005-V001/F05/02-BODY-alpha.png",
+                "source_raw_sha256": "0a6b8b105dfb35eef13b9f551f556abcc41ec91eb90d33e1af442cab0abb4cf2",
+                "translation": [
+                  141,
+                  251
+                ]
+              }
+            ],
+            "scene_mesh": "../evidence/experiments/R004/variants/V05/model/F05-mesh.json",
+            "sources": [
+              {
+                "label": "BODY原始PNG",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F05-BODY-A01/raw.png"
+              },
+              {
+                "label": "ARM原始PNG",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F05-RIGHT-ARM-A01/raw.png"
+              },
+              {
+                "label": "BODY實際提示詞",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F05-BODY-A01/prompt.txt"
+              },
+              {
+                "label": "ARM實際提示詞",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F05-RIGHT-ARM-A01/prompt.txt"
+              },
+              {
+                "label": "完整逐步流程Markdown",
+                "path": "../evidence/experiments/R005/WORKFLOW.md"
+              },
+              {
+                "label": "登錄與遮擋規則",
+                "path": "../evidence/experiments/R005/contracts/registration-v1.json"
+              },
+              {
+                "label": "背景alpha遮罩規則",
+                "path": "../evidence/experiments/R005/contracts/alpha-mask-v1.json"
+              },
+              {
+                "label": "BODY量測MD",
+                "path": "../evidence/experiments/R005/checks/pose/R005-NW-F05-BODY-A01/MEASUREMENT.md"
+              },
+              {
+                "label": "ARM量測MD",
+                "path": "../evidence/experiments/R005/checks/pose/R005-NW-F05-RIGHT-ARM-A01/MEASUREMENT.md"
+              }
+            ]
+          }
+        ],
+        "sequence_label": "2個非相鄰關鍵格／停用循環播放",
+        "playback_allowed": false,
+        "contact_sheet": "../evidence/experiments/R005/previews/R005-V001/NW-contact.png",
+        "note": "以逐格比較用途呈現，不把F03/F05連播當完整揮砍。"
+      }
+    },
+    "owner_acceptance": "PENDING"
+  },
+  {
+    "id": "R005-V002",
+    "label": "R005-V002 · 首輪來源／整層肩甲對位",
+    "artifact_kind": "MODEL_ART_DIAGNOSTIC",
+    "status": "DIAGNOSTIC_REVIEW",
+    "method_version": "0.11",
+    "record": "../evidence/experiments/R005/WORKFLOW.md",
+    "scene_camera": "../evidence/experiments/R004/variants/V05/projection/camera.json",
+    "note": "正式人物試產兩個非相鄰關鍵格；來源/投影/服裝或武器線形仍有問題。保留全圖層、原圖與骨架對照，尚非完整8格或正式交付。",
+    "models": {
+      "orchestrator": "gpt-6-luna（請求值）",
+      "tool": "image_gen__imagegen",
+      "image_model": null,
+      "note": "底層影像模型未公開；6人物raw+1流程說明圖，本版僅採指定來源。"
+    },
+    "directions": {
+      "NW": {
+        "status": "DIAGNOSTIC_REVIEW",
+        "frames": [
+          {
+            "id": "F03",
+            "phase": "舉劍過頭",
+            "duration_ms": 160,
+            "image": "../evidence/experiments/R005/composites/R005-V002/NW-F03.png",
+            "composition_record": "../evidence/experiments/R005/composites/R005-V002/NW-F03.json",
+            "verdict": "診斷草案／未驗收",
+            "note": "首輪來源姿勢/尺度未通過；F03手別未定，其他視覺項另見記錄",
+            "diagnostics": [
+              {
+                "id": "guide-color-shading",
+                "label": "3D色塊基準",
+                "image": "../evidence/experiments/R005/previews/R005-V002/NW-F03-guide-color-shading.png"
+              },
+              {
+                "id": "guide-lineart",
+                "label": "3D線稿基準",
+                "image": "../evidence/experiments/R005/previews/R005-V002/NW-F03-guide-lineart.png"
+              },
+              {
+                "id": "unoccluded",
+                "label": "完整手劍／半透明身體",
+                "image": "../evidence/experiments/R005/previews/R005-V002/NW-F03-unoccluded.png"
+              },
+              {
+                "id": "complete",
+                "label": "完整持劍臂／無身體",
+                "image": "../evidence/experiments/R005/previews/R005-V002/NW-F03-complete-arm.png"
+              },
+              {
+                "id": "registered-pose",
+                "label": "登錄後預期/觀測代理點",
+                "image": "../evidence/experiments/R005/previews/R005-V002/NW-F03-registered-points.png"
+              },
+              {
+                "id": "hand",
+                "label": "實際持劍手放大",
+                "image": "../evidence/experiments/R005/previews/R005-V002/NW-F03-hand.png"
+              },
+              {
+                "id": "body-pose",
+                "label": "BODY原圖骨架比較",
+                "image": "../evidence/experiments/R005/checks/pose/R005-NW-F03-BODY-A01/overlay.png"
+              },
+              {
+                "id": "arm-pose",
+                "label": "ARM原圖骨架比較",
+                "image": "../evidence/experiments/R005/checks/pose/R005-NW-F03-RIGHT-ARM-A01/overlay.png"
+              }
+            ],
+            "layers": [
+              {
+                "id": "01-ARM",
+                "label": "完整持劍右臂／劍（先）",
+                "image": "../evidence/experiments/R005/frame-layers/R005-V002/F03/01-ARM.png",
+                "sha256": "91e38b881922d7bf3cbc428810dece20a905697b9de38fe16c263a2accec3288",
+                "alpha": "../evidence/experiments/R005/frame-layers/R005-V002/F03/01-ARM-alpha.png",
+                "source_raw_sha256": "9b5f28a988f448b0850bc583494b91a1ff4723c8656cfe6eb2a373701665a293",
+                "translation": [
+                  145,
+                  48
+                ]
+              },
+              {
+                "id": "02-BODY",
+                "label": "身體／空左臂／雙腿（後）",
+                "image": "../evidence/experiments/R005/frame-layers/R005-V002/F03/02-BODY.png",
+                "sha256": "9f7336d679ca04a3aa8e4b02d94cce4af23dbd06b4cb006aba9f0af5b6158ea9",
+                "alpha": "../evidence/experiments/R005/frame-layers/R005-V002/F03/02-BODY-alpha.png",
+                "source_raw_sha256": "30795bbe3665217b93df90a1e654a1afb3bf08310774aafd5ac16b1c6e0a0342",
+                "translation": [
+                  141,
+                  251
+                ]
+              }
+            ],
+            "scene_mesh": "../evidence/experiments/R004/variants/V05/model/F03-mesh.json",
+            "sources": [
+              {
+                "label": "BODY原始PNG",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F03-BODY-A01/raw.png"
+              },
+              {
+                "label": "ARM原始PNG",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F03-RIGHT-ARM-A01/raw.png"
+              },
+              {
+                "label": "BODY實際提示詞",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F03-BODY-A01/prompt.txt"
+              },
+              {
+                "label": "ARM實際提示詞",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F03-RIGHT-ARM-A01/prompt.txt"
+              },
+              {
+                "label": "完整逐步流程Markdown",
+                "path": "../evidence/experiments/R005/WORKFLOW.md"
+              },
+              {
+                "label": "登錄與遮擋規則",
+                "path": "../evidence/experiments/R005/contracts/registration-v1.json"
+              },
+              {
+                "label": "背景alpha遮罩規則",
+                "path": "../evidence/experiments/R005/contracts/alpha-mask-v1.json"
+              },
+              {
+                "label": "BODY量測MD",
+                "path": "../evidence/experiments/R005/checks/pose/R005-NW-F03-BODY-A01/MEASUREMENT.md"
+              },
+              {
+                "label": "ARM量測MD",
+                "path": "../evidence/experiments/R005/checks/pose/R005-NW-F03-RIGHT-ARM-A01/MEASUREMENT.md"
+              }
+            ]
+          },
+          {
+            "id": "F05",
+            "phase": "弓步主斬",
+            "duration_ms": 160,
+            "image": "../evidence/experiments/R005/composites/R005-V002/NW-F05.png",
+            "composition_record": "../evidence/experiments/R005/composites/R005-V002/NW-F05.json",
+            "verdict": "診斷草案／未驗收",
+            "note": "首輪來源姿勢/尺度未通過；F03手別未定，其他視覺項另見記錄",
+            "diagnostics": [
+              {
+                "id": "guide-color-shading",
+                "label": "3D色塊基準",
+                "image": "../evidence/experiments/R005/previews/R005-V002/NW-F05-guide-color-shading.png"
+              },
+              {
+                "id": "guide-lineart",
+                "label": "3D線稿基準",
+                "image": "../evidence/experiments/R005/previews/R005-V002/NW-F05-guide-lineart.png"
+              },
+              {
+                "id": "unoccluded",
+                "label": "完整手劍／半透明身體",
+                "image": "../evidence/experiments/R005/previews/R005-V002/NW-F05-unoccluded.png"
+              },
+              {
+                "id": "complete",
+                "label": "完整持劍臂／無身體",
+                "image": "../evidence/experiments/R005/previews/R005-V002/NW-F05-complete-arm.png"
+              },
+              {
+                "id": "registered-pose",
+                "label": "登錄後預期/觀測代理點",
+                "image": "../evidence/experiments/R005/previews/R005-V002/NW-F05-registered-points.png"
+              },
+              {
+                "id": "hand",
+                "label": "實際持劍手放大",
+                "image": "../evidence/experiments/R005/previews/R005-V002/NW-F05-hand.png"
+              },
+              {
+                "id": "body-pose",
+                "label": "BODY原圖骨架比較",
+                "image": "../evidence/experiments/R005/checks/pose/R005-NW-F05-BODY-A01/overlay.png"
+              },
+              {
+                "id": "arm-pose",
+                "label": "ARM原圖骨架比較",
+                "image": "../evidence/experiments/R005/checks/pose/R005-NW-F05-RIGHT-ARM-A01/overlay.png"
+              }
+            ],
+            "layers": [
+              {
+                "id": "01-ARM",
+                "label": "完整持劍右臂／劍（先）",
+                "image": "../evidence/experiments/R005/frame-layers/R005-V002/F05/01-ARM.png",
+                "sha256": "64e684681e3d67dd16b3435831de2f84cc9e80b3f99fb25f646fd2140c60ac32",
+                "alpha": "../evidence/experiments/R005/frame-layers/R005-V002/F05/01-ARM-alpha.png",
+                "source_raw_sha256": "e7d57cc92aad59c939d89b25ab25218794d9ca22706541c1f9ae326690e45733",
+                "translation": [
+                  91,
+                  189
+                ]
+              },
+              {
+                "id": "02-BODY",
+                "label": "身體／空左臂／雙腿（後）",
+                "image": "../evidence/experiments/R005/frame-layers/R005-V002/F05/02-BODY.png",
+                "sha256": "abc3b98ee0e5340e5d489f03166422597fb456f00eebafbac2a15be5333d4ed9",
+                "alpha": "../evidence/experiments/R005/frame-layers/R005-V002/F05/02-BODY-alpha.png",
+                "source_raw_sha256": "0a6b8b105dfb35eef13b9f551f556abcc41ec91eb90d33e1af442cab0abb4cf2",
+                "translation": [
+                  141,
+                  251
+                ]
+              }
+            ],
+            "scene_mesh": "../evidence/experiments/R004/variants/V05/model/F05-mesh.json",
+            "sources": [
+              {
+                "label": "BODY原始PNG",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F05-BODY-A01/raw.png"
+              },
+              {
+                "label": "ARM原始PNG",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F05-RIGHT-ARM-A01/raw.png"
+              },
+              {
+                "label": "BODY實際提示詞",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F05-BODY-A01/prompt.txt"
+              },
+              {
+                "label": "ARM實際提示詞",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F05-RIGHT-ARM-A01/prompt.txt"
+              },
+              {
+                "label": "完整逐步流程Markdown",
+                "path": "../evidence/experiments/R005/WORKFLOW.md"
+              },
+              {
+                "label": "登錄與遮擋規則",
+                "path": "../evidence/experiments/R005/contracts/registration-v1.json"
+              },
+              {
+                "label": "背景alpha遮罩規則",
+                "path": "../evidence/experiments/R005/contracts/alpha-mask-v1.json"
+              },
+              {
+                "label": "BODY量測MD",
+                "path": "../evidence/experiments/R005/checks/pose/R005-NW-F05-BODY-A01/MEASUREMENT.md"
+              },
+              {
+                "label": "ARM量測MD",
+                "path": "../evidence/experiments/R005/checks/pose/R005-NW-F05-RIGHT-ARM-A01/MEASUREMENT.md"
+              }
+            ]
+          }
+        ],
+        "sequence_label": "2個非相鄰關鍵格／停用循環播放",
+        "playback_allowed": false,
+        "contact_sheet": "../evidence/experiments/R005/previews/R005-V002/NW-contact.png",
+        "note": "以逐格比較用途呈現，不把F03/F05連播當完整揮砍。"
+      }
+    },
+    "owner_acceptance": "PENDING"
+  },
+  {
+    "id": "R005-V003",
+    "label": "R005-V003 · F03底圖編輯修正版／F05首輪對照",
+    "artifact_kind": "MODEL_ART_DIAGNOSTIC",
+    "status": "DIAGNOSTIC_REVIEW",
+    "method_version": "0.11",
+    "record": "../evidence/experiments/R005/WORKFLOW.md",
+    "scene_camera": "../evidence/experiments/R004/variants/V05/projection/camera.json",
+    "note": "正式人物試產兩個非相鄰關鍵格；來源/投影/服裝或武器線形仍有問題。保留全圖層、原圖與骨架對照，尚非完整8格或正式交付。",
+    "models": {
+      "orchestrator": "gpt-6-luna（請求值）",
+      "tool": "image_gen__imagegen",
+      "image_model": null,
+      "note": "底層影像模型未公開；6人物raw+1流程說明圖，本版僅採指定來源。"
+    },
+    "directions": {
+      "NW": {
+        "status": "DIAGNOSTIC_REVIEW",
+        "frames": [
+          {
+            "id": "F03",
+            "phase": "舉劍過頭",
+            "duration_ms": 160,
+            "image": "../evidence/experiments/R005/composites/R005-V003/NW-F03.png",
+            "composition_record": "../evidence/experiments/R005/composites/R005-V003/NW-F03.json",
+            "verdict": "診斷草案／未驗收",
+            "note": "F03手形右手支持；左護臂缺失、刃柄折角仍待修",
+            "diagnostics": [
+              {
+                "id": "guide-color-shading",
+                "label": "3D色塊基準",
+                "image": "../evidence/experiments/R005/previews/R005-V003/NW-F03-guide-color-shading.png"
+              },
+              {
+                "id": "guide-lineart",
+                "label": "3D線稿基準",
+                "image": "../evidence/experiments/R005/previews/R005-V003/NW-F03-guide-lineart.png"
+              },
+              {
+                "id": "unoccluded",
+                "label": "完整手劍／半透明身體",
+                "image": "../evidence/experiments/R005/previews/R005-V003/NW-F03-unoccluded.png"
+              },
+              {
+                "id": "complete",
+                "label": "完整持劍臂／無身體",
+                "image": "../evidence/experiments/R005/previews/R005-V003/NW-F03-complete-arm.png"
+              },
+              {
+                "id": "registered-pose",
+                "label": "登錄後預期/觀測代理點",
+                "image": "../evidence/experiments/R005/previews/R005-V003/NW-F03-registered-points.png"
+              },
+              {
+                "id": "hand",
+                "label": "實際持劍手放大",
+                "image": "../evidence/experiments/R005/previews/R005-V003/NW-F03-hand.png"
+              },
+              {
+                "id": "body-pose",
+                "label": "BODY原圖骨架比較",
+                "image": "../evidence/experiments/R005/checks/pose/R005-NW-F03-BODY-A02/overlay.png"
+              },
+              {
+                "id": "arm-pose",
+                "label": "ARM原圖骨架比較",
+                "image": "../evidence/experiments/R005/checks/pose/R005-NW-F03-RIGHT-ARM-A02/overlay.png"
+              }
+            ],
+            "layers": [
+              {
+                "id": "01-ARM",
+                "label": "完整持劍右臂／劍（先）",
+                "image": "../evidence/experiments/R005/frame-layers/R005-V003/F03/01-ARM.png",
+                "sha256": "6e62b268e403eb287f97c9eb14ca9f57f858a000724ce87c60d1dd3427c96a26",
+                "alpha": "../evidence/experiments/R005/frame-layers/R005-V003/F03/01-ARM-alpha.png",
+                "source_raw_sha256": "76fd7af6d91624992dfd8a517455e4d92dd38dacefdf149e6a8aa89dd987c8b5",
+                "translation": [
+                  131,
+                  242
+                ]
+              },
+              {
+                "id": "02-BODY",
+                "label": "身體／空左臂／雙腿（後）",
+                "image": "../evidence/experiments/R005/frame-layers/R005-V003/F03/02-BODY.png",
+                "sha256": "cd357af347177f5b7d173d285e8e11dee3c1d0f8b90fc439ad792f96419191a4",
+                "alpha": "../evidence/experiments/R005/frame-layers/R005-V003/F03/02-BODY-alpha.png",
+                "source_raw_sha256": "72946cf6c19d7f4b8dcc1a00de803b6596b64af9d651b6a4b04e4cb31399629b",
+                "translation": [
+                  141,
+                  251
+                ]
+              }
+            ],
+            "scene_mesh": "../evidence/experiments/R004/variants/V05/model/F03-mesh.json",
+            "sources": [
+              {
+                "label": "BODY原始PNG",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F03-BODY-A02/raw.png"
+              },
+              {
+                "label": "ARM原始PNG",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F03-RIGHT-ARM-A02/raw.png"
+              },
+              {
+                "label": "BODY實際提示詞",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F03-BODY-A02/prompt.txt"
+              },
+              {
+                "label": "ARM實際提示詞",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F03-RIGHT-ARM-A02/prompt.txt"
+              },
+              {
+                "label": "完整逐步流程Markdown",
+                "path": "../evidence/experiments/R005/WORKFLOW.md"
+              },
+              {
+                "label": "登錄與遮擋規則",
+                "path": "../evidence/experiments/R005/contracts/registration-v1.json"
+              },
+              {
+                "label": "背景alpha遮罩規則",
+                "path": "../evidence/experiments/R005/contracts/alpha-mask-v1.json"
+              },
+              {
+                "label": "BODY量測MD",
+                "path": "../evidence/experiments/R005/checks/pose/R005-NW-F03-BODY-A02/MEASUREMENT.md"
+              },
+              {
+                "label": "ARM量測MD",
+                "path": "../evidence/experiments/R005/checks/pose/R005-NW-F03-RIGHT-ARM-A02/MEASUREMENT.md"
+              }
+            ]
+          },
+          {
+            "id": "F05",
+            "phase": "弓步主斬",
+            "duration_ms": 160,
+            "image": "../evidence/experiments/R005/composites/R005-V003/NW-F05.png",
+            "composition_record": "../evidence/experiments/R005/composites/R005-V003/NW-F05.json",
+            "verdict": "診斷草案／未驗收",
+            "note": "首輪來源姿勢/尺度未通過；F03手別未定，其他視覺項另見記錄",
+            "diagnostics": [
+              {
+                "id": "guide-color-shading",
+                "label": "3D色塊基準",
+                "image": "../evidence/experiments/R005/previews/R005-V003/NW-F05-guide-color-shading.png"
+              },
+              {
+                "id": "guide-lineart",
+                "label": "3D線稿基準",
+                "image": "../evidence/experiments/R005/previews/R005-V003/NW-F05-guide-lineart.png"
+              },
+              {
+                "id": "unoccluded",
+                "label": "完整手劍／半透明身體",
+                "image": "../evidence/experiments/R005/previews/R005-V003/NW-F05-unoccluded.png"
+              },
+              {
+                "id": "complete",
+                "label": "完整持劍臂／無身體",
+                "image": "../evidence/experiments/R005/previews/R005-V003/NW-F05-complete-arm.png"
+              },
+              {
+                "id": "registered-pose",
+                "label": "登錄後預期/觀測代理點",
+                "image": "../evidence/experiments/R005/previews/R005-V003/NW-F05-registered-points.png"
+              },
+              {
+                "id": "hand",
+                "label": "實際持劍手放大",
+                "image": "../evidence/experiments/R005/previews/R005-V003/NW-F05-hand.png"
+              },
+              {
+                "id": "body-pose",
+                "label": "BODY原圖骨架比較",
+                "image": "../evidence/experiments/R005/checks/pose/R005-NW-F05-BODY-A01/overlay.png"
+              },
+              {
+                "id": "arm-pose",
+                "label": "ARM原圖骨架比較",
+                "image": "../evidence/experiments/R005/checks/pose/R005-NW-F05-RIGHT-ARM-A01/overlay.png"
+              }
+            ],
+            "layers": [
+              {
+                "id": "01-ARM",
+                "label": "完整持劍右臂／劍（先）",
+                "image": "../evidence/experiments/R005/frame-layers/R005-V003/F05/01-ARM.png",
+                "sha256": "64e684681e3d67dd16b3435831de2f84cc9e80b3f99fb25f646fd2140c60ac32",
+                "alpha": "../evidence/experiments/R005/frame-layers/R005-V003/F05/01-ARM-alpha.png",
+                "source_raw_sha256": "e7d57cc92aad59c939d89b25ab25218794d9ca22706541c1f9ae326690e45733",
+                "translation": [
+                  91,
+                  189
+                ]
+              },
+              {
+                "id": "02-BODY",
+                "label": "身體／空左臂／雙腿（後）",
+                "image": "../evidence/experiments/R005/frame-layers/R005-V003/F05/02-BODY.png",
+                "sha256": "abc3b98ee0e5340e5d489f03166422597fb456f00eebafbac2a15be5333d4ed9",
+                "alpha": "../evidence/experiments/R005/frame-layers/R005-V003/F05/02-BODY-alpha.png",
+                "source_raw_sha256": "0a6b8b105dfb35eef13b9f551f556abcc41ec91eb90d33e1af442cab0abb4cf2",
+                "translation": [
+                  141,
+                  251
+                ]
+              }
+            ],
+            "scene_mesh": "../evidence/experiments/R004/variants/V05/model/F05-mesh.json",
+            "sources": [
+              {
+                "label": "BODY原始PNG",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F05-BODY-A01/raw.png"
+              },
+              {
+                "label": "ARM原始PNG",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F05-RIGHT-ARM-A01/raw.png"
+              },
+              {
+                "label": "BODY實際提示詞",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F05-BODY-A01/prompt.txt"
+              },
+              {
+                "label": "ARM實際提示詞",
+                "path": "../evidence/experiments/R005/attempts/R005-NW-F05-RIGHT-ARM-A01/prompt.txt"
+              },
+              {
+                "label": "完整逐步流程Markdown",
+                "path": "../evidence/experiments/R005/WORKFLOW.md"
+              },
+              {
+                "label": "登錄與遮擋規則",
+                "path": "../evidence/experiments/R005/contracts/registration-v1.json"
+              },
+              {
+                "label": "背景alpha遮罩規則",
+                "path": "../evidence/experiments/R005/contracts/alpha-mask-v1.json"
+              },
+              {
+                "label": "BODY量測MD",
+                "path": "../evidence/experiments/R005/checks/pose/R005-NW-F05-BODY-A01/MEASUREMENT.md"
+              },
+              {
+                "label": "ARM量測MD",
+                "path": "../evidence/experiments/R005/checks/pose/R005-NW-F05-RIGHT-ARM-A01/MEASUREMENT.md"
+              }
+            ]
+          }
+        ],
+        "sequence_label": "2個非相鄰關鍵格／停用循環播放",
+        "playback_allowed": false,
+        "contact_sheet": "../evidence/experiments/R005/previews/R005-V003/NW-contact.png",
+        "note": "以逐格比較用途呈現，不把F03/F05連播當完整揮砍。"
+      }
+    },
+    "owner_acceptance": "PENDING"
+  }
+]

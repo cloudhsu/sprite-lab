@@ -1,0 +1,97 @@
+{
+  "id": "ACTION-OVERHEAD-SLASH-v1",
+  "status": "WORKING_POSE_DESIGN_NOT_OWNER_ART_ACCEPTANCE",
+  "purpose": "Shared phase authority for all eight directions; each phase is one whole-body3D pose, decomposition depends on view/occlusion.",
+  "axis_convention": {
+    "f": "local forward",
+    "r": "anatomical right",
+    "h": "up"
+  },
+  "anatomical_weapon_hand": "RIGHT",
+  "leading_foot": "LEFT (trial choreography, not user-mandated universal leg rule)",
+  "frame_count": 8,
+  "frames": [
+    {
+      "id": "F01",
+      "phase": "平常持劍",
+      "duration_ms": 90,
+      "focal": "握點在身側，低於肩；穩定站姿。"
+    },
+    {
+      "id": "F02",
+      "phase": "抬肘／蓄力",
+      "duration_ms": 90,
+      "focal": "拳由腰側升至頭側，肩背與髖預備，前腳卸重。"
+    },
+    {
+      "id": "F03",
+      "phase": "舉劍過頭",
+      "duration_ms": 140,
+      "focal": "右肘高於右肩，手／護手在3D中越過頭頂；軀幹蓄勢。"
+    },
+    {
+      "id": "F04",
+      "phase": "前踏／啟斬",
+      "duration_ms": 65,
+      "focal": "解剖學左前腳向角色前方跨出，手劍從高處向前行。"
+    },
+    {
+      "id": "F05",
+      "phase": "主斬／弓步承重",
+      "duration_ms": 65,
+      "focal": "前膝彎、後腿支撐，髖前移、肩腰扭轉；劍刃在角色面朝方向揮出。"
+    },
+    {
+      "id": "F06",
+      "phase": "隨揮／壓低收勢",
+      "duration_ms": 95,
+      "focal": "保留前腳落點，手與刃向前下方繼續；空手平衡。"
+    },
+    {
+      "id": "F07",
+      "phase": "回重心／收劍",
+      "duration_ms": 110,
+      "focal": "髖回支撐區，前腳回收、前膝漸伸，持劍手回身側。"
+    },
+    {
+      "id": "F08",
+      "phase": "回到原站姿",
+      "duration_ms": 90,
+      "focal": "共用F01完整3D姿勢，首尾銜接無幾何跳位。"
+    }
+  ],
+  "directions": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "direction_specific": [
+    "foreshortened joint projections",
+    "visible faces/silhouette",
+    "occlusion and layer split/order",
+    "source views for hand and body"
+  ],
+  "fixed_across_directions": [
+    "same3D pose at same frame",
+    "same3D limb and blade lengths",
+    "same right-hand weapon attachment",
+    "same timing",
+    "same camera pitch/scale/root convention"
+  ],
+  "projection": {
+    "type": "ORTHOGRAPHIC",
+    "pitch_degrees_above_horizontal": 30,
+    "note": "Orthographic projection still has axis foreshortening and depth occlusion. No distance-based perspective magnification is claimed."
+  },
+  "limits": [
+    "Simplified geometry is a pose/depth guide, not finished sprite art.",
+    "Hand proxy has no anatomical finger rig; cannot certify thumb/palm from proxy alone.",
+    "Kinematic plausibility and animation readability still require visual review.",
+    "AI redraws require independent observed-image checks; guide coordinates are not automatically actual art landmarks."
+  ]
+}

@@ -1,0 +1,27 @@
+Continue the existing raw-image executor role. Generate exactly ONE raw image using the actual built-in image-generation tool. The image prompt below is authored by the root: submit it verbatim. Inspect only its explicitly supplied image references. Do not reuse previous incorrect hand pictures as anatomy references. No other agents, external paid services, configuration changes, Git changes, cleanup, composition or extra variants. Request genuine transparent output. Save or byte-copy only this exact call result to D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R014\attempts\R014-NW-FULL-CONTEXT-A01\raw.png. Preserve all raw pixels, dimensions and alpha. Prefer a tool-returned output_hint/artifact path, never a global/latest PNG. If output-to-call mapping is unknown, report UNKNOWN and stop without another call. Return JSON containing actual_submitted_prompt, tool_call_identity, raw_source, raw_destination, dimensions, alpha, exact_backing_image_model_if_exposed (null if unavailable), and limits. Do not print image base64.
+
+AUTHORED PROMPT (VERBATIM):
+Same silver-white layered short hair,navy fitted short coat with pale-gray edging,gray shoulder plates and gray forearm bracers,brown belt,dark trousers and fitted leather boots. Crisp dark line art,complete flat fills,two-step cel shading,consistent light and finish. Anatomical RIGHT is the sword hand;anatomical LEFT is always the empty hand.
+
+Use case: sketch-to-render. Edit Image1 IN PLACE into finished2D sprite artwork. Output ONE genuine-transparent1536x1024 PNG containing six COMPLETE figures in the same3x2 grid,512x512 fixed cells. Same character,one NW overhead slash animation.
+The six whole figures and their swords MUST STAY at Image1's exact positions,scale,limb proportions and30degree elevated orthographic NW camera. Preserve every cell's transparent margins;do not enlarge figures to fill their cells. Image2 supplies only identity,outfit,ink weight and complete two-step cel finish,not its main-slash pose. Keep organic hair/clothing shapes and smooth anatomy instead of proxy blocks.
+
+Cell1 F01: anatomicalRIGHT hand by hip,sword naturally vertical downward. LEFT hand empty and relaxed. Stable feet.
+Cell2 F02: RIGHT elbow bent out and grip rises beside head,sword upward. LEFT hand empty balancing. Same feet asF01.
+Cell3 F03: RIGHT grip/guard above crown,high elbow,blade overhead. LEFT hand empty,neutral wrist,foreshortened fingers naturally overlapping.
+Cell4 F04: LEFT knee and foot lifting forward,toe slightly up;RIGHT hand high begins forward cut. LEFT hand empty balancing.
+Cell5 F06: LEFT lead foot in deep planted lunge,RIGHT rear leg supports;RIGHT hand and blade follow forward-down after impact. LEFT hand empty balancing.
+Cell6 F07: hips recover,LEFT foot retracts;RIGHT fist returns to side with blade vertically down. LEFT hand empty relaxed.
+
+Sword is attached to anatomicalRIGHT hand ONLY. Respect actual target depth: far right arm and full sword may be correctly hidden by torso/head/legs;do not move them to the left arm or invent visibility. The body provides scale and attachment context: upper arm and forearm must match the same character's opposite arm,not grow into a large detached sleeve. Pommel,handle,guard center and blade share ONE straight rigid central axis. Never bend the hilt to copy a fist. The complete3D blade length is unchanged even when much of its2D projection is hidden.
+Image3 gives SAME anatomicalLEFT forearm/palm/finger structures in each target phase and camera. Preserve wrist alignment,thumb-root side and index-to-little ordering;no mirrored right palm or forced palm rotation to expose thumb. Fingers can naturally overlap inF03. Image4 is right-grip anatomy only,not its camera. Image5 explains opposite medial/lateral shoe-last sides,not placement. LEFT front shoe and RIGHT rear shoe must form a real pair,continuous with calves;follow lifted/grounded angle of Image1.
+
+No effects,weapon trails,cast shadow,floor,gray mist,visible background,reference panels,grid lines,labels,markers,extra hands or extra weapons. Exactly six complete figures,one per original fixed cell. No drawing the anatomy reference as a seventh panel.
+
+ORDERED INPUTS:
+Image1 [EDIT_TARGET_SIX_FULL_PHASES]: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R014\guides\FULL-six-phase-atlas.png
+Image2 [IDENTITY_STYLE_ONLY_NOT_POSE]: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R013\composites\R013-V003\NW-F05.png
+Image3 [SAME_LEFT_ARM_ANATOMY_ONLY]: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R014\guides\LEFT-six-phase-detail.png
+Image4 [ANATOMICAL_RIGHT_GRIP_ONLY_NOT_CAMERA]: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R002\previews\RIGHT-A04-hand-detail.png
+Image5 [PAIRED_LASTS_ANATOMY_ONLY]: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R013\guides\paired-lasts-multiview.png
+Inspect only these supplied images. Generate exactly ONE raw transparent PNG.

@@ -1,0 +1,12 @@
+from pathlib import Path
+import json,hashlib
+r=Path(__file__).resolve().parent;p=r.parents[2];sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
+old=r/'attempts/R015-N-RIGHT-A01';job=r/'attempts/R015-N-RIGHT-REPAIR-A02';job.mkdir(exist_ok=False)
+inp=json.loads((old/'inputs.json').read_text());refs=inp['references'];new=r/'inputs/N-F05-repair/N-F01-material-only.png';refs[1].update({'role':'SAME_N_CLOTHING_ONLY_NOT_POSE_OR_WEAPON','path':str(new),'sha256':sha(new)})
+text=(old/'prompt.txt').read_text();text=text.replace(str(p/'evidence/experiments/R013/composites/R013-V003/NW-F05.png'),str(new)).replace('MATERIAL_IDENTITY_ONLY_NOT_CAMERA_OR_POSE','SAME_N_CLOTHING_ONLY_NOT_POSE_OR_WEAPON')
+notes='\nREPAIR CONTRACT FROM ACTUAL N SOURCE CHECK: earlier image lengthened the foreshortened blade. Do NOT make all seven visible blades the same length. Exact projected vertical blade lengths native512: F01=83px,F02=88px,F03=61px,F04=95px,F05=72px,F06=38px,F07=83px. These differ because one constant physical sword is seen at different 3D angles,NOT different physical swords. In particular F03 must be SHORTER in projection than F02/F04; F06 is strongly foreshortened. Keep target guard and tip endpoints. Do not scale entire arm or move guard upward to obtain these lengths. Paint every complete source part,not visible-only fragments. Original geometry Image1 is sole pose/length authority; other images give color or hand anatomy only.\n'
+rows=[]
+for i in range(1,8):
+ key=f'F{i:02}';j=json.loads((r/f'guides/N/{key}/landmarks.json').read_text())['projected_joints'];x0=json.loads((r/'contracts/layout-N.json').read_text())['RIGHT_crop_x0_in_full512'];rows.append({'frame':key,'guard_work_xy':[round(j['guard'][0]-x0,1),round(j['guard'][1],1)],'tip_work_xy':[round(j['tip'][0]-x0,1),round(j['tip'][1],1)]})
+text=text.replace('\nINPUTS:\n',notes+'\nExpected cell-local endpoints,not labels to draw: '+json.dumps(rows)+'\n\nINPUTS:\n');(job/'prompt.txt').write_text(text,encoding='utf-8');inp.update({'role':'RIGHT_REPAIR','failure_source':'R015-N-RIGHT-A01','repair_scope':'seven-phase source trial;adopt only phases whose actual pose/length improves','references':refs});(job/'inputs.json').write_text(json.dumps(inp,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+(r/'contracts/queue-N-right-repair.json').write_text(json.dumps({'jobs':[job.name]},indent=2)+'\n',encoding='utf-8');print('Prepared1boundedNRIGHTrepair;noimagecall.')

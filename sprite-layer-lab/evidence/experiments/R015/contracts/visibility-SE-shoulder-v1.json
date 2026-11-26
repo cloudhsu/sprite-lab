@@ -1,0 +1,14 @@
+{
+  "status":"TRIAL_FROM_ACTUAL_PIXEL_REVIEW",
+  "review":"reviews/ASTRA-SE-V005-shoulders.md",
+  "units":"native512; ROIs are search bounds,not rectangular whole-region paint",
+  "frames":{
+    "F02":{"roi":[226,228,253,251],"mode":"lower_left_arc"},
+    "F03":{"roi":[222,224,252,248],"mode":"prior_binary_on_actual_plate"},
+    "F04":{"roi":[238,246,268,274],"mode":"lower_left_arc"},
+    "F05":{"roi":[272,274,301,302],"mode":"upper_left_arc"},
+    "F07":{"roi":[228,245,259,273],"mode":"whole_actual_plate"}
+  },
+  "actual_plate_mask":"BODYalpha>32,withinROI,graymean>75,range<45;largestcomponent,dilate1pixel,intersectactualBODYalpha;RGBunchanged",
+  "anatomy_acceptance":"UNKNOWN"
+}

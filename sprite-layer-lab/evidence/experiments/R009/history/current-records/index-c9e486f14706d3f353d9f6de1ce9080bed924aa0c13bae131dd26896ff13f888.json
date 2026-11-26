@@ -1,0 +1,162 @@
+{
+  "id": "R009-V002",
+  "label": "R009-V002 · 雙靴修補／鎖座標／純2D透明畫布輸出",
+  "artifact_kind": "MODEL_ART_DIAGNOSTIC",
+  "status": "MODEL_TRIAL",
+  "review_ready": false,
+  "publication_purpose": "SINGLE_FRAME_WORKFLOW_CHECK",
+  "method_version": "0.15 draft",
+  "record": "../SINGLE_FRAME_WALKTHROUGH.md",
+  "scene_camera": "../evidence/experiments/R004/variants/V05/projection/camera.json",
+  "owner_acceptance": "MOTION_POSITIVE_CURRENT_F05_ONLY",
+  "models": {
+    "orchestrator": "gpt-6-luna（請求值）",
+    "tool": "image_gen__imagegen",
+    "image_model": null,
+    "note": "本版採用本輪第2次雙靴局部回圖；底層影像模型未公開。"
+  },
+  "directions": {
+    "NW": {
+      "status": "MODEL_TRIAL",
+      "frames": [
+        {
+          "id": "F05",
+          "phase": "NW主斬／保留動作，雙靴局部修正",
+          "duration_ms": 160,
+          "image": "../evidence/experiments/R009/composites/R009-V002/NW-F05.png",
+          "composition_record": "../evidence/experiments/R009/composites/R009-V002/NW-F05.json",
+          "layers": [
+            {
+              "id": "RIGHT-ARM",
+              "label": "RIGHT-ARM @ [200, 300]",
+              "image": "../evidence/experiments/R009/formal-layers/R009-V002/NW-F05/RIGHT-ARM.png",
+              "alpha": "../evidence/experiments/R009/formal-layers/R009-V002/NW-F05/RIGHT-ARM-alpha.png",
+              "sha256": "e4a296ab6b6db4b43a1886e02c6df934429b648bc025361222a33d2b13a1a2dc",
+              "paste_xy": [
+                200,
+                300
+              ]
+            },
+            {
+              "id": "BODY",
+              "label": "BODY @ [350, 420]",
+              "image": "../evidence/experiments/R009/formal-layers/R009-V002/NW-F05/BODY.png",
+              "alpha": "../evidence/experiments/R009/formal-layers/R009-V002/NW-F05/BODY-alpha.png",
+              "sha256": "346a3055e1a3c8fee66fba7fae86997b6a8f707c749424cfc7eebb0cd7dbdcce",
+              "paste_xy": [
+                350,
+                420
+              ]
+            },
+            {
+              "id": "LEFT-HAND",
+              "label": "LEFT-HAND @ [383, 628]",
+              "image": "../evidence/experiments/R009/formal-layers/R009-V002/NW-F05/LEFT-HAND.png",
+              "alpha": "../evidence/experiments/R009/formal-layers/R009-V002/NW-F05/LEFT-HAND-alpha.png",
+              "sha256": "d409801ddae8687b4d70a54c228994f6eb5e0a6d5d579c9304adcdb69a72acae",
+              "paste_xy": [
+                383,
+                628
+              ]
+            },
+            {
+              "id": "L-BOOT",
+              "label": "L-BOOT @ [370, 837]",
+              "image": "../evidence/experiments/R009/formal-layers/R009-V002/NW-F05/L-BOOT.png",
+              "alpha": "../evidence/experiments/R009/formal-layers/R009-V002/NW-F05/L-BOOT-alpha.png",
+              "sha256": "9b1786c6749a84139261bca13a23b55dfaddfeb036e5e1ebe3edf769b83191c7",
+              "paste_xy": [
+                370,
+                837
+              ]
+            },
+            {
+              "id": "R-BOOT",
+              "label": "R-BOOT @ [632, 895]",
+              "image": "../evidence/experiments/R009/formal-layers/R009-V002/NW-F05/R-BOOT.png",
+              "alpha": "../evidence/experiments/R009/formal-layers/R009-V002/NW-F05/R-BOOT-alpha.png",
+              "sha256": "3e0093ca08b5282dc4239cb83efeb578e08c9147bacc7115b37f0b7716b2170f",
+              "paste_xy": [
+                632,
+                895
+              ]
+            }
+          ],
+          "verdict": "雙靴修補試驗／乾淨畫布輸出已檢查",
+          "note": "3D只參與定位預覽與座標資料；最終只貼正式2D圖層。雙手／主斬／BODY在雙靴區外逐像素不變。",
+          "scene_mesh": "../evidence/experiments/R008/guide-variants/V02/model/F05-mesh.json",
+          "diagnostics": [
+            {
+              "id": "before",
+              "label": "修靴前／R008-V002",
+              "image": "../evidence/experiments/R008/composites/R008-V002/NW-F05.png"
+            },
+            {
+              "id": "preview-with-guide",
+              "label": "定位預覽／含3D，禁止作成果",
+              "image": "../evidence/experiments/R009/previews/R009-V002/registration-preview-WITH-GUIDE.png"
+            },
+            {
+              "id": "locked-coordinates",
+              "label": "已鎖座標／只供診斷",
+              "image": "../evidence/experiments/R009/previews/R009-V002/locked-coordinates-DEBUG.png"
+            },
+            {
+              "id": "boot-raw",
+              "label": "本次雙靴AI原始回圖",
+              "image": "../evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/raw.png"
+            },
+            {
+              "id": "L-boot",
+              "label": "前靴／修補後原生局部",
+              "image": "../evidence/experiments/R009/previews/R009-V002/L-boot-after.png"
+            },
+            {
+              "id": "R-boot",
+              "label": "後靴／修補後原生局部",
+              "image": "../evidence/experiments/R009/previews/R009-V002/R-boot-after.png"
+            },
+            {
+              "id": "old-no-guide-replay",
+              "label": "舊版清空3D重播／方靴仍在",
+              "image": "../evidence/experiments/R009/checks/R008-V002-clean-canvas-replay.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "單格情境完整說明",
+              "path": "../SINGLE_FRAME_WALKTHROUGH.md"
+            },
+            {
+              "label": "已鎖定貼圖座標",
+              "path": "../evidence/experiments/R009/composites/R009-V002/NW-F05.json"
+            },
+            {
+              "label": "乾淨輸出實際像素來源",
+              "path": "../evidence/experiments/R009/checks/R009-V002/clean-export-read-log.json"
+            },
+            {
+              "label": "Astra來源查核",
+              "path": "../evidence/experiments/R009/reviews/ASTRA-boot-provenance-and-frame-workflow.md"
+            },
+            {
+              "label": "本次實際prompt",
+              "path": "../evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/prompt.txt"
+            },
+            {
+              "label": "本次輸入與hash",
+              "path": "../evidence/experiments/R009/attempts/R009-NW-F05-BOOT-STYLE-A02/inputs.json"
+            },
+            {
+              "label": "3D注入反例被拒絕",
+              "path": "../evidence/experiments/R009/checks/R009-V002/reject-guide-control.json"
+            }
+          ]
+        }
+      ],
+      "playback_allowed": false,
+      "sequence_label": "單格F05／下一階段才完成八方向動作",
+      "note": "目前NW/F05動作正評已記錄。3D只作定位，新透明畫布只讀正式圖層；其他63格尚未完成。"
+    }
+  }
+}

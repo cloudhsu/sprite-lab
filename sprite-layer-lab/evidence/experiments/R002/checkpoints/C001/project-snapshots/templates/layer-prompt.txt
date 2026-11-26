@@ -1,0 +1,31 @@
+TEMPLATE ONLY — NOT SUBMITTED — METHOD 0.6
+Fill all required fields after style and pose review. This file is not an actual generation attempt.
+
+Handedness invariant: The character holds the sword in their anatomical RIGHT hand only. LEFT and RIGHT refer to the character's anatomy, never to the side of the picture.
+
+Identity block (reuse byte-for-byte):
+{{APPROVED_CHARACTER_IDENTITY_AND_STYLE_BLOCK}}
+
+Task: Render only {{PART_ID}} for {{VIEW}}, animation frame {{FRAME_ID}}, phase {{PHASE}}.
+The render target may contain one or several connected anatomical parts. There is no fixed number of layers per frame; follow this job's declared grouping and exclude only its declared non-target parts.
+Output: A single isolated RGBA part layer on a genuinely transparent background. Local part canvas {{WIDTH}} x {{HEIGHT}}. Prioritize a coherent anatomical part and its internal grip/pose relationships. Final composition placement is a separate whole-layer translation using {{LOCAL_ATTACHMENT_ANCHOR}} and {{FINAL_ATTACHMENT_TARGET}}; do not distort anatomy to hit global canvas coordinates. Actual dimensions and alpha will be measured.
+
+Ordered input references and their roles:
+1. {{IDENTITY_STYLE_REFERENCE}}: identity, proportions, line weight, palette and finish.
+2. {{POSE_GUIDE}}: this exact frame's camera, torso orientation and relative anatomical attachment chain. Guide marks must not appear in output. Global placement is illustrative unless explicitly declared as a measured invariant.
+3. {{ACCEPTED_PART_REFERENCES_IF_ANY}}: attachment and appearance reference only; do not reproduce these excluded parts.
+4. {{SWORD_REFERENCE_IF_APPLICABLE}}: sword design; this frame's perspective comes from the pose guide.
+
+Render: {{INCLUDED_PARTS_AND_REQUIRED_HIDDEN_OVERLAP}}
+Attachment targets: {{SHOULDER_ELBOW_WRIST_GRIP_TARGETS_WITH_UNITS}}
+Hand ownership for this frame: {{EXPLICIT_ANATOMICAL_RIGHT_CHAIN_AND_LEFT_CHAIN}}
+Hand anatomy reference: {{VERIFIED_RIGHT_HAND_REFERENCE_AND_POSE_SPECIFIC_PALM_DORSUM_ROLL}}
+Scale reference: {{COMPLETE_UPPER_ARM_FOREARM_HAND_AND_BLADE_GRIP_REFERENCE_WITH_OBSERVATION_LIMITS}}
+Projection for this frame: {{POSE_SPECIFIC_PROJECTED_BLADE_AND_ARM_EXPECTATIONS}}
+
+This is an unoccluded working part layer. Render the required behind-body continuation described above; do not move it to make it visible in the final composition. Final body occlusion is applied separately using {{OCCLUSION_PLAN_ID}}. Do not shorten the sword to match its eventual visible fragment.
+Check right-hand thumb/web/index and complete upper-arm/forearm proportions BEFORE body occlusion. The final direction-specific stack comes from {{DIRECTION_LAYER_AUTHORITY}}. Character chest/front and viewer foreground are distinct; do not put a far-side chest-front arm across the visible back.
+
+Exclude: {{ALL_NON_TARGET_BODY_PARTS}}, extra hands, extra swords, body duplicates, slash arcs, trails, glow, impact marks, ground, cast shadow, background, labels, grids and guide marks. Separate effect assets, if later commissioned, are owned by {{EFFECT_ASSET_ID_OR_NONE}}.
+
+Preserve the approved finish, scale, lighting and joint construction. Do not mirror the character or exchange the two hands. Do not invent missing reference details; return an ambiguity for review.

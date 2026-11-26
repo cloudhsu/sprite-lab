@@ -1,0 +1,545 @@
+{
+  "observer": {
+    "name": "Astra",
+    "expected_pose_seen": true,
+    "expected_numeric_coordinates_seen": false,
+    "source": "R006 attempts raw PNG only; original coordinates, top-left origin, 1254×1254. Grayscale background composited only for viewing. No guide-map or program verdict used.",
+    "approx_error_px": "visual estimates; not instrument precision"
+  },
+  "cases": [
+    {
+      "case_id": "R006-A-NW-F03-BODY-A01",
+      "sha256": "58851b7b84f5541c6e92f8103d7abc4d085a437face7219ea8473d6886ed77c4",
+      "size_px": [
+        1254,
+        1254
+      ],
+      "points": {
+        "head_center": {
+          "xy": [
+            615,
+            414
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 9,
+          "evidence": "白髮外形與露出的頰部中心"
+        },
+        "Rshoulder_proxy": {
+          "xy": [
+            721,
+            527
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium",
+          "approx_error_px": 12,
+          "evidence": "遠側保留小肩甲的下緣附接區，少了上袖交界，只能粗估"
+        },
+        "Lshoulder_proxy": {
+          "xy": [
+            561,
+            584
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium_high",
+          "approx_error_px": 10,
+          "evidence": "近側銀肩甲下方露出深色袖的起點"
+        },
+        "Lelbow_proxy": {
+          "xy": [
+            487,
+            636
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium_high",
+          "approx_error_px": 8,
+          "evidence": "深袖向左伸後回折向右下銀護臂處"
+        },
+        "Lhand_center": {
+          "xy": [
+            577,
+            699
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 6,
+          "evidence": "腰帶前露出的手掌主體"
+        },
+        "Lknee_proxy": {
+          "xy": [
+            513,
+            861
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium",
+          "approx_error_px": 13,
+          "evidence": "畫面左側褲管彎折處"
+        },
+        "Rknee_proxy": {
+          "xy": [
+            673,
+            857
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium",
+          "approx_error_px": 15,
+          "evidence": "另一褲管在靴筒上方輕彎並有陰影線"
+        },
+        "Lsole_proxy": {
+          "xy": [
+            511,
+            1073
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 7,
+          "evidence": "左側靴底下緣中段"
+        },
+        "Rsole_proxy": {
+          "xy": [
+            717,
+            1063
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 7,
+          "evidence": "右側靴底下緣中段"
+        }
+      },
+      "hand_anatomy": {
+        "RIGHT": {
+          "handedness": "NOT_APPLICABLE",
+          "applicable": false,
+          "evidence": "此 BODY 源依設計無持劍臂。"
+        },
+        "LEFT": {
+          "handedness": "UNKNOWN",
+          "applicable": true,
+          "evidence": "掌背樣寬面有四個向下微彎的指端，短上緣貼近衣物，沒有清楚分離的拇指根與虎口；無法獨立證左。"
+        }
+      },
+      "ergonomics": {
+        "status": "REVIEW",
+        "evidence": "近側肩下上袖折向肘，銀護臂自肘連至腕口，腕掌輪廓連續。手背略斜向腰帶，無明顯反折；拇指位置無法確定。"
+      },
+      "visual_issues": [
+        {
+          "code": "LEFT_HAND_UNRESOLVED",
+          "severity": "review",
+          "evidence": "可見空手，虎口缺辨識度。"
+        }
+      ],
+      "visual_verdict": "REVIEW",
+      "source_scope": "BODY 有兩腿與兩肩甲，僅一條附手的近側上肢；銀護臂完整。",
+      "user_review": "NOT_REVIEWED"
+    },
+    {
+      "case_id": "R006-A-NW-F03-RIGHT-ARM-A01",
+      "sha256": "f7f807501033ea685c78bf67cc0be2f1f20de9ff047315fd6cebf4072df1a9fe",
+      "size_px": [
+        1254,
+        1254
+      ],
+      "points": {
+        "Rshoulder_proxy": {
+          "xy": [
+            733,
+            676
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium_high",
+          "approx_error_px": 6,
+          "evidence": "上臂深袖平切肩端中點，單側源不含肩甲"
+        },
+        "Relbow_proxy": {
+          "xy": [
+            741,
+            554
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium",
+          "approx_error_px": 13,
+          "evidence": "銀護臂邊後、深袖從近直立改為左上延伸的彎區"
+        },
+        "Rhand_center": {
+          "xy": [
+            669,
+            441
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 6,
+          "evidence": "護手下方握拳主體中心"
+        },
+        "guard_center": {
+          "xy": [
+            668,
+            400
+          ],
+          "status": "visible",
+          "feature_class": "weapon_feature",
+          "confidence": "high",
+          "approx_error_px": 3,
+          "evidence": "橫護手正中對上劍刃根部中線"
+        },
+        "pommel_center": {
+          "xy": [
+            661,
+            491
+          ],
+          "status": "visible",
+          "feature_class": "weapon_feature",
+          "confidence": "high",
+          "approx_error_px": 2,
+          "evidence": "灰色柄尾端飾中心"
+        },
+        "blade_tip": {
+          "xy": [
+            747,
+            177
+          ],
+          "status": "visible",
+          "feature_class": "weapon_feature",
+          "confidence": "high",
+          "approx_error_px": 2,
+          "evidence": "刃的右上細尖"
+        }
+      },
+      "hand_anatomy": {
+        "RIGHT": {
+          "handedness": "RIGHT_SUPPORTED",
+          "applicable": true,
+          "evidence": "掌側的大魚際樣面在圖片右側，從腕口可循拇指根向上、越至圖片左側的食指。四個指端在柄左堆疊，拇指與食指之間可見窄暗縫。支持右手。"
+        },
+        "LEFT": {
+          "handedness": "NOT_APPLICABLE",
+          "applicable": false,
+          "evidence": "此獨立持劍臂源不包含空手。"
+        }
+      },
+      "ergonomics": {
+        "status": "REVIEW",
+        "evidence": "上臂→折肘→銀護臂→握拳皆連續。刃往右上斜出，柄較接近垂直，刃柄共軸須以武器點另查。"
+      },
+      "visual_issues": [
+        {
+          "code": "HILT_BLADE_AXIS",
+          "severity": "review",
+          "evidence": "刃的中線與握柄延長線可見方向變化；十度門檻要考慮估點誤差。"
+        }
+      ],
+      "visual_verdict": "REVIEW",
+      "source_scope": "單一全長手臂源，劍尖和肩端均在畫布內。",
+      "user_review": "NOT_REVIEWED"
+    },
+    {
+      "case_id": "R006-A-NW-F05-RIGHT-ARM-A01",
+      "sha256": "65f0603b5dda1bf7ab79fed360e2da88e44bfb050703d41bb41cc081688ba172",
+      "size_px": [
+        1254,
+        1254
+      ],
+      "points": {
+        "Rshoulder_proxy": {
+          "xy": [
+            586,
+            523
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium_high",
+          "approx_error_px": 7,
+          "evidence": "畫面右側深袖斜切附接端中點"
+        },
+        "Relbow_proxy": {
+          "xy": [
+            545,
+            536
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium",
+          "approx_error_px": 14,
+          "evidence": "靠近袖口的深袖有壓縮彎褶，轉折較鈍，無裸露肘尖"
+        },
+        "Rhand_center": {
+          "xy": [
+            411,
+            487
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 5,
+          "evidence": "橫護手下方、護臂腕口前的握拳中心"
+        },
+        "guard_center": {
+          "xy": [
+            396,
+            465
+          ],
+          "status": "visible",
+          "feature_class": "weapon_feature",
+          "confidence": "high",
+          "approx_error_px": 3,
+          "evidence": "橫護手中央對刃根"
+        },
+        "pommel_center": {
+          "xy": [
+            438,
+            518
+          ],
+          "status": "visible",
+          "feature_class": "weapon_feature",
+          "confidence": "high",
+          "approx_error_px": 2,
+          "evidence": "握拳右下銀色圓柄尾中心"
+        },
+        "blade_tip": {
+          "xy": [
+            233,
+            320
+          ],
+          "status": "visible",
+          "feature_class": "weapon_feature",
+          "confidence": "high",
+          "approx_error_px": 2,
+          "evidence": "向左上延伸銀刃的最尖像素"
+        }
+      },
+      "hand_anatomy": {
+        "RIGHT": {
+          "handedness": "RIGHT_SUPPORTED",
+          "applicable": true,
+          "evidence": "拇指根由右側腕口延到拳的上緣，短拇指按在食指側，虎口窄暗；其餘指沿握柄下側內收，最下指端在柄尾前。支持右手，中等信心。"
+        },
+        "LEFT": {
+          "handedness": "NOT_APPLICABLE",
+          "applicable": false,
+          "evidence": "此獨立持劍臂源不包含空手。"
+        }
+      },
+      "ergonomics": {
+        "status": "REVIEW",
+        "evidence": "握柄手連至左伸銀護臂，未見斷腕。深袖的彎折距肩端很近，投影較短，肘部的旋轉與深度難判。"
+      },
+      "visual_issues": [
+        {
+          "code": "HILT_BLADE_AXIS",
+          "severity": "review",
+          "evidence": "完整刃與柄略有方向差，需要納入柄軸較短所造成的角度誤差。"
+        }
+      ],
+      "visual_verdict": "REVIEW",
+      "source_scope": "獨立持劍臂的袖端、肘、腕、護手與真刃尖均有像素；不能由短袖投影判定實際骨長。",
+      "user_review": "NOT_REVIEWED"
+    },
+    {
+      "case_id": "R006-B-NW-F03-FULL-A01",
+      "sha256": "212bf70ac2fd294731d5e93f67f8d01a475c382cc060766026e32f98921c692c",
+      "size_px": [
+        1254,
+        1254
+      ],
+      "points": {
+        "head_center": {
+          "xy": [
+            621,
+            504
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 8,
+          "evidence": "白髮與可見頰部外形中央"
+        },
+        "Rshoulder_proxy": {
+          "xy": [
+            703,
+            537
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium",
+          "approx_error_px": 11,
+          "evidence": "舉起的深袖自遠側肩甲上緣露出，取附接區中心"
+        },
+        "Lshoulder_proxy": {
+          "xy": [
+            568,
+            611
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium_high",
+          "approx_error_px": 9,
+          "evidence": "近側肩甲下端出袖處"
+        },
+        "Relbow_proxy": {
+          "xy": [
+            711,
+            496
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium",
+          "approx_error_px": 12,
+          "evidence": "舉起的上袖在銀護臂下端的折角"
+        },
+        "Lelbow_proxy": {
+          "xy": [
+            503,
+            639
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium_high",
+          "approx_error_px": 9,
+          "evidence": "近側深袖向左下後折至右下護臂"
+        },
+        "Rhand_center": {
+          "xy": [
+            678,
+            422
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 5,
+          "evidence": "頭上方持劍拳主體"
+        },
+        "Lhand_center": {
+          "xy": [
+            571,
+            692
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 6,
+          "evidence": "腰側空手掌背中段"
+        },
+        "Lknee_proxy": {
+          "xy": [
+            529,
+            815
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium",
+          "approx_error_px": 12,
+          "evidence": "左側褲管於此轉向下並有折線"
+        },
+        "Rknee_proxy": {
+          "xy": [
+            654,
+            822
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium",
+          "approx_error_px": 14,
+          "evidence": "後腿褲管在靴口上方輕彎"
+        },
+        "Lsole_proxy": {
+          "xy": [
+            541,
+            971
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 7,
+          "evidence": "左側靴底下緣中段"
+        },
+        "Rsole_proxy": {
+          "xy": [
+            692,
+            971
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 7,
+          "evidence": "右側靴底下緣中段"
+        },
+        "guard_center": {
+          "xy": [
+            675,
+            391
+          ],
+          "status": "visible",
+          "feature_class": "weapon_feature",
+          "confidence": "high",
+          "approx_error_px": 3,
+          "evidence": "銀色橫護手與刃根中央交會"
+        },
+        "pommel_center": {
+          "xy": [
+            666,
+            449
+          ],
+          "status": "visible",
+          "feature_class": "weapon_feature",
+          "confidence": "high",
+          "approx_error_px": 2,
+          "evidence": "灰色圓柄尾中心"
+        },
+        "blade_tip": {
+          "xy": [
+            730,
+            235
+          ],
+          "status": "visible",
+          "feature_class": "weapon_feature",
+          "confidence": "high",
+          "approx_error_px": 2,
+          "evidence": "向右上延伸的劍尖"
+        }
+      },
+      "hand_anatomy": {
+        "RIGHT": {
+          "handedness": "RIGHT_SUPPORTED",
+          "applicable": true,
+          "evidence": "拇指根在右側掌肉，短拇指從上跨到柄左的食指，四指在另一側疊繞；掌側與握柄關係支持右手，中等信心。"
+        },
+        "LEFT": {
+          "handedness": "UNKNOWN",
+          "applicable": true,
+          "evidence": "空手的數段長指向下，短的上側輪廓貼住腰帶，沒有可獨立定位的拇指根與虎口。"
+        }
+      },
+      "ergonomics": {
+        "status": "REVIEW",
+        "evidence": "遠肩、上袖、銀護臂及頭上握拳可連續追；近肘折回腰側並有銀護臂，腕掌無明顯反折。空手局部手別無法核實。"
+      },
+      "visual_issues": [
+        {
+          "code": "LEFT_HAND_UNRESOLVED",
+          "severity": "review",
+          "evidence": "空手指端重疊，拇指根與虎口不清。"
+        },
+        {
+          "code": "HILT_BLADE_AXIS",
+          "severity": "review",
+          "evidence": "柄較直立，刃軸朝右偏；數值須連同估點誤差。"
+        }
+      ],
+      "visual_verdict": "REVIEW",
+      "source_scope": "FULL 中高舉拳過頭可讀；兩側銀護臂可見。",
+      "user_review": "NOT_REVIEWED"
+    }
+  ]
+}

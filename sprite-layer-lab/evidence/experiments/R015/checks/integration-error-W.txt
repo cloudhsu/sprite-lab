@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R015\integrate_ready.py", line 23, in <module>
+    if not (r/f'composites/{v1}').exists():run(r/'compose_direction.py',d,'--version',v1,'--edge-repair','--surface-depth')
+                                           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R015\integrate_ready.py", line 9, in run
+    if result.returncode:raise RuntimeError('Integration stopped: '+str(args))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Integration stopped: (WindowsPath('D:/Cloud/image_test/sprite-layer-lab/evidence/experiments/R015/compose_direction.py'), 'W', '--version', 'R015-W-V001', '--edge-repair', '--surface-depth')

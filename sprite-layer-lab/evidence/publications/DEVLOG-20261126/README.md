@@ -1,0 +1,15 @@
+# 近期精靈圖實驗日誌：Facebook／Threads素材包
+
+文件ID：DEVLOG-20261126-ENTRY｜版本1｜日期2026-11-26｜維護root｜狀態DRAFT PACKAGE COMPLETE｜發布使用者決定。
+
+交付位於工作區上一層的`實驗日誌_FB_Threads_20261126`。22個主題各含`發文內容.txt`與6張1080×1350 PNG，共132張。每篇TXT包含Facebook版本、Threads主文及兩則回覆；離線index.html支援搜尋、複製及看圖。另有checked ZIP。
+
+文稿以使用者和AI實際處理的左右手、遮擋、三維導引、動作、鞋型、八向、肩甲、資料管理與透視UI為主。原始實驗與新概念插畫用途分開，未把提案或回圖當驗收。五次概念圖呼叫中，雙手持劍的motion圖未使用；四張概念圖只作有標示的插畫素材。沒有新生成實驗角色圖，沒有發到社群。
+
+[來源收據](source-receipt.json)、[每篇文稿與來源](stories.json)、[系列索引](series-index.csv)、[製作與修正註記](editorial-notes.md)、[概念圖提示詞](generation-plans.json)、[精確生成來源](generation-results.json)、[配圖來源](image-source-manifest.json)、[全部配圖渲染](render-merged.json)、[內容掃描](content-health.json)、[離線預覽驗證](preview-browser.json)、[結果](outcome.json)。
+
+獨立編輯／發布審查PENDING，全部保持draft；當前代理清單沒有可重用的Astra，因此沒有另建替代會話。這不等於使用者美術接受、發布清關或Skill已優化。
+
+全包重建：`python evidence/publications/DEVLOG-20261126/build.py`。單篇重建：`python evidence/publications/DEVLOG-20261126/build.py --story 1`。文字若被手動改過，build會提示先保存／採納修改，不直接蓋掉；新來源改變時assert會要求重新確認。
+
+本次製作遇過CDP reload與導航競爭，以及一次在缺少新capture時提前重繪；失敗紀錄保存。現已使用同一QA瀏覽器中的工作自有新頁，單獨擷取真實圖層透視和固定地面參考，再重繪相關卡片。圖面無溢出，離線複製功能測試不寫系統剪貼簿。

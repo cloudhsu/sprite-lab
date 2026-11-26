@@ -1,0 +1,76 @@
+{
+  "runs": [
+    {
+      "mode": "edge-clip",
+      "exit_code": 0,
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "D:\\Cloud\\cloudbox-skills\\.agents\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "edge-clip",
+        "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\composites\\R001-V003\\NW-K01.png",
+        "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\composites\\R001-V003\\NW-K02.png",
+        "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\composites\\R001-V003\\NW-K03.png"
+      ],
+      "checker_sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8",
+      "log": "checks/R001-V003-edge-clip.txt"
+    },
+    {
+      "mode": "stray-fragment",
+      "exit_code": 0,
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "D:\\Cloud\\cloudbox-skills\\.agents\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "stray-fragment",
+        "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\composites\\R001-V003\\NW-K01.png",
+        "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\composites\\R001-V003\\NW-K02.png",
+        "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\composites\\R001-V003\\NW-K03.png"
+      ],
+      "checker_sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8",
+      "log": "checks/R001-V003-stray-fragment.txt"
+    },
+    {
+      "mode": "matte-residue",
+      "exit_code": 1,
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "D:\\Cloud\\cloudbox-skills\\.agents\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "matte-residue",
+        "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\composites\\R001-V003\\NW-K01.png",
+        "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\composites\\R001-V003\\NW-K02.png",
+        "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\composites\\R001-V003\\NW-K03.png"
+      ],
+      "checker_sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8",
+      "log": "checks/R001-V003-matte-residue.txt"
+    },
+    {
+      "mode": "edge-fringe",
+      "exit_code": 1,
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "D:\\Cloud\\cloudbox-skills\\.agents\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "edge-fringe",
+        "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\composites\\R001-V003\\NW-K01.png",
+        "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\composites\\R001-V003\\NW-K02.png",
+        "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\composites\\R001-V003\\NW-K03.png"
+      ],
+      "checker_sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8",
+      "log": "checks/R001-V003-edge-fringe.txt"
+    },
+    {
+      "mode": "sequence-qc",
+      "exit_code": 0,
+      "argv": [
+        "C:\\Python314\\python.exe",
+        "D:\\Cloud\\cloudbox-skills\\.agents\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "sequence-qc",
+        "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\composites\\R001-V003\\NW-K01.png",
+        "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\composites\\R001-V003\\NW-K02.png",
+        "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\composites\\R001-V003\\NW-K03.png",
+        "--reject-edge-touch"
+      ],
+      "checker_sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8",
+      "log": "checks/R001-V003-sequence-qc.txt"
+    }
+  ],
+  "limits": "Mechanical flags retained for manual review, not owner acceptance."
+}

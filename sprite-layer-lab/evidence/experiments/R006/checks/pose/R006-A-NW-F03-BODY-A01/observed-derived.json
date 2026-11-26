@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "case_id": "R006-A-NW-F03-BODY-A01",
+  "image": {
+    "sha256": "58851b7b84f5541c6e92f8103d7abc4d085a437face7219ea8473d6886ed77c4",
+    "width": 1254,
+    "height": 1254
+  },
+  "observer": {
+    "method": "existing_image_agent_graphic_proposal",
+    "model": null,
+    "expected_pose_seen": true
+  },
+  "joints": [
+    {
+      "name": "head_center",
+      "status": "visible",
+      "xy": [
+        615,
+        414
+      ],
+      "confidence": 0.8,
+      "evidence": "白髮外形與露出的頰部中心 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Rshoulder_proxy",
+      "status": "visible",
+      "xy": [
+        721,
+        527
+      ],
+      "confidence": 0.65,
+      "evidence": "遠側保留小肩甲的下緣附接區，少了上袖交界，只能粗估 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Lshoulder_proxy",
+      "status": "visible",
+      "xy": [
+        561,
+        584
+      ],
+      "confidence": 0.75,
+      "evidence": "近側銀肩甲下方露出深色袖的起點 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Lelbow_proxy",
+      "status": "visible",
+      "xy": [
+        487,
+        636
+      ],
+      "confidence": 0.75,
+      "evidence": "深袖向左伸後回折向右下銀護臂處 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Lhand_center",
+      "status": "visible",
+      "xy": [
+        577,
+        699
+      ],
+      "confidence": 0.8,
+      "evidence": "腰帶前露出的手掌主體 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Lknee_proxy",
+      "status": "visible",
+      "xy": [
+        513,
+        861
+      ],
+      "confidence": 0.65,
+      "evidence": "畫面左側褲管彎折處 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Rknee_proxy",
+      "status": "visible",
+      "xy": [
+        673,
+        857
+      ],
+      "confidence": 0.65,
+      "evidence": "另一褲管在靴筒上方輕彎並有陰影線 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Lsole_proxy",
+      "status": "visible",
+      "xy": [
+        511,
+        1073
+      ],
+      "confidence": 0.8,
+      "evidence": "左側靴底下緣中段 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Rsole_proxy",
+      "status": "visible",
+      "xy": [
+        717,
+        1063
+      ],
+      "confidence": 0.8,
+      "evidence": "右側靴底下緣中段 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Lshoulder_proxy",
+      "to": "Lelbow_proxy",
+      "status": "visible",
+      "confidence": 0.75,
+      "evidence": "Endpoint graphic proxies independently located in actual source image."
+    },
+    {
+      "from": "Lelbow_proxy",
+      "to": "Lhand_center",
+      "status": "visible",
+      "confidence": 0.75,
+      "evidence": "Endpoint graphic proxies independently located in actual source image."
+    }
+  ],
+  "attachments": []
+}

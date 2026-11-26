@@ -1,0 +1,36 @@
+Continue the existing raw-image executor role. Generate exactly ONE raw image using the actual built-in image-generation tool. The image prompt below is authored by the root: submit it verbatim. Inspect only its explicitly supplied image references. Do not reuse previous incorrect hand pictures as anatomy references. No other agents, external paid services, configuration changes, Git changes, cleanup, composition or extra variants. Request genuine transparent output. Save or byte-copy only this exact call result to D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R008\attempts\R008-NW-F05-BODY-A01\raw.png. Preserve all raw pixels, dimensions and alpha. Prefer a tool-returned output_hint/artifact path, never a global/latest PNG. If output-to-call mapping is unknown, report UNKNOWN and stop without another call. Return JSON containing actual_submitted_prompt, tool_call_identity, raw_source, raw_destination, dimensions, alpha, exact_backing_image_model_if_exposed (null if unavailable), and limits. Do not print image base64.
+
+AUTHORED PROMPT (VERBATIM):
+Use case: sketch-to-render / precise-object-edit.
+Asset: NW F05 main-slash BODY layer,1254x1254 transparent RGBA.
+
+INPUT ROLES
+Image1 is the reviewed articulated BODY guide for this single image-model trial in the output camera. Its left arm has an articulated palm,thumb and fingers. This image fixes the pose,canvas,scale and projected anatomy.
+Image2 is a high-resolution detail rendering of THAT SAME LEFT hand only,in the SAME pose and camera. Use it to resolve finger structure only;retain Image1's original on-canvas hand size. Wrist/forearm continuity is shown by Images1 and3.
+Image3 is the SAME LEFT arm model in supplementary palm/side views. These explain palm versus dorsum,thumb-side versus little-finger-side,and forearm rotation. Do not copy their camera or move the hand into their view.
+Image4 is a cropped clothing/material atlas only. It defines white hair,navy coat,gray armor,brown belt,dark trousers and boots,crisp line art and two-step cel shading. It provides no anatomical pose.
+
+TASK
+Replace the target's proxy surfaces with finished2D character art while preserving its anatomicalLEFT arm and hand as one continuous structure. Keep head,torso,both shoulder plates,both complete legs/boots,and the complete emptyLEFT arm/hand. The anatomicalRIGHT arm below its shoulder plate,and its hand/sword,belong to a separate retained source and must remain absent from this BODY output.
+
+HAND AND ARM PRESERVATION
+Preserve Image1's shoulder orientation,elbow bend plane,forearm rotation,wrist alignment,palm orientation and individual finger directions. Preserve the side where the thumb ROOT originates,the thumb-index relation,and the ordered index-to-little-finger knuckle fan from the actual target. Render the thumb web and finger features only to the extent visible in Image1;keep naturally hidden portions occluded. Continue the target's radius/thumb side and ulna/little-finger side through the cuff into the hand. The visible palm or dorsum surface must agree with the target and these finger relations.
+
+Do not infer handedness from which side of the picture the arm occupies. Do not mirror a hand or transplant a grippingRIGHT fist onto the emptyLEFT arm. Do not reinterpret an upper-arm twist as a sudden flip at the wrist. Keep the target's natural degree of finger curl and wrist pose. Do not turn the palm,spread the thumb,open a fist or change the elbow merely to make anatomy easier to see. No new wrist roll should be invented during stylization.
+
+COMPOSITION AND STYLE
+Maintain the original1254x1254 canvas,whole-character scale,head/foot placements,transparent margins and NW30degree orthographic camera. Match the guide's actual projected lengths and depth occlusion;do not lengthen a foreshortened segment. Keep the grayLEFT forearm bracer and cuff without concealing extra anatomy that the target exposes. Refine clothing around the existing pose rather than changing the pose to suit a copied costume.
+
+OUTPUT
+One raw transparentRGBA BODY image. No new parts,weapons,labels,guide colors,reference panels,glow,slash effects,floor,cast shadow or checkerboard. Do not crop,recenter,scale,rotate or reflect the target. Anatomical landmarks are input guidance and must not appear as output markers.
+
+
+EXACT INPUT FILES:
+Image1 / BODY edit target: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R008\guide-variants\V02\guides\F05-BODY-target.png
+Image2 / same-camera LEFT hand detail: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R008\guide-variants\V02\guides\LEFT-hand-NW-detail.png
+Image3 / same LEFT arm pose multi-view: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R008\guide-variants\V02\guides\LEFT-arm-multiview.png
+Image4 / material-only atlas: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R008\inputs\material-only-atlas.png
+
+In the NW target the LEFT hand extends gently toward screen-left and its dorsal nails and upper thumb side are visible. Preserve that exact target orientation and finger ordering;do not copy the earlier hand-at-rear-hip fist. The arm is bent at the elbow with neutral wrist,not a wrist rotated to show its palm. All supplementary images are this sameLEFT arm,not a second hand. The target contains five digits;render human organic shapes instead of mechanical cylinders while retaining their handedness and joint directions. The old model node called Lwrist is a hand-centre control;the new cuff/carpal surface in the target is the actual wrist reference.
+
+Inspect only these four supplied files. Output exactly one raw image with genuine transparency.

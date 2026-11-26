@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "case_id": "R006-A-NW-F05-BODY-A01",
+  "image": {
+    "sha256": "64bf42fcba6471fb5070471e0b670ba6249102086dbeba64409b82af613fc7c1",
+    "width": 1254,
+    "height": 1254
+  },
+  "joints": {
+    "head_center": {
+      "xy": [
+        523.0492687001914,
+        494.0249376658335
+      ],
+      "required": true
+    },
+    "Lshoulder_proxy": {
+      "xy": [
+        507.6193872009851,
+        612.3498204633703
+      ],
+      "required": true
+    },
+    "Rshoulder_proxy": {
+      "xy": [
+        555.8042720826993,
+        542.1778437202039
+      ],
+      "required": true
+    },
+    "Lelbow_proxy": {
+      "xy": [
+        491.22640184795245,
+        673.449249332824
+      ],
+      "required": true
+    },
+    "Lhand_center": {
+      "xy": [
+        557.6995124667943,
+        717.3317236876848
+      ],
+      "required": true
+    },
+    "Lknee_proxy": {
+      "xy": [
+        461.7623794120368,
+        767.0891467892106
+      ],
+      "required": true
+    },
+    "Rknee_proxy": {
+      "xy": [
+        621.3540122969591,
+        829.4817079490978
+      ],
+      "required": true
+    },
+    "Lsole_proxy": {
+      "xy": [
+        431.0095586951527,
+        900.7542632704906
+      ],
+      "required": true
+    },
+    "Rsole_proxy": {
+      "xy": [
+        699.5489478863246,
+        957.0609093912202
+      ],
+      "required": true
+    }
+  },
+  "edges": [
+    [
+      "Lshoulder_proxy",
+      "Lelbow_proxy"
+    ],
+    [
+      "Lelbow_proxy",
+      "Lhand_center"
+    ]
+  ],
+  "attachments": {},
+  "thresholds": {
+    "position_px": 36,
+    "angle_deg": 18,
+    "min_confidence": 0.6
+  }
+}

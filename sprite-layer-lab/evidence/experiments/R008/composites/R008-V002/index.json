@@ -1,0 +1,145 @@
+{
+  "id": "R008-V002",
+  "label": "R008-V002 · 新左手局部畫風修補／實際三層合成",
+  "artifact_kind": "MODEL_ART_DIAGNOSTIC",
+  "status": "MODEL_TRIAL",
+  "review_ready": false,
+  "publication_purpose": "MODEL_TRIAL_DIAGNOSTIC_ARCHIVE",
+  "method_version": "0.13 + articulated-hand trial",
+  "record": "../evidence/experiments/R008/WORKFLOW.md",
+  "scene_camera": "../evidence/experiments/R004/variants/V05/projection/camera.json",
+  "models": {
+    "orchestrator": "gpt-6-luna（請求值）",
+    "tool": "image_gen__imagegen",
+    "image_model": null,
+    "note": "本輪2次真實回圖：BODY＋手部局部風格；底層影像模型未公開。"
+  },
+  "owner_acceptance": "NOT_REQUESTED_NOT_CANDIDATE",
+  "directions": {
+    "NW": {
+      "status": "MODEL_TRIAL",
+      "frames": [
+        {
+          "id": "F05",
+          "phase": "弓步主斬／新空左臂單格試產",
+          "duration_ms": 160,
+          "image": "../evidence/experiments/R008/composites/R008-V002/NW-F05.png",
+          "composition_record": "../evidence/experiments/R008/composites/R008-V002/NW-F05.json",
+          "layers": [
+            {
+              "id": "01-RIGHT-ARM",
+              "label": "保留原完整持劍右臂／劍",
+              "image": "../evidence/experiments/R008/frame-layers/R008-V002/F05/01-RIGHT-ARM.png",
+              "alpha": "../evidence/experiments/R008/frame-layers/R008-V002/F05/01-RIGHT-ARM-alpha.png",
+              "sha256": "039a9d4073c215d61af09b8b32ef0f2c54ea8bb3dcf810feb894e69f17b07ee5"
+            },
+            {
+              "id": "02-BODY-OUTSIDE-HAND",
+              "label": "保留BODY／挖除手部風格區",
+              "image": "../evidence/experiments/R008/frame-layers/R008-V002/F05/02-BODY-OUTSIDE-HAND.png",
+              "alpha": "../evidence/experiments/R008/frame-layers/R008-V002/F05/02-BODY-OUTSIDE-HAND-alpha.png",
+              "sha256": "05c94f2b1bff2f53264b4c1360538e8c9b9df07fedf9b3e4e985739bbf65196c"
+            },
+            {
+              "id": "03-LEFT-HAND-STYLE",
+              "label": "新AI左手皮膚／局部風格修補",
+              "image": "../evidence/experiments/R008/frame-layers/R008-V002/F05/03-LEFT-HAND-STYLE.png",
+              "alpha": "../evidence/experiments/R008/frame-layers/R008-V002/F05/03-LEFT-HAND-STYLE-alpha.png",
+              "sha256": "13c71d25079cf456ce2328bcbb0df0d7d098b1c9cc2f1897a434ea05394fdc5f"
+            }
+          ],
+          "verdict": "實際新圖／局部畫風修補試產，仍未驗收",
+          "note": "新手部raw需完成像素複查；原BODY比例FAIL與保留RIGHT劍軸REVIEW另列。",
+          "scene_mesh": "../evidence/experiments/R008/guide-variants/V02/model/F05-mesh.json",
+          "diagnostics": [
+            {
+              "id": "left-hand",
+              "label": "本次空左手／修補後原生局部",
+              "image": "../evidence/experiments/R008/previews/R008-V002/left-hand-after.png"
+            },
+            {
+              "id": "left-before",
+              "label": "前次空左手／環狀指節",
+              "image": "../evidence/experiments/R008/previews/R008-V002/left-hand-before.png"
+            },
+            {
+              "id": "style-raw",
+              "label": "本次局部風格編輯真實raw",
+              "image": "../evidence/experiments/R008/attempts/R008-NW-F05-LEFT-HAND-STYLE-A02/raw.png"
+            },
+            {
+              "id": "before-style",
+              "label": "V001合成／未修畫風",
+              "image": "../evidence/experiments/R008/composites/R008-V001/NW-F05.png"
+            },
+            {
+              "id": "raw-body",
+              "label": "真實AI BODY原圖／未校準",
+              "image": "../evidence/experiments/R008/attempts/R008-NW-F05-BODY-A01/raw.png"
+            },
+            {
+              "id": "guide",
+              "label": "新掌指3D色塊導引",
+              "image": "../evidence/experiments/R008/guide-variants/V02/guides/F05-BODY-target.png"
+            },
+            {
+              "id": "hand-views",
+              "label": "同一左手掌背與指序多視角",
+              "image": "../evidence/experiments/R008/guide-variants/V02/guides/LEFT-hand-multiview.png"
+            },
+            {
+              "id": "arm-views",
+              "label": "同一左臂整鏈多視角",
+              "image": "../evidence/experiments/R008/guide-variants/V02/guides/LEFT-arm-multiview.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本次實際提示詞",
+              "path": "../evidence/experiments/R008/attempts/R008-NW-F05-BODY-A01/prompt.txt"
+            },
+            {
+              "label": "本次實際呼叫回應",
+              "path": "../evidence/experiments/R008/attempts/R008-NW-F05-BODY-A01/response.txt"
+            },
+            {
+              "label": "新左臂導引審查",
+              "path": "../evidence/experiments/R008/reviews/ASTRA-guide-V02.md"
+            },
+            {
+              "label": "原圖手別與畫風審查",
+              "path": "../evidence/experiments/R008/observations/raw/R008-NW-F05-BODY-A01-ASTRA.md"
+            },
+            {
+              "label": "全BODY校準規則／原圖FAIL保留",
+              "path": "../evidence/experiments/R008/contracts/global-framing-calibration-v1.json"
+            },
+            {
+              "label": "逐步流程MD",
+              "path": "../evidence/experiments/R008/WORKFLOW.md"
+            },
+            {
+              "label": "本次手部風格實際prompt",
+              "path": "../evidence/experiments/R008/attempts/R008-NW-F05-LEFT-HAND-STYLE-A02/prompt.txt"
+            },
+            {
+              "label": "本次手部原始回應",
+              "path": "../evidence/experiments/R008/attempts/R008-NW-F05-LEFT-HAND-STYLE-A02/response.txt"
+            },
+            {
+              "label": "原生手部裁圖與映射",
+              "path": "../evidence/experiments/R008/attempts/R008-NW-F05-LEFT-HAND-STYLE-A02/inputs.json"
+            },
+            {
+              "label": "局部試產審查依據",
+              "path": "../evidence/experiments/R008/reviews/STYLE-trial-approval-message.md"
+            }
+          ]
+        }
+      ],
+      "playback_allowed": false,
+      "sequence_label": "單格F05試產／停用播放",
+      "note": "真實新圖，保留V001與兩次raw。只修空左手皮膚與輪廓，區外及持劍右臂不變；仍為單格試產，非完整8格候選。"
+    }
+  }
+}

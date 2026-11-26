@@ -1,0 +1,51 @@
+{
+  "attempt_id": "R005-NW-F03-RIGHT-ARM-A02",
+  "round_id": "R005",
+  "session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "requested_model": "gpt-6-luna",
+  "argv": [
+    "C:\\Users\\cloud_hsu\\AppData\\Roaming\\npm\\node_modules\\@openai\\codex\\node_modules\\@openai\\codex-win32-x64\\vendor\\x86_64-pc-windows-msvc\\bin\\codex.exe",
+    "exec",
+    "resume",
+    "-m",
+    "gpt-6-luna",
+    "--json",
+    "--skip-git-repo-check",
+    "-o",
+    "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R005\\attempts\\R005-NW-F03-RIGHT-ARM-A02\\response.txt",
+    "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+    "-"
+  ],
+  "authored_prompt_sha256": "bc8bc9dbf018493dd22596f19da627333f39ef37a39290fff341b6ce745df6a6",
+  "submitted_wrapper_sha256": "7784893ec90610d999efe04a109af316f89f87f57acec6d86bcc22a5760dceaa",
+  "requested_image_calls": 1,
+  "start_utc": "2026-11-18T06:16:44.937827+00:00",
+  "backing_image_model": null,
+  "inputs": {
+    "part": "RIGHT-ARM",
+    "frame": "F03",
+    "strategy": "GUIDE_AS_EDIT_TARGET_PLUS_CROPPED_STYLE",
+    "ordered_references": [
+      {
+        "role": "EDIT TARGET: preserve this exact part layout/scale/pose/canvas",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R005\\guides\\F03\\complete-right-arm-sword.png",
+        "sha256": "651c8b9645dd23bc1ff3ee6efe7c1e0ae4ab2e47ec00982fd5756582f3548e17"
+      },
+      {
+        "role": "Cropped style/material atlas ONLY,no full-body pose",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R005\\guides\\style-material-atlas-v2.png",
+        "sha256": "0992502bb281653a5428b83b710e05c129fb0936494b13d99c55dbb49fdec9fa"
+      },
+      {
+        "role": "Correct RIGHT palm/thumb/web/four-finger reference only",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R002\\previews\\RIGHT-A04-hand-detail.png",
+        "sha256": "97f7f476778c54cab1cb8017884a229bcd1f18597e650acf4ebc0616a4a9f493"
+      }
+    ],
+    "base_attempt": "R005-NW-F03-RIGHT-ARM-A01",
+    "change_scope": "Combined prompt/input-role strategy; not a controlled attribution to a single word or reference order.",
+    "pose/canvas/thresholds": "Unchanged from formal-trial-v1",
+    "source_gate": "Raw image observed before alignment; all failed sources retained."
+  },
+  "runner_sha256": "6ca17ba008a35ef925b337119ad6cad7e1891115fde3914ed4ba7e8a7b78d544"
+}

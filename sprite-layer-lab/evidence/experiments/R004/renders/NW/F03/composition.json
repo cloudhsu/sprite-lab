@@ -1,0 +1,48 @@
+{
+  "view": "NW",
+  "frame": "F03",
+  "mesh_path": "model/F03-mesh.json",
+  "mesh_sha256": "4aa51e7bf1d91fa68ee2534f1a7387b95021b2b939b742bc3713295ea5d46f66",
+  "camera": "projection/camera.json",
+  "camera_sha256": "941952f88e82988e30f78f2f57aa1e22592c654e6937a6c8adea02438871f883",
+  "actual_layers": [
+    {
+      "id": "01-RIGHT-BACK",
+      "label": "01-RIGHT-BACK",
+      "image": "../evidence/experiments/R004/renders/NW/F03/01-RIGHT-BACK.png",
+      "sha256": "c4a0d49a6aa1c14ba0c9939ef72dfe7fca95e2346623dd7cc69d848286894aa1"
+    },
+    {
+      "id": "02-BODY",
+      "label": "02-BODY",
+      "image": "../evidence/experiments/R004/renders/NW/F03/02-BODY.png",
+      "sha256": "426408b4bcd458877e3593050b4b572f7bbb22d6d4fec5161d9abe58a1f38bfa"
+    },
+    {
+      "id": "03-RIGHT-FRONT",
+      "label": "03-RIGHT-FRONT",
+      "image": "../evidence/experiments/R004/renders/NW/F03/03-RIGHT-FRONT.png",
+      "sha256": "c030ab36ea5bac60a462d30f1c6b0c7901cded79a3e08e9d1ce2a83a0e31bae9"
+    },
+    {
+      "id": "04-LINES",
+      "label": "04-LINES",
+      "image": "../evidence/experiments/R004/renders/NW/F03/04-LINES.png",
+      "sha256": "03c864f9f1da22c0faca81a31745c19bfb31b12f6ef72df969aeda9da6523678"
+    }
+  ],
+  "layer_rule": "Complete3D groups rendered independently; right-arm back/front masks determined per pixel by triangle-interpolated camera Z, not fixed all-direction painter order. Transparent/disjoint arm pixels assigned to back pass. Lines applied last.",
+  "anatomical_source_ids": "model/part-ids.json",
+  "final_sha256": "60000548ad988ce54713483042baf8fbf7572cdca2798d2689ef96989b0126fc",
+  "metrics": {
+    "view": "NW",
+    "frame": "F03",
+    "recomposition_pixels_equal": true,
+    "edge_touch": false,
+    "max_projected_to_world_length_ratio": 0.9856978684769508,
+    "right_arm_pixels_occluded_by_body": 76,
+    "right_arm_pixels_in_front_of_body": 53,
+    "3d_points_are_not_image_observations": true
+  },
+  "acceptance": "GEOMETRY_GUIDE_ONLY_NOT_FINAL_ART"
+}

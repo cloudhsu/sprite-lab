@@ -1,0 +1,71 @@
+{
+  "id": "R014-NW-ATK01-v1",
+  "created_at_utc": "2026-11-20T03:24:24.530874+00:00",
+  "status": "FROZEN_TRIAL",
+  "action": "atk01",
+  "direction": "NW",
+  "frame_ids": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08"
+  ],
+  "method_version_used": "0.16",
+  "timeline_sha256": "7d99b9f04024b0f5c41982559949e2b5a7d85e30cf2520eacb696d355e2c78c7",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "pivot": [
+    627.0,
+    959.7679596854861
+  ],
+  "world_displacement_owner": "RUNTIME;no root-travel baked;internal lunge preserved",
+  "new_unique_phases": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F06",
+    "F07"
+  ],
+  "reuse": {
+    "F05": "R013-V003 exact retained art",
+    "F08": "F01 byte-identical final and explicit source reuse"
+  },
+  "initial_calls": 2,
+  "max_total_calls": 8,
+  "max_failed_repair_calls_per_defect": 2,
+  "occlusion": "Actual guide Z evidence per phase;standard NW RIGHT behind BODY, justified front crossing split only.",
+  "atlas_grid": [
+    3,
+    2
+  ],
+  "authored_atlas_size": [
+    1536,
+    1024
+  ],
+  "cell_policy": "Require divisible width/3=height/2;fixed declared cells. No alpha bbox crop or per-frame recenter/scale.",
+  "criteria": [
+    "RIGHT weapon ownership and complete source arm/blade",
+    "LEFT free hand reachable and thumb-root topology",
+    "paired left/right lasts and ankle/calf continuity",
+    "shared canvas/pivot/camera and measured actual registration",
+    "all frames contrasting light/dark scenes: visible background/baked matte/separator/halo/seam",
+    "no edge clipping;all raw/final QC flags reviewed",
+    "actual phase order and745ms playback;F08toF01 exact",
+    "source replay and0guide raster export"
+  ],
+  "known_inherited_F05": [
+    "RIGHT blade-handle axis REVIEW",
+    "BODY original raw-layout FAIL/posthoc uniform fit",
+    "tiny calf texture join and projection sampling residual",
+    "edge-fringe heuristic flag"
+  ],
+  "owner_acceptance": "NOT_REVIEWED",
+  "backing_image_model": null
+}

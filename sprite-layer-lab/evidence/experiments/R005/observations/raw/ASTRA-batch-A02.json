@@ -1,0 +1,64 @@
+{
+  "observer": {
+    "expected_pose_seen": true,
+    "current_case_expected_coordinates_seen": false,
+    "inputs": "各格僅觀察本身 raw.png；持劍手另外在記憶體放大原圖握柄區。",
+    "coordinates": "原圖左上為原點，x向右、y向下。approx_error_px 是人工估點約略半徑。",
+    "bbox_convention": "xyxy，右與下邊界不含"
+  },
+  "cases": [
+    {
+      "case_id": "R005-NW-F03-BODY-A02",
+      "sha256": "72946cf6c19d7f4b8dcc1a00de803b6596b64af9d651b6a4b04e4cb31399629b",
+      "image": [1254,1254,"RGBA"],
+      "points": {
+        "head": {"status":"visible","xy":[640,492],"confidence":"high","approx_error_px":6,"evidence":"取白髮外緣與可見下顎形成的頭部輪廓中心。"},
+        "Rshoulder": {"status":"unknown","xy":null,"evidence":"遠側銀肩甲可見，下方沒有右上臂，無從觀測接點。"},
+        "Lshoulder": {"status":"visible_proxy","xy":[568,604],"confidence":"medium","approx_error_px":9,"evidence":"近側肩甲左下緣與深袖相接處中央；肩關節在甲內。"},
+        "Lelbow": {"status":"visible_proxy","xy":[515,647],"confidence":"medium","approx_error_px":8,"evidence":"深袖向左下延伸後折回腰側，肘彎由袖子的外形定位。"},
+        "Lhand": {"status":"visible_proxy","xy":[577,682],"confidence":"medium_low","approx_error_px":8,"evidence":"衣腰旁露出腕口與局部掌部。點取可見膚色區中央，完整掌心和手指被軀幹輪廓遮住。"},
+        "Lhip": {"status":"occluded","xy":null,"evidence":"左髖被腰帶與衣襬覆蓋。"},
+        "Rhip": {"status":"occluded","xy":null,"evidence":"右髖被腰帶與衣襬覆蓋。"},
+        "Lknee": {"status":"visible_proxy","xy":[550,815],"confidence":"medium","approx_error_px":9,"evidence":"畫面左褲腿自斜向轉為近乎直下，膝部有清楚褲皺。"},
+        "Rknee": {"status":"visible_proxy","xy":[657,815],"confidence":"medium_low","approx_error_px":11,"evidence":"畫面右側褲腿在褲皺處轉向右下，屈曲小於近側腿。"},
+        "Lplant": {"status":"visible_sole_proxy","xy":[550,969],"confidence":"medium","approx_error_px":10,"evidence":"取畫面左靴鞋底斜向下緣中段。透明背景沒有地面接觸線。"},
+        "Rplant": {"status":"visible_sole_proxy","xy":[696,963],"confidence":"medium","approx_error_px":10,"evidence":"取畫面右靴斜向鞋底中段，實際承重區未呈現。"}
+      },
+      "visible_edges": [
+        {"from":"Lshoulder","to":"Lelbow","evidence":"深袖自肩甲延至肘彎。"},
+        {"from":"Lelbow","to":"Lhand","evidence":"彎曲深袖連至腰側露出的部分手掌。"},
+        {"from":"Lknee","to":"Lplant","evidence":"近側褲腿、靴筒、靴底輪廓連續。"},
+        {"from":"Rknee","to":"Rplant","evidence":"遠側褲腿、靴筒、靴底輪廓連續。"}
+      ],
+      "part_review":"白髮、深色衣裝與雙肩甲能辨認。角色以背面三分之四朝畫面左上，左右靴完整。右側保留肩甲，圖中未見額外右臂或劍。近側左前臂為深色長袖直至腕口，腰側只露局部手掌。與 A01 審查記錄相比，銀色前臂甲缺失。肩甲下的實際遠肩關節、手指與髖均不足以定位。",
+      "alpha":{"bbox_ge_1":[33,53,1178,1198],"bbox_ge_8":[492,431,736,984],"finding":"實體角色有完整留白，極低 alpha 殘點擴大非零外框。"}
+    },
+    {
+      "case_id":"R005-NW-F03-RIGHT-ARM-A02",
+      "sha256":"76fd7af6d91624992dfd8a517455e4d92dd38dacefdf149e6a8aa89dd987c8b5",
+      "image":[1254,1254,"RGBA"],
+      "points":{
+        "Rshoulder":{"status":"visible_proxy","xy":[714,565],"confidence":"medium","approx_error_px":9,"evidence":"深色袖段最下方的寬平切邊中央，屬袖端接點代理。"},
+        "Relbow":{"status":"visible_proxy","xy":[720,486],"confidence":"medium_low","approx_error_px":10,"evidence":"深袖縱向上伸至銀護臂寬端，銀護臂轉往左上；關節本體被護甲遮住。"},
+        "Rhand":{"status":"visible","xy":[677,429],"confidence":"high","approx_error_px":4,"evidence":"取腕口、拇指根及包握手指所圍成的手部主體中心。"},
+        "guard":{"status":"visible","xy":[673,395],"confidence":"high","approx_error_px":3,"evidence":"斜向護手中央與刃根交會。"},
+        "tip":{"status":"visible","xy":[728,231],"confidence":"high","approx_error_px":2,"evidence":"兩側刃緣在畫面上方收束成尖端。"}
+      },
+      "visible_edges":[
+        {"from":"Rshoulder","to":"Relbow","evidence":"深袖自近端平切口連到肘部護臂寬端。"},
+        {"from":"Relbow","to":"Rhand","evidence":"銀護臂一路連到腕口與掌根。"},
+        {"from":"Rhand","to":"guard","evidence":"四指與拇指包握柄部，食指側靠近護手。"},
+        {"from":"guard","to":"tip","evidence":"銀色劍身自護手上方一體伸向右上尖端。"}
+      ],
+      "hand_anatomy":{
+        "handedness":"RIGHT_SUPPORTED",
+        "confidence":"medium_high",
+        "surface":"掌面偏拇指側朝觀看者，腕口在握拳下方偏右。",
+        "thumb_and_web":"畫面右側大魚際連到拇指，拇指向內彎覆在食指側；拇指和食指之間的凹處可辨。",
+        "four_fingers":"畫面左側有四個由護手至柄尾依序排列的指節，和握處右側的拇指明確分開。肌膚高光不足以逐枚辨認指甲。"
+      },
+      "part_review":"一隻持劍臂和一把劍，沒有附帶身體部件。袖端、護臂與拳都能連續追蹤。柄尾到握處近乎直立，刃根到尖端卻向右上偏斜，形成可見的軸向折角；應複核直劍外形。原層無法單獨驗證肩甲接合。",
+      "alpha":{"bbox_ge_1":[113,31,1218,1197],"bbox_ge_8":[631,230,746,569],"finding":"極低 alpha 殘點擴大非零外框。高飽和藍色殘點只見於 alpha 小於 8/255 的像素。"}
+    }
+  ]
+}

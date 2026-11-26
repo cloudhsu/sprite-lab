@@ -1,0 +1,23 @@
+{
+  "record_type": "generation_model_evidence",
+  "recorded_at_utc": "2026-11-18T02:48:20.712311+00:00",
+  "requested_orchestrator": "gpt-6-luna",
+  "provider_returned_orchestrator": null,
+  "persistent_session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "actual_tool": "image_gen__imagegen",
+  "actual_backing_image_model": null,
+  "backing_model_status": "not_exposed_by_tool_schema_or_first_call_response",
+  "cli_source_inspection": {
+    "path": "imagegen/scripts/image_gen.py",
+    "sha256": "3666b807de3f0a1d0a4a767b886d612c0b8f71025c500bba6693d1c6995a0873",
+    "default_model": "gpt-image-2",
+    "default_model_line": 25,
+    "argument_default_line": 929,
+    "used_for_this_image": false
+  },
+  "evidence_paths": [
+    "evidence/experiments/R001/preflight/LUNA-A02/response.txt",
+    "evidence/experiments/R001/attempts/R001-REF-NW-A01/response.txt"
+  ],
+  "interpretation": "The CLI default is source evidence for the alternate API path, not evidence of the backing model for this built-in tool call."
+}

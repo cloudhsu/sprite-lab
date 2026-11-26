@@ -1,0 +1,23 @@
+# R016-FINAL-COMPOSE-SW-F02｜atk01／SW／F02
+
+來源：workflow-events.jsonl｜時間：2026-11-20T09:12:41.208465+00:00｜執行者：root｜階段：compose
+
+執行：DONE｜判讀：REVIEW｜使用者：NOT_REVIEWED
+
+## 操作與原因
+
+最終選版固定1254透明畫布，配方RGBA精確重播；W/SW byte一致，六向scope外零變更。
+
+最終像素與來源有可回讀身分；不把機械PASS當美術接受。
+
+## 留存來源
+
+- input／RECORD：[原路徑](../../../../evidence/experiments/R016/contracts/selected-directions-v2.json)；SHA256 `9ee0ecbecc6b47075951231c0319732b47f6109545779e7cc42044fb7c79fc3a`；[固定快照](../step-evidence/9ee0ecbecc6b47075951231c0319732b47f6109545779e7cc42044fb7c79fc3a.json)
+- output／RECORD：[原路徑](../../../../evidence/experiments/R016/composites/R016-V002/SW-F02.png)；SHA256 `34f33ebc07488171ddc6e89ec0f10868b2052eb820509e066f48f893d6ef76fa`；[固定快照](../step-evidence/34f33ebc07488171ddc6e89ec0f10868b2052eb820509e066f48f893d6ef76fa.png)
+- output／RECORD：[原路徑](../../../../evidence/experiments/R016/composites/R016-V002/SW-F02.json)；SHA256 `b8dcdc9b6c6f3c2679313f6548c9502b94c232da1a8d79125c6be4ed8a5fa465`；[固定快照](../step-evidence/b8dcdc9b6c6f3c2679313f6548c9502b94c232da1a8d79125c6be4ed8a5fa465.json)
+- check／RECORD：[原路徑](../../../../evidence/experiments/R016/checks/selected-set-A02/replay-locality-export.json)；SHA256 `f5ece76d03bef3e188be35b9c9171e380c4e2dd95a5662456b61de11059f20e6`；[固定快照](../step-evidence/f5ece76d03bef3e188be35b9c9171e380c4e2dd95a5662456b61de11059f20e6.json)
+
+## 檢查
+
+- RGBA_replay_scope_and_retention：PASS
+- art_and_anatomy：REVIEW

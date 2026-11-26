@@ -1,0 +1,790 @@
+{
+  "id": "R014-V001",
+  "label": "R014-V001 · NW atk01八格／獨立右臂比例FAIL／保留診斷",
+  "artifact_kind": "MODEL_ART_DIAGNOSTIC",
+  "status": "DIAGNOSTIC_REVIEW",
+  "review_ready": false,
+  "method_version": "0.16",
+  "record": "../evidence/experiments/R014/00_README.md",
+  "scene_camera": "../evidence/experiments/R004/variants/V05/projection/camera.json",
+  "models": {
+    "orchestrator": "gpt-6-luna（請求值）",
+    "tool": "image_gen__imagegen",
+    "image_model": null,
+    "note": "同一Luna實際回圖；底層影像模型未公開。"
+  },
+  "directions": {
+    "NW": {
+      "status": "DIAGNOSTIC_REVIEW",
+      "sequence_label": "atk01八相位／745ms／F08明確重用F01",
+      "note": "獨立右臂比例FAIL／保留診斷",
+      "frames": [
+        {
+          "id": "F01",
+          "phase": "平常持劍",
+          "duration_ms": 90,
+          "image": "../evidence/experiments/R014/composites/R014-V001/NW-F01.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V001/NW-F01.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F01-mesh.json",
+          "verdict": "獨立右臂比例FAIL／保留診斷",
+          "note": "握點在身側，低於肩；穩定站姿。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F01/RIGHT-back.png",
+              "sha256": "0bcf21d79527c93073e8f2da131c78084002cdc855165f45bc4ab5fa8ce3d6d9",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY",
+              "label": "BODY",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F01/BODY-complete.png",
+              "sha256": "de3bad7ecd3eb8307d16d6b5ed9cf5b5274f18534067f79e5f7c7edb62102c97",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F01/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F01/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F01/RIGHT.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F01/BODY-complete.png"
+            },
+            {
+              "id": "right-source",
+              "label": "RIGHT完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F01/RIGHT-complete.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V001/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F01-landmarks.json"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596854861
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596854861
+          }
+        },
+        {
+          "id": "F02",
+          "phase": "抬肘／蓄力",
+          "duration_ms": 90,
+          "image": "../evidence/experiments/R014/composites/R014-V001/NW-F02.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V001/NW-F02.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F02-mesh.json",
+          "verdict": "獨立右臂比例FAIL／保留診斷",
+          "note": "拳由腰側升至頭側，肩背與髖預備，前腳卸重。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F02/RIGHT-back.png",
+              "sha256": "ce501cc462451e902f945d693fa69259a234621782db2fce287c67028bec0da4",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY",
+              "label": "BODY",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F02/BODY-complete.png",
+              "sha256": "a26afece887c82dd497a9163a003896b1d1d793c14498e238a4581629aa36c3c",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-front",
+              "label": "RIGHT-front",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F02/RIGHT-front.png",
+              "sha256": "352b3f13de91e9243438dd6ba13bdca3352b7d1f55c6cd276694e2c165810562",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F02/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F02/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F02/RIGHT.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F02/BODY-complete.png"
+            },
+            {
+              "id": "right-source",
+              "label": "RIGHT完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F02/RIGHT-complete.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V001/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F02-landmarks.json"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596854861
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596854861
+          }
+        },
+        {
+          "id": "F03",
+          "phase": "舉劍過頭",
+          "duration_ms": 140,
+          "image": "../evidence/experiments/R014/composites/R014-V001/NW-F03.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V001/NW-F03.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F03-mesh.json",
+          "verdict": "獨立右臂比例FAIL／保留診斷",
+          "note": "右肘高於右肩，手／護手在3D中越過頭頂；軀幹蓄勢。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F03/RIGHT-back.png",
+              "sha256": "61d00c35b360f64570b65cf6719b811f561fd3447f2c768b1d4d7e666f12a0dd",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY",
+              "label": "BODY",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F03/BODY-complete.png",
+              "sha256": "1edcea2cb4f17815273b8393104f7cfb8b02e89dae777a1a9edad731c72429d2",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F03/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F03/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F03/RIGHT.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F03/BODY-complete.png"
+            },
+            {
+              "id": "right-source",
+              "label": "RIGHT完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F03/RIGHT-complete.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V001/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F03-landmarks.json"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596854861
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596854861
+          }
+        },
+        {
+          "id": "F04",
+          "phase": "前踏／啟斬",
+          "duration_ms": 65,
+          "image": "../evidence/experiments/R014/composites/R014-V001/NW-F04.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V001/NW-F04.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F04-mesh.json",
+          "verdict": "獨立右臂比例FAIL／保留診斷",
+          "note": "解剖學左前腳向角色前方跨出，手劍從高處向前行。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F04/RIGHT-back.png",
+              "sha256": "26448797f32f13b8cc787ed66bf572dc971d1cb2262d076ef28bf8d2f8337ec1",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY",
+              "label": "BODY",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F04/BODY-complete.png",
+              "sha256": "ed7e5ca147436c7b3221180a118097f083a5cf3f147eee6f26177fd4d20ddcf5",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-front",
+              "label": "RIGHT-front",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F04/RIGHT-front.png",
+              "sha256": "dc5bd006fe7464665412b373b1f1468835caa18e3a463a965950cbfd806cf56c",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F04/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F04/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F04/RIGHT.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F04/BODY-complete.png"
+            },
+            {
+              "id": "right-source",
+              "label": "RIGHT完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F04/RIGHT-complete.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V001/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F04-landmarks.json"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596854861
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596854861
+          }
+        },
+        {
+          "id": "F05",
+          "phase": "主斬／弓步承重",
+          "duration_ms": 65,
+          "image": "../evidence/experiments/R014/composites/R014-V001/NW-F05.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V001/NW-F05.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F05-mesh.json",
+          "verdict": "獨立右臂比例FAIL／保留診斷",
+          "note": "前膝彎、後腿支撐，髖前移、肩腰扭轉；劍刃在角色面朝方向揮出。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-ARM",
+              "label": "RIGHT-ARM",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V002/NW-F05/RIGHT-ARM.png",
+              "sha256": "e4a296ab6b6db4b43a1886e02c6df934429b648bc025361222a33d2b13a1a2dc",
+              "paste_xy": [
+                200,
+                300
+              ]
+            },
+            {
+              "id": "BODY",
+              "label": "BODY",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V002/NW-F05/BODY.png",
+              "sha256": "346a3055e1a3c8fee66fba7fae86997b6a8f707c749424cfc7eebb0cd7dbdcce",
+              "paste_xy": [
+                350,
+                420
+              ]
+            },
+            {
+              "id": "LEFT-HAND",
+              "label": "LEFT-HAND",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V002/NW-F05/LEFT-HAND.png",
+              "sha256": "d409801ddae8687b4d70a54c228994f6eb5e0a6d5d579c9304adcdb69a72acae",
+              "paste_xy": [
+                383,
+                628
+              ]
+            },
+            {
+              "id": "L-BOOT",
+              "label": "L-BOOT",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V002/NW-F05/L-BOOT.png",
+              "sha256": "41943c05500c5548dfb1e38abe9109616988c654a970a49d02b4fa202e724a4e",
+              "paste_xy": [
+                370,
+                837
+              ]
+            },
+            {
+              "id": "R-BOOT",
+              "label": "R-BOOT",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V003/NW-F05/R-BOOT-WITH-REJOIN-HOLE.png",
+              "sha256": "48197137fd7581c8d60b0a7985c13e40db5e3477d19e30bcf999df1f1d4be397",
+              "paste_xy": [
+                632,
+                895
+              ]
+            },
+            {
+              "id": "RIGHT-CALF-SOURCE-STRIPS",
+              "label": "RIGHT-CALF-SOURCE-STRIPS",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V003/NW-F05/RIGHT-CALF-SOURCE-STRIPS.png",
+              "sha256": "e7ce3d27f8a13aa6e53ac4ab57c79d9b4f8d6ba780a866aad2e2a15f65a156ed",
+              "paste_xy": [
+                694,
+                898
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F05/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F05/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F05/RIGHT.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V001/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F05-landmarks.json"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        },
+        {
+          "id": "F06",
+          "phase": "隨揮／壓低收勢",
+          "duration_ms": 95,
+          "image": "../evidence/experiments/R014/composites/R014-V001/NW-F06.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V001/NW-F06.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F06-mesh.json",
+          "verdict": "獨立右臂比例FAIL／保留診斷",
+          "note": "保留前腳落點，手與刃向前下方繼續；空手平衡。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F06/RIGHT-back.png",
+              "sha256": "cd68488f0ba4cc23058c55647a3977def7da37662f740e2c192662664a794bff",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY",
+              "label": "BODY",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F06/BODY-complete.png",
+              "sha256": "4d0565ecfa63da8504f91e5041ffd74eaf5ab12433e5ddb90dbcfca4c60268cd",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F06/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F06/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F06/RIGHT.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F06/BODY-complete.png"
+            },
+            {
+              "id": "right-source",
+              "label": "RIGHT完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F06/RIGHT-complete.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V001/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F06-landmarks.json"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596854861
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596854861
+          }
+        },
+        {
+          "id": "F07",
+          "phase": "回重心／收劍",
+          "duration_ms": 110,
+          "image": "../evidence/experiments/R014/composites/R014-V001/NW-F07.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V001/NW-F07.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F07-mesh.json",
+          "verdict": "獨立右臂比例FAIL／保留診斷",
+          "note": "髖回支撐區，前腳回收、前膝漸伸，持劍手回身側。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F07/RIGHT-back.png",
+              "sha256": "34a26047dab46481bb7b1cd31f2c6b637a8e30e50507a269fdb2180f646eaa31",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY",
+              "label": "BODY",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F07/BODY-complete.png",
+              "sha256": "88239cae203a0390df0541cc549e266dc756b7edf4b92f5758c1f86b9ea9639f",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-front",
+              "label": "RIGHT-front",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F07/RIGHT-front.png",
+              "sha256": "4bbdd1ba68b19e6d76b9af48879c5e78e4a9488c284fa2a3248f1cc7ebf8651e",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F07/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F07/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F07/RIGHT.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F07/BODY-complete.png"
+            },
+            {
+              "id": "right-source",
+              "label": "RIGHT完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F07/RIGHT-complete.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V001/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F07-landmarks.json"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596854861
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596854861
+          }
+        },
+        {
+          "id": "F08",
+          "phase": "回到原站姿",
+          "duration_ms": 90,
+          "image": "../evidence/experiments/R014/composites/R014-V001/NW-F08.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V001/NW-F08.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F08-mesh.json",
+          "verdict": "獨立右臂比例FAIL／保留診斷",
+          "note": "共用F01完整3D姿勢，首尾銜接無幾何跳位。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F01/RIGHT-back.png",
+              "sha256": "0bcf21d79527c93073e8f2da131c78084002cdc855165f45bc4ab5fa8ce3d6d9",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY",
+              "label": "BODY",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V001/F01/BODY-complete.png",
+              "sha256": "de3bad7ecd3eb8307d16d6b5ed9cf5b5274f18534067f79e5f7c7edb62102c97",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F08/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F08/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F08/RIGHT.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V001/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F08-landmarks.json"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596854861
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596854861
+          }
+        }
+      ],
+      "preview_gif": "../evidence/experiments/R014/previews/R014-V001/NW-cycle.gif",
+      "contact_sheet": "../evidence/experiments/R014/previews/R014-V001/NW-contact-light.png"
+    }
+  },
+  "owner_acceptance": "NOT_REVIEWED"
+}

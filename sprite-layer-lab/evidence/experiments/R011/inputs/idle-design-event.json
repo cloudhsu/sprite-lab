@@ -1,0 +1,39 @@
+{
+  "event_id": "R011-IDLE-NW-DESIGN-001",
+  "round_id": "R011",
+  "actor": "root",
+  "action": "idle",
+  "direction": "NW",
+  "frame": "CLIP",
+  "stage": "design",
+  "execution": "PLANNED",
+  "verdict": "REVIEW",
+  "operation": "依使用者建議建立idle三張來源姿勢的試驗提案，尚未產圖。",
+  "reason": "先試基本持劍、吸氣微抬、吐氣回落；是否足夠留待實際連播。atk01基準修正與NW八格仍先執行。",
+  "inputs": [
+    {
+      "path": "evidence/decisions/FB-055-stage-visibility.md",
+      "kind": "OWNER_REQUEST"
+    },
+    {
+      "path": "action-catalog.json",
+      "kind": "PLAN_INDEX"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "evidence/experiments/R011/IDLE_THREE_FRAME_TRIAL.md",
+      "kind": "DESIGN_PROPOSAL"
+    }
+  ],
+  "checks": [
+    {
+      "name": "三格循環自然度",
+      "verdict": "NOT_RUN"
+    }
+  ],
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "source": null
+  }
+}

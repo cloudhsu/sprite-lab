@@ -1,0 +1,1371 @@
+{
+  "id": "R016-E-V002",
+  "label": "R016-E-V002 · E獨立肩甲蓋袖根",
+  "artifact_kind": "MODEL_ART_DIAGNOSTIC",
+  "status": "ART_REVIEW",
+  "review_ready": false,
+  "record": "../evidence/experiments/R016/00_README.md",
+  "method_version": "0.16",
+  "scene_camera": "../evidence/experiments/R015/model/camera.json",
+  "models": {
+    "orchestrator": "gpt-6-luna（請求值）",
+    "tool": "image_gen__imagegen",
+    "image_model": null,
+    "note": "同一Luna/Astra；底層影像模型未公開。NW沿用R014-V007，其餘56格為本輪來源。"
+  },
+  "directions": {
+    "E": {
+      "status": "SHOULDER_REPAIR_REVIEW",
+      "sequence_label": "atk01八相位／745ms／F08=F01",
+      "note": "肩甲獨立前景、近端袖根在下；使用者尚未審新版本。",
+      "frames": [
+        {
+          "id": "F01",
+          "phase": "平常持劍",
+          "duration_ms": 90,
+          "image": "../evidence/experiments/R016/composites/R016-E-V002/E-F01.png",
+          "composition_record": "../evidence/experiments/R016/composites/R016-E-V002/E-F01.json",
+          "scene_mesh": "../evidence/experiments/R015/model/shared/F01-mesh.json",
+          "verdict": "新獨立甲置於袖根上／實圖複核中",
+          "note": "握點在身側，低於肩；穩定站姿。",
+          "layers": [
+            {
+              "id": "ORIGINAL-outside-repair",
+              "label": "ORIGINAL-outside-repair",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/ORIGINAL-outside-repair1254.png",
+              "sha256": "e6efbe4caaf4c10fb3a564be03e2876222084b604c1c935dab653756c220fc22",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/RIGHT-back-SCOPED1254.png",
+              "sha256": "e698513da208b7f54941437cf49fe5938850c5a37b1e1d653e9cbf142c8b0d07",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY-old-pauldron-cleared",
+              "label": "BODY-old-pauldron-cleared",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/BODY-old-pauldron-cleared-SCOPED1254.png",
+              "sha256": "1c8ef1bac350fb3f57d9f5d4340467cab7d800742ef1fbfdd75963e69197c23e",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "SHOULDER-SOCKET-below-sleeve",
+              "label": "SHOULDER-SOCKET-below-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+              "sha256": "425fcd190e8f4b380597290fcbd512f2125bb335af767a7c5548c4344c76a0cb",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-front",
+              "label": "RIGHT-front",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/RIGHT-front-SCOPED1254.png",
+              "sha256": "6f3a96581d296751357184df6c6b795e62b577edfdc8f112ab923f2fb6780763",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "NEW-PAULDRON-above-sleeve",
+              "label": "NEW-PAULDRON-above-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+              "sha256": "19a1ccac9dc6692dea4aa46875290f2d4e51ee6940e245c9193a0320efdca430",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "before",
+              "label": "修正前R015／使用者指出接不起來",
+              "image": "../evidence/experiments/R015/composites/R015-V001/E-F01.png"
+            },
+            {
+              "id": "cap-full",
+              "label": "完整獨立甲＋袖座新來源",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/PAULDRON-and-socket-complete512.png"
+            },
+            {
+              "id": "cap-front",
+              "label": "新肩甲／覆袖根",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/NEW-PAULDRON-above-sleeve-1254.png"
+            },
+            {
+              "id": "socket",
+              "label": "袖座／位於手臂下",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/SHOULDER-SOCKET-below-sleeve-1254.png"
+            },
+            {
+              "id": "oldcap",
+              "label": "舊甲清理mask",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/BODY-old-plate-erased-mask512.png"
+            },
+            {
+              "id": "scope",
+              "label": "本次局部變更範圍",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/replacement-mask1254.png"
+            },
+            {
+              "id": "guide",
+              "label": "本格3D色塊／僅導引",
+              "image": "../evidence/experiments/R015/guides/E/F01/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿",
+              "image": "../evidence/experiments/R015/guides/E/F01/lineart.png"
+            },
+            {
+              "id": "right-guide",
+              "label": "未遮擋完整右臂與劍／導引",
+              "image": "../evidence/experiments/R015/guides/E/F01/RIGHT-complete.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F01/BODY-export1254.png"
+            },
+            {
+              "id": "right-source",
+              "label": "完整RIGHT的2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F01/RIGHT-complete1254.png"
+            },
+            {
+              "id": "right-front-mask",
+              "label": "實際前後分類遮罩",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F01/RIGHT-front-mask512.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與回饋",
+              "path": "../evidence/experiments/R016/WORKFLOW.md"
+            },
+            {
+              "label": "使用者原始修正",
+              "path": "../evidence/experiments/R016/feedback.json"
+            },
+            {
+              "label": "實際採用來源提示詞",
+              "path": "../evidence/experiments/R016/attempts/R016-E-PAULDRON-A01/prompt.txt"
+            },
+            {
+              "label": "八格時間與hash",
+              "path": "../evidence/experiments/R016/composites/R016-E-V002/E-sequence.json"
+            },
+            {
+              "label": "745ms APNG",
+              "path": "../evidence/experiments/R016/previews/R016-E-V002/E-cycle.apng"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        },
+        {
+          "id": "F02",
+          "phase": "抬肘／蓄力",
+          "duration_ms": 90,
+          "image": "../evidence/experiments/R016/composites/R016-E-V002/E-F02.png",
+          "composition_record": "../evidence/experiments/R016/composites/R016-E-V002/E-F02.json",
+          "scene_mesh": "../evidence/experiments/R015/model/shared/F02-mesh.json",
+          "verdict": "新獨立甲置於袖根上／實圖複核中",
+          "note": "拳由腰側升至頭側，肩背與髖預備，前腳卸重。",
+          "layers": [
+            {
+              "id": "ORIGINAL-outside-repair",
+              "label": "ORIGINAL-outside-repair",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F02/ORIGINAL-outside-repair1254.png",
+              "sha256": "3c2b2e8b9628b0d15a1bc9ae850049ccfb1b911ca10904fd92cabf828d19ad49",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F02/RIGHT-back-SCOPED1254.png",
+              "sha256": "1b56dc9fb899518a05e4021c2b9494a5990130f929c01094e7759c30a8dfdf5f",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY-old-pauldron-cleared",
+              "label": "BODY-old-pauldron-cleared",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+              "sha256": "8ccf0ddc70691f2f5e815977a88a808d4c8d356e27e1a71b8f592b18d528dbbc",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "SHOULDER-SOCKET-below-sleeve",
+              "label": "SHOULDER-SOCKET-below-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+              "sha256": "c71aa7d266e674d2b3555b1704496d8672366a2d4b1f4e868409f996c67a1362",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-front",
+              "label": "RIGHT-front",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F02/RIGHT-front-SCOPED1254.png",
+              "sha256": "d8a705f538016ba439d237bc31a003bdbffe4e63debce3e76ba8791bda53e855",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "NEW-PAULDRON-above-sleeve",
+              "label": "NEW-PAULDRON-above-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+              "sha256": "90eeb0229ef519faf06b505599248c52e43f7c971edcef7589085ff602c68f07",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "before",
+              "label": "修正前R015／使用者指出接不起來",
+              "image": "../evidence/experiments/R015/composites/R015-V001/E-F02.png"
+            },
+            {
+              "id": "cap-full",
+              "label": "完整獨立甲＋袖座新來源",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F02/PAULDRON-and-socket-complete512.png"
+            },
+            {
+              "id": "cap-front",
+              "label": "新肩甲／覆袖根",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F02/NEW-PAULDRON-above-sleeve-1254.png"
+            },
+            {
+              "id": "socket",
+              "label": "袖座／位於手臂下",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F02/SHOULDER-SOCKET-below-sleeve-1254.png"
+            },
+            {
+              "id": "oldcap",
+              "label": "舊甲清理mask",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F02/BODY-old-plate-erased-mask512.png"
+            },
+            {
+              "id": "scope",
+              "label": "本次局部變更範圍",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F02/replacement-mask1254.png"
+            },
+            {
+              "id": "guide",
+              "label": "本格3D色塊／僅導引",
+              "image": "../evidence/experiments/R015/guides/E/F02/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿",
+              "image": "../evidence/experiments/R015/guides/E/F02/lineart.png"
+            },
+            {
+              "id": "right-guide",
+              "label": "未遮擋完整右臂與劍／導引",
+              "image": "../evidence/experiments/R015/guides/E/F02/RIGHT-complete.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F02/BODY-export1254.png"
+            },
+            {
+              "id": "right-source",
+              "label": "完整RIGHT的2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F02/RIGHT-complete1254.png"
+            },
+            {
+              "id": "right-front-mask",
+              "label": "實際前後分類遮罩",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F02/RIGHT-front-mask512.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與回饋",
+              "path": "../evidence/experiments/R016/WORKFLOW.md"
+            },
+            {
+              "label": "使用者原始修正",
+              "path": "../evidence/experiments/R016/feedback.json"
+            },
+            {
+              "label": "實際採用來源提示詞",
+              "path": "../evidence/experiments/R016/attempts/R016-E-PAULDRON-A01/prompt.txt"
+            },
+            {
+              "label": "八格時間與hash",
+              "path": "../evidence/experiments/R016/composites/R016-E-V002/E-sequence.json"
+            },
+            {
+              "label": "745ms APNG",
+              "path": "../evidence/experiments/R016/previews/R016-E-V002/E-cycle.apng"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        },
+        {
+          "id": "F03",
+          "phase": "舉劍過頭",
+          "duration_ms": 140,
+          "image": "../evidence/experiments/R016/composites/R016-E-V002/E-F03.png",
+          "composition_record": "../evidence/experiments/R016/composites/R016-E-V002/E-F03.json",
+          "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+          "verdict": "新獨立甲置於袖根上／實圖複核中",
+          "note": "右肘高於右肩，手／護手在3D中越過頭頂；軀幹蓄勢。",
+          "layers": [
+            {
+              "id": "ORIGINAL-outside-repair",
+              "label": "ORIGINAL-outside-repair",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F03/ORIGINAL-outside-repair1254.png",
+              "sha256": "a44077d55f41cfb945943333c1d20755d7f9f6697437cf1ed21b5a96b2b151cb",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F03/RIGHT-back-SCOPED1254.png",
+              "sha256": "ba5d0d16a894e5f0424fcb3db763757eeda0d2a9719df0aed0b743a1c8a888a3",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY-old-pauldron-cleared",
+              "label": "BODY-old-pauldron-cleared",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F03/BODY-old-pauldron-cleared-SCOPED1254.png",
+              "sha256": "81481365c1ca5ff7cbf51da14738db9d2c5cdeb7a2b5601a399e15cbc3e886c8",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "SHOULDER-SOCKET-below-sleeve",
+              "label": "SHOULDER-SOCKET-below-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F03/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+              "sha256": "3a9b356b0ca8f3fe0c7c776ad5ec1973c8f80a3fe70e2573e03501a2ddaed9b5",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-front",
+              "label": "RIGHT-front",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F03/RIGHT-front-SCOPED1254.png",
+              "sha256": "ea3946c4cc860f2fa54d5e577f053f769f4d9202173420ee46dc5c9bd7f08471",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "NEW-PAULDRON-above-sleeve",
+              "label": "NEW-PAULDRON-above-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F03/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+              "sha256": "9c73121da148d90b8faf7456f718b0f2eb739cadbf707f4797f761bbee021ead",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "before",
+              "label": "修正前R015／使用者指出接不起來",
+              "image": "../evidence/experiments/R015/composites/R015-V001/E-F03.png"
+            },
+            {
+              "id": "cap-full",
+              "label": "完整獨立甲＋袖座新來源",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F03/PAULDRON-and-socket-complete512.png"
+            },
+            {
+              "id": "cap-front",
+              "label": "新肩甲／覆袖根",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F03/NEW-PAULDRON-above-sleeve-1254.png"
+            },
+            {
+              "id": "socket",
+              "label": "袖座／位於手臂下",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F03/SHOULDER-SOCKET-below-sleeve-1254.png"
+            },
+            {
+              "id": "oldcap",
+              "label": "舊甲清理mask",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F03/BODY-old-plate-erased-mask512.png"
+            },
+            {
+              "id": "scope",
+              "label": "本次局部變更範圍",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F03/replacement-mask1254.png"
+            },
+            {
+              "id": "guide",
+              "label": "本格3D色塊／僅導引",
+              "image": "../evidence/experiments/R015/guides/E/F03/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿",
+              "image": "../evidence/experiments/R015/guides/E/F03/lineart.png"
+            },
+            {
+              "id": "right-guide",
+              "label": "未遮擋完整右臂與劍／導引",
+              "image": "../evidence/experiments/R015/guides/E/F03/RIGHT-complete.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F03/BODY-export1254.png"
+            },
+            {
+              "id": "right-source",
+              "label": "完整RIGHT的2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F03/RIGHT-complete1254.png"
+            },
+            {
+              "id": "right-front-mask",
+              "label": "實際前後分類遮罩",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F03/RIGHT-front-mask512.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與回饋",
+              "path": "../evidence/experiments/R016/WORKFLOW.md"
+            },
+            {
+              "label": "使用者原始修正",
+              "path": "../evidence/experiments/R016/feedback.json"
+            },
+            {
+              "label": "實際採用來源提示詞",
+              "path": "../evidence/experiments/R016/attempts/R016-E-PAULDRON-A01/prompt.txt"
+            },
+            {
+              "label": "八格時間與hash",
+              "path": "../evidence/experiments/R016/composites/R016-E-V002/E-sequence.json"
+            },
+            {
+              "label": "745ms APNG",
+              "path": "../evidence/experiments/R016/previews/R016-E-V002/E-cycle.apng"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        },
+        {
+          "id": "F04",
+          "phase": "前踏／啟斬",
+          "duration_ms": 65,
+          "image": "../evidence/experiments/R016/composites/R016-E-V002/E-F04.png",
+          "composition_record": "../evidence/experiments/R016/composites/R016-E-V002/E-F04.json",
+          "scene_mesh": "../evidence/experiments/R015/model/shared/F04-mesh.json",
+          "verdict": "新獨立甲置於袖根上／實圖複核中",
+          "note": "解剖學左前腳向角色前方跨出，手劍從高處向前行。",
+          "layers": [
+            {
+              "id": "ORIGINAL-outside-repair",
+              "label": "ORIGINAL-outside-repair",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F04/ORIGINAL-outside-repair1254.png",
+              "sha256": "2416e3ae5725a095d1d8356a27056acde4615a698f51871c2ad3fe5959e8ca3d",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F04/RIGHT-back-SCOPED1254.png",
+              "sha256": "01d63c38777e941bb321e8aacf4543155a192c9642a43132ecc64e989fff3111",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY-old-pauldron-cleared",
+              "label": "BODY-old-pauldron-cleared",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F04/BODY-old-pauldron-cleared-SCOPED1254.png",
+              "sha256": "eb52e7b3c23a5568b5a2c667fb2a694e5c17ee0cdbf22d180f1d77f82bb6b8e8",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "SHOULDER-SOCKET-below-sleeve",
+              "label": "SHOULDER-SOCKET-below-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F04/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+              "sha256": "4a214c7a88419f5501fbd64de609cc182bba03fc9bb68799343c14f8b863cf63",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-front",
+              "label": "RIGHT-front",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F04/RIGHT-front-SCOPED1254.png",
+              "sha256": "3dca20b2616b59f50e82dbddf8e96536027a0072e82bbc4b919d758a8f75e74c",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "NEW-PAULDRON-above-sleeve",
+              "label": "NEW-PAULDRON-above-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F04/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+              "sha256": "6424e949503c6119086f2fd7e099d5e8b436e25277d999bb882025ce1c68c466",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "before",
+              "label": "修正前R015／使用者指出接不起來",
+              "image": "../evidence/experiments/R015/composites/R015-V001/E-F04.png"
+            },
+            {
+              "id": "cap-full",
+              "label": "完整獨立甲＋袖座新來源",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F04/PAULDRON-and-socket-complete512.png"
+            },
+            {
+              "id": "cap-front",
+              "label": "新肩甲／覆袖根",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F04/NEW-PAULDRON-above-sleeve-1254.png"
+            },
+            {
+              "id": "socket",
+              "label": "袖座／位於手臂下",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F04/SHOULDER-SOCKET-below-sleeve-1254.png"
+            },
+            {
+              "id": "oldcap",
+              "label": "舊甲清理mask",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F04/BODY-old-plate-erased-mask512.png"
+            },
+            {
+              "id": "scope",
+              "label": "本次局部變更範圍",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F04/replacement-mask1254.png"
+            },
+            {
+              "id": "guide",
+              "label": "本格3D色塊／僅導引",
+              "image": "../evidence/experiments/R015/guides/E/F04/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿",
+              "image": "../evidence/experiments/R015/guides/E/F04/lineart.png"
+            },
+            {
+              "id": "right-guide",
+              "label": "未遮擋完整右臂與劍／導引",
+              "image": "../evidence/experiments/R015/guides/E/F04/RIGHT-complete.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F04/BODY-export1254.png"
+            },
+            {
+              "id": "right-source",
+              "label": "完整RIGHT的2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F04/RIGHT-complete1254.png"
+            },
+            {
+              "id": "right-front-mask",
+              "label": "實際前後分類遮罩",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F04/RIGHT-front-mask512.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與回饋",
+              "path": "../evidence/experiments/R016/WORKFLOW.md"
+            },
+            {
+              "label": "使用者原始修正",
+              "path": "../evidence/experiments/R016/feedback.json"
+            },
+            {
+              "label": "實際採用來源提示詞",
+              "path": "../evidence/experiments/R016/attempts/R016-E-PAULDRON-A01/prompt.txt"
+            },
+            {
+              "label": "八格時間與hash",
+              "path": "../evidence/experiments/R016/composites/R016-E-V002/E-sequence.json"
+            },
+            {
+              "label": "745ms APNG",
+              "path": "../evidence/experiments/R016/previews/R016-E-V002/E-cycle.apng"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        },
+        {
+          "id": "F05",
+          "phase": "主斬／弓步承重",
+          "duration_ms": 65,
+          "image": "../evidence/experiments/R016/composites/R016-E-V002/E-F05.png",
+          "composition_record": "../evidence/experiments/R016/composites/R016-E-V002/E-F05.json",
+          "scene_mesh": "../evidence/experiments/R015/model/shared/F05-mesh.json",
+          "verdict": "新獨立甲置於袖根上／實圖複核中",
+          "note": "前膝彎、後腿支撐，髖前移、肩腰扭轉；劍刃在角色面朝方向揮出。",
+          "layers": [
+            {
+              "id": "ORIGINAL-outside-repair",
+              "label": "ORIGINAL-outside-repair",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F05/ORIGINAL-outside-repair1254.png",
+              "sha256": "cb963f05fd03a311807c1a40879c3b7ae3972a5aacda4086489888c6f1ad91e7",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F05/RIGHT-back-SCOPED1254.png",
+              "sha256": "f6a15748c59353df592acdba49177ca980bf4111e4510fa76480c5f29ef84c94",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY-old-pauldron-cleared",
+              "label": "BODY-old-pauldron-cleared",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F05/BODY-old-pauldron-cleared-SCOPED1254.png",
+              "sha256": "7bfa0e4c7105267573902fdcb5d651127670a4307474e9d5da9c125592ba6527",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "SHOULDER-SOCKET-below-sleeve",
+              "label": "SHOULDER-SOCKET-below-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F05/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+              "sha256": "df50b2f776574272f799d25ba68300723a02b3552f1f25ade8cee22ffe2b6694",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-front",
+              "label": "RIGHT-front",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F05/RIGHT-front-SCOPED1254.png",
+              "sha256": "d7db17d9cecf4bfadc75c8e6a769a6a415b875ce6966ff997d5789edc00d3aab",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "NEW-PAULDRON-above-sleeve",
+              "label": "NEW-PAULDRON-above-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F05/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+              "sha256": "9a4295c5b54c0269804afe2c4c952250cdfdfeefc7f74dbcc9fa6da16007ff80",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "before",
+              "label": "修正前R015／使用者指出接不起來",
+              "image": "../evidence/experiments/R015/composites/R015-V001/E-F05.png"
+            },
+            {
+              "id": "cap-full",
+              "label": "完整獨立甲＋袖座新來源",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F05/PAULDRON-and-socket-complete512.png"
+            },
+            {
+              "id": "cap-front",
+              "label": "新肩甲／覆袖根",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F05/NEW-PAULDRON-above-sleeve-1254.png"
+            },
+            {
+              "id": "socket",
+              "label": "袖座／位於手臂下",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F05/SHOULDER-SOCKET-below-sleeve-1254.png"
+            },
+            {
+              "id": "oldcap",
+              "label": "舊甲清理mask",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F05/BODY-old-plate-erased-mask512.png"
+            },
+            {
+              "id": "scope",
+              "label": "本次局部變更範圍",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F05/replacement-mask1254.png"
+            },
+            {
+              "id": "guide",
+              "label": "本格3D色塊／僅導引",
+              "image": "../evidence/experiments/R015/guides/E/F05/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿",
+              "image": "../evidence/experiments/R015/guides/E/F05/lineart.png"
+            },
+            {
+              "id": "right-guide",
+              "label": "未遮擋完整右臂與劍／導引",
+              "image": "../evidence/experiments/R015/guides/E/F05/RIGHT-complete.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F05/BODY-export1254.png"
+            },
+            {
+              "id": "right-source",
+              "label": "完整RIGHT的2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F05/RIGHT-complete1254.png"
+            },
+            {
+              "id": "right-front-mask",
+              "label": "實際前後分類遮罩",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F05/RIGHT-front-mask512.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與回饋",
+              "path": "../evidence/experiments/R016/WORKFLOW.md"
+            },
+            {
+              "label": "使用者原始修正",
+              "path": "../evidence/experiments/R016/feedback.json"
+            },
+            {
+              "label": "實際採用來源提示詞",
+              "path": "../evidence/experiments/R016/attempts/R016-E-PAULDRON-A01/prompt.txt"
+            },
+            {
+              "label": "八格時間與hash",
+              "path": "../evidence/experiments/R016/composites/R016-E-V002/E-sequence.json"
+            },
+            {
+              "label": "745ms APNG",
+              "path": "../evidence/experiments/R016/previews/R016-E-V002/E-cycle.apng"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        },
+        {
+          "id": "F06",
+          "phase": "隨揮／壓低收勢",
+          "duration_ms": 95,
+          "image": "../evidence/experiments/R016/composites/R016-E-V002/E-F06.png",
+          "composition_record": "../evidence/experiments/R016/composites/R016-E-V002/E-F06.json",
+          "scene_mesh": "../evidence/experiments/R015/model/shared/F06-mesh.json",
+          "verdict": "新獨立甲置於袖根上／實圖複核中",
+          "note": "保留前腳落點，手與刃向前下方繼續；空手平衡。",
+          "layers": [
+            {
+              "id": "ORIGINAL-outside-repair",
+              "label": "ORIGINAL-outside-repair",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F06/ORIGINAL-outside-repair1254.png",
+              "sha256": "eecca5bb494d85c0ed7ce031ef456a9bc5867664f47061471a90cb4312ba03cf",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F06/RIGHT-back-SCOPED1254.png",
+              "sha256": "10a4d2fa4fe41f744766ef4bac661b7503ce801f157d67aa3e8c2dd0c96fc49a",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY-old-pauldron-cleared",
+              "label": "BODY-old-pauldron-cleared",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F06/BODY-old-pauldron-cleared-SCOPED1254.png",
+              "sha256": "7bfa0e4c7105267573902fdcb5d651127670a4307474e9d5da9c125592ba6527",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "SHOULDER-SOCKET-below-sleeve",
+              "label": "SHOULDER-SOCKET-below-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F06/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+              "sha256": "c781b707c6703c84d94f6bf536ee9e9a5cd8cea1bfb961ef10e8b5938c013567",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-front",
+              "label": "RIGHT-front",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F06/RIGHT-front-SCOPED1254.png",
+              "sha256": "894ba6e8468a1f805eba5e43dd7eba4fd967524706b96d0577cf36e54dd1222d",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "NEW-PAULDRON-above-sleeve",
+              "label": "NEW-PAULDRON-above-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F06/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+              "sha256": "ce7de1948d4565a2abf59c59df2e6be55116b1a4d313d8a9a118270d59706c6a",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "before",
+              "label": "修正前R015／使用者指出接不起來",
+              "image": "../evidence/experiments/R015/composites/R015-V001/E-F06.png"
+            },
+            {
+              "id": "cap-full",
+              "label": "完整獨立甲＋袖座新來源",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F06/PAULDRON-and-socket-complete512.png"
+            },
+            {
+              "id": "cap-front",
+              "label": "新肩甲／覆袖根",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F06/NEW-PAULDRON-above-sleeve-1254.png"
+            },
+            {
+              "id": "socket",
+              "label": "袖座／位於手臂下",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F06/SHOULDER-SOCKET-below-sleeve-1254.png"
+            },
+            {
+              "id": "oldcap",
+              "label": "舊甲清理mask",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F06/BODY-old-plate-erased-mask512.png"
+            },
+            {
+              "id": "scope",
+              "label": "本次局部變更範圍",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F06/replacement-mask1254.png"
+            },
+            {
+              "id": "guide",
+              "label": "本格3D色塊／僅導引",
+              "image": "../evidence/experiments/R015/guides/E/F06/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿",
+              "image": "../evidence/experiments/R015/guides/E/F06/lineart.png"
+            },
+            {
+              "id": "right-guide",
+              "label": "未遮擋完整右臂與劍／導引",
+              "image": "../evidence/experiments/R015/guides/E/F06/RIGHT-complete.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F06/BODY-export1254.png"
+            },
+            {
+              "id": "right-source",
+              "label": "完整RIGHT的2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F06/RIGHT-complete1254.png"
+            },
+            {
+              "id": "right-front-mask",
+              "label": "實際前後分類遮罩",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F06/RIGHT-front-mask512.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與回饋",
+              "path": "../evidence/experiments/R016/WORKFLOW.md"
+            },
+            {
+              "label": "使用者原始修正",
+              "path": "../evidence/experiments/R016/feedback.json"
+            },
+            {
+              "label": "實際採用來源提示詞",
+              "path": "../evidence/experiments/R016/attempts/R016-E-PAULDRON-A01/prompt.txt"
+            },
+            {
+              "label": "八格時間與hash",
+              "path": "../evidence/experiments/R016/composites/R016-E-V002/E-sequence.json"
+            },
+            {
+              "label": "745ms APNG",
+              "path": "../evidence/experiments/R016/previews/R016-E-V002/E-cycle.apng"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        },
+        {
+          "id": "F07",
+          "phase": "回重心／收劍",
+          "duration_ms": 110,
+          "image": "../evidence/experiments/R016/composites/R016-E-V002/E-F07.png",
+          "composition_record": "../evidence/experiments/R016/composites/R016-E-V002/E-F07.json",
+          "scene_mesh": "../evidence/experiments/R015/model/shared/F07-mesh.json",
+          "verdict": "新獨立甲置於袖根上／實圖複核中",
+          "note": "髖回支撐區，前腳回收、前膝漸伸，持劍手回身側。",
+          "layers": [
+            {
+              "id": "ORIGINAL-outside-repair",
+              "label": "ORIGINAL-outside-repair",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F07/ORIGINAL-outside-repair1254.png",
+              "sha256": "8144f1cb084697439102532306bf91e24f92595b3f38d433a094d4b877d4810f",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F07/RIGHT-back-SCOPED1254.png",
+              "sha256": "4f68a53059839bfdc2518b96600daec0bbc04216f1bc57949174d48b7af34715",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY-old-pauldron-cleared",
+              "label": "BODY-old-pauldron-cleared",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F07/BODY-old-pauldron-cleared-SCOPED1254.png",
+              "sha256": "e9b21a1cb1703cd9685e636d311aef81acc4c9827194b7ff79b2b4a0d89fa4ad",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "SHOULDER-SOCKET-below-sleeve",
+              "label": "SHOULDER-SOCKET-below-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F07/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+              "sha256": "35bdb5bb9046ae71264c85310cd9819c249480e9c21989daf90ed618bb05a011",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-front",
+              "label": "RIGHT-front",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F07/RIGHT-front-SCOPED1254.png",
+              "sha256": "6125382b602c887a2816539d442355f781cf1664d1c55afb7e36850c8446fe76",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "NEW-PAULDRON-above-sleeve",
+              "label": "NEW-PAULDRON-above-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F07/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+              "sha256": "21d903afed2eecbe1f23e3c674c215d0c6cea3e0eb03d350d39055a75fd060ed",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "before",
+              "label": "修正前R015／使用者指出接不起來",
+              "image": "../evidence/experiments/R015/composites/R015-V001/E-F07.png"
+            },
+            {
+              "id": "cap-full",
+              "label": "完整獨立甲＋袖座新來源",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F07/PAULDRON-and-socket-complete512.png"
+            },
+            {
+              "id": "cap-front",
+              "label": "新肩甲／覆袖根",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F07/NEW-PAULDRON-above-sleeve-1254.png"
+            },
+            {
+              "id": "socket",
+              "label": "袖座／位於手臂下",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F07/SHOULDER-SOCKET-below-sleeve-1254.png"
+            },
+            {
+              "id": "oldcap",
+              "label": "舊甲清理mask",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F07/BODY-old-plate-erased-mask512.png"
+            },
+            {
+              "id": "scope",
+              "label": "本次局部變更範圍",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F07/replacement-mask1254.png"
+            },
+            {
+              "id": "guide",
+              "label": "本格3D色塊／僅導引",
+              "image": "../evidence/experiments/R015/guides/E/F07/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿",
+              "image": "../evidence/experiments/R015/guides/E/F07/lineart.png"
+            },
+            {
+              "id": "right-guide",
+              "label": "未遮擋完整右臂與劍／導引",
+              "image": "../evidence/experiments/R015/guides/E/F07/RIGHT-complete.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F07/BODY-export1254.png"
+            },
+            {
+              "id": "right-source",
+              "label": "完整RIGHT的2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F07/RIGHT-complete1254.png"
+            },
+            {
+              "id": "right-front-mask",
+              "label": "實際前後分類遮罩",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F07/RIGHT-front-mask512.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與回饋",
+              "path": "../evidence/experiments/R016/WORKFLOW.md"
+            },
+            {
+              "label": "使用者原始修正",
+              "path": "../evidence/experiments/R016/feedback.json"
+            },
+            {
+              "label": "實際採用來源提示詞",
+              "path": "../evidence/experiments/R016/attempts/R016-E-PAULDRON-A01/prompt.txt"
+            },
+            {
+              "label": "八格時間與hash",
+              "path": "../evidence/experiments/R016/composites/R016-E-V002/E-sequence.json"
+            },
+            {
+              "label": "745ms APNG",
+              "path": "../evidence/experiments/R016/previews/R016-E-V002/E-cycle.apng"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        },
+        {
+          "id": "F08",
+          "phase": "回到原站姿",
+          "duration_ms": 90,
+          "image": "../evidence/experiments/R016/composites/R016-E-V002/E-F08.png",
+          "composition_record": "../evidence/experiments/R016/composites/R016-E-V002/E-F08.json",
+          "scene_mesh": "../evidence/experiments/R015/model/shared/F08-mesh.json",
+          "verdict": "新獨立甲置於袖根上／實圖複核中",
+          "note": "共用F01完整3D姿勢，首尾銜接無幾何跳位。",
+          "layers": [
+            {
+              "id": "ORIGINAL-outside-repair",
+              "label": "ORIGINAL-outside-repair",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/ORIGINAL-outside-repair1254.png",
+              "sha256": "e6efbe4caaf4c10fb3a564be03e2876222084b604c1c935dab653756c220fc22",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/RIGHT-back-SCOPED1254.png",
+              "sha256": "e698513da208b7f54941437cf49fe5938850c5a37b1e1d653e9cbf142c8b0d07",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY-old-pauldron-cleared",
+              "label": "BODY-old-pauldron-cleared",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/BODY-old-pauldron-cleared-SCOPED1254.png",
+              "sha256": "1c8ef1bac350fb3f57d9f5d4340467cab7d800742ef1fbfdd75963e69197c23e",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "SHOULDER-SOCKET-below-sleeve",
+              "label": "SHOULDER-SOCKET-below-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+              "sha256": "425fcd190e8f4b380597290fcbd512f2125bb335af767a7c5548c4344c76a0cb",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-front",
+              "label": "RIGHT-front",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/RIGHT-front-SCOPED1254.png",
+              "sha256": "6f3a96581d296751357184df6c6b795e62b577edfdc8f112ab923f2fb6780763",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "NEW-PAULDRON-above-sleeve",
+              "label": "NEW-PAULDRON-above-sleeve",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+              "sha256": "19a1ccac9dc6692dea4aa46875290f2d4e51ee6940e245c9193a0320efdca430",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "before",
+              "label": "修正前R015／使用者指出接不起來",
+              "image": "../evidence/experiments/R015/composites/R015-V001/E-F08.png"
+            },
+            {
+              "id": "cap-full",
+              "label": "完整獨立甲＋袖座新來源",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/PAULDRON-and-socket-complete512.png"
+            },
+            {
+              "id": "cap-front",
+              "label": "新肩甲／覆袖根",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/NEW-PAULDRON-above-sleeve-1254.png"
+            },
+            {
+              "id": "socket",
+              "label": "袖座／位於手臂下",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/SHOULDER-SOCKET-below-sleeve-1254.png"
+            },
+            {
+              "id": "oldcap",
+              "label": "舊甲清理mask",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/BODY-old-plate-erased-mask512.png"
+            },
+            {
+              "id": "scope",
+              "label": "本次局部變更範圍",
+              "image": "../evidence/experiments/R016/formal-layers/R016-E-V002/F01/replacement-mask1254.png"
+            },
+            {
+              "id": "guide",
+              "label": "本格3D色塊／僅導引",
+              "image": "../evidence/experiments/R015/guides/E/F08/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿",
+              "image": "../evidence/experiments/R015/guides/E/F08/lineart.png"
+            },
+            {
+              "id": "right-guide",
+              "label": "未遮擋完整右臂與劍／導引",
+              "image": "../evidence/experiments/R015/guides/E/F08/RIGHT-complete.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F01/BODY-export1254.png"
+            },
+            {
+              "id": "right-source",
+              "label": "完整RIGHT的2D來源",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F01/RIGHT-complete1254.png"
+            },
+            {
+              "id": "right-front-mask",
+              "label": "實際前後分類遮罩",
+              "image": "../evidence/experiments/R015/formal-layers/R015-E-V003/F01/RIGHT-front-mask512.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與回饋",
+              "path": "../evidence/experiments/R016/WORKFLOW.md"
+            },
+            {
+              "label": "使用者原始修正",
+              "path": "../evidence/experiments/R016/feedback.json"
+            },
+            {
+              "label": "實際採用來源提示詞",
+              "path": "../evidence/experiments/R016/attempts/R016-E-PAULDRON-A01/prompt.txt"
+            },
+            {
+              "label": "八格時間與hash",
+              "path": "../evidence/experiments/R016/composites/R016-E-V002/E-sequence.json"
+            },
+            {
+              "label": "745ms APNG",
+              "path": "../evidence/experiments/R016/previews/R016-E-V002/E-cycle.apng"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        }
+      ],
+      "contact_sheet": "../evidence/experiments/R016/previews/R016-E-V002/E-contact-light.png"
+    }
+  },
+  "owner_acceptance": "NOT_REVIEWED"
+}

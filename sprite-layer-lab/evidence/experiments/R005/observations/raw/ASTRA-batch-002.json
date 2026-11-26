@@ -1,0 +1,63 @@
+{
+  "observer": {
+    "expected_pose_seen": true,
+    "current_case_expected_coordinates_seen": false,
+    "inputs": "各格只使用自己的 raw.png",
+    "coordinates": "原圖左上為原點，x 向右，y 向下；誤差為人工估點的約略半徑，單位 px",
+    "bbox_convention": "xyxy，右與下邊界不含"
+  },
+  "cases": [
+    {
+      "case_id": "R005-NW-F03-RIGHT-ARM-A01",
+      "sha256": "9b5f28a988f448b0850bc583494b91a1ff4723c8656cfe6eb2a373701665a293",
+      "image": [1254, 1254, "RGBA"],
+      "points": {
+        "Rshoulder": {"status":"visible_proxy","xy":[708,780],"confidence":"low","approx_error_px":24,"evidence":"取深袖近端、位於畫面下方的斜向封口區中央。布片呈長弧面，沒有關節中心標誌。"},
+        "Relbow": {"status":"visible_proxy","xy":[792,657],"confidence":"medium","approx_error_px":13,"evidence":"銀色護臂末端下方，深袖折向左下的彎曲處。"},
+        "Rhand": {"status":"visible","xy":[719,487],"confidence":"high","approx_error_px":6,"evidence":"四指指節與腕口之間的手部主體中心，握柄穿過該拳。「Rhand」為指定節點名稱，手別另判。"},
+        "guard": {"status":"visible","xy":[727,429],"confidence":"high","approx_error_px":4,"evidence":"護手中線與劍刃中心軸交會處。"},
+        "tip": {"status":"visible","xy":[850,125],"confidence":"high","approx_error_px":3,"evidence":"兩條長刃緣在右上方收成的實際尖端。"}
+      },
+      "visible_edges": [
+        {"from":"Rshoulder","to":"Relbow","evidence":"近端深袖連到肘彎。"},
+        {"from":"Relbow","to":"Rhand","evidence":"袖、前臂甲、腕口與拳連續。"},
+        {"from":"Rhand","to":"guard","evidence":"拳上方露出一小段柄，接到護手。"},
+        {"from":"guard","to":"tip","evidence":"兩側刃緣自護手延伸到同一劍尖。"}
+      ],
+      "hand_anatomy": {
+        "handedness":"UNKNOWN",
+        "surface":"可見面較像手背，信心中等；拳中央是大片連續膚色，局部有短指節摺線。",
+        "four_fingers":"握柄左側由上至下有四個彎曲指節輪廓，指甲朝向不清楚。",
+        "thumb_and_web":"護手下方與拳右上緣沒有足夠獨立輪廓，可將拇指根追到拇指末端並區別虎口與食指。"
+      },
+      "part_review":"一條深袖上臂、一段銀色護臂、一隻握柄手與一把完整劍，未見多餘肢體。上臂、前臂與劍尖可完整追蹤。單件無身體可供判斷肩接點是否合身，線稿與分階陰影可辨。",
+      "alpha":{"bbox_ge_1":[0,93,1152,1005],"bbox_ge_8":[667,123,858,849],"finding":"極低 alpha 散點觸及畫布左界；達 8/255 的實體圖形四周有留白。"}
+    },
+    {
+      "case_id":"R005-NW-F05-BODY-A01",
+      "sha256":"0a6b8b105dfb35eef13b9f551f556abcc41ec91eb90d33e1af442cab0abb4cf2",
+      "image":[1254,1254,"RGBA"],
+      "points":{
+        "head":{"status":"visible","xy":[527,518],"confidence":"high","approx_error_px":8,"evidence":"白髮輪廓、露出的左臉側與下顎包圍的可見頭部中心。"},
+        "Rshoulder":{"status":"unknown","xy":null,"evidence":"遠側肩甲露在衣領右後方；甲下無可觀測的上臂接點。"},
+        "Lshoulder":{"status":"visible_proxy","xy":[510,682],"confidence":"medium","approx_error_px":12,"evidence":"近側銀肩甲底緣、深袖開始露出的區域中央。"},
+        "Lelbow":{"status":"visible_proxy","xy":[484,746],"confidence":"medium","approx_error_px":10,"evidence":"上臂向左下延伸，深袖在護臂上方轉向右下。"},
+        "Lhand":{"status":"visible","xy":[572,845],"confidence":"high","approx_error_px":5,"evidence":"銀護臂腕口外露出的空拳中央。"},
+        "Lhip":{"status":"occluded","xy":null,"evidence":"左髖被腰帶、衣襬與抬起的大腿遮住。"},
+        "Rhip":{"status":"occluded","xy":null,"evidence":"右髖位於腰帶與分片衣襬後。"},
+        "Lknee":{"status":"visible_proxy","xy":[435,856],"confidence":"medium","approx_error_px":12,"evidence":"畫面左側大腿接近水平，褲管在此急轉向下。"},
+        "Rknee":{"status":"visible_proxy","xy":[706,976],"confidence":"medium_low","approx_error_px":18,"evidence":"畫面右腿在褲管皺摺與外側折角處轉向右下；屈曲幅度小。"},
+        "Lplant":{"status":"visible_sole_proxy","xy":[389,1058],"confidence":"medium","approx_error_px":10,"evidence":"畫面左靴鞋底長邊的中段，避開鞋尖。圖中沒有地面接觸線。"},
+        "Rplant":{"status":"visible_sole_proxy","xy":[804,1188],"confidence":"medium_low","approx_error_px":15,"evidence":"畫面右下靴的斜向底緣中段。鞋底呈弧形，實際承重段未知。"}
+      },
+      "visible_edges":[
+        {"from":"Lshoulder","to":"Lelbow","evidence":"近側深袖連續。"},
+        {"from":"Lelbow","to":"Lhand","evidence":"肘彎、護臂、腕口到空拳連續。"},
+        {"from":"Lknee","to":"Lplant","evidence":"近腿褲管、靴筒及鞋底連續。"},
+        {"from":"Rknee","to":"Rplant","evidence":"後伸腿褲管、靴筒及鞋底連續。"}
+      ],
+      "part_review":"背面偏左的三分之四視角。頭與軀幹向畫面左側傾，左腿屈膝、右腿向右下拉開，跨步剪影清楚。兩靴完整，左拳空著。髖關節、遠肩接點與實際承重無法由像素精確定位。白髮、深色衣裝與銀甲清楚，未見額外右手、刀劍或可見的斷肢。",
+      "alpha":{"bbox_ge_1":[130,22,1216,1208],"bbox_ge_8":[332,443,857,1206],"finding":"實體圖形完整，極低 alpha 散點擴大非零外框。"}
+    }
+  ]
+}

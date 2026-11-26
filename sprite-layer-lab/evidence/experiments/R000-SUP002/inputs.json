@@ -1,0 +1,14 @@
+{
+  "supplement_id":"R000-SUP002",
+  "record_type":"selected_followup_inputs_not_full_transcript",
+  "origin_kind":"PROJECT_SOURCE",
+  "origin_basis":"DOCUMENTED",
+  "sources":[
+    {"id":"SRC-016","role":"user_method_clarification","relevant_quote":"單張圖的優點就是只要產出是合理的,可以做整張的位移"},
+    {"id":"SRC-017","role":"user_method_clarification","relevant_quote":"位移後再組合"},
+    {"id":"SRC-018","role":"user_generation_preference","relevant_quote":"產圖呼叫其實便宜,真不行多一點圖量也沒關係"}
+  ],
+  "interpretation":"此處單張圖指每張部件原圖：部件本身合理，再將整張圖層平移到接點後組合；不是要求把方法改為只生成一張完整人物圖。",
+  "adopted_rule":"部件局部座標與最終共同畫布分開；整層位移保持內部關係，不以變形湊點。",
+  "cost_interpretation":"正確率優先，必要時可多產候選；不把使用者投入偏好寫成已量測的便宜成本或無限預算。"
+}

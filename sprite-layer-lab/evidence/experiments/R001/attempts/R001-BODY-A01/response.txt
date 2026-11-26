@@ -1,0 +1,26 @@
+{
+  "actual_submitted_prompt": "Use case: precise-object-edit\nAsset: reusable BODY_BASE transparent layer for a layered NW sword-swing experiment.\nAnatomical handedness invariant: the character's RIGHT arm is the weapon arm; LEFT hand remains empty. Anatomy is not picture side.\nIdentity block: Short layered silver-white hair; the same navy fitted short coat, cool-gray simple armor, brown belt, dark trousers and boots as the character reference. Crisp consistent dark outlines, complete flat color fills and restrained two-step cel shading. Identical finish and lighting. No gradients, no painterly texture, no sketch lines.\n\nInput image 1 (edit target): D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\attempts\\R001-REF-NW-A01\\raw.png\nUse the image as the exact identity, camera, lighting, scale, pose and canvas reference. Inspect it before editing.\n\nRemove ONLY the anatomical RIGHT arm below the right shoulder armor, its right hand, and its entire sword. That is the arm on the picture's right, extending from the upper-right shoulder to the right-hand sword grip. Preserve the right shoulder armor on the body as an overlap cover; close the body/sleeve attachment cleanly below that plate. This body layer intentionally has no right upper arm, forearm, hand or sword.\nKeep the rest of the character: head, hair, torso, coat, belt, legs, boots and the EMPTY LEFT arm/hand exactly in their original positions and proportions. Do not move the feet or crop to the new visible bounding box. This layer is allowed to contain several anatomical parts; there is no universal three-layer requirement.\n\nOutput one RGBA layer on a genuinely transparent background, on the same 1254 by 1254 canvas. Keep the full original canvas coordinate system. No guides, text, background, floor, cast shadow, extra hand, weapon fragments, slash effects, trails or glow. Do not fill the removed arm region with a checkerboard pattern. The body and empty left hand must stay registered for all three poses.",
+  "tool_call_identity": {
+    "tool": "image_gen__imagegen",
+    "call_id": null,
+    "exact_call_mapping": "The tool's output_hint tied this source path to the single edit call."
+  },
+  "raw_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-5d048920-d12f-4f5d-af7d-3c698e9d5a4e.png",
+  "raw_destination": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R001\\attempts\\R001-BODY-A01\\raw.png",
+  "dimensions": {
+    "width": 1254,
+    "height": 1254
+  },
+  "alpha": {
+    "mode": "RGBA",
+    "extrema": [0, 255]
+  },
+  "byte_copy_sha256_match": true,
+  "requested_orchestration_model": null,
+  "returned_orchestration_model": "GPT-6",
+  "exact_backing_image_model_if_exposed": null,
+  "limits": [
+    "No tool call ID or backing image model was exposed; the returned output_hint provides the exact source mapping.",
+    "The image was copied unchanged at 1254 by 1254; its alpha channel contains transparent and opaque pixels."
+  ]
+}

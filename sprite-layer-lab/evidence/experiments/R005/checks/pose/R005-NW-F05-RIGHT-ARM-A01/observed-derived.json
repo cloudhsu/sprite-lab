@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "case_id": "R005-NW-F05-RIGHT-ARM-A01",
+  "image": {
+    "sha256": "e7d57cc92aad59c939d89b25ab25218794d9ca22706541c1f9ae326690e45733",
+    "width": 1254,
+    "height": 1254
+  },
+  "observer": {
+    "method": "existing_image_agent_proposal",
+    "model": null,
+    "expected_pose_seen": true
+  },
+  "joints": [
+    {
+      "name": "Rshoulder",
+      "status": "unknown",
+      "xy": null,
+      "confidence": 0.0,
+      "evidence": "取畫面右下方深袖近端凹弧切口中央。可見袖端，肩關節中心未畫出。 [Raw status visible_proxy retained as proxy only; not promoted to observed anatomical joint/contact.]"
+    },
+    {
+      "name": "Relbow",
+      "status": "unknown",
+      "xy": null,
+      "confidence": 0.0,
+      "evidence": "銀色護臂寬端鄰接深袖；此段輪廓接近伸直，僅有輕微轉折，無法更精確定位肘骨。 [Raw status visible_proxy retained as proxy only; not promoted to observed anatomical joint/contact.]"
+    },
+    {
+      "name": "Rhand",
+      "status": "visible",
+      "xy": [
+        451,
+        524
+      ],
+      "confidence": 0.8,
+      "evidence": "腕口、拇指根及包握手指之間的手部主體中心。"
+    },
+    {
+      "name": "guard",
+      "status": "visible",
+      "xy": [
+        411,
+        486
+      ],
+      "confidence": 0.8,
+      "evidence": "斜向護手的中段與刃根中心軸交會處。"
+    },
+    {
+      "name": "tip",
+      "status": "visible",
+      "xy": [
+        210,
+        312
+      ],
+      "confidence": 0.8,
+      "evidence": "劍身兩條外緣在左上方會聚的尖端。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Rshoulder",
+      "to": "Relbow",
+      "status": "unknown",
+      "confidence": 0,
+      "evidence": "深袖由近端切口連到銀護臂寬端。 Endpoint anatomical position is not fully observed."
+    },
+    {
+      "from": "Relbow",
+      "to": "Rhand",
+      "status": "unknown",
+      "confidence": 0,
+      "evidence": "銀色護臂、腕口、持劍手連續。 Endpoint anatomical position is not fully observed."
+    },
+    {
+      "from": "Rhand",
+      "to": "guard",
+      "status": "visible",
+      "confidence": 0.8,
+      "evidence": "手指包住柄，食指側鄰近護手。"
+    },
+    {
+      "from": "guard",
+      "to": "tip",
+      "status": "visible",
+      "confidence": 0.8,
+      "evidence": "劍身輪廓完整，可從刃根追到尖端。"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "weapon",
+      "joint": "Rhand",
+      "status": "visible",
+      "confidence": 0.75,
+      "evidence": "拇指從靠腕的大魚際伸向護手，指端彎下扣住柄；虎口凹處與下方食指的弧線可分。"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "R004-GUIDE3D-v1",
+  "timestamp_utc": "2026-11-18T05:00:46.360495+00:00",
+  "method_version": "0.9",
+  "method_sha256": "f603b7ad7af71395c41669b1a82e1ee65af985cf7db9111ea8d7e2b005a9fc8b",
+  "timeline_path": "../../../action-timeline.json",
+  "timeline_sha256": "7d99b9f04024b0f5c41982559949e2b5a7d85e30cf2520eacb696d355e2c78c7",
+  "deliverables": "One eight-frame3D action; eight camera directions,64 color/line/depth/part-source guide sets and retained meshes/rig. Not final AI sprites.",
+  "source_tools": [
+    "game-2d-art-pipeline guide3d_project.py",
+    "project-local triangle depth renderer"
+  ],
+  "acceptance_checks": [
+    "3D bone lengths fixed across8 phases",
+    "F03 elbow above shoulder and grip/guard above head",
+    "F05/F06 same landed front foot",
+    "All64 projected segment lengths <=3D lengths*pixelScale",
+    "Crossed surface occlusion reverses correctly across intersection and is submission-order invariant",
+    "Actual layer masks reconstruct final RGBA",
+    "F08/F01 geometry and all per-view images identical",
+    "One pose per frame reused across all views"
+  ],
+  "owner_acceptance": "PENDING"
+}

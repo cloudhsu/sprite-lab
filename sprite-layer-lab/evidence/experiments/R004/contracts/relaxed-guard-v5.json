@@ -1,0 +1,16 @@
+{
+  "source_renderer": "build_3d_guides_v04.py",
+  "source_sha256": "711e4be087358559ab26c6c98892ef64135eef7304daf40a62e86ad09737fc08",
+  "renderer": "build_3d_guides_v05.py",
+  "renderer_sha256": "8d256c89af95c41001b0d84d6b000681401dbcd86d88763ef6cc4015c0a1ad06",
+  "owner_feedback": {
+    "id": "FB-034",
+    "quote": "動作看起來是對了,為何第一與第八的劍的角度感覺好像是對外面歪那種感覺?通常持劍下垂不會拿那麼歪"
+  },
+  "interpretation": "Positive feedback on motion; resting guard requires correction. PriorV03/V04 increased lateral blade component to expose it inNW, at the expense of natural hanging posture.",
+  "delta": "F01/F08 wrist[.08,.28,.90], blade[0,0,-1]; F07 wrist[.15,.28,1.02],same down axis; elbow pole for those rest/recovery poses[-1,.35,.02] instead of outward flare.",
+  "fixed": "All attacking phasesF02-F06,3D lengths,cameras,frame themes,timing,anatomical right-hand weapon attachment unchanged. F08 duplicatesF01.",
+  "visibility_policy": "Accept legitimate occlusion and foreshortening. Do not splay the weapon only to make the full blade visible.",
+  "recorded_at_utc": "2026-11-18T05:31:51.382041+00:00",
+  "owner_acceptance": "Rest correction pending review; motion has positive owner feedback."
+}

@@ -1,0 +1,17 @@
+from pathlib import Path
+import hashlib,json
+from PIL import Image
+r=Path(__file__).resolve().parent;p=r.parents[2];sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
+folder=r/'inputs/S-F03-shoulder';folder.mkdir(parents=True,exist_ok=False);box=[180,180,308,308]
+refs=[]
+for label,source,name in [('EDIT_TARGET_CORRECT_S_F03_BODY_GEOMETRY',r/'guides/S/F03/BODY.png','target-BODY-crop1024.png'),('SAME_S_CHARACTER_IDENTITY_ONLY_OLD_SHOULDER_TOO_LOW',r/'formal-layers/R015-S-V002/F03/BODY-export1254.png','style-BODY-crop1024.png')]:
+ im=Image.open(source).convert('RGBA')
+ if im.size!=(512,512):im=im.resize((512,512),Image.Resampling.LANCZOS)
+ out=folder/name;im.crop(box).resize((1024,1024),Image.Resampling.NEAREST if name.startswith('target') else Image.Resampling.LANCZOS).save(out);refs.append({'order':len(refs)+1,'role':label,'path':str(out),'sha256':sha(out)})
+prompt='''Precise local sketch-to-render edit. ONE1024x1024 RGBA image with truly transparent background. Image1 is a fixed128x128 native crop enlarged8x of the correct S/front BODY geometry for F03 raised sword pose. Render Image1 IN PLACE into the same finished2D character as Image2. Both show ONLY cropped head/upper torso/shoulder plates/LEFT arm context,NOT full character. Preserve framing,scale and exact positions. Do not zoom out to show full legs or sword. Do not fill missing off-crop anatomy.
+
+Young male silver-white short layered hair,gray-blue eyes,navy short coat with pale gray piping,gray steel pauldrons,crisp ink and two-step cel shading. Image2 is same character's materials/head/face but its anatomicalRIGHT shoulder (SCREEN LEFT) is incorrectly LOW. Image1 corrects that shoulder/upper chest lift; DO NOT copy Image2's low shoulder pose. The raised RIGHT upper-arm root will later attach underneath this lifted pauldron. Lift the SCREEN-LEFT pauldron and its coat shoulder strap/upper chest to Image1's exact placement,with continuous plausible neck/collar/clavicle fabric. Retain head/face/other shoulder location. The screen-left shoulder is lifted toward the jaw,not separated from torso. Keep recognizable same hair/face/clothing.
+
+Draw BODY only: include both shoulder armor plates and torso/neck/hair/face/LEFT empty-arm portions present in target. Omit RIGHT sleeve/arm below the lifted pauldron,RIGHT hand and sword entirely. They are separate complete layers,not missing anatomy to invent. No extra right arm,no second pauldron,no weapon,no backdrop,glow,fog,shadow,text,guide dots or panels. Keep exact crop edges and transparent outside BODY. The purpose is a sound shoulder-to-torso attachment,not a new sword pose. Exactly one raw generation.
+'''
+prompt+='\nINPUTS:\n'+'\n'.join(f'Image{v["order"]} [{v["role"]}]: {v["path"]}' for v in refs)+'\n';job=r/'attempts/R015-S-F03-SHOULDER-REPAIR-A02';job.mkdir(exist_ok=False);(job/'prompt.txt').write_text(prompt,encoding='utf-8');(job/'inputs.json').write_text(json.dumps({'round':'R015','action':'atk01','direction':'S','role':'BODY_SHOULDER_REPAIR','frames':['F03'],'declared_grid':[1,1],'expected_canvas':[1024,1024],'crop_native512':box,'native_crop_size':[128,128],'crop_enlargement':8,'target_Rplate_bbox_native512':[218,213,240,230],'old_Rplate_bbox_native512':[222,235,240,254],'references':refs,'backing_image_model':None},ensure_ascii=False,indent=2)+'\n',encoding='utf-8');(r/'contracts/queue-S-shoulder-repair.json').write_text(json.dumps({'jobs':[job.name]},indent=2)+'\n',encoding='utf-8');print('Prepared1Sshoulderpatch;noimagecall.')

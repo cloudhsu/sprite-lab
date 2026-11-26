@@ -1,0 +1,8 @@
+from pathlib import Path
+import hashlib,json
+import numpy as np
+from PIL import Image,ImageFilter
+from scipy.ndimage import label
+r=Path(__file__).resolve().parent;sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest();source=r/'derived/N-RIGHT-repair-A02/F06-complete512.png';a=np.array(Image.open(source).convert('RGBA'));labels,count=label(a[:,:,3]>=64,np.ones((3,3)));sizes=np.bincount(labels.ravel());sizes[0]=0;main=int(sizes.argmax());roi=labels[267:284,282:286];selected=[int(v) for v in np.unique(roi) if v and v!=main];assert len(selected)==1;core=labels==selected[0];yy,xx=np.where(core);assert core.sum()==32 and xx.min()>=282 and xx.max()<286 and yy.min()>=267 and yy.max()<284
+mask=np.array(Image.fromarray((core*255).astype('uint8')).filter(ImageFilter.MaxFilter(5)))>0;mask&=a[:,:,3]>0;assert not (mask&(labels==main)).any();out=a.copy();out[mask]=0;assert not (np.any(out!=a,axis=2)&~mask).any();after,n=label(out[:,:,3]>=64,np.ones((3,3)));assert n==1
+folder=r/'derived/N-RIGHT-repair-A02/fragment-clean-F06';folder.mkdir(exist_ok=False);Image.fromarray(out).save(folder/'RIGHT-complete512.png');Image.fromarray((mask*255).astype('uint8')).save(folder/'removed-verified-detached-fragment-mask512.png');report={'source_sha256':sha(source),'reference':'Astra actual source review;nativeROI282,267,286,284','original_connected_components_alpha64':count,'verified_fragment_core_pixels':32,'removed_visible_pixels_includingAA':int(mask.sum()),'remaining_components_alpha64':n,'main_component_pixels_removed':0,'outside_mask_RGBA_difference':0,'guide_pixels_read':0,'raw_complete_source_preserved':True};(folder/'receipt.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8');print(json.dumps(report))

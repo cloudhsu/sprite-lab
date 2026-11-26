@@ -1,0 +1,53 @@
+{
+  "id": "R016-A002-IMPLEMENTATION-v1",
+  "recorded_at_utc": "2026-11-23T01:37:17.778023+00:00",
+  "status": "IMPLEMENTED_BROWSER_VERIFIED",
+  "owner_acceptance": "NOT_REVIEWED",
+  "default_opacity": 0.5,
+  "opacity_range": [
+    0.1,
+    1
+  ],
+  "default_layer_xray": true,
+  "source_policy": "unscoped_source_layers when available,else actual positioned recipe layers;never flatten ORIGINAL-outside-repair over the xray",
+  "fixed_paste_coordinates": true,
+  "original_downloads_unchanged": true,
+  "left_animation_unchanged": true,
+  "diagnostic_opacity_unchanged": true,
+  "new_image_calls": 0,
+  "frozen_R016_files_read_back_unchanged": 5101,
+  "browser_check": "browser-check.json",
+  "workflow_html_section_verified": "method-R016-A002-preview",
+  "after_files": [
+    {
+      "path": "viewer/index.html",
+      "sha256": "72cd38450e69fb0de6ba296fa24ad71bbac7c34ccaa7b7586c9b8ca5b9f0b197",
+      "snapshot": "after/viewer/index.html"
+    },
+    {
+      "path": "viewer/app.js",
+      "sha256": "1419d1454dfef2db0012b71af964ddbbd1d44f79ec02b51e8964dfa4f335efdb",
+      "snapshot": "after/viewer/app.js"
+    },
+    {
+      "path": "viewer/style.css",
+      "sha256": "d49ad9cf430e2392175bbd6931799c5310ae1a85fd7d63e30d5c9e6a628dc626",
+      "snapshot": "after/viewer/style.css"
+    },
+    {
+      "path": "viewer/composite-preview.js",
+      "sha256": "807ed0032996fa46f0946a562793d111965d82c804aec1fb0723447ec0c876c8",
+      "snapshot": "after/viewer/composite-preview.js"
+    },
+    {
+      "path": "tools/build_workflow_report.py",
+      "sha256": "f92220a20bcbda755777d624a5fedb141b6416ea8db0c24f9f3089367df787ee",
+      "snapshot": "after/tools/build_workflow_report.py"
+    },
+    {
+      "path": "00_START_HERE.md",
+      "sha256": "2895106feddc430a706c950840fa9d4e4fff6ce4e5744e9d7710e8a2fefd7f38",
+      "snapshot": "after/00_START_HERE.md"
+    }
+  ]
+}

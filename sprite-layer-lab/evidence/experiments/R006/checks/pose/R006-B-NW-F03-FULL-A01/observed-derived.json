@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "case_id": "R006-B-NW-F03-FULL-A01",
+  "image": {
+    "sha256": "212bf70ac2fd294731d5e93f67f8d01a475c382cc060766026e32f98921c692c",
+    "width": 1254,
+    "height": 1254
+  },
+  "observer": {
+    "method": "existing_image_agent_graphic_proposal",
+    "model": null,
+    "expected_pose_seen": true
+  },
+  "joints": [
+    {
+      "name": "head_center",
+      "status": "visible",
+      "xy": [
+        621,
+        504
+      ],
+      "confidence": 0.8,
+      "evidence": "白髮與可見頰部外形中央 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Rshoulder_proxy",
+      "status": "visible",
+      "xy": [
+        703,
+        537
+      ],
+      "confidence": 0.65,
+      "evidence": "舉起的深袖自遠側肩甲上緣露出，取附接區中心 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Lshoulder_proxy",
+      "status": "visible",
+      "xy": [
+        568,
+        611
+      ],
+      "confidence": 0.75,
+      "evidence": "近側肩甲下端出袖處 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Relbow_proxy",
+      "status": "visible",
+      "xy": [
+        711,
+        496
+      ],
+      "confidence": 0.65,
+      "evidence": "舉起的上袖在銀護臂下端的折角 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Lelbow_proxy",
+      "status": "visible",
+      "xy": [
+        503,
+        639
+      ],
+      "confidence": 0.75,
+      "evidence": "近側深袖向左下後折至右下護臂 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Rhand_center",
+      "status": "visible",
+      "xy": [
+        678,
+        422
+      ],
+      "confidence": 0.8,
+      "evidence": "頭上方持劍拳主體 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Lhand_center",
+      "status": "visible",
+      "xy": [
+        571,
+        692
+      ],
+      "confidence": 0.8,
+      "evidence": "腰側空手掌背中段 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Lknee_proxy",
+      "status": "visible",
+      "xy": [
+        529,
+        815
+      ],
+      "confidence": 0.65,
+      "evidence": "左側褲管於此轉向下並有折線 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Rknee_proxy",
+      "status": "visible",
+      "xy": [
+        654,
+        822
+      ],
+      "confidence": 0.65,
+      "evidence": "後腿褲管在靴口上方輕彎 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Lsole_proxy",
+      "status": "visible",
+      "xy": [
+        541,
+        971
+      ],
+      "confidence": 0.8,
+      "evidence": "左側靴底下緣中段 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Rsole_proxy",
+      "status": "visible",
+      "xy": [
+        692,
+        971
+      ],
+      "confidence": 0.8,
+      "evidence": "右側靴底下緣中段 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "guard_center",
+      "status": "visible",
+      "xy": [
+        675,
+        391
+      ],
+      "confidence": 0.8,
+      "evidence": "銀色橫護手與刃根中央交會 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "pommel_center",
+      "status": "visible",
+      "xy": [
+        666,
+        449
+      ],
+      "confidence": 0.8,
+      "evidence": "灰色圓柄尾中心 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "blade_tip",
+      "status": "visible",
+      "xy": [
+        730,
+        235
+      ],
+      "confidence": 0.8,
+      "evidence": "向右上延伸的劍尖 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Rshoulder_proxy",
+      "to": "Relbow_proxy",
+      "status": "visible",
+      "confidence": 0.65,
+      "evidence": "Endpoint graphic proxies independently located in actual source image."
+    },
+    {
+      "from": "Relbow_proxy",
+      "to": "Rhand_center",
+      "status": "visible",
+      "confidence": 0.65,
+      "evidence": "Endpoint graphic proxies independently located in actual source image."
+    },
+    {
+      "from": "Lshoulder_proxy",
+      "to": "Lelbow_proxy",
+      "status": "visible",
+      "confidence": 0.75,
+      "evidence": "Endpoint graphic proxies independently located in actual source image."
+    },
+    {
+      "from": "Lelbow_proxy",
+      "to": "Lhand_center",
+      "status": "visible",
+      "confidence": 0.75,
+      "evidence": "Endpoint graphic proxies independently located in actual source image."
+    },
+    {
+      "from": "guard_center",
+      "to": "blade_tip",
+      "status": "visible",
+      "confidence": 0.8,
+      "evidence": "Endpoint graphic proxies independently located in actual source image."
+    }
+  ],
+  "attachments": []
+}

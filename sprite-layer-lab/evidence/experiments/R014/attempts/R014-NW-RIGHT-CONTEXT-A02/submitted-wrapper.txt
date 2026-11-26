@@ -1,0 +1,23 @@
+Continue the existing raw-image executor role. Generate exactly ONE raw image using the actual built-in image-generation tool. The image prompt below is authored by the root: submit it verbatim. Inspect only its explicitly supplied image references. Do not reuse previous incorrect hand pictures as anatomy references. No other agents, external paid services, configuration changes, Git changes, cleanup, composition or extra variants. Request genuine transparent output. Save or byte-copy only this exact call result to D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R014\attempts\R014-NW-RIGHT-CONTEXT-A02\raw.png. Preserve all raw pixels, dimensions and alpha. Prefer a tool-returned output_hint/artifact path, never a global/latest PNG. If output-to-call mapping is unknown, report UNKNOWN and stop without another call. Return JSON containing actual_submitted_prompt, tool_call_identity, raw_source, raw_destination, dimensions, alpha, exact_backing_image_model_if_exposed (null if unavailable), and limits. Do not print image base64.
+
+AUTHORED PROMPT (VERBATIM):
+Same silver-white layered short hair,navy fitted short coat with pale-gray edging,gray shoulder plates and gray forearm bracers,brown belt,dark trousers and fitted leather boots. Crisp dark line art,complete flat fills,two-step cel shading,consistent light and finish. Anatomical RIGHT is the sword hand;anatomical LEFT is always the empty hand.
+
+Use case: precise-object-edit / sketch-to-render. Edit Image1 IN PLACE. Output one1536x1024 RGBA PNG,3x2 fixed512square cells. This is a layered production work image,not a final full character sheet.
+Image1 contains a solid brightMAGENTA body-shaped placeholder in each cell,and a COMPLETE RIGHT arm/hand/sword drawn ON TOP of that placeholder. MAGENTA is a removable registration/context layer. Keep its exact body silhouette,scale and position,FLAT #FF00FF,no shading,no border,no clothing,no face. Keep outside this work image genuinely transparent. Do not convert the magenta placeholder into a purple character.
+
+PAINT ONLY the gray/navy RIGHT arm/hand/sword in Image1 into finished2D art: complete upper sleeve from shoulder attachment,elbow,gray bracer,anatomicalRIGHT gripping hand,straight handle/pommel/guard/full blade. Keep EXACT projected shoulder/elbow/hand/guard/tip positions and lengths in Image1. The full body-shaped placeholder provides the correct character SCALE: arm and sword must remain proportionate to it,not enlarged to fill the cell. No new shoulder armor: both shoulder plates belong to the magentaBODY. Start the sleeve at its anatomical shoulder attachment. Do not copy a shoulder plate into the elbow or bracer.
+
+All RIGHT art is deliberately VISIBLE ABOVE magenta,including segments that will later hide behind the torso. Do not erase,shorten or occlude any of this source arm or blade. Retain all magenta outside the painted right source. Render no actual head,torso,LEFT arm,legs,boots,extra hands or extra weapons. This work sheet will be de-keyed into a complete source later,and separately composited under the actualBODY.
+
+Image2 is only the same character's clothing/line style and whole-body scale context;its hidden anatomy is NOT evidence to copy. Image1 wins all pose and scale conflicts. Image3 is anatomicalRIGHT thumb root/finger-wrap only,not a palm-facing or upright sword camera. Do not mirror hands. Grip follows the fixed target handle;pommel/handle/guard/blade stay collinear as ONE rigid sword. No bending the handle to match a copied fist.
+
+Cell order F01,F02,F03 / F04,F06,F07. RIGHT owns sword in every cell. F01/F07 lowered arm and straight-down sword. F02 bent raised elbow. F03 raised upper arm nearly straight up,grip above head. F04 high raised arm beginning forward cut. F06 follows down-forward with the original bent arm. Do not copy the exaggerated elbow shapes of the rejected isolated-arm atlas.
+
+Keep crisp outlines and clean alpha on the RIGHT source;no magenta spill,no diffuse glow or mist. Do not outline the magenta context. No labels,dividers,floor,shadow,trail,geometry dots or reference panels. Exactly one work image,not a second cleaned variant.
+
+INPUTS:
+Image1 [EDIT_TARGET_CONTEXT_MAGENTA_AND_COMPLETE_RIGHT_ON_TOP]: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R014\guides\RIGHT-with-magenta-context.png
+Image2 [APPEARANCE_AND_WHOLE_CHARACTER_CONTEXT_ONLY_NOT_ANATOMY_TRUTH]: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R014\attempts\R014-NW-FULL-CONTEXT-A01\raw.png
+Image3 [RIGHT_GRIP_ANATOMY_ONLY_NOT_CAMERA]: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R002\previews\RIGHT-A04-hand-detail.png
+Inspect only these supplied images;exactly one raw generation.

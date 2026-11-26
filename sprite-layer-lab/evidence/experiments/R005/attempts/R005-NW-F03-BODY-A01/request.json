@@ -1,0 +1,60 @@
+{
+  "attempt_id": "R005-NW-F03-BODY-A01",
+  "round_id": "R005",
+  "session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "requested_model": "gpt-6-luna",
+  "argv": [
+    "C:\\Users\\cloud_hsu\\AppData\\Roaming\\npm\\node_modules\\@openai\\codex\\node_modules\\@openai\\codex-win32-x64\\vendor\\x86_64-pc-windows-msvc\\bin\\codex.exe",
+    "exec",
+    "resume",
+    "-m",
+    "gpt-6-luna",
+    "--json",
+    "--skip-git-repo-check",
+    "-o",
+    "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R005\\attempts\\R005-NW-F03-BODY-A01\\response.txt",
+    "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+    "-"
+  ],
+  "authored_prompt_sha256": "7efdb5ff1845512318235f5a24d714ab47e67de34f76161bbe9cd63e7e080377",
+  "submitted_wrapper_sha256": "0d295e8e7c6e6b3672b567e275b88bffbf478ecc8b4b8e638bc4d45dcb393888",
+  "requested_image_calls": 1,
+  "start_utc": "2026-11-18T05:51:52.855099+00:00",
+  "backing_image_model": null,
+  "inputs": {
+    "round_id": "R005",
+    "method_version": "0.11",
+    "method_sha256": "f3f67364dc73579a3bdde1ce454bdacc1a1e3cab5e1929624a958b7454a936b7",
+    "frame": "F03",
+    "part": "BODY",
+    "ordered_references": [
+      {
+        "role": "character clothing,hair,palette,finish ONLY; NOT canvas layout or pose",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R003\\attempts\\R003-NW-RAISE-BODY-A01\\raw.png",
+        "sha256": "ccc787fcba46faf2f19a44acadb2f83c58885cc798b1ea57945129fb25e7b324"
+      },
+      {
+        "role": "same phase/camera full3D context ONLY; no proxy styling",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R005\\guides\\F03\\color-shading.png",
+        "sha256": "77d49b8f5cdf9e746c1e700ed01ff835c82963046a4a0b87ef9404919554ac75"
+      },
+      {
+        "role": "exact requested complete part pose,canvas placement,projected scale",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R005\\guides\\F03\\complete-body.png",
+        "sha256": "c1fd0f2fa05393b01dce184e47186307a05cd64415a7fad8d53e535ba7277edb"
+      },
+      {
+        "role": "same phase clean line/silhouette reference, not artist finish",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R005\\guides\\F03\\lineart.png",
+        "sha256": "3fb2a0f88b419c93e77c67a6b71ebe8167ad2fbec5a48f393ca54d7d374b8e9c"
+      }
+    ],
+    "target_canvas": [
+      1254,
+      1254
+    ],
+    "guidance_policy": "Reference images+prompt only; no hard pose/depth control exposed.",
+    "expected_points_role": "design only,not observed image landmarks."
+  },
+  "runner_sha256": "6ca17ba008a35ef925b337119ad6cad7e1891115fde3914ed4ba7e8a7b78d544"
+}

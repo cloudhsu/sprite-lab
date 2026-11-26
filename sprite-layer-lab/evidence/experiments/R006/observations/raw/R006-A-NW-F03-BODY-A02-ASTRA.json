@@ -1,0 +1,146 @@
+{
+  "observer": {
+    "name": "Astra",
+    "expected_pose_seen": true,
+    "expected_numeric_coordinates_seen": false,
+    "source": "R006 attempts raw PNG only; original coordinates, top-left origin, 1254×1254. Grayscale background composited only for viewing. No guide-map or program verdict used.",
+    "approx_error_px": "visual estimates; not instrument precision"
+  },
+  "cases": [
+    {
+      "case_id": "R006-A-NW-F03-BODY-A02",
+      "sha256": "25554e19e40e8d3042f418097796f5d6f6b6447fac309139ec3885313af17977",
+      "size_px": [
+        1254,
+        1254
+      ],
+      "points": {
+        "head_center": {
+          "xy": [
+            628,
+            397
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 9,
+          "evidence": "白髮外輪廓與可見耳、頰中心"
+        },
+        "Rshoulder_proxy": {
+          "xy": [
+            739,
+            536
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium",
+          "approx_error_px": 12,
+          "evidence": "遠側銀色肩甲下緣附接區；無獨立上臂輪廓可核實"
+        },
+        "Lshoulder_proxy": {
+          "xy": [
+            546,
+            558
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium_high",
+          "approx_error_px": 10,
+          "evidence": "近側肩甲下方深袖出袖輪廓中段"
+        },
+        "Lelbow_proxy": {
+          "xy": [
+            477,
+            619
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium_high",
+          "approx_error_px": 8,
+          "evidence": "深色上袖向左下後轉入右下灰護臂的可見彎區"
+        },
+        "Lhand_center": {
+          "xy": [
+            557,
+            728
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 6,
+          "evidence": "腰帶左下方半開掌主體中段，不含下垂指尖"
+        },
+        "Lknee_proxy": {
+          "xy": [
+            519,
+            892
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium",
+          "approx_error_px": 13,
+          "evidence": "左側斜下褲管在靴筒上方轉為接近垂直"
+        },
+        "Rknee_proxy": {
+          "xy": [
+            678,
+            892
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "medium",
+          "approx_error_px": 14,
+          "evidence": "右側褲管於靴筒上方有輕微折線及斜率改變"
+        },
+        "Lsole_proxy": {
+          "xy": [
+            526,
+            1112
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 7,
+          "evidence": "左側靴底下緣中央，避開向左的鞋尖"
+        },
+        "Rsole_proxy": {
+          "xy": [
+            719,
+            1109
+          ],
+          "status": "visible_proxy",
+          "feature_class": "graphic_proxy",
+          "confidence": "high",
+          "approx_error_px": 7,
+          "evidence": "右側靴底下緣中央，避開鞋尖"
+        }
+      },
+      "hand_anatomy": {
+        "RIGHT": {
+          "handedness": "NOT_APPLICABLE",
+          "applicable": false,
+          "evidence": "BODY 來源僅留下遠側肩甲，沒有可見的完整持劍臂或劍。"
+        },
+        "LEFT": {
+          "handedness": "UNKNOWN",
+          "applicable": true,
+          "evidence": "腕在上、指軸向下。畫面右的短指可從側根追到末端，與畫面左側的長指間有清楚虎口。寬面平滑似手背；這個面向下，短拇指在右反而支持右手。指甲、掌紋、魚際都欠清晰，無法消除掌背兩解，LEFT 不成立為可確認結論。"
+        }
+      },
+      "ergonomics": {
+        "status": "REVIEW",
+        "evidence": "上袖折肘，灰銀護臂沿右下方向接窄腕口；掌指在腕後改為近乎垂直下垂。交界連貫，有投影上的腕角，未見能判為扭折或脫節的輪廓；前臂旋轉及掌背面向無法獨立核實。"
+      },
+      "visual_issues": [
+        {
+          "code": "LEFT_HAND_UNRESOLVED",
+          "severity": "review",
+          "evidence": "虎口可辨，但拇指在右、手背樣寬面朝觀者；若確為手背，則與左手條件衝突。"
+        }
+      ],
+      "visual_verdict": "REVIEW",
+      "source_scope": "白髮、灰色近側肩甲和灰護臂、腰帶和兩靴完整。身體偏站立、近肘向側後收，沒有出現完整遠側持劍臂；BODY 源不能獨立定出過頭握劍相位。白髮頭形寬約 180 原圖像素，來源本身不建立跨格尺度合格。",
+      "user_review": "NOT_REVIEWED"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "created_at_utc": "2026-11-18T06:14:31.799005+00:00",
+  "initial_four_rerun": false,
+  "targeted_art_retries": 2,
+  "documentation_image_calls": 1,
+  "jobs": [
+    "R005-NW-F03-BODY-A02",
+    "R005-NW-F03-RIGHT-ARM-A02",
+    "R005-DOC-WORKFLOW-A01"
+  ],
+  "trigger": "Initial F03 sources have visible canvas/proportion drift relative to guide; F03 hand anatomy not independently readable. Initial strict comparison still being recorded.",
+  "change": "Use same3D part as explicit edit target; crop style atlas removes full-body pose/layout bias; hand-only right anatomy crop.",
+  "fixed": "SameNW F03 geometry,character design,targetcanvas,comparison thresholds,no pose fitting before raw observations.",
+  "attribution_limit": "Several input-role changes comprise one strategy revision; cannot attribute improvement to any single change.",
+  "reference_artifact_hashes": {
+    "style_atlas": "0992502bb281653a5428b83b710e05c129fb0936494b13d99c55dbb49fdec9fa"
+  }
+}

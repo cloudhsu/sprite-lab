@@ -1,0 +1,125 @@
+{
+  "created_at_utc": "2026-11-19T05:31:01.484438+00:00",
+  "round": "R013",
+  "calls": [
+    {
+      "attempt": "R013-NW-F05-PAIRED-BOOTS-A01",
+      "raw_returned": true,
+      "execution": {
+        "exit_code": 0,
+        "end_utc": "2026-11-19T05:27:02.654658+00:00",
+        "elapsed_seconds": 190.388237,
+        "raw_exists": true
+      },
+      "purpose": "CHARACTER_ART",
+      "image_sha256": "6a18f71d219994d0aeeb562afd05694f9bb615f88494aa2af527f098f30abdbe",
+      "source_path": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-19e4a9a2-547c-49e5-8ea1-8c9c1017454a.png",
+      "exact_call_source_hash_matches": true,
+      "submitted_prompt_matches_authored": false,
+      "size": [
+        1254,
+        1254
+      ],
+      "backing_image_model": null
+    }
+  ],
+  "returned_character_calls": 1,
+  "returned_documentation_calls": 0,
+  "no_image_calls": 0,
+  "images": [
+    {
+      "sha256": "6a18f71d219994d0aeeb562afd05694f9bb615f88494aa2af527f098f30abdbe",
+      "representative": "evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/raw.png",
+      "aliases": [
+        "evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/raw.png"
+      ]
+    },
+    {
+      "sha256": "d1e3c888b6411c97e8a824a9917c19470756d51d4a458eba87c18e30ec43bfd4",
+      "representative": "evidence/experiments/R013/composites/R013-V001/NW-F05.png",
+      "aliases": [
+        "evidence/experiments/R013/composites/R013-V001/NW-F05.png"
+      ]
+    }
+  ],
+  "QC": [
+    {
+      "mode": "edge-clip",
+      "config": {
+        "tool_sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8",
+        "mode": "edge-clip",
+        "settings": "unmodified skill defaults"
+      },
+      "config_sha256": "4810bcbf5c8d9d60d75127dc57063ac34194262937b01bcaf23eca24c73883e7",
+      "exit_code": 0,
+      "elapsed_seconds": 1.0272644003853202,
+      "unique_images_checked": 2,
+      "flagged_image_sha256": [],
+      "issue_instances": [],
+      "scope": "Automatic heuristic flag; human/visual confirmation separate. White hair/armor/blade can trigger neutral-gray matte rules."
+    },
+    {
+      "mode": "stray-fragment",
+      "config": {
+        "tool_sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8",
+        "mode": "stray-fragment",
+        "settings": "unmodified skill defaults"
+      },
+      "config_sha256": "1c71ff69a226b9e529fd1ce97c7a4aed7a5d7eb63a3449fe0cf0cb85eef75469",
+      "exit_code": 1,
+      "elapsed_seconds": 0.9910180997103453,
+      "unique_images_checked": 2,
+      "flagged_image_sha256": [
+        "6a18f71d219994d0aeeb562afd05694f9bb615f88494aa2af527f098f30abdbe"
+      ],
+      "issue_instances": [
+        {
+          "image_sha256": "6a18f71d219994d0aeeb562afd05694f9bb615f88494aa2af527f098f30abdbe",
+          "checkconfig_sha256": "1c71ff69a226b9e529fd1ce97c7a4aed7a5d7eb63a3449fe0cf0cb85eef75469",
+          "issue_code": "stray-fragment"
+        }
+      ],
+      "scope": "Automatic heuristic flag; human/visual confirmation separate. White hair/armor/blade can trigger neutral-gray matte rules."
+    },
+    {
+      "mode": "matte-residue",
+      "config": {
+        "tool_sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8",
+        "mode": "matte-residue",
+        "settings": "unmodified skill defaults"
+      },
+      "config_sha256": "462e81455511ea42765d9e8617c19e02c9fbc4e7e0d3930112f235bb797b8e0d",
+      "exit_code": 0,
+      "elapsed_seconds": 0.6520536001771688,
+      "unique_images_checked": 2,
+      "flagged_image_sha256": [],
+      "issue_instances": [],
+      "scope": "Automatic heuristic flag; human/visual confirmation separate. White hair/armor/blade can trigger neutral-gray matte rules."
+    },
+    {
+      "mode": "edge-fringe",
+      "config": {
+        "tool_sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8",
+        "mode": "edge-fringe",
+        "settings": "unmodified skill defaults"
+      },
+      "config_sha256": "426f58f01d1d71f3e63905c0d89af1617320d834336109fa3b18dd160edd4cc8",
+      "exit_code": 1,
+      "elapsed_seconds": 0.6522329999133945,
+      "unique_images_checked": 2,
+      "flagged_image_sha256": [
+        "d1e3c888b6411c97e8a824a9917c19470756d51d4a458eba87c18e30ec43bfd4"
+      ],
+      "issue_instances": [
+        {
+          "image_sha256": "d1e3c888b6411c97e8a824a9917c19470756d51d4a458eba87c18e30ec43bfd4",
+          "checkconfig_sha256": "426f58f01d1d71f3e63905c0d89af1617320d834336109fa3b18dd160edd4cc8",
+          "issue_code": "edge-fringe"
+        }
+      ],
+      "scope": "Automatic heuristic flag; human/visual confirmation separate. White hair/armor/blade can trigger neutral-gray matte rules."
+    }
+  ],
+  "flagged_unique_images": 2,
+  "scope": "Only completed local attempts and retained composite frames at this checkpoint; actual user/Astra/geometry verdicts are separate."
+}

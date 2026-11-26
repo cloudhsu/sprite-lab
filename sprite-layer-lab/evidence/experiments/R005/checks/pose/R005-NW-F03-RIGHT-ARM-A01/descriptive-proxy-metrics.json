@@ -1,0 +1,133 @@
+{
+  "points": [
+    {
+      "point": "Rshoulder",
+      "source_status": "visible_proxy",
+      "observed_proposal_xy": [
+        708,
+        780
+      ],
+      "expected_projection_xy": [
+        701.6699620177101,
+        552.4435935388284
+      ],
+      "distance_px": 227.64443217961465,
+      "observer_uncertainty_px": 24,
+      "role": "Descriptive clothing/sole proxy; not anatomical/contact truth"
+    },
+    {
+      "point": "Relbow",
+      "source_status": "visible_proxy",
+      "observed_proposal_xy": [
+        792,
+        657
+      ],
+      "expected_projection_xy": [
+        703.9385059678787,
+        458.8859687051939
+      ],
+      "distance_px": 216.80405007067733,
+      "observer_uncertainty_px": 13,
+      "role": "Descriptive clothing/sole proxy; not anatomical/contact truth"
+    },
+    {
+      "point": "Rhand",
+      "source_status": "visible",
+      "observed_proposal_xy": [
+        719,
+        487
+      ],
+      "expected_projection_xy": [
+        665.9815242374283,
+        408.8324101742052
+      ],
+      "distance_px": 94.45173831836077,
+      "observer_uncertainty_px": 6,
+      "role": "Direct visible estimate"
+    },
+    {
+      "point": "guard",
+      "source_status": "visible",
+      "observed_proposal_xy": [
+        727,
+        429
+      ],
+      "expected_projection_xy": [
+        671.6490701215164,
+        393.02384057448137
+      ],
+      "distance_px": 66.01522161913222,
+      "observer_uncertainty_px": 4,
+      "role": "Direct visible estimate"
+    },
+    {
+      "point": "tip",
+      "source_status": "visible",
+      "observed_proposal_xy": [
+        850,
+        125
+      ],
+      "expected_projection_xy": [
+        729.8358745314893,
+        230.7225260173169
+      ],
+      "distance_px": 160.05208388863372,
+      "observer_uncertainty_px": 3,
+      "role": "Direct visible estimate"
+    }
+  ],
+  "links": [
+    {
+      "from": "Rshoulder",
+      "to": "Relbow",
+      "observed_projected_link_px": 148.94629904767692,
+      "expected_projected_link_px": 93.58512411791177,
+      "length_ratio": 1.5915595608978763,
+      "direction_difference_deg": 32.94120662651855,
+      "source_statuses": [
+        "visible_proxy",
+        "visible_proxy"
+      ],
+      "scope": "Projected control-link or stance-baseline comparison,not biological bone length or3D reconstruction; no new pass threshold invented."
+    },
+    {
+      "from": "Relbow",
+      "to": "Rhand",
+      "observed_projected_link_px": 185.0108104949546,
+      "expected_projected_link_px": 62.81792088011868,
+      "length_ratio": 2.945191561625035,
+      "direction_difference_deg": 13.934782042187265,
+      "source_statuses": [
+        "visible_proxy",
+        "visible"
+      ],
+      "scope": "Projected control-link or stance-baseline comparison,not biological bone length or3D reconstruction; no new pass threshold invented."
+    },
+    {
+      "from": "Rhand",
+      "to": "guard",
+      "observed_projected_link_px": 58.54912467321779,
+      "expected_projected_link_px": 16.793806868532137,
+      "length_ratio": 3.4863521494299095,
+      "direction_difference_deg": 11.870001227160458,
+      "source_statuses": [
+        "visible",
+        "visible"
+      ],
+      "scope": "Projected control-link or stance-baseline comparison,not biological bone length or3D reconstruction; no new pass threshold invented."
+    },
+    {
+      "from": "guard",
+      "to": "tip",
+      "observed_projected_link_px": 327.9405433916337,
+      "expected_projected_link_px": 172.41641718359676,
+      "length_ratio": 1.9020262034701014,
+      "direction_difference_deg": 2.305200481647944,
+      "source_statuses": [
+        "visible",
+        "visible"
+      ],
+      "scope": "Projected control-link or stance-baseline comparison,not biological bone length or3D reconstruction; no new pass threshold invented."
+    }
+  ]
+}

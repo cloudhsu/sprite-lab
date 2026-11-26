@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "case_id": "R006-B-NW-F05-FULL-A01",
+  "image": {
+    "sha256": "81b44c347f4fd7b940681b40ad0cfed183a6f06283553721c405e815baaa3f3a",
+    "width": 1254,
+    "height": 1254
+  },
+  "joints": {
+    "head_center": {
+      "xy": [
+        523.0492687001914,
+        494.0249376658335
+      ],
+      "required": true
+    },
+    "Lshoulder_proxy": {
+      "xy": [
+        507.6193872009851,
+        612.3498204633703
+      ],
+      "required": true
+    },
+    "Rshoulder_proxy": {
+      "xy": [
+        555.8042720826993,
+        542.1778437202039
+      ],
+      "required": true
+    },
+    "Lelbow_proxy": {
+      "xy": [
+        491.22640184795245,
+        673.449249332824
+      ],
+      "required": true
+    },
+    "Relbow_proxy": {
+      "xy": [
+        496.7383842518264,
+        488.85458649431376
+      ],
+      "required": true
+    },
+    "Lhand_center": {
+      "xy": [
+        557.6995124667943,
+        717.3317236876848
+      ],
+      "required": true
+    },
+    "Rhand_center": {
+      "xy": [
+        414.7672569295576,
+        481.61614949928384
+      ],
+      "required": true
+    },
+    "Lknee_proxy": {
+      "xy": [
+        461.7623794120368,
+        767.0891467892106
+      ],
+      "required": true
+    },
+    "Rknee_proxy": {
+      "xy": [
+        621.3540122969591,
+        829.4817079490978
+      ],
+      "required": true
+    },
+    "Lsole_proxy": {
+      "xy": [
+        431.0095586951527,
+        900.7542632704906
+      ],
+      "required": true
+    },
+    "Rsole_proxy": {
+      "xy": [
+        699.5489478863246,
+        957.0609093912202
+      ],
+      "required": true
+    },
+    "guard_center": {
+      "xy": [
+        399.3262577671333,
+        467.7245991756131
+      ],
+      "required": true
+    },
+    "pommel_center": {
+      "xy": [
+        433.2964559244667,
+        498.28600988768875
+      ],
+      "required": true
+    },
+    "blade_tip": {
+      "xy": [
+        240.7986663662441,
+        325.10468251926
+      ],
+      "required": true
+    }
+  },
+  "edges": [
+    [
+      "Rshoulder_proxy",
+      "Relbow_proxy"
+    ],
+    [
+      "Relbow_proxy",
+      "Rhand_center"
+    ],
+    [
+      "Lshoulder_proxy",
+      "Lelbow_proxy"
+    ],
+    [
+      "Lelbow_proxy",
+      "Lhand_center"
+    ],
+    [
+      "guard_center",
+      "blade_tip"
+    ]
+  ],
+  "attachments": {},
+  "thresholds": {
+    "position_px": 36,
+    "angle_deg": 18,
+    "min_confidence": 0.6
+  }
+}

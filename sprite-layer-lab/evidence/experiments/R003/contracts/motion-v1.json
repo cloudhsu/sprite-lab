@@ -1,0 +1,310 @@
+{
+  "id": "R003-MOTION-v1",
+  "created_at_utc": "2026-11-18T04:50:36.754825+00:00",
+  "method_version": "0.8",
+  "method_sha256": "28831128aed0e3bbbf30918f732f76e0c0a83b96026b27b5e833646fd3ce03fb",
+  "source_feedback": "../feedback.json",
+  "direction": "NW",
+  "frames": [
+    {
+      "id": "F01",
+      "phase": "平常持劍",
+      "body": "IDLE",
+      "duration_ms": 90,
+      "focal": "握點低於肩，站姿穩定，持劍側與空左手可辨。"
+    },
+    {
+      "id": "F02",
+      "phase": "抬肘／蓄力",
+      "body": "RAISE",
+      "duration_ms": 90,
+      "focal": "拳由腰側升到頭側，肘離開身體，肩與骨盆蓄勢。"
+    },
+    {
+      "id": "F03",
+      "phase": "舉劍過頭",
+      "body": "RAISE",
+      "duration_ms": 140,
+      "focal": "肘高於肩，拳／護手越過髮冠輪廓，身體略側轉。"
+    },
+    {
+      "id": "F04",
+      "phase": "前踏／啟斬",
+      "body": "STEP",
+      "duration_ms": 65,
+      "focal": "前靴向地面左上跨出，握點由高處往面朝方向移動。"
+    },
+    {
+      "id": "F05",
+      "phase": "NW主斬／弓步承重",
+      "body": "LUNGE",
+      "duration_ms": 65,
+      "focal": "前膝彎、後腿伸、軀幹側轉前傾；可見劍刃明確伸出頭肩左上方。"
+    },
+    {
+      "id": "F06",
+      "phase": "隨揮／壓低收勢",
+      "body": "LUNGE",
+      "duration_ms": 95,
+      "focal": "保留主斬前腳落點，握點與劍刃下降，力道沿刀路延續。"
+    },
+    {
+      "id": "F07",
+      "phase": "回重心／收劍",
+      "body": "RECOVER",
+      "duration_ms": 110,
+      "focal": "骨盆回兩腳間，前膝漸伸，手劍靠近身側。"
+    },
+    {
+      "id": "F08",
+      "phase": "回到原站姿",
+      "body": "IDLE",
+      "duration_ms": 90,
+      "focal": "身體、腳、握點、劍向與F01相同；F08到F01無跳位。"
+    }
+  ],
+  "whole_body_pose_designs": {
+    "RAISE": {
+      "head": [
+        590,
+        155
+      ],
+      "neck": [
+        580,
+        305
+      ],
+      "LS": [
+        455,
+        370
+      ],
+      "RS": [
+        680,
+        285
+      ],
+      "hip": [
+        565,
+        655
+      ],
+      "LH": [
+        505,
+        690
+      ],
+      "RH": [
+        605,
+        665
+      ],
+      "LK": [
+        440,
+        920
+      ],
+      "RK": [
+        710,
+        835
+      ],
+      "LF": [
+        350,
+        1200
+      ],
+      "RF": [
+        765,
+        1090
+      ],
+      "LE": [
+        420,
+        555
+      ],
+      "LW": [
+        405,
+        720
+      ],
+      "prose": "Anticipation and overhead preparation: shift weight subtly toward the rear/right support boot; keep front/left boot ready to step. Lift the FAR RIGHT shoulder with the future raised weapon arm. Turn upper torso about 10-15 degrees away from the eventual slash, while hips still face NW. Lean back only slightly. Empty near LEFT arm bends gently for balance; do not keep the previous straight dangling arm unchanged."
+    },
+    "STEP": {
+      "head": [
+        500,
+        200
+      ],
+      "neck": [
+        510,
+        350
+      ],
+      "LS": [
+        390,
+        415
+      ],
+      "RS": [
+        625,
+        330
+      ],
+      "hip": [
+        535,
+        700
+      ],
+      "LH": [
+        475,
+        720
+      ],
+      "RH": [
+        585,
+        710
+      ],
+      "LK": [
+        330,
+        915
+      ],
+      "RK": [
+        705,
+        875
+      ],
+      "LF": [
+        250,
+        1100
+      ],
+      "RF": [
+        765,
+        1090
+      ],
+      "LE": [
+        365,
+        590
+      ],
+      "LW": [
+        435,
+        690
+      ],
+      "prose": "Beginning the forward step and overhead downstroke: front/left boot travels NW in the ground plane (up-left in the picture) relative to its own idle start, halfway to the lunge landing. Rear/right boot retains support. Hip follows forward. Torso starts turning into the stroke, with an oblique side/back angle and a modest forward lean. Near EMPTY LEFT elbow bends and the open hand counterbalances near the waist, clearly empty."
+    },
+    "LUNGE": {
+      "head": [
+        420,
+        260
+      ],
+      "neck": [
+        450,
+        410
+      ],
+      "LS": [
+        340,
+        450
+      ],
+      "RS": [
+        565,
+        410
+      ],
+      "hip": [
+        510,
+        735
+      ],
+      "LH": [
+        440,
+        735
+      ],
+      "RH": [
+        570,
+        750
+      ],
+      "LK": [
+        255,
+        855
+      ],
+      "RK": [
+        690,
+        900
+      ],
+      "LF": [
+        140,
+        1030
+      ],
+      "RF": [
+        765,
+        1090
+      ],
+      "LE": [
+        340,
+        610
+      ],
+      "LW": [
+        420,
+        715
+      ],
+      "prose": "The forward slash and follow-through: front/left boot has landed NW from its idle position, clearly farther up-left. Bend that front knee substantially in the same direction as its foot; rear/right leg lengthens with rear foot still grounded. Lower the pelvis into a stable fencing lunge. Rotate shoulders and ribs into a slightly more side-on oblique NW view, and lean upper torso toward NW from hips, maintaining a believable spine and neck. Empty near LEFT arm bends/backbalances, with its palm visibly empty. Face remains NW, visible surface is mostly back/left side; do not turn to SE or front portrait."
+    },
+    "RECOVER": {
+      "head": [
+        480,
+        190
+      ],
+      "neck": [
+        500,
+        345
+      ],
+      "LS": [
+        380,
+        405
+      ],
+      "RS": [
+        625,
+        345
+      ],
+      "hip": [
+        535,
+        680
+      ],
+      "LH": [
+        475,
+        710
+      ],
+      "RH": [
+        585,
+        690
+      ],
+      "LK": [
+        370,
+        925
+      ],
+      "RK": [
+        705,
+        865
+      ],
+      "LF": [
+        260,
+        1150
+      ],
+      "RF": [
+        765,
+        1090
+      ],
+      "LE": [
+        350,
+        590
+      ],
+      "LW": [
+        365,
+        740
+      ],
+      "prose": "Recover from the lunge toward the reference idle pose: draw the front/left boot partway back, straighten its knee, bring pelvis toward the support area between both feet, unwind the oblique shoulders toward the original NW back-three-quarter angle. Rear/right boot maintains its support location. Empty left arm lowers again. This is an actual recovery pose, neither the original static stance nor an attack lunge."
+    }
+  },
+  "generation_budget": {
+    "initial_body_jobs": 4,
+    "optional_complete_arm_jobs": 2,
+    "targeted_retry_limit": 2
+  },
+  "complete_source_before_occlusion": true,
+  "layer_count": "variable, chosen to express each pose; no fixed-count acceptance rule",
+  "depth_order_bottom_to_top": [
+    "COMPLETE_RIGHT_ARM_HAND_SWORD",
+    "BODY_WITH_EMPTY_LEFT_ARM"
+  ],
+  "motion_review_required": [
+    "Idle not already overhead",
+    "Elbow above shoulder and fist/guard above/outside hair at F03",
+    "Front left boot moves NW relative to its own idle position; support right boot remains grounded",
+    "Torso/shoulder/pelvis angles change for lunge and recovery",
+    "Visible blade in head-facing NW space at main slash",
+    "F05-F06 landing fixed",
+    "F08 matches F01 and no loop jump"
+  ],
+  "source_points_are_not_measured_anatomy": true,
+  "owner_acceptance": "PENDING"
+}

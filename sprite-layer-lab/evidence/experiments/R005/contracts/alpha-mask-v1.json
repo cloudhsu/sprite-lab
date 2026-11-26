@@ -1,0 +1,21 @@
+{
+  "threshold": 8,
+  "operation": "Only set alpha<8 to0;RGB and all alpha>=8 unchanged. No semantic shape/pose/length edit.",
+  "basis": "Astra inspected raw alpha bounds and found saturated fringe pixels only below8/255 inA02ARM. Raw files retained and all pose comparisons use unchanged raw.",
+  "source_hashes": {
+    "R005-NW-F03-BODY-A01": "30795bbe3665217b93df90a1e654a1afb3bf08310774aafd5ac16b1c6e0a0342",
+    "R005-NW-F03-RIGHT-ARM-A01": "9b5f28a988f448b0850bc583494b91a1ff4723c8656cfe6eb2a373701665a293",
+    "R005-NW-F05-BODY-A01": "0a6b8b105dfb35eef13b9f551f556abcc41ec91eb90d33e1af442cab0abb4cf2",
+    "R005-NW-F05-RIGHT-ARM-A01": "e7d57cc92aad59c939d89b25ab25218794d9ca22706541c1f9ae326690e45733",
+    "R005-NW-F03-BODY-A02": "72946cf6c19d7f4b8dcc1a00de803b6596b64af9d651b6a4b04e4cb31399629b",
+    "R005-NW-F03-RIGHT-ARM-A02": "76fd7af6d91624992dfd8a517455e4d92dd38dacefdf149e6a8aa89dd987c8b5"
+  },
+  "removed_low_alpha_pixel_counts": {
+    "R005-NW-F03-BODY-A01": 5236,
+    "R005-NW-F03-RIGHT-ARM-A01": 3183,
+    "R005-NW-F05-BODY-A01": 4920,
+    "R005-NW-F05-RIGHT-ARM-A01": 2384,
+    "R005-NW-F03-BODY-A02": 4562,
+    "R005-NW-F03-RIGHT-ARM-A02": 5385
+  }
+}

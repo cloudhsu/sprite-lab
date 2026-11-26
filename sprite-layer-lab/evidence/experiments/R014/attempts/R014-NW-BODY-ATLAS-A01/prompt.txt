@@ -1,0 +1,25 @@
+Same silver-white layered short hair,navy fitted short coat with pale-gray edging,gray shoulder plates and gray forearm bracers,brown belt,dark trousers and fitted leather boots. Crisp dark line art,complete flat fills,two-step cel shading,consistent light and finish. Anatomical RIGHT is the sword hand;anatomical LEFT is always the empty hand.
+
+Use case: sketch-to-render.
+Create ONE transparent PNG,1536x1024,exactly3columns by2rows of512x512 cells. The first image is an EDIT TARGET,not a loose concept. Retain each cell's original empty margins,subject scale,absolute positions and camera. Do not enlarge small figures to fill cells. Do not rearrange,shift,crop,mirror,rotate or independently normalize any cell. No dividers,labels,reference panels,floor,checkerboard,cast shadows,glow or slash trail. All six cells belong to ONE NW attack animation,not six different characters.
+Camera is the target's fixed orthographic30degree elevated NW back-three-quarter view. Match the real target projections and foreshortening,not the screen side inferred from names. Render organic2D clothing/anatomy,not the low-poly proxy. Preserve subject proportion and costume finish across the six cells. Image2 is the existing F05 sprite for IDENTITY/MATERIAL/LINE STYLE only,not its pose. Keep the target phase in every cell.
+
+Cell order left-to-right,top-to-bottom:
+1: F01;RIGHT=sword side,LEFT=empty side;neutral guard,RIGHT fist at hip and sword hanging vertically down;left hand relaxed low.
+2: F02;RIGHT=sword side,LEFT=empty side;raise RIGHT fist to side of head;right elbow bent sideways;left balancing hand slightly raised.
+3: F03;RIGHT=sword side,LEFT=empty side;RIGHT hand and guard above crown of head,raised elbow;torso wound up;blade points upward.
+4: F04;RIGHT=sword side,LEFT=empty side;LEFT foot lifts forward toe slightly up;RIGHT sword begins overhead forward cut,hand high.
+5: F06;RIGHT=sword side,LEFT=empty side;hold LEFT lead lunge,RIGHT hand and sword continue forward-down;left arm balances.
+6: F07;RIGHT=sword side,LEFT=empty side;LEFT foot retracting with slight toe lift,hips rise;RIGHT fist returns to side,sword vertical down.
+
+OUTPUT SCOPE: six BODY layers. Head,torso,both shoulder plates,both complete legs and boots,and ONE attached empty anatomicalLEFT upper arm/forearm/hand. The anatomicalRIGHT upper arm below its shoulder plate,RIGHT hand and sword are separate assets and must be ABSENT from this BODY atlas. Do not add a second free arm.
+LEFT HAND: Image3 shows each SAME left forearm/hand in the target's exact output camera,corresponding to the six cells. Preserve thumb ROOT side,index-to-little finger order,palm versus dorsum and neutral wrist through the bracer. Do not mirror a gripping right hand onto the left arm. Natural fingers,not cylinders. Keep the hand's target location and size;the detail sheet is anatomy only.
+FEET: Image4 explains the SAME LEFT/RIGHT shoe-last pair from extra views,not placement. Preserve each target's asymmetric medial waist,big-toe side,lateral edge and rounded heel,including toe-up LEFT foot inF04/F07. F01/F02/F03 feet remain at the same contacts;F06 retains F05's left lunge contact. Draw a natural continuous calf/ankle with fitted leather,not square blocks or two identical left shoes. Body/hand/foot forms must remain joined organically. The guide shaft is guidance,not a hard polygon silhouette.
+
+EXACT ORDERED INPUTS:
+Image1 [EDIT_TARGET_FIXED_3x2_ATLAS]: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R014\guides\BODY-six-phase-atlas.png
+Image2 [IDENTITY_STYLE_ONLY_NOT_POSE]: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R013\composites\R013-V003\NW-F05.png
+Image3 [SAME_LEFT_FOREARM_AND_HAND_SIX_PHASES_DETAIL_NOT_PLACEMENT]: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R014\guides\LEFT-six-phase-detail.png
+Image4 [SAME_LASTS_ANATOMY_ONLY_NOT_PHASE]: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R013\guides\paired-lasts-multiview.png
+
+Inspect only these supplied images. Exactly ONE new transparent raw PNG;no composition or additional variants.

@@ -1,0 +1,21 @@
+{
+  "id": "R014-HAND-DETAIL-v1",
+  "created_at_utc": "2026-11-20T04:02:26.088559+00:00",
+  "call_numbers": [
+    5,
+    6
+  ],
+  "round_cap": 8,
+  "root_cause": "Native source hand10-20px does not expose independent thumb/thenar/order;highres samecamera detail sources required.",
+  "new_intervention": "96nativesquarecrop to512detail;RIGHTgrip/hilt andLEFTemptyhand separate jobs;sameoriginalphasecamera/forearmtangent",
+  "criteria_not_relaxed": [
+    "correct hand side from actual pixels",
+    "neutral wrist and no forced visibility",
+    "one rigid hilt/blade",
+    "preserve morphology/scale when mappedback",
+    "outsideadoptionROIunchanged"
+  ],
+  "no_acceptance_from_filename": true,
+  "max_failed_detail_repair_calls_per_defect": 2,
+  "current_scope": "onecallperrole;reviewbeforeadoption"
+}

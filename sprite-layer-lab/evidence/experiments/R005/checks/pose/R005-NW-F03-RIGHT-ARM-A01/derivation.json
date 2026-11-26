@@ -1,0 +1,25 @@
+{
+  "raw_path": "observations/raw/ASTRA-batch-002.json",
+  "raw_sha256": "71ddc17526f41db6f9a1958be4286a6122679a271cd181086eb42098854ebbec",
+  "expected_pose_seen": true,
+  "current_case_expected_coordinates_supplied": false,
+  "source_meta": {
+    "expected_pose_seen": true,
+    "current_case_expected_coordinates_seen": false,
+    "inputs": "各格只使用自己的 raw.png",
+    "coordinates": "原圖左上為原點，x 向右，y 向下；誤差為人工估點的約略半徑，單位 px",
+    "bbox_convention": "xyxy，右與下邊界不含"
+  },
+  "confidence_encoding": {
+    "high": 0.8,
+    "medium_high": 0.75,
+    "medium": 0.65,
+    "medium_low": 0.5,
+    "low": 0.35
+  },
+  "confidence_note": "Ordinal root encoding of qualitative labels for tool gating,not model-calibrated probability; raw qualitative values retained.",
+  "proxy_policy": "visible_proxy/visible_sole_proxy -> unknown/null in strict tool input. Their coordinates remain only in descriptive proxy measurements.",
+  "image_unmodified": true,
+  "source_image_sha256": "9b5f28a988f448b0850bc583494b91a1ff4723c8656cfe6eb2a373701665a293",
+  "tool_sha256": "a9953d6713b2c117f94410af6571abf7a06e0323635e57da5e05aa09096d30eb"
+}

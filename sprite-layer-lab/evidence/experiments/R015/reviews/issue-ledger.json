@@ -1,0 +1,126 @@
+{
+  "unit": "15 agent-visual/workflow issue groups,not15failedcalls;frameinstancesnotdeduplicatedintoaqualityrate",
+  "owner_new_findings": 0,
+  "issues": [
+    {
+      "id": "I01",
+      "code": "BODY_SCALE",
+      "scope": "all7",
+      "status": "FAIL_ORIGINAL_LAYOUT_IMPROVED_WITH_SHARED_SCALE",
+      "detail": "BODY七向首輪偏大；各向六格共用尺度及整層平移，不逐骨fit",
+      "found_by": "root/Astra"
+    },
+    {
+      "id": "I02",
+      "code": "LOW_ALPHA_HAZE",
+      "scope": "multiple",
+      "status": "CLEANED_DERIVED_MASKS_RETAINED",
+      "detail": "原圖霧光保留，派生只移除強輪廓4px外alpha<64",
+      "found_by": "root/Astra"
+    },
+    {
+      "id": "I03",
+      "code": "MAGENTA_EDGE",
+      "scope": "RIGHT_sources",
+      "status": "IMPROVED_REVIEW",
+      "detail": "同部件4px來源RGB補色，alpha不變；薄邊仍REVIEW",
+      "found_by": "root/Astra"
+    },
+    {
+      "id": "I04",
+      "code": "BINARY_MASK_BREAK",
+      "scope": "SE F01/F04/F06/F08",
+      "status": "IMPROVED",
+      "detail": "最近表面Z取代proxy二元前後外推，刃與護臂連續",
+      "found_by": "root/Astra"
+    },
+    {
+      "id": "I05",
+      "code": "PAULDRON_JOIN",
+      "scope": "SE/NE/E",
+      "status": "IMPROVED_WITH_RESIDUALS",
+      "detail": "部分ROI直切產生階梯，改真銀甲曲線；E/F04/F07亮邊仍在",
+      "found_by": "root/Astra"
+    },
+    {
+      "id": "I06",
+      "code": "WRONG_VIEW",
+      "scope": "N F05/F06",
+      "status": "REPLACED",
+      "detail": "NW式側弓步換正北深度步；單張原圖1254非要求1024",
+      "found_by": "root/Astra"
+    },
+    {
+      "id": "I07",
+      "code": "BLADE_PROJECTION",
+      "scope": "N sevenframes",
+      "status": "IMPROVED_NOT_EXACT",
+      "detail": "另明列投影端點；尖誤差約8..31降到2..7nativepx，非骨架真值",
+      "found_by": "root/Astra"
+    },
+    {
+      "id": "I08",
+      "code": "EARLY_RECOVERY",
+      "scope": "N F07",
+      "status": "REVIEW",
+      "detail": "前後腳深度收回較早，NW回收也保留既有殘差",
+      "found_by": "root/Astra"
+    },
+    {
+      "id": "I09",
+      "code": "DETACHED_PURPLE_LINE",
+      "scope": "N F06 repair",
+      "status": "REMOVED_VERIFIED_COMPONENT",
+      "detail": "32core/50含AA像素；主體0刪除，區外0",
+      "found_by": "root/Astra"
+    },
+    {
+      "id": "I10",
+      "code": "MISSING_SHOULDER_LIFT",
+      "scope": "S F02/F03",
+      "status": "F03_IMPROVED_SEAM_REVIEW",
+      "detail": "新局部來源整片定位抬肩；F03有限補2pixel，色線小缺口仍REVIEW",
+      "found_by": "root/Astra"
+    },
+    {
+      "id": "I11",
+      "code": "RAISED_FAR_ELBOW",
+      "scope": "SW F07",
+      "status": "REPLACED_WITH_RESIDUAL",
+      "detail": "F01整臂位移殘差25px先拒絕；新source低肘，外袖偏厚",
+      "found_by": "root/Astra"
+    },
+    {
+      "id": "I12",
+      "code": "LEAD_FOOT_OFFSET",
+      "scope": "SW F05/F06",
+      "status": "REVIEW",
+      "detail": "前靴比guide向左約26、向上6nativepx，後靴符合",
+      "found_by": "root/Astra"
+    },
+    {
+      "id": "I13",
+      "code": "LOW_BLADE_TIPS",
+      "scope": "E F01/F07",
+      "status": "REVIEW",
+      "detail": "尖y較guide低約11/16nativepx，未據此斷言穿地",
+      "found_by": "root/Astra"
+    },
+    {
+      "id": "I14",
+      "code": "EXPOSED_BLADE_EDGE",
+      "scope": "W F07",
+      "status": "REVIEW",
+      "detail": "腿間露刃較guide寬，遠肘本向合理",
+      "found_by": "root/Astra"
+    },
+    {
+      "id": "I15",
+      "code": "PROVENANCE_UUID_TYPO",
+      "scope": "W RIGHT response",
+      "status": "VERIFIED_AMENDMENT",
+      "detail": "raw_source3b62誤寫，exact_call_artifact與copy/hash事件為4b62；原回覆不改",
+      "found_by": "root/Astra"
+    }
+  ]
+}

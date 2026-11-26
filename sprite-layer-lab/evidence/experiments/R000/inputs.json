@@ -1,0 +1,63 @@
+{
+  "round_id": "R000",
+  "record_type": "selected_project_inputs_not_full_transcript",
+  "date_local": "2026-11-18",
+  "timezone": "Asia/Taipei",
+  "origin_kind": "PROJECT_SOURCE",
+  "origin_basis": "DOCUMENTED",
+  "sources": [
+    {
+      "id": "SRC-001",
+      "role": "user_request",
+      "summary": "先與 Astra 設計八方向白髮劍士揮劍的分層生成方法；主代理寫提示詞，Luna 產圖，每方向六或八格。先審閱方法，本輪不產圖。"
+    },
+    {
+      "id": "SRC-002",
+      "role": "owner_reported_historical_issue",
+      "summary": "使用者回報先前檢查把應被身體遮住的右手移到左手位置或改成左手持劍；NW 劍身部分被遮住，量測可見長度曾導致錯修。",
+      "historical_images_available": false,
+      "independently_reproduced": false,
+      "limits": "過去圖片、提示詞、工具與量測結果未提供；不當成已重現失敗。"
+    },
+    {
+      "id": "SRC-003",
+      "role": "user_scope_clarification",
+      "relevant_quote": "我希望你根據技能的細節,也幫我完善一套圖層式的方法"
+    },
+    {
+      "id": "SRC-004",
+      "role": "user_recording_requirement",
+      "relevant_quote": "實驗的過程,產生的提示詞,成果,都請幫我做實驗記錄"
+    },
+    {
+      "id": "SRC-005",
+      "role": "user_future_handoff_requirement",
+      "relevant_quote": "後續我要整包用來優化技能"
+    },
+    {
+      "id": "SRC-006",
+      "role": "user_evolution_requirement",
+      "relevant_quote": "我需要方法,中間產物,結果,以及接下來我們根據結果逐步討論的演化過程"
+    },
+    {
+      "id": "SRC-007",
+      "role": "user_governance_requirement",
+      "relevant_quote": "並用文件治理,設定一個合理的管理紀錄的方法"
+    }
+  ],
+  "accepted_task_requirements": [
+    {"id": "REQ-001", "source_ids": ["SRC-001", "SRC-003"], "text": "提出可審閱、可執行的身體部件分層生成與合成方法，保留右手持劍身分及正確遮擋。"},
+    {"id": "REQ-002", "source_ids": ["SRC-004", "SRC-006"], "text": "保存方法、實際提示詞、來源、原始及中間產物、結果、檢查、回饋與逐輪演化。"},
+    {"id": "REQ-003", "source_ids": ["SRC-005"], "text": "保持可整包交付與追溯，以供後續技能優化。"},
+    {"id": "REQ-004", "source_ids": ["SRC-007"], "text": "以文件治理管理權威、版本、狀態、決策與證據。"}
+  ],
+  "open_decisions": [
+    "style_and_character_reference",
+    "camera_and_direction_convention",
+    "six_or_eight_frames_and_timing",
+    "attack_trajectory_and_sword_design",
+    "display_size_canvas_pivot_and_root_travel",
+    "luna_session_model_capability_and_call_budget",
+    "user_acceptance_of_proposed_method"
+  ]
+}

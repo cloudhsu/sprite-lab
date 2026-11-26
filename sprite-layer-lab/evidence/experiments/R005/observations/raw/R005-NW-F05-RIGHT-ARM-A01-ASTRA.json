@@ -1,0 +1,38 @@
+{
+  "case_id": "R005-NW-F05-RIGHT-ARM-A01",
+  "sha256": "e7d57cc92aad59c939d89b25ab25218794d9ca22706541c1f9ae326690e45733",
+  "image": {"width":1254,"height":1254,"mode":"RGBA","origin":"左上","axes":"x向右、y向下"},
+  "observer": {
+    "expected_pose_seen":true,
+    "current_case_expected_coordinates_seen":false,
+    "source":"僅本格 raw.png；另在記憶體放大同圖握柄區，所有座標均回到原圖。"
+  },
+  "points": {
+    "Rshoulder":{"status":"visible_proxy","xy":[658,647],"confidence":"medium","approx_error_px":12,"evidence":"取畫面右下方深袖近端凹弧切口中央。可見袖端，肩關節中心未畫出。"},
+    "Relbow":{"status":"visible_proxy","xy":[599,574],"confidence":"low","approx_error_px":19,"evidence":"銀色護臂寬端鄰接深袖；此段輪廓接近伸直，僅有輕微轉折，無法更精確定位肘骨。"},
+    "Rhand":{"status":"visible","xy":[451,524],"confidence":"high","approx_error_px":6,"evidence":"腕口、拇指根及包握手指之間的手部主體中心。"},
+    "guard":{"status":"visible","xy":[411,486],"confidence":"high","approx_error_px":4,"evidence":"斜向護手的中段與刃根中心軸交會處。"},
+    "tip":{"status":"visible","xy":[210,312],"confidence":"high","approx_error_px":2,"evidence":"劍身兩條外緣在左上方會聚的尖端。"}
+  },
+  "visible_edges":[
+    {"from":"Rshoulder","to":"Relbow","evidence":"深袖由近端切口連到銀護臂寬端。"},
+    {"from":"Relbow","to":"Rhand","evidence":"銀色護臂、腕口、持劍手連續。"},
+    {"from":"Rhand","to":"guard","evidence":"手指包住柄，食指側鄰近護手。"},
+    {"from":"guard","to":"tip","evidence":"劍身輪廓完整，可從刃根追到尖端。"}
+  ],
+  "hand_anatomy":{
+    "handedness":"RIGHT_SUPPORTED",
+    "confidence":"medium_high",
+    "surface":"可見拇指側掌面及大魚際輪廓；手腕從畫面右側進入。",
+    "thumb_and_web":"拇指從靠腕的大魚際伸向護手，指端彎下扣住柄；虎口凹處與下方食指的弧線可分。",
+    "four_fingers":"靠護手的食指只露出部分輪廓，其後三指有三段可區分的圓弧。四指的排列、拇指對握方向與腕部相對位置共同支持右手。",
+    "nails":"指面只有淡色高光，缺乏足以獨立判向的清楚指甲線。"
+  },
+  "part_review":"可見一段上臂袖、一段前臂甲、一隻握柄手及一把完整劍，未見多餘身體部件。劍身指向左上，輪廓與金屬分面清楚。肩端可供對位，與 BODY 的比例、肩接合及最終遮擋仍待合成檢查。",
+  "alpha":{
+    "bbox_convention":"xyxy，右與下邊界不含",
+    "bbox_ge_1":[170,166,1170,1011],
+    "bbox_ge_8":[208,311,682,689],
+    "finding":"主體外有極低 alpha 散點，擴大非零外框；以 8/255 檢查時，劍尖、手臂及袖端均保有畫布留白。"
+  }
+}

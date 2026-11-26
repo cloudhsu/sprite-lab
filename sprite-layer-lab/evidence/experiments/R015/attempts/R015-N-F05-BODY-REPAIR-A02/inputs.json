@@ -1,0 +1,41 @@
+{
+  "round": "R015",
+  "action": "atk01",
+  "direction": "N",
+  "role": "BODY_REPAIR",
+  "frames": [
+    "F05"
+  ],
+  "declared_grid": [
+    1,
+    1
+  ],
+  "expected_canvas": [
+    1024,
+    1024
+  ],
+  "transparent_background": true,
+  "replaces_only": "N/F05 BODY and F06 BODYhold",
+  "failure_source": "R015-N-BODY-A01/F05",
+  "references": [
+    {
+      "order": 1,
+      "role": "EDIT_TARGET_N_F05_BODY",
+      "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R015\\inputs\\N-F05-repair\\target-body1024.png",
+      "sha256": "10a9791d6813839903067790fa54dd5c0adb10860d8ac13462fa2350be975242"
+    },
+    {
+      "order": 2,
+      "role": "SAME_N_CHARACTER_IDENTITY_ONLY_NOT_POSE",
+      "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R015\\inputs\\N-F05-repair\\N-F01-material-only.png",
+      "sha256": "2f2fe73673c728d3e396d59e29672be291cf4c5ff2f496f13e8399a44f24d374"
+    },
+    {
+      "order": 3,
+      "role": "SAME_N_LEFT_HAND_F05_DETAIL_ONLY",
+      "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R015\\guides\\N\\LEFT-six-phase-detail.png",
+      "sha256": "393158120b7e839f2a90c5966ee0c3dedddb079568d75260d3f959b897e3d872"
+    }
+  ],
+  "backing_image_model": null
+}

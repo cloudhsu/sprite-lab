@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "case_id": "R006-A-NW-F05-RIGHT-ARM-A01",
+  "image": {
+    "sha256": "65f0603b5dda1bf7ab79fed360e2da88e44bfb050703d41bb41cc081688ba172",
+    "width": 1254,
+    "height": 1254
+  },
+  "observer": {
+    "method": "existing_image_agent_graphic_proposal",
+    "model": null,
+    "expected_pose_seen": true
+  },
+  "joints": [
+    {
+      "name": "Rshoulder_proxy",
+      "status": "visible",
+      "xy": [
+        586,
+        523
+      ],
+      "confidence": 0.75,
+      "evidence": "畫面右側深袖斜切附接端中點 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Relbow_proxy",
+      "status": "visible",
+      "xy": [
+        545,
+        536
+      ],
+      "confidence": 0.65,
+      "evidence": "靠近袖口的深袖有壓縮彎褶，轉折較鈍，無裸露肘尖 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "Rhand_center",
+      "status": "visible",
+      "xy": [
+        411,
+        487
+      ],
+      "confidence": 0.8,
+      "evidence": "橫護手下方、護臂腕口前的握拳中心 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "guard_center",
+      "status": "visible",
+      "xy": [
+        396,
+        465
+      ],
+      "confidence": 0.8,
+      "evidence": "橫護手中央對刃根 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "pommel_center",
+      "status": "visible",
+      "xy": [
+        438,
+        518
+      ],
+      "confidence": 0.8,
+      "evidence": "握拳右下銀色圓柄尾中心 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    },
+    {
+      "name": "blade_tip",
+      "status": "visible",
+      "xy": [
+        233,
+        320
+      ],
+      "confidence": 0.8,
+      "evidence": "向左上延伸銀刃的最尖像素 [Explicit graphic-feature protocol; not an anatomical bone observation.]"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Rshoulder_proxy",
+      "to": "Relbow_proxy",
+      "status": "visible",
+      "confidence": 0.65,
+      "evidence": "Endpoint graphic proxies independently located in actual source image."
+    },
+    {
+      "from": "Relbow_proxy",
+      "to": "Rhand_center",
+      "status": "visible",
+      "confidence": 0.65,
+      "evidence": "Endpoint graphic proxies independently located in actual source image."
+    },
+    {
+      "from": "guard_center",
+      "to": "blade_tip",
+      "status": "visible",
+      "confidence": 0.8,
+      "evidence": "Endpoint graphic proxies independently located in actual source image."
+    }
+  ],
+  "attachments": []
+}

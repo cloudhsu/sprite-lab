@@ -1,0 +1,48 @@
+{
+  "view": "NE",
+  "frame": "F02",
+  "mesh_path": "model/F02-mesh.json",
+  "mesh_sha256": "2db6fbc4fa97b261a43c12805e691eee666c2fe645ca6fdd33b2d6e0facccc4a",
+  "camera": "projection/camera.json",
+  "camera_sha256": "941952f88e82988e30f78f2f57aa1e22592c654e6937a6c8adea02438871f883",
+  "actual_layers": [
+    {
+      "id": "01-RIGHT-BACK",
+      "label": "01-RIGHT-BACK",
+      "image": "../evidence/experiments/R004/renders/NE/F02/01-RIGHT-BACK.png",
+      "sha256": "19f82b3bcd46fc389db47f025f0fc5004668771cd207f3d37ace40a2e86f7767"
+    },
+    {
+      "id": "02-BODY",
+      "label": "02-BODY",
+      "image": "../evidence/experiments/R004/renders/NE/F02/02-BODY.png",
+      "sha256": "67cf33501b05c55fd4693f33753b0a93254b652657365773453171eea11edeed"
+    },
+    {
+      "id": "03-RIGHT-FRONT",
+      "label": "03-RIGHT-FRONT",
+      "image": "../evidence/experiments/R004/renders/NE/F02/03-RIGHT-FRONT.png",
+      "sha256": "c5c2382a900102d8d3cf4b77d660fea6e2fc07eea755c74b766830b9f52a111d"
+    },
+    {
+      "id": "04-LINES",
+      "label": "04-LINES",
+      "image": "../evidence/experiments/R004/renders/NE/F02/04-LINES.png",
+      "sha256": "6c0b5a0c6b319ff50c6980d28636bfb82e6ee3cf84e9c50feb6d287992e97457"
+    }
+  ],
+  "layer_rule": "Complete3D groups rendered independently; right-arm back/front masks determined per pixel by triangle-interpolated camera Z, not fixed all-direction painter order. Transparent/disjoint arm pixels assigned to back pass. Lines applied last.",
+  "anatomical_source_ids": "model/part-ids.json",
+  "final_sha256": "56433f6e0a6b3a2f7fb11e21d65972d8b1d49ca1bbd41f8b27488fe7d9bd2466",
+  "metrics": {
+    "view": "NE",
+    "frame": "F02",
+    "recomposition_pixels_equal": true,
+    "edge_touch": false,
+    "max_projected_to_world_length_ratio": 0.9964995295161528,
+    "right_arm_pixels_occluded_by_body": 81,
+    "right_arm_pixels_in_front_of_body": 147,
+    "3d_points_are_not_image_observations": true
+  },
+  "acceptance": "GEOMETRY_GUIDE_ONLY_NOT_FINAL_ART"
+}

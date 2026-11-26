@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "case_id": "R005-NW-F05-BODY-A01",
+  "image": {
+    "sha256": "0a6b8b105dfb35eef13b9f551f556abcc41ec91eb90d33e1af442cab0abb4cf2",
+    "width": 1254,
+    "height": 1254
+  },
+  "joints": {
+    "head": {
+      "xy": [
+        523.0492687001914,
+        494.0249376658335
+      ],
+      "required": true
+    },
+    "Rshoulder": {
+      "xy": [
+        555.8042720826993,
+        542.1778437202039
+      ],
+      "required": true
+    },
+    "Lshoulder": {
+      "xy": [
+        507.6193872009851,
+        612.3498204633703
+      ],
+      "required": true
+    },
+    "Lelbow": {
+      "xy": [
+        491.22640184795245,
+        673.449249332824
+      ],
+      "required": true
+    },
+    "Lhand": {
+      "xy": [
+        557.6995124667943,
+        717.3317236876848
+      ],
+      "required": true
+    },
+    "Lhip": {
+      "xy": [
+        546.0998364873585,
+        742.2923998612654
+      ],
+      "required": false
+    },
+    "Rhip": {
+      "xy": [
+        595.2868712711822,
+        707.1692170192289
+      ],
+      "required": false
+    },
+    "Lknee": {
+      "xy": [
+        461.7623794120368,
+        767.0891467892106
+      ],
+      "required": true
+    },
+    "Rknee": {
+      "xy": [
+        621.3540122969591,
+        829.4817079490978
+      ],
+      "required": true
+    },
+    "Lplant": {
+      "xy": [
+        431.0095586951527,
+        900.7542632704906
+      ],
+      "required": true
+    },
+    "Rplant": {
+      "xy": [
+        699.5489478863246,
+        957.0609093912202
+      ],
+      "required": true
+    }
+  },
+  "edges": [
+    [
+      "Lshoulder",
+      "Lelbow"
+    ],
+    [
+      "Lelbow",
+      "Lhand"
+    ],
+    [
+      "Lhip",
+      "Lknee"
+    ],
+    [
+      "Rhip",
+      "Rknee"
+    ],
+    [
+      "Lknee",
+      "Lplant"
+    ],
+    [
+      "Rknee",
+      "Rplant"
+    ]
+  ],
+  "attachments": {},
+  "thresholds": {
+    "position_px": 36,
+    "angle_deg": 18,
+    "min_confidence": 0.6
+  }
+}

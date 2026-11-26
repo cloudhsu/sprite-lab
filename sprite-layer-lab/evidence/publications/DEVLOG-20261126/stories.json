@@ -1,0 +1,2580 @@
+{
+  "id": "DEVLOG-20261126-STORIES-v1",
+  "created_utc": "2026-11-26T05:46:32.211495+00:00",
+  "status": "UNPUBLISHED_DRAFT_PACKAGE",
+  "style_basis": "Current user wording and project developer-story preference; retrieval returned no suitable examples.",
+  "counts_basis": "Python len on final literal text;420 is this package editorial ceiling,not a platform cap.",
+  "roles": {
+    "author": "user as development requester and visual defect reporter",
+    "sprite_generation": "existing Luna image-executor session",
+    "art_review": "existing Astra reviews recorded during experiments",
+    "prompt_code_ui": "root assistant",
+    "public_copy_and_card_layout": "root assistant",
+    "new_concept_images": "built-in image_gen;image backend not exposed"
+  },
+  "independent_editorial_review": "PENDING;previous Astra session is not listed as live;no replacement session created.",
+  "numeric_assertions": {
+    "calls": 7,
+    "returned": 7,
+    "used": 6,
+    "unselected": 1,
+    "directions": 8,
+    "phases": 8,
+    "logical_frames": 64,
+    "duration_ms": 745,
+    "repaired": 48,
+    "retained": 16,
+    "preview_opacity": 0.5,
+    "idle_proposed": 3
+  },
+  "stories": [
+    {
+      "number": 1,
+      "title": "把人物拆成圖層，是想先把問題看清楚",
+      "folder": "01_把人物拆成圖層_是想先把問題看清楚",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "把人物拆成圖層，是想先把問題看清楚\n\n最近我和 AI 在做一個白髮劍士的 2D 精靈圖實驗。目標不只是產出一張角色圖，而是讓同一個人能從不同方向，連續做出揮劍動作。\n\n一開始最在意的，是手臂和劍被身體遮住後，還能不能維持合理的長度。直接看整張成圖，只看得到露出來的那一段，很容易把遮擋當成畫短了，修到最後反而換了手。\n\n所以我想試圖層：先把完整的持劍手臂、身體和另一隻手分開，再調位置和前後順序。不是先規定每格一定要幾層，而是看哪種拆法比較容易檢查，也比較容易修。\n\n實際做下去，整片位移確實能改善一些接點，卻不能把錯的手指、肘部接縫或不自然的身體動作一起變正確。分層只是把問題拆開，沒有讓問題自動消失。\n\n這個實驗的起點，就是先讓錯誤有地方可以被看見。後面每次怎麼改、哪裡還不行，都繼續留下來。\n\n#遊戲開發 #AI協作 #精靈圖",
+      "threads": [
+        "1/3 把人物拆成圖層，是想先把問題看清楚\n\n最近和 AI 做白髮劍士的 2D 精靈圖，我先想試的不是一次產完整動畫，而是把人物拆成能檢查的圖層。尤其是被身體遮住的手臂和劍，不能只看露出的部分，就判斷長度不對。",
+        "2/3 做法是先保留完整持劍臂，再調整整片的位置和遮擋。這樣接點不對時，可以先移圖層，不必每次重畫整個人。但如果手指或肘部本來就錯，位移也救不了。",
+        "3/3 所以分層對我最有用的地方，是把問題拆開。它讓檢查有依據，不是保證人物一定畫對。目前分享的都還是開發試作。 #AI協作 #精靈圖"
+      ],
+      "concept": "layers",
+      "problem": "整張看起來像角色，遮擋底下的長度卻無從確認。",
+      "change": "完整手劍先保留，再調位置與遮擋。",
+      "remaining": "接點改善了，肘部接縫與全身動作仍需修。",
+      "steps": [
+        [
+          "拆開來源",
+          "持劍臂、身體與近側部件分開。"
+        ],
+        [
+          "先看完整",
+          "身體蓋上去之前，先看比例與握持。"
+        ],
+        [
+          "再做合成",
+          "調整整片位置，依姿勢安排前後。"
+        ]
+      ],
+      "lesson": [
+        "圖層數不必固定。",
+        "位移修接點，不能修解剖。",
+        "失敗版也要留下。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R001/composites/R001-V003/NW-K01.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R001-V003",
+          "direction": "NW",
+          "frame": "K01"
+        },
+        {
+          "path": "evidence/experiments/R002/previews/R002-FP02/NW-F04-unoccluded.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "完整手劍擺位／身體半透明",
+          "source_version": "R002-FP02",
+          "direction": "NW",
+          "frame": "F04"
+        }
+      ],
+      "source_rounds": [
+        "R001",
+        "R002"
+      ],
+      "counts": {
+        "facebook_characters": 366,
+        "threads_characters": [
+          105,
+          73,
+          67
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R001/00_README.md",
+          "sha256": "22e80bcce20f4151dc0acf58761b99a41575463c7d6c50607dbc583358b83247",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R002/00_README.md",
+          "sha256": "1d4e7d505cd0c84aeb4c3d178f4873725fe842326393801cb48b53dd87a3708d",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R002/outcome.json",
+          "sha256": "ebdbb6e4fa919b7713dc3d036fafa51517daac7f94762d8d46563c8e5be2d05b",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 1"
+    },
+    {
+      "number": 2,
+      "title": "右手持劍，怎麼還是畫成左手",
+      "folder": "02_右手持劍_怎麼還是畫成左手",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "右手持劍，怎麼還是畫成左手\n\n右手持劍這幾個字，寫進提示詞後，事情並沒有就這樣解決。\n\n我和 AI 做精靈圖時，初期就遇到持劍手的手指方向不對。手臂好像接在右肩附近，但仔細看握柄的拇指、虎口和指節，仍然不能當作正確的右手。\n\n這也讓我更在意：人物自己的左右，和畫面上的左右，是兩件事。角色轉身之後，右手可能出現在畫面另一側；如果只用貼圖位置判斷，就會把接對位置誤當成畫對手。\n\n後來的流程才加上右手握持校準。AI 先產出可檢查的完整手臂與握柄，再看拇指根、手背和手指包住劍柄的關係，不能先藏到身體後面就算過關。\n\n校準讓問題比較有依據，但我沒有因此把後面的每張手都當成正確。來源、姿勢和視角一換，還是要重新看。\n\n#AI繪圖 #遊戲開發 #角色動畫",
+      "threads": [
+        "1/3 右手持劍，怎麼還是畫成左手\n\n我和 AI 做持劍角色時，真的碰過提示詞寫右手，畫出來的手指方向卻不對。手臂接到右肩，不代表握柄的手就一定是右手。",
+        "2/3 角色自己的左右，和畫面左右不能混在一起。轉個方向後，右手可能換到畫面另一邊。後來我要求先看完整握持來源，再檢查拇指、虎口、手背和指節，最後才讓身體蓋上去。",
+        "3/3 這次留下的提醒：位置接對與手別正確，要分開檢查。校準是一個起點，不是後面所有影格的通行證。分享的是開發試作。 #AI繪圖"
+      ],
+      "concept": "inspection",
+      "problem": "接在右肩附近，握柄的手指方向仍可能不對。",
+      "change": "從握持來源看拇指、虎口、手背與指節。",
+      "remaining": "校準通過的來源，不等於所有新姿勢都正確。",
+      "steps": [
+        [
+          "認人物左右",
+          "先確認解剖學上的右手。"
+        ],
+        [
+          "看握持結構",
+          "檢查拇指與各指包住劍柄的關係。"
+        ],
+        [
+          "再看接點",
+          "最後確認整臂接回肩膀。"
+        ]
+      ],
+      "lesson": [
+        "畫面右邊不等於人物右手。",
+        "接點與手別是兩項檢查。",
+        "遮住之前先看清楚。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R001/composites/R001-V003/NW-K02.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R001-V003",
+          "direction": "NW",
+          "frame": "K02"
+        },
+        {
+          "path": "evidence/experiments/R002/previews/R002-FP02/NW-F04-grip.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "右手握柄放大",
+          "source_version": "R002-FP02",
+          "direction": "NW",
+          "frame": "F04"
+        }
+      ],
+      "source_rounds": [
+        "R001",
+        "R002"
+      ],
+      "counts": {
+        "facebook_characters": 324,
+        "threads_characters": [
+          76,
+          81,
+          64
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R001/00_README.md",
+          "sha256": "22e80bcce20f4151dc0acf58761b99a41575463c7d6c50607dbc583358b83247",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R002/00_README.md",
+          "sha256": "1d4e7d505cd0c84aeb4c3d178f4873725fe842326393801cb48b53dd87a3708d",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R002/outcome.json",
+          "sha256": "ebdbb6e4fa919b7713dc3d036fafa51517daac7f94762d8d46563c8e5be2d05b",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 2"
+    },
+    {
+      "number": 3,
+      "title": "被身體遮住的劍，不應該被量成短劍",
+      "folder": "03_被身體遮住的劍_不應該被量成短劍",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "被身體遮住的劍，不應該被量成短劍\n\n角色背向鏡頭時，劍和手臂有一部分藏在身體後面，本來就是正常的。\n\n但在這次 AI 精靈圖實驗裡，這件事會連帶影響檢查。如果把最終圖片裡露出的刀刃，直接當成整把劍的長度，就可能要求模型把劍拉長，或把手搬到不該出現的位置。\n\n所以我要求的是先有完整的手臂與劍，再由圖層去表達遮擋。完整來源負責回答長度和比例，合成圖負責回答這個角度實際看得到多少。\n\n兩張圖要分開留。當成圖只露一小段時，還能回頭確認原本的來源，不必憑看得到的那一截猜整把劍。\n\n這個方法讓我比較能分辨，眼前是來源真的畫短，還是只是被遮住。不過，保留完整來源本身也不是解剖證明，原圖的比例仍然需要檢查。\n\n#精靈圖 #AI協作 #遊戲美術",
+      "threads": [
+        "1/3 被身體遮住的劍，不應該被量成短劍\n\n這次和 AI 做背向鏡頭的精靈圖，有個檢查問題很容易被忽略：只露出半截劍，不代表模型只畫了半把劍。",
+        "2/3 我改成把完整持劍手臂留作來源，再用身體層遮住該遮的地方。完整來源看比例，最終合成看可見範圍。兩者混在一起量，反而可能越修越錯。",
+        "3/3 保留完整來源，至少能回頭分辨是畫短了，還是被擋住。它是檢查依據，仍然要確認原圖本身合理。 #遊戲開發"
+      ],
+      "concept": "layers",
+      "problem": "最終可見長度，不能直接代表完整來源的長度。",
+      "change": "完整來源與遮擋後的合成分別保存。",
+      "remaining": "保存全長只是提供依據，原圖比例仍需核對。",
+      "steps": [
+        [
+          "保留全長",
+          "完整臂與劍先生成並檢查。"
+        ],
+        [
+          "依方向遮擋",
+          "讓身體或其他部件蓋住來源。"
+        ],
+        [
+          "分開判讀",
+          "比例看來源，可見性看成圖。"
+        ]
+      ],
+      "lesson": [
+        "被遮住，不等於不存在。",
+        "全長與露出長度分開量。",
+        "不能為檢查而換手或拉劍。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R002/previews/R002-FP02/NW-F04-complete-source.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "完整手劍來源／無身體",
+          "source_version": "R002-FP02",
+          "direction": "NW",
+          "frame": "F04"
+        },
+        {
+          "path": "evidence/experiments/R002/previews/R002-FP02/NW-F04-unoccluded.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "完整手劍擺位／身體半透明",
+          "source_version": "R002-FP02",
+          "direction": "NW",
+          "frame": "F04"
+        }
+      ],
+      "source_rounds": [
+        "R002",
+        "R004"
+      ],
+      "counts": {
+        "facebook_characters": 317,
+        "threads_characters": [
+          71,
+          67,
+          54
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R002/00_README.md",
+          "sha256": "1d4e7d505cd0c84aeb4c3d178f4873725fe842326393801cb48b53dd87a3708d",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R002/outcome.json",
+          "sha256": "ebdbb6e4fa919b7713dc3d036fafa51517daac7f94762d8d46563c8e5be2d05b",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R004/00_README.md",
+          "sha256": "c51601bb576df4514e338312ed5293e7d8ffe5edd600acdeee7c4e51d3de7cdc",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R004/outcome.json",
+          "sha256": "1eca798c7333a499b49bca6976d494a774c79234b77008de67701ebc2ac9b945",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 3"
+    },
+    {
+      "number": 4,
+      "title": "換個方向，圖層順序也要跟著換",
+      "folder": "04_換個方向_圖層順序也要跟著換",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "換個方向，圖層順序也要跟著換\n\n把人物拆成圖層後，還有一件事不能偷懶：前後順序不是整套角色共用一份就好。\n\n這次我和 AI 做白髮劍士，已討論的例子就很直接。角色朝左上時，持劍右臂有一部分在身體後；換成右下的對應姿勢，持劍側又可能在前面。如果仍然用同一個疊法，手臂和劍就會穿到奇怪的位置。\n\n因此，產圖先後和合成先後要分開。先產出完整手劍，並不表示最後一定把它放在最上面。最後的排序，還要看視角、軀幹轉向和當下的姿勢。\n\n後來的肩甲問題也再次提醒我，一個部件甚至可能要拆成可見與被遮住的片段。只靠方向名稱排好幾層，還不夠處理所有動作。\n\n我現在比較把疊序當成每格需要確認的關係，而不是一張角色設定好，後面全部照貼。\n\n#分層動畫 #遊戲開發 #AI協作",
+      "threads": [
+        "1/3 換個方向，圖層順序也要跟著換\n\n和 AI 做八方向精靈圖後發現，圖層順序不能整套共用。朝左上時藏在身體後的持劍臂，轉到另一個方向，就可能需要放到前面。",
+        "2/3 先產哪個部件，和最後先貼哪個部件，是不同的事。完整手劍可以先生成，但合成時仍要依視角和姿勢決定哪一段可見。",
+        "3/3 這次的做法是逐方向、逐姿勢確認，而不是靠方向名稱保證整段動畫都排對。圖中是開發導引與試作。 #分層動畫"
+      ],
+      "concept": "perspective",
+      "problem": "同一張手劍，換視角後的前後關係會改變。",
+      "change": "把生成順序與合成順序分開管理。",
+      "remaining": "方向只是起點，軀幹轉動與局部遮擋仍要逐格看。",
+      "steps": [
+        [
+          "看方向",
+          "確認人物面向與鏡頭位置。"
+        ],
+        [
+          "看姿勢",
+          "確認軀幹轉動和肢體深度。"
+        ],
+        [
+          "排局部疊序",
+          "需要時拆出前景與後景片段。"
+        ]
+      ],
+      "lesson": [
+        "生成先後不是合成先後。",
+        "同方向也可能有局部變化。",
+        "三維關係要回到成圖核對。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R004/variants/V05/renders/NW/F05/xray-complete.png",
+          "kind": "GEOMETRY_GUIDE",
+          "label": "半透明身體／完整手劍",
+          "source_version": "R004-G3D-V05",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R004/variants/V05/renders/SE/F05/xray-complete.png",
+          "kind": "GEOMETRY_GUIDE",
+          "label": "半透明身體／完整手劍",
+          "source_version": "R004-G3D-V05",
+          "direction": "SE",
+          "frame": "F05"
+        }
+      ],
+      "source_rounds": [
+        "R002",
+        "R004",
+        "R016"
+      ],
+      "counts": {
+        "facebook_characters": 326,
+        "threads_characters": [
+          79,
+          57,
+          55
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R002/00_README.md",
+          "sha256": "1d4e7d505cd0c84aeb4c3d178f4873725fe842326393801cb48b53dd87a3708d",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R002/outcome.json",
+          "sha256": "ebdbb6e4fa919b7713dc3d036fafa51517daac7f94762d8d46563c8e5be2d05b",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R004/00_README.md",
+          "sha256": "c51601bb576df4514e338312ed5293e7d8ffe5edd600acdeee7c4e51d3de7cdc",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R004/outcome.json",
+          "sha256": "1eca798c7333a499b49bca6976d494a774c79234b77008de67701ebc2ac9b945",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/00_README.md",
+          "sha256": "fb5b07351d5159979cfc8642a2045c2973b2ba7a389d3f6722126da967905b7e",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/WORKFLOW.md",
+          "sha256": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/STATISTICS.md",
+          "sha256": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/ASSESSMENT.md",
+          "sha256": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/outcome.json",
+          "sha256": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 4"
+    },
+    {
+      "number": 5,
+      "title": "手臂有移動，還不等於真的在揮劍",
+      "folder": "05_手臂有移動_還不等於真的在揮劍",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "手臂有移動，還不等於真的在揮劍\n\n前面的分層試作做出來後，我指出了一個更根本的問題：看得到手臂和劍換位置，卻還沒有一段像樣的揮砍。\n\n所以在繼續讓 AI 產圖之前，我先把動作本身說清楚。從平常持劍開始，接著抬肘蓄力、舉劍過頭、前踏出劍、主斬、隨揮，再收回到站姿。每格要有自己的動作要點，組在一起才是一串動作。\n\n這裡不能只移動拿劍的手。揮劍時身體會轉、重心會換，腳也會跟著前踩或形成弓步。如果身體和腳一直固定，只有劍在空中換位置，就少了出力的感覺。\n\n後來改用共同的姿勢導引，才有辦法讓不同方向沿著同樣的相位做。先定義每格在做什麼，比先湊齊幾張人物圖更有用。\n\n這還是試作動畫，收勢銜接和個別部位都保留待修，但至少要先讓動作有主題。\n\n#角色動畫 #遊戲開發 #AI協作",
+      "threads": [
+        "1/3 手臂有移動，還不等於真的在揮劍\n\n前期和 AI 做分層精靈圖，我指出過一個問題：手和劍雖然換了位置，卻還看不出真正的揮砍。",
+        "2/3 後來先把相位排清楚：持劍、蓄力、過頭、前踏、主斬、隨揮、回收、回站姿。身體轉向、重心和腳步也要跟著變，不能只有手臂動。",
+        "3/3 我想先讓每格有動作要點，再談它由哪些圖層組成。這是開發試作的流程調整，收勢銜接仍有待修。 #角色動畫"
+      ],
+      "concept": "perspective",
+      "problem": "只有手臂位移，身體和腳沒有跟著出力。",
+      "change": "先定義八個相位，再讓圖層表達每格動作。",
+      "remaining": "有動作主題後，收勢與節奏仍需連播檢查。",
+      "steps": [
+        [
+          "準備",
+          "持劍、抬肘、舉劍過頭。"
+        ],
+        [
+          "出力",
+          "前踏、主斬與隨揮。"
+        ],
+        [
+          "收回",
+          "回重心，接回起始站姿。"
+        ]
+      ],
+      "lesson": [
+        "每格先有動作要點。",
+        "身體、腳步也要參與。",
+        "圖層服務動作，不是反過來。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R002/composites/R002-FP02/NW-F04.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R002-FP02",
+          "direction": "NW",
+          "frame": "F04"
+        },
+        {
+          "path": "evidence/experiments/R014/composites/R014-V007/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R014-V007",
+          "direction": "NW",
+          "frame": "F05"
+        }
+      ],
+      "source_rounds": [
+        "R002",
+        "R003",
+        "R004",
+        "R014"
+      ],
+      "counts": {
+        "facebook_characters": 335,
+        "threads_characters": [
+          65,
+          63,
+          54
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R002/00_README.md",
+          "sha256": "1d4e7d505cd0c84aeb4c3d178f4873725fe842326393801cb48b53dd87a3708d",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R002/outcome.json",
+          "sha256": "ebdbb6e4fa919b7713dc3d036fafa51517daac7f94762d8d46563c8e5be2d05b",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R003/00_README.md",
+          "sha256": "973c6edd1b1a052485b28b9a753f51c2cdd23fc82029048d34045528d2c7b8ef",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R003/outcome.json",
+          "sha256": "9d2928588bc88db3e8f0b1d20fa61de4296c94476673cd33b3c5b0d2dfa48d34",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R004/00_README.md",
+          "sha256": "c51601bb576df4514e338312ed5293e7d8ffe5edd600acdeee7c4e51d3de7cdc",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R004/outcome.json",
+          "sha256": "1eca798c7333a499b49bca6976d494a774c79234b77008de67701ebc2ac9b945",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/00_README.md",
+          "sha256": "73ccfa315c325cfbf0545566beb2d0a325ddac752dd417bf829dd03b2f51b9f4",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/WORKFLOW.md",
+          "sha256": "c03cf4e3ffa8ff82c7b540324875c467a9ae9e4e27d1b1d66445ad6a47282348",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/STATISTICS.md",
+          "sha256": "c25a6049046c4a93c7a9ca2e73992d0f5a238ab4a09cbd81d7b5740b18e8f031",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/ASSESSMENT.md",
+          "sha256": "5959d6c0517b3a156418df12cd39c037ae36986e9dcc6498c6af4ca6d139d9a3",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/outcome.json",
+          "sha256": "3cb9dec08b811c0ecbf9fb5c6103359fd86521bf0fb8c4459939019a705e7f0c",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 5"
+    },
+    {
+      "number": 6,
+      "title": "八個方向，先從同一個三維動作開始",
+      "folder": "06_八個方向_先從同一個三維動作開始",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "八個方向，先從同一個三維動作開始\n\n如果八個方向都各自描述一次姿勢，最後很難確認它們是不是在做同一個動作。\n\n因此，我請 AI 先把共同的三維人體、劍和動作建立起來，再用不同方位去看它。平面上看到的色塊、線稿和遮擋，都有同一個姿勢來源，才比較有辦法互相比。\n\n這些色塊不是完成的人物美術。它們比較像一把尺：幫忙看肩、肘、腕、劍尖與腳的位置，也讓我能從別的角度確認一個彎曲是不是合理。\n\n後續正式人物仍然由產圖模型繪製，不能把色塊直接當成最後的 2D 圖。模型畫出來的輪廓可能偏掉，所以還要把實際人物圖拿回來比對。\n\n我想保留的是共同基準，而不是讓八個方向各自長出一套解釋。這一步讓後面的討論比較具體，但沒有讓生成結果自動正確。\n\n#3D輔助2D #遊戲開發 #AI協作",
+      "threads": [
+        "1/3 八個方向，先從同一個三維動作開始\n\n和 AI 做八方向角色，我後來先建立同一個三維動作，再換鏡頭方位。這樣各方向的肩、手、劍和腳，才有共同的比較基準。",
+        "2/3 三維色塊與線稿是導引，不是完成美術。正式 2D 人物還是另外產圖，再比對它有沒有保住原來的姿勢與遮擋。",
+        "3/3 共同基準讓問題容易討論，卻不能保證模型照著畫。圖中有導引與開發試作，兩者的用途分開看。 #3D輔助2D"
+      ],
+      "concept": "perspective",
+      "problem": "各方向分別描述，容易變成各自一套動作。",
+      "change": "同一個三維姿勢，從不同方位投影成導引。",
+      "remaining": "共同幾何不是完成美術，也不是生成保證。",
+      "steps": [
+        [
+          "共同姿勢",
+          "同一人體、劍與動作相位。"
+        ],
+        [
+          "換觀察角度",
+          "輸出色塊、線稿及深度。"
+        ],
+        [
+          "回看人物圖",
+          "比較真正產出的輪廓與位置。"
+        ]
+      ],
+      "lesson": [
+        "先共用動作，再換視角。",
+        "幾何導引與完成圖分開。",
+        "比對的是實際像素。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R004/variants/V05/renders/NW/F05/color-shading.png",
+          "kind": "GEOMETRY_GUIDE",
+          "label": "保留的開發試作",
+          "source_version": "R004-G3D-V05",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R004/variants/V05/renders/SE/F05/lineart.png",
+          "kind": "GEOMETRY_GUIDE",
+          "label": "線稿／幾何邊界",
+          "source_version": "R004-G3D-V05",
+          "direction": "SE",
+          "frame": "F05"
+        }
+      ],
+      "source_rounds": [
+        "R004",
+        "R005"
+      ],
+      "counts": {
+        "facebook_characters": 334,
+        "threads_characters": [
+          79,
+          55,
+          55
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R004/00_README.md",
+          "sha256": "c51601bb576df4514e338312ed5293e7d8ffe5edd600acdeee7c4e51d3de7cdc",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R004/outcome.json",
+          "sha256": "1eca798c7333a499b49bca6976d494a774c79234b77008de67701ebc2ac9b945",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R005/00_README.md",
+          "sha256": "01aaf810fbc9a1b3a4722170d18b709c7c1a78b627d809b99ed3bea24902bbe8",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R005/WORKFLOW.md",
+          "sha256": "ba472c61f9c85afdba376d25438c6da2811bfb3591081215d877427edddbb245",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R005/ASSESSMENT.md",
+          "sha256": "8102019f28a0fd96795d491fdb4f2a46a9517a6d20dcf879bc116ec00b67b505",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 6"
+    },
+    {
+      "number": 7,
+      "title": "看起來變短的手臂，可能只是換了角度",
+      "folder": "07_看起來變短的手臂_可能只是換了角度",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "看起來變短的手臂，可能只是換了角度\n\n看 2D 人物時，一條手臂朝鏡頭伸過來，畫面上的長度本來就會變短。這次和 AI 做精靈圖，我也把這個問題放進檢查流程。\n\n如果一律拿平面距離去量，再要求模型把每一條手臂補成一樣長，反而可能把透視修壞。尤其身體轉成斜側面後，上臂、前臂和劍都不會保持同一個投影長度。\n\n我想做的是用共同三維姿勢與相機，先估計這個角度應該看到多少，再跟實際人物圖比。線性代數能提供投影關係，但單看一張圖，並不能唯一還原藏住的肢體長度。\n\n所以這裡保留了界線：有幾何參考，就能更有依據地看偏差；不能因此宣稱，已經從 AI 圖裡完整重建出正確的人體骨架。\n\n這個區分讓我少了一個錯誤目標：不是把畫面上的長度都拉成相同，而是看它是否符合當下的姿勢和視角。\n\n#角色透視 #精靈圖 #AI協作",
+      "threads": [
+        "1/3 看起來變短的手臂，可能只是換了角度\n\n和 AI 做角色時，手臂看起來短，不一定是手臂真的短。朝鏡頭伸的肢體，本來就會縮短它在平面上的投影。",
+        "2/3 我改用共同三維姿勢和相機去看預期投影，再比真正的 2D 圖。不能只量平面距離，就把所有手臂都拉成一樣長。",
+        "3/3 線代能幫忙建立投影關係，但單張圖無法唯一還原隱藏肢體。這次並沒有完成完整的 2D 人體骨架重建。 #角色透視"
+      ],
+      "concept": "perspective",
+      "problem": "把平面距離當骨長，可能誤修正常的投影縮短。",
+      "change": "先看三維姿勢與相機，再比較二維觀測。",
+      "remaining": "單視圖隱藏肢體沒有唯一解；完整骨架重建未完成。",
+      "steps": [
+        [
+          "固定幾何",
+          "先保留共同骨長與姿勢。"
+        ],
+        [
+          "計算投影",
+          "看該角度下的預期平面長度。"
+        ],
+        [
+          "保留未知",
+          "被遮住的部分不能憑空認證。"
+        ]
+      ],
+      "lesson": [
+        "投影長度不是骨長。",
+        "視角不同，平面長度會變。",
+        "有參考，不代表已唯一還原。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R004/variants/V05/renders/NW/F05/complete-right-arm-sword.png",
+          "kind": "GEOMETRY_GUIDE",
+          "label": "完整右臂與劍／無遮擋",
+          "source_version": "R004-G3D-V05",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R004/variants/V05/renders/SE/F05/complete-right-arm-sword.png",
+          "kind": "GEOMETRY_GUIDE",
+          "label": "完整右臂與劍／無遮擋",
+          "source_version": "R004-G3D-V05",
+          "direction": "SE",
+          "frame": "F05"
+        }
+      ],
+      "source_rounds": [
+        "R004",
+        "R005",
+        "R014"
+      ],
+      "counts": {
+        "facebook_characters": 350,
+        "threads_characters": [
+          73,
+          56,
+          58
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R004/00_README.md",
+          "sha256": "c51601bb576df4514e338312ed5293e7d8ffe5edd600acdeee7c4e51d3de7cdc",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R004/outcome.json",
+          "sha256": "1eca798c7333a499b49bca6976d494a774c79234b77008de67701ebc2ac9b945",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R005/00_README.md",
+          "sha256": "01aaf810fbc9a1b3a4722170d18b709c7c1a78b627d809b99ed3bea24902bbe8",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R005/WORKFLOW.md",
+          "sha256": "ba472c61f9c85afdba376d25438c6da2811bfb3591081215d877427edddbb245",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R005/ASSESSMENT.md",
+          "sha256": "8102019f28a0fd96795d491fdb4f2a46a9517a6d20dcf879bc116ec00b67b505",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/00_README.md",
+          "sha256": "73ccfa315c325cfbf0545566beb2d0a325ddac752dd417bf829dd03b2f51b9f4",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/WORKFLOW.md",
+          "sha256": "c03cf4e3ffa8ff82c7b540324875c467a9ae9e4e27d1b1d66445ad6a47282348",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/STATISTICS.md",
+          "sha256": "c25a6049046c4a93c7a9ca2e73992d0f5a238ab4a09cbd81d7b5740b18e8f031",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/ASSESSMENT.md",
+          "sha256": "5959d6c0517b3a156418df12cd39c037ae36986e9dcc6498c6af4ca6d139d9a3",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/outcome.json",
+          "sha256": "3cb9dec08b811c0ecbf9fb5c6103359fd86521bf0fb8c4459939019a705e7f0c",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 7"
+    },
+    {
+      "number": 8,
+      "title": "三維姿勢正確，二維人物還是可能畫錯",
+      "folder": "08_三維姿勢正確_二維人物還是可能畫錯",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "三維姿勢正確，二維人物還是可能畫錯\n\n三維色塊的姿勢看起來合理後，下一個問題就是：拿它當底圖產正式人物，能不能把正確姿勢保留下來？\n\n我和 AI 後來做了兩種路線的比較。一種把身體和完整持劍臂分開產，再登錄合成；另一種用三維導引直接產整格人物。想看的，是哪條路比較容易得到能用的結果。\n\n實際結果沒有給出一個簡單答案。回圖不代表解剖正確，兩種路線的非持劍手都曾被我指出掌指方向有問題。即使姿勢大致像，手腕、手掌和局部接點還是可能跑掉。\n\n所以我沒有把這個小對照寫成分層一定比較好，或直接產整格一定比較省。樣本和檢查結果支持的，是兩條路各有需要處理的錯誤，當時還不能宣布勝出。\n\n色塊在這裡是限制與比較基準，不是正確率保證書。真正要檢查的，還是最後畫出的那個人。\n\n#AI繪圖 #遊戲開發 #實驗日誌",
+      "threads": [
+        "1/3 三維姿勢正確，二維人物還是可能畫錯\n\n三維導引姿勢對了，AI 產出的 2D 人物就一定對嗎？我後來做了分層產圖和整格產圖的小對照，結果沒那麼簡單。",
+        "2/3 兩條路的非持劍手都曾出現掌指問題。回圖成功、姿勢大致相似，仍然不能替手腕和手掌通過檢查。",
+        "3/3 這個小樣本沒有證明哪種方法普遍勝出。它讓我確認的是，3D 導引只是基準，還要檢查真正的 2D 人物。 #AI繪圖"
+      ],
+      "concept": "inspection",
+      "problem": "共同導引相同，兩種產法仍出現手部錯誤。",
+      "change": "把分層與整格輸出放到同一個問題下比較。",
+      "remaining": "小對照不能宣告普遍勝負；當時候選遭否決。",
+      "steps": [
+        [
+          "分層路線",
+          "分別生成部件，再定位合成。"
+        ],
+        [
+          "整格路線",
+          "以共同三維導引直接生成。"
+        ],
+        [
+          "同題檢查",
+          "回圖、幾何、手部與人工分開評。"
+        ]
+      ],
+      "lesson": [
+        "導引不是生成保證。",
+        "回圖成功不等於人物正確。",
+        "小樣本不要寫成普遍結論。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R006/composites/R006-A-V001/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R006-A-V001",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R006/composites/R006-B-V001/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R006-B-V001",
+          "direction": "NW",
+          "frame": "F05"
+        }
+      ],
+      "source_rounds": [
+        "R005",
+        "R006"
+      ],
+      "counts": {
+        "facebook_characters": 349,
+        "threads_characters": [
+          77,
+          48,
+          60
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R005/00_README.md",
+          "sha256": "01aaf810fbc9a1b3a4722170d18b709c7c1a78b627d809b99ed3bea24902bbe8",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R005/WORKFLOW.md",
+          "sha256": "ba472c61f9c85afdba376d25438c6da2811bfb3591081215d877427edddbb245",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R005/ASSESSMENT.md",
+          "sha256": "8102019f28a0fd96795d491fdb4f2a46a9517a6d20dcf879bc116ec00b67b505",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R006/00_README.md",
+          "sha256": "b74f7fe1204654de8d1f61dfe461a080c893da30b021696439f1ee989e89638f",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R006/WORKFLOW.md",
+          "sha256": "255d595072b8ec291bba6da0ad417443ab4014227f1e790a73e01deb6af9d424",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R006/STATISTICS.md",
+          "sha256": "725869fde8c6ac4e34038385351d98db350fe633ff506f99a191d281039be312",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R006/ASSESSMENT.md",
+          "sha256": "063f2b6029b3ce855f43036d82e80656461870859360bbdb2323d6b6f6d079fc",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R006/outcome.json",
+          "sha256": "4614ef7fdf9ef96f49d300c31e34fbe2972ff5f2550bf5ecb39bf669d06bddc6",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 8"
+    },
+    {
+      "number": 9,
+      "title": "看過持劍手，還得看另一隻手",
+      "folder": "09_看過持劍手_還得看另一隻手",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "看過持劍手，還得看另一隻手\n\n這次和 AI 做劍士精靈圖，手部檢查不能只看拿劍的那一隻。\n\n其中一版，我指出持劍手的方向已經對了，但空著的手反而像另一隻右手。角色需要的是一左一右，不能因為畫面上的接點合理，就把這個問題放過。\n\n而且，空手沒有劍柄可以當參照，掌面、手背和手指排列反而更需要看清楚。前面有些 AI 審查沒有把問題擋下來，最後仍然要由我在預覽裡指出。\n\n後來的修正把左手掌指和整條左臂的多視角導引也留下來，讓產圖與檢查能對照同一個結構。這比只在文字裡重複強調左手，多了一個實際可看的依據。\n\n局部修正後有左手的像素支持，但我沒有把它擴大成整個角色都驗證完。這次最直接的提醒，就是每一隻手都要有自己的檢查，不能把注意力全放在武器上。\n\n#AI繪圖 #角色設計 #遊戲開發",
+      "threads": [
+        "1/3 看過持劍手，還得看另一隻手\n\n和 AI 做劍士精靈圖時，我曾指出：拿劍那隻手方向對了，空著的手卻像又多了一隻右手。檢查武器手，不能代替檢查另一隻手。",
+        "2/3 後來把左手掌指、掌背和整臂的多視角導引也保存，讓模型和檢查有同一套結構可對照。只寫左手兩個字，沒有真的把問題鎖住。",
+        "3/3 局部修正有改善，但不等於全角色解剖通過。這也提醒我，AI 審查仍可能漏看，實際預覽很重要。 #角色設計"
+      ],
+      "concept": "inspection",
+      "problem": "只注意拿劍那隻手，空手的左右掌指也可能畫錯。",
+      "change": "把空左手與整臂多視角一起作為對照。",
+      "remaining": "局部左手有支持，不代表其他手部已全部認證。",
+      "steps": [
+        [
+          "分開判手別",
+          "持劍手與空手各自確認。"
+        ],
+        [
+          "對照掌背",
+          "看掌面、拇指與指序的關係。"
+        ],
+        [
+          "保留局部圖",
+          "回看真正產出的手，不只看全身。"
+        ]
+      ],
+      "lesson": [
+        "兩隻手都要檢查。",
+        "空手也需要結構參照。",
+        "AI 審查不是免人工檢視。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R006/composites/R006-A-V001/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R006-A-V001",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R008/previews/R008-V002/left-hand-after.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "本次空左手／修補後原生局部",
+          "source_version": "R008-V002",
+          "direction": "NW",
+          "frame": "F05"
+        }
+      ],
+      "source_rounds": [
+        "R005",
+        "R006",
+        "R008"
+      ],
+      "counts": {
+        "facebook_characters": 340,
+        "threads_characters": [
+          78,
+          61,
+          55
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R005/00_README.md",
+          "sha256": "01aaf810fbc9a1b3a4722170d18b709c7c1a78b627d809b99ed3bea24902bbe8",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R005/WORKFLOW.md",
+          "sha256": "ba472c61f9c85afdba376d25438c6da2811bfb3591081215d877427edddbb245",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R005/ASSESSMENT.md",
+          "sha256": "8102019f28a0fd96795d491fdb4f2a46a9517a6d20dcf879bc116ec00b67b505",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R006/00_README.md",
+          "sha256": "b74f7fe1204654de8d1f61dfe461a080c893da30b021696439f1ee989e89638f",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R006/WORKFLOW.md",
+          "sha256": "255d595072b8ec291bba6da0ad417443ab4014227f1e790a73e01deb6af9d424",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R006/STATISTICS.md",
+          "sha256": "725869fde8c6ac4e34038385351d98db350fe633ff506f99a191d281039be312",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R006/ASSESSMENT.md",
+          "sha256": "063f2b6029b3ce855f43036d82e80656461870859360bbdb2323d6b6f6d079fc",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R006/outcome.json",
+          "sha256": "4614ef7fdf9ef96f49d300c31e34fbe2972ff5f2550bf5ecb39bf669d06bddc6",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/00_README.md",
+          "sha256": "493133961467c61956bf075847829d18a58eca9db8ab2c53008dc8bd198d4fb2",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/WORKFLOW.md",
+          "sha256": "c3b9ef4b9858de51d576b39d6435b2850b015f62732210a5b7bbdcf95d556a63",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/STATISTICS.md",
+          "sha256": "40245816f6941d9da04418d9fff35be5d410b92276a41408f3bfc8653a8ca7bb",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/ASSESSMENT.md",
+          "sha256": "d99e316e60326c6c632f2c09cc776e1a7632fee3c047c6bfc2c76b81c9d8f11c",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/outcome.json",
+          "sha256": "4d8131eec4908afab256260f0537b13ef19bba37a75568dafd23f61573cb8d06",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 9"
+    },
+    {
+      "number": 10,
+      "title": "手腕接得上，也可能是人做不到的轉法",
+      "folder": "10_手腕接得上_也可能是人做不到的轉法",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "手腕接得上，也可能是人做不到的轉法\n\n貼圖的接點接起來後，還有一個問題：這個姿勢，正常的手臂和手腕真的轉得到嗎？\n\n這次 AI 人物試作裡，我就否定過一版手腕的轉法。整隻手擺在那裡，畫面上或許勉強能連起來，但它違背了我想要的人體動作。\n\n所以不能把問題縮成幾個點有沒有對上。肩膀、上臂、前臂、腕掌是一整條鏈，手掌朝向要能由前面的關節合理帶出來。只旋轉最末端的手，可能把接點修好，卻把人體扭壞。\n\n後來的流程更強調整條手臂與腕掌導引，並保留曾被否定的版本。那些版本不會因為出了新圖，就在紀錄裡變成已經正確。\n\n我需要的是能說明這個動作怎麼做出來的圖，而不是只要輪廓湊得到一起。這也是為什麼，合成檢查和人體動作檢查必須分開。\n\n#角色動畫 #AI協作 #開發日誌",
+      "threads": [
+        "1/3 手腕接得上，也可能是人做不到的轉法\n\nAI 角色的手腕接上手臂後，還要問一件事：人真的能這樣轉嗎？這次我否定過一版，看似接得起來，腕掌轉法卻不合理。",
+        "2/3 肩、肘、前臂到手掌是一整條鏈。不能只把手掌旋到目標位置，就當成整隻手臂合理。這和單純對齊貼圖接點，是不同的檢查。",
+        "3/3 後來保留整臂與腕掌導引，也把否定版本留下來。圖中是開發試作，不能把新版本當成自動通過。 #角色動畫"
+      ],
+      "concept": "inspection",
+      "problem": "貼圖接點能對齊，腕掌轉法仍可能不合理。",
+      "change": "把手掌放回肩、肘、前臂的整條鏈來看。",
+      "remaining": "動作可達性不能由單一接點或檔名證明。",
+      "steps": [
+        [
+          "看整臂",
+          "肩膀與肘部如何帶動前臂。"
+        ],
+        [
+          "看腕掌",
+          "手掌朝向是否接得上關節。"
+        ],
+        [
+          "看實圖",
+          "輪廓連續與人體合理分開判斷。"
+        ]
+      ],
+      "lesson": [
+        "接得上不等於轉得到。",
+        "不能只旋末端修姿勢。",
+        "否定紀錄不被新版洗掉。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R005/composites/R005-V004/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R005-V004",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R008/guide-variants/V02/guides/LEFT-arm-multiview.png",
+          "kind": "GEOMETRY_GUIDE",
+          "label": "同一左臂整鏈多視角",
+          "source_version": "R008-V002",
+          "direction": "NW",
+          "frame": "F05"
+        }
+      ],
+      "source_rounds": [
+        "R005",
+        "R007",
+        "R008"
+      ],
+      "counts": {
+        "facebook_characters": 329,
+        "threads_characters": [
+          78,
+          60,
+          53
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R005/00_README.md",
+          "sha256": "01aaf810fbc9a1b3a4722170d18b709c7c1a78b627d809b99ed3bea24902bbe8",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R005/WORKFLOW.md",
+          "sha256": "ba472c61f9c85afdba376d25438c6da2811bfb3591081215d877427edddbb245",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R005/ASSESSMENT.md",
+          "sha256": "8102019f28a0fd96795d491fdb4f2a46a9517a6d20dcf879bc116ec00b67b505",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R007/00_README.md",
+          "sha256": "1967db756c2cdb75ba49c3a4d0daf78e74da4a3fc79f3cd058664565694f6559",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R007/WORKFLOW.md",
+          "sha256": "6dc02209e2f20a61ee669da8c37b3245211ef477e56745d33a5289b4eba39e25",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/00_README.md",
+          "sha256": "493133961467c61956bf075847829d18a58eca9db8ab2c53008dc8bd198d4fb2",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/WORKFLOW.md",
+          "sha256": "c3b9ef4b9858de51d576b39d6435b2850b015f62732210a5b7bbdcf95d556a63",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/STATISTICS.md",
+          "sha256": "40245816f6941d9da04418d9fff35be5d410b92276a41408f3bfc8653a8ca7bb",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/ASSESSMENT.md",
+          "sha256": "d99e316e60326c6c632f2c09cc776e1a7632fee3c047c6bfc2c76b81c9d8f11c",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/outcome.json",
+          "sha256": "4d8131eec4908afab256260f0537b13ef19bba37a75568dafd23f61573cb8d06",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 10"
+    },
+    {
+      "number": 11,
+      "title": "改提示詞之前，先改模型看到的參考",
+      "folder": "11_改提示詞之前_先改模型看到的參考",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "改提示詞之前，先改模型看到的參考\n\n手部連續出問題後，我也提出過要優化提示詞。\n\n但這次和 AI 一起整理流程，調整的並不只是把文字加長。需要畫成什麼姿勢、哪張圖只用來參考畫風、哪一部分是幾何導引，這些角色都要分清楚。\n\n如果把整張角色圖當參考，模型可能把原本錯的手、錯的肩甲，甚至不想保留的輪廓一起學回來。文字寫著要改，圖片卻一直把舊錯誤送進去，兩邊就互相拉扯。\n\n後來的手部試作補上實際腕掌導引、多視角對照，再做局部風格處理。更晚的肩甲修正，也用過只保留正確持劍側甲片的參考，排除另一側的誤導。\n\n所以我把提示詞和它真正搭配的圖片一起保存。比較的是整套輸入怎麼改，不能只因為這次畫得比較好，就把功勞全部歸給某一個字。\n\n#提示詞 #AI繪圖 #遊戲開發",
+      "threads": [
+        "1/3 改提示詞之前，先改模型看到的參考\n\n我提出優化 AI 產圖提示詞後，真正改的還包括參考圖。姿勢目標、畫風參考、幾何導引，需要各自清楚，不能全部混成同一種依據。",
+        "2/3 舊圖如果帶著錯誤，反覆當參考可能把錯誤也帶回來。後來補了腕掌多視角，肩甲修正也試過只留正確側的甲片，排除另一側誤導。",
+        "3/3 這些是整套輸入的改變，不是證明某個提示詞特別神。提示詞和實際參考要一起留，才知道這次到底改了什麼。 #AI繪圖"
+      ],
+      "concept": "records",
+      "problem": "文字說要修正，參考圖卻可能繼續提供舊錯誤。",
+      "change": "區分姿勢、幾何與畫風參考的角色。",
+      "remaining": "多項輸入同時改變，不能把改善全歸因某個詞。",
+      "steps": [
+        [
+          "指定目標",
+          "哪張圖決定要畫的位置與姿勢。"
+        ],
+        [
+          "隔開風格",
+          "只讓風格參考提供材質與線條。"
+        ],
+        [
+          "記錄實際輸入",
+          "保留送出的文字、圖與順序。"
+        ]
+      ],
+      "lesson": [
+        "先看輸入有沒有互相打架。",
+        "好看的舊圖也可能帶錯。",
+        "不能只靠結果替單一詞背書。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R008/guide-variants/V02/guides/LEFT-hand-multiview.png",
+          "kind": "GEOMETRY_GUIDE",
+          "label": "同一左手掌背與指序多視角",
+          "source_version": "R008-V002",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R008/previews/R008-V002/left-hand-after.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "本次空左手／修補後原生局部",
+          "source_version": "R008-V002",
+          "direction": "NW",
+          "frame": "F05"
+        }
+      ],
+      "source_rounds": [
+        "R007",
+        "R008",
+        "R016"
+      ],
+      "counts": {
+        "facebook_characters": 328,
+        "threads_characters": [
+          83,
+          62,
+          59
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R007/00_README.md",
+          "sha256": "1967db756c2cdb75ba49c3a4d0daf78e74da4a3fc79f3cd058664565694f6559",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R007/WORKFLOW.md",
+          "sha256": "6dc02209e2f20a61ee669da8c37b3245211ef477e56745d33a5289b4eba39e25",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/00_README.md",
+          "sha256": "493133961467c61956bf075847829d18a58eca9db8ab2c53008dc8bd198d4fb2",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/WORKFLOW.md",
+          "sha256": "c3b9ef4b9858de51d576b39d6435b2850b015f62732210a5b7bbdcf95d556a63",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/STATISTICS.md",
+          "sha256": "40245816f6941d9da04418d9fff35be5d410b92276a41408f3bfc8653a8ca7bb",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/ASSESSMENT.md",
+          "sha256": "d99e316e60326c6c632f2c09cc776e1a7632fee3c047c6bfc2c76b81c9d8f11c",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/outcome.json",
+          "sha256": "4d8131eec4908afab256260f0537b13ef19bba37a75568dafd23f61573cb8d06",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/00_README.md",
+          "sha256": "fb5b07351d5159979cfc8642a2045c2973b2ba7a389d3f6722126da967905b7e",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/WORKFLOW.md",
+          "sha256": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/STATISTICS.md",
+          "sha256": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/ASSESSMENT.md",
+          "sha256": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/outcome.json",
+          "sha256": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 11"
+    },
+    {
+      "number": 12,
+      "title": "方形鞋子，到底是在哪一步變出來的",
+      "folder": "12_方形鞋子_到底是在哪一步變出來的",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "方形鞋子，到底是在哪一步變出來的\n\n有一版人物圖的鞋子看起來很方，我當時懷疑是不是 3D 底層露了出來。\n\n這個懷疑很合理，因為流程裡確實有三維色塊做定位。我希望的做法，是用它記下貼圖座標，再在沒有 3D 底的新透明畫布上輸出正式成果。\n\n不過，後來和 AI 回查來源時，查到方形鞋輪廓已經存在於 AI 人物原圖。把成圖用純 2D 圖層重播，方鞋還在，所以不能把這次問題直接歸咎於最後漏掉底圖。\n\n這個差別會決定修哪裡。若是合成誤把導引帶進成品，就修輸出流程；若問題已經在生成來源，單純清掉底層並不會讓鞋子變好看。\n\n這次最有用的，是我還能從成圖追回來源。先查清楚錯誤在哪一層發生，再決定下一步，不用只靠最後那張圖猜。\n\n#AI繪圖 #遊戲美術 #開發日誌",
+      "threads": [
+        "1/3 方形鞋子，到底是在哪一步變出來的\n\n這次 AI 人物圖有一雙方形鞋，我原本懷疑是 3D 定位底層露出來。後來查來源，方形輪廓其實已在 AI 人物原圖裡。",
+        "2/3 用純 2D 圖層重播，方鞋仍存在。這表示單純清掉導引底層，不會解決來源本身的鞋型。要先分清楚是產圖問題，還是合成帶錯圖層。",
+        "3/3 能從成圖追回原圖，這次才有辦法把問題定位清楚。這是開發試作的查核，不是說三維導引永遠不會被模型畫進去。 #遊戲美術"
+      ],
+      "concept": "inspection",
+      "problem": "鞋子像方塊，先懷疑三維底層是否露出。",
+      "change": "回查 AI 原圖，並以純二維圖層重播。",
+      "remaining": "方鞋已在來源；清底圖不會自動修鞋型。",
+      "steps": [
+        [
+          "看正式圖",
+          "確認實際看見的方形輪廓。"
+        ],
+        [
+          "追回原圖",
+          "檢查來源是否已經方形。"
+        ],
+        [
+          "純二維重播",
+          "分辨來源問題與合成問題。"
+        ]
+      ],
+      "lesson": [
+        "先查來源，不先猜原因。",
+        "定位導引和正式RGB分開。",
+        "修對發生錯誤的那一步。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R008/attempts/R008-NW-F05-BODY-A01/raw.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "真實AI BODY原圖／未校準",
+          "source_version": "R008-V002",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R009/checks/R008-V002-clean-canvas-replay.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "舊版清空3D重播／方靴仍在",
+          "source_version": "R009-V002",
+          "direction": "NW",
+          "frame": "F05"
+        }
+      ],
+      "source_rounds": [
+        "R008",
+        "R009"
+      ],
+      "counts": {
+        "facebook_characters": 328,
+        "threads_characters": [
+          80,
+          65,
+          61
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R008/00_README.md",
+          "sha256": "493133961467c61956bf075847829d18a58eca9db8ab2c53008dc8bd198d4fb2",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/WORKFLOW.md",
+          "sha256": "c3b9ef4b9858de51d576b39d6435b2850b015f62732210a5b7bbdcf95d556a63",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/STATISTICS.md",
+          "sha256": "40245816f6941d9da04418d9fff35be5d410b92276a41408f3bfc8653a8ca7bb",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/ASSESSMENT.md",
+          "sha256": "d99e316e60326c6c632f2c09cc776e1a7632fee3c047c6bfc2c76b81c9d8f11c",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R008/outcome.json",
+          "sha256": "4d8131eec4908afab256260f0537b13ef19bba37a75568dafd23f61573cb8d06",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R009/00_README.md",
+          "sha256": "632da097841f6b18a21d5b0ffa67c81eb2092038a5cca6b1490b9c720d50b5f6",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R009/WORKFLOW.md",
+          "sha256": "d7d5e84152b416434ae9b6f973858d4cc3012818c17ab3e69bce04156e2b0aca",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R009/STATISTICS.md",
+          "sha256": "a64beede8219d8df1ae9003edbc7e224133d7ad6482f478059d6f269264ad419",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R009/ASSESSMENT.md",
+          "sha256": "873eb599699b93d8d34c847ee001951c054bc977874fe9f005110730e1e9ed9e",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 12"
+    },
+    {
+      "number": 13,
+      "title": "兩隻鞋畫得像一對，還不一定有左右腳",
+      "folder": "13_兩隻鞋畫得像一對_還不一定有左右腳",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "兩隻鞋畫得像一對，還不一定有左右腳\n\n鞋子的方角修過之後，我又指出一個問題：看兩隻鞋，怎麼都像左腳的鞋子。\n\n這次和 AI 做角色試作，腳接在左邊或右邊，不足以證明鞋型有左右。鞋頭、足弓、鞋底內外側都會影響判讀；換成斜角，看得到的特徵又會不一樣。\n\n後來的方向不是繼續把同一段提示詞重跑，而是先把左右鞋楦做成能區分的非對稱導引，再按原本的踝位、腿姿和鏡頭去試產。\n\n新的局部結果有左右配對鞋型的支持，也另外處理小腿接縫。不過仍然保留投影偏差和細微接痕，沒有把一次單格修正，說成整段走路或跑步已經做好。\n\n對我來說，這次補的不是一個左右腳標籤，而是讓參考本身真的帶著差異。想要模型畫出不同，先要給它看得見的不同。\n\n#角色設計 #AI協作 #遊戲美術",
+      "threads": [
+        "1/3 兩隻鞋畫得像一對，還不一定有左右腳\n\n和 AI 修角色鞋子時，方角改善後，我又覺得兩隻都像左腳。放在不同踝位，並不能證明鞋楦真的有左右。",
+        "2/3 後來先建立非對稱左右鞋楦，按原腿姿與鏡頭產局部圖，再處理小腿接縫。不是單純把左右兩個字多寫幾遍。",
+        "3/3 新單格有左右配對的支持，投影與接痕仍待修；沒有因此完成走路或跑步。參考本身有差異，模型才有具體依據。 #遊戲美術"
+      ],
+      "concept": "inspection",
+      "problem": "左右踝的位置分開了，鞋型仍可能像同一側。",
+      "change": "建立有足弓與內外側差異的非對稱鞋楦。",
+      "remaining": "新單格有支持，投影與局部接痕仍待修。",
+      "steps": [
+        [
+          "先分鞋楦",
+          "讓左右參考本身帶有差異。"
+        ],
+        [
+          "固定踝位",
+          "沿用同一腿姿與相機。"
+        ],
+        [
+          "檢查接合",
+          "鞋型與小腿接縫分別看。"
+        ]
+      ],
+      "lesson": [
+        "位置左右不是解剖左右。",
+        "局部改善不等於整段完成。",
+        "不要靠標籤代替形狀證據。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R009/composites/R009-V002/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R009-V002",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R013/guides/paired-lasts-multiview.png",
+          "kind": "GEOMETRY_GUIDE",
+          "label": "鞋楦多視角／解剖對照",
+          "source_version": "R013-V003",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R013/composites/R013-V003/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R013-V003",
+          "direction": "NW",
+          "frame": "F05"
+        }
+      ],
+      "source_rounds": [
+        "R009",
+        "R012",
+        "R013"
+      ],
+      "counts": {
+        "facebook_characters": 324,
+        "threads_characters": [
+          72,
+          52,
+          60
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R009/00_README.md",
+          "sha256": "632da097841f6b18a21d5b0ffa67c81eb2092038a5cca6b1490b9c720d50b5f6",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R009/WORKFLOW.md",
+          "sha256": "d7d5e84152b416434ae9b6f973858d4cc3012818c17ab3e69bce04156e2b0aca",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R009/STATISTICS.md",
+          "sha256": "a64beede8219d8df1ae9003edbc7e224133d7ad6482f478059d6f269264ad419",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R009/ASSESSMENT.md",
+          "sha256": "873eb599699b93d8d34c847ee001951c054bc977874fe9f005110730e1e9ed9e",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R012/00_README.md",
+          "sha256": "a4661e188bc9d1be77b07b3cbb72ea5a22977490c13e11a16602800c27b917eb",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R012/WORKFLOW.md",
+          "sha256": "e6ad9bc3a3e3e1b7f7956030a0d7761a9741f97545afe8932f43759fc05535f4",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R012/outcome.json",
+          "sha256": "7502899c774db8f5305c1935853af612df82162c1891043c0f1d7ff704d7dfad",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R013/00_README.md",
+          "sha256": "c5893bd26bdfc68f473a3637b95e9e5f5b0a1e7b1dd8f4ce3a102f474dd75e36",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R013/WORKFLOW.md",
+          "sha256": "9e32702a4dbc0b8edb898942f0171820bc626c66e79f9ebb2b23111402c77fb8",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R013/STATISTICS.md",
+          "sha256": "ed893c17b3fcb444cfecc64ecc18fea2065e25a4aba3f733c24279c06318158f",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R013/ASSESSMENT.md",
+          "sha256": "506d42ec08c3c43b8b93d844b72e089941b989870001db713ab11a3b82992ad2",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R013/outcome.json",
+          "sha256": "af84a86180ac00ae7cf8a1bec5b15cff28af4adc0b5ff64f3b9afb2fb85ee8fb",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 13"
+    },
+    {
+      "number": 14,
+      "title": "讓動畫站得住，要先有固定的比較基準",
+      "folder": "14_讓動畫站得住_要先有固定的比較基準",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "讓動畫站得住，要先有固定的比較基準\n\n一張一張人物圖分開看，可能都還順眼；接起來播放，角色卻會像在飄。\n\n這次和 AI 做精靈圖，我也把畫布、pivot 和地面參考放進同一個預覽。重點是每格用同一套座標，不能為了讓單張看起來置中，就依各自的包圍盒重新搬人物。\n\n尤其拿劍角色的輪廓變化很大。劍一舉高，整張圖的範圍就變了；如果用範圍中心對齊，人物身體也可能被跟著搬走，播放時自然就跳。\n\n地面線也不是要讓所有鞋底在畫面上永遠同高。斜俯視有前後深度，跨步和抬腳更會改變鞋底位置。它提供的是固定的參照，不是把動作壓回同一條線。\n\n目前做的是開發預覽中的座標與連播檢查，還不能等同已驗證遊戲裡的世界位移或碰撞。先把這個界線留住，畫面上的修正才不會互相干擾。\n\n#2D動畫 #遊戲開發 #AI協作",
+      "threads": [
+        "1/3 讓動畫站得住，要先有固定的比較基準\n\n和 AI 做精靈圖後，我把固定畫布、pivot 和地面參考放進連播預覽。每張各自置中，看單圖舒服，播起來卻可能讓整個角色跳動。",
+        "2/3 拿劍角色特別明顯：劍舉高會改變包圍盒，若跟著範圍中心移人物，身體的位置也會被帶走。固定座標才有共同的比較基準。",
+        "3/3 地面線不是要求所有鞋底同高；斜俯視和跨步本來就有差異。目前是預覽檢查，仍不等於遊戲世界位移或碰撞已驗證。 #2D動畫"
+      ],
+      "concept": "perspective",
+      "problem": "劍的包圍盒變了，不應順便搬走人物身體。",
+      "change": "固定畫布、pivot與共同地面參考再連播。",
+      "remaining": "預覽座標一致，不等於遊戲世界位移與碰撞已驗證。",
+      "steps": [
+        [
+          "固定畫布",
+          "所有相位共用同一個格尺寸。"
+        ],
+        [
+          "固定原點",
+          "不依每格外框重新置中。"
+        ],
+        [
+          "看連播",
+          "用相同參考看踩地與回收。"
+        ]
+      ],
+      "lesson": [
+        "輪廓中心不是人體原點。",
+        "地面參考不等於所有鞋底同高。",
+        "預覽與遊戲整合分開驗證。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R014/composites/R014-V007/NW-F01.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R014-V007",
+          "direction": "NW",
+          "frame": "F01"
+        },
+        {
+          "path": "evidence/experiments/R014/composites/R014-V007/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R014-V007",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/publications/DEVLOG-20261126/assets/ground-NW-F05.png",
+          "kind": "REAL_VIEWER_CAPTURE",
+          "label": "固定地面基準的真實預覽"
+        }
+      ],
+      "source_rounds": [
+        "R014",
+        "R015"
+      ],
+      "counts": {
+        "facebook_characters": 343,
+        "threads_characters": [
+          86,
+          59,
+          62
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R014/00_README.md",
+          "sha256": "73ccfa315c325cfbf0545566beb2d0a325ddac752dd417bf829dd03b2f51b9f4",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/WORKFLOW.md",
+          "sha256": "c03cf4e3ffa8ff82c7b540324875c467a9ae9e4e27d1b1d66445ad6a47282348",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/STATISTICS.md",
+          "sha256": "c25a6049046c4a93c7a9ca2e73992d0f5a238ab4a09cbd81d7b5740b18e8f031",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/ASSESSMENT.md",
+          "sha256": "5959d6c0517b3a156418df12cd39c037ae36986e9dcc6498c6af4ca6d139d9a3",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/outcome.json",
+          "sha256": "3cb9dec08b811c0ecbf9fb5c6103359fd86521bf0fb8c4459939019a705e7f0c",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R015/00_README.md",
+          "sha256": "c07f5662d87342e890300db8bcfa6844cd81e85ba904d6e4ca70d590be34e2a7",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R015/WORKFLOW.md",
+          "sha256": "8977f26544663348f6dae9de01d15784f53a44f4ef600d2a2ee643b99a7cd7d5",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R015/STATISTICS.md",
+          "sha256": "96e0913aa1f3b5634e0644a49c7db4fdae594d820144d7b1ee62fddad41bcb8e",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R015/ASSESSMENT.md",
+          "sha256": "3e9fde0148346d2ba66da72819748d519efa7460a4cb6a40c36469fc89b5465f",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R015/outcome.json",
+          "sha256": "d0665dcfe04ead11bcd7544f5c4bf26e4fc47b3bf267531f55ddf6913477611d",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 14"
+    },
+    {
+      "number": 15,
+      "title": "把左上揮劍，組成八格連播試作",
+      "folder": "15_把左上揮劍_組成八格連播試作",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "把左上揮劍，組成八格連播試作\n\n前面有幾輪在處理單格，接下來才是把它們組成完整動作。\n\n我和 AI 先把左上方向的揮劍做成八格試作。持劍、抬手、過頭、出劍、主斬、隨揮、回收，再回到起始姿勢，終於可以在同一個預覽裡順著播。\n\n這裡也沒有要求每格都重新產一張。已經能用的主斬格保留下來，最後一格明確重用第一格，避免把相同內容算成新的生成成果。中間需要的新完整手劍來源則另外保存。\n\n真的播起來後，看到的問題又和單格不同。回收有些急，護手和空手靠近時的關係也要注意；還有部分手部與鞋型的證據不足。\n\n所以我把這一段稱為能連播的試作，不直接叫完成素材。至少現在可以討論的是整串動作怎麼接，而不只是一張圖哪裡不自然。\n\n#精靈動畫 #AI協作 #開發日誌",
+      "threads": [
+        "1/3 把左上揮劍，組成八格連播試作\n\n和 AI 處理完幾輪單格問題後，先把左上方向的揮劍組成八格試作，從持劍到出劍，再回到站姿，能在同一個預覽連播。",
+        "2/3 已經能用的主斬格沿用，最後一格明確重用第一格；新需要的完整手劍來源另外保留。不把沿用內容算成新的生成成果。",
+        "3/3 連播後仍看得到回收偏急、護手與空手靠近等問題。所以這是可播放的開發試作，不是全部美術通過。 #精靈動畫"
+      ],
+      "concept": "layers",
+      "problem": "單格合理，還要確認整串動作能不能接起來。",
+      "change": "把共同八相位組成真正可播放的左上試作。",
+      "remaining": "回收節奏、手部證據與局部接點仍保留待修。",
+      "steps": [
+        [
+          "保留可用格",
+          "主斬來源沿用，不重新洗掉。"
+        ],
+        [
+          "補足相位",
+          "需要的新手劍來源逐格保存。"
+        ],
+        [
+          "連播回看",
+          "看出劍、隨揮與收勢的銜接。"
+        ]
+      ],
+      "lesson": [
+        "能播放是新階段，不是驗收終點。",
+        "首尾重用要明白標記。",
+        "連續動作需要連續檢查。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R014/composites/R014-V007/NW-F03.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R014-V007",
+          "direction": "NW",
+          "frame": "F03"
+        },
+        {
+          "path": "evidence/experiments/R014/composites/R014-V007/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R014-V007",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R014/composites/R014-V007/NW-F07.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R014-V007",
+          "direction": "NW",
+          "frame": "F07"
+        }
+      ],
+      "source_rounds": [
+        "R013",
+        "R014"
+      ],
+      "counts": {
+        "facebook_characters": 322,
+        "threads_characters": [
+          75,
+          57,
+          55
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R013/00_README.md",
+          "sha256": "c5893bd26bdfc68f473a3637b95e9e5f5b0a1e7b1dd8f4ce3a102f474dd75e36",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R013/WORKFLOW.md",
+          "sha256": "9e32702a4dbc0b8edb898942f0171820bc626c66e79f9ebb2b23111402c77fb8",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R013/STATISTICS.md",
+          "sha256": "ed893c17b3fcb444cfecc64ecc18fea2065e25a4aba3f733c24279c06318158f",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R013/ASSESSMENT.md",
+          "sha256": "506d42ec08c3c43b8b93d844b72e089941b989870001db713ab11a3b82992ad2",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R013/outcome.json",
+          "sha256": "af84a86180ac00ae7cf8a1bec5b15cff28af4adc0b5ff64f3b9afb2fb85ee8fb",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/00_README.md",
+          "sha256": "73ccfa315c325cfbf0545566beb2d0a325ddac752dd417bf829dd03b2f51b9f4",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/WORKFLOW.md",
+          "sha256": "c03cf4e3ffa8ff82c7b540324875c467a9ae9e4e27d1b1d66445ad6a47282348",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/STATISTICS.md",
+          "sha256": "c25a6049046c4a93c7a9ca2e73992d0f5a238ab4a09cbd81d7b5740b18e8f031",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/ASSESSMENT.md",
+          "sha256": "5959d6c0517b3a156418df12cd39c037ae36986e9dcc6498c6af4ca6d139d9a3",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/outcome.json",
+          "sha256": "3cb9dec08b811c0ecbf9fb5c6103359fd86521bf0fb8c4459939019a705e7f0c",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 15"
+    },
+    {
+      "number": 16,
+      "title": "從一個方向，做到八方向六十四格",
+      "folder": "16_從一個方向_做到八方向六十四格",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "從一個方向，做到八方向六十四格\n\n左上方向有了能播的試作後，我接著要求把剩下的方向也做起來。\n\n這次和 AI 擴到八方向，每個方向沿用同樣的八個動作相位，組成六十四個邏輯影格。共用的是動作主題與幾何基準，不是把一張圖鏡射過去就算另一個方向。\n\n一換方向，前後手臂、肩甲、腳步和露出的劍刃都會變。光是看每個方向自己的圖還不夠，還要確認同一個相位在不同角度下，沒有變成另一種出劍方式。\n\n批次做完後仍然有具體殘差，也確實又進入了肩甲接合修正。首尾格有重用，所以六十四格也不等於六十四張各自全新生成的圖片。\n\n現在能在同一個網頁切方向、逐格和播放，比較的範圍終於完整了。接下來的判斷仍要落在實圖，不能因為數量湊齊，就把每格都算作畫對。\n\n#遊戲開發 #八方向動畫 #AI協作",
+      "threads": [
+        "1/3 從一個方向，做到八方向六十四格\n\n我和 AI 先做出左上方向的揮劍試作，再擴到八方向、每向八格，共六十四個邏輯影格。共用相位，不靠直接鏡射補方向。",
+        "2/3 換方向後，前後臂、肩甲、腳步和劍刃露出的部分都會變。還得橫向比較同一個出劍相位，是不是仍然同一個動作。",
+        "3/3 六十四格包含首尾重用，也不代表全部畫對。批次完成後，還繼續修了肩甲接合。目前仍是開發試作。 #八方向動畫"
+      ],
+      "concept": "perspective",
+      "problem": "擴方向不只是湊張數，還要維持同一個動作相位。",
+      "change": "八方向共用相位，分別處理各自投影與遮擋。",
+      "remaining": "數量齊備仍有接合與解剖殘差；首尾重用不算新產。",
+      "steps": [
+        [
+          "先共用主題",
+          "每個方向都做同樣的動作相位。"
+        ],
+        [
+          "分向處理",
+          "看實際投影、部件與遮擋。"
+        ],
+        [
+          "橫向比較",
+          "同相位不同視角一起檢查。"
+        ]
+      ],
+      "lesson": [
+        "八方向不能只靠鏡射。",
+        "邏輯影格與新圖數分開。",
+        "做齊不代表全部畫對。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R015/composites/R015-V001/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R015-V001",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R015/composites/R015-V001/SE-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R015-V001",
+          "direction": "SE",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R015/composites/R015-V001/N-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R015-V001",
+          "direction": "N",
+          "frame": "F05"
+        }
+      ],
+      "source_rounds": [
+        "R014",
+        "R015",
+        "R016"
+      ],
+      "counts": {
+        "facebook_characters": 334,
+        "threads_characters": [
+          77,
+          55,
+          56
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R014/00_README.md",
+          "sha256": "73ccfa315c325cfbf0545566beb2d0a325ddac752dd417bf829dd03b2f51b9f4",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/WORKFLOW.md",
+          "sha256": "c03cf4e3ffa8ff82c7b540324875c467a9ae9e4e27d1b1d66445ad6a47282348",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/STATISTICS.md",
+          "sha256": "c25a6049046c4a93c7a9ca2e73992d0f5a238ab4a09cbd81d7b5740b18e8f031",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/ASSESSMENT.md",
+          "sha256": "5959d6c0517b3a156418df12cd39c037ae36986e9dcc6498c6af4ca6d139d9a3",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R014/outcome.json",
+          "sha256": "3cb9dec08b811c0ecbf9fb5c6103359fd86521bf0fb8c4459939019a705e7f0c",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R015/00_README.md",
+          "sha256": "c07f5662d87342e890300db8bcfa6844cd81e85ba904d6e4ca70d590be34e2a7",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R015/WORKFLOW.md",
+          "sha256": "8977f26544663348f6dae9de01d15784f53a44f4ef600d2a2ee643b99a7cd7d5",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R015/STATISTICS.md",
+          "sha256": "96e0913aa1f3b5634e0644a49c7db4fdae594d820144d7b1ee62fddad41bcb8e",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R015/ASSESSMENT.md",
+          "sha256": "3e9fde0148346d2ba66da72819748d519efa7460a4cb6a40c36469fc89b5465f",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R015/outcome.json",
+          "sha256": "d0665dcfe04ead11bcd7544f5c4bf26e4fc47b3bf267531f55ddf6913477611d",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/00_README.md",
+          "sha256": "fb5b07351d5159979cfc8642a2045c2973b2ba7a389d3f6722126da967905b7e",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/WORKFLOW.md",
+          "sha256": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/STATISTICS.md",
+          "sha256": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/ASSESSMENT.md",
+          "sha256": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/outcome.json",
+          "sha256": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 16"
+    },
+    {
+      "number": 17,
+      "title": "手臂不該把肩甲蓋掉",
+      "folder": "17_手臂不該把肩甲蓋掉",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "手臂不該把肩甲蓋掉\n\n八方向做出來後，我又指出一個很明顯的接合問題：手臂和肩膀接不起來，而且袖子把肩甲蓋掉了。\n\n我希望試的是額外產出肩甲貼圖，放回近端袖根上面。這樣手臂從甲片下面伸出來，才比較像是同一個肩膀，而不是硬把兩塊圖碰在一起。\n\nAI 後來把新肩甲和短袖座分開處理，袖座在手臂下面，金屬甲在袖根上面。原有遮擋較合適的西向與西南向保留，其他方向再逐格檢查。\n\n這也不是單純把一片灰色圖全放最上層。頭髮、頸部和身體在不同角度仍然可能擋住它，舊甲清理太多又會挖掉衣料，過程中都真的出過問題。\n\n後來的接合有改善，但局部仍留下雙銀邊和墨線等畫風殘差。這次比較確定的，是肩甲與袖根的關係要明確，不能只要求手臂端點靠近肩膀。\n\n#分層動畫 #角色美術 #AI協作",
+      "threads": [
+        "1/3 手臂不該把肩甲蓋掉\n\n八方向做出來後，我指出手臂和肩膀接不起來，袖子還把肩甲蓋掉。這次要 AI 試的是獨立肩甲貼圖，讓金屬蓋在近端袖根上。",
+        "2/3 新甲和短袖座分開：袖座在手臂下，金屬在袖根上。但髮、頸、身體仍要依視角遮住該遮的部分，不能一片灰甲永遠貼最前。",
+        "3/3 接合有改善，雙銀邊和墨線仍待修。圖層的重點不只拆開，而是把部件之間的關係排清楚。 #分層動畫"
+      ],
+      "concept": "layers",
+      "problem": "袖根蓋掉甲片，手臂和肩膀像兩個零件。",
+      "change": "短袖座在下，獨立金屬肩甲覆在近端袖根上。",
+      "remaining": "接合改善，雙銀邊、墨線與布面仍有待修。",
+      "steps": [
+        [
+          "保存完整甲",
+          "先留下完整新甲與袖座來源。"
+        ],
+        [
+          "安排關係",
+          "袖座在下、手臂居中、金屬覆袖。"
+        ],
+        [
+          "保護遮擋",
+          "頭髮、頸部和身體仍依視角在前。"
+        ]
+      ],
+      "lesson": [
+        "近端接合不只是點碰點。",
+        "肩甲不能被袖子吃掉。",
+        "新甲也不能永遠放最前。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R015/composites/R015-V001/SE-F03.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R015-V001",
+          "direction": "SE",
+          "frame": "F03"
+        },
+        {
+          "path": "evidence/experiments/R016/composites/R016-V002/SE-F03.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R016-V002",
+          "direction": "SE",
+          "frame": "F03"
+        }
+      ],
+      "source_rounds": [
+        "R015",
+        "R016"
+      ],
+      "counts": {
+        "facebook_characters": 330,
+        "threads_characters": [
+          73,
+          59,
+          50
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R015/00_README.md",
+          "sha256": "c07f5662d87342e890300db8bcfa6844cd81e85ba904d6e4ca70d590be34e2a7",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R015/WORKFLOW.md",
+          "sha256": "8977f26544663348f6dae9de01d15784f53a44f4ef600d2a2ee643b99a7cd7d5",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R015/STATISTICS.md",
+          "sha256": "96e0913aa1f3b5634e0644a49c7db4fdae594d820144d7b1ee62fddad41bcb8e",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R015/ASSESSMENT.md",
+          "sha256": "3e9fde0148346d2ba66da72819748d519efa7460a4cb6a40c36469fc89b5465f",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R015/outcome.json",
+          "sha256": "d0665dcfe04ead11bcd7544f5c4bf26e4fc47b3bf267531f55ddf6913477611d",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/00_README.md",
+          "sha256": "fb5b07351d5159979cfc8642a2045c2973b2ba7a389d3f6722126da967905b7e",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/WORKFLOW.md",
+          "sha256": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/STATISTICS.md",
+          "sha256": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/ASSESSMENT.md",
+          "sha256": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/outcome.json",
+          "sha256": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 17"
+    },
+    {
+      "number": 18,
+      "title": "照三維肩點貼，甲片卻跑到後頸",
+      "folder": "18_照三維肩點貼_甲片卻跑到後頸",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "照三維肩點貼，甲片卻跑到後頸\n\n我和 AI 修肩甲時，又碰到一個很有代表性的問題：把新甲貼回三維肩點，成圖卻多出一片貼在後頸的金屬。\n\n原本的近肩與遠肩都還在，新甲又出現在另一個位置，就變成了第三片甲。這表示三維基準和實際人物圖之間，已經存在不能忽略的形狀與位置差異。\n\n後來改以實圖裡看得到的小遠甲和袖根作定位，完整的新來源仍保存，但讓原本的頭髮、頸部和軀幹遮住它大部分。這才把雙遠甲和後頸第三片的問題收回來。\n\n另一個方向也曾把甲片產在錯側。整片平移能把位置拉近，卻修不了朝外的連接帶，最後需要換成正確側的參考再產。\n\n這次讓我更清楚，三維是共同基準，但不能壓過實際畫面。位置對準、朝向合理和遮擋自然，是要分開處理的事。\n\n#AI繪圖 #角色美術 #開發日誌",
+      "threads": [
+        "1/3 照三維肩點貼，甲片卻跑到後頸\n\n和 AI 修肩甲時，按三維肩點貼回去，竟讓人物多出一片後頸金屬。原本兩肩都還在，新片卻成了第三片。",
+        "2/3 後來改對照實圖的遠甲與袖根，把完整新片放回實際位置，讓髮、頸和身體遮住大部，才消掉重複肩甲。另一側若來源朝向已錯，單純平移仍不夠。",
+        "3/3 三維基準、實圖定位與部件朝向要分開核對。這次修掉定位問題，局部墨線仍待修。 #角色美術"
+      ],
+      "concept": "perspective",
+      "problem": "新甲照幾何肩點貼，卻落到後頸並變成第三片。",
+      "change": "回到真正人物圖的遠甲與袖根登錄，再保留自然遮擋。",
+      "remaining": "平移只修位置，來源錯側與朝向仍需另處理。",
+      "steps": [
+        [
+          "找實際肩位",
+          "看原圖甲面、衣領與袖根。"
+        ],
+        [
+          "移完整來源",
+          "保留整片，不扭局部來湊點。"
+        ],
+        [
+          "處理可見區",
+          "讓髮、頸和軀幹遮住遠肩。"
+        ]
+      ],
+      "lesson": [
+        "幾何正確不代表貼回就正確。",
+        "位置和朝向不能混為一談。",
+        "不能為了露出新甲而造第三肩。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R016/composites/R016-NE-V001/NE-F03.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R016-NE-V001",
+          "direction": "NE",
+          "frame": "F03"
+        },
+        {
+          "path": "evidence/experiments/R016/composites/R016-NE-V004/NE-F03.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R016-NE-V004",
+          "direction": "NE",
+          "frame": "F03"
+        },
+        {
+          "path": "evidence/experiments/R016/composites/R016-V002/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R016-V002",
+          "direction": "NW",
+          "frame": "F05"
+        }
+      ],
+      "source_rounds": [
+        "R016"
+      ],
+      "counts": {
+        "facebook_characters": 331,
+        "threads_characters": [
+          69,
+          69,
+          47
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R016/00_README.md",
+          "sha256": "fb5b07351d5159979cfc8642a2045c2973b2ba7a389d3f6722126da967905b7e",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/WORKFLOW.md",
+          "sha256": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/STATISTICS.md",
+          "sha256": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/ASSESSMENT.md",
+          "sha256": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/outcome.json",
+          "sha256": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 18"
+    },
+    {
+      "number": 19,
+      "title": "七次都有回圖，也不能算七次都成功",
+      "folder": "19_七次都有回圖_也不能算七次都成功",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "七次都有回圖，也不能算七次都成功\n\n如果只問 AI 這次有沒有產出圖片，實驗看起來很容易變成一排綠燈。\n\n拿最近修肩甲的一輪來說，實際呼叫產圖七次，也取回七份對應的原圖。但最後選進成品來源的是六次，另一次因為肩甲錯側沒有採用。七次回圖，並不是七次美術都正確。\n\n過程還有一次存錯路徑，後來用保留的原始產物核對追回，沒有為了這個交付問題再產一張。它和角色畫錯，是不同種類的失敗。\n\n所以我要求把帳分開：有沒有回圖、來源有沒有採用、程式查出什麼、AI 審查發現什麼，以及我實際看到了哪些問題。合成重播相同，只能證明來源和配方能還原，不代表人體與畫風已通過。\n\n這輪確實改善肩臂接合，但東北方向的雙銀邊、西北方向的局部墨線仍留著。數字要能說清楚是哪一種成功，才值得拿來看下一步。\n\n#AI協作 #遊戲開發 #實驗紀錄",
+      "threads": [
+        "1/3 七次都有回圖，也不能算七次都成功\n\n最近和 AI 修肩甲的一輪，產圖呼叫七次、取回七份原圖，但最後採用六次來源，另一次錯側未選。回圖率不是美術正確率。",
+        "2/3 另外有一次存錯路徑，用保留的原始產物核對追回，沒有重產。這是交付問題，和人物畫錯不能算成同一種失敗。",
+        "3/3 我把回圖、採用、機器檢查、AI 審查與自己看到的缺陷分開記。接合改善了，雙銀邊和局部墨線仍待修，不能寫成七次全對。 #實驗紀錄"
+      ],
+      "concept": "records",
+      "problem": "只看有沒有回圖，會把不同種類的問題混成一個成功率。",
+      "change": "把工具回圖、來源採用、程式旗標與人工發現分帳。",
+      "remaining": "接合改善仍有雙銀邊與墨線；不能宣稱美術全過。",
+      "steps": [
+        [
+          "回圖帳",
+          "是否取回對應的原始產物。"
+        ],
+        [
+          "採用帳",
+          "哪個來源真的進入選版。"
+        ],
+        [
+          "品質帳",
+          "機器、AI與真人的發現分開。"
+        ]
+      ],
+      "lesson": [
+        "回圖不是美術通過。",
+        "交付錯誤不是解剖錯誤。",
+        "同樣一個數字，要先講清楚單位。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R016/composites/R016-V002/NE-F03.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R016-V002",
+          "direction": "NE",
+          "frame": "F03"
+        },
+        {
+          "path": "evidence/experiments/R016/composites/R016-V002/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R016-V002",
+          "direction": "NW",
+          "frame": "F05"
+        }
+      ],
+      "source_rounds": [
+        "R016"
+      ],
+      "counts": {
+        "facebook_characters": 355,
+        "threads_characters": [
+          79,
+          54,
+          67
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R016/00_README.md",
+          "sha256": "fb5b07351d5159979cfc8642a2045c2973b2ba7a389d3f6722126da967905b7e",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/WORKFLOW.md",
+          "sha256": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/STATISTICS.md",
+          "sha256": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/ASSESSMENT.md",
+          "sha256": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/outcome.json",
+          "sha256": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 19"
+    },
+    {
+      "number": 20,
+      "title": "為什麼連失敗版，也要一起留下來",
+      "folder": "20_為什麼連失敗版_也要一起留下來",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "為什麼連失敗版，也要一起留下來\n\n這陣子的精靈圖實驗，我不只想留最後比較好看的那張。\n\n我要求 AI 把每一步怎麼做、送了什麼提示詞、用了哪些參考、產出哪些部件，以及後來為什麼改掉，都一起記下來。因為現在這張圖的問題，常常得回頭看前一版，才知道是在哪一步出現。\n\n例如方鞋已經在 AI 原圖裡，或新肩甲貼回去後變成第三片；如果只剩最後成圖，就很難分清楚是來源、定位還是疊序的錯。\n\n資料的管理也分開：目前採用的方法可以繼續調整，已經保存的實驗則保留當時的原圖與判讀。後來發現漏看，就補更正與關聯，不把舊紀錄改成好像當時已經知道答案。\n\n這些紀錄之後也能用來討論怎麼改進流程。不過，留下資料和已經證明方法普遍有效，是兩回事。現在先做到每次改動能追回去，才比較有條件談下一次怎麼做。\n\n#開發日誌 #AI協作 #實驗紀錄",
+      "threads": [
+        "1/3 為什麼連失敗版，也要一起留下來\n\n這陣子和 AI 做精靈圖，我要求不只留最好看的成圖。提示詞、參考、原圖、圖層、定位、失敗和更正都要保存，才能回頭找原因。",
+        "2/3 方鞋可能已在來源裡，第三片肩甲可能是定位和遮擋出了問題。只看最後一張，很難分得清。舊實驗保留當時的判讀，漏看就另補更正。",
+        "3/3 留下資料，是為了下次有依據地討論；不是把檔案存齊，就代表方法普遍有效。 #實驗紀錄"
+      ],
+      "concept": "records",
+      "problem": "只有最後一張，無法判斷錯誤從哪一步開始。",
+      "change": "原圖、提示詞、圖層、配方、判讀與更正一起留。",
+      "remaining": "資料保存完整，不等於方法已被普遍驗證。",
+      "steps": [
+        [
+          "留下當時來源",
+          "文字、圖與輸入順序可回查。"
+        ],
+        [
+          "留下每次選擇",
+          "為何採用、為何退回說清楚。"
+        ],
+        [
+          "另補更正",
+          "不把新發現倒寫成舊知識。"
+        ]
+      ],
+      "lesson": [
+        "失敗也有回查價值。",
+        "現在方法與歷史證據分開。",
+        "記錄不是成效證明。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R009/composites/R009-V002/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R009-V002",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R016/composites/R016-V002/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R016-V002",
+          "direction": "NW",
+          "frame": "F05"
+        }
+      ],
+      "source_rounds": [
+        "R009",
+        "R011",
+        "R016"
+      ],
+      "counts": {
+        "facebook_characters": 358,
+        "threads_characters": [
+          81,
+          64,
+          45
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R009/00_README.md",
+          "sha256": "632da097841f6b18a21d5b0ffa67c81eb2092038a5cca6b1490b9c720d50b5f6",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R009/WORKFLOW.md",
+          "sha256": "d7d5e84152b416434ae9b6f973858d4cc3012818c17ab3e69bce04156e2b0aca",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R009/STATISTICS.md",
+          "sha256": "a64beede8219d8df1ae9003edbc7e224133d7ad6482f478059d6f269264ad419",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R009/ASSESSMENT.md",
+          "sha256": "873eb599699b93d8d34c847ee001951c054bc977874fe9f005110730e1e9ed9e",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R011/00_README.md",
+          "sha256": "a5260af28eea06d9e3b40e51d008944dc95b97e1e6869a56c731127c7df19517",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R011/WORKFLOW.md",
+          "sha256": "d3c56f42cfb0b33daa51fe84a8dce85c6fa96d64fc28dd798a8b91ba8ea58166",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R011/outcome.json",
+          "sha256": "28a59713718642cb1874707b1c5c0e29731a66a63e67f45bd4c884c103a8c5e1",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/00_README.md",
+          "sha256": "fb5b07351d5159979cfc8642a2045c2973b2ba7a389d3f6722126da967905b7e",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/WORKFLOW.md",
+          "sha256": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/STATISTICS.md",
+          "sha256": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/ASSESSMENT.md",
+          "sha256": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/outcome.json",
+          "sha256": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 20"
+    },
+    {
+      "number": 21,
+      "title": "把人物變半透明，看看身體後面藏了什麼",
+      "folder": "21_把人物變半透明_看看身體後面藏了什麼",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "把人物變半透明，看看身體後面藏了什麼\n\n看完整合成圖時，身體會把後面的手臂和劍遮住。這是成圖需要的效果，卻也會讓檢查變得不方便。\n\n所以我最近請 AI 把預覽右側改成半透明，並加上圖層透視。不是只把整張人物淡化，而是讀回保存的來源層，按照原來位置，讓各層以半透明方式疊在一起。\n\n這樣就可以看見身體下面還保留哪些部件，也比較容易看出接點和遮擋。左側動畫仍顯示正式成圖，右側負責檢查，想看正常結果時也能切回完全不透明。\n\n這次沒有重新產角色圖，也沒有修改原始素材。改的是觀察的方法：把原本被遮住、但確實保存在圖層裡的像素顯示出來。\n\n當然，來源沒有畫出的部分，不會因為開了透視就突然出現。這是一個比較方便的檢查工具，不是替人體正確性多蓋一個章。\n\n#開發工具 #精靈圖 #AI協作",
+      "threads": [
+        "1/3 把人物變半透明，看看身體後面藏了什麼\n\n我最近請 AI 把精靈圖預覽右側改成半透明，還能開圖層透視，查看被身體蓋住的手臂和劍。左側仍播正式成圖。",
+        "2/3 透視讀的是已保存的來源層與原座標，不只是把整張 PNG 變淡。這次沒有重產角色圖，也沒有改原始素材。",
+        "3/3 來源沒畫出的部分，不會因為透視就被補出來。它讓檢查比較方便，不代表人體正確性自動通過。 #開發工具"
+      ],
+      "concept": "layers",
+      "problem": "正式遮擋是需要的，但也會擋住要檢查的來源。",
+      "change": "右側讀回來源層，以半透明方式重組觀察。",
+      "remaining": "只顯示保存過的像素，不推測未畫出的隱藏人體。",
+      "steps": [
+        [
+          "讀原來源",
+          "保留正式素材，不重產人物。"
+        ],
+        [
+          "按原座標疊合",
+          "各層半透明，查看交疊位置。"
+        ],
+        [
+          "切回正式圖",
+          "隨時回到完全不透明的成圖。"
+        ]
+      ],
+      "lesson": [
+        "淡化整張與逐層透視不同。",
+        "檢查顯示不改正式素材。",
+        "看得見不等於已認證。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R016/composites/R016-V002/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R016-V002",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/publications/DEVLOG-20261126/assets/xray-NW-F05.png",
+          "kind": "REAL_VIEWER_CAPTURE",
+          "label": "同一格的圖層透視檢查"
+        }
+      ],
+      "source_rounds": [
+        "preview",
+        "R016"
+      ],
+      "counts": {
+        "facebook_characters": 339,
+        "threads_characters": [
+          76,
+          54,
+          53
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R016/00_README.md",
+          "sha256": "fb5b07351d5159979cfc8642a2045c2973b2ba7a389d3f6722126da967905b7e",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/WORKFLOW.md",
+          "sha256": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/STATISTICS.md",
+          "sha256": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/ASSESSMENT.md",
+          "sha256": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/outcome.json",
+          "sha256": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/amendments/R016-A002/implementation.json",
+          "sha256": "1e2ecfdedaf0f4f9474c2757d3355f589abe59b4f4adc5e1c9ce84fc4a9df35a",
+          "use": "REPORT_READ_NOT_BROWSER_RERUN"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 21"
+    },
+    {
+      "number": 22,
+      "title": "攻擊之外，還有一整套動作要規劃",
+      "folder": "22_攻擊之外_還有一整套動作要規劃",
+      "status": "draft",
+      "release_state": "NOT_PUBLISHED",
+      "facebook": "攻擊之外，還有一整套動作要規劃\n\n第一段攻擊還在修，我也先把後面需要的動作列了出來，請 AI 一起整理規劃。\n\n除了目前的揮劍，還有待機、移動、衝刺、施法、受傷，以及能接起來的第二段、第三段攻擊。這些不只是多列幾個名稱，每一種都要先想清楚起姿、出力、結束和怎麼接到別的動作。\n\n像待機，我提出過三格可能就夠；但這仍然是試作提案，不是已經完成的待機動畫。移動和衝刺還需要承重與步態，連段攻擊則不能每一段都突然回到站姿才開始。\n\n因此，現階段的成果和後續清單要分開講。現在能拿出來看的是第一段攻擊的八方向試作，其他動作還在規劃，不會拿現有影格去湊成已經做完。\n\n我希望後續每個動作也能沿用逐格主題、圖層、連播與紀錄的方式，讓每一步做了什麼、還缺什麼都能看見。\n\n#遊戲開發 #角色動畫 #AI協作",
+      "threads": [
+        "1/3 攻擊之外，還有一整套動作要規劃\n\n和 AI 做第一段揮劍時，我也先列了後續清單：待機、移動、衝刺、施法、受傷，以及能接起來的第二、第三段攻擊。",
+        "2/3 待機三格是我提出的試作想法，還不是完成動畫。連段不能每段都突然回站姿，移動與衝刺也要各自處理步態和承重。",
+        "3/3 目前有的是第一段攻擊的八方向試作，其他仍在規劃。先把成果和待辦分開，後續才知道每個階段還缺什麼。 #角色動畫"
+      ],
+      "concept": "records",
+      "problem": "攻擊試作存在，不代表整套角色動作已完成。",
+      "change": "把動作、銜接與每階段交付先列成規劃。",
+      "remaining": "待機三格仍是提案；移動、衝刺、施法等未當成果交付。",
+      "steps": [
+        [
+          "列動作",
+          "分清楚已試作與仍在規劃。"
+        ],
+        [
+          "定銜接",
+          "起姿、出力與收回各自有主題。"
+        ],
+        [
+          "逐段執行",
+          "先有導引，再產圖與連播檢查。"
+        ]
+      ],
+      "lesson": [
+        "提案不能寫成已完成。",
+        "連段要處理前後動作承接。",
+        "後續也要逐步留下證據。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R016/composites/R016-V002/NW-F01.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R016-V002",
+          "direction": "NW",
+          "frame": "F01"
+        },
+        {
+          "path": "evidence/experiments/R016/composites/R016-V002/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R016-V002",
+          "direction": "NW",
+          "frame": "F05"
+        }
+      ],
+      "source_rounds": [
+        "R010",
+        "R011",
+        "R016"
+      ],
+      "counts": {
+        "facebook_characters": 346,
+        "threads_characters": [
+          75,
+          56,
+          58
+        ]
+      },
+      "editorial_thread_ceiling": 420,
+      "source_receipts": [
+        {
+          "path": "evidence/experiments/R010/00_README.md",
+          "sha256": "fd37b53a92a54deb2363bd187d8830d733a738b0be03c1b4be5bdb6dd9fa1002",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R010/WORKFLOW.md",
+          "sha256": "270cd428b106bd12de1f2a2c8c0669d9bc0fe3a504b89a8a838f0520b2a533a5",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R010/outcome.json",
+          "sha256": "6b7e9e38e84a09f5d9aa26545806bc4cd6fc567cfacaac6f1695bfc77e2c8ac8",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R011/00_README.md",
+          "sha256": "a5260af28eea06d9e3b40e51d008944dc95b97e1e6869a56c731127c7df19517",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R011/WORKFLOW.md",
+          "sha256": "d3c56f42cfb0b33daa51fe84a8dce85c6fa96d64fc28dd798a8b91ba8ea58166",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R011/outcome.json",
+          "sha256": "28a59713718642cb1874707b1c5c0e29731a66a63e67f45bd4c884c103a8c5e1",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/00_README.md",
+          "sha256": "fb5b07351d5159979cfc8642a2045c2973b2ba7a389d3f6722126da967905b7e",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/WORKFLOW.md",
+          "sha256": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/STATISTICS.md",
+          "sha256": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/ASSESSMENT.md",
+          "sha256": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        },
+        {
+          "path": "evidence/experiments/R016/outcome.json",
+          "sha256": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+          "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+        }
+      ],
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 22"
+    }
+  ]
+}

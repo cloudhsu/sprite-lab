@@ -1,0 +1,21 @@
+Continue your existing raw-image executor role. Generate exactly ONE raw image with the actual built-in image-generation tool, using the authored prompt below verbatim. No extra variants, no cleanup, no composition, no other agents, no external paid services, no configuration/Git changes. Inspect any explicitly provided reference paths before generation. Request true transparency. Save or byte-copy only the raw result of this exact tool call to RAW_DESTINATION. Preserve its actual dimensions and alpha. Use the tool-returned artifact path or an unambiguous exact-call mapping; never pick a global latest PNG. If you cannot bind an output to this call, report UNKNOWN and stop, without another generation. Return JSON with actual submitted prompt, tool/call identity when exposed, raw source and destination, dimensions, requested/returned orchestration model, exposed backing image model or null, and limits. Do not print image base64.
+
+RAW_DESTINATION: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R001\attempts\R001-NW-K02-ARM-A01\raw.png
+
+AUTHORED PROMPT (VERBATIM):
+Use case: stylized-concept
+Asset: isolated anatomical RIGHT arm, right hand and its single sword for NW key pose K02 (主斬／穿越前後).
+Handedness invariant: only the anatomical RIGHT hand holds the sword. Trace RIGHT shoulder to elbow to wrist to grip. The left hand is NOT in this output.
+Identity block: Short layered silver-white hair; the same navy fitted short coat, cool-gray simple armor, brown belt, dark trousers and boots as the character reference. Crisp consistent dark outlines, complete flat color fills and restrained two-step cel shading. Identical finish and lighting. No gradients, no painterly texture, no sketch lines.
+
+Input image 1 (identity/style reference, not an edit target): D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R001\attempts\R001-REF-NW-A01\raw.png
+Input image 2 (pose/coordinate guide only): D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R001\guides\K02-target.png
+Inspect both actual images. The pale torso/head/legs and colored guide marks in image 2 are reference geometry only, NOT part of the output.
+
+Render one complete isolated RIGHT upper arm, forearm, gauntlet, right hand gripping the same sword, including the portions that will later be hidden by the separate body layer. Its navy sleeve and cool gray forearm armor match image 1. Keep a short overlap extension at the shoulder, but omit the shoulder plate because that is owned by BODY_BASE. Preserve the same single straight blade, simple crossguard and dark grip design. This is one connected source group, not separate newly invented blades for front/back fragments.
+
+Use the FULL 1254 by 1254 canvas coordinates shown in the guide. Do not enlarge or center the isolated arm to fill the canvas. Target projected points in pixels are shoulder=[650, 360], elbow=[710, 480], wrist=[515, 535], grip=[510, 525], tip=[200, 675]. These are image-plane projection targets for THIS pose, not an instruction to change the sword's design length. Follow the red anatomical chain and the blue sword axis; include none of the guide lines or lettering in the result.
+
+Final composition intent: Upper arm behind body, forearm/hand and blade cross in front. Use the same arm source for rear and front regions. Do NOT pre-erase the arm or blade where the body will occlude it. Do NOT move an anatomically hidden hand into view. This is the unoccluded working source layer; body occlusion is applied later by a separate reproducible composition recipe. Natural finger-over-grip overlap within this arm group is allowed.
+
+Output exactly one genuinely transparent RGBA image of only the declared right-arm/hand/sword group, on the shared full canvas. No torso, head, left arm, legs, floor, cast shadow, colored guide marks, text, extra hands, extra sword, slash arc, trail, glow or impact effects. Keep the complete arm and blade inside the canvas with transparent margin.

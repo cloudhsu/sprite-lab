@@ -1,0 +1,142 @@
+{
+  "round_id": "R002",
+  "review_point": "C001",
+  "timestamp_utc": "2026-11-18T04:41:32.362736+00:00",
+  "production_state": "COMPOSITED_WITH_KNOWN_FLAWS",
+  "owner_acceptance": "PENDING",
+  "method_status": "0.7 PROPOSED after review; actual generations used frozen0.6, fixed-part variants separately frozen.",
+  "scope": "NW8-frame fixed-source feasibility and direction-dependent composition. Not complete eight-direction art delivery.",
+  "attempts": [
+    {
+      "id": "R002-NW-K01-ARM-A01",
+      "status": "IMAGE_RETURNED",
+      "raw_sha256": "8a75aef40a20307d05a0206d0b7dc1a5d1fa0aa5761292a517be52508effe6e1",
+      "execution": {
+        "exit_code": 0,
+        "end_utc": "2026-11-18T04:01:48.332579+00:00",
+        "elapsed_seconds": 148.192434,
+        "raw_exists": true
+      }
+    },
+    {
+      "id": "R002-NW-K02-ARM-A01",
+      "status": "IMAGE_RETURNED",
+      "raw_sha256": "b4233a03075a01ab87e6bea6f449267314f749061c3b5c9eab9b6321b6042c49",
+      "execution": {
+        "exit_code": 0,
+        "end_utc": "2026-11-18T04:04:09.027477+00:00",
+        "elapsed_seconds": 140.498068,
+        "raw_exists": true
+      }
+    },
+    {
+      "id": "R002-NW-K03-ARM-A01",
+      "status": "IMAGE_RETURNED",
+      "raw_sha256": "cea798e88059dddb7e6417b4b1d7969e3b7fb3abd607208236564f0b68a16a34",
+      "execution": {
+        "exit_code": 0,
+        "end_utc": "2026-11-18T04:06:32.556486+00:00",
+        "elapsed_seconds": 143.322588,
+        "raw_exists": true
+      }
+    },
+    {
+      "id": "R002-RIGHT-CONTEXT-CALIB-A04",
+      "status": "IMAGE_RETURNED",
+      "raw_sha256": "a99aca71a70e32ad9985f0d727ee57bac54935e379562bf9c815f3b4870b20a4",
+      "execution": {
+        "exit_code": 0,
+        "end_utc": "2026-11-18T03:55:52.926090+00:00",
+        "elapsed_seconds": 117.241599,
+        "raw_exists": true
+      }
+    },
+    {
+      "id": "R002-RIGHT-HAND-CALIB-A01",
+      "status": "CALL_REJECTED_BEFORE_OUTPUT",
+      "raw_sha256": null,
+      "execution": {
+        "exit_code": 0,
+        "end_utc": "2026-11-18T03:37:53.178152+00:00",
+        "elapsed_seconds": 90.935577,
+        "raw_exists": false
+      }
+    },
+    {
+      "id": "R002-RIGHT-HAND-CALIB-A02",
+      "status": "IMAGE_RETURNED",
+      "raw_sha256": "4797976e56a68bb5110e0fb4f596159ef06797c16c3edae1d29e3e970a6ce0ac",
+      "execution": {
+        "exit_code": 0,
+        "end_utc": "2026-11-18T03:42:26.335433+00:00",
+        "elapsed_seconds": 130.16164,
+        "raw_exists": true
+      }
+    },
+    {
+      "id": "R002-RIGHT-HAND-CALIB-A03",
+      "status": "CALL_REJECTED_BEFORE_OUTPUT",
+      "raw_sha256": null,
+      "execution": {
+        "exit_code": 0,
+        "end_utc": "2026-11-18T03:49:55.873098+00:00",
+        "elapsed_seconds": 98.029769,
+        "raw_exists": false
+      }
+    }
+  ],
+  "generation_calls": 7,
+  "raw_images_returned": 5,
+  "calls_without_image": 2,
+  "generated_composite_variants": [
+    "R002-FP01",
+    "R002-FP02"
+  ],
+  "frames_per_variant": 8,
+  "final_composite_pngs": 16,
+  "placed_RGBA_layers": 80,
+  "placed_effective_alpha_masks": 80,
+  "native_modules_per_variant": 4,
+  "recomposition": "All16 final images equal RGBA recomposition from retained placed layers, as checked in version-specific reports.",
+  "hand_source": "K02 selected against A04 right-hand anatomy reference. No per-frame regenerated or mirrored fingers; positive uniform affine resampling uses bicubic interpolation, so transformed pixel values are resampled, not byte-identical to native pixels.",
+  "scale_evidence": "186/143/430px are declared2D rig distances. Left arm guide is manual with joint-center uncertainty, not automated image anatomy measurement.",
+  "direction_order_authority": "NW RIGHT_ARM_HAND_SWORD then BODY; SE BODY then RIGHT_ARM_HAND_SWORD. Other six UNVERIFIED. Only NW has generated frames.",
+  "improvements_supported": [
+    "F04 right hand/grip visible source relation independently reviewed.",
+    "NW body/near left arm overlay changes prior back-side sword read.",
+    "FP02 reduces F01/F06 triangular elbow artifacts relative to FP01."
+  ],
+  "remaining_defects": [
+    "Elbow seams remain in complete unoccluded sources; do not accept merely because body occludes them.",
+    "Fixed body and feet lack natural motion/weight transfer.",
+    "Fine colored edge pixels can be seen in enlarged hand diagnostics; not treated as perfect production edges."
+  ],
+  "mechanical_qc": {
+    "edge_clip": "NO_FLAGS in both variants",
+    "stray_fragment": "NO_FLAGS in both variants",
+    "edge_fringe": "NO_FLAGS in both variants",
+    "sequence_qc": "NO_FLAGS in both variants",
+    "matte_residue": "FLAGGED all8 in each variant; original exit1/logs retained, human interpretation separate."
+  },
+  "browser_qa": {
+    "report": "checks/viewer-browser-A02.json",
+    "status": "PASS",
+    "actual_diagnostic_images_loaded": 40,
+    "placed_layers_per_frame": 5,
+    "desktop_and_mobile_layout": true,
+    "reference_card_image_containment": true
+  },
+  "review_records": [
+    "reviews/R002-FP01-ASTRA.md",
+    "reviews/R002-FP02-ASTRA.md",
+    "reviews/QC-interpretation.json"
+  ],
+  "visible_generation_cost": null,
+  "cost_evidence": "Tool did not expose billing; no estimated amount invented. Individual visible execution durations retained in attempts.",
+  "model_metadata": "Project actors.json: requested agent gpt-6-luna; tool image_gen__imagegen; backing image model not exposed.",
+  "next_candidate": "Generate continuous complete-arm sources against fixed pose/scale guides; compare F01/F04/F06 before body occlusion. Not executed yet.",
+  "skill_files_modified": false,
+  "skill_adoption": "NOT_PROPOSED",
+  "formal_exchange_bundle": "NOT_EXPORTED",
+  "local_url": "http://127.0.0.1:8765/viewer/#version=R002-FP02&direction=NW&frame=3"
+}

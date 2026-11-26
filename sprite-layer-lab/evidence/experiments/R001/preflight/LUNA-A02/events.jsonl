@@ -1,0 +1,5 @@
+{"type":"thread.started","thread_id":"01a1ec7e-b958-7c41-a61c-63f19eba1669"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"I’ll inspect the tools exposed in this turn and their declared image-generation inputs, without invoking generation or changing anything."}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\n  \"image_generation_available\": true,\n  \"actual_image_tool_name\": \"image_gen__imagegen\",\n  \"transparent_output_supported\": true,\n  \"local_reference_edit_supported\": true,\n  \"exact_backing_image_model_if_exposed\": null,\n  \"evidence_basis\": \"The exposed tool schema includes a prompt, transparent_background, and referenced_image_paths inputs, and returns an image_url. No generation was called.\",\n  \"limits\": [\n    \"Tool availability does not prove a generation will succeed.\",\n    \"The schema does not expose the backing image model.\"\n  ]\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":42472,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":619,"reasoning_output_tokens":415}}

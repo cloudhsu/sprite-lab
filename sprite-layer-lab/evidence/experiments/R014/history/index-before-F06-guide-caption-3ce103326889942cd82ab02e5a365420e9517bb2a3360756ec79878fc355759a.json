@@ -1,0 +1,864 @@
+{
+  "id": "R014-V007",
+  "label": "R014-V007 · NW atk01八格／NW八格完整試作／保留細節待審",
+  "artifact_kind": "MODEL_ART_DIAGNOSTIC",
+  "status": "EXPERIMENTAL_REVIEW",
+  "review_ready": false,
+  "method_version": "0.16",
+  "record": "../evidence/experiments/R014/00_README.md",
+  "scene_camera": "../evidence/experiments/R004/variants/V05/projection/camera.json",
+  "models": {
+    "orchestrator": "gpt-6-luna（請求值）",
+    "tool": "image_gen__imagegen",
+    "image_model": null,
+    "note": "同一Luna實際回圖；底層影像模型未公開。"
+  },
+  "directions": {
+    "NW": {
+      "status": "EXPERIMENTAL_REVIEW",
+      "sequence_label": "atk01八相位／745ms／F08明確重用F01",
+      "note": "NW八格完整試作／保留細節待審",
+      "frames": [
+        {
+          "id": "F01",
+          "phase": "平常持劍",
+          "duration_ms": 90,
+          "image": "../evidence/experiments/R014/composites/R014-V007/NW-F01.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V007/NW-F01.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F01-mesh.json",
+          "verdict": "NW八格完整試作／保留細節待審",
+          "note": "握點在身側，低於肩；穩定站姿。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V007/F01/RIGHT-back-visibility-corrected.png",
+              "sha256": "ba2f95c6d3d4e113ae691d253b7c7a6ba93337997a696dec3e3779b208a87c05",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY-registered",
+              "label": "BODY-registered",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F01/BODY-registered.png",
+              "sha256": "8cc0d8acbb9d0ab53fd90bfee9f2bcc0e0d97f70c978ba3ce4944ba756df7884",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F01/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F01/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F01/RIGHT.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F01/BODY-registered.png"
+            },
+            {
+              "id": "right-source",
+              "label": "RIGHT完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F01/RIGHT-complete-registered.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V007/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F01-landmarks.json"
+            },
+            {
+              "label": "精確745ms動畫APNG",
+              "path": "../evidence/experiments/R014/previews/R014-V007/NW-cycle.apng"
+            },
+            {
+              "label": "原尺寸4x2圖集",
+              "path": "../evidence/experiments/R014/composites/R014-V007/NW-spritesheet-4x2.png"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        },
+        {
+          "id": "F02",
+          "phase": "抬肘／蓄力",
+          "duration_ms": 90,
+          "image": "../evidence/experiments/R014/composites/R014-V007/NW-F02.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V007/NW-F02.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F02-mesh.json",
+          "verdict": "NW八格完整試作／保留細節待審",
+          "note": "拳由腰側升至頭側，肩背與髖預備，前腳卸重。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F02/RIGHT-back.png",
+              "sha256": "c6ad5decd6bd3b59df51dd1953fe007436602618bf6d81cdf419bd5c8caf0a7a",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY-registered",
+              "label": "BODY-registered",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F02/BODY-registered.png",
+              "sha256": "178812e983ab76fc9ab0c85aebd255a52c1ebb82b1a8d5d2067239a5f0734e38",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-front",
+              "label": "RIGHT-front",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F02/RIGHT-front.png",
+              "sha256": "f5195debe3c78cece5cd7e4e96fddc53222075c97235df089a5551c93c857e21",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F02/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F02/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F02/RIGHT.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F02/BODY-registered.png"
+            },
+            {
+              "id": "right-source",
+              "label": "RIGHT完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F02/RIGHT-complete-registered.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V007/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F02-landmarks.json"
+            },
+            {
+              "label": "精確745ms動畫APNG",
+              "path": "../evidence/experiments/R014/previews/R014-V007/NW-cycle.apng"
+            },
+            {
+              "label": "原尺寸4x2圖集",
+              "path": "../evidence/experiments/R014/composites/R014-V007/NW-spritesheet-4x2.png"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        },
+        {
+          "id": "F03",
+          "phase": "舉劍過頭",
+          "duration_ms": 140,
+          "image": "../evidence/experiments/R014/composites/R014-V007/NW-F03.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V007/NW-F03.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F03-mesh.json",
+          "verdict": "NW八格完整試作／保留細節待審",
+          "note": "右肘高於右肩，手／護手在3D中越過頭頂；軀幹蓄勢。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F03/RIGHT-back.png",
+              "sha256": "5261652833563353145f5bd37cf5b2126d8914450fd02e0ffdf1c762089c134a",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY-registered",
+              "label": "BODY-registered",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F03/BODY-registered.png",
+              "sha256": "a6964e983ed11636ec6b5b6c405070517efc98ca2882520533d79d91bfb2ca2f",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-front",
+              "label": "RIGHT-front",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F03/RIGHT-front.png",
+              "sha256": "cb4c8a475675cbbfd9b67b1b25ef81c9d871a401982f8b40263f006b06481372",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F03/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F03/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F03/RIGHT.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F03/BODY-registered.png"
+            },
+            {
+              "id": "right-source",
+              "label": "RIGHT完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F03/RIGHT-complete-registered.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V007/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F03-landmarks.json"
+            },
+            {
+              "label": "精確745ms動畫APNG",
+              "path": "../evidence/experiments/R014/previews/R014-V007/NW-cycle.apng"
+            },
+            {
+              "label": "原尺寸4x2圖集",
+              "path": "../evidence/experiments/R014/composites/R014-V007/NW-spritesheet-4x2.png"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        },
+        {
+          "id": "F04",
+          "phase": "前踏／啟斬",
+          "duration_ms": 65,
+          "image": "../evidence/experiments/R014/composites/R014-V007/NW-F04.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V007/NW-F04.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F04-mesh.json",
+          "verdict": "NW八格完整試作／保留細節待審",
+          "note": "解剖學左前腳向角色前方跨出，手劍從高處向前行。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F04/RIGHT-back.png",
+              "sha256": "bc49858196d87c00bcd24e41dd93e11eaf03b41b784e246dac000e98739af1be",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY-registered",
+              "label": "BODY-registered",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F04/BODY-registered.png",
+              "sha256": "3a869a5c2b031b1e2176c9ba7536238a508f8e598f0f1c40dff842693962e884",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-front",
+              "label": "RIGHT-front",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F04/RIGHT-front.png",
+              "sha256": "fc123eeccaee1094136db481ef591ab64bba1a38d0a4504132d5a9fb1b2cfd3a",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F04/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F04/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F04/RIGHT.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F04/BODY-registered.png"
+            },
+            {
+              "id": "right-source",
+              "label": "RIGHT完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F04/RIGHT-complete-registered.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V007/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F04-landmarks.json"
+            },
+            {
+              "label": "精確745ms動畫APNG",
+              "path": "../evidence/experiments/R014/previews/R014-V007/NW-cycle.apng"
+            },
+            {
+              "label": "原尺寸4x2圖集",
+              "path": "../evidence/experiments/R014/composites/R014-V007/NW-spritesheet-4x2.png"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        },
+        {
+          "id": "F05",
+          "phase": "主斬／弓步承重",
+          "duration_ms": 65,
+          "image": "../evidence/experiments/R014/composites/R014-V007/NW-F05.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V007/NW-F05.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F05-mesh.json",
+          "verdict": "NW八格完整試作／保留細節待審",
+          "note": "前膝彎、後腿支撐，髖前移、肩腰扭轉；劍刃在角色面朝方向揮出。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-ARM",
+              "label": "RIGHT-ARM",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V002/NW-F05/RIGHT-ARM.png",
+              "sha256": "e4a296ab6b6db4b43a1886e02c6df934429b648bc025361222a33d2b13a1a2dc",
+              "paste_xy": [
+                200,
+                300
+              ]
+            },
+            {
+              "id": "BODY",
+              "label": "BODY",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V002/NW-F05/BODY.png",
+              "sha256": "346a3055e1a3c8fee66fba7fae86997b6a8f707c749424cfc7eebb0cd7dbdcce",
+              "paste_xy": [
+                350,
+                420
+              ]
+            },
+            {
+              "id": "LEFT-HAND",
+              "label": "LEFT-HAND",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V002/NW-F05/LEFT-HAND.png",
+              "sha256": "d409801ddae8687b4d70a54c228994f6eb5e0a6d5d579c9304adcdb69a72acae",
+              "paste_xy": [
+                383,
+                628
+              ]
+            },
+            {
+              "id": "L-BOOT",
+              "label": "L-BOOT",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V002/NW-F05/L-BOOT.png",
+              "sha256": "41943c05500c5548dfb1e38abe9109616988c654a970a49d02b4fa202e724a4e",
+              "paste_xy": [
+                370,
+                837
+              ]
+            },
+            {
+              "id": "R-BOOT",
+              "label": "R-BOOT",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V003/NW-F05/R-BOOT-WITH-REJOIN-HOLE.png",
+              "sha256": "48197137fd7581c8d60b0a7985c13e40db5e3477d19e30bcf999df1f1d4be397",
+              "paste_xy": [
+                632,
+                895
+              ]
+            },
+            {
+              "id": "RIGHT-CALF-SOURCE-STRIPS",
+              "label": "RIGHT-CALF-SOURCE-STRIPS",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V003/NW-F05/RIGHT-CALF-SOURCE-STRIPS.png",
+              "sha256": "e7ce3d27f8a13aa6e53ac4ab57c79d9b4f8d6ba780a866aad2e2a15f65a156ed",
+              "paste_xy": [
+                694,
+                898
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F05/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F05/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F05/RIGHT.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V007/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F05-landmarks.json"
+            },
+            {
+              "label": "精確745ms動畫APNG",
+              "path": "../evidence/experiments/R014/previews/R014-V007/NW-cycle.apng"
+            },
+            {
+              "label": "原尺寸4x2圖集",
+              "path": "../evidence/experiments/R014/composites/R014-V007/NW-spritesheet-4x2.png"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        },
+        {
+          "id": "F06",
+          "phase": "隨揮／壓低收勢",
+          "duration_ms": 95,
+          "image": "../evidence/experiments/R014/composites/R014-V007/NW-F06.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V007/NW-F06.json",
+          "scene_mesh": "../evidence/experiments/R014/model/variants/F06-body-hold.json",
+          "verdict": "NW八格完整試作／保留細節待審",
+          "note": "保留前腳落點，手與刃向前下方繼續；空手平衡。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V007/F06/RIGHT-back-visibility-corrected.png",
+              "sha256": "76d772da25f0e029fd8281915c239271b91e93843e3a3ed8eb45c7cfea7a920a",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY-registered",
+              "label": "BODY-registered",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F06/BODY-registered.png",
+              "sha256": "a2b8a19f362271cb1243b2d27b9839c73ff5ed8bcabfde4afc9cdd960ec0a39d",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F06/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F06/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F06/RIGHT.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F06/BODY-registered.png"
+            },
+            {
+              "id": "right-source",
+              "label": "RIGHT完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F06/RIGHT-complete-registered.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V007/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F06-landmarks.json"
+            },
+            {
+              "label": "精確745ms動畫APNG",
+              "path": "../evidence/experiments/R014/previews/R014-V007/NW-cycle.apng"
+            },
+            {
+              "label": "原尺寸4x2圖集",
+              "path": "../evidence/experiments/R014/composites/R014-V007/NW-spritesheet-4x2.png"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        },
+        {
+          "id": "F07",
+          "phase": "回重心／收劍",
+          "duration_ms": 110,
+          "image": "../evidence/experiments/R014/composites/R014-V007/NW-F07.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V007/NW-F07.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F07-mesh.json",
+          "verdict": "NW八格完整試作／保留細節待審",
+          "note": "髖回支撐區，前腳回收、前膝漸伸，持劍手回身側。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F07/RIGHT-back.png",
+              "sha256": "4951760be62152011d2fbcf7782c18a17a69af69b7e900334d05ba89bf349d8a",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY-registered",
+              "label": "BODY-registered",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F07/BODY-registered.png",
+              "sha256": "8b8a36bf64ba5ef2e070364dc4067df278926f7834500009209e3519e247e10c",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "RIGHT-front",
+              "label": "RIGHT-front",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F07/RIGHT-front.png",
+              "sha256": "cc4fe525c2fa594f7ebad5d27200353c29ca59697e4a777288a8df0e3f889fb0",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F07/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F07/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F07/RIGHT.png"
+            },
+            {
+              "id": "body-source",
+              "label": "BODY完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F07/BODY-registered.png"
+            },
+            {
+              "id": "right-source",
+              "label": "RIGHT完整2D來源／需審查",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F07/RIGHT-complete-registered.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V007/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F07-landmarks.json"
+            },
+            {
+              "label": "精確745ms動畫APNG",
+              "path": "../evidence/experiments/R014/previews/R014-V007/NW-cycle.apng"
+            },
+            {
+              "label": "原尺寸4x2圖集",
+              "path": "../evidence/experiments/R014/composites/R014-V007/NW-spritesheet-4x2.png"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        },
+        {
+          "id": "F08",
+          "phase": "回到原站姿",
+          "duration_ms": 90,
+          "image": "../evidence/experiments/R014/composites/R014-V007/NW-F08.png",
+          "composition_record": "../evidence/experiments/R014/composites/R014-V007/NW-F08.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F01-mesh.json",
+          "verdict": "NW八格完整試作／保留細節待審",
+          "note": "共用F01完整3D姿勢，首尾銜接無幾何跳位。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "RIGHT-back",
+              "label": "RIGHT-back",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V007/F01/RIGHT-back-visibility-corrected.png",
+              "sha256": "ba2f95c6d3d4e113ae691d253b7c7a6ba93337997a696dec3e3779b208a87c05",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "BODY-registered",
+              "label": "BODY-registered",
+              "image": "../evidence/experiments/R014/formal-layers/R014-V004/F01/BODY-registered.png",
+              "sha256": "8cc0d8acbb9d0ab53fd90bfee9f2bcc0e0d97f70c978ba3ce4944ba756df7884",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F08/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F08/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F08/RIGHT.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪流程與實驗",
+              "path": "../evidence/experiments/R014/WORKFLOW.md"
+            },
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R014/contracts/production-v1.json"
+            },
+            {
+              "label": "相位與實際來源序列",
+              "path": "../evidence/experiments/R014/composites/R014-V007/sequence.json"
+            },
+            {
+              "label": "本格3D／FK資料",
+              "path": "../evidence/experiments/R014/model/F08-landmarks.json"
+            },
+            {
+              "label": "精確745ms動畫APNG",
+              "path": "../evidence/experiments/R014/previews/R014-V007/NW-cycle.apng"
+            },
+            {
+              "label": "原尺寸4x2圖集",
+              "path": "../evidence/experiments/R014/composites/R014-V007/NW-spritesheet-4x2.png"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        }
+      ],
+      "preview_gif": "../evidence/experiments/R014/previews/R014-V007/NW-cycle.gif",
+      "contact_sheet": "../evidence/experiments/R014/previews/R014-V007/NW-contact-light.png"
+    }
+  },
+  "owner_acceptance": "NOT_REVIEWED"
+}

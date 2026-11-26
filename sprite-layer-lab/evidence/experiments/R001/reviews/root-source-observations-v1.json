@@ -1,0 +1,56 @@
+{
+  "reviewer_role": "root agent, not user acceptance",
+  "observed_source_attachment_points": {
+    "K01": [
+      735,
+      570
+    ],
+    "K02": [
+      670,
+      390
+    ],
+    "K03": [
+      650,
+      360
+    ]
+  },
+  "body_attachment_target": [
+    650,
+    340
+  ],
+  "point_basis": "Manual visual estimate on independently inspected source images; approximate, not measured 3D joints.",
+  "registration_transform_type": "translation_only_no_rotation_no_scaling_no_warp",
+  "translations": {
+    "K01": [
+      -85,
+      -230
+    ],
+    "K02": [
+      -20,
+      -50
+    ],
+    "K03": [
+      0,
+      -20
+    ]
+  },
+  "findings": [
+    {
+      "id": "DEFECT-001",
+      "scope": "K01",
+      "finding": "The isolated arm source did not follow the guide attachment; without registration its shoulder end floats away from the body.",
+      "original_contract_status": "FAIL_GUIDE_ADHERENCE"
+    },
+    {
+      "id": "DEFECT-002",
+      "scope": "K01 K02 K03",
+      "finding": "Projected wrist and blade-tip locations do not exactly match the original guide. Registered V002 is a new composition hypothesis, not evidence those original pose targets passed."
+    },
+    {
+      "id": "LIMIT-001",
+      "scope": "all",
+      "finding": "Static body and empty left arm isolate arm/occlusion; three key poses are not a complete natural six/eight-frame swing."
+    }
+  ],
+  "image_acceptance": "PENDING_OWNER_REVIEW"
+}

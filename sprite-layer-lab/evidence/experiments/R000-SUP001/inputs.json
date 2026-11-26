@@ -1,0 +1,22 @@
+{
+  "record_type": "selected_followup_inputs_not_full_transcript",
+  "supplement_id": "R000-SUP001",
+  "origin_kind": "PROJECT_SOURCE",
+  "origin_basis": "DOCUMENTED",
+  "sources": [
+    {"id":"SRC-008","role":"user_scope_correction","relevant_quote":"我沒有要限定一格有幾個圖層組成,最主要還是最後組合出來的正確率要拉高,我希望保留圖層以及最終組合成果"},
+    {"id":"SRC-009","role":"user_execution_authorization","relevant_quote":"可以了就建立一個產圖資料夾來實驗吧"},
+    {"id":"SRC-010","role":"user_traceability_requirement","relevant_quote":"請確定管理好,好追朔一點"},
+    {"id":"SRC-011","role":"user_style_input","relevant_quote":"產圖可以使用線稿跟色塊陰影當底來做嗎?"},
+    {"id":"SRC-012","role":"user_local_viewer_requirement","summary":"使用統一本機網頁選擇版本與方向，查看最終成果、單方向逐格圖與連續動畫，不要每個版本各一網頁。"},
+    {"id":"SRC-013","role":"user_model_provenance_requirement","relevant_quote":"另外如果能確定底層產圖的模型,也幫我紀錄資訊"},
+    {"id":"SRC-014","role":"user_execution_authorization","relevant_quote":"開始吧"},
+    {"id":"SRC-015","role":"user_source_inspection_request","relevant_quote":"產圖技能的python code應該有, 查看看?"}
+  ],
+  "adopted_constraints": [
+    "圖層數與分組按每格需要調整，不設固定三組／最少拆層目標。",
+    "最終合成正確率優先，保留所有實際圖層、遮罩、配方與各次合成。",
+    "使用同一網頁、同一資料索引檢視所有版本與方向。",
+    "分開記錄 CLI 預設模型與實際工具的底層模型，不互相推定。"
+  ]
+}

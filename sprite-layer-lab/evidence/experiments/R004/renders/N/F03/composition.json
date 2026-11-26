@@ -1,0 +1,48 @@
+{
+  "view": "N",
+  "frame": "F03",
+  "mesh_path": "model/F03-mesh.json",
+  "mesh_sha256": "4aa51e7bf1d91fa68ee2534f1a7387b95021b2b939b742bc3713295ea5d46f66",
+  "camera": "projection/camera.json",
+  "camera_sha256": "941952f88e82988e30f78f2f57aa1e22592c654e6937a6c8adea02438871f883",
+  "actual_layers": [
+    {
+      "id": "01-RIGHT-BACK",
+      "label": "01-RIGHT-BACK",
+      "image": "../evidence/experiments/R004/renders/N/F03/01-RIGHT-BACK.png",
+      "sha256": "ad596aa4dece8fce5ea558780be45138ef9fc5d2c96ec950f8871e393570dace"
+    },
+    {
+      "id": "02-BODY",
+      "label": "02-BODY",
+      "image": "../evidence/experiments/R004/renders/N/F03/02-BODY.png",
+      "sha256": "b83fa70d71ef9057cbfee975d249e3c292130df39b0019363b16416fafa90338"
+    },
+    {
+      "id": "03-RIGHT-FRONT",
+      "label": "03-RIGHT-FRONT",
+      "image": "../evidence/experiments/R004/renders/N/F03/03-RIGHT-FRONT.png",
+      "sha256": "17c0d189b75937ada60268e0b9f3373a2306ce6ba89675211f78de4c14be9c94"
+    },
+    {
+      "id": "04-LINES",
+      "label": "04-LINES",
+      "image": "../evidence/experiments/R004/renders/N/F03/04-LINES.png",
+      "sha256": "70437e05859308a8be6419cc7200221a5f79eea909c0116a115e5df85f2e63b9"
+    }
+  ],
+  "layer_rule": "Complete3D groups rendered independently; right-arm back/front masks determined per pixel by triangle-interpolated camera Z, not fixed all-direction painter order. Transparent/disjoint arm pixels assigned to back pass. Lines applied last.",
+  "anatomical_source_ids": "model/part-ids.json",
+  "final_sha256": "4fc92088cfece7c5057b514ec92667f3174ce368698228846328f669e5906dff",
+  "metrics": {
+    "view": "N",
+    "frame": "F03",
+    "recomposition_pixels_equal": true,
+    "edge_touch": false,
+    "max_projected_to_world_length_ratio": 0.998695583843873,
+    "right_arm_pixels_occluded_by_body": 77,
+    "right_arm_pixels_in_front_of_body": 59,
+    "3d_points_are_not_image_observations": true
+  },
+  "acceptance": "GEOMETRY_GUIDE_ONLY_NOT_FINAL_ART"
+}

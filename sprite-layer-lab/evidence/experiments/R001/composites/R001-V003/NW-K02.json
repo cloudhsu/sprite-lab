@@ -1,0 +1,66 @@
+{
+  "version": "R001-V003",
+  "frame": "K02",
+  "canvas": [
+    1600,
+    1600
+  ],
+  "pivot": [
+    800,
+    1480
+  ],
+  "source_contract_sha256": "c5f02634c7dd766693b57c67ace6e9d066149ee597cae30f5a2d9ac8bb95e2df",
+  "revision_contract_sha256": "c0647f7d09e0d8033df035ee57722774cd227b0852b53d9b3bddfee8c81d2e63",
+  "layers": [
+    {
+      "id": "ARM_R_WEAPON",
+      "path": "layers/R001-NW-K02-ARM-A01.png",
+      "sha256": "fbee39379639e69549fe639da122d68e015bb451bf20965c7d4a06c76ea0ba3a",
+      "translation": [
+        250,
+        245
+      ],
+      "scale": 1.0
+    },
+    {
+      "id": "BODY_WITH_EMPTY_LEFT_ARM",
+      "path": "layers/R001-BODY-A01.png",
+      "sha256": "b705c865f728511a1eed79c90a769dba24d8b1a3e4902237ce9d33b329ac943e",
+      "translation": [
+        285,
+        305
+      ],
+      "scale": 1.0
+    }
+  ],
+  "operations": [
+    {
+      "source": "ARM_R_WEAPON",
+      "mask": "masks/R001-V002/K02-rear.png",
+      "mask_sha256": "78f608450d220b7fe2de5f971ba8fcb710e9526b25fafe839540046ce73702f8"
+    },
+    {
+      "source": "BODY_WITH_EMPTY_LEFT_ARM",
+      "mask": null
+    },
+    {
+      "source": "ARM_R_WEAPON",
+      "mask": "masks/R001-V002/K02-front.png",
+      "mask_sha256": "abee7dd1a9709bbb227ea450084a4fa5b9f289de58667ba56a2189003bd07cfe"
+    }
+  ],
+  "mask_policy": "Complementary binary source-pixel partitions, alpha multiplication, source-over composition; no new hand or blade generated for front/rear.",
+  "output_sha256": "ed7e77ee3323d3ca707a09d056fb90947b54a1763748de1f2bc20488e743932e",
+  "technical_acceptance": "PENDING_REVIEW",
+  "owner_acceptance": "PENDING",
+  "origin_kind": "MODEL_EXPERIMENT",
+  "origin_basis": "DOCUMENTED",
+  "composition_method_version": "0.4",
+  "composition_method_sha256": "c996dc61d584e7df652ae0038dc662b45cbc61223f37f8c1b3fb2a4382fb093c",
+  "predecessor_recipe_sha256": "78c02ba2da7c70fce35b64bac52d637c4011f7075d9fd857d26216eaf61db010",
+  "renderer_sha256": "b74124f47add3e0c034d2119e1b91d8406d3d8d77786eb6cba75ae896a1b542c",
+  "delta_relative_to_predecessor": [
+    -15,
+    -10
+  ]
+}

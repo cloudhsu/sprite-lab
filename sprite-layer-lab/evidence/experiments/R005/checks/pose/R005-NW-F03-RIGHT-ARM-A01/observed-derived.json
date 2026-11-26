@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "case_id": "R005-NW-F03-RIGHT-ARM-A01",
+  "image": {
+    "sha256": "9b5f28a988f448b0850bc583494b91a1ff4723c8656cfe6eb2a373701665a293",
+    "width": 1254,
+    "height": 1254
+  },
+  "observer": {
+    "method": "existing_image_agent_proposal",
+    "model": null,
+    "expected_pose_seen": true
+  },
+  "joints": [
+    {
+      "name": "Rshoulder",
+      "status": "unknown",
+      "xy": null,
+      "confidence": 0.0,
+      "evidence": "取深袖近端、位於畫面下方的斜向封口區中央。布片呈長弧面，沒有關節中心標誌。 [Raw status visible_proxy retained as proxy only; not promoted to observed anatomical joint/contact.]"
+    },
+    {
+      "name": "Relbow",
+      "status": "unknown",
+      "xy": null,
+      "confidence": 0.0,
+      "evidence": "銀色護臂末端下方，深袖折向左下的彎曲處。 [Raw status visible_proxy retained as proxy only; not promoted to observed anatomical joint/contact.]"
+    },
+    {
+      "name": "Rhand",
+      "status": "visible",
+      "xy": [
+        719,
+        487
+      ],
+      "confidence": 0.8,
+      "evidence": "四指指節與腕口之間的手部主體中心，握柄穿過該拳。「Rhand」為指定節點名稱，手別另判。"
+    },
+    {
+      "name": "guard",
+      "status": "visible",
+      "xy": [
+        727,
+        429
+      ],
+      "confidence": 0.8,
+      "evidence": "護手中線與劍刃中心軸交會處。"
+    },
+    {
+      "name": "tip",
+      "status": "visible",
+      "xy": [
+        850,
+        125
+      ],
+      "confidence": 0.8,
+      "evidence": "兩條長刃緣在右上方收成的實際尖端。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Rshoulder",
+      "to": "Relbow",
+      "status": "unknown",
+      "confidence": 0,
+      "evidence": "近端深袖連到肘彎。 Endpoint anatomical position is not fully observed."
+    },
+    {
+      "from": "Relbow",
+      "to": "Rhand",
+      "status": "unknown",
+      "confidence": 0,
+      "evidence": "袖、前臂甲、腕口與拳連續。 Endpoint anatomical position is not fully observed."
+    },
+    {
+      "from": "Rhand",
+      "to": "guard",
+      "status": "visible",
+      "confidence": 0.8,
+      "evidence": "拳上方露出一小段柄，接到護手。"
+    },
+    {
+      "from": "guard",
+      "to": "tip",
+      "status": "visible",
+      "confidence": 0.8,
+      "evidence": "兩側刃緣自護手延伸到同一劍尖。"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "weapon",
+      "joint": null,
+      "status": "unknown",
+      "confidence": 0,
+      "evidence": "護手下方與拳右上緣沒有足夠獨立輪廓，可將拇指根追到拇指末端並區別虎口與食指。"
+    }
+  ]
+}

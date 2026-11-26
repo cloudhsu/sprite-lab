@@ -1,0 +1,155 @@
+{
+  "id": "R013-V001",
+  "label": "R013-V001 · 新左右鞋楦重畫／待複查",
+  "artifact_kind": "MODEL_ART_DIAGNOSTIC",
+  "status": "MODEL_TRIAL",
+  "review_ready": false,
+  "method_version": "0.16",
+  "record": "../evidence/experiments/R013/00_README.md",
+  "scene_camera": "../evidence/experiments/R004/variants/V05/projection/camera.json",
+  "models": {
+    "orchestrator": "gpt-6-luna（請求值）",
+    "tool": "image_gen__imagegen",
+    "image_model": null,
+    "note": "真實新回圖，來源可追溯；底層影像模型未公開。"
+  },
+  "directions": {
+    "NW": {
+      "status": "MODEL_TRIAL",
+      "frames": [
+        {
+          "id": "F05",
+          "phase": "NW主斬／非對稱左右鞋楦真實重畫",
+          "duration_ms": 65,
+          "image": "../evidence/experiments/R013/composites/R013-V001/NW-F05.png",
+          "composition_record": "../evidence/experiments/R013/composites/R013-V001/NW-F05.json",
+          "layers": [
+            {
+              "id": "RIGHT-ARM",
+              "label": "RIGHT-ARM @ [200, 300]",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V001/NW-F05/RIGHT-ARM.png",
+              "alpha": "../evidence/experiments/R013/formal-layers/R013-V001/NW-F05/RIGHT-ARM-alpha.png",
+              "sha256": "e4a296ab6b6db4b43a1886e02c6df934429b648bc025361222a33d2b13a1a2dc",
+              "paste_xy": [
+                200,
+                300
+              ]
+            },
+            {
+              "id": "BODY",
+              "label": "BODY @ [350, 420]",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V001/NW-F05/BODY.png",
+              "alpha": "../evidence/experiments/R013/formal-layers/R013-V001/NW-F05/BODY-alpha.png",
+              "sha256": "346a3055e1a3c8fee66fba7fae86997b6a8f707c749424cfc7eebb0cd7dbdcce",
+              "paste_xy": [
+                350,
+                420
+              ]
+            },
+            {
+              "id": "LEFT-HAND",
+              "label": "LEFT-HAND @ [383, 628]",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V001/NW-F05/LEFT-HAND.png",
+              "alpha": "../evidence/experiments/R013/formal-layers/R013-V001/NW-F05/LEFT-HAND-alpha.png",
+              "sha256": "d409801ddae8687b4d70a54c228994f6eb5e0a6d5d579c9304adcdb69a72acae",
+              "paste_xy": [
+                383,
+                628
+              ]
+            },
+            {
+              "id": "L-BOOT",
+              "label": "L-BOOT @ [370, 837]",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V001/NW-F05/L-BOOT.png",
+              "alpha": "../evidence/experiments/R013/formal-layers/R013-V001/NW-F05/L-BOOT-alpha.png",
+              "sha256": "41de62d630a1cc58a53d24f0b5364ecec76c36abc2e5f0f463b9ac0f8f1d6e93",
+              "paste_xy": [
+                370,
+                837
+              ]
+            },
+            {
+              "id": "R-BOOT",
+              "label": "R-BOOT @ [632, 895]",
+              "image": "../evidence/experiments/R013/formal-layers/R013-V001/NW-F05/R-BOOT.png",
+              "alpha": "../evidence/experiments/R013/formal-layers/R013-V001/NW-F05/R-BOOT-alpha.png",
+              "sha256": "9488391c016c498574c0a2b1f16d388700b02b68c36be96f2011b4f11168ff1f",
+              "paste_xy": [
+                632,
+                895
+              ]
+            }
+          ],
+          "verdict": "新雙靴待實圖複查／乾淨合成技術已核對",
+          "note": "原動作／雙手／軀幹在雙靴區外0像素變動；左右鞋、投影及接縫尚待審查，guide不當成品。",
+          "scene_mesh": "../evidence/experiments/R013/model/F05-asymmetric-boots.json",
+          "diagnostics": [
+            {
+              "id": "raw",
+              "label": "本次AI原始雙靴回圖",
+              "image": "../evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/raw.png"
+            },
+            {
+              "id": "boot-guide",
+              "label": "本次非對稱鞋楦靶圖／非成品",
+              "image": "../evidence/experiments/R013/guides/boot-pair-edit-target.png"
+            },
+            {
+              "id": "foot-multiview",
+              "label": "鞋楦多視角／解剖對照",
+              "image": "../evidence/experiments/R013/guides/paired-lasts-multiview.png"
+            },
+            {
+              "id": "guide-full",
+              "label": "全身3D導引／非成品",
+              "image": "../evidence/experiments/R013/guides/F05-full-guide.png"
+            },
+            {
+              "id": "registration",
+              "label": "含3D定位預覽／非成品",
+              "image": "../evidence/experiments/R013/previews/R013-V001/registration-preview-NOT-FINAL.png"
+            },
+            {
+              "id": "compare",
+              "label": "上新下舊／深淺底",
+              "image": "../evidence/experiments/R013/previews/R013-V001/new-top-old-bottom-dark-light.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪契約",
+              "path": "../evidence/experiments/R013/contracts/trial-v1.json"
+            },
+            {
+              "label": "實際提示詞",
+              "path": "../evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/prompt.txt"
+            },
+            {
+              "label": "參考順序／hash",
+              "path": "../evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/inputs.json"
+            },
+            {
+              "label": "實際呼叫結果",
+              "path": "../evidence/experiments/R013/attempts/R013-NW-F05-PAIRED-BOOTS-A01/execution.json"
+            },
+            {
+              "label": "本輪方法／紀錄",
+              "path": "../evidence/experiments/R013/00_README.md"
+            },
+            {
+              "label": "導引審查",
+              "path": "../evidence/experiments/R013/reviews/ASTRA-asymmetric-boot-guide.md"
+            },
+            {
+              "label": "來源純淨／重播／裁切旗標",
+              "path": "../evidence/experiments/R013/checks/R013-V001/clean-export-and-replay.json"
+            }
+          ]
+        }
+      ],
+      "playback_allowed": false,
+      "sequence_label": "單格試產；非完整八格",
+      "note": "只補左右鞋型；動作／雙手保留。新raw與成品都要複查後才決定是否採用。"
+    }
+  }
+}

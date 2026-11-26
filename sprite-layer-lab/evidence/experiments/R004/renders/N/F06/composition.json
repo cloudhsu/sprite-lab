@@ -1,0 +1,42 @@
+{
+  "view": "N",
+  "frame": "F06",
+  "mesh_path": "model/F06-mesh.json",
+  "mesh_sha256": "852a6da16242445f99489b36ca8bdbec0c5dafcb417c2c26f24f4d6651c3c813",
+  "camera": "projection/camera.json",
+  "camera_sha256": "941952f88e82988e30f78f2f57aa1e22592c654e6937a6c8adea02438871f883",
+  "actual_layers": [
+    {
+      "id": "01-RIGHT-BACK",
+      "label": "01-RIGHT-BACK",
+      "image": "../evidence/experiments/R004/renders/N/F06/01-RIGHT-BACK.png",
+      "sha256": "dcf333e7a5660b2058e4710678a33471b420e20f9d3050a1aa5d1d7a7e80b808"
+    },
+    {
+      "id": "02-BODY",
+      "label": "02-BODY",
+      "image": "../evidence/experiments/R004/renders/N/F06/02-BODY.png",
+      "sha256": "abecb0d1ef966963736847cd5e7234382abd70590efc8def534193197dc62d8e"
+    },
+    {
+      "id": "04-LINES",
+      "label": "04-LINES",
+      "image": "../evidence/experiments/R004/renders/N/F06/04-LINES.png",
+      "sha256": "7c9e02fde4c5345a399ee9a03fd922b15d71cd27c4cbece35a5b63fe724280aa"
+    }
+  ],
+  "layer_rule": "Complete3D groups rendered independently; right-arm back/front masks determined per pixel by triangle-interpolated camera Z, not fixed all-direction painter order. Transparent/disjoint arm pixels assigned to back pass. Lines applied last.",
+  "anatomical_source_ids": "model/part-ids.json",
+  "final_sha256": "b53198c7036aab26db817c99b4be18eae8ebf04c421790ac81103dae901209d9",
+  "metrics": {
+    "view": "N",
+    "frame": "F06",
+    "recomposition_pixels_equal": true,
+    "edge_touch": false,
+    "max_projected_to_world_length_ratio": 0.9791370624794963,
+    "right_arm_pixels_occluded_by_body": 780,
+    "right_arm_pixels_in_front_of_body": 0,
+    "3d_points_are_not_image_observations": true
+  },
+  "acceptance": "GEOMETRY_GUIDE_ONLY_NOT_FINAL_ART"
+}

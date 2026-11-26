@@ -1,0 +1,62 @@
+{
+  "calls": [
+    {
+      "role": "BODY",
+      "job": "R015-W-BODY-A01",
+      "raw_sha256": "9ce356f09f3ec97da5f07552823eb61b6bc95765777a58d0c9a5d38ec15344a2",
+      "source_call_match": true,
+      "source_provenance": {
+        "status": "EXACT_RESPONSE_SOURCE_HASH_MATCH"
+      },
+      "size": [
+        1536,
+        1024
+      ],
+      "cell": [
+        512,
+        512
+      ],
+      "inverse_uniform_scale_to512": 1.0,
+      "removed_key_pixels": 0,
+      "removed_distant_haze_pixels": 16315,
+      "haze_policy": "alpha<64 AND beyond4px of alpha>=180;retained visible RGB unchanged",
+      "helper_sha256": null,
+      "backing_image_model": null
+    },
+    {
+      "role": "RIGHT",
+      "job": "R015-W-RIGHT-A01",
+      "raw_sha256": "99d70b668ab7e97a8f62daa5ff70f439362c1a7e07b53478d187890050d7bf96",
+      "source_call_match": true,
+      "source_provenance": {
+        "status": "EXPLICIT_EVENT_AMENDMENT",
+        "amendment_path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R015\\attempts\\R015-W-RIGHT-A01\\source-provenance-amendment.json",
+        "amendment_sha256": "484a42ab1f99b7c2f3075995d35e5d4c94b952b5df312ab5cc738401c5d7f46b",
+        "reported_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-b36205fb-4843-3b62-92d8-3411db9fa180.png",
+        "verified_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-b36205fb-4843-4b62-92d8-3411db9fa180.png",
+        "reason": "Worker final JSON transcribed UUID third field3b62;actual executed byte-copy and cache filename use4b62. Original response/events/raw unchanged. Both command hashes and current exact-source hash match."
+      },
+      "size": [
+        1536,
+        1024
+      ],
+      "cell": [
+        384,
+        512
+      ],
+      "inverse_uniform_scale_to512": 1.0,
+      "removed_key_pixels": 79004,
+      "removed_distant_haze_pixels": 12700,
+      "haze_policy": "alpha<64 AND beyond4px of alpha>=180;retained visible RGB unchanged",
+      "helper_sha256": "c34732ce06a30fb2ac8aa150cd6946fdb602aca3dad063bf57d32d76744fed0f",
+      "backing_image_model": null
+    }
+  ],
+  "logical_frames": 8,
+  "unique_body_cells": 6,
+  "unique_right_cells": 7,
+  "F06_BODY": "F05",
+  "F08": "F01",
+  "fixed_cell512_crop_restored": true,
+  "no_anisotropic_scaling": true
+}

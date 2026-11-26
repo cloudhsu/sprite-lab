@@ -1,0 +1,10 @@
+{
+  "source_renderer": "build_3d_guides_v02.py",
+  "source_sha256": "73a19abf3787771a3f9daf924ce68c6d15717ec87f52ff6d1d756846a6b43436",
+  "renderer": "build_3d_guides_v03.py",
+  "renderer_sha256": "bb5f5a1fba15db108ffdb8130ca8bb2e5e4c27eb9063580a66dcd8652b3fc898",
+  "reason": "V02 rest blade nearly follows NW camera axis; true foreshortening still makes it short/hidden. Increase shared3D anatomical-right low-guard component, not pixel blade length.",
+  "delta": "F01/F08 wrist lateral0.45, normalized blade axis[.15,.80,-.58]; F07 matches guard orientation. All other frame poses preserved fromV02.",
+  "fixed": "3D bone/blade lengths,8phase themes,timings,eight yaws,pitch and global batch-framing policy. Auto-fit scale/origin may differ between variants; each variant uses one fixed scale/origin for all64 frames.",
+  "acceptance": "PENDING"
+}

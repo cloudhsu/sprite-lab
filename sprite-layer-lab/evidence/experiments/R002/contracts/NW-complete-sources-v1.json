@@ -1,0 +1,150 @@
+{
+  "id": "R002-NW-SOURCES-v1",
+  "frozen_at_utc": "2026-11-18T03:59:19.730864+00:00",
+  "method_version": "0.6",
+  "method_sha256": "be7e479e70fb72d4fdbc4456f5abe23376707abd6b1f5f0e8a277b2427148b47",
+  "style_source_sha256": "3a87bf79188edccdbe7a50acfb18f9b4db2f38c91e1d54e2012e8b7f4c373843",
+  "right_hand_anatomy_reference_sha256": "a99aca71a70e32ad9985f0d727ee57bac54935e379562bf9c815f3b4870b20a4",
+  "body_source_sha256": "b705c865f728511a1eed79c90a769dba24d8b1a3e4902237ce9d33b329ac943e",
+  "direction_authority_sha256": "5e661022d9708728010d6ea2eecb553d531fbd2fe2683000a6282dcf494e4f9d",
+  "direction": "NW",
+  "source_canvas_target": [
+    1254,
+    1254
+  ],
+  "final_body_shoulder_target": [
+    650,
+    340
+  ],
+  "complete_source_local_shoulder_design": [
+    900,
+    600
+  ],
+  "frames": [
+    {
+      "id": "K01",
+      "phase": "蓄勢／胸前遠側舉劍",
+      "elbow": [
+        970,
+        771
+      ],
+      "wrist": [
+        851,
+        666
+      ],
+      "grip": [
+        824,
+        602
+      ],
+      "guard": [
+        822,
+        577
+      ],
+      "tip": [
+        972,
+        172
+      ],
+      "duration_ms": 200,
+      "shoulder": [
+        900,
+        600
+      ],
+      "designed_lengths_px": {
+        "upper": 184.77283350103176,
+        "forearm": 158.70097668256489,
+        "wrist_to_grip": 69.46221994724903,
+        "blade": 431.88540146663905
+      },
+      "guide_path": "guides/K01-complete-source-v2.png",
+      "guide_sha256": "fb0ade18052d456f719272c30a984f422badd6c4128d86f9b6d9cd44b7a992ef"
+    },
+    {
+      "id": "K02",
+      "phase": "主斬／胸前向左上",
+      "elbow": [
+        855,
+        780
+      ],
+      "wrist": [
+        705,
+        725
+      ],
+      "grip": [
+        635,
+        705
+      ],
+      "guard": [
+        605,
+        690
+      ],
+      "tip": [
+        185,
+        600
+      ],
+      "duration_ms": 110,
+      "shoulder": [
+        900,
+        600
+      ],
+      "designed_lengths_px": {
+        "upper": 185.53975315279473,
+        "forearm": 159.76545308670458,
+        "wrist_to_grip": 72.80109889280519,
+        "blade": 429.53463189829057
+      },
+      "guide_path": "guides/K02-complete-source-v2.png",
+      "guide_sha256": "cbbda35d87dd13b30db6f81712c23174a33d2b4e2a135514a4f6676721ec81a1"
+    },
+    {
+      "id": "K03",
+      "phase": "隨揮／遠側向左下",
+      "elbow": [
+        855,
+        780
+      ],
+      "wrist": [
+        695,
+        785
+      ],
+      "grip": [
+        625,
+        795
+      ],
+      "guard": [
+        590,
+        810
+      ],
+      "tip": [
+        195,
+        975
+      ],
+      "duration_ms": 240,
+      "shoulder": [
+        900,
+        600
+      ],
+      "designed_lengths_px": {
+        "upper": 185.53975315279473,
+        "forearm": 160.0781059358212,
+        "wrist_to_grip": 70.71067811865476,
+        "blade": 428.07709586007985
+      },
+      "guide_path": "guides/K03-complete-source-v2.png",
+      "guide_sha256": "52a4eee1cbf56a91ae4439498b8a98a4e965e5b6dda7d979e1cf5a90bae99331"
+    }
+  ],
+  "source_metrics": "Design values are guides, not observed generated landmarks. Independently measure actual hand, upper arm, forearm and complete blade before any body overlay.",
+  "physical_depth": "The character faces upper-left, visible surface is the back. Entire right arm and sword work on the chest-facing far side; body/near empty left arm are composited afterward. No arbitrary horizontal foreground limb mask.",
+  "hand_view": "Use A04 to preserve right-hand anatomy, not its front-facing body pose. In the working source, preserve palm-side identity while physically rotating the wrist; do not mirror the hand.",
+  "stack_bottom_to_top": [
+    "RIGHT_ARM_HAND_SWORD",
+    "BODY_WITH_NEAR_EMPTY_LEFT_ARM"
+  ],
+  "unoccluded_diagnostics_required": true,
+  "new_source_call_budget": 3,
+  "targeted_regeneration_limit": 2,
+  "owner_acceptance": "PENDING",
+  "original_failed_round": "R001",
+  "origin_kind": "PROJECT_SOURCE",
+  "origin_basis": "DOCUMENTED"
+}

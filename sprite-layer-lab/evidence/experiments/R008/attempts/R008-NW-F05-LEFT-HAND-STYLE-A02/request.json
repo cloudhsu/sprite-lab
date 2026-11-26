@@ -1,0 +1,61 @@
+{
+  "attempt_id": "R008-NW-F05-LEFT-HAND-STYLE-A02",
+  "round_id": "R008",
+  "session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "requested_model": "gpt-6-luna",
+  "argv": [
+    "C:\\Users\\cloud_hsu\\AppData\\Roaming\\npm\\node_modules\\@openai\\codex\\node_modules\\@openai\\codex-win32-x64\\vendor\\x86_64-pc-windows-msvc\\bin\\codex.exe",
+    "exec",
+    "resume",
+    "-m",
+    "gpt-6-luna",
+    "--json",
+    "--skip-git-repo-check",
+    "-o",
+    "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R008\\attempts\\R008-NW-F05-LEFT-HAND-STYLE-A02\\response.txt",
+    "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+    "-"
+  ],
+  "authored_prompt_sha256": "edf227aad02d89b5279199d327ee400758d614253ea38850eb227bf9ba561e96",
+  "submitted_wrapper_sha256": "dcab64ab5c59ad0de46535468484983410cd56c6e7c766eec2a501313d6e7053",
+  "requested_image_calls": 1,
+  "start_utc": "2026-11-18T10:19:34.866692+00:00",
+  "backing_image_model": null,
+  "inputs": {
+    "scope": "LOCAL_STYLE_ONLY_ON_VERIFIED_LEFT",
+    "frame": "F05",
+    "part": "LEFT-HAND-STYLE",
+    "ordered_references": [
+      {
+        "role": "Only edit target,verifiedLEFT from actualA01;not a new anatomy reference",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R008\\inputs\\A01-hand-style-edit-target.png",
+        "sha256": "41419fc5f84a5a0c9385437624233a475d598ef9c15bf679f994c78e28d1b30f"
+      }
+    ],
+    "source_full_BODY": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R008\\attempts\\R008-NW-F05-BODY-A01\\raw.png",
+    "source_full_BODY_sha256": "b5da2232437440cfe6498bb7ba71aa57749ed5facb46162ca88308574c6e5c76",
+    "source_crop_xyxy": [
+      230,
+      520,
+      454,
+      744
+    ],
+    "crop_target_size": [
+      1254,
+      1254
+    ],
+    "mapping_to_source": "Uniform inverse of1254/224 enlargement;no rotation/mirror. OnlyinnerhandROIisadopted.",
+    "source_replacement_roi_xyxy": [
+      277,
+      565,
+      410,
+      683
+    ],
+    "not_a_final_candidate": true,
+    "prior_issues_retained": [
+      "RAW_BODY_SCALE_FAIL",
+      "RETAINED_RIGHT_WEAPON_AXIS_REVIEW"
+    ]
+  },
+  "runner_sha256": "c8e171f7233b1502a43169b97cbffff8ecf4409de10c5e32b1e06ae35aa0b66f"
+}

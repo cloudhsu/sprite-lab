@@ -1,0 +1,63 @@
+{
+  "attempt_id": "R008-NW-F05-BODY-A01",
+  "round_id": "R008",
+  "session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "requested_model": "gpt-6-luna",
+  "argv": [
+    "C:\\Users\\cloud_hsu\\AppData\\Roaming\\npm\\node_modules\\@openai\\codex\\node_modules\\@openai\\codex-win32-x64\\vendor\\x86_64-pc-windows-msvc\\bin\\codex.exe",
+    "exec",
+    "resume",
+    "-m",
+    "gpt-6-luna",
+    "--json",
+    "--skip-git-repo-check",
+    "-o",
+    "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R008\\attempts\\R008-NW-F05-BODY-A01\\response.txt",
+    "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+    "-"
+  ],
+  "authored_prompt_sha256": "11ed477732d6bbab39a70688ac82aa695ae3b2e35d73b0a1d3e07370f3babe0a",
+  "submitted_wrapper_sha256": "86c53ae8280ccb5dee996c4397a53c27498595a651ab015013eb5f98a19e2582",
+  "requested_image_calls": 1,
+  "start_utc": "2026-11-18T10:04:54.112005+00:00",
+  "backing_image_model": null,
+  "inputs": {
+    "frame": "F05",
+    "direction": "NW",
+    "part": "BODY",
+    "prompt_version": "v3.1 articulated-left-arm trial",
+    "base_prompt_sha256": "636f36ce27aa92e179fa5df93aa1e4d19b4c606b3157d5f8ab66406ab328f045",
+    "ordered_references": [
+      {
+        "role": "Image1 / BODY edit target",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R008\\guide-variants\\V02\\guides\\F05-BODY-target.png",
+        "sha256": "fcd67864959eba241b5bdba3771a02044339e120a75eaf6ab27d8bf93c275ca4"
+      },
+      {
+        "role": "Image2 / same-camera LEFT hand detail",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R008\\guide-variants\\V02\\guides\\LEFT-hand-NW-detail.png",
+        "sha256": "7dc7da9326d8bdd6269a79e12f1205ba37cc5b27b7ac563eaab991fa88c1ca83"
+      },
+      {
+        "role": "Image3 / same LEFT arm pose multi-view",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R008\\guide-variants\\V02\\guides\\LEFT-arm-multiview.png",
+        "sha256": "9af4148978694b932d4c014c363404818eca7df417d9311d3ea9dab439b0f46f"
+      },
+      {
+        "role": "Image4 / material-only atlas",
+        "path": "D:\\Cloud\\image_test\\sprite-layer-lab\\evidence\\experiments\\R008\\inputs\\material-only-atlas.png",
+        "sha256": "a9a94527133097bd62dd6e6b864540f5006121fb6f80ffefab084521788df326"
+      }
+    ],
+    "hand_model": "V02 forward from anatomical rest",
+    "root_cause_change": "New detailed hand and reachable small-rotation construction plus prompt;not a prompt-only controlled attribution.",
+    "scope": "MODEL_TRIAL_ONLY; no automatic final candidate acceptance",
+    "expected_size": [
+      1254,
+      1254
+    ],
+    "retained_prior_right_arm_source": "R006-A-NW-F05-RIGHT-ARM-A01",
+    "prior_right_arm_weapon_axis": "REVIEW;not solved by this BODY trial"
+  },
+  "runner_sha256": "c8e171f7233b1502a43169b97cbffff8ecf4409de10c5e32b1e06ae35aa0b66f"
+}

@@ -1,0 +1,48 @@
+{
+  "view": "S",
+  "frame": "F05",
+  "mesh_path": "model/F05-mesh.json",
+  "mesh_sha256": "47cfb4404d370fdad0b5f412e0fbc715f5a197f155dcc998cce9f291cd673296",
+  "camera": "projection/camera.json",
+  "camera_sha256": "941952f88e82988e30f78f2f57aa1e22592c654e6937a6c8adea02438871f883",
+  "actual_layers": [
+    {
+      "id": "01-RIGHT-BACK",
+      "label": "01-RIGHT-BACK",
+      "image": "../evidence/experiments/R004/renders/S/F05/01-RIGHT-BACK.png",
+      "sha256": "cea1878b7b69f2740791994947ffded3b80ade95f9dc07a89696207a5d2154b7"
+    },
+    {
+      "id": "02-BODY",
+      "label": "02-BODY",
+      "image": "../evidence/experiments/R004/renders/S/F05/02-BODY.png",
+      "sha256": "372afa30916d59bf365bd5cc14d9741c8c8273427e81c27060043af7a65988ac"
+    },
+    {
+      "id": "03-RIGHT-FRONT",
+      "label": "03-RIGHT-FRONT",
+      "image": "../evidence/experiments/R004/renders/S/F05/03-RIGHT-FRONT.png",
+      "sha256": "9e7fd4283b9d6296450ecee01108383f6e2942a9ce37170cde9aff692348504f"
+    },
+    {
+      "id": "04-LINES",
+      "label": "04-LINES",
+      "image": "../evidence/experiments/R004/renders/S/F05/04-LINES.png",
+      "sha256": "71df901a28185d76cbbfefd3f64fecbffe4fec11a74249e3ed10b163489be4d3"
+    }
+  ],
+  "layer_rule": "Complete3D groups rendered independently; right-arm back/front masks determined per pixel by triangle-interpolated camera Z, not fixed all-direction painter order. Transparent/disjoint arm pixels assigned to back pass. Lines applied last.",
+  "anatomical_source_ids": "model/part-ids.json",
+  "final_sha256": "e75355158e7c6aec830662cc662f6dd50aaac1bae887604b8c80fa3dd33305d0",
+  "metrics": {
+    "view": "S",
+    "frame": "F05",
+    "recomposition_pixels_equal": true,
+    "edge_touch": false,
+    "max_projected_to_world_length_ratio": 0.9502869583212062,
+    "right_arm_pixels_occluded_by_body": 38,
+    "right_arm_pixels_in_front_of_body": 492,
+    "3d_points_are_not_image_observations": true
+  },
+  "acceptance": "GEOMETRY_GUIDE_ONLY_NOT_FINAL_ART"
+}

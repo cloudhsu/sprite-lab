@@ -1,0 +1,59 @@
+{
+  "baseline_atlas_calls": [
+    {
+      "role": "BODY",
+      "job": "R015-N-BODY-A01",
+      "raw_sha256": "172e860d89de84b028f170d8518b3cb1776fe4903a76174f5654d9c68eddb2f8",
+      "source_call_match": true,
+      "source_provenance": {
+        "status": "EXACT_RESPONSE_SOURCE_HASH_MATCH"
+      },
+      "size": [
+        1536,
+        1024
+      ],
+      "cell": [
+        512,
+        512
+      ],
+      "inverse_uniform_scale_to512": 1.0,
+      "removed_key_pixels": 0,
+      "removed_distant_haze_pixels": 73245,
+      "haze_policy": "alpha<64 AND beyond4px of alpha>=180;retained visible RGB unchanged",
+      "helper_sha256": null,
+      "backing_image_model": null
+    },
+    {
+      "role": "RIGHT",
+      "job": "R015-N-RIGHT-A01",
+      "raw_sha256": "c15cf225fe6de1ade480acd8f51e57bab07f68fd5dd2238fb8f67c38943a73da",
+      "source_call_match": true,
+      "source_provenance": {
+        "status": "EXACT_RESPONSE_SOURCE_HASH_MATCH"
+      },
+      "size": [
+        1536,
+        1024
+      ],
+      "cell": [
+        384,
+        512
+      ],
+      "inverse_uniform_scale_to512": 1.0,
+      "removed_key_pixels": 105916,
+      "removed_distant_haze_pixels": 14870,
+      "haze_policy": "alpha<64 AND beyond4px of alpha>=180;retained visible RGB unchanged",
+      "helper_sha256": "c34732ce06a30fb2ac8aa150cd6946fdb602aca3dad063bf57d32d76744fed0f",
+      "backing_image_model": null
+    }
+  ],
+  "additional_source_override_contract": "evidence/experiments/R015/contracts/adopted-source-overrides-N-v2.json",
+  "logical_frames": 8,
+  "baseline_body_cells": 6,
+  "baseline_right_cells": 7,
+  "F06_BODY": "F05",
+  "F08": "F01",
+  "fixed_cell512_crop_restored": true,
+  "no_anisotropic_scaling": true,
+  "new_image_calls_in_this_process": 0
+}

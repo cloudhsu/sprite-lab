@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>揮劍分層實驗室</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div><p class="eyebrow">SPRITE LAYER LAB / LOCAL REVIEW</p><h1>揮劍分層實驗室</h1><p class="subtitle">同一個入口，檢視每個方向、每一格，以及它的來源。</p></div>
+    <a class="text-link" href="../00_START_HERE.md" target="_blank" rel="noopener">實驗紀錄 ↗</a>
+  </header>
+  <main>
+    <section class="toolbar" aria-label="選擇實驗">
+      <label class="version-control">實驗版本<select id="version"></select></label>
+      <div><span class="control-label">方向</span><div id="directions" class="directions" role="group" aria-label="方向"></div></div>
+      <button id="refresh" class="secondary">重新讀取資料</button>
+    </section>
+    <section class="context"><span id="status" class="badge">讀取中</span><p id="context-note"></p><a id="record-link" target="_blank" rel="noopener">本輪紀錄 ↗</a></section>
+    <p id="direction-layer-note" class="muted" aria-live="polite"></p>
+    <div id="error" class="error" role="alert" hidden></div>
+    <div class="review-grid">
+      <section class="panel animation-panel">
+        <div class="panel-heading"><div><p class="eyebrow">MOTION</p><h2>連續動作</h2></div><div><span id="motion-kind" class="muted"></span><div class="source-links"><a id="gif-link" hidden target="_blank" rel="noopener">GIF ↗</a><a id="contact-link" hidden target="_blank" rel="noopener">逐格總覽 ↗</a></div></div></div>
+        <div id="animation-stage" class="stage checker"><img id="animated-image" alt="連續動作目前格" hidden><div id="animation-empty" class="empty"><span class="empty-symbol">＋</span><strong>等待合成成果</strong><p>產出後會在這裡播放，未完成格不補假圖。</p></div><span id="animation-counter" class="stage-label"></span></div>
+        <div class="playback"><button id="previous" class="icon-button" aria-label="上一格">←</button><button id="play" class="primary" disabled>播放</button><button id="next" class="icon-button" aria-label="下一格">→</button><label>速度<select id="speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select></label><label>背景<select id="background"><option value="checker">透明格</option><option value="light">淺色</option><option value="dark">深色</option></select></label></div>
+        <label class="scrubber-label">逐格定位<input id="scrubber" type="range" min="0" max="0" value="0" disabled></label>
+      </section>
+      <section class="panel final-panel">
+        <div class="panel-heading"><div><p class="eyebrow">COMPOSITE</p><h2 id="final-title">最終合成圖</h2></div><a id="download" hidden target="_blank" rel="noopener">開啟原圖 ↗</a></div>
+        <label class="inspection-row">檢視階段<select id="inspection" disabled><option value="final">最終合成</option></select></label>
+        <div id="final-stage" class="stage checker"><img id="final-image" alt="選取格的最終合成圖" hidden><div id="final-empty" class="empty"><span class="empty-symbol">▧</span><strong>尚未產出</strong><p>原始圖層與最終合成會分開保留。</p></div></div>
+        <div class="frame-info"><strong id="frame-name">—</strong><span id="frame-detail" class="muted"></span></div>
+      </section>
+    </div>
+    <section class="panel strip-panel"><div class="panel-heading"><div><p class="eyebrow">FRAME BY FRAME</p><h2>這個方向的逐格圖</h2></div><span id="frame-total" class="muted">0 格</span></div><div id="filmstrip" class="filmstrip"><p class="muted">等待該方向的實際完成格。</p></div></section>
+    <section class="panel provenance-panel"><div class="panel-heading"><div><p class="eyebrow">LAYERS & PROVENANCE</p><h2>來源圖層與追溯</h2></div><a id="composition-record" hidden target="_blank" rel="noopener">合成配方 ↗</a></div><p id="layer-note" class="muted">每格依需要拆層，不限制層數；這裡只列實際使用的來源。</p><div id="layers" class="layers"></div><div id="source-links" class="source-links"></div></section>
+    <section class="panel reference-panel" id="reference-panel" hidden><div class="panel-heading"><div><p class="eyebrow">REFERENCE</p><h2>校準參考與未遮擋部件</h2></div><span class="muted">參考圖不計為完成動畫格</span></div><a id="reference-link" target="_blank" rel="noopener"><img id="reference-image" alt="本輪角色與畫風參考"></a><p id="reference-note" class="muted"></p><div id="reference-details" class="layers"></div></section>
+    <footer><p id="model-note">代理與底層產圖模型資訊讀取中。</p><p>網頁是實驗資料的檢視。選取圖片與播放動畫不等同於接受該版本。</p></footer>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>

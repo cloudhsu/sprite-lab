@@ -1,0 +1,90 @@
+{
+  "observer": "Astra",
+  "scope": "R009 NW/F05 only. Final boot-style sample, not approval of remaining frames.",
+  "visual_review": {
+    "style": "IMPROVED",
+    "style_evidence": "鞋頭圓起，厚磚狀直壁和矩形折角消失，踝褶、鞋面和鞋底有可追的過渡。",
+    "lower_leg_and_foot": "前脛接近直立、後脛斜向右下，腳尖皆朝畫面左。兩靴底投影斜度變平，後靴尤其明顯。單一圖無法還原實際足骨方向及承重。",
+    "composite": "舊方角已清除，踝口相接，足周無可見矩形殘塊。後脛外側混合帶在 y896–900 有很短的半透明折線。alpha>128 的外緣由 x707 到 x704，約3 px階差，原尺寸不醒目。",
+    "pose": "雙靴 ROI 之外 RGBA 差異為零，持劍／空手、上身與上腿的可見動作維持。"
+  },
+  "measurement": {
+    "local_surface_source": "相同1254雙靴圖，alpha>=160。固定x採足底下緣、固定y採脛部橫截面；不使用全靴最低點推定地面；前後靴的代理 y 不可互相比作同一地平面。",
+    "native_per_sheet_pixel": 0.28708133971291866,
+    "raw_targets_and_measurements": [
+      [
+        "inputs/boot-edit-target.png",
+        "3fd708dabd708b23a26e895f51e5b2a5058405fb76fd01a2b32dec6b12d9dff5",
+        {
+          "L": {
+            "distal_shin_cross_section": [
+              255,
+              385,
+              495
+            ],
+            "outsole_lower_edge_y_by_sheet_x": {
+              "198": 664,
+              "240": 686,
+              "282": 712
+            }
+          },
+          "R": {
+            "distal_shin_cross_section": [
+              825,
+              992,
+              550
+            ],
+            "outsole_lower_edge_y_by_sheet_x": {
+              "848": 737,
+              "890": 758,
+              "932": 777
+            }
+          }
+        }
+      ],
+      [
+        "attempts/R009-NW-F05-BOOT-STYLE-A01/raw.png",
+        "e4d6ada0eebe8b1692cf9d12165d1a4e1e7e1cc4f741a1d8a6815b01fc93c3a0",
+        {
+          "L": {
+            "distal_shin_cross_section": [
+              259,
+              378,
+              495
+            ],
+            "outsole_lower_edge_y_by_sheet_x": {
+              "198": 661,
+              "240": 664,
+              "282": 684
+            }
+          },
+          "R": {
+            "distal_shin_cross_section": [
+              830,
+              979,
+              550
+            ],
+            "outsole_lower_edge_y_by_sheet_x": {
+              "848": 747,
+              "890": 748,
+              "932": 745
+            }
+          }
+        }
+      ]
+    ],
+    "midsole_y_delta_frame_px": {
+      "L": -6.32,
+      "R": -2.87
+    },
+    "distal_shin_section_center_x_delta_frame_px": {
+      "L": -0.43,
+      "R": -1.15
+    },
+    "registered_final_sha256": "9fd9a3355e67a828adf093e866c233a94f320e872cb0a1de881c0c857246a59c",
+    "final_rgba_changed_outside_boot_rois": 0,
+    "final_rgba_changed_inside_boot_rois": 9238
+  },
+  "user_review": "NOT_REVIEWED",
+  "verdict": "STYLE_IMPROVED_WITH_PROJECTED_SOLE_DRIFT_AND_MINOR_SHIN_BLEND_SEAM"
+}

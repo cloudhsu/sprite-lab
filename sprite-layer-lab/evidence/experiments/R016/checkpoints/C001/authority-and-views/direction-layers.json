@@ -1,0 +1,17 @@
+{
+  "record_type":"project_direction_specific_layer_authority",
+  "version":"0.1",
+  "order_convention":"source-over composition, array is bottom to top",
+  "source_ref":"evidence/experiments/R002/feedback.json#FB-024",
+  "directions":{
+    "N":{"status":"NOT_VERIFIED","default_order":null},
+    "NE":{"status":"NOT_VERIFIED","default_order":null},
+    "E":{"status":"NOT_VERIFIED","default_order":null},
+    "SE":{"status":"OWNER_CONFIRMED_DEFAULT","default_order":["BODY","RIGHT_ARM_HAND_SWORD"],"note":"Near-side weapon arm is applied after the body for the specified camera."},
+    "S":{"status":"NOT_VERIFIED","default_order":null},
+    "SW":{"status":"NOT_VERIFIED","default_order":null},
+    "W":{"status":"NOT_VERIFIED","default_order":null},
+    "NW":{"status":"OWNER_CONFIRMED_DEFAULT","default_order":["RIGHT_ARM_HAND_SWORD","BODY"],"note":"The far-side weapon arm works on the character's chest side, not across the visible back. Body and near-side left arm occlude it. Preserve the complete unoccluded source."}
+  },
+  "exceptions":"A later pose-specific split requires independently justified depth evidence. Do not invent a front segment merely to show the hand or a full-length blade."
+}

@@ -1,0 +1,27 @@
+Continue the existing raw-image executor role. Generate exactly ONE raw image using the actual built-in image-generation tool. The image prompt below is authored by the root: submit it verbatim. Inspect only its explicitly supplied image references. Do not reuse previous incorrect hand pictures as anatomy references. No other agents, external paid services, configuration changes, Git changes, cleanup, composition or extra variants. Request genuine transparent output. Save or byte-copy only this exact call result to D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R014\attempts\R014-NW-RIGHT-ATLAS-A01\raw.png. Preserve all raw pixels, dimensions and alpha. Prefer a tool-returned output_hint/artifact path, never a global/latest PNG. If output-to-call mapping is unknown, report UNKNOWN and stop without another call. Return JSON containing actual_submitted_prompt, tool_call_identity, raw_source, raw_destination, dimensions, alpha, exact_backing_image_model_if_exposed (null if unavailable), and limits. Do not print image base64.
+
+AUTHORED PROMPT (VERBATIM):
+Same silver-white layered short hair,navy fitted short coat with pale-gray edging,gray shoulder plates and gray forearm bracers,brown belt,dark trousers and fitted leather boots. Crisp dark line art,complete flat fills,two-step cel shading,consistent light and finish. Anatomical RIGHT is the sword hand;anatomical LEFT is always the empty hand.
+
+Use case: sketch-to-render.
+Create ONE transparent PNG,1536x1024,exactly3columns by2rows of512x512 cells. The first image is an EDIT TARGET,not a loose concept. Retain each cell's original empty margins,subject scale,absolute positions and camera. Do not enlarge small figures to fill cells. Do not rearrange,shift,crop,mirror,rotate or independently normalize any cell. No dividers,labels,reference panels,floor,checkerboard,cast shadows,glow or slash trail. All six cells belong to ONE NW attack animation,not six different characters.
+Camera is the target's fixed orthographic30degree elevated NW back-three-quarter view. Match the real target projections and foreshortening,not the screen side inferred from names. Render organic2D clothing/anatomy,not the low-poly proxy. Preserve subject proportion and costume finish across the six cells. Image2 is the existing F05 sprite for IDENTITY/MATERIAL/LINE STYLE only,not its pose. Keep the target phase in every cell.
+
+Cell order left-to-right,top-to-bottom:
+1: F01;RIGHT=sword side,LEFT=empty side;neutral guard,RIGHT fist at hip and sword hanging vertically down;left hand relaxed low.
+2: F02;RIGHT=sword side,LEFT=empty side;raise RIGHT fist to side of head;right elbow bent sideways;left balancing hand slightly raised.
+3: F03;RIGHT=sword side,LEFT=empty side;RIGHT hand and guard above crown of head,raised elbow;torso wound up;blade points upward.
+4: F04;RIGHT=sword side,LEFT=empty side;LEFT foot lifts forward toe slightly up;RIGHT sword begins overhead forward cut,hand high.
+5: F06;RIGHT=sword side,LEFT=empty side;hold LEFT lead lunge,RIGHT hand and sword continue forward-down;left arm balances.
+6: F07;RIGHT=sword side,LEFT=empty side;LEFT foot retracting with slight toe lift,hips rise;RIGHT fist returns to side,sword vertical down.
+
+OUTPUT SCOPE: six COMPLETE anatomicalRIGHT upper sleeves,elbows,GRAY forearm bracers,RIGHT gripping hands and complete swords. No head,torso,legs,left arm,shoulder armor or effects. These isolated full sources will later be hidden behind the BODY where geometrically correct;do NOT cut off or shorten hidden portions now.
+RIGHT GRIP: Image3 is only an anatomicalRIGHT hand thumb-root/thenar/finger-wrap reference,not its palm-facing camera or vertical blade. Rotate the right anatomy naturally to each target grip,never mirror it. The four fingers wrap the handle,thumb opposes them,and wrist continues the bracer. Do not rotate the palm merely to expose the thumb.
+SWORD: pommel,handle,guard center and blade form ONE rigid straight sword,all central axes collinear in EVERY CELL. Grip wraps that fixed handle. Do not attach a vertical handle to a diagonal blade. Preserve full source blade length even when it will later be occluded. F01/F07 point straight down in world space without outward flaring;F02/F03/F04 lift through the given distinct positions;F06 points forward-down after the cut.
+
+EXACT ORDERED INPUTS:
+Image1 [EDIT_TARGET_FIXED_3x2_ATLAS]: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R014\guides\RIGHT-six-phase-atlas.png
+Image2 [IDENTITY_STYLE_ONLY_NOT_POSE]: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R013\composites\R013-V003\NW-F05.png
+Image3 [ANATOMICAL_RIGHT_GRIP_ONLY_NOT_VIEW_OR_SWORD_AXIS]: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R002\previews\RIGHT-A04-hand-detail.png
+
+Inspect only these supplied images. Exactly ONE new transparent raw PNG;no composition or additional variants.

@@ -1,0 +1,17 @@
+Continue the existing raw-image executor role. Generate exactly ONE raw image using the actual built-in image-generation tool. The image prompt below is authored by the root: submit it verbatim. Inspect only its explicitly supplied image references. Do not reuse previous incorrect hand pictures as anatomy references. No other agents, external paid services, configuration changes, Git changes, cleanup, composition or extra variants. Request genuine transparent output. Save or byte-copy only this exact call result to D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R009\attempts\R009-NW-F05-BOOT-STYLE-A02\raw.png. Preserve all raw pixels, dimensions and alpha. Prefer a tool-returned output_hint/artifact path, never a global/latest PNG. If output-to-call mapping is unknown, report UNKNOWN and stop without another call. Return JSON containing actual_submitted_prompt, tool_call_identity, raw_source, raw_destination, dimensions, alpha, exact_backing_image_model_if_exposed (null if unavailable), and limits. Do not print image base64.
+
+AUTHORED PROMPT (VERBATIM):
+NW F05: leading anatomicalLEFT foot in left tile,rear anatomicalRIGHT foot in right tile.No hands or weapons.
+Same dark fitted leather boots,clean2D outlined game art,flat colors and two-step cel shading.
+Use case: precise-object-edit.
+Image1 EDIT TARGET: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R009\attempts\R009-NW-F05-BOOT-STYLE-A01\raw.png
+Image2 POSITION/PROJECTION GUIDE ONLY: D:\Cloud\image_test\sprite-layer-lab\evidence\experiments\R009\inputs\sole-and-shin-position-guide.png
+
+Image1 already has the desired rounded leather toes,natural ankle folds and modest thin soles. KEEP that organic style. Its remaining error is that the boot sole projection became too flat and the front sole rose. Correct the two boot fragments back to the original NW30degree oblique view using Image2's shin-centre and sole-edge samples. The heel and sole should recede diagonally,not become horizontal side-view feet. Show the appropriate upper vamp/instep planes of this oblique view. Keep both current tile origins,scale and calf top cuts;do not recenter or fill the unused canvas.
+
+All coordinates are in the1254x1254 sheet:
+L tile: sole edge samples [[210, 670], [280, 712], [350, 717]]; shin-centre samples [[347.5, 380], [330.5, 450]].
+R tile: sole edge samples [[840, 733], [920, 771], [1000, 776]]; shin-centre samples [[797.0, 400], [887.0, 520]].
+The teal guide points describe the intended sole plane position and slant;the brown points fix the shin placement. New curved contours need not hit every old box-corner pixel,but maintain this overall oblique sole slant,foot facing and mid-sole position. The original block shape is NOT requested. Do not change the upper calves or lunge geometry to make the shoes fit. Do not use a different reference camera. Do not mirror the tiles,rotate both feet to horizontal,add body parts or exaggerate boot size.
+
+Output exactly one1254x1254 RGBA sheet with the same two partial lower legs,real transparency and no other art. None of Image2's marks,numbers,lines,colors or background belongs in the result. No square brick soles,no cube toes,no floor/shadow,no text or labels. This is the final bounded repair attempt for this test;preserve the natural art and correct only the projection/position.
