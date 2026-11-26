@@ -1,5 +1,9 @@
 # 近期精靈圖實驗日誌：Facebook／Threads素材包
 
+2026-11-26 追加：使用者在對話中確認「順便幫我紀錄一下,我發文發了三篇」「01-03發了」。目前 01～03 為已發布、04～22 為草稿；[原始發布紀錄](publication-status.json)保存確認原話與紀錄時間，平台、連結、實際發文時間未提供。[可讀發布紀錄](../../../../實驗日誌_FB_Threads_20261126/發布紀錄.md)與素材包網頁、CSV、manifest 同步顯示。下文與 outcome／EV-040 描述初次製作時的草稿狀態，保留當時記錄。
+
+發布確認更新後執行 `python evidence/publications/DEVLOG-20261126/sync_publication.py`，由原始紀錄更新閱讀用投影與校驗碼，不改發文 TXT 或 PNG。完整重建在封裝 ZIP 前同步，單篇重建也會同步；日後重建不會把已發布狀態重設草稿。`finalize.py` 是初次製作的收尾腳本，後續發布維護使用同步工具，不重跑初次事件。
+
 文件ID：DEVLOG-20261126-ENTRY｜版本1｜日期2026-11-26｜維護root｜狀態DRAFT PACKAGE COMPLETE｜發布使用者決定。
 
 交付位於工作區上一層的`實驗日誌_FB_Threads_20261126`。22個主題各含`發文內容.txt`與6張1080×1350 PNG，共132張。每篇TXT包含Facebook版本、Threads主文及兩則回覆；離線index.html支援搜尋、複製及看圖。另有checked ZIP。

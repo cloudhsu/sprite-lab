@@ -1,0 +1,30 @@
+{
+  "id": "DEVLOG-20261126-PUBLICATION-CHECK",
+  "checked_at_utc": "2026-11-26T09:09:05.057271+00:00",
+  "status": "PASS",
+  "published_topics_owner_reported": [
+    1,
+    2,
+    3
+  ],
+  "remaining_drafts": 19,
+  "original_post_txt_and_png_byte_equal_initial_commit": 154,
+  "source_csv_public_csv_manifest_and_preview_consistent": true,
+  "preview_javascript_syntax": "PASS",
+  "repeat_sync_idempotent": true,
+  "checksum_entries_checked": 159,
+  "public_files": 160,
+  "post_dates_platforms_urls": "NOT_PROVIDED",
+  "external_post_verification": "NOT_RUN",
+  "new_image_calls": 0,
+  "issues_found_and_fixed": [
+    {
+      "step": "repeat_sync",
+      "observed": "IndexError on blank CSV row",
+      "cause": "Windows newline conversion doubled CSV CRLF",
+      "fix": "Write explicit newline bytes and filter empty legacy rows",
+      "recheck": "PASS"
+    }
+  ],
+  "remote_upload_verification": "NOT_YET_RUN"
+}

@@ -107,7 +107,8 @@ def audit(output: Path | None, verify_index: bool) -> dict:
     topic_folders = sorted(p for p in DIARY.iterdir() if p.is_dir())
     diary_counts = {'topics': len(topic_folders), 'texts': len(list(DIARY.glob('*/發文內容.txt'))),
                     'pngs': len(list(DIARY.glob('*/*.png'))), 'files': sum(p.is_file() for p in DIARY.rglob('*'))}
-    diary_ok = diary_counts == {'topics': 22, 'texts': 22, 'pngs': 132, 'files': 159} and not diary_failures
+    diary_ok = (all(diary_counts[key] == count for key, count in {'topics': 22, 'texts': 22, 'pngs': 132}.items())
+                and diary_entries == diary_counts['files'] - 1 and not diary_failures)
 
     required = [p.relative_to(ROOT).as_posix() for folder in [APP / 'evidence', DIARY]
                 for p in folder.rglob('*') if p.is_file() and '__pycache__' not in p.parts and p.suffix not in {'.pyc', '.pyo'}]

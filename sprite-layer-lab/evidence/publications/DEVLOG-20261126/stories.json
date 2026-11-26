@@ -1,7 +1,7 @@
 {
   "id": "DEVLOG-20261126-STORIES-v1",
   "created_utc": "2026-11-26T05:46:32.211495+00:00",
-  "status": "UNPUBLISHED_DRAFT_PACKAGE",
+  "status": "PARTIALLY_PUBLISHED_PACKAGE",
   "style_basis": "Current user wording and project developer-story preference; retrieval returned no suitable examples.",
   "counts_basis": "Python len on final literal text;420 is this package editorial ceiling,not a platform cap.",
   "roles": {
@@ -32,8 +32,8 @@
       "number": 1,
       "title": "把人物拆成圖層，是想先把問題看清楚",
       "folder": "01_把人物拆成圖層_是想先把問題看清楚",
-      "status": "draft",
-      "release_state": "NOT_PUBLISHED",
+      "status": "published",
+      "release_state": "OWNER_REPORTED_PUBLISHED",
       "facebook": "把人物拆成圖層，是想先把問題看清楚\n\n最近我和 AI 在做一個白髮劍士的 2D 精靈圖實驗。目標不只是產出一張角色圖，而是讓同一個人能從不同方向，連續做出揮劍動作。\n\n一開始最在意的，是手臂和劍被身體遮住後，還能不能維持合理的長度。直接看整張成圖，只看得到露出來的那一段，很容易把遮擋當成畫短了，修到最後反而換了手。\n\n所以我想試圖層：先把完整的持劍手臂、身體和另一隻手分開，再調位置和前後順序。不是先規定每格一定要幾層，而是看哪種拆法比較容易檢查，也比較容易修。\n\n實際做下去，整片位移確實能改善一些接點，卻不能把錯的手指、肘部接縫或不自然的身體動作一起變正確。分層只是把問題拆開，沒有讓問題自動消失。\n\n這個實驗的起點，就是先讓錯誤有地方可以被看見。後面每次怎麼改、哪裡還不行，都繼續留下來。\n\n#遊戲開發 #AI協作 #精靈圖",
       "threads": [
         "1/3 把人物拆成圖層，是想先把問題看清楚\n\n最近和 AI 做白髮劍士的 2D 精靈圖，我先想試的不是一次產完整動畫，而是把人物拆成能檢查的圖層。尤其是被身體遮住的手臂和劍，不能只看露出的部分，就判斷長度不對。",
@@ -111,14 +111,15 @@
           "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
         }
       ],
-      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 1"
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 1",
+      "publication_evidence": "PUB-001"
     },
     {
       "number": 2,
       "title": "右手持劍，怎麼還是畫成左手",
       "folder": "02_右手持劍_怎麼還是畫成左手",
-      "status": "draft",
-      "release_state": "NOT_PUBLISHED",
+      "status": "published",
+      "release_state": "OWNER_REPORTED_PUBLISHED",
       "facebook": "右手持劍，怎麼還是畫成左手\n\n右手持劍這幾個字，寫進提示詞後，事情並沒有就這樣解決。\n\n我和 AI 做精靈圖時，初期就遇到持劍手的手指方向不對。手臂好像接在右肩附近，但仔細看握柄的拇指、虎口和指節，仍然不能當作正確的右手。\n\n這也讓我更在意：人物自己的左右，和畫面上的左右，是兩件事。角色轉身之後，右手可能出現在畫面另一側；如果只用貼圖位置判斷，就會把接對位置誤當成畫對手。\n\n後來的流程才加上右手握持校準。AI 先產出可檢查的完整手臂與握柄，再看拇指根、手背和手指包住劍柄的關係，不能先藏到身體後面就算過關。\n\n校準讓問題比較有依據，但我沒有因此把後面的每張手都當成正確。來源、姿勢和視角一換，還是要重新看。\n\n#AI繪圖 #遊戲開發 #角色動畫",
       "threads": [
         "1/3 右手持劍，怎麼還是畫成左手\n\n我和 AI 做持劍角色時，真的碰過提示詞寫右手，畫出來的手指方向卻不對。手臂接到右肩，不代表握柄的手就一定是右手。",
@@ -196,14 +197,15 @@
           "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
         }
       ],
-      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 2"
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 2",
+      "publication_evidence": "PUB-001"
     },
     {
       "number": 3,
       "title": "被身體遮住的劍，不應該被量成短劍",
       "folder": "03_被身體遮住的劍_不應該被量成短劍",
-      "status": "draft",
-      "release_state": "NOT_PUBLISHED",
+      "status": "published",
+      "release_state": "OWNER_REPORTED_PUBLISHED",
       "facebook": "被身體遮住的劍，不應該被量成短劍\n\n角色背向鏡頭時，劍和手臂有一部分藏在身體後面，本來就是正常的。\n\n但在這次 AI 精靈圖實驗裡，這件事會連帶影響檢查。如果把最終圖片裡露出的刀刃，直接當成整把劍的長度，就可能要求模型把劍拉長，或把手搬到不該出現的位置。\n\n所以我要求的是先有完整的手臂與劍，再由圖層去表達遮擋。完整來源負責回答長度和比例，合成圖負責回答這個角度實際看得到多少。\n\n兩張圖要分開留。當成圖只露一小段時，還能回頭確認原本的來源，不必憑看得到的那一截猜整把劍。\n\n這個方法讓我比較能分辨，眼前是來源真的畫短，還是只是被遮住。不過，保留完整來源本身也不是解剖證明，原圖的比例仍然需要檢查。\n\n#精靈圖 #AI協作 #遊戲美術",
       "threads": [
         "1/3 被身體遮住的劍，不應該被量成短劍\n\n這次和 AI 做背向鏡頭的精靈圖，有個檢查問題很容易被忽略：只露出半截劍，不代表模型只畫了半把劍。",
@@ -286,7 +288,8 @@
           "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
         }
       ],
-      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 3"
+      "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 3",
+      "publication_evidence": "PUB-001"
     },
     {
       "number": 4,
@@ -2576,5 +2579,6 @@
       ],
       "rebuild_command": "python evidence/publications/DEVLOG-20261126/build.py --story 22"
     }
-  ]
+  ],
+  "publication_register": "publication-status.json"
 }

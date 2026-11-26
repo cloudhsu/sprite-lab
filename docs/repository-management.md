@@ -39,3 +39,7 @@
 初次提交前執行 `python tools/repository_audit.py --verify-index --output docs/repository-import-20261126/audit.json`，逐檔比較工作檔原始位元組與實際 Git index blob，證明沒有因匯入而換行轉換；報告不包含自身。報告保存為本次收據，後續核對預設只印結果，不覆寫原收據。
 
 之後新增實驗時沿用原本的輪次、attempt、workflow-events、封存及 amendment 規則，Git commit 是額外的整體版本點，不能取代逐步記錄、不能代替使用者驗收。歷史的「當時尚未建立 Git」敘述維持原意，本文件補記本次納管。推送後另以遠端 ref 及本機 HEAD 比較確認交付，沒有推送成功前不宣稱遠端封存完成。
+
+## 首次提交後的發布確認
+
+使用者另確認 01～03 篇已發布。以 `publication-status.json` 保存原話與紀錄時間，日誌資料夾新增 `發布紀錄.md`，並同步網頁、主題目錄與 manifest；未推定平台、連結、實際發文時間或貼出的最終版本。初次匯入收據與製作 outcome 保留當時的狀態，後續確認以新提交保存。原有 22 份 TXT 與 132 張 PNG 未更動。

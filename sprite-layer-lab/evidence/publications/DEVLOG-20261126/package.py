@@ -62,6 +62,8 @@ for group in range(4):
   for col,file in enumerate(sorted((out/story['folder']).glob('*.png'))):
    image=Image.open(file).convert('RGB').resize((192,240));sheet.paste(image,(col*200,row*285+27));draw.text((col*200+4,row*285+4),str(story['number'])+' / '+str(col+1),font=font,fill='#183b3f')
  sheet.save(r/f'contact-sheet-{group+1}.jpg',quality=90)
+from sync_publication import sync
+sync()
 checksums=[(f.relative_to(out).as_posix(),sha(f)) for f in sorted(out.rglob('*')) if f.is_file() and f.name!='SHA256SUMS'];(out/'SHA256SUMS').write_text(''.join(digest+'  '+name+'\n' for name,digest in checksums),encoding='utf-8')
 zipfile_path=out.with_suffix('.zip')
 with zipfile.ZipFile(zipfile_path,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=5) as archive:
