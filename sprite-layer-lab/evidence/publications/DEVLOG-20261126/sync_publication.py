@@ -46,6 +46,10 @@ def sync():
     assert set(states) <= {s['number'] for s in data['stories']}
     published = len(states)
     draft = len(data['stories']) - published
+    platform_names = {'facebook': 'Facebook', 'threads': 'Threads'}
+
+    def platforms(event):
+        return '、'.join(platform_names.get(p, p) for p in event.get('platforms') or [])
 
     def apply(story):
         event = states.get(story['number'])
@@ -54,6 +58,7 @@ def sync():
             story['release_state'] = 'OWNER_REPORTED_PUBLISHED' if event else 'NOT_PUBLISHED'
         if event:
             story['publication_evidence'] = event['id']
+            story['published_platforms'] = event.get('platforms') or []
 
     for story in data['stories']:
         apply(story)
@@ -79,6 +84,8 @@ def sync():
     text = re.sub(r'全為草稿，由你選擇何時貼出。|已發布\d+篇・草稿\d+篇（依使用者確認）。',
                   f'已發布{published}篇・草稿{draft}篇（依使用者確認）。', text)
     text = text.replace('草稿／6張圖', "${s.status==='published'?'已發布（使用者確認）':'草稿'}／6張圖")
+    text = text.replace("${s.status==='published'?'已發布（使用者確認）':'草稿'}／6張圖",
+                        "${s.status==='published'?'已發布（'+(s.published_platforms||[]).map(p=>({facebook:'Facebook',threads:'Threads'}[p]||p)).join('、')+'）':'草稿'}／6張圖")
     if 'href="發布紀錄.md"' not in text:
         text = text.replace('<main id="topics">', '<p class="summary" style="max-width:1152px;margin:auto;padding:0 24px"><a href="發布紀錄.md" target="_blank">查看發布紀錄</a></p><main id="topics">')
     write(index, text)
@@ -86,7 +93,8 @@ def sync():
     public_csv = OUT / '主題目錄.csv'
     rows = [row for row in csv.reader(io.StringIO(public_csv.read_text(encoding='utf-8-sig'))) if row]
     for row in rows[1:]:
-        row[3] = '已發布（使用者確認）' if int(row[0]) in states else '草稿'
+        event = states.get(int(row[0]))
+        row[3] = '已發布（'+platforms(event)+'）' if event else '草稿'
     buffer = io.StringIO(newline='')
     csv.writer(buffer).writerows(rows)
     write(public_csv, buffer.getvalue(), 'utf-8-sig')
@@ -99,24 +107,25 @@ def sync():
     for row in rows:
         event = states.get(int(row['number']))
         row['status'] = 'published' if event else 'draft'
-        row['reason'] = ('Owner confirmation ' + event['id'] + '; actual dates/platforms/URLs not recorded'
+        row['reason'] = ('Owner confirmation ' + event['id'] + '; published on ' + ', '.join(event.get('platforms') or [])
+                         + '; publication dates and links are not tracked by owner preference'
                          if event else 'Owner selects and publishes;independent editorial review pending')
         writer.writerow(row)
     write(series_csv, buffer.getvalue(), 'utf-8-sig')
 
     usage = OUT / '使用方式.txt'
     text = usage.read_text(encoding='utf-8-sig')
-    text = re.sub(r'5\. [^\n]+', f'5. 已發布{published}篇、草稿{draft}篇（依使用者確認）；詳見發布紀錄.md，平台及實際發文時間尚未提供。', text)
+    text = re.sub(r'5\. [^\n]+', f'5. 已發布{published}篇、草稿{draft}篇；各篇發布平台詳見發布紀錄.md，依使用者偏好不記錄發布時間及貼文連結。', text)
     write(usage, text, 'utf-8-sig')
 
     lines = ['# 日誌發布紀錄', '', f'依使用者確認：**已發布 {published} 篇，草稿 {draft} 篇。**', '',
-             '以下時間是收到確認後的紀錄時間，不是推定的發文時間。平台、貼文連結、實際發文時間及最終採用內容尚未提供；未假設 Facebook 與 Threads 兩邊都已發布。', '',
-             '| 編號 | 主題 | 狀態 | 依據 |', '| --- | --- | --- | --- |']
+             '01～03 的 Facebook 與 Threads 均已發布。依使用者偏好，這份紀錄只管理主題、發布狀態與平台，不記錄發布時間或貼文連結。', '',
+             '| 編號 | 主題 | 狀態 | 已發布平台 | 依據 |', '| --- | --- | --- | --- | --- |']
     for story in data['stories']:
         event = states.get(story['number'])
-        lines.append(f"| {story['number']:02} | {story['title']} | {'已發布' if event else '草稿'} | {event['id'] if event else '未標記發布'} |")
+        lines.append(f"| {story['number']:02} | {story['title']} | {'已發布' if event else '草稿'} | {platforms(event) if event else '—'} | {event['id'] if event else '未標記發布'} |")
     for event in ledger['events']:
-        lines += ['', '## ' + event['id'], '', '來源：本次對話中的使用者確認。紀錄時間（台北）：' + event['recorded_at_taipei'], '']
+        lines += ['', '## ' + event['id'], '', '來源：本次對話中的使用者確認。', '']
         for statement in event['verbatim_statements']:
             lines += ['> ' + statement, '']
     lines += ['發布原始紀錄由專案內 `evidence/publications/DEVLOG-20261126/publication-status.json` 維護；本文件、目錄與網頁是閱讀用投影。Git 提交、素材重建與獨立編輯審查都不替代使用者的發布確認。', '']
@@ -129,7 +138,8 @@ def sync():
     save(BASE / 'final-output-hashes.json', {'files': [{'path': p.relative_to(OUT).as_posix(),
          'sha256': hashlib.sha256(p.read_bytes()).hexdigest(), 'bytes': p.stat().st_size} for p in sorted(files)]})
     print(json.dumps({'publication_register': 'publication-status.json', 'published': published, 'draft': draft,
-                      'actual_platforms_dates_urls': 'NOT_PROVIDED', 'post_text_or_images_edited': False}))
+                      'published_platforms': {n: event.get('platforms') for n, event in states.items()},
+                      'publication_dates_and_links': 'NOT_TRACKED_BY_OWNER_PREFERENCE', 'post_text_or_images_edited': False}))
 
 
 if __name__ == '__main__':
