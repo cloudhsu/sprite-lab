@@ -15,11 +15,17 @@
     3
   ],
   "remaining_drafts": 19,
-  "tracked_files_at_verified_commit": 21129,
+  "tracked_files_at_verified_commit": 21128,
   "worktree_at_verification": "CLEAN",
   "initial_import_receipt": "audit.json",
   "original_22_post_texts_and_132_PNGs": "UNCHANGED_BY_PUBLICATION_STATUS_UPDATE",
   "local_cache_policy": "Ignored, not deleted",
   "new_image_calls": 0,
-  "scope_note": "Readback proves the named archive commit. This receipt is added in a subsequent documentation-only commit; final HEAD is checked again after its push."
+  "scope_note": "Readback proves the named archive commit. This receipt is added in a subsequent documentation-only commit; final HEAD is checked again after its push.",
+  "count_correction": {
+    "field": "tracked_files_at_verified_commit",
+    "previous": 21129,
+    "corrected": 21128,
+    "reason": "Exclude the trailing empty field of NUL-delimited Git output."
+  }
 }
