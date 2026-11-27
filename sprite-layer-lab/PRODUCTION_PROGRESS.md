@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T19:31:09.926528+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T20:03:03.669611+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1842,6 +1842,24 @@
 - F03／register：DONE、UNKNOWN。原座標完整部件四疊序，必要外框仍未知
 - F03／frame_review：DONE、UNKNOWN。既有Astra覆核四診斷圖；握軸與局部前後仍未知
 - CLIP／archive：DONE、UNKNOWN。封存零產圖診斷；0正式人物或動畫採用
+
+### atk01／SE／R034／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R034/workflow-events.jsonl)
+
+- F03／design：DONE、REVIEW。固定可見前指拆分與真重疊反例控制，0產圖
+- F03／guide：STOPPED、FAIL。保存有效重疊0的控制失敗，人物三種拆分NOT_RUN
+- CLIP／archive：DONE、FAIL。保存有效重疊0的控制失敗，人物三種拆分NOT_RUN
+
+### atk01／SE／R035／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R035/workflow-events.jsonl)
+
+- F03／design：DONE、REVIEW。新契約保留實際alpha，用獨立source-over預期驗已知控制
+- F03／guide：DONE、PASS。透明度控制有支持，前指核心三分割退回；正式人物0
+- F03／register：DONE、FAIL。透明度控制有支持，前指核心三分割退回；正式人物0
+- F03／frame_review：DONE、FAIL。透明度控制有支持，前指核心三分割退回；正式人物0
+- CLIP／archive：DONE、FAIL。透明度控制有支持，前指核心三分割退回；正式人物0
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

@@ -1,0 +1,71 @@
+{
+  "base_commit": "3a33fc2d68f20649345d0e54a59189f7da15365e",
+  "remote_main_equal": true,
+  "inputs": [
+    {
+      "source": "evidence/experiments/R031/inputs/03-original-grip.png",
+      "copy": "evidence/experiments/R034/inputs/reference-grip.png",
+      "sha256": "97f7f476778c54cab1cb8017884a229bcd1f18597e650acf4ebc0616a4a9f493"
+    },
+    {
+      "source": "evidence/experiments/R033/inputs/arm-A-raw.png",
+      "copy": "evidence/experiments/R034/inputs/arm-raw.png",
+      "sha256": "ea080ef5a25ac8f145262c00a465b3f6b6b1f08a90edc13ee90994209f03008a"
+    },
+    {
+      "source": "evidence/experiments/R033/inputs/weapon-raw.png",
+      "copy": "evidence/experiments/R034/inputs/weapon-raw.png",
+      "sha256": "fab62b630333c46f5d0b452a1776dba3dad1702d50837c08544da84631e518d9"
+    },
+    {
+      "source": "evidence/experiments/R033/previews/arm-A-fixed-canonical.png",
+      "copy": "evidence/experiments/R034/inputs/arm-canonical.png",
+      "sha256": "7837360e3e8835a0b267fd95b16bc1411db5203cbd9cde9d6e9cdf8fd66a18a1"
+    },
+    {
+      "source": "evidence/experiments/R033/previews/weapon-fixed-canonical.png",
+      "copy": "evidence/experiments/R034/inputs/weapon-canonical.png",
+      "sha256": "c3d62494365abb22376c355561408fc4289dc6e2195754b3832487731968e3ab"
+    },
+    {
+      "source": "evidence/experiments/R033/previews/A-weapon_then_complete_arm.png",
+      "copy": "evidence/experiments/R034/inputs/baseline-hand-front.png",
+      "sha256": "c3ae067ad67ca5a9b8a0d9337619651fa4d17735399a7ef56ae789f31eb862d2"
+    },
+    {
+      "source": "evidence/experiments/R033/previews/A-complete_arm_then_weapon.png",
+      "copy": "evidence/experiments/R034/inputs/baseline-weapon-front.png",
+      "sha256": "180d551697072d13d3be36b7a550cfbf850ef253be24f68514a7c2565690e462"
+    },
+    {
+      "source": "evidence/experiments/R033/contracts/trial-v2.json",
+      "copy": "evidence/experiments/R034/inputs/prior-contract.snapshot.json",
+      "sha256": "25bbe927d68dfd8391af363448f28656d2e448f8347a9365ca5b19671a231e02"
+    },
+    {
+      "source": "evidence/experiments/R033/checkpoints/C001/inventory.json",
+      "copy": "evidence/experiments/R034/inputs/R033-C001.snapshot.json",
+      "sha256": "ee2297c34dbf611b8af08c4b10aabe906c5ce34d04218b15a67ddfb444885b9f"
+    },
+    {
+      "source": "METHOD.md",
+      "copy": "evidence/experiments/R034/inputs/METHOD-used.snapshot.md",
+      "sha256": "e0ee44a100a2c484779c6664fd172d9b968c8c24bd44caa251baa851c14af5b9"
+    },
+    {
+      "source": "ART_BRIEF.md",
+      "copy": "evidence/experiments/R034/inputs/ART_BRIEF-used.snapshot.md",
+      "sha256": "c177704564db1eaa5fa2ecf2efb920fd818dc4565b223fd2621eb38cb1d0e6b4"
+    },
+    {
+      "source": "runtime/generation-hold.json",
+      "copy": "evidence/experiments/R034/inputs/hold-before.json",
+      "sha256": "bf718719049f3efbcaa5f98eb2ca7ca04cff205cad35c1b37992961eb79faed4"
+    }
+  ],
+  "previous_turn": "PROGRESS: R032 calibration and reviewed L042 published locally asdraft, then R033 two fixed pairs/four orders measuredUNKNOWN, 89frozen files,100tests/10exactreplay, sharedviewer, committed/pushed/readback. Full goal remains incomplete.",
+  "current_model": "NOT_INVOKED",
+  "historical_backing_image_model": null,
+  "roles": "Existing Astra reused; Luna not invoked",
+  "tool_gap": "Existing R033 uses whole-part alpha_composite, R027 combines known3D depth, shared sprite2d QC has no manual-foreground overlap-sensitive control. R034 is project-scoped experiment code using PIL alpha_composite; not a new reusable tool or Skill change."
+}

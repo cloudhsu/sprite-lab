@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "cards": [
+    {
+      "number": 43,
+      "page": 1,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "分層診斷實圖／非正式人物成果",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n01 / 06\n\n2D 精靈圖研究\n\n分圖層生成實驗\n多切一層，手指反而被劍柄切開\n\n同一組完整手劍，切出前指核心後，柄色反而切進指腹。\n\n真實局部對照：左為既有整手基準，右為退回的核心分割。\n\n先驗真正重疊的控制，再比較整手排序與核心拆分。\n\n分層診斷實圖／非正式人物成果\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R034-R035/assets/actual-whole-vs-core.png",
+          "width": 1227,
+          "height": 796
+        }
+      ],
+      "file": "devlogs/L043_多切一層，手指反而被劍柄切開/01_主題封面.png"
+    },
+    {
+      "number": 43,
+      "page": 2,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "開發預覽・AI 協作",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n02 / 06\n先看當時的問題\n\n同一組完整手劍，切出前指核心後，柄色反而切進指腹。\n\n三種同標註敏感性情境，非三張新模型圖；均未採用。\n\n切得更細沒有補上缺失的遮擋輪廓，本格沒有採用新分割。\n\n開發預覽・AI 協作\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R034-R035/assets/actual-three-scenarios.png",
+          "width": 1396,
+          "height": 652
+        }
+      ],
+      "file": "devlogs/L043_多切一層，手指反而被劍柄切開/02_當時問題.png"
+    },
+    {
+      "number": 43,
+      "page": 3,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "開發預覽・AI 協作",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n03 / 06\n把畫面放在一起看\n\n先驗真正重疊的控制，再比較整手排序與核心拆分。\n\n整手在前／既有基準\n前指核心／分割退回\n同一共同畫布裁窗、同倍率4×。完整劍與手位置不動，分割在連續指腹內造出切口。\n開發預覽・AI 協作\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R034-R035/assets/whole-hand-crop.png",
+          "width": 576,
+          "height": 576
+        },
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R034-R035/assets/core-partition-crop.png",
+          "width": 576,
+          "height": 576
+        }
+      ],
+      "file": "devlogs/L043_多切一層，手指反而被劍柄切開/03_對照觀察.png"
+    },
+    {
+      "number": 43,
+      "page": 4,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "流程說明圖・依實驗紀錄繪製",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n04 / 06\n這次怎麼處理\n1\n先讓控制真有重疊\n\n第一輪alpha255交集0停止；新一輪保留原alpha，對獨立公式。\n\n2\n同原圖、原座標試拆分\n\n內縮／原核心／外擴，共用完整手與劍，不移位fit。\n\n3\n看指腹是否連續\n\n三種都產生無輪廓支持的新切口，全部退回。\n\n先驗真正重疊的控制，再比較整手排序與核心拆分。\n紫條是已知診斷設計，非原劍：正序仍略透底色；反序時，紫條完整蓋到指腹上。\n\n流程說明圖・依實驗紀錄繪製\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R034-R035/assets/actual-sensitive-control.png",
+          "width": 1000,
+          "height": 745
+        }
+      ],
+      "file": "devlogs/L043_多切一層，手指反而被劍柄切開/04_處理流程.png"
+    },
+    {
+      "number": 43,
+      "page": 5,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "結果說明圖・依實驗紀錄整理",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n05 / 06\n這輪結果與保留問題\n\n先驗真正重疊的控制，再比較整手排序與核心拆分。\n\n第一輪控制\n指腹核心無alpha255，交集0，目標手部分割未執行。\n新控制\n真重疊1,732px；兩序最大誤差0個8位元色階。\n人物對照\n同一格、同一組臂手與劍，三種遮罩均退回。\n本輪成果\n模型呼叫0；正式人物與動畫0。未知保留。\n三種分割均退回；原比例、握軸和完整八方向仍待驗。\n結果說明圖・依實驗紀錄整理\n逐步試作，保留問題",
+      "images": [],
+      "file": "devlogs/L043_多切一層，手指反而被劍柄切開/05_結果與限制.png"
+    },
+    {
+      "number": 43,
+      "page": 6,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "實驗心得・不代表普遍保證",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n06 / 06\n這次留下的經驗\n01\n核心不等於完整遮擋輪廓。\n02\n未知補集不能直接當後掌。\n03\n層數依證據決定，局部仍要看圖。\n三種分割均退回；原比例、握軸和完整八方向仍待驗。\n實驗心得・不代表普遍保證\n逐步試作，保留問題",
+      "images": [],
+      "file": "devlogs/L043_多切一層，手指反而被劍柄切開/06_這次心得.png"
+    }
+  ]
+}

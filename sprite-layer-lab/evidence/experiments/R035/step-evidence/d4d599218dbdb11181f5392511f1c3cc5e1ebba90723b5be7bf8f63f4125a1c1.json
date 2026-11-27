@@ -1,0 +1,196 @@
+{
+  "id": "R035-ALPHA-AWARE-VISIBLE-CORE-v1",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.24",
+  "lab": "layer",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "question": "Does a visible-finger partition add evidence beyond whole-hand sorting, and can the compositor demonstrably hide/reveal a genuinely overlapping known hilt control?",
+  "fixed_inputs": [
+    {
+      "source": "evidence/experiments/R034/inputs/reference-grip.png",
+      "copy": "evidence/experiments/R035/inputs/reference-grip.png",
+      "sha256": "97f7f476778c54cab1cb8017884a229bcd1f18597e650acf4ebc0616a4a9f493"
+    },
+    {
+      "source": "evidence/experiments/R034/inputs/arm-raw.png",
+      "copy": "evidence/experiments/R035/inputs/arm-raw.png",
+      "sha256": "ea080ef5a25ac8f145262c00a465b3f6b6b1f08a90edc13ee90994209f03008a"
+    },
+    {
+      "source": "evidence/experiments/R034/inputs/weapon-raw.png",
+      "copy": "evidence/experiments/R035/inputs/weapon-raw.png",
+      "sha256": "fab62b630333c46f5d0b452a1776dba3dad1702d50837c08544da84631e518d9"
+    },
+    {
+      "source": "evidence/experiments/R034/inputs/arm-canonical.png",
+      "copy": "evidence/experiments/R035/inputs/arm-canonical.png",
+      "sha256": "7837360e3e8835a0b267fd95b16bc1411db5203cbd9cde9d6e9cdf8fd66a18a1"
+    },
+    {
+      "source": "evidence/experiments/R034/inputs/weapon-canonical.png",
+      "copy": "evidence/experiments/R035/inputs/weapon-canonical.png",
+      "sha256": "c3d62494365abb22376c355561408fc4289dc6e2195754b3832487731968e3ab"
+    },
+    {
+      "source": "evidence/experiments/R034/inputs/baseline-hand-front.png",
+      "copy": "evidence/experiments/R035/inputs/baseline-hand-front.png",
+      "sha256": "c3ae067ad67ca5a9b8a0d9337619651fa4d17735399a7ef56ae789f31eb862d2"
+    },
+    {
+      "source": "evidence/experiments/R034/inputs/baseline-weapon-front.png",
+      "copy": "evidence/experiments/R035/inputs/baseline-weapon-front.png",
+      "sha256": "180d551697072d13d3be36b7a550cfbf850ef253be24f68514a7c2565690e462"
+    },
+    {
+      "source": "evidence/experiments/R034/inputs/prior-contract.snapshot.json",
+      "copy": "evidence/experiments/R035/inputs/prior-contract.snapshot.json",
+      "sha256": "25bbe927d68dfd8391af363448f28656d2e448f8347a9365ca5b19671a231e02"
+    },
+    {
+      "source": "evidence/experiments/R034/inputs/R033-C001.snapshot.json",
+      "copy": "evidence/experiments/R035/inputs/R033-C001.snapshot.json",
+      "sha256": "ee2297c34dbf611b8af08c4b10aabe906c5ce34d04218b15a67ddfb444885b9f"
+    },
+    {
+      "source": "evidence/experiments/R034/inputs/METHOD-used.snapshot.md",
+      "copy": "evidence/experiments/R035/inputs/METHOD-used.snapshot.md",
+      "sha256": "e0ee44a100a2c484779c6664fd172d9b968c8c24bd44caa251baa851c14af5b9"
+    },
+    {
+      "source": "evidence/experiments/R034/inputs/ART_BRIEF-used.snapshot.md",
+      "copy": "evidence/experiments/R035/inputs/ART_BRIEF-used.snapshot.md",
+      "sha256": "c177704564db1eaa5fa2ecf2efb920fd818dc4565b223fd2621eb38cb1d0e6b4"
+    },
+    {
+      "source": "evidence/experiments/R034/inputs/hold-before.json",
+      "copy": "evidence/experiments/R035/inputs/hold-before.json",
+      "sha256": "bf718719049f3efbcaa5f98eb2ca7ca04cff205cad35c1b37992961eb79faed4"
+    },
+    {
+      "source": "evidence/experiments/R034/reviews/astra-visible-core-observations.json",
+      "copy": "evidence/experiments/R035/inputs/cached-visible-core-observations.json",
+      "sha256": "a32ed07ddc6c178e7f57b97cd25570230704142aa40ea3776555bb6fb01c7d61"
+    },
+    {
+      "source": "evidence/experiments/R034/checks/control-failure.json",
+      "copy": "evidence/experiments/R035/inputs/R034-control-failure.json",
+      "sha256": "eea21fa20daf44a4b933c0c665b1a1aca3d9c8aef34ed7f9ecab2f188528842e"
+    },
+    {
+      "source": "evidence/experiments/R034/checks/foreground-core-alpha.json",
+      "copy": "evidence/experiments/R035/inputs/R034-core-alpha.json",
+      "sha256": "15cc8b521293f8e2bae4d14a3cc648984be7ae3d91394d57aae477281e1c07d8"
+    },
+    {
+      "source": "evidence/experiments/R034/contracts/trial-v1.json",
+      "copy": "evidence/experiments/R035/inputs/R034-trial.snapshot.json",
+      "sha256": "260d18a3c306c6b8ac0dd92357cee8c797646b4edaa4702bdf73a4cef442db94"
+    },
+    {
+      "source": "evidence/experiments/R034/checkpoints/C001/inventory.json",
+      "copy": "evidence/experiments/R035/inputs/R034-C001.snapshot.json",
+      "sha256": "f6e6a8ee9204caa628539fa7604665fde260a7ac0828d67c3570308ecd8dcaa2"
+    },
+    {
+      "source": "evidence/experiments/R034/partition_layers.py",
+      "copy": "evidence/experiments/R035/inputs/R034-partition.snapshot.py",
+      "sha256": "3c58db4c6f490c51af6b0553db37a0cbda5b80f1d863b55e07382d0a4b696807"
+    }
+  ],
+  "source_selection": "R031-A fixed before region annotation; no picking between A/B after masks. Same R029-B complete weapon and original R033 inverses.",
+  "reference_scope": "R002-A04-derived reference is general visible grip topology only. Wrist enters opposite screen side and hilt axis differs; NOT a same-camera/handedness/target-pixel authority for SE/F03. No transfer of its coordinates to target.",
+  "controls": {
+    "reference_observation": "Existing Astra independently marks one or more clearly visible front finger interior polygons, plus upper and lower exposed hilt points, in untouched reference460x600. Mark any unobservable edgeUNKNOWN, never draw missing palm.",
+    "synthetic_support": "Same radius6reference-pixel introduced magenta strip between cached upper/lower hilt probes, restricted to cached visible-core polygons with sourcealpha>0. Retain sourcealpha unchanged; magenta is deliberate known control geometry, not original hidden hilt.",
+    "positive": "Composite back→known support→unchanged front using actual fractionalalpha. Independently compute float premultiplied source-over and roundto8bit. Alpha and visibleRGB max error must be <=1LSB, fixed before outputs. OriginalRGBA equality is NOT expected where added support transmits through alpha251..254; report it separately, never call original art repaired.",
+    "mutant": "Same support above front; visible differences from correct order must be positive and confined to introduced support. Both order outputs must match independent source-over within1LSB. No criterion that art itself is correct.",
+    "empty_overlap": "With no hidden continuation, front/back reassembly is equal in either order. Mark INSENSITIVE_NO_OVERLAP, never claim it validates occlusion.",
+    "stop": "Zero actual overlap, non-sensitive mutant, outside-support changes or formulaerror>1LSB stops target. Do not modify sourcealpha or relax this bound after return.",
+    "formula": "premultipliedRGB=topRGB*topAlpha+backPremultiplied*(1-topAlpha); outAlpha=topAlpha+backAlpha*(1-topAlpha). Divide byalpha whenpositive and round floor(v*255+.5); ignore RGB only when both outputalpha=0."
+  },
+  "target_observation": {
+    "raw": "inputs/arm-raw.png at1254x1254, independently from reference coordinates and before new partition images",
+    "kind": "VISIBLE_FINGER_FOREGROUND_CORE, not full anatomical segmentation or bone/grasp center",
+    "fields": [
+      "polygons_native_or_null",
+      "boundary_uncertainty_native_px_or_null",
+      "visible_finger_core_supported",
+      "unknown_interfaces",
+      "evidence"
+    ],
+    "semantic": "Only clearly visible flexed-finger and thumb-terminal interiors asserted to remain in front of the hilt hypothesis. If boundaries are unclear retain explicitUNKNOWN; remaining hand is a rear-layer stress hypothesis, not observed rear palm.",
+    "ordering": "Reuse exact locked R034 observations from before target masks; not fresh AI repeat. Existing Astra reviews this new control contract before outputs. No target masks were executed under R034."
+  },
+  "contrast": {
+    "baselines": [
+      "original complete weapon then complete arm/hand",
+      "original complete arm/hand then complete weapon"
+    ],
+    "intervention": "Split the SAME fixed arm raster into complementary back and visible-finger-front masks; render back arm→SAME complete weapon→front finger core",
+    "uncertainty": "Nominal polygon plus inner/outer masks from erosion/dilation by declared native boundary radius. These are boundary sensitivity scenarios, not independently generated candidates or three accepted masks. Preserve all.",
+    "mapping": {
+      "arm": {
+        "origin": [
+          384,
+          320
+        ],
+        "side": 192
+      },
+      "weapon": {
+        "origin": [
+          288,
+          128
+        ],
+        "side": 352
+      }
+    },
+    "sampling": "Original1254native masks and original RGBA use the same NEAREST to192/352 and original integer origins on transparent1024canvas; source shape and weapon length unchanged",
+    "partial_depth": "Where target has no observable finger/palm boundary recordUNKNOWN; diagnostics cannot infer complete rear palm or actual grip from a closed fist."
+  },
+  "criteria": {
+    "mechanical": [
+      "Positive fractional-alpha control matches independent source-over<=1LSB with actual overlap; report originalRGBA inequality rather than hide it",
+      "Mutant difference positive and confined to introduced support; independent oracle<=1LSB for both orders",
+      "empty-overlap explicitly insensitive",
+      "front/back component reassembly equals untouched mapped complete arm",
+      "original baseline pair PNG identity",
+      "target differences confined to actual mapped arm/weapon alpha-overlap",
+      "complete weapon bytes/coordinates unchanged"
+    ],
+    "visual": [
+      "Read visible flexed-finger contours independently",
+      "Inspect upper/lower exposed hilt and guard/pommel continuity",
+      "Record new internal seams or arbitrary mask cuts",
+      "Compare to whole-hand-front without assuming more layers helps"
+    ],
+    "no_improvement": "If nominal equals whole-hand-front, recordNO_NEW_VISIBLE_EVIDENCE; if it alters unknown interfaces without independent depth evidence, retainUNKNOWN or reject partition. Numerical reconstruction cannot establish art correctness.",
+    "selection": "No automatic winning production recipe, formal source adoption or owner acceptance."
+  },
+  "budget": {
+    "image_generation_calls": 0,
+    "source_cases": 1,
+    "existing_arm_sources": 1,
+    "existing_weapon_sources": 1,
+    "reference_control_case": 1,
+    "target_boundary_scenarios": 3,
+    "new_final_characters": 0,
+    "new_animations": 0,
+    "new_roles": 0
+  },
+  "hold": "Keep runtime/generation-hold.json byte-identical; no allowances, no Luna/image_gen calls",
+  "permissions": "Separately reviewed diagnostic-only foreground masks under METHOD0.24 research scope. Old source diagnostic_assembly_allowed/production_composite_allowed remainfalse; no torso, production mask or final sprite.",
+  "stop": [
+    "No source fitting/translation/rotation/mirror/warping or weapon shortening",
+    "No changing polygons/radii after outcome reveal",
+    "All scheduled scenarios retained even if worse",
+    "Unknown source proportion/anatomy/contact remainUNKNOWN",
+    "If independent source annotation fails, complete the useful reference control only and document targetNOT_RUN"
+  ],
+  "owner_acceptance": "NOT_REVIEWED",
+  "recorded_at_utc": "2026-11-27T19:53:47.473336+00:00",
+  "prior_trial": "R034 stopped under its alpha255 requirement, real control overlap0, targetNOT_RUN;55files frozen. Never reclassify it as successful.",
+  "design_limit": "Changes control validity for known fractionalalpha; does not compare alpha policies as generator-success treatments. Target splitting runs first time only if new control valid.",
+  "scope_limit": "Prior reference is not samecamera; target complements contain UNKNOWN, not observed rear palm. This trial may reject core-only segmentation, not certify contact or override old sourceflags."
+}

@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.27｜2026-11-28｜維護root｜狀態R032量點校準／舊臂手UNKNOWN保留／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.28｜2026-11-28｜維護root｜狀態R032量點校準／舊臂手UNKNOWN保留／正式接受0｜美術接受使用者。
+
+2026-11-28 R034因alpha255核心交集0停止；R035另立透明度控制，真重疊1732px／公式誤差0，人物三種核心分割皆造成接縫而退回。METHOD0.25採未知補集不能當後掌；0新產圖／人物／動畫，原整手基準保留。[同頁看分割對照](http://127.0.0.1:8765/viewer/?v=R035#version=R035-DIAG&direction=SE&frame=0&inspection=R035-compare) · [流程](evidence/experiments/R035/WORKFLOW.md) · [統計](evidence/experiments/R035/STATISTICS.md) · [L043日誌](devlogs/index.html)（草稿）。
 
 2026-11-28 R033零產圖接觸排除：兩組原座標完整臂手＋劍，含誤差外框均未分離，2 UNKNOWN／0 contact PASS。四種完整層疊序供讀圖；0正式人物或動畫，舊判定不改。METHOD0.24保留。[同頁看兩種疊序](http://127.0.0.1:8765/viewer/?v=R033#version=R033-A&direction=SE&frame=0&inspection=R033-orders) · [流程](evidence/experiments/R033/WORKFLOW.md) · [統計](evidence/experiments/R033/STATISTICS.md)。
 
@@ -30,6 +32,6 @@
 
 [詳細流程與每次演化](evidence/experiments/R016/WORKFLOW.md) · [統計](evidence/experiments/R016/STATISTICS.md) · [改善與不足](evidence/experiments/R016/ASSESSMENT.md) · [原生圖集](evidence/experiments/R016/exports/R016-V002/atlas.json) · [文件治理](GOVERNANCE.md) · [全部流程HTML](http://127.0.0.1:8765/viewer/?view=workflow)。
 
-64格重播與局部範圍、圖集／APNG、網頁已驗證。NE雙銀邊、NW墨線與既有R015其他解剖限制仍REVIEW；不以代理審查代替使用者接受。原圖、prompt、失敗、圖層與討論全保留。R016當輪方法為0.16，目前方法見METHOD0.24；Skill未修改／未匯出。idle、move、dash、atk02/03、cast、hurt仍依[ACTION_PRODUCTION_PLAN](ACTION_PRODUCTION_PLAN.md)後續安排。
+64格重播與局部範圍、圖集／APNG、網頁已驗證。NE雙銀邊、NW墨線與既有R015其他解剖限制仍REVIEW；不以代理審查代替使用者接受。原圖、prompt、失敗、圖層與討論全保留。R016當輪方法為0.16，目前方法見METHOD0.25；Skill未修改／未匯出。idle、move、dash、atk02/03、cast、hurt仍依[ACTION_PRODUCTION_PLAN](ACTION_PRODUCTION_PLAN.md)後續安排。
 
 2026-11-23 檢視器更新：右側人物預設50%不透明度，可切換圖層透視查看遮住的部件，或按「100% 原圖」還原；左側動畫與原始素材不變。[變更與驗證紀錄](evidence/amendments/R016-A002/README.md)。

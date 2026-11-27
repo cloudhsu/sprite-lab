@@ -2,7 +2,7 @@
 
 
 
-文件 ID：DOC-METHOD｜版本：0.24｜狀態：WORKING／方法研究持續、使用者正式接受0｜日期：2026-11-28（Asia/Taipei）
+文件 ID：DOC-METHOD｜版本：0.25｜狀態：WORKING／方法研究持續、使用者正式接受0｜日期：2026-11-28（Asia/Taipei）
 
 用途：單格分層方法與八方向八格製作規則｜維護：主代理｜審查：Astra｜接受：使用者，尚待審閱｜分類：本機專案方法草案
 
@@ -538,3 +538,16 @@ R030／R031固定近景三張臂手來源皆長度UNKNOWN，原圖、估點、�
 0.22的必要來源門檻繼續管「有支持後試組」與正式mask／人物合成，未知仍不通過。另新增範圍更窄、用途不同的研究分支：可另立明確契約作零產圖、僅排除明顯不相容的可見接觸診斷。它不宣稱來源已合格，不回寫舊診斷／採用布林，也不輸出可採用人物。契約必須綁來源、完整部件、原逆映射、誤差與停止條件；不得為湊接觸縮放、拉伸或隱藏缺件。只有可見握區與柄段在納入定位誤差後仍明確分離，才判該註冊組合不相容；重疊、握軸不可見或前後遮擋不明均UNKNOWN，不設「重疊即通過」。這是明示的reject-only診斷分流，不能拿來繞過有支持試組或正式採用門檻；實作仍須另輪精確覆核。
 
 本節採用量測語意與研究分流的改進，沒有提升已實測整格／八方向動畫正確率，也沒有使用者美術接受。後續實際手劍接觸、肩甲接合、左右靴與完整動作仍待實圖驗證。來源：[R031](evidence/experiments/R031/WORKFLOW.md)、[R032逐步流程](evidence/experiments/R032/WORKFLOW.md)、[校準報告](evidence/experiments/R032/checks/calibration-report.json)、[原生未標記觀測](evidence/experiments/R032/reviews/astra-unmarked-observations.json)。
+
+
+## 0.25 遮擋核心、未知補集與透明度控制（R034～R035）
+
+R034事前以alpha255核心作已知遮擋控制，但實際指腹核心參照251–254、target252–254，兩者255為0。整圖有255不代表指定區不透明；控制交集0按契約停止，人物NOT_RUN，舊結果不回寫。R035另立契約保留alpha，以獨立預乘source-over公式驗1732px真重疊正反例，兩序最大誤差0LSB。控制只支持計算，不認證手指、握持或人物；新增已知底條透過半透明原alpha的可見改變必須保留解釋，不能把原alpha壓255去追求原RGBA等值。二值mask的255與來源alpha的255分別記錄。
+
+可見指腹核心只表示內區，不等於完整前景遮擋者。R035的核心內縮／原形／外擴三情境均在連續指腹產生新切口，全部退回；不得把核心補集自動當後掌。後續FRONT、BACK、UNKNOWN三態中，前與後都需各有可見交界或獨立深度依據，未知區保持原疊序時須標成基準，而不是正確後掌。無法取得完整輪廓時保留整部件或共同生成接觸區，圖層數不預設越多越好。
+
+驗證遮擋程式需要真的相疊的已知正例和能在預定範圍顯露錯誤的反序控制；無重疊的逐像素重組相同不證明遮擋能力。alpha0的隱藏RGB差異不得冒充可見層序敏感性。原始RGBA與數值差異仍完整保留。
+
+程式精確重組與差異侷限只支持機械維度：R035三情境均在524px部件重疊內、arm可精確重組，AI仍分別退回可見分割。統計將控制、生成、標註、mask情境、機械、AI與使用者接受分開。舊臂長／握軸UNKNOWN及正式來源權限不變；本節沒有新人物、八方向動畫或美術接受。
+
+來源：[R034停止流程](evidence/experiments/R034/WORKFLOW.md)、[局部alpha](evidence/experiments/R034/checks/foreground-core-alpha.json)、[R035流程](evidence/experiments/R035/WORKFLOW.md)、[對照數值](evidence/experiments/R035/checks/occlusion-report.json)、[實際覆核](evidence/experiments/R035/reviews/astra-final-review.json)。

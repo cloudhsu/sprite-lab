@@ -112811,6 +112811,190 @@
           ]
         }
       }
+    },
+    {
+      "id": "R034-CONTROL",
+      "label": "R034 · 控制無有效重疊／人物未執行",
+      "status": "ABORTED_CONTROL",
+      "artifact_kind": "FAILED_COMPOSITOR_CONTROL_NOT_CHARACTER",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R034/WORKFLOW.md",
+      "models": {
+        "tool": "OFFLINE_CONTROL",
+        "image_model": null,
+        "note": "0產圖，舊來源alpha原樣保留。"
+      },
+      "directions": {
+        "SE": {
+          "status": "CONTROL_ONLY",
+          "playback_allowed": false,
+          "frames": [
+            {
+              "id": "F03",
+              "duration_ms": 140,
+              "phase": "控制試驗停止；人物未執行",
+              "image": "../evidence/experiments/R034/previews/insensitive-control-reading.png",
+              "source_only": true,
+              "primary_label": "無有效重疊的控制／非人物成果",
+              "verdict": "FAIL_OR_INSENSITIVE",
+              "note": "alpha255交集0；原圖重組相同不能驗遮擋。",
+              "layers": [],
+              "diagnostics": [
+                {
+                  "id": "R034-source",
+                  "label": "未改參照原圖",
+                  "image": "../evidence/experiments/R034/inputs/reference-grip.png"
+                },
+                {
+                  "id": "R034-mask",
+                  "label": "事前條件留下的opaque核心遮罩／全空",
+                  "image": "../evidence/experiments/R034/masks/reference-opaque-core-mask.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R034/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R034/STATISTICS.md"
+                },
+                {
+                  "label": "checks/control-failure.json",
+                  "path": "../evidence/experiments/R034/checks/control-failure.json"
+                },
+                {
+                  "label": "checks/foreground-core-alpha.json",
+                  "path": "../evidence/experiments/R034/checks/foreground-core-alpha.json"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R035-DIAG",
+      "label": "R035 · 前指核心拆分與透明度控制／未採用",
+      "artifact_kind": "VISIBLE_CORE_PARTITION_DIAGNOSTIC",
+      "status": "REJECTED_DIAGNOSTIC_PARTITION",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R035/WORKFLOW.md",
+      "models": {
+        "tool": "OFFLINE_ALPHA_COMPOSITOR_CONTROL",
+        "image_model": null,
+        "note": "0新產圖；原RGBA與完整武器保留，非人物或動畫接受。"
+      },
+      "directions": {
+        "SE": {
+          "status": "DIAGNOSTIC_ONLY",
+          "playback_allowed": false,
+          "frames": [
+            {
+              "id": "F03",
+              "duration_ms": 140,
+              "phase": "可見前指核心分割／局部層序假設",
+              "image": "../evidence/experiments/R035/previews/nominal-three-layer-diagnostic.png",
+              "source_only": true,
+              "primary_label": "前指核心拆分診斷／非正式人物合成",
+              "verdict": "FAIL_PARTITION_ARTIFICIAL_SEAMS",
+              "note": "既有Astra實看後，三種核心分割因指腹人工接縫均退回。已知控制只支持計算；實際握軸／掌後深度與舊比例仍UNKNOWN。",
+              "layers": [
+                {
+                  "id": "BACK_HYPOTHESIS",
+                  "label": "核心補集／不是已證後掌",
+                  "image": "../evidence/experiments/R035/layers/nominal-back-canonical.png",
+                  "sha256": "6177ab8ccdc1b1cf50c3146cb40f59e1e279c0dafc8a16a286c4e78b8af65cf8"
+                },
+                {
+                  "id": "COMPLETE_WEAPON",
+                  "label": "同一完整劍／原座標",
+                  "image": "../evidence/experiments/R035/inputs/weapon-canonical.png",
+                  "sha256": "c3d62494365abb22376c355561408fc4289dc6e2195754b3832487731968e3ab"
+                },
+                {
+                  "id": "FRONT_CORE",
+                  "label": "可見前指核心／不是完整前指遮罩",
+                  "image": "../evidence/experiments/R035/layers/nominal-front-canonical.png",
+                  "sha256": "341fd2f6f46924b6c1fe4f322e45fa976462dbf12b4eb7d6bf392dc4d84b068f"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R035-compare",
+                  "label": "整手在前與前指核心拆分／真實對照",
+                  "image": "../evidence/experiments/R035/previews/target-comparison-reading.png"
+                },
+                {
+                  "id": "R035-sensitivity",
+                  "label": "內縮／原核心／外擴／同一觀測",
+                  "image": "../evidence/experiments/R035/previews/boundary-sensitivity-reading.png"
+                },
+                {
+                  "id": "R035-control",
+                  "label": "已知重疊正序／刻意反序控制",
+                  "image": "../evidence/experiments/R035/previews/control-reading.png"
+                },
+                {
+                  "id": "R035-hand-front",
+                  "label": "原完整手在前／R033 byte保留",
+                  "image": "../evidence/experiments/R035/inputs/baseline-hand-front.png"
+                },
+                {
+                  "id": "R035-weapon-front",
+                  "label": "原完整劍在前／R033 byte保留",
+                  "image": "../evidence/experiments/R035/inputs/baseline-weapon-front.png"
+                },
+                {
+                  "id": "R035-inner",
+                  "label": "內縮核心三層假設",
+                  "image": "../evidence/experiments/R035/previews/inner-three-layer-diagnostic.png"
+                },
+                {
+                  "id": "R035-outer",
+                  "label": "外擴核心三層假設",
+                  "image": "../evidence/experiments/R035/previews/outer-three-layer-diagnostic.png"
+                },
+                {
+                  "id": "R035-reference-core",
+                  "label": "來源alpha大於0的指腹核心／二值遮罩255不是來源alpha255",
+                  "image": "../evidence/experiments/R035/masks/reference-opaque-core-mask.png"
+                },
+                {
+                  "id": "R035-mask",
+                  "label": "原生前指核心遮罩／不是完整前景物件",
+                  "image": "../evidence/experiments/R035/masks/nominal-front-core-native.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R035/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R035/STATISTICS.md"
+                },
+                {
+                  "label": "checks/occlusion-report.json",
+                  "path": "../evidence/experiments/R035/checks/occlusion-report.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R035/contracts/trial-v1.json"
+                },
+                {
+                  "label": "reviews/astra-visible-core-observations.json",
+                  "path": "../evidence/experiments/R035/reviews/astra-visible-core-observations.json"
+                }
+              ]
+            }
+          ]
+        }
+      }
     }
   ],
   "review_readiness": {
