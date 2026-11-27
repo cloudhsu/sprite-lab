@@ -1,0 +1,14 @@
+{
+  "id": "R039-PRECALL-IMPLEMENTATION-CLARIFICATION-v1",
+  "status": "APPENDED_BEFORE_FIRST_IMAGE_CALL",
+  "unchanged": "Prompt,ordered4refs,1988pixelmask,sourcegeometry,originalalpha,interior180threshold and1call0retry budget",
+  "raw_native_alpha_channel_required_for_application": true,
+  "global_at_least_one_alpha0_required_for_material_application": false,
+  "global_transparency_reporting": "Record native extrema and rawrequestconformance. Alpha min1 is translucentwithoutfullytransparentpixels, not allopaque. Allopaque only when min=max=255. Even requestfailure can supply internalRGB if nativealpha exists and maskalpha>=180; derivedalpha staysoriginal.",
+  "all_decodable_RGBA_sources": "Preserve nativealpha statistics, fixedcanvas rawoutsideRGB/RGBA differences and threebackgrounds before any interior-support rejection",
+  "RGB_without_native_alpha": "Record sourceformat, RGBdifference; RGBA/alpha comparisons UNKNOWN rather than claiming conversionalpha is native; rejectapplication",
+  "nonsquare_return": "Retain raw/nativealpha; no fixedcanvasoutsidecomparison or fitting; rejectapplication",
+  "candidate_recipe": "New active export fields only; parent fullrecipe/path/hash explicitly historical. Fill actualcandidatefinalsha and currentrasterreads aftercandidatePNG iswritten.",
+  "v1_preservation": "All48deniedboundfiles andexternaltest retained via history/preflight-v1/source-crosswalk.json; v1proof unmodified",
+  "new_image_calls": 0
+}

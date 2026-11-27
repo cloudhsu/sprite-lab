@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T21:32:32.155473+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T22:38:19.266602+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1884,6 +1884,38 @@
 - F03／compose：DONE、UNKNOWN。零生成全身診斷，兩配方只差固定握持窗；可見接續與定位未知分記
 - F03／frame_review：DONE、UNKNOWN。零生成全身診斷，兩配方只差固定握持窗；可見接續與定位未知分記
 - CLIP／archive：DONE、UNKNOWN。零生成全身診斷，兩配方只差固定握持窗；可見接續與定位未知分記
+
+### atk01／SE／R038／SE三格診斷，atk01完整8格仍未完成
+
+[原始紀錄](evidence/experiments/R038/workflow-events.jsonl)
+
+- CLIP／design：DONE、REVIEW。固定三格診斷，不當完整八格；前後同源只換F03
+- F02／register：DONE、UNKNOWN。三格診斷範圍F02；實際播放與有序靜格分項，1倍速感受UNKNOWN
+- F02／compose：DONE、UNKNOWN。三格診斷範圍F02；實際播放與有序靜格分項，1倍速感受UNKNOWN
+- F02／frame_review：DONE、UNKNOWN。三格診斷範圍F02；實際播放與有序靜格分項，1倍速感受UNKNOWN
+- F02／sequence_review：DONE、UNKNOWN。三格診斷範圍F02；實際播放與有序靜格分項，1倍速感受UNKNOWN
+- F03／register：DONE、UNKNOWN。三格診斷範圍F03；實際播放與有序靜格分項，1倍速感受UNKNOWN
+- F03／compose：DONE、UNKNOWN。三格診斷範圍F03；實際播放與有序靜格分項，1倍速感受UNKNOWN
+- F03／frame_review：DONE、UNKNOWN。三格診斷範圍F03；實際播放與有序靜格分項，1倍速感受UNKNOWN
+- F03／sequence_review：DONE、UNKNOWN。三格診斷範圍F03；實際播放與有序靜格分項，1倍速感受UNKNOWN
+- F04／register：DONE、UNKNOWN。三格診斷範圍F04；實際播放與有序靜格分項，1倍速感受UNKNOWN
+- F04／compose：DONE、UNKNOWN。三格診斷範圍F04；實際播放與有序靜格分項，1倍速感受UNKNOWN
+- F04／frame_review：DONE、UNKNOWN。三格診斷範圍F04；實際播放與有序靜格分項，1倍速感受UNKNOWN
+- F04／sequence_review：DONE、UNKNOWN。三格診斷範圍F04；實際播放與有序靜格分項，1倍速感受UNKNOWN
+- CLIP／archive：DONE、UNKNOWN。保留兩段三格診斷；完整atk01未驗收，無新正式來源
+
+### atk01／SE／R039／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R039/workflow-events.jsonl)
+
+- CLIP／design：DONE、UNKNOWN。僅刀身1988內區材質RGB；已審查單次派送，等待原圖及exactcall核對
+- F02／register：DONE、UNKNOWN。僅刀身1988內區材質RGB；已審查單次派送，等待原圖及exactcall核對
+- F02／generate：IN_PROGRESS、UNKNOWN。僅刀身1988內區材質RGB；已審查單次派送，等待原圖及exactcall核對
+- F02／generate：DONE、REVIEW。真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回
+- F02／compose：DONE、PASS。真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回
+- F02／frame_review：DONE、FAIL。真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回
+- F02／sequence_review：DONE、FAIL。真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回
+- CLIP／archive：DONE、FAIL。真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

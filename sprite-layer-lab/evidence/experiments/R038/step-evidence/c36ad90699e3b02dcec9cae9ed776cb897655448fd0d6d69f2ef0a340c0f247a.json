@@ -1,0 +1,196 @@
+{
+  "id": "R038-SE-F02-F04-CONTACT-TEMPORAL-v1",
+  "status": "FROZEN_DIAGNOSTIC_CONTRACT",
+  "created_at_utc": "2026-11-27T21:47:08.537261+00:00",
+  "method_used": "0.26",
+  "lab": "layer",
+  "action": "atk01",
+  "direction": "SE",
+  "frame_ids": [
+    "F02",
+    "F03",
+    "F04"
+  ],
+  "question": "Does replacing only F03 contact window create a distinct hand/hilt/blade discontinuity between exactly the same neighboring poses?",
+  "groups": {
+    "CONTROL": [
+      "same old F02",
+      "R037CONTROL F03",
+      "same old F04"
+    ],
+    "CANDIDATE": [
+      "same old F02",
+      "R037CANDIDATE F03",
+      "same old F04"
+    ]
+  },
+  "changed_factor": "Only F03contact-windowRGBA already frozen inR037; no new art, registration, mask or timing changes",
+  "fixed_inputs": [
+    {
+      "source": "evidence/experiments/R016/composites/R016-V002/SE-F02.png",
+      "copy": "evidence/experiments/R038/inputs/F02-common.png",
+      "sha256": "17feb74077a56aa4b0988829707d3bf99ff7b35353c51320e31cd66985b5b1a6"
+    },
+    {
+      "source": "evidence/experiments/R016/composites/R016-V002/SE-F02.json",
+      "copy": "evidence/experiments/R038/inputs/F02-common.json",
+      "sha256": "0561790278061d0b9a259255e68febf029f890866f98dbc3bcc26f687040c4c5"
+    },
+    {
+      "source": "evidence/experiments/R016/composites/R016-V002/SE-F04.png",
+      "copy": "evidence/experiments/R038/inputs/F04-common.png",
+      "sha256": "88bc7d0d9b0560889009523d1fb90a08d67b12229e0676bfa9b6ed53e77b759f"
+    },
+    {
+      "source": "evidence/experiments/R016/composites/R016-V002/SE-F04.json",
+      "copy": "evidence/experiments/R038/inputs/F04-common.json",
+      "sha256": "6684d6f0061c0b62c8cdc1fe14f385e5a7a3accd455c84be8e336f4e689cafa7"
+    },
+    {
+      "source": "evidence/experiments/R037/composites/CONTROL.png",
+      "copy": "evidence/experiments/R038/inputs/F03-CONTROL.png",
+      "sha256": "0c372e0c948fee61b109b0731c07c1524887df40bf4a853e6ccac4e76ea002c0"
+    },
+    {
+      "source": "evidence/experiments/R037/composites/CONTROL.json",
+      "copy": "evidence/experiments/R038/inputs/F03-CONTROL.json",
+      "sha256": "78eaf0d2b9324660374b56f751448ff501d6a1b1e81a257f3070a00155901cb0"
+    },
+    {
+      "source": "evidence/experiments/R037/composites/CANDIDATE.png",
+      "copy": "evidence/experiments/R038/inputs/F03-CANDIDATE.png",
+      "sha256": "edf8c37a8e8193930ff1802587472c3a3fd76db08a48700e71cca437f85e2f23"
+    },
+    {
+      "source": "evidence/experiments/R037/composites/CANDIDATE.json",
+      "copy": "evidence/experiments/R038/inputs/F03-CANDIDATE.json",
+      "sha256": "06039525de211debbfe2473bc6db38c5179f61b8d90b67a8381b3e83589c88cf"
+    },
+    {
+      "source": "evidence/experiments/R016/composites/R016-V002/SE-sequence.json",
+      "copy": "evidence/experiments/R038/inputs/old-full-sequence.snapshot.json",
+      "sha256": "6f4af9a81204b144602129bfc0d1d5f5869f751915ef34c72dc6267252203299"
+    },
+    {
+      "source": "action-timeline.json",
+      "copy": "evidence/experiments/R038/inputs/timeline-used.snapshot.json",
+      "sha256": "7d99b9f04024b0f5c41982559949e2b5a7d85e30cf2520eacb696d355e2c78c7"
+    },
+    {
+      "source": "METHOD.md",
+      "copy": "evidence/experiments/R038/inputs/METHOD-used.snapshot.md",
+      "sha256": "d9c2d6ea54199fd138539f7155e22dc8cad96b4204b3644a261a55efdc3f0ccc"
+    },
+    {
+      "source": "runtime/generation-hold.json",
+      "copy": "evidence/experiments/R038/inputs/hold-before.json",
+      "sha256": "2c95b53de86c421d21dd0dac694230290a503fd11f974785fb6838f607aa3fcb"
+    },
+    {
+      "source": "actors.json",
+      "copy": "evidence/experiments/R038/inputs/actors-used.snapshot.json",
+      "sha256": "ec1856b7f4604b5734ea74a10ec94e4eeff1a6c29a0a1ea9409596e66547f320"
+    },
+    {
+      "source": "viewer/app.js",
+      "copy": "evidence/experiments/R038/inputs/viewer-app-before.snapshot.js",
+      "sha256": "6eb066dca4988b27c116da2faf047a754aa83a16eedd7bf3c7aa73416e5d1dee"
+    },
+    {
+      "source": "evidence/experiments/R037/checkpoints/C001/inventory.json",
+      "copy": "evidence/experiments/R038/inputs/R037-C001.snapshot.json",
+      "sha256": "93362d493d229af30b2e54f2e965c9d29a751ffa9fc687d0d8ef0c504bf4442e"
+    },
+    {
+      "source": "evidence/experiments/R037/outcome.json",
+      "copy": "evidence/experiments/R038/inputs/R037-outcome.snapshot.json",
+      "sha256": "eddb74bd56fb01e8b345bc79756e41e501596a2ea446b011eca7e53145a89063"
+    },
+    {
+      "source": "evidence/experiments/R036/checkpoints/C001/inventory.json",
+      "copy": "evidence/experiments/R038/inputs/R036-C001.snapshot.json",
+      "sha256": "686ec058c1cb1d35f4878dd64133a7226e33921f40b0367a5f534e32562bbcaa"
+    },
+    {
+      "source": "evidence/experiments/R015/guides/SE/F02/landmarks.json",
+      "copy": "evidence/experiments/R038/inputs/F02-guide-landmarks.snapshot.json",
+      "sha256": "6c7ed3a43c2384fe508c9d34cad032bc6b738552cff86da0847d8a78a96f572e"
+    },
+    {
+      "source": "evidence/experiments/R015/guides/SE/F03/landmarks.json",
+      "copy": "evidence/experiments/R038/inputs/F03-guide-landmarks.snapshot.json",
+      "sha256": "a4f8b82223145b58388aee923150def4fcf7637dac1885e6de238438b7e1e9c7"
+    },
+    {
+      "source": "evidence/experiments/R015/guides/SE/F04/landmarks.json",
+      "copy": "evidence/experiments/R038/inputs/F04-guide-landmarks.snapshot.json",
+      "sha256": "5c363bcfe25c1c2da42467ae0215fb5a319f98488fd39b5689cbdfc5da3f8b8a"
+    }
+  ],
+  "canvas": [
+    1254,
+    1254
+  ],
+  "pivot": [
+    627.0,
+    959.7679596858778
+  ],
+  "durations_ms": [
+    90,
+    140,
+    65
+  ],
+  "duration_total_ms": 295,
+  "playback": {
+    "mode": "once",
+    "end": "Hold F04, no F04-to-F02 transition graded",
+    "repeat_button": "Restart F02 after finishing",
+    "speed": "Nominal1x plus selectable slowdown; static enlarged crops clearly separate from timed observations"
+  },
+  "exports": {
+    "native_APNG": 2,
+    "whole_canvas512_APNG": 2,
+    "paired_comparison_APNG_three_backgrounds": 3,
+    "APNG_loop": 1,
+    "disposal": 0,
+    "blend": 0,
+    "frame_decode": "Every decodedRGBA equals declared fullframe source at its declared resolution, durations read back90/140/65",
+    "final_RGBA_altered": false,
+    "guide_RGB_reads": 0
+  },
+  "criteria": {
+    "mechanical": [
+      "exactcommonF02/F04",
+      "same1254canvas/pivot",
+      "F03diff remains only mappedwindow",
+      "all decodedAPNGframes and readbackdurations correct",
+      "viewer once stops atF04 and replay restartsF02",
+      "old cyclic version unchanged"
+    ],
+    "temporal_timer_observation": "Warm image browser at1x; record actualperformance timestamps, nominal90/140/65; reportjitter. More than35ms per exposure or60ms total => capture timing insufficient, not art failure",
+    "visual": [
+      "hand/grip/hilt/blade change atF02→F03 andF03→F04",
+      "shared shoulder/body/foot/style jumps separately",
+      "three backgrounds and same fixed ground reference",
+      "candidateonly changes distinguished from pre-existing motion"
+    ],
+    "observation_policy": "Astra reviews actual unmarked fullframes and ordered timed-capture images; state if evidence is sequential stills rather than direct real-time motion. Root software trace does not equal human visual acceptance.",
+    "optional_visible_features": "Native image blade-root/guard and tip with radius before descriptive metrics; no bone inference or threshold promotion",
+    "production_permission": false,
+    "old_unknowns": "R036geometry, arm length, hidden graspaxis, freehand and boots unchanged",
+    "owner_acceptance": "NOT_REVIEWED"
+  },
+  "budgets": {
+    "image_calls": 0,
+    "art_retries": 0,
+    "groups": 2,
+    "source_pose_phases": 3
+  },
+  "stops": [
+    "Any sourcehash/canvas/pivot mismatch => stop",
+    "Any outsidewindow groupdiff => stop implementation",
+    "Any unsupported timer capture => retain failedtrace and reportunknown",
+    "No edits to parents or new generation to improve a scored clip"
+  ],
+  "interpretation": "Two common legacy neighbors can reveal shared style or attachment jumps; same acrossgroups does not make them correct. A local candidate cannot become formal eightdirection animation from this threeframe test."
+}

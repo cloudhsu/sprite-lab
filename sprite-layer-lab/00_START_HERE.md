@@ -1,6 +1,10 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.30｜2026-11-28｜維護root｜狀態R036局部生成／R037全身診斷／舊比例UNKNOWN／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.32｜2026-11-28｜維護root｜狀態R039材質候選退回／研究持續／正式接受0｜美術接受使用者。
+
+2026-11-28 R039真實1call材質試驗：只換1988內區RGB，實改1987、外RGBA0／alpha0／6層重播0，但上下端接縫與斷亮紋遭Astra退回，原F02保留。METHOD0.28只採保護與匯出規則。[退回對照](http://127.0.0.1:8765/viewer/#version=R039-CANDIDATE&direction=SE&frame=0&inspection=R039-material) · [流程](evidence/experiments/R039/WORKFLOW.md) · [統計](evidence/experiments/R039/STATISTICS.md) · [L045日誌](devlogs/index.html)（草稿）。
+
+2026-11-28 R038零生成三格單次對照完成：同F02/F04只換F03，7APNG／21解碼格，4來源clip精確重建；軟體實播與逐格判讀分列，B未見獨有斷接，共同風格差與1倍速感受UNKNOWN保留。METHOD0.27只採研究規則。[單次播放](http://127.0.0.1:8765/viewer/#version=R038-CANDIDATE&direction=SE&frame=0&inspection=final) · [流程](evidence/experiments/R038/WORKFLOW.md) · [統計](evidence/experiments/R038/STATISTICS.md)。
 
 2026-11-28 R037零生成全身對照：共同座標、5層配方可重播，4078像素差異全在固定握持窗；Astra未見B獨有斷接，共用cap紫邊與筆觸落差保留。仍0正式格／動畫，下一輪核前後格連續性。[全身診斷](http://127.0.0.1:8765/viewer/?v=R037#version=R037-CANDIDATE&direction=SE&frame=0&inspection=R037-pair) · [流程](evidence/experiments/R037/WORKFLOW.md) · [L044日誌](devlogs/index.html)（草稿）。
 
@@ -36,6 +40,6 @@
 
 [詳細流程與每次演化](evidence/experiments/R016/WORKFLOW.md) · [統計](evidence/experiments/R016/STATISTICS.md) · [改善與不足](evidence/experiments/R016/ASSESSMENT.md) · [原生圖集](evidence/experiments/R016/exports/R016-V002/atlas.json) · [文件治理](GOVERNANCE.md) · [全部流程HTML](http://127.0.0.1:8765/viewer/?view=workflow)。
 
-64格重播與局部範圍、圖集／APNG、網頁已驗證。NE雙銀邊、NW墨線與既有R015其他解剖限制仍REVIEW；不以代理審查代替使用者接受。原圖、prompt、失敗、圖層與討論全保留。R016當輪方法為0.16，目前方法見METHOD0.26；Skill未修改／未匯出。idle、move、dash、atk02/03、cast、hurt仍依[ACTION_PRODUCTION_PLAN](ACTION_PRODUCTION_PLAN.md)後續安排。
+64格重播與局部範圍、圖集／APNG、網頁已驗證。NE雙銀邊、NW墨線與既有R015其他解剖限制仍REVIEW；不以代理審查代替使用者接受。原圖、prompt、失敗、圖層與討論全保留。R016當輪方法為0.16，目前方法見METHOD0.28；Skill未修改／未匯出。idle、move、dash、atk02/03、cast、hurt仍依[ACTION_PRODUCTION_PLAN](ACTION_PRODUCTION_PLAN.md)後續安排。
 
 2026-11-23 檢視器更新：右側人物預設50%不透明度，可切換圖層透視查看遮住的部件，或按「100% 原圖」還原；左側動畫與原始素材不變。[變更與驗證紀錄](evidence/amendments/R016-A002/README.md)。

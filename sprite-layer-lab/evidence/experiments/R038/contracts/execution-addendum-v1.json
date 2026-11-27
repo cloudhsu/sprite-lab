@@ -1,0 +1,34 @@
+{
+  "id": "R038-EXECUTION-v1",
+  "base_contract_sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+  "clarification_before_clip_execution": "Art/source snapshots remain fixed. viewer/app.js snapshot denotes BEFORE planned explicitonce change; currentimplementation is separately bound here, not expected byteequal to beforecode. No art/timing/grading criterion changes.",
+  "viewer_before_sha256": "6eb066dca4988b27c116da2faf047a754aa83a16eedd7bf3c7aa73416e5d1dee",
+  "viewer_after_sha256": "06914f5a1ef7ec86b59ed4ee4a1ea77d40cceb0e442ec4b69deae217959b2b83",
+  "implementation_files": [
+    {
+      "path": "sprite-layer-lab/viewer/app.js",
+      "sha256": "06914f5a1ef7ec86b59ed4ee4a1ea77d40cceb0e442ec4b69deae217959b2b83"
+    },
+    {
+      "path": "sprite-layer-lab/viewer/index.html",
+      "sha256": "6a871270bc392ea7ebde6e9f255df280b404cf295d7f06c41b9bd239bd356a91"
+    },
+    {
+      "path": "tests/test_viewer_playback.mjs",
+      "sha256": "72dfd24b7870a84705f1dcb2b01ea722bf6f6ff4bb61df559a08561b4bdec8bf"
+    },
+    {
+      "path": "sprite-layer-lab/evidence/experiments/R038/build_clips.py",
+      "sha256": "96181c4297487be0e04e7d9cc48e29791712497c9d6fde7e2573836399be6212"
+    }
+  ],
+  "supplemental_fixed_analysis_mask": {
+    "source": "evidence/experiments/R037/layers/mapped-contact-window1254.png",
+    "copy": "evidence/experiments/R038/inputs/mapped-window1254.png",
+    "sha256": "9d09b83b3ecdb782b43998f69640bcfcc0312a929d0e2af015deeb4a08b0f7d7",
+    "purpose": "Same pre-existingR037 spatialwindow support; no fit or selection from new temporal metrics"
+  },
+  "descriptive_metric": "PremultipliedRGBA absolute change per transition; verify outsidewindow temporaldifference same. No acceptance threshold or opticalflow/bone claim.",
+  "standard_node_tests": "4PASS from retained node--test result; stdoutprintingwrapper failed later duecp950, tests themselves alreadycompleted0",
+  "image_calls": 0
+}

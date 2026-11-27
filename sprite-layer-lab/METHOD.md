@@ -2,7 +2,7 @@
 
 
 
-文件 ID：DOC-METHOD｜版本：0.26｜狀態：WORKING／方法研究持續、使用者正式接受0｜日期：2026-11-28（Asia/Taipei）
+文件 ID：DOC-METHOD｜版本：0.28｜狀態：WORKING／方法研究持續、使用者正式接受0｜日期：2026-11-28（Asia/Taipei）
 
 用途：單格分層方法與八方向八格製作規則｜維護：主代理｜審查：Astra｜接受：使用者，尚待審閱｜分類：本機專案方法草案
 
@@ -564,3 +564,29 @@ R034事前以alpha255核心作已知遮擋控制，但實際指腹核心參照25
 觀測先鎖hash再算數值；source和candidate半徑都計入。B兩點支持、兩點UNKNOWN，袖口合併半徑3.12485超過3，這份註記即使零中心誤差也無法PASS。不得縮半徑或反覆重標把UNKNOWN變過關。這是精度不足而非直接證明畫錯；改案須另輪事前定義新可觀測資料，不回改本輪。
 
 兩個exactcall及完整output_hint原路徑均核位元後才比較，不早挑圖改後續job。正式採用仍0，B只保留局部視覺候選；內握軸、完整臂長與新八方向動畫未驗證。來源：[流程](evidence/experiments/R036/WORKFLOW.md)、[特徵](evidence/experiments/R036/checks/feature-report.json)、[精度](evidence/experiments/R036/checks/precision-budget.json)、[原生覆核](evidence/experiments/R036/reviews/astra-final-review.json)。
+
+
+## 0.27 共同鄰格的單次時間對照（R038）
+
+局部窗或單格接續有支持後，先用相同的前、後格，只替換中間候選，分進入與離開兩次轉換。固定共同畫布、pivot、完整部件來源、原曝光時間與不移位政策；把候選新增問題和兩版共同肩腳、輪廓或畫法差異分開。共同缺陷不因控制也有就合格。
+
+部分動作片段不當完整循環：R038僅F02/F03/F04，90/140/65ms，單次播完停F04，重播回F02不當自然接縫。另記末格開始與真正停止時間，最後一張截圖本身不證明總時長。未指定單次的既有八格循環不變。
+
+APNG解碼、原時長、實際來源hash、播放器停止／重播、軟體時戳與逐格美術判讀分欄。瀏覽器解碼後來源擷取不是GPU錄影；若AI只看有序靜格，1倍速主觀流暢保持UNKNOWN。畫布外相同與影格解碼相同只支持實作，不證明動作或握持已正確。
+
+可見端點與半徑先鎖再算；刃根到尖端是可見投影描述，不量刃寬、筆觸或真3D骨長，也不可把3Dguard和可見blade-root當相同點直接判比例。R038兩F03刃根估點差1px，半徑合計8px，不能據此聲稱位移。B維持局部候選；原定位、臂長與拳內軸UNKNOWN不變。
+
+本輪兩版均有共同F03刃面與墨線風格差異，未因B新增斷接而退回，但沒有新正式格、完整八方向動畫或使用者接受。新介入先從較小材質因素另立契約，不為匹配舊柔來源便任意模糊ART_BRIEF要求的俐落輪廓。來源：[流程](evidence/experiments/R038/WORKFLOW.md)、[時間](evidence/experiments/R038/checks/playback-browser.json)、[可見特徵](evidence/experiments/R038/checks/visible-feature-report.json)、[覆核](evidence/experiments/R038/reviews/astra-final-review.json)。
+
+
+## 0.28 內部RGB修補與真實匯出證據（R039）
+
+局部材質試驗可先標可觀測內區，保留完整父來源，再只換固定maskRGB、保留原alpha。若用既有合成底層，要先證明mask內該層RGBA等於原成品、其餘層alpha0，最後沿原配方在新透明畫布重組。獨立patchPNG是可視平面，不等於可用一般alpha-over直接蓋回；重乘alpha會破壞原數值。
+
+來源mask的255、原圖alpha、候選資料支撐門檻與全圖透明請求分開。R039原內區alpha241–254保留，候選maskalpha需≥180；全圖min1表示有半透明且無全透明像素，不是全不透明。無原生A或不適用畫布須退回並保留可觀測統計；全圖透明請求未達也不冒充成功。此策略不能降低新正式人物的透明要求，派生成品仍須驗原alpha與外部RGBA。
+
+模型原圖與套用結果分開檢查、計數。R039raw有80200點mask外RGBA數值變動；只取1988內區後，派生圖實改1987RGB、外部與全alpha差0，但AI仍因斷亮紋及上下端接縫退回。範圍保護不認證內部明暗或動作，原可見輪廓完整也可能產生內部貼片感。
+
+候選配方只帶現行操作欄位；父finalhash、舊readlog與舊局部修正是歷史來源，不得複製成新結果。輸出PNG後填真final_sha256及本次raster_reads，再驗重播。R039v1兩項缺陷在0call時被Astra擋下，48綁檔保留後修正為v2，123測試通過才准單次生成；凍結與修正不可混寫。
+
+本輪材質候選不採用，沒有新正式圖或完整八方向驗證。刃寬、外輪廓、手別與原骨長未知不變；跨格寬度差先對同相機3D投影與實圖截面查證，不先假設變細必須補寬。來源：[流程](evidence/experiments/R039/WORKFLOW.md)、[套用](evidence/experiments/R039/checks/application.json)、[raw統計](evidence/experiments/R039/checks/raw-source-report.json)、[去留](evidence/experiments/R039/reviews/astra-final-review.json)。

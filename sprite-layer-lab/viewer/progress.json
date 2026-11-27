@@ -1,6 +1,6 @@
 {
   "id": "SPRITE-STAGE-BOARD-v1",
-  "generated_at_utc": "2026-11-27T21:32:32.155473+00:00",
+  "generated_at_utc": "2026-11-27T22:38:19.266602+00:00",
   "source_authority": "Per-round retained workflow events and explicit frozen legacy imports; UI is read-only.",
   "actions": [
     {
@@ -231989,6 +231989,3193 @@
       "journal": "evidence/experiments/R037/workflow-events.jsonl"
     },
     {
+      "id": "R038",
+      "action": "atk01",
+      "direction": "SE",
+      "kind": "RECORDED",
+      "label": "R038／SE三格診斷，atk01完整8格仍未完成",
+      "frame_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "records": [
+        {
+          "event_id": "R038-S01-DESIGN",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "CLIP",
+          "stage": "design",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "固定三格診斷，不當完整八格；前後同源只換F03",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/checks/input-proof.json",
+              "kind": "RECORD",
+              "sha256": "831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d",
+              "bytes": 8622,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "full_attack_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.007137+00:00",
+          "request_fingerprint": "7a86bf93bde7583ad42c86aab0a632530cc8a0f3c161b3e878de742f5bb5106c",
+          "summary": "固定三格診斷，不當完整八格；前後同源只換F03",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d.json",
+              "kind": "RECORD",
+              "sha256": "831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d",
+              "bytes": 8622,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d.json",
+              "original_path": "evidence/experiments/R038/checks/input-proof.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R038-S02-F02",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F02",
+          "stage": "register",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "三格診斷範圍F02；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/checks/input-proof.json",
+              "kind": "RECORD",
+              "sha256": "831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d",
+              "bytes": 8622,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "single_pass_software_playback",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R038/checks/playback-browser.json",
+                "kind": "RECORD",
+                "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+                "bytes": 7011,
+                "role": "check",
+                "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json"
+              }
+            },
+            {
+              "name": "motion_art_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "diagnostic_window_frame_ids": [
+            "F02",
+            "F03",
+            "F04"
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.046743+00:00",
+          "request_fingerprint": "36b1d7d2f7a299d0e99271d016254ac17a3f9bba5f37d2e1429510c83ad6ad5c",
+          "summary": "三格診斷範圍F02；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d.json",
+              "kind": "RECORD",
+              "sha256": "831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d",
+              "bytes": 8622,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d.json",
+              "original_path": "evidence/experiments/R038/checks/input-proof.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "check",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "original_path": "evidence/experiments/R038/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R038-S03-F02",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F02",
+          "stage": "compose",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "三格診斷範圍F02；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/checks/clip-export.json",
+              "kind": "RECORD",
+              "sha256": "666224fb32b3902cc8979fd0c9a6f049771558756b974e7c3f4a72009ea6ea82",
+              "bytes": 3674,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/666224fb32b3902cc8979fd0c9a6f049771558756b974e7c3f4a72009ea6ea82.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "single_pass_software_playback",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R038/checks/playback-browser.json",
+                "kind": "RECORD",
+                "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+                "bytes": 7011,
+                "role": "check",
+                "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json"
+              }
+            },
+            {
+              "name": "motion_art_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "diagnostic_window_frame_ids": [
+            "F02",
+            "F03",
+            "F04"
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.079443+00:00",
+          "request_fingerprint": "a2af0475ece94de97323c1f1d981591fd1c34b08fc72e1a68f2d4d997142d34c",
+          "summary": "三格診斷範圍F02；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/666224fb32b3902cc8979fd0c9a6f049771558756b974e7c3f4a72009ea6ea82.json",
+              "kind": "RECORD",
+              "sha256": "666224fb32b3902cc8979fd0c9a6f049771558756b974e7c3f4a72009ea6ea82",
+              "bytes": 3674,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/666224fb32b3902cc8979fd0c9a6f049771558756b974e7c3f4a72009ea6ea82.json",
+              "original_path": "evidence/experiments/R038/checks/clip-export.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "check",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "original_path": "evidence/experiments/R038/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R038-S04-F02",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F02",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "三格診斷範圍F02；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/reviews/astra-sequential-review.json",
+              "kind": "RECORD",
+              "sha256": "ffc2db5a24864aac60f18d03b05157b64867fd426fb70234954fe4933f7e1fe9",
+              "bytes": 1311,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/ffc2db5a24864aac60f18d03b05157b64867fd426fb70234954fe4933f7e1fe9.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "single_pass_software_playback",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R038/checks/playback-browser.json",
+                "kind": "RECORD",
+                "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+                "bytes": 7011,
+                "role": "check",
+                "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json"
+              }
+            },
+            {
+              "name": "motion_art_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "diagnostic_window_frame_ids": [
+            "F02",
+            "F03",
+            "F04"
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.110189+00:00",
+          "request_fingerprint": "8175017cda1e621999e9c647792931af31367f3a1f45f6a1f2362f959414b998",
+          "summary": "三格診斷範圍F02；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/ffc2db5a24864aac60f18d03b05157b64867fd426fb70234954fe4933f7e1fe9.json",
+              "kind": "RECORD",
+              "sha256": "ffc2db5a24864aac60f18d03b05157b64867fd426fb70234954fe4933f7e1fe9",
+              "bytes": 1311,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/ffc2db5a24864aac60f18d03b05157b64867fd426fb70234954fe4933f7e1fe9.json",
+              "original_path": "evidence/experiments/R038/reviews/astra-sequential-review.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "check",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "original_path": "evidence/experiments/R038/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R038-S05-F02",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F02",
+          "stage": "sequence_review",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "三格診斷範圍F02；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/checks/playback-browser.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json"
+            },
+            {
+              "path": "evidence/experiments/R038/reviews/astra-final-review.json",
+              "kind": "RECORD",
+              "sha256": "7e944090656a82348adbc9e56fa4bda4d4a77c13421d4560d8ca9cc226b57f53",
+              "bytes": 1445,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/7e944090656a82348adbc9e56fa4bda4d4a77c13421d4560d8ca9cc226b57f53.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "single_pass_software_playback",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R038/checks/playback-browser.json",
+                "kind": "RECORD",
+                "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+                "bytes": 7011,
+                "role": "check",
+                "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json"
+              }
+            },
+            {
+              "name": "motion_art_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "diagnostic_window_frame_ids": [
+            "F02",
+            "F03",
+            "F04"
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.145120+00:00",
+          "request_fingerprint": "79124677c7766f904b4455f1f3556e9e376b4b561059ef6e2e5452a1c41365cd",
+          "summary": "三格診斷範圍F02；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "original_path": "evidence/experiments/R038/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/7e944090656a82348adbc9e56fa4bda4d4a77c13421d4560d8ca9cc226b57f53.json",
+              "kind": "RECORD",
+              "sha256": "7e944090656a82348adbc9e56fa4bda4d4a77c13421d4560d8ca9cc226b57f53",
+              "bytes": 1445,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/7e944090656a82348adbc9e56fa4bda4d4a77c13421d4560d8ca9cc226b57f53.json",
+              "original_path": "evidence/experiments/R038/reviews/astra-final-review.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "check",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "original_path": "evidence/experiments/R038/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R038-S02-F03",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F03",
+          "stage": "register",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "三格診斷範圍F03；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/checks/input-proof.json",
+              "kind": "RECORD",
+              "sha256": "831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d",
+              "bytes": 8622,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "single_pass_software_playback",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R038/checks/playback-browser.json",
+                "kind": "RECORD",
+                "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+                "bytes": 7011,
+                "role": "check",
+                "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json"
+              }
+            },
+            {
+              "name": "motion_art_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "diagnostic_window_frame_ids": [
+            "F02",
+            "F03",
+            "F04"
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.168427+00:00",
+          "request_fingerprint": "d7dadc20c805b6da122cceb49d9a513a920d9bdd6a24058fd6960a2f21865dd2",
+          "summary": "三格診斷範圍F03；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d.json",
+              "kind": "RECORD",
+              "sha256": "831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d",
+              "bytes": 8622,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d.json",
+              "original_path": "evidence/experiments/R038/checks/input-proof.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "check",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "original_path": "evidence/experiments/R038/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R038-S03-F03",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F03",
+          "stage": "compose",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "三格診斷範圍F03；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/checks/clip-export.json",
+              "kind": "RECORD",
+              "sha256": "666224fb32b3902cc8979fd0c9a6f049771558756b974e7c3f4a72009ea6ea82",
+              "bytes": 3674,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/666224fb32b3902cc8979fd0c9a6f049771558756b974e7c3f4a72009ea6ea82.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "single_pass_software_playback",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R038/checks/playback-browser.json",
+                "kind": "RECORD",
+                "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+                "bytes": 7011,
+                "role": "check",
+                "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json"
+              }
+            },
+            {
+              "name": "motion_art_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "diagnostic_window_frame_ids": [
+            "F02",
+            "F03",
+            "F04"
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.193993+00:00",
+          "request_fingerprint": "a054b5c92f22c17a9a1100124e130fb1b8d44bce3a1b70f7dd663a2623a61027",
+          "summary": "三格診斷範圍F03；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/666224fb32b3902cc8979fd0c9a6f049771558756b974e7c3f4a72009ea6ea82.json",
+              "kind": "RECORD",
+              "sha256": "666224fb32b3902cc8979fd0c9a6f049771558756b974e7c3f4a72009ea6ea82",
+              "bytes": 3674,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/666224fb32b3902cc8979fd0c9a6f049771558756b974e7c3f4a72009ea6ea82.json",
+              "original_path": "evidence/experiments/R038/checks/clip-export.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "check",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "original_path": "evidence/experiments/R038/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R038-S04-F03",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F03",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "三格診斷範圍F03；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/reviews/astra-sequential-review.json",
+              "kind": "RECORD",
+              "sha256": "ffc2db5a24864aac60f18d03b05157b64867fd426fb70234954fe4933f7e1fe9",
+              "bytes": 1311,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/ffc2db5a24864aac60f18d03b05157b64867fd426fb70234954fe4933f7e1fe9.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "single_pass_software_playback",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R038/checks/playback-browser.json",
+                "kind": "RECORD",
+                "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+                "bytes": 7011,
+                "role": "check",
+                "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json"
+              }
+            },
+            {
+              "name": "motion_art_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "diagnostic_window_frame_ids": [
+            "F02",
+            "F03",
+            "F04"
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.220397+00:00",
+          "request_fingerprint": "87fdb7679a0a38ff814324fc85ad8933aa1ef494cd808ae9308593e07258bbd9",
+          "summary": "三格診斷範圍F03；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/ffc2db5a24864aac60f18d03b05157b64867fd426fb70234954fe4933f7e1fe9.json",
+              "kind": "RECORD",
+              "sha256": "ffc2db5a24864aac60f18d03b05157b64867fd426fb70234954fe4933f7e1fe9",
+              "bytes": 1311,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/ffc2db5a24864aac60f18d03b05157b64867fd426fb70234954fe4933f7e1fe9.json",
+              "original_path": "evidence/experiments/R038/reviews/astra-sequential-review.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "check",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "original_path": "evidence/experiments/R038/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R038-S05-F03",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F03",
+          "stage": "sequence_review",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "三格診斷範圍F03；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/checks/playback-browser.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json"
+            },
+            {
+              "path": "evidence/experiments/R038/reviews/astra-final-review.json",
+              "kind": "RECORD",
+              "sha256": "7e944090656a82348adbc9e56fa4bda4d4a77c13421d4560d8ca9cc226b57f53",
+              "bytes": 1445,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/7e944090656a82348adbc9e56fa4bda4d4a77c13421d4560d8ca9cc226b57f53.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "single_pass_software_playback",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R038/checks/playback-browser.json",
+                "kind": "RECORD",
+                "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+                "bytes": 7011,
+                "role": "check",
+                "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json"
+              }
+            },
+            {
+              "name": "motion_art_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "diagnostic_window_frame_ids": [
+            "F02",
+            "F03",
+            "F04"
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.248280+00:00",
+          "request_fingerprint": "d477c24c72affbb2b474e0ef2b68aabc34dfd9aef849196ee2fa41314d9133e5",
+          "summary": "三格診斷範圍F03；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "original_path": "evidence/experiments/R038/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/7e944090656a82348adbc9e56fa4bda4d4a77c13421d4560d8ca9cc226b57f53.json",
+              "kind": "RECORD",
+              "sha256": "7e944090656a82348adbc9e56fa4bda4d4a77c13421d4560d8ca9cc226b57f53",
+              "bytes": 1445,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/7e944090656a82348adbc9e56fa4bda4d4a77c13421d4560d8ca9cc226b57f53.json",
+              "original_path": "evidence/experiments/R038/reviews/astra-final-review.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "check",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "original_path": "evidence/experiments/R038/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R038-S02-F04",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F04",
+          "stage": "register",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "三格診斷範圍F04；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/checks/input-proof.json",
+              "kind": "RECORD",
+              "sha256": "831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d",
+              "bytes": 8622,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "single_pass_software_playback",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R038/checks/playback-browser.json",
+                "kind": "RECORD",
+                "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+                "bytes": 7011,
+                "role": "check",
+                "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json"
+              }
+            },
+            {
+              "name": "motion_art_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "diagnostic_window_frame_ids": [
+            "F02",
+            "F03",
+            "F04"
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.272780+00:00",
+          "request_fingerprint": "cc3e9561fb1fa6e0d30b2cd47ddaa134151da4a424e9a6be9a9e01d113274078",
+          "summary": "三格診斷範圍F04；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d.json",
+              "kind": "RECORD",
+              "sha256": "831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d",
+              "bytes": 8622,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d.json",
+              "original_path": "evidence/experiments/R038/checks/input-proof.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "check",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "original_path": "evidence/experiments/R038/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R038-S03-F04",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F04",
+          "stage": "compose",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "三格診斷範圍F04；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/checks/clip-export.json",
+              "kind": "RECORD",
+              "sha256": "666224fb32b3902cc8979fd0c9a6f049771558756b974e7c3f4a72009ea6ea82",
+              "bytes": 3674,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/666224fb32b3902cc8979fd0c9a6f049771558756b974e7c3f4a72009ea6ea82.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "single_pass_software_playback",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R038/checks/playback-browser.json",
+                "kind": "RECORD",
+                "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+                "bytes": 7011,
+                "role": "check",
+                "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json"
+              }
+            },
+            {
+              "name": "motion_art_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "diagnostic_window_frame_ids": [
+            "F02",
+            "F03",
+            "F04"
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.296549+00:00",
+          "request_fingerprint": "e822bd0eca2602c595f66f5a573cd6a79de3d2b63a0a4fade9a77ea39455376c",
+          "summary": "三格診斷範圍F04；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/666224fb32b3902cc8979fd0c9a6f049771558756b974e7c3f4a72009ea6ea82.json",
+              "kind": "RECORD",
+              "sha256": "666224fb32b3902cc8979fd0c9a6f049771558756b974e7c3f4a72009ea6ea82",
+              "bytes": 3674,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/666224fb32b3902cc8979fd0c9a6f049771558756b974e7c3f4a72009ea6ea82.json",
+              "original_path": "evidence/experiments/R038/checks/clip-export.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "check",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "original_path": "evidence/experiments/R038/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R038-S04-F04",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F04",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "三格診斷範圍F04；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/reviews/astra-sequential-review.json",
+              "kind": "RECORD",
+              "sha256": "ffc2db5a24864aac60f18d03b05157b64867fd426fb70234954fe4933f7e1fe9",
+              "bytes": 1311,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/ffc2db5a24864aac60f18d03b05157b64867fd426fb70234954fe4933f7e1fe9.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "single_pass_software_playback",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R038/checks/playback-browser.json",
+                "kind": "RECORD",
+                "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+                "bytes": 7011,
+                "role": "check",
+                "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json"
+              }
+            },
+            {
+              "name": "motion_art_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "diagnostic_window_frame_ids": [
+            "F02",
+            "F03",
+            "F04"
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.321638+00:00",
+          "request_fingerprint": "d0740e21b39fc40d67ca4a24aab121dc0cb2d79803a76e2625c22eb8379dc055",
+          "summary": "三格診斷範圍F04；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/ffc2db5a24864aac60f18d03b05157b64867fd426fb70234954fe4933f7e1fe9.json",
+              "kind": "RECORD",
+              "sha256": "ffc2db5a24864aac60f18d03b05157b64867fd426fb70234954fe4933f7e1fe9",
+              "bytes": 1311,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/ffc2db5a24864aac60f18d03b05157b64867fd426fb70234954fe4933f7e1fe9.json",
+              "original_path": "evidence/experiments/R038/reviews/astra-sequential-review.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "check",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "original_path": "evidence/experiments/R038/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R038-S05-F04",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F04",
+          "stage": "sequence_review",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "三格診斷範圍F04；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/checks/playback-browser.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json"
+            },
+            {
+              "path": "evidence/experiments/R038/reviews/astra-final-review.json",
+              "kind": "RECORD",
+              "sha256": "7e944090656a82348adbc9e56fa4bda4d4a77c13421d4560d8ca9cc226b57f53",
+              "bytes": 1445,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/7e944090656a82348adbc9e56fa4bda4d4a77c13421d4560d8ca9cc226b57f53.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "single_pass_software_playback",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R038/checks/playback-browser.json",
+                "kind": "RECORD",
+                "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+                "bytes": 7011,
+                "role": "check",
+                "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json"
+              }
+            },
+            {
+              "name": "motion_art_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "diagnostic_window_frame_ids": [
+            "F02",
+            "F03",
+            "F04"
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.347653+00:00",
+          "request_fingerprint": "f8fa98c0cf6b23d30420eafd5317f3e99c1ee76e0b261fd2b53c3ed7e1ea078e",
+          "summary": "三格診斷範圍F04；實際播放與有序靜格分項，1倍速感受UNKNOWN",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "original_path": "evidence/experiments/R038/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/7e944090656a82348adbc9e56fa4bda4d4a77c13421d4560d8ca9cc226b57f53.json",
+              "kind": "RECORD",
+              "sha256": "7e944090656a82348adbc9e56fa4bda4d4a77c13421d4560d8ca9cc226b57f53",
+              "bytes": 1445,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/7e944090656a82348adbc9e56fa4bda4d4a77c13421d4560d8ca9cc226b57f53.json",
+              "original_path": "evidence/experiments/R038/reviews/astra-final-review.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "kind": "RECORD",
+              "sha256": "d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298",
+              "bytes": 7011,
+              "role": "check",
+              "snapshot": "evidence/experiments/R038/step-evidence/d244d2463ac77df371068870742989d82e0a2cd7e710c6451b121a71f4422298.json",
+              "original_path": "evidence/experiments/R038/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R038-S06-ARCHIVE",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "CLIP",
+          "stage": "archive",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "保留兩段三格診斷；完整atk01未驗收，無新正式來源",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/WORKFLOW.md",
+              "kind": "RECORD",
+              "sha256": "6d93293a0760e597f7e278859b17185ad87b88cb7a3ba53f500888b84569d28f",
+              "bytes": 3830,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/6d93293a0760e597f7e278859b17185ad87b88cb7a3ba53f500888b84569d28f.md"
+            },
+            {
+              "path": "evidence/experiments/R038/outcome.json",
+              "kind": "RECORD",
+              "sha256": "a3e5d9c99254d89b1efa025c6b92646e0842deb04cc9bb13cac5b5411ae069e8",
+              "bytes": 1224,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/a3e5d9c99254d89b1efa025c6b92646e0842deb04cc9bb13cac5b5411ae069e8.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "full_attack_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "archive_scope": "TRIAL",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.382948+00:00",
+          "request_fingerprint": "bc598fba497b4a95ece3e892395b8a1810b1543ef1a6362e87374836b44b4835",
+          "summary": "保留兩段三格診斷；完整atk01未驗收，無新正式來源",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/6d93293a0760e597f7e278859b17185ad87b88cb7a3ba53f500888b84569d28f.md",
+              "kind": "RECORD",
+              "sha256": "6d93293a0760e597f7e278859b17185ad87b88cb7a3ba53f500888b84569d28f",
+              "bytes": 3830,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/6d93293a0760e597f7e278859b17185ad87b88cb7a3ba53f500888b84569d28f.md",
+              "original_path": "evidence/experiments/R038/WORKFLOW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/a3e5d9c99254d89b1efa025c6b92646e0842deb04cc9bb13cac5b5411ae069e8.json",
+              "kind": "RECORD",
+              "sha256": "a3e5d9c99254d89b1efa025c6b92646e0842deb04cc9bb13cac5b5411ae069e8",
+              "bytes": 1224,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/a3e5d9c99254d89b1efa025c6b92646e0842deb04cc9bb13cac5b5411ae069e8.json",
+              "original_path": "evidence/experiments/R038/outcome.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        }
+      ],
+      "clip_stages": {
+        "design": {
+          "event_id": "R038-S01-DESIGN",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "CLIP",
+          "stage": "design",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "固定三格診斷，不當完整八格；前後同源只換F03",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/checks/input-proof.json",
+              "kind": "RECORD",
+              "sha256": "831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d",
+              "bytes": 8622,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "full_attack_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.007137+00:00",
+          "request_fingerprint": "7a86bf93bde7583ad42c86aab0a632530cc8a0f3c161b3e878de742f5bb5106c",
+          "summary": "固定三格診斷，不當完整八格；前後同源只換F03",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d.json",
+              "kind": "RECORD",
+              "sha256": "831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d",
+              "bytes": 8622,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/831ee23406b856abadc8cc654faaa688c8eb4b7eed8c4c5a29f86bdab5d5981d.json",
+              "original_path": "evidence/experiments/R038/checks/input-proof.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "coverage": 0,
+          "expected": 8
+        },
+        "guide": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "generate": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "register": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存3/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 3,
+          "expected": 8,
+          "partial": true
+        },
+        "compose": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存3/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 3,
+          "expected": 8,
+          "partial": true
+        },
+        "frame_review": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存3/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 3,
+          "expected": 8,
+          "partial": true
+        },
+        "sequence_review": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存3/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 3,
+          "expected": 8,
+          "partial": true
+        },
+        "archive": {
+          "event_id": "R038-S06-ARCHIVE",
+          "round_id": "R038",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "CLIP",
+          "stage": "archive",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "保留兩段三格診斷；完整atk01未驗收，無新正式來源",
+          "reason": "排除末格回跳與共有來源差異",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R038/WORKFLOW.md",
+              "kind": "RECORD",
+              "sha256": "6d93293a0760e597f7e278859b17185ad87b88cb7a3ba53f500888b84569d28f",
+              "bytes": 3830,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/6d93293a0760e597f7e278859b17185ad87b88cb7a3ba53f500888b84569d28f.md"
+            },
+            {
+              "path": "evidence/experiments/R038/outcome.json",
+              "kind": "RECORD",
+              "sha256": "a3e5d9c99254d89b1efa025c6b92646e0842deb04cc9bb13cac5b5411ae069e8",
+              "bytes": 1224,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/a3e5d9c99254d89b1efa025c6b92646e0842deb04cc9bb13cac5b5411ae069e8.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "full_attack_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "run_label": "R038／SE三格診斷，atk01完整8格仍未完成",
+          "archive_scope": "TRIAL",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:04:25.382948+00:00",
+          "request_fingerprint": "bc598fba497b4a95ece3e892395b8a1810b1543ef1a6362e87374836b44b4835",
+          "summary": "保留兩段三格診斷；完整atk01未驗收，無新正式來源",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R038/step-evidence/6d93293a0760e597f7e278859b17185ad87b88cb7a3ba53f500888b84569d28f.md",
+              "kind": "RECORD",
+              "sha256": "6d93293a0760e597f7e278859b17185ad87b88cb7a3ba53f500888b84569d28f",
+              "bytes": 3830,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/6d93293a0760e597f7e278859b17185ad87b88cb7a3ba53f500888b84569d28f.md",
+              "original_path": "evidence/experiments/R038/WORKFLOW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/a3e5d9c99254d89b1efa025c6b92646e0842deb04cc9bb13cac5b5411ae069e8.json",
+              "kind": "RECORD",
+              "sha256": "a3e5d9c99254d89b1efa025c6b92646e0842deb04cc9bb13cac5b5411ae069e8",
+              "bytes": 1224,
+              "role": "output",
+              "snapshot": "evidence/experiments/R038/step-evidence/a3e5d9c99254d89b1efa025c6b92646e0842deb04cc9bb13cac5b5411ae069e8.json",
+              "original_path": "evidence/experiments/R038/outcome.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "kind": "RECORD",
+              "sha256": "c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a",
+              "bytes": 8427,
+              "role": "input",
+              "snapshot": "evidence/experiments/R038/step-evidence/c36ad90699e3b02dcec9cae9ed776cb897655448fd0d6d69f2ef0a340c0f247a.json",
+              "original_path": "evidence/experiments/R038/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "coverage": 0,
+          "expected": 8
+        }
+      },
+      "journal": "evidence/experiments/R038/workflow-events.jsonl"
+    },
+    {
+      "id": "R039",
+      "action": "atk01",
+      "direction": "SE",
+      "kind": "RECORDED",
+      "label": "R039／實際步驟紀錄",
+      "frame_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "records": [
+        {
+          "event_id": "R039-S01-DESIGN",
+          "round_id": "R039",
+          "actor": "root+existing Luna/Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "CLIP",
+          "stage": "design",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "僅刀身1988內區材質RGB；已審查單次派送，等待原圖及exactcall核對",
+          "reason": "保留原外輪廓、alpha、尖、護手和握手，不重畫整臂",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R039/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "3743d62c57b6c4ca99b024de382c9a77bbb05f5e3917dfde9d71755df9d14c9a",
+              "bytes": 6872,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/3743d62c57b6c4ca99b024de382c9a77bbb05f5e3917dfde9d71755df9d14c9a.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "art_and_source_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:29:06.715732+00:00",
+          "request_fingerprint": "9f4c5b8339775651b6b6a7868ea10b9b72f41216a925f1d43961cd3959d48564",
+          "summary": "僅刀身1988內區材質RGB；已審查單次派送，等待原圖及exactcall核對",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R039/step-evidence/3743d62c57b6c4ca99b024de382c9a77bbb05f5e3917dfde9d71755df9d14c9a.json",
+              "kind": "RECORD",
+              "sha256": "3743d62c57b6c4ca99b024de382c9a77bbb05f5e3917dfde9d71755df9d14c9a",
+              "bytes": 6872,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/3743d62c57b6c4ca99b024de382c9a77bbb05f5e3917dfde9d71755df9d14c9a.json",
+              "original_path": "evidence/experiments/R039/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "original_path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R039-S02-REGISTER",
+          "round_id": "R039",
+          "actor": "root+existing Luna/Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F02",
+          "stage": "register",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "僅刀身1988內區材質RGB；已審查單次派送，等待原圖及exactcall核對",
+          "reason": "保留原外輪廓、alpha、尖、護手和握手，不重畫整臂",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R039/checks/mask-source-proof.json",
+              "kind": "RECORD",
+              "sha256": "b7075d93be9cc7b9d8a9c7e8a37bda34c6c4d7b6491a51c0c3906d9b5eaf47ff",
+              "bytes": 2325,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/b7075d93be9cc7b9d8a9c7e8a37bda34c6c4d7b6491a51c0c3906d9b5eaf47ff.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "art_and_source_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:29:06.753146+00:00",
+          "request_fingerprint": "4ca1af7b22df3b5d3143b67fed958726345ae707cee4ca8712efaa700195be25",
+          "summary": "僅刀身1988內區材質RGB；已審查單次派送，等待原圖及exactcall核對",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R039/step-evidence/b7075d93be9cc7b9d8a9c7e8a37bda34c6c4d7b6491a51c0c3906d9b5eaf47ff.json",
+              "kind": "RECORD",
+              "sha256": "b7075d93be9cc7b9d8a9c7e8a37bda34c6c4d7b6491a51c0c3906d9b5eaf47ff",
+              "bytes": 2325,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/b7075d93be9cc7b9d8a9c7e8a37bda34c6c4d7b6491a51c0c3906d9b5eaf47ff.json",
+              "original_path": "evidence/experiments/R039/checks/mask-source-proof.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "original_path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R039-S03-GENERATING",
+          "round_id": "R039",
+          "actor": "root+existing Luna/Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F02",
+          "stage": "generate",
+          "execution": "IN_PROGRESS",
+          "verdict": "UNKNOWN",
+          "operation": "僅刀身1988內區材質RGB；已審查單次派送，等待原圖及exactcall核對",
+          "reason": "保留原外輪廓、alpha、尖、護手和握手，不重畫整臂",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R039/attempts/R039-SE-F02-BLADE-MATERIAL-A01/dispatch.json",
+              "kind": "RECORD",
+              "sha256": "2b4cdfbe22d903ca9c952a1819f2de7bc12b1bb5c7f907937967dab4b2723bd0",
+              "bytes": 374,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/2b4cdfbe22d903ca9c952a1819f2de7bc12b1bb5c7f907937967dab4b2723bd0.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "art_and_source_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:29:06.787484+00:00",
+          "request_fingerprint": "bf0ada64424ef30a033de353153dc187bcbb354eba31707d9e4f3720aeb224e3",
+          "summary": "僅刀身1988內區材質RGB；已審查單次派送，等待原圖及exactcall核對",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R039/step-evidence/2b4cdfbe22d903ca9c952a1819f2de7bc12b1bb5c7f907937967dab4b2723bd0.json",
+              "kind": "RECORD",
+              "sha256": "2b4cdfbe22d903ca9c952a1819f2de7bc12b1bb5c7f907937967dab4b2723bd0",
+              "bytes": 374,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/2b4cdfbe22d903ca9c952a1819f2de7bc12b1bb5c7f907937967dab4b2723bd0.json",
+              "original_path": "evidence/experiments/R039/attempts/R039-SE-F02-BLADE-MATERIAL-A01/dispatch.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "original_path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R039-S04-RAW",
+          "round_id": "R039",
+          "actor": "root+existing Luna/Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F02",
+          "stage": "generate",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回",
+          "reason": "保存原圖與失敗，不以程式外部保護替代材質接受",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R039/attempts/R039-SE-F02-BLADE-MATERIAL-A01/raw.png",
+              "kind": "RECORD",
+              "sha256": "219ba732225fbae42be12361c59071817652185a2956bdccfc43b30532e07f75",
+              "bytes": 223668,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/219ba732225fbae42be12361c59071817652185a2956bdccfc43b30532e07f75.png"
+            },
+            {
+              "path": "evidence/experiments/R039/checks/CANDIDATE-full-artifact-path.json",
+              "kind": "RECORD",
+              "sha256": "c6bdc3e4d8ce80cca0ad403fba24465a07b937923fcf8d0cebc48720652c4d98",
+              "bytes": 1530,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/c6bdc3e4d8ce80cca0ad403fba24465a07b937923fcf8d0cebc48720652c4d98.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "applied_RGBA_protection",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R039/checks/application.json",
+                "kind": "RECORD",
+                "sha256": "0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939",
+                "bytes": 865,
+                "role": "check",
+                "snapshot": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json"
+              }
+            },
+            {
+              "name": "material_review",
+              "verdict": "FAIL",
+              "source": {
+                "path": "evidence/experiments/R039/reviews/astra-final-review.json",
+                "kind": "RECORD",
+                "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+                "bytes": 1727,
+                "role": "check",
+                "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json"
+              }
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:38:12.127850+00:00",
+          "request_fingerprint": "e2c4834d5b567d12436fbeb1807bd91d0b000a1f2048bf7af4cf136b9f55f1c7",
+          "summary": "真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R039/step-evidence/219ba732225fbae42be12361c59071817652185a2956bdccfc43b30532e07f75.png",
+              "kind": "RECORD",
+              "sha256": "219ba732225fbae42be12361c59071817652185a2956bdccfc43b30532e07f75",
+              "bytes": 223668,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/219ba732225fbae42be12361c59071817652185a2956bdccfc43b30532e07f75.png",
+              "original_path": "evidence/experiments/R039/attempts/R039-SE-F02-BLADE-MATERIAL-A01/raw.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/c6bdc3e4d8ce80cca0ad403fba24465a07b937923fcf8d0cebc48720652c4d98.json",
+              "kind": "RECORD",
+              "sha256": "c6bdc3e4d8ce80cca0ad403fba24465a07b937923fcf8d0cebc48720652c4d98",
+              "bytes": 1530,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/c6bdc3e4d8ce80cca0ad403fba24465a07b937923fcf8d0cebc48720652c4d98.json",
+              "original_path": "evidence/experiments/R039/checks/CANDIDATE-full-artifact-path.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "original_path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json",
+              "kind": "RECORD",
+              "sha256": "0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939",
+              "bytes": 865,
+              "role": "check",
+              "snapshot": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json",
+              "original_path": "evidence/experiments/R039/checks/application.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "kind": "RECORD",
+              "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+              "bytes": 1727,
+              "role": "check",
+              "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "original_path": "evidence/experiments/R039/reviews/astra-final-review.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R039-S05-APPLY",
+          "round_id": "R039",
+          "actor": "root+existing Luna/Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F02",
+          "stage": "compose",
+          "execution": "DONE",
+          "verdict": "PASS",
+          "operation": "真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回",
+          "reason": "保存原圖與失敗，不以程式外部保護替代材質接受",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R039/checks/application.json",
+              "kind": "RECORD",
+              "sha256": "0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939",
+              "bytes": 865,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json"
+            },
+            {
+              "path": "evidence/experiments/R039/composites/F02-CANDIDATE.png",
+              "kind": "RECORD",
+              "sha256": "cda483cb2b796efe9136c697a3f7760f2d8358700918922e08aabff8192ca93d",
+              "bytes": 187192,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/cda483cb2b796efe9136c697a3f7760f2d8358700918922e08aabff8192ca93d.png"
+            },
+            {
+              "path": "evidence/experiments/R039/composites/F02-CANDIDATE.json",
+              "kind": "RECORD",
+              "sha256": "17380be427281ab6ff7cc5085694c2599e92ce3dfb83c39a20ddd98dc1af69fb",
+              "bytes": 10858,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/17380be427281ab6ff7cc5085694c2599e92ce3dfb83c39a20ddd98dc1af69fb.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "applied_RGBA_protection",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R039/checks/application.json",
+                "kind": "RECORD",
+                "sha256": "0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939",
+                "bytes": 865,
+                "role": "check",
+                "snapshot": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json"
+              }
+            },
+            {
+              "name": "material_review",
+              "verdict": "FAIL",
+              "source": {
+                "path": "evidence/experiments/R039/reviews/astra-final-review.json",
+                "kind": "RECORD",
+                "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+                "bytes": 1727,
+                "role": "check",
+                "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json"
+              }
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:38:12.166885+00:00",
+          "request_fingerprint": "3933077cabe394bacbe050bc604d2a9160692a4f4492306fcb50513a85afc5e0",
+          "summary": "真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json",
+              "kind": "RECORD",
+              "sha256": "0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939",
+              "bytes": 865,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json",
+              "original_path": "evidence/experiments/R039/checks/application.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/cda483cb2b796efe9136c697a3f7760f2d8358700918922e08aabff8192ca93d.png",
+              "kind": "RECORD",
+              "sha256": "cda483cb2b796efe9136c697a3f7760f2d8358700918922e08aabff8192ca93d",
+              "bytes": 187192,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/cda483cb2b796efe9136c697a3f7760f2d8358700918922e08aabff8192ca93d.png",
+              "original_path": "evidence/experiments/R039/composites/F02-CANDIDATE.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/17380be427281ab6ff7cc5085694c2599e92ce3dfb83c39a20ddd98dc1af69fb.json",
+              "kind": "RECORD",
+              "sha256": "17380be427281ab6ff7cc5085694c2599e92ce3dfb83c39a20ddd98dc1af69fb",
+              "bytes": 10858,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/17380be427281ab6ff7cc5085694c2599e92ce3dfb83c39a20ddd98dc1af69fb.json",
+              "original_path": "evidence/experiments/R039/composites/F02-CANDIDATE.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "original_path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json",
+              "kind": "RECORD",
+              "sha256": "0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939",
+              "bytes": 865,
+              "role": "check",
+              "snapshot": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json",
+              "original_path": "evidence/experiments/R039/checks/application.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "kind": "RECORD",
+              "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+              "bytes": 1727,
+              "role": "check",
+              "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "original_path": "evidence/experiments/R039/reviews/astra-final-review.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R039-S06-REJECT",
+          "round_id": "R039",
+          "actor": "root+existing Luna/Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F02",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回",
+          "reason": "保存原圖與失敗，不以程式外部保護替代材質接受",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R039/reviews/astra-final-review.json",
+              "kind": "RECORD",
+              "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+              "bytes": 1727,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json"
+            },
+            {
+              "path": "evidence/experiments/R039/outcome.json",
+              "kind": "RECORD",
+              "sha256": "2d13a40bcb5b3d142f475915a59d1efd2fa89f19df013096e6c5c8e412c156b8",
+              "bytes": 1719,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/2d13a40bcb5b3d142f475915a59d1efd2fa89f19df013096e6c5c8e412c156b8.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "applied_RGBA_protection",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R039/checks/application.json",
+                "kind": "RECORD",
+                "sha256": "0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939",
+                "bytes": 865,
+                "role": "check",
+                "snapshot": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json"
+              }
+            },
+            {
+              "name": "material_review",
+              "verdict": "FAIL",
+              "source": {
+                "path": "evidence/experiments/R039/reviews/astra-final-review.json",
+                "kind": "RECORD",
+                "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+                "bytes": 1727,
+                "role": "check",
+                "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json"
+              }
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:38:12.213339+00:00",
+          "request_fingerprint": "e1f5dbb36486ca0ed2900f13166f6b5f14b3d905584af1aeb8bd3ae0c59f7f34",
+          "summary": "真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "kind": "RECORD",
+              "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+              "bytes": 1727,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "original_path": "evidence/experiments/R039/reviews/astra-final-review.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/2d13a40bcb5b3d142f475915a59d1efd2fa89f19df013096e6c5c8e412c156b8.json",
+              "kind": "RECORD",
+              "sha256": "2d13a40bcb5b3d142f475915a59d1efd2fa89f19df013096e6c5c8e412c156b8",
+              "bytes": 1719,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/2d13a40bcb5b3d142f475915a59d1efd2fa89f19df013096e6c5c8e412c156b8.json",
+              "original_path": "evidence/experiments/R039/outcome.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "original_path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json",
+              "kind": "RECORD",
+              "sha256": "0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939",
+              "bytes": 865,
+              "role": "check",
+              "snapshot": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json",
+              "original_path": "evidence/experiments/R039/checks/application.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "kind": "RECORD",
+              "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+              "bytes": 1727,
+              "role": "check",
+              "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "original_path": "evidence/experiments/R039/reviews/astra-final-review.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R039-S07-THREEFRAME",
+          "round_id": "R039",
+          "actor": "root+existing Luna/Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F02",
+          "stage": "sequence_review",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回",
+          "reason": "保存原圖與失敗，不以程式外部保護替代材質接受",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R039/reviews/astra-final-review.json",
+              "kind": "RECORD",
+              "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+              "bytes": 1727,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json"
+            },
+            {
+              "path": "evidence/experiments/R039/checks/playback-browser.json",
+              "kind": "RECORD",
+              "sha256": "17a57802fc59de78d310cbf44f975619ef8e4094fff401fca1e16476762ec57a",
+              "bytes": 7113,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/17a57802fc59de78d310cbf44f975619ef8e4094fff401fca1e16476762ec57a.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "applied_RGBA_protection",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R039/checks/application.json",
+                "kind": "RECORD",
+                "sha256": "0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939",
+                "bytes": 865,
+                "role": "check",
+                "snapshot": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json"
+              }
+            },
+            {
+              "name": "material_review",
+              "verdict": "FAIL",
+              "source": {
+                "path": "evidence/experiments/R039/reviews/astra-final-review.json",
+                "kind": "RECORD",
+                "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+                "bytes": 1727,
+                "role": "check",
+                "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json"
+              }
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:38:12.255276+00:00",
+          "request_fingerprint": "17eb3efae0676be2bbc0ceb0dfd98b0c8b6568b5ddb976868f52c1d500b89f24",
+          "summary": "真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "kind": "RECORD",
+              "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+              "bytes": 1727,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "original_path": "evidence/experiments/R039/reviews/astra-final-review.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/17a57802fc59de78d310cbf44f975619ef8e4094fff401fca1e16476762ec57a.json",
+              "kind": "RECORD",
+              "sha256": "17a57802fc59de78d310cbf44f975619ef8e4094fff401fca1e16476762ec57a",
+              "bytes": 7113,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/17a57802fc59de78d310cbf44f975619ef8e4094fff401fca1e16476762ec57a.json",
+              "original_path": "evidence/experiments/R039/checks/playback-browser.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "original_path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json",
+              "kind": "RECORD",
+              "sha256": "0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939",
+              "bytes": 865,
+              "role": "check",
+              "snapshot": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json",
+              "original_path": "evidence/experiments/R039/checks/application.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "kind": "RECORD",
+              "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+              "bytes": 1727,
+              "role": "check",
+              "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "original_path": "evidence/experiments/R039/reviews/astra-final-review.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R039-S08-ARCHIVE",
+          "round_id": "R039",
+          "actor": "root+existing Luna/Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "CLIP",
+          "stage": "archive",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回",
+          "reason": "保存原圖與失敗，不以程式外部保護替代材質接受",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R039/WORKFLOW.md",
+              "kind": "RECORD",
+              "sha256": "c1a7670a04b1911719873828cb48d6cfc57a7b048c67358e5172ee6fbb7cc593",
+              "bytes": 4629,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/c1a7670a04b1911719873828cb48d6cfc57a7b048c67358e5172ee6fbb7cc593.md"
+            },
+            {
+              "path": "evidence/experiments/R039/STATISTICS.md",
+              "kind": "RECORD",
+              "sha256": "525ebebc94d055f8f43a2388b329bfcbcd207909012576f1716427338ea90780",
+              "bytes": 1346,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/525ebebc94d055f8f43a2388b329bfcbcd207909012576f1716427338ea90780.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "applied_RGBA_protection",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R039/checks/application.json",
+                "kind": "RECORD",
+                "sha256": "0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939",
+                "bytes": 865,
+                "role": "check",
+                "snapshot": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json"
+              }
+            },
+            {
+              "name": "material_review",
+              "verdict": "FAIL",
+              "source": {
+                "path": "evidence/experiments/R039/reviews/astra-final-review.json",
+                "kind": "RECORD",
+                "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+                "bytes": 1727,
+                "role": "check",
+                "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json"
+              }
+            }
+          ],
+          "archive_scope": "TRIAL",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:38:12.298326+00:00",
+          "request_fingerprint": "12c91d9497e6ad2727e210b487b41ac971c240802df266ca9ceb6e344ac1cde2",
+          "summary": "真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R039/step-evidence/c1a7670a04b1911719873828cb48d6cfc57a7b048c67358e5172ee6fbb7cc593.md",
+              "kind": "RECORD",
+              "sha256": "c1a7670a04b1911719873828cb48d6cfc57a7b048c67358e5172ee6fbb7cc593",
+              "bytes": 4629,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/c1a7670a04b1911719873828cb48d6cfc57a7b048c67358e5172ee6fbb7cc593.md",
+              "original_path": "evidence/experiments/R039/WORKFLOW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/525ebebc94d055f8f43a2388b329bfcbcd207909012576f1716427338ea90780.md",
+              "kind": "RECORD",
+              "sha256": "525ebebc94d055f8f43a2388b329bfcbcd207909012576f1716427338ea90780",
+              "bytes": 1346,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/525ebebc94d055f8f43a2388b329bfcbcd207909012576f1716427338ea90780.md",
+              "original_path": "evidence/experiments/R039/STATISTICS.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "original_path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json",
+              "kind": "RECORD",
+              "sha256": "0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939",
+              "bytes": 865,
+              "role": "check",
+              "snapshot": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json",
+              "original_path": "evidence/experiments/R039/checks/application.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "kind": "RECORD",
+              "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+              "bytes": 1727,
+              "role": "check",
+              "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "original_path": "evidence/experiments/R039/reviews/astra-final-review.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        }
+      ],
+      "clip_stages": {
+        "design": {
+          "event_id": "R039-S01-DESIGN",
+          "round_id": "R039",
+          "actor": "root+existing Luna/Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "CLIP",
+          "stage": "design",
+          "execution": "DONE",
+          "verdict": "UNKNOWN",
+          "operation": "僅刀身1988內區材質RGB；已審查單次派送，等待原圖及exactcall核對",
+          "reason": "保留原外輪廓、alpha、尖、護手和握手，不重畫整臂",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R039/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "3743d62c57b6c4ca99b024de382c9a77bbb05f5e3917dfde9d71755df9d14c9a",
+              "bytes": 6872,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/3743d62c57b6c4ca99b024de382c9a77bbb05f5e3917dfde9d71755df9d14c9a.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "art_and_source_acceptance",
+              "verdict": "UNKNOWN"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:29:06.715732+00:00",
+          "request_fingerprint": "9f4c5b8339775651b6b6a7868ea10b9b72f41216a925f1d43961cd3959d48564",
+          "summary": "僅刀身1988內區材質RGB；已審查單次派送，等待原圖及exactcall核對",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R039/step-evidence/3743d62c57b6c4ca99b024de382c9a77bbb05f5e3917dfde9d71755df9d14c9a.json",
+              "kind": "RECORD",
+              "sha256": "3743d62c57b6c4ca99b024de382c9a77bbb05f5e3917dfde9d71755df9d14c9a",
+              "bytes": 6872,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/3743d62c57b6c4ca99b024de382c9a77bbb05f5e3917dfde9d71755df9d14c9a.json",
+              "original_path": "evidence/experiments/R039/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "original_path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "coverage": 0,
+          "expected": 8
+        },
+        "guide": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "generate": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "register": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "compose": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "frame_review": {
+          "execution": "IN_PROGRESS",
+          "verdict": "FAIL",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "sequence_review": {
+          "execution": "IN_PROGRESS",
+          "verdict": "FAIL",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "archive": {
+          "event_id": "R039-S08-ARCHIVE",
+          "round_id": "R039",
+          "actor": "root+existing Luna/Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "CLIP",
+          "stage": "archive",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回",
+          "reason": "保存原圖與失敗，不以程式外部保護替代材質接受",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R039/WORKFLOW.md",
+              "kind": "RECORD",
+              "sha256": "c1a7670a04b1911719873828cb48d6cfc57a7b048c67358e5172ee6fbb7cc593",
+              "bytes": 4629,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/c1a7670a04b1911719873828cb48d6cfc57a7b048c67358e5172ee6fbb7cc593.md"
+            },
+            {
+              "path": "evidence/experiments/R039/STATISTICS.md",
+              "kind": "RECORD",
+              "sha256": "525ebebc94d055f8f43a2388b329bfcbcd207909012576f1716427338ea90780",
+              "bytes": 1346,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/525ebebc94d055f8f43a2388b329bfcbcd207909012576f1716427338ea90780.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "applied_RGBA_protection",
+              "verdict": "PASS",
+              "source": {
+                "path": "evidence/experiments/R039/checks/application.json",
+                "kind": "RECORD",
+                "sha256": "0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939",
+                "bytes": 865,
+                "role": "check",
+                "snapshot": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json"
+              }
+            },
+            {
+              "name": "material_review",
+              "verdict": "FAIL",
+              "source": {
+                "path": "evidence/experiments/R039/reviews/astra-final-review.json",
+                "kind": "RECORD",
+                "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+                "bytes": 1727,
+                "role": "check",
+                "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json"
+              }
+            }
+          ],
+          "archive_scope": "TRIAL",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T22:38:12.298326+00:00",
+          "request_fingerprint": "12c91d9497e6ad2727e210b487b41ac971c240802df266ca9ceb6e344ac1cde2",
+          "summary": "真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R039/step-evidence/c1a7670a04b1911719873828cb48d6cfc57a7b048c67358e5172ee6fbb7cc593.md",
+              "kind": "RECORD",
+              "sha256": "c1a7670a04b1911719873828cb48d6cfc57a7b048c67358e5172ee6fbb7cc593",
+              "bytes": 4629,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/c1a7670a04b1911719873828cb48d6cfc57a7b048c67358e5172ee6fbb7cc593.md",
+              "original_path": "evidence/experiments/R039/WORKFLOW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/525ebebc94d055f8f43a2388b329bfcbcd207909012576f1716427338ea90780.md",
+              "kind": "RECORD",
+              "sha256": "525ebebc94d055f8f43a2388b329bfcbcd207909012576f1716427338ea90780",
+              "bytes": 1346,
+              "role": "output",
+              "snapshot": "evidence/experiments/R039/step-evidence/525ebebc94d055f8f43a2388b329bfcbcd207909012576f1716427338ea90780.md",
+              "original_path": "evidence/experiments/R039/STATISTICS.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "kind": "RECORD",
+              "sha256": "2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36",
+              "bytes": 10844,
+              "role": "input",
+              "snapshot": "evidence/experiments/R039/step-evidence/2ef313588fb68bb63b3c65312dc7e9fa7ec5931c17b93789f9ba18ebd1c21f36.json",
+              "original_path": "evidence/experiments/R039/contracts/preflight-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json",
+              "kind": "RECORD",
+              "sha256": "0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939",
+              "bytes": 865,
+              "role": "check",
+              "snapshot": "evidence/experiments/R039/step-evidence/0f05ceaf96dd287a660ebdb64a911e358e3be0c542043d93fca734ff9a621939.json",
+              "original_path": "evidence/experiments/R039/checks/application.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "kind": "RECORD",
+              "sha256": "813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43",
+              "bytes": 1727,
+              "role": "check",
+              "snapshot": "evidence/experiments/R039/step-evidence/813fb3333a65a57b7a73ef90a5c82120e995563f3d0ed1e123ba5053b0f9ec43.json",
+              "original_path": "evidence/experiments/R039/reviews/astra-final-review.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "coverage": 0,
+          "expected": 8
+        }
+      },
+      "journal": "evidence/experiments/R039/workflow-events.jsonl"
+    },
+    {
       "id": "R009",
       "action": "atk01",
       "direction": "NW",
@@ -232802,6 +235989,16 @@
     {
       "path": "evidence/experiments/R037/workflow-events.jsonl",
       "sha256": "8f78d09a99609d73cae62038f569feef03451af24403b85238fe415dfb3b752e",
+      "kind": "CANONICAL_STAGE_EVENTS"
+    },
+    {
+      "path": "evidence/experiments/R038/workflow-events.jsonl",
+      "sha256": "ff34181c96106becd3544f7765918430b125adddafd417d06f67fcae0f38cfeb",
+      "kind": "CANONICAL_STAGE_EVENTS"
+    },
+    {
+      "path": "evidence/experiments/R039/workflow-events.jsonl",
+      "sha256": "b298a0f5862e82e90bc12d7a74c3187ea2f40abd95a8b6ea341d19aa44651986",
       "kind": "CANONICAL_STAGE_EVENTS"
     },
     {

@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "cards": [
+    {
+      "number": 45,
+      "page": 1,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "研究有序靜格／非正式成果",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n01 / 06\n\n2D 精靈圖研究\n\n分圖層生成實驗\n握持接上了，跨格畫法還沒接上\n\n新握持沒有新增斷接，三格卻看出共用刀面與墨線差異。\n\n真實三格對照／非完整八格攻擊。\n\n固定前後格與時長，再只試刃內材質RGB。\n\n研究有序靜格／非正式成果\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R038-R039/assets/actual-common-neighbor-frames.png",
+          "width": 1560,
+          "height": 1180
+        }
+      ],
+      "file": "devlogs/L045_握持接上了，跨格畫法還沒接上/01_主題封面.png"
+    },
+    {
+      "number": 45,
+      "page": 2,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "開發預覽・AI 協作",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n02 / 06\n先看當時的問題\n\n新握持沒有新增斷接，三格卻看出共用刀面與墨線差異。\n\n實際有序三格：兩版共用前後格，只有中間握持窗不同；不是直接1倍速觀看。\n\n範圍保護通過，不等於內部明暗連續或動作流暢。\n\n開發預覽・AI 協作\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R038-R039/assets/actual-three-phase-upperbody.png",
+          "width": 1290,
+          "height": 1200
+        }
+      ],
+      "file": "devlogs/L045_握持接上了，跨格畫法還沒接上/02_當時問題.png"
+    },
+    {
+      "number": 45,
+      "page": 3,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "開發預覽・AI 協作",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n03 / 06\n把畫面放在一起看\n\n固定前後格與時長，再只試刃內材質RGB。\n\n原刀身／保留\n刃內材質候選／退回\n同一115×240裁窗、3×顯示。只換內RGB，端部仍出現貼片接縫。\n開發預覽・AI 協作\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R038-R039/assets/original-F02-steel-crop.png",
+          "width": 345,
+          "height": 720
+        },
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R038-R039/assets/rejected-F02-steel-crop.png",
+          "width": 345,
+          "height": 720
+        }
+      ],
+      "file": "devlogs/L045_握持接上了，跨格畫法還沒接上/03_對照觀察.png"
+    },
+    {
+      "number": 45,
+      "page": 4,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "流程說明圖・依實驗紀錄繪製",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n04 / 06\n這次怎麼處理\n1\n同鄰格，只換中間\n\n90/140/65ms單次；末尾回跳不評為自然接縫。\n\n2\n只試預定刃內RGB\n\n1,988px，原外輪廓與alpha保留，Luna只1call。\n\n3\n看接縫與共同落差\n\n原生／三底／有序靜格；材質退回，原刀身保留。\n\n固定前後格與時長，再只試刃內材質RGB。\n黃色只標事前內區；原alpha241–254照留，不是新的刀身外輪廓。\n\n流程說明圖・依實驗紀錄繪製\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R038-R039/assets/actual-predeclared-material-mask.png",
+          "width": 1000,
+          "height": 1100
+        }
+      ],
+      "file": "devlogs/L045_握持接上了，跨格畫法還沒接上/04_處理流程.png"
+    },
+    {
+      "number": 45,
+      "page": 5,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "結果說明圖・依實驗紀錄整理",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n05 / 06\n這輪結果與保留問題\n\n固定前後格與時長，再只試刃內材質RGB。\n\n實際產圖\n1call／1raw，零重試；局部材質候選1張。\n程式保護\n實改1,987點RGB；遮罩外變動0點，全圖透明度變動0點。\nAI去留\n上下端接縫與斷亮紋，候選退回。\n動作接受\nAI看有序靜格；1倍速流暢度待驗，本輪僅單向三格。\n新材質接縫退回；投影寬度待查，1倍速感受未知。\n結果說明圖・依實驗紀錄整理\n逐步試作，保留問題",
+      "images": [],
+      "file": "devlogs/L045_握持接上了，跨格畫法還沒接上/05_結果與限制.png"
+    },
+    {
+      "number": 45,
+      "page": 6,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "實驗心得・不代表普遍保證",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n06 / 06\n這次留下的經驗\n01\n像素沒越界，畫法仍可能不合格。\n02\n共用問題不能怪到新的握持窗。\n03\n先查投影，不急著補寬或模糊。\n新材質接縫退回；投影寬度待查，1倍速感受未知。\n實驗心得・不代表普遍保證\n逐步試作，保留問題",
+      "images": [],
+      "file": "devlogs/L045_握持接上了，跨格畫法還沒接上/06_這次心得.png"
+    }
+  ]
+}

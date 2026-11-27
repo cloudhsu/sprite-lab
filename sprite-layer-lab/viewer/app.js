@@ -21,7 +21,11 @@ function schedule() {
   // Keep rendering work inside the exposure budget; do not accumulate it per frame.
   if(state.nextFrameAt===null || now-state.nextFrameAt>Math.max(250,duration*2)) state.nextFrameAt=now;
   state.nextFrameAt+=duration;
-  state.timer=setTimeout(()=>{selectFrame((state.frame+1)%frames().length,false);schedule();},Math.max(0,state.nextFrameAt-performance.now()));
+  state.timer=setTimeout(()=>{
+    const next=state.frame+1;
+    if(next>=frames().length&&currentDirection().playback_mode==='once'){stop();return;}
+    selectFrame(next%frames().length,false);schedule();
+  },Math.max(0,state.nextFrameAt-performance.now()));
 }
 function writeLocation() { clearTimeout(locationTimer);locationTimer=setTimeout(()=>{const p=new URLSearchParams({version:state.version||'',direction:state.direction,frame:String(state.frame),inspection:$('inspection').value||'final'});history.replaceState(null,'','#'+p);},200); }
 function applyBackground() { for(const id of ['animation-stage','final-stage']) $(id).className='stage '+$('background').value; }
@@ -92,7 +96,7 @@ async function load() {
 }
 $('version').addEventListener('change',()=>{stop();state.version=$('version').value;state.frame=0;render();});
 $('inspection').addEventListener('change',()=>{stop();renderInspection(frames()[state.frame],false);writeLocation();});
-$('play').addEventListener('click',()=>{if(state.playing){stop();}else if(canPlay()){state.playing=true;$('play').textContent='暫停';schedule();}});
+$('play').addEventListener('click',()=>{if(state.playing){stop();}else if(canPlay()){if(currentDirection().playback_mode==='once'&&state.frame===frames().length-1)selectFrame(0);state.playing=true;$('play').textContent='暫停';schedule();}});
 $('previous').addEventListener('click',()=>{stop();selectFrame((state.frame-1+frames().length)%frames().length);});
 $('next').addEventListener('click',()=>{stop();selectFrame((state.frame+1)%frames().length);});
 $('scrubber').addEventListener('input',()=>{stop();selectFrame(Number($('scrubber').value));});

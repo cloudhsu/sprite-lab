@@ -1,0 +1,25 @@
+{
+  "id": "R039-F02-BLADE-MATERIAL-PROPOSAL",
+  "status": "SOURCE_PREPARATION_ONLY_NOT_GENERATION_ALLOWED",
+  "method_used": "0.27",
+  "scope": "F02 visibleblade interior material only; source geometry, alpha, silhouette, tip, guard,grip,arm/body/boots protected",
+  "groups": {
+    "CONTROL": "OriginalF02 + sameF03B +sameF04",
+    "CANDIDATE": "SameF02 with fixed interiormask candidateRGB only +sameF03B+sameF04"
+  },
+  "planned_generation_budget": {
+    "total_image_calls": 1,
+    "automatic_retry": 0
+  },
+  "planned_pixel_operator": "ReplaceRGB only in predeclared internalblade mask; retain all originalalpha and exteriorRGBA; recompose original sixlayer recipe via modified ORIGINAL-outside-repair source, freshtransparentcanvas",
+  "precall_requirements": [
+    "Astra unmarkedF02blade interiorpolygon with safe border/tip/guard exclusions",
+    "Original recipe exactreplay, selectedmask wholly in visiblebase, no otherlayer alpha there",
+    "Fixedmask createdbeforecandidate, sourcealpha threshold declared, candidatealpha support threshold declared",
+    "Exactprompt/orderedrefs/guard/pasteoperator reviewed; boundedhold allowance onlyafterpreflight"
+  ],
+  "full_parent_retention": "Old fullRIGHT source/atlas and recipe lineage retained. This does not invent a complete hidden sword handle or validate oldhandchirality.",
+  "material_not_geometry": "No bladewidth or outline correction claimed; ifmaterialdoesnotaddressdominantjump retainfailure/limit",
+  "owner_acceptance": "NOT_REVIEWED",
+  "production_allowed": false
+}

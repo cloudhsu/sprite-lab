@@ -1,0 +1,102 @@
+{
+  "id": "DEVLOG-20261128-R038-R039",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "stories": [
+    {
+      "number": 45,
+      "post_id": "L045",
+      "lab_id": "layer",
+      "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+      "title": "握持接上了，跨格畫法還沒接上",
+      "folder": "devlogs/L045_握持接上了，跨格畫法還沒接上",
+      "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n握持接上了，跨格畫法還沒接上\n\n握劍那一格終於能接回完整人物，接著把前後格放回來，才看出另一個問題：手沒有多斷一截，刀身的畫法卻接不上。\n\n這次先固定同一張抬肘格、同一張啟斬格，中間分別放原握持和新的握持窗。兩段都用90、140、65毫秒，播完停在末格。這只是一段三格診斷，末尾重播回第一格的跳轉，不算自然動作。\n\nCodex負責固定來源、合成與播放紀錄；Astra看原生圖和有序靜格。兩版都沒有看出新握持窗獨有的斷腕或脫柄，但舉劍過頭那格的刃面、護手和手臂墨線，比前後格更俐落。\n\n這讓下一步縮小了範圍。我們原本的研究風格就要求清楚輪廓、兩階陰影，沒有理由先把新格模糊掉，所以改試前一格的刀身內部材質。\n\nAstra先在原圖圈出刀身內區，程式把它轉成涵蓋1,988個像素的固定遮罩，避開外墨線、刃尖、護手和握手。再從相鄰格取一塊真實鋼材小裁片，只作明暗配色參考，不拿來規定刀寬或姿勢。Luna沿用原會話產圖一次，沒有重抽；本次工具回傳紀錄未提供底層影像模型名稱。\n\n模型回傳的整張圖，仍改到了指定區域以外。我們把原圖完整留下，另外記錄這些數值差異，最終只取固定區域內的顏色，不接管原圖透明度。\n\n回貼後實際改了1,987個RGB像素，區域外的RGBA差異是0，全圖透明度差異也是0。原刀尖、外輪廓、護手和手都保住了，六層配方也能精確重播。\n\n但材質還是退回。\n\n刀身中央多出斷續亮紋，靠近護手的地方，新暗面沿斜線收住，露出一小塊較亮的舊底，看起來像貼片下端。上方也有較輕的亮痕。縮到512時接縫沒那麼醒目，兩段卻仍有相同的刀面與墨線落差，沒有足夠理由採用新材質。\n\n這輪保住的是修改範圍，沒有保證範圍裡的畫法正確。原刀身保留，候選、失敗與遮罩都留下；不縮小遮罩或補畫一圈，把這次結果改成通過。\n\n還有一件事先不急著下結論：不同姿勢下刀身看起來變細，可能有正常投影的成分。下一輪會先比較實圖和同相機3D的中段寬度，再決定該修哪一格。\n\nCodex有記錄網頁實際播放與停止時間；Astra這次看的是有序靜格，所以1倍速是否流暢仍是未知。新材質沒有採用，完整八方向與使用者美術接受也還沒完成。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+      "threads": [
+        "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n握持接上了，跨格畫法還沒接上\n\nCodex固定同一前後格，只換中間握持窗；Astra看原生圖與有序靜格。沒看出新窗獨有斷接，卻看到兩版共用的刀面、墨線落差。接著Luna沿用原會話產圖一次，只試前一格刃內材質，沒有重抽。本次工具回傳紀錄未提供底層影像模型名稱。",
+        "2/3 事前固定1,988個刀身內像素，保護刃尖、外線、護手和握手。只取回圖顏色、保留原透明度，實改1,987點RGB；區外RGBA和全圖alpha差異都是0。技術保護通過，材質卻在上下端出現接縫、中央多出斷續亮紋。Astra覆核後退回，保留原刀身。模型原圖的區外變動另存，沒有當作全圖服從。",
+        "3/3 兩段只比較三格，設定90／140／65ms，播完停末格，重播回跳不當自然銜接。程式時戳能核順序，不能代替人眼流暢接受；本次AI只看有序靜格，1倍速感受仍未知。刀身變細也可能有正常投影，下一輪先量實圖與同相機3D寬度。沒有新正式八方向成果。 #精靈圖"
+      ],
+      "status": "draft",
+      "production": "COMPLETE_DRAFT",
+      "published_platforms": [],
+      "images": [],
+      "concept": "layers",
+      "source_job": "evidence/publications/DEVLOG-20261128-R038-R039",
+      "publication_authority": "../evidence/publications/DEVLOG-20261126/publication-status.json",
+      "problem": "新握持沒有新增斷接，三格卻看出共用刀面與墨線差異。",
+      "change": "固定前後格與時長，再只試刃內材質RGB。",
+      "remaining": "新材質接縫退回；投影寬度待查，1倍速感受未知。",
+      "problem_remaining": "範圍保護通過，不等於內部明暗連續或動作流暢。",
+      "steps": [
+        [
+          "同鄰格，只換中間",
+          "90/140/65ms單次；末尾回跳不評為自然接縫。"
+        ],
+        [
+          "只試預定刃內RGB",
+          "1,988px，原外輪廓與alpha保留，Luna只1call。"
+        ],
+        [
+          "看接縫與共同落差",
+          "原生／三底／有序靜格；材質退回，原刀身保留。"
+        ]
+      ],
+      "lesson": [
+        "像素沒越界，畫法仍可能不合格。",
+        "共用問題不能怪到新的握持窗。",
+        "先查投影，不急著補寬或模糊。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/publications/DEVLOG-20261128-R038-R039/assets/actual-three-phase-upperbody.png",
+          "kind": "ACTUAL_RESEARCH_COMPARISON"
+        }
+      ],
+      "problem_evidence_caption": "實際有序三格：兩版共用前後格，只有中間握持窗不同；不是直接1倍速觀看。",
+      "cover_evidence": {
+        "path": "evidence/publications/DEVLOG-20261128-R038-R039/assets/actual-common-neighbor-frames.png",
+        "kind": "ACTUAL_RESEARCH_COMPARISON"
+      },
+      "cover_caption": "真實三格對照／非完整八格攻擊。",
+      "cover_kind": "研究有序靜格／非正式成果",
+      "pair_evidence": [
+        {
+          "path": "evidence/publications/DEVLOG-20261128-R038-R039/assets/original-F02-steel-crop.png",
+          "kind": "ACTUAL_RESEARCH_COMPARISON"
+        },
+        {
+          "path": "evidence/publications/DEVLOG-20261128-R038-R039/assets/rejected-F02-steel-crop.png",
+          "kind": "ACTUAL_RESEARCH_COMPARISON"
+        }
+      ],
+      "pair_labels": [
+        "原刀身／保留",
+        "刃內材質候選／退回"
+      ],
+      "comparison_caption": "同一115×240裁窗、3×顯示。只換內RGB，端部仍出現貼片接縫。",
+      "flow_evidence": {
+        "path": "evidence/publications/DEVLOG-20261128-R038-R039/assets/actual-predeclared-material-mask.png",
+        "kind": "ACTUAL_RESEARCH_COMPARISON"
+      },
+      "flow_caption": "黃色只標事前內區；原alpha241–254照留，不是新的刀身外輪廓。",
+      "result_rows": [
+        [
+          "實際產圖",
+          "1call／1raw，零重試；局部材質候選1張。"
+        ],
+        [
+          "程式保護",
+          "實改1,987點RGB；遮罩外變動0點，全圖透明度變動0點。"
+        ],
+        [
+          "AI去留",
+          "上下端接縫與斷亮紋，候選退回。"
+        ],
+        [
+          "動作接受",
+          "AI看有序靜格；1倍速流暢度待驗，本輪僅單向三格。"
+        ]
+      ],
+      "independent_review": "AI_REVIEWED_DRAFT;OWNER_NOT_REVIEWED"
+    }
+  ]
+}

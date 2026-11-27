@@ -113481,6 +113481,1638 @@
           ]
         }
       }
+    },
+    {
+      "id": "R038-CONTROL",
+      "label": "R038 · CONTROL三格單次對照／非完整攻擊",
+      "artifact_kind": "DIAGNOSTIC_TEMPORAL_SEQUENCE",
+      "status": "TEMPORAL_DIAGNOSTIC_ONE_X_UNKNOWN",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R038/WORKFLOW.md",
+      "models": {
+        "orchestrator": "root exactsource clip export; existing Luna art",
+        "image_model": null,
+        "note": "本輪0call，引用原圖；底層image model未公開。"
+      },
+      "directions": {
+        "SE": {
+          "status": "三格逐格覆核／1倍速動作感受未知",
+          "playback_mode": "once",
+          "playback_allowed": true,
+          "sequence_label": "三格單次對照 · 295ms／非完整atk01",
+          "note": "只評F02→F03與F03→F04，末格停止；重播回F02不當自然動作。",
+          "frames": [
+            {
+              "id": "F02",
+              "phase": "抬肘／蓄力",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R038/inputs/F02-common.png",
+              "composition_record": "../evidence/experiments/R038/inputs/F02-common.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F02-mesh.json",
+              "verdict": "ORDERED_STILLS_NO_B_ONLY_DEFECT_ONE_X_UNKNOWN",
+              "note": "有序靜格未見B新增斷接；共同刃面／墨線差異保留，1倍速流暢與舊幾何UNKNOWN。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/ORIGINAL-outside-repair1254.png",
+                  "sha256": "8b9d1e715bbb08c2e27e98f036f6c8824fb307eea52205a47749af43aed8da58"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/RIGHT-back-SCOPED1254.png",
+                  "sha256": "4e33ce54b04058252529b2cb795b888ce997a07aa97058e710450688cc9a0a05"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "b4f6968cd930425e87afac926e633d0a27045519a41ea9a437d82c8b9930d2df"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "4559483bda38f0319255a77938634245aeecd70a8598d4fbc5ebec66759f7351"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/RIGHT-front-SCOPED1254.png",
+                  "sha256": "99ebdc927948c913c8a1cccabedb2c52096c39c08d71f077bd1a31a43f698da2"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "594ca607ed3f23887058cddfbdb506f1ed98b6498d5a63238fc49a0ce6c4d40e"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R038-strip",
+                  "label": "兩組有序逐格／淺底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-light.png"
+                },
+                {
+                  "id": "R038-dark",
+                  "label": "兩組有序逐格／深底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-navy.png"
+                },
+                {
+                  "id": "R038-teal",
+                  "label": "兩組有序逐格／青底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-teal.png"
+                },
+                {
+                  "id": "R038-crop",
+                  "label": "同一固定上身裁窗／非1x即時判讀",
+                  "image": "../evidence/experiments/R038/previews/ordered-upperbody-fixed-crop.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R038/contracts/trial-v1.json"
+                },
+                {
+                  "label": "contracts/execution-addendum-v1.json",
+                  "path": "../evidence/experiments/R038/contracts/execution-addendum-v1.json"
+                },
+                {
+                  "label": "checks/clip-export.json",
+                  "path": "../evidence/experiments/R038/checks/clip-export.json"
+                },
+                {
+                  "label": "sequences/CONTROL.json",
+                  "path": "../evidence/experiments/R038/sequences/CONTROL.json"
+                },
+                {
+                  "label": "previews/CONTROL-native-once.apng",
+                  "path": "../evidence/experiments/R038/previews/CONTROL-native-once.apng"
+                },
+                {
+                  "label": "previews/CONTROL-512-once.apng",
+                  "path": "../evidence/experiments/R038/previews/CONTROL-512-once.apng"
+                },
+                {
+                  "label": "previews/paired-teal-once.apng",
+                  "path": "../evidence/experiments/R038/previews/paired-teal-once.apng"
+                },
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R038/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R038/STATISTICS.md"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "三格對照診斷／非正式成果"
+            },
+            {
+              "id": "F03",
+              "phase": "舉劍過頭",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R038/inputs/F03-CONTROL.png",
+              "composition_record": "../evidence/experiments/R038/inputs/F03-CONTROL.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "verdict": "ORDERED_STILLS_NO_B_ONLY_DEFECT_ONE_X_UNKNOWN",
+              "note": "有序靜格未見B新增斷接；共同刃面／墨線差異保留，1倍速流暢與舊幾何UNKNOWN。",
+              "layers": [
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back／診斷引用",
+                  "image": "../evidence/experiments/R037/layers/CONTROL/RIGHT-back1254.png",
+                  "sha256": "58306965b0cfdb4a622722ec9a08257fe29cccf958861e4e983ff405c6357416"
+                },
+                {
+                  "id": "BODY-cleared",
+                  "label": "BODY-cleared／診斷引用",
+                  "image": "../evidence/experiments/R037/inputs/BODY-cleared1254.png",
+                  "sha256": "6c30055cd4a63d896b956d63c5d0fd7c9990c45cfdab3eddca7dfbe4ba713445"
+                },
+                {
+                  "id": "SOCKET-below-sleeve",
+                  "label": "SOCKET-below-sleeve／診斷引用",
+                  "image": "../evidence/experiments/R037/inputs/SOCKET1254.png",
+                  "sha256": "9bbaa2aed132b8b548f3d128c3fa367a1c65a54b76a1e04cf66910f10ef95225"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front／診斷引用",
+                  "image": "../evidence/experiments/R037/layers/CONTROL/RIGHT-front1254.png",
+                  "sha256": "3717d8c79916d032803781d0a48ebf48f62da7bf3b3d5b462f5ed91a0e693adc"
+                },
+                {
+                  "id": "PAULDRON-above-sleeve",
+                  "label": "PAULDRON-above-sleeve／診斷引用",
+                  "image": "../evidence/experiments/R037/inputs/PAULDRON1254.png",
+                  "sha256": "c926269fddeacc845ef27c7a1d40fd9052a260247ddc5d448abeb224656743d5"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R038-strip",
+                  "label": "兩組有序逐格／淺底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-light.png"
+                },
+                {
+                  "id": "R038-dark",
+                  "label": "兩組有序逐格／深底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-navy.png"
+                },
+                {
+                  "id": "R038-teal",
+                  "label": "兩組有序逐格／青底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-teal.png"
+                },
+                {
+                  "id": "R038-crop",
+                  "label": "同一固定上身裁窗／非1x即時判讀",
+                  "image": "../evidence/experiments/R038/previews/ordered-upperbody-fixed-crop.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R038/contracts/trial-v1.json"
+                },
+                {
+                  "label": "contracts/execution-addendum-v1.json",
+                  "path": "../evidence/experiments/R038/contracts/execution-addendum-v1.json"
+                },
+                {
+                  "label": "checks/clip-export.json",
+                  "path": "../evidence/experiments/R038/checks/clip-export.json"
+                },
+                {
+                  "label": "sequences/CONTROL.json",
+                  "path": "../evidence/experiments/R038/sequences/CONTROL.json"
+                },
+                {
+                  "label": "previews/CONTROL-native-once.apng",
+                  "path": "../evidence/experiments/R038/previews/CONTROL-native-once.apng"
+                },
+                {
+                  "label": "previews/CONTROL-512-once.apng",
+                  "path": "../evidence/experiments/R038/previews/CONTROL-512-once.apng"
+                },
+                {
+                  "label": "previews/paired-teal-once.apng",
+                  "path": "../evidence/experiments/R038/previews/paired-teal-once.apng"
+                },
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R038/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R038/STATISTICS.md"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "三格對照診斷／非正式成果"
+            },
+            {
+              "id": "F04",
+              "phase": "前踏／啟斬",
+              "duration_ms": 65,
+              "image": "../evidence/experiments/R038/inputs/F04-common.png",
+              "composition_record": "../evidence/experiments/R038/inputs/F04-common.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F04-mesh.json",
+              "verdict": "ORDERED_STILLS_NO_B_ONLY_DEFECT_ONE_X_UNKNOWN",
+              "note": "有序靜格未見B新增斷接；共同刃面／墨線差異保留，1倍速流暢與舊幾何UNKNOWN。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/ORIGINAL-outside-repair1254.png",
+                  "sha256": "2c305466bc281fe844de1dd4923104a89173d8de99968a9bddefd57cbc995849"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/RIGHT-back-SCOPED1254.png",
+                  "sha256": "f548fc4a37e1b4aa7e74ea34a2f79c661bdea2fc674368d2f72621577413cf6a"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "3ed416b8109e2acc8121818a73290004136c9d50baaccaded26820c9b234d08b"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "5ac663ebda7f753c8ee31346e7588c789aa411411644dba86efca8d6a035905b"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/RIGHT-front-SCOPED1254.png",
+                  "sha256": "b02d43991ed14b84a2d63ed595e27e679940ce89e246fa2c1e60853e7d3f67d7"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "f3d1347f27f0c075c8cc08c8b7605ac1fd61b9873fcb43052c339fe0f14d6ba9"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R038-strip",
+                  "label": "兩組有序逐格／淺底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-light.png"
+                },
+                {
+                  "id": "R038-dark",
+                  "label": "兩組有序逐格／深底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-navy.png"
+                },
+                {
+                  "id": "R038-teal",
+                  "label": "兩組有序逐格／青底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-teal.png"
+                },
+                {
+                  "id": "R038-crop",
+                  "label": "同一固定上身裁窗／非1x即時判讀",
+                  "image": "../evidence/experiments/R038/previews/ordered-upperbody-fixed-crop.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R038/contracts/trial-v1.json"
+                },
+                {
+                  "label": "contracts/execution-addendum-v1.json",
+                  "path": "../evidence/experiments/R038/contracts/execution-addendum-v1.json"
+                },
+                {
+                  "label": "checks/clip-export.json",
+                  "path": "../evidence/experiments/R038/checks/clip-export.json"
+                },
+                {
+                  "label": "sequences/CONTROL.json",
+                  "path": "../evidence/experiments/R038/sequences/CONTROL.json"
+                },
+                {
+                  "label": "previews/CONTROL-native-once.apng",
+                  "path": "../evidence/experiments/R038/previews/CONTROL-native-once.apng"
+                },
+                {
+                  "label": "previews/CONTROL-512-once.apng",
+                  "path": "../evidence/experiments/R038/previews/CONTROL-512-once.apng"
+                },
+                {
+                  "label": "previews/paired-teal-once.apng",
+                  "path": "../evidence/experiments/R038/previews/paired-teal-once.apng"
+                },
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R038/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R038/STATISTICS.md"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "三格對照診斷／非正式成果"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R038-CANDIDATE",
+      "label": "R038 · CANDIDATE三格單次對照／非完整攻擊",
+      "artifact_kind": "DIAGNOSTIC_TEMPORAL_SEQUENCE",
+      "status": "TEMPORAL_DIAGNOSTIC_ONE_X_UNKNOWN",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R038/WORKFLOW.md",
+      "models": {
+        "orchestrator": "root exactsource clip export; existing Luna art",
+        "image_model": null,
+        "note": "本輪0call，引用原圖；底層image model未公開。"
+      },
+      "directions": {
+        "SE": {
+          "status": "三格逐格覆核／1倍速動作感受未知",
+          "playback_mode": "once",
+          "playback_allowed": true,
+          "sequence_label": "三格單次對照 · 295ms／非完整atk01",
+          "note": "只評F02→F03與F03→F04，末格停止；重播回F02不當自然動作。",
+          "frames": [
+            {
+              "id": "F02",
+              "phase": "抬肘／蓄力",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R038/inputs/F02-common.png",
+              "composition_record": "../evidence/experiments/R038/inputs/F02-common.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F02-mesh.json",
+              "verdict": "ORDERED_STILLS_NO_B_ONLY_DEFECT_ONE_X_UNKNOWN",
+              "note": "有序靜格未見B新增斷接；共同刃面／墨線差異保留，1倍速流暢與舊幾何UNKNOWN。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/ORIGINAL-outside-repair1254.png",
+                  "sha256": "8b9d1e715bbb08c2e27e98f036f6c8824fb307eea52205a47749af43aed8da58"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/RIGHT-back-SCOPED1254.png",
+                  "sha256": "4e33ce54b04058252529b2cb795b888ce997a07aa97058e710450688cc9a0a05"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "b4f6968cd930425e87afac926e633d0a27045519a41ea9a437d82c8b9930d2df"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "4559483bda38f0319255a77938634245aeecd70a8598d4fbc5ebec66759f7351"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/RIGHT-front-SCOPED1254.png",
+                  "sha256": "99ebdc927948c913c8a1cccabedb2c52096c39c08d71f077bd1a31a43f698da2"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "594ca607ed3f23887058cddfbdb506f1ed98b6498d5a63238fc49a0ce6c4d40e"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R038-strip",
+                  "label": "兩組有序逐格／淺底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-light.png"
+                },
+                {
+                  "id": "R038-dark",
+                  "label": "兩組有序逐格／深底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-navy.png"
+                },
+                {
+                  "id": "R038-teal",
+                  "label": "兩組有序逐格／青底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-teal.png"
+                },
+                {
+                  "id": "R038-crop",
+                  "label": "同一固定上身裁窗／非1x即時判讀",
+                  "image": "../evidence/experiments/R038/previews/ordered-upperbody-fixed-crop.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R038/contracts/trial-v1.json"
+                },
+                {
+                  "label": "contracts/execution-addendum-v1.json",
+                  "path": "../evidence/experiments/R038/contracts/execution-addendum-v1.json"
+                },
+                {
+                  "label": "checks/clip-export.json",
+                  "path": "../evidence/experiments/R038/checks/clip-export.json"
+                },
+                {
+                  "label": "sequences/CANDIDATE.json",
+                  "path": "../evidence/experiments/R038/sequences/CANDIDATE.json"
+                },
+                {
+                  "label": "previews/CANDIDATE-native-once.apng",
+                  "path": "../evidence/experiments/R038/previews/CANDIDATE-native-once.apng"
+                },
+                {
+                  "label": "previews/CANDIDATE-512-once.apng",
+                  "path": "../evidence/experiments/R038/previews/CANDIDATE-512-once.apng"
+                },
+                {
+                  "label": "previews/paired-teal-once.apng",
+                  "path": "../evidence/experiments/R038/previews/paired-teal-once.apng"
+                },
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R038/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R038/STATISTICS.md"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "三格對照診斷／非正式成果"
+            },
+            {
+              "id": "F03",
+              "phase": "舉劍過頭",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R038/inputs/F03-CANDIDATE.png",
+              "composition_record": "../evidence/experiments/R038/inputs/F03-CANDIDATE.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "verdict": "ORDERED_STILLS_NO_B_ONLY_DEFECT_ONE_X_UNKNOWN",
+              "note": "有序靜格未見B新增斷接；共同刃面／墨線差異保留，1倍速流暢與舊幾何UNKNOWN。",
+              "layers": [
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back／診斷引用",
+                  "image": "../evidence/experiments/R037/layers/CANDIDATE/RIGHT-back1254.png",
+                  "sha256": "58306965b0cfdb4a622722ec9a08257fe29cccf958861e4e983ff405c6357416"
+                },
+                {
+                  "id": "BODY-cleared",
+                  "label": "BODY-cleared／診斷引用",
+                  "image": "../evidence/experiments/R037/inputs/BODY-cleared1254.png",
+                  "sha256": "6c30055cd4a63d896b956d63c5d0fd7c9990c45cfdab3eddca7dfbe4ba713445"
+                },
+                {
+                  "id": "SOCKET-below-sleeve",
+                  "label": "SOCKET-below-sleeve／診斷引用",
+                  "image": "../evidence/experiments/R037/inputs/SOCKET1254.png",
+                  "sha256": "9bbaa2aed132b8b548f3d128c3fa367a1c65a54b76a1e04cf66910f10ef95225"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front／診斷引用",
+                  "image": "../evidence/experiments/R037/layers/CANDIDATE/RIGHT-front1254.png",
+                  "sha256": "f81d752645e5cedbdf7859fe966714cb8c3314958016d433ad917e663b5bd3dd"
+                },
+                {
+                  "id": "PAULDRON-above-sleeve",
+                  "label": "PAULDRON-above-sleeve／診斷引用",
+                  "image": "../evidence/experiments/R037/inputs/PAULDRON1254.png",
+                  "sha256": "c926269fddeacc845ef27c7a1d40fd9052a260247ddc5d448abeb224656743d5"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R038-strip",
+                  "label": "兩組有序逐格／淺底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-light.png"
+                },
+                {
+                  "id": "R038-dark",
+                  "label": "兩組有序逐格／深底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-navy.png"
+                },
+                {
+                  "id": "R038-teal",
+                  "label": "兩組有序逐格／青底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-teal.png"
+                },
+                {
+                  "id": "R038-crop",
+                  "label": "同一固定上身裁窗／非1x即時判讀",
+                  "image": "../evidence/experiments/R038/previews/ordered-upperbody-fixed-crop.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R038/contracts/trial-v1.json"
+                },
+                {
+                  "label": "contracts/execution-addendum-v1.json",
+                  "path": "../evidence/experiments/R038/contracts/execution-addendum-v1.json"
+                },
+                {
+                  "label": "checks/clip-export.json",
+                  "path": "../evidence/experiments/R038/checks/clip-export.json"
+                },
+                {
+                  "label": "sequences/CANDIDATE.json",
+                  "path": "../evidence/experiments/R038/sequences/CANDIDATE.json"
+                },
+                {
+                  "label": "previews/CANDIDATE-native-once.apng",
+                  "path": "../evidence/experiments/R038/previews/CANDIDATE-native-once.apng"
+                },
+                {
+                  "label": "previews/CANDIDATE-512-once.apng",
+                  "path": "../evidence/experiments/R038/previews/CANDIDATE-512-once.apng"
+                },
+                {
+                  "label": "previews/paired-teal-once.apng",
+                  "path": "../evidence/experiments/R038/previews/paired-teal-once.apng"
+                },
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R038/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R038/STATISTICS.md"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "三格對照診斷／非正式成果"
+            },
+            {
+              "id": "F04",
+              "phase": "前踏／啟斬",
+              "duration_ms": 65,
+              "image": "../evidence/experiments/R038/inputs/F04-common.png",
+              "composition_record": "../evidence/experiments/R038/inputs/F04-common.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F04-mesh.json",
+              "verdict": "ORDERED_STILLS_NO_B_ONLY_DEFECT_ONE_X_UNKNOWN",
+              "note": "有序靜格未見B新增斷接；共同刃面／墨線差異保留，1倍速流暢與舊幾何UNKNOWN。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/ORIGINAL-outside-repair1254.png",
+                  "sha256": "2c305466bc281fe844de1dd4923104a89173d8de99968a9bddefd57cbc995849"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/RIGHT-back-SCOPED1254.png",
+                  "sha256": "f548fc4a37e1b4aa7e74ea34a2f79c661bdea2fc674368d2f72621577413cf6a"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "3ed416b8109e2acc8121818a73290004136c9d50baaccaded26820c9b234d08b"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "5ac663ebda7f753c8ee31346e7588c789aa411411644dba86efca8d6a035905b"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/RIGHT-front-SCOPED1254.png",
+                  "sha256": "b02d43991ed14b84a2d63ed595e27e679940ce89e246fa2c1e60853e7d3f67d7"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve／診斷引用",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "f3d1347f27f0c075c8cc08c8b7605ac1fd61b9873fcb43052c339fe0f14d6ba9"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R038-strip",
+                  "label": "兩組有序逐格／淺底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-light.png"
+                },
+                {
+                  "id": "R038-dark",
+                  "label": "兩組有序逐格／深底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-navy.png"
+                },
+                {
+                  "id": "R038-teal",
+                  "label": "兩組有序逐格／青底",
+                  "image": "../evidence/experiments/R038/previews/ordered-fullframes-teal.png"
+                },
+                {
+                  "id": "R038-crop",
+                  "label": "同一固定上身裁窗／非1x即時判讀",
+                  "image": "../evidence/experiments/R038/previews/ordered-upperbody-fixed-crop.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R038/contracts/trial-v1.json"
+                },
+                {
+                  "label": "contracts/execution-addendum-v1.json",
+                  "path": "../evidence/experiments/R038/contracts/execution-addendum-v1.json"
+                },
+                {
+                  "label": "checks/clip-export.json",
+                  "path": "../evidence/experiments/R038/checks/clip-export.json"
+                },
+                {
+                  "label": "sequences/CANDIDATE.json",
+                  "path": "../evidence/experiments/R038/sequences/CANDIDATE.json"
+                },
+                {
+                  "label": "previews/CANDIDATE-native-once.apng",
+                  "path": "../evidence/experiments/R038/previews/CANDIDATE-native-once.apng"
+                },
+                {
+                  "label": "previews/CANDIDATE-512-once.apng",
+                  "path": "../evidence/experiments/R038/previews/CANDIDATE-512-once.apng"
+                },
+                {
+                  "label": "previews/paired-teal-once.apng",
+                  "path": "../evidence/experiments/R038/previews/paired-teal-once.apng"
+                },
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R038/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R038/STATISTICS.md"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "三格對照診斷／非正式成果"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R039-CONTROL",
+      "label": "R039 · 原F02材質保留／三格控制",
+      "artifact_kind": "DIAGNOSTIC_TEMPORAL_SEQUENCE",
+      "status": "BASELINE_RETAINED_UNKNOWN",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R039/WORKFLOW.md",
+      "models": {
+        "orchestrator": "Existing Luna observed gpt-6-luna",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "本輪1call，底層模型未公開；只抽取固定內區RGB，非原圖全圖服從。"
+      },
+      "directions": {
+        "SE": {
+          "status": "原材質控制／未正式驗收",
+          "playback_mode": "once",
+          "playback_allowed": true,
+          "sequence_label": "三格單次295ms／只改首格內材質",
+          "note": "同F03-B與F04，僅F02刀身內RGB不同；末格停住，重播回跳不當自然動作。",
+          "frames": [
+            {
+              "id": "F02",
+              "phase": "抬肘／刀身內材質對照",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R039/inputs/F02-original1254.png",
+              "composition_record": "../evidence/experiments/R039/inputs/F02-original-recipe.snapshot.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F02-mesh.json",
+              "verdict": "SHARED_ORIGINAL_SOURCE_UNKNOWN",
+              "note": "候選刃內上下端接縫與斷亮紋退回；原外輪廓／alpha保護不等於材質通過，1倍速感受UNKNOWN。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/ORIGINAL-outside-repair1254.png",
+                  "sha256": "8b9d1e715bbb08c2e27e98f036f6c8824fb307eea52205a47749af43aed8da58"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/RIGHT-back-SCOPED1254.png",
+                  "sha256": "4e33ce54b04058252529b2cb795b888ce997a07aa97058e710450688cc9a0a05"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "b4f6968cd930425e87afac926e633d0a27045519a41ea9a437d82c8b9930d2df"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "4559483bda38f0319255a77938634245aeecd70a8598d4fbc5ebec66759f7351"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/RIGHT-front-SCOPED1254.png",
+                  "sha256": "99ebdc927948c913c8a1cccabedb2c52096c39c08d71f077bd1a31a43f698da2"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "594ca607ed3f23887058cddfbdb506f1ed98b6498d5a63238fc49a0ce6c4d40e"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R039-material",
+                  "label": "同一刀身裁窗：原材質／候選",
+                  "image": "../evidence/experiments/R039/previews/blade-material-fixed-crop.png"
+                },
+                {
+                  "id": "R039-mask",
+                  "label": "事前內區／不是新外輪廓",
+                  "image": "../evidence/experiments/R039/previews/source-interior-mask-reading.png"
+                },
+                {
+                  "id": "R039-strip",
+                  "label": "三格有序對照／淺底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-light.png"
+                },
+                {
+                  "id": "R039-dark",
+                  "label": "三格有序對照／深底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-navy.png"
+                },
+                {
+                  "id": "R039-teal",
+                  "label": "三格有序對照／青底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-teal.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/trial-v1.json"
+                },
+                {
+                  "label": "contracts/interpretation-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/interpretation-v1.json"
+                },
+                {
+                  "label": "contracts/preflight-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/preflight-v1.json"
+                },
+                {
+                  "label": "checks/raw-source-report.json",
+                  "path": "../evidence/experiments/R039/checks/raw-source-report.json"
+                },
+                {
+                  "label": "checks/application.json",
+                  "path": "../evidence/experiments/R039/checks/application.json"
+                },
+                {
+                  "label": "attempts/R039-SE-F02-BLADE-MATERIAL-A01/raw.png",
+                  "path": "../evidence/experiments/R039/attempts/R039-SE-F02-BLADE-MATERIAL-A01/raw.png"
+                },
+                {
+                  "label": "layers/material-RGB-viewing-plane1254.png",
+                  "path": "../evidence/experiments/R039/layers/material-RGB-viewing-plane1254.png"
+                },
+                {
+                  "label": "inputs/interior-mask1254.png",
+                  "path": "../evidence/experiments/R039/inputs/interior-mask1254.png"
+                },
+                {
+                  "label": "previews/CONTROL-three-once.apng",
+                  "path": "../evidence/experiments/R039/previews/CONTROL-three-once.apng"
+                },
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R039/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R039/STATISTICS.md"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "刀身材質三格診斷／非正式成果"
+            },
+            {
+              "id": "F03",
+              "phase": "舉劍過頭／共用B握持格",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R039/inputs/F03-B-style-context1254.png",
+              "composition_record": "../evidence/experiments/R038/inputs/F03-CANDIDATE.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "verdict": "SHARED_ORIGINAL_SOURCE_UNKNOWN",
+              "note": "候選刃內上下端接縫與斷亮紋退回；原外輪廓／alpha保護不等於材質通過，1倍速感受UNKNOWN。",
+              "layers": [
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back／實際診斷圖層",
+                  "image": "../evidence/experiments/R037/layers/CANDIDATE/RIGHT-back1254.png",
+                  "sha256": "58306965b0cfdb4a622722ec9a08257fe29cccf958861e4e983ff405c6357416"
+                },
+                {
+                  "id": "BODY-cleared",
+                  "label": "BODY-cleared／實際診斷圖層",
+                  "image": "../evidence/experiments/R037/inputs/BODY-cleared1254.png",
+                  "sha256": "6c30055cd4a63d896b956d63c5d0fd7c9990c45cfdab3eddca7dfbe4ba713445"
+                },
+                {
+                  "id": "SOCKET-below-sleeve",
+                  "label": "SOCKET-below-sleeve／實際診斷圖層",
+                  "image": "../evidence/experiments/R037/inputs/SOCKET1254.png",
+                  "sha256": "9bbaa2aed132b8b548f3d128c3fa367a1c65a54b76a1e04cf66910f10ef95225"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front／實際診斷圖層",
+                  "image": "../evidence/experiments/R037/layers/CANDIDATE/RIGHT-front1254.png",
+                  "sha256": "f81d752645e5cedbdf7859fe966714cb8c3314958016d433ad917e663b5bd3dd"
+                },
+                {
+                  "id": "PAULDRON-above-sleeve",
+                  "label": "PAULDRON-above-sleeve／實際診斷圖層",
+                  "image": "../evidence/experiments/R037/inputs/PAULDRON1254.png",
+                  "sha256": "c926269fddeacc845ef27c7a1d40fd9052a260247ddc5d448abeb224656743d5"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R039-material",
+                  "label": "同一刀身裁窗：原材質／候選",
+                  "image": "../evidence/experiments/R039/previews/blade-material-fixed-crop.png"
+                },
+                {
+                  "id": "R039-mask",
+                  "label": "事前內區／不是新外輪廓",
+                  "image": "../evidence/experiments/R039/previews/source-interior-mask-reading.png"
+                },
+                {
+                  "id": "R039-strip",
+                  "label": "三格有序對照／淺底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-light.png"
+                },
+                {
+                  "id": "R039-dark",
+                  "label": "三格有序對照／深底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-navy.png"
+                },
+                {
+                  "id": "R039-teal",
+                  "label": "三格有序對照／青底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-teal.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/trial-v1.json"
+                },
+                {
+                  "label": "contracts/interpretation-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/interpretation-v1.json"
+                },
+                {
+                  "label": "contracts/preflight-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/preflight-v1.json"
+                },
+                {
+                  "label": "checks/raw-source-report.json",
+                  "path": "../evidence/experiments/R039/checks/raw-source-report.json"
+                },
+                {
+                  "label": "checks/application.json",
+                  "path": "../evidence/experiments/R039/checks/application.json"
+                },
+                {
+                  "label": "attempts/R039-SE-F02-BLADE-MATERIAL-A01/raw.png",
+                  "path": "../evidence/experiments/R039/attempts/R039-SE-F02-BLADE-MATERIAL-A01/raw.png"
+                },
+                {
+                  "label": "layers/material-RGB-viewing-plane1254.png",
+                  "path": "../evidence/experiments/R039/layers/material-RGB-viewing-plane1254.png"
+                },
+                {
+                  "label": "inputs/interior-mask1254.png",
+                  "path": "../evidence/experiments/R039/inputs/interior-mask1254.png"
+                },
+                {
+                  "label": "previews/CONTROL-three-once.apng",
+                  "path": "../evidence/experiments/R039/previews/CONTROL-three-once.apng"
+                },
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R039/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R039/STATISTICS.md"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "刀身材質三格診斷／非正式成果"
+            },
+            {
+              "id": "F04",
+              "phase": "前踏啟斬／共用原格",
+              "duration_ms": 65,
+              "image": "../evidence/experiments/R039/inputs/F04-common1254.png",
+              "composition_record": "../evidence/experiments/R038/inputs/F04-common.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F04-mesh.json",
+              "verdict": "SHARED_ORIGINAL_SOURCE_UNKNOWN",
+              "note": "候選刃內上下端接縫與斷亮紋退回；原外輪廓／alpha保護不等於材質通過，1倍速感受UNKNOWN。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/ORIGINAL-outside-repair1254.png",
+                  "sha256": "2c305466bc281fe844de1dd4923104a89173d8de99968a9bddefd57cbc995849"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/RIGHT-back-SCOPED1254.png",
+                  "sha256": "f548fc4a37e1b4aa7e74ea34a2f79c661bdea2fc674368d2f72621577413cf6a"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "3ed416b8109e2acc8121818a73290004136c9d50baaccaded26820c9b234d08b"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "5ac663ebda7f753c8ee31346e7588c789aa411411644dba86efca8d6a035905b"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/RIGHT-front-SCOPED1254.png",
+                  "sha256": "b02d43991ed14b84a2d63ed595e27e679940ce89e246fa2c1e60853e7d3f67d7"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "f3d1347f27f0c075c8cc08c8b7605ac1fd61b9873fcb43052c339fe0f14d6ba9"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R039-material",
+                  "label": "同一刀身裁窗：原材質／候選",
+                  "image": "../evidence/experiments/R039/previews/blade-material-fixed-crop.png"
+                },
+                {
+                  "id": "R039-mask",
+                  "label": "事前內區／不是新外輪廓",
+                  "image": "../evidence/experiments/R039/previews/source-interior-mask-reading.png"
+                },
+                {
+                  "id": "R039-strip",
+                  "label": "三格有序對照／淺底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-light.png"
+                },
+                {
+                  "id": "R039-dark",
+                  "label": "三格有序對照／深底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-navy.png"
+                },
+                {
+                  "id": "R039-teal",
+                  "label": "三格有序對照／青底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-teal.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/trial-v1.json"
+                },
+                {
+                  "label": "contracts/interpretation-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/interpretation-v1.json"
+                },
+                {
+                  "label": "contracts/preflight-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/preflight-v1.json"
+                },
+                {
+                  "label": "checks/raw-source-report.json",
+                  "path": "../evidence/experiments/R039/checks/raw-source-report.json"
+                },
+                {
+                  "label": "checks/application.json",
+                  "path": "../evidence/experiments/R039/checks/application.json"
+                },
+                {
+                  "label": "attempts/R039-SE-F02-BLADE-MATERIAL-A01/raw.png",
+                  "path": "../evidence/experiments/R039/attempts/R039-SE-F02-BLADE-MATERIAL-A01/raw.png"
+                },
+                {
+                  "label": "layers/material-RGB-viewing-plane1254.png",
+                  "path": "../evidence/experiments/R039/layers/material-RGB-viewing-plane1254.png"
+                },
+                {
+                  "label": "inputs/interior-mask1254.png",
+                  "path": "../evidence/experiments/R039/inputs/interior-mask1254.png"
+                },
+                {
+                  "label": "previews/CONTROL-three-once.apng",
+                  "path": "../evidence/experiments/R039/previews/CONTROL-three-once.apng"
+                },
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R039/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R039/STATISTICS.md"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "刀身材質三格診斷／非正式成果"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R039-CANDIDATE",
+      "label": "R039 · 材質候選退回／保留失敗",
+      "artifact_kind": "DIAGNOSTIC_TEMPORAL_SEQUENCE",
+      "status": "REJECTED_LOCAL_MATERIAL",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R039/WORKFLOW.md",
+      "models": {
+        "orchestrator": "Existing Luna observed gpt-6-luna",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "本輪1call，底層模型未公開；只抽取固定內區RGB，非原圖全圖服從。"
+      },
+      "directions": {
+        "SE": {
+          "status": "材質候選退回／非正式成果",
+          "playback_mode": "once",
+          "playback_allowed": true,
+          "sequence_label": "三格單次295ms／只改首格內材質",
+          "note": "同F03-B與F04，僅F02刀身內RGB不同；末格停住，重播回跳不當自然動作。",
+          "frames": [
+            {
+              "id": "F02",
+              "phase": "抬肘／刀身內材質對照",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R039/composites/F02-CANDIDATE.png",
+              "composition_record": "../evidence/experiments/R039/composites/F02-CANDIDATE.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F02-mesh.json",
+              "verdict": "REJECTED_END_SEAMS_HIGHLIGHT_STREAKS",
+              "note": "候選刃內上下端接縫與斷亮紋退回；原外輪廓／alpha保護不等於材質通過，1倍速感受UNKNOWN。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair／實際診斷圖層",
+                  "image": "../evidence/experiments/R039/layers/ORIGINAL-outside-repair-MATERIAL-RGB1254.png",
+                  "sha256": "e8973d8b7b4860aa82fe5ba82e68c93fae719846685764dafde73250ffd12992"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/RIGHT-back-SCOPED1254.png",
+                  "sha256": "4e33ce54b04058252529b2cb795b888ce997a07aa97058e710450688cc9a0a05"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "b4f6968cd930425e87afac926e633d0a27045519a41ea9a437d82c8b9930d2df"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "4559483bda38f0319255a77938634245aeecd70a8598d4fbc5ebec66759f7351"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/RIGHT-front-SCOPED1254.png",
+                  "sha256": "99ebdc927948c913c8a1cccabedb2c52096c39c08d71f077bd1a31a43f698da2"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "594ca607ed3f23887058cddfbdb506f1ed98b6498d5a63238fc49a0ce6c4d40e"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R039-material",
+                  "label": "同一刀身裁窗：原材質／候選",
+                  "image": "../evidence/experiments/R039/previews/blade-material-fixed-crop.png"
+                },
+                {
+                  "id": "R039-mask",
+                  "label": "事前內區／不是新外輪廓",
+                  "image": "../evidence/experiments/R039/previews/source-interior-mask-reading.png"
+                },
+                {
+                  "id": "R039-strip",
+                  "label": "三格有序對照／淺底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-light.png"
+                },
+                {
+                  "id": "R039-dark",
+                  "label": "三格有序對照／深底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-navy.png"
+                },
+                {
+                  "id": "R039-teal",
+                  "label": "三格有序對照／青底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-teal.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/trial-v1.json"
+                },
+                {
+                  "label": "contracts/interpretation-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/interpretation-v1.json"
+                },
+                {
+                  "label": "contracts/preflight-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/preflight-v1.json"
+                },
+                {
+                  "label": "checks/raw-source-report.json",
+                  "path": "../evidence/experiments/R039/checks/raw-source-report.json"
+                },
+                {
+                  "label": "checks/application.json",
+                  "path": "../evidence/experiments/R039/checks/application.json"
+                },
+                {
+                  "label": "attempts/R039-SE-F02-BLADE-MATERIAL-A01/raw.png",
+                  "path": "../evidence/experiments/R039/attempts/R039-SE-F02-BLADE-MATERIAL-A01/raw.png"
+                },
+                {
+                  "label": "layers/material-RGB-viewing-plane1254.png",
+                  "path": "../evidence/experiments/R039/layers/material-RGB-viewing-plane1254.png"
+                },
+                {
+                  "label": "inputs/interior-mask1254.png",
+                  "path": "../evidence/experiments/R039/inputs/interior-mask1254.png"
+                },
+                {
+                  "label": "previews/CANDIDATE-three-once.apng",
+                  "path": "../evidence/experiments/R039/previews/CANDIDATE-three-once.apng"
+                },
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R039/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R039/STATISTICS.md"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "刀身材質三格診斷／非正式成果"
+            },
+            {
+              "id": "F03",
+              "phase": "舉劍過頭／共用B握持格",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R039/inputs/F03-B-style-context1254.png",
+              "composition_record": "../evidence/experiments/R038/inputs/F03-CANDIDATE.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "verdict": "SHARED_ORIGINAL_SOURCE_UNKNOWN",
+              "note": "候選刃內上下端接縫與斷亮紋退回；原外輪廓／alpha保護不等於材質通過，1倍速感受UNKNOWN。",
+              "layers": [
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back／實際診斷圖層",
+                  "image": "../evidence/experiments/R037/layers/CANDIDATE/RIGHT-back1254.png",
+                  "sha256": "58306965b0cfdb4a622722ec9a08257fe29cccf958861e4e983ff405c6357416"
+                },
+                {
+                  "id": "BODY-cleared",
+                  "label": "BODY-cleared／實際診斷圖層",
+                  "image": "../evidence/experiments/R037/inputs/BODY-cleared1254.png",
+                  "sha256": "6c30055cd4a63d896b956d63c5d0fd7c9990c45cfdab3eddca7dfbe4ba713445"
+                },
+                {
+                  "id": "SOCKET-below-sleeve",
+                  "label": "SOCKET-below-sleeve／實際診斷圖層",
+                  "image": "../evidence/experiments/R037/inputs/SOCKET1254.png",
+                  "sha256": "9bbaa2aed132b8b548f3d128c3fa367a1c65a54b76a1e04cf66910f10ef95225"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front／實際診斷圖層",
+                  "image": "../evidence/experiments/R037/layers/CANDIDATE/RIGHT-front1254.png",
+                  "sha256": "f81d752645e5cedbdf7859fe966714cb8c3314958016d433ad917e663b5bd3dd"
+                },
+                {
+                  "id": "PAULDRON-above-sleeve",
+                  "label": "PAULDRON-above-sleeve／實際診斷圖層",
+                  "image": "../evidence/experiments/R037/inputs/PAULDRON1254.png",
+                  "sha256": "c926269fddeacc845ef27c7a1d40fd9052a260247ddc5d448abeb224656743d5"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R039-material",
+                  "label": "同一刀身裁窗：原材質／候選",
+                  "image": "../evidence/experiments/R039/previews/blade-material-fixed-crop.png"
+                },
+                {
+                  "id": "R039-mask",
+                  "label": "事前內區／不是新外輪廓",
+                  "image": "../evidence/experiments/R039/previews/source-interior-mask-reading.png"
+                },
+                {
+                  "id": "R039-strip",
+                  "label": "三格有序對照／淺底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-light.png"
+                },
+                {
+                  "id": "R039-dark",
+                  "label": "三格有序對照／深底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-navy.png"
+                },
+                {
+                  "id": "R039-teal",
+                  "label": "三格有序對照／青底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-teal.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/trial-v1.json"
+                },
+                {
+                  "label": "contracts/interpretation-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/interpretation-v1.json"
+                },
+                {
+                  "label": "contracts/preflight-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/preflight-v1.json"
+                },
+                {
+                  "label": "checks/raw-source-report.json",
+                  "path": "../evidence/experiments/R039/checks/raw-source-report.json"
+                },
+                {
+                  "label": "checks/application.json",
+                  "path": "../evidence/experiments/R039/checks/application.json"
+                },
+                {
+                  "label": "attempts/R039-SE-F02-BLADE-MATERIAL-A01/raw.png",
+                  "path": "../evidence/experiments/R039/attempts/R039-SE-F02-BLADE-MATERIAL-A01/raw.png"
+                },
+                {
+                  "label": "layers/material-RGB-viewing-plane1254.png",
+                  "path": "../evidence/experiments/R039/layers/material-RGB-viewing-plane1254.png"
+                },
+                {
+                  "label": "inputs/interior-mask1254.png",
+                  "path": "../evidence/experiments/R039/inputs/interior-mask1254.png"
+                },
+                {
+                  "label": "previews/CANDIDATE-three-once.apng",
+                  "path": "../evidence/experiments/R039/previews/CANDIDATE-three-once.apng"
+                },
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R039/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R039/STATISTICS.md"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "刀身材質三格診斷／非正式成果"
+            },
+            {
+              "id": "F04",
+              "phase": "前踏啟斬／共用原格",
+              "duration_ms": 65,
+              "image": "../evidence/experiments/R039/inputs/F04-common1254.png",
+              "composition_record": "../evidence/experiments/R038/inputs/F04-common.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F04-mesh.json",
+              "verdict": "SHARED_ORIGINAL_SOURCE_UNKNOWN",
+              "note": "候選刃內上下端接縫與斷亮紋退回；原外輪廓／alpha保護不等於材質通過，1倍速感受UNKNOWN。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/ORIGINAL-outside-repair1254.png",
+                  "sha256": "2c305466bc281fe844de1dd4923104a89173d8de99968a9bddefd57cbc995849"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/RIGHT-back-SCOPED1254.png",
+                  "sha256": "f548fc4a37e1b4aa7e74ea34a2f79c661bdea2fc674368d2f72621577413cf6a"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "3ed416b8109e2acc8121818a73290004136c9d50baaccaded26820c9b234d08b"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "5ac663ebda7f753c8ee31346e7588c789aa411411644dba86efca8d6a035905b"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/RIGHT-front-SCOPED1254.png",
+                  "sha256": "b02d43991ed14b84a2d63ed595e27e679940ce89e246fa2c1e60853e7d3f67d7"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve／實際診斷圖層",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F04/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "f3d1347f27f0c075c8cc08c8b7605ac1fd61b9873fcb43052c339fe0f14d6ba9"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R039-material",
+                  "label": "同一刀身裁窗：原材質／候選",
+                  "image": "../evidence/experiments/R039/previews/blade-material-fixed-crop.png"
+                },
+                {
+                  "id": "R039-mask",
+                  "label": "事前內區／不是新外輪廓",
+                  "image": "../evidence/experiments/R039/previews/source-interior-mask-reading.png"
+                },
+                {
+                  "id": "R039-strip",
+                  "label": "三格有序對照／淺底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-light.png"
+                },
+                {
+                  "id": "R039-dark",
+                  "label": "三格有序對照／深底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-navy.png"
+                },
+                {
+                  "id": "R039-teal",
+                  "label": "三格有序對照／青底",
+                  "image": "../evidence/experiments/R039/previews/ordered-three-teal.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/trial-v1.json"
+                },
+                {
+                  "label": "contracts/interpretation-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/interpretation-v1.json"
+                },
+                {
+                  "label": "contracts/preflight-v1.json",
+                  "path": "../evidence/experiments/R039/contracts/preflight-v1.json"
+                },
+                {
+                  "label": "checks/raw-source-report.json",
+                  "path": "../evidence/experiments/R039/checks/raw-source-report.json"
+                },
+                {
+                  "label": "checks/application.json",
+                  "path": "../evidence/experiments/R039/checks/application.json"
+                },
+                {
+                  "label": "attempts/R039-SE-F02-BLADE-MATERIAL-A01/raw.png",
+                  "path": "../evidence/experiments/R039/attempts/R039-SE-F02-BLADE-MATERIAL-A01/raw.png"
+                },
+                {
+                  "label": "layers/material-RGB-viewing-plane1254.png",
+                  "path": "../evidence/experiments/R039/layers/material-RGB-viewing-plane1254.png"
+                },
+                {
+                  "label": "inputs/interior-mask1254.png",
+                  "path": "../evidence/experiments/R039/inputs/interior-mask1254.png"
+                },
+                {
+                  "label": "previews/CANDIDATE-three-once.apng",
+                  "path": "../evidence/experiments/R039/previews/CANDIDATE-three-once.apng"
+                },
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R039/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R039/STATISTICS.md"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "刀身材質三格診斷／非正式成果"
+            }
+          ]
+        }
+      }
     }
   ],
   "review_readiness": {
