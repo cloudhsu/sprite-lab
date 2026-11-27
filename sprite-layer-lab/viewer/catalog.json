@@ -111588,6 +111588,244 @@
           ]
         }
       }
+    },
+    {
+      "id": "R028-A",
+      "label": "R028 A · 原柄底新控制",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "SOURCE_TRIAL_NOT_CHARACTER",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R028/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（實際turn配置）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "底層模型UNKNOWN；原圖與人物成果分開計數。"
+      },
+      "note": "柄長56.45／刃長184.79；FAIL_SOURCE_SCALE。手別不適用；原生來源，非新人物。",
+      "directions": {
+        "SE": {
+          "status": "FAIL_SOURCE_SCALE",
+          "playback_allowed": false,
+          "sequence_label": "單格武器來源／無新動畫",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "舉劍過頭／武器來源試驗",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R028/attempts/R028-SE-F03-WEAPON-A-A01/raw.png",
+              "source_only": true,
+              "primary_label": "原生完整武器／來源試驗，非人物合成",
+              "verdict": "FAIL_SOURCE_SCALE",
+              "note": "柄長56.45／刃長184.79；FAIL_SOURCE_SCALE。手別不適用；原生來源，非新人物。",
+              "layers": [
+                {
+                  "id": "WEAPON",
+                  "label": "完整武器原圖／沒有手臂",
+                  "image": "../evidence/experiments/R028/attempts/R028-SE-F03-WEAPON-A-A01/raw.png",
+                  "sha256": "e95816e182be00964f980efadd3691b918420c789987987a723cc793084b574f"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R028-guides",
+                  "label": "兩版實際導引與局部差異／非AI成果",
+                  "image": "../evidence/experiments/R028/previews/actual-guide-cap-delta.png"
+                },
+                {
+                  "id": "R028-pair",
+                  "label": "本輪導引與AI來源／固定全畫布映射",
+                  "image": "../evidence/experiments/R028/previews/guide-and-source-cap-pair.png"
+                },
+                {
+                  "id": "R028-target",
+                  "label": "本組完整武器導引／非成果",
+                  "image": "../evidence/experiments/R028/inputs/01-A-target1024.png"
+                },
+                {
+                  "id": "R028-points",
+                  "label": "實際端點圈／估點半徑；白十字導引，青方塊次要接縫",
+                  "image": "../evidence/experiments/R028/previews/A-actual-points-canonical.png"
+                },
+                {
+                  "id": "R028-backgrounds",
+                  "label": "原生raw三底／未清理alpha",
+                  "image": "../evidence/experiments/R028/previews/A-raw-three-backgrounds.png"
+                },
+                {
+                  "id": "R028-material",
+                  "label": "參考2材質／非姿勢與比例依據",
+                  "image": "../evidence/experiments/R028/inputs/02-material-only.png"
+                },
+                {
+                  "id": "R028-swatches",
+                  "label": "參考3金屬片／非武器布局",
+                  "image": "../evidence/experiments/R028/inputs/03-weapon-finish-swatches.png"
+                },
+                {
+                  "id": "R028-context",
+                  "label": "參考4灰身體／不輸出人物像素",
+                  "image": "../evidence/experiments/R028/inputs/04-neutral-body-context1024.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步流程",
+                  "path": "../evidence/experiments/R028/WORKFLOW.md"
+                },
+                {
+                  "label": "執行契約 v1",
+                  "path": "../evidence/experiments/R028/contracts/trial-v1.json"
+                },
+                {
+                  "label": "端帽中心與次要接縫讀法",
+                  "path": "../evidence/experiments/R028/contracts/observation-addendum-v1.json"
+                },
+                {
+                  "label": "實際封包",
+                  "path": "../evidence/experiments/R028/attempts/R028-SE-F03-WEAPON-A-A01/tool-packet.json"
+                },
+                {
+                  "label": "實際執行映射與模型",
+                  "path": "../evidence/experiments/R028/attempts/R028-SE-F03-WEAPON-A-A01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "原生觀測",
+                  "path": "../evidence/experiments/R028/reviews/astra-A-observations.json"
+                },
+                {
+                  "label": "量測與條件式軸上界",
+                  "path": "../evidence/experiments/R028/checks/geometry-report.json"
+                },
+                {
+                  "label": "結果統計",
+                  "path": "../evidence/experiments/R028/STATISTICS.md"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R028-B",
+      "label": "R028 B · 明確端帽導引",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "SOURCE_TRIAL_NOT_CHARACTER",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R028/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（實際turn配置）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "底層模型UNKNOWN；原圖與人物成果分開計數。"
+      },
+      "note": "柄長49.92／刃長191.15；UNKNOWN_SOURCE_SCALE。手別不適用；原生來源，非新人物。",
+      "directions": {
+        "SE": {
+          "status": "UNKNOWN_SOURCE_SCALE",
+          "playback_allowed": false,
+          "sequence_label": "單格武器來源／無新動畫",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "舉劍過頭／武器來源試驗",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R028/attempts/R028-SE-F03-WEAPON-B-A01/raw.png",
+              "source_only": true,
+              "primary_label": "原生完整武器／來源試驗，非人物合成",
+              "verdict": "UNKNOWN_SOURCE_SCALE",
+              "note": "柄長49.92／刃長191.15；UNKNOWN_SOURCE_SCALE。手別不適用；原生來源，非新人物。",
+              "layers": [
+                {
+                  "id": "WEAPON",
+                  "label": "完整武器原圖／沒有手臂",
+                  "image": "../evidence/experiments/R028/attempts/R028-SE-F03-WEAPON-B-A01/raw.png",
+                  "sha256": "0c540098a9a1a713765f9707cbdda5105c9b4ca819e7f4d620eb7e84336ad56a"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R028-guides",
+                  "label": "兩版實際導引與局部差異／非AI成果",
+                  "image": "../evidence/experiments/R028/previews/actual-guide-cap-delta.png"
+                },
+                {
+                  "id": "R028-pair",
+                  "label": "本輪導引與AI來源／固定全畫布映射",
+                  "image": "../evidence/experiments/R028/previews/guide-and-source-cap-pair.png"
+                },
+                {
+                  "id": "R028-target",
+                  "label": "本組完整武器導引／非成果",
+                  "image": "../evidence/experiments/R028/inputs/01-B-target1024.png"
+                },
+                {
+                  "id": "R028-points",
+                  "label": "實際端點圈／估點半徑；白十字導引，青方塊次要接縫",
+                  "image": "../evidence/experiments/R028/previews/B-actual-points-canonical.png"
+                },
+                {
+                  "id": "R028-backgrounds",
+                  "label": "原生raw三底／未清理alpha",
+                  "image": "../evidence/experiments/R028/previews/B-raw-three-backgrounds.png"
+                },
+                {
+                  "id": "R028-material",
+                  "label": "參考2材質／非姿勢與比例依據",
+                  "image": "../evidence/experiments/R028/inputs/02-material-only.png"
+                },
+                {
+                  "id": "R028-swatches",
+                  "label": "參考3金屬片／非武器布局",
+                  "image": "../evidence/experiments/R028/inputs/03-weapon-finish-swatches.png"
+                },
+                {
+                  "id": "R028-context",
+                  "label": "參考4灰身體／不輸出人物像素",
+                  "image": "../evidence/experiments/R028/inputs/04-neutral-body-context1024.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步流程",
+                  "path": "../evidence/experiments/R028/WORKFLOW.md"
+                },
+                {
+                  "label": "執行契約 v1",
+                  "path": "../evidence/experiments/R028/contracts/trial-v1.json"
+                },
+                {
+                  "label": "端帽中心與次要接縫讀法",
+                  "path": "../evidence/experiments/R028/contracts/observation-addendum-v1.json"
+                },
+                {
+                  "label": "實際封包",
+                  "path": "../evidence/experiments/R028/attempts/R028-SE-F03-WEAPON-B-A01/tool-packet.json"
+                },
+                {
+                  "label": "實際執行映射與模型",
+                  "path": "../evidence/experiments/R028/attempts/R028-SE-F03-WEAPON-B-A01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "原生觀測",
+                  "path": "../evidence/experiments/R028/reviews/astra-B-observations.json"
+                },
+                {
+                  "label": "量測與條件式軸上界",
+                  "path": "../evidence/experiments/R028/checks/geometry-report.json"
+                },
+                {
+                  "label": "結果統計",
+                  "path": "../evidence/experiments/R028/STATISTICS.md"
+                }
+              ]
+            }
+          ]
+        }
+      }
     }
   ],
   "review_readiness": {

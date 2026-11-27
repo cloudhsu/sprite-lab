@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T15:13:42.559029+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T15:56:40.884342+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1776,6 +1776,17 @@
 - F03／frame_review：DONE、FAIL。Review each part, distinguish role-inapplicable fields and unknown observations
 - F03／compose：STOPPED、NOT_APPLICABLE。Reject both source-group policies before masks or identity diagnostic
 - CLIP／archive：DONE、REVIEW。Freeze rejected whole versus split source policies with role-aware checks
+
+### atk01／SE／R028／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R028/workflow-events.jsonl)
+
+- F03／design：DONE、REVIEW。Freeze original versus explicit endcap guide with unchanged pommel center
+- F03／guide：DONE、PASS。Bind reviewed cap-guide pair and two exact packets to bounded allowances
+- F03／generate：DONE、REVIEW。Retain two exact native artifacts, close consumed allowances
+- F03／frame_review：DONE、REVIEW。Keep A known failure and B unresolved intervals distinct
+- F03／compose：STOPPED、NOT_APPLICABLE。Preserve unadopted weapon sources without hand assembly
+- CLIP／archive：DONE、REVIEW。Freeze cap guide pair with known failure and unresolved source kept distinct
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

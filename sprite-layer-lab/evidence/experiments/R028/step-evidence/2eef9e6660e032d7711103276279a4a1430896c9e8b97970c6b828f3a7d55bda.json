@@ -1,0 +1,71 @@
+{
+  "id": "R027-OUTCOME",
+  "status": "COMPLETED_REJECTED_SOURCE_GROUPS",
+  "method_used": "0.21",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "image_calls": 3,
+  "raw_images": 3,
+  "automatic_retries": 0,
+  "candidate_source_groups": 2,
+  "groups": {
+    "A": {
+      "jobs": [
+        "FULL"
+      ],
+      "calls": 1,
+      "verdict": "REJECT_SOURCE_SCALE"
+    },
+    "B": {
+      "jobs": [
+        "ARM_HAND",
+        "WEAPON"
+      ],
+      "calls": 2,
+      "verdict": "REJECT_SOURCE_SCALE",
+      "diagnostic_assembly_executed": false
+    }
+  },
+  "component_source_candidates": 3,
+  "source_geometry_pass": 0,
+  "source_geometry_fail": 3,
+  "length_field_counts": {
+    "UNKNOWN_THRESHOLD_OVERLAP": 2,
+    "FAIL": 3,
+    "PASS_PROXY_INTERVAL_ONLY": 2,
+    "NOT_APPLICABLE_SINGLE_SOURCE": 5
+  },
+  "applicable_length_fields": 7,
+  "AI_RIGHT_supported": 1,
+  "AI_hand_unknown": 1,
+  "hand_not_applicable": 1,
+  "confirmed_wrong_hand": 0,
+  "AI_2D_finish_supported": 3,
+  "complete_sources_supported": 3,
+  "extra_parts_visible": 0,
+  "program_geometry_problem_images": 3,
+  "AI_visual_problem_images": 3,
+  "shared_observation_warning": "Program uses these AI points; same three images, not six independent failures",
+  "new_input_masks": 4,
+  "new_output_masks": 0,
+  "diagnostic_composites": 0,
+  "new_final_character_frames": 0,
+  "new_animations": 0,
+  "owner_reviewed": 0,
+  "owner_accepted": 0,
+  "owner_acceptance": "NOT_REVIEWED",
+  "model_info": {
+    "configured_role_model": "gpt-6-luna",
+    "provider_returned_model": null,
+    "backing_image_model": null
+  },
+  "selection": "REJECT_BOTH_SOURCE_POLICIES_KEEP_EXISTING_BASELINE",
+  "limits": [
+    "One case and one attempt per job, persistent role, not blinded/independent",
+    "Grouping, per-part output scope and relevant ref3 routing jointly changed; not pure layer-count attribution",
+    "RIGHT-supported grasp posture is not actual sword contact or 3D reachability",
+    "Two blade proxy passes do not certify whole weapon or final art"
+  ],
+  "next_hypothesis": "NOT_RUN: explicit guide endcap centered on unchanged jPommel may reduce interpretation ambiguity; old failures remain"
+}

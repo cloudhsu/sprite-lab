@@ -1,0 +1,181 @@
+{
+  "id": "R028-OUTCOME",
+  "status": "COMPLETED_LOCAL_IMPROVEMENT_NOT_ADOPTED",
+  "method_used": "0.22",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "image_calls": 2,
+  "raw_images": 2,
+  "automatic_retries": 0,
+  "no_image_calls": 0,
+  "source_candidates": 2,
+  "per_group_calls": {
+    "A": 1,
+    "B": 1
+  },
+  "source_scale_fail": 1,
+  "source_scale_unknown": 1,
+  "source_scale_proxy_pass": 0,
+  "applicable_length_fields": 4,
+  "length_field_counts": {
+    "NOT_APPLICABLE_SINGLE_SOURCE": 4,
+    "FAIL": 1,
+    "PASS_PROXY_INTERVAL_ONLY": 2,
+    "UNKNOWN_THRESHOLD_OVERLAP": 1
+  },
+  "program_problem_image_alerts": 2,
+  "program_confirmed_fail_images": 1,
+  "program_unknown_images": 1,
+  "AI_source_not_approved_images": 2,
+  "AI_confirmed_scale_fail_images": 1,
+  "AI_scale_unknown_images": 1,
+  "shared_evidence_warning": "Program measurements use the same AI points; same two sources, not four independent failures. Unknown is neither confirmed failure nor success.",
+  "AI_2D_finish_supported": 2,
+  "AI_complete_source_supported": 2,
+  "extra_parts_visible": 0,
+  "hand_not_applicable": 2,
+  "AI_hand_unknown": 0,
+  "source_followup_technical_support_excluding_trial_permission": 0,
+  "diagnostic_permission_limit": "This trial explicitly does not perform hand/weapon assembly; false source_review_explicit is not itself a geometry failure. Nonpermission scale/position/axis checks also lack support.",
+  "new_input_masks": 1,
+  "new_output_masks": 0,
+  "diagnostic_composites": 0,
+  "new_final_character_frames": 0,
+  "new_animations": 0,
+  "owner_reviewed": 0,
+  "owner_accepted": 0,
+  "owner_acceptance": "NOT_REVIEWED",
+  "local_result": "B nominal hilt/pommel-center closer than A; hilt estimated intervals overlap; Bblade is less close, both blade proxy intervals pass. B hilt/pommel location UNKNOWN, axes not certified.",
+  "paired_values": {
+    "A": {
+      "hilt": {
+        "value": 56.445002011471495,
+        "expected": 39.900486212576396,
+        "ratio": 1.4146444660035338,
+        "estimated_interval": [
+          51.54548048037102,
+          61.34452354257197
+        ],
+        "permitted_interval": [
+          33.91541328068993,
+          45.88555914446285
+        ],
+        "biological_bone_length": false,
+        "verdict": "FAIL"
+      },
+      "blade": {
+        "value": 184.78876701726688,
+        "expected": 186.2127884974606,
+        "ratio": 0.9923527192107263,
+        "estimated_interval": [
+          180.70583240801648,
+          188.87170162651728
+        ],
+        "permitted_interval": [
+          158.28087022284151,
+          214.14470677207967
+        ],
+        "biological_bone_length": false,
+        "verdict": "PASS_PROXY_INTERVAL_ONLY"
+      },
+      "pommel_location": {
+        "error": 18.241507655015738,
+        "radius": 2.449760765550239,
+        "verdict": "FAIL",
+        "used_for_fit": false
+      },
+      "axis_bound": {
+        "center_distance": 0.5224373580479228,
+        "guard_projection_fraction": 0.23397770113098593,
+        "upper_bound": 5.230895758400292,
+        "threshold": 3,
+        "basis": "d0+rG+abs(1-t)*rP+abs(t)*rT, conditional on proxy points/radial estimates; not statistical confidence or whole-blade rigidity",
+        "verdict": "UNKNOWN_NOT_CERTIFIED"
+      },
+      "secondary_boundary": {
+        "xy": [
+          487.41068580542264,
+          390.2368421052632
+        ],
+        "radius": 2.449760765550239,
+        "distance_to_original_pommel_target": 10.720990824286313,
+        "primary_endpoint": false,
+        "gate": "NOT_APPLICABLE_SECONDARY_DIAGNOSTIC",
+        "meaning": "Guard-facing seam, not cap center or its distal edge"
+      }
+    },
+    "B": {
+      "hilt": {
+        "value": 49.918780723291206,
+        "expected": 39.900486212576396,
+        "ratio": 1.2510820158265916,
+        "estimated_interval": [
+          45.01925919219073,
+          54.81830225439168
+        ],
+        "permitted_interval": [
+          33.91541328068993,
+          45.88555914446285
+        ],
+        "biological_bone_length": false,
+        "verdict": "UNKNOWN_THRESHOLD_OVERLAP"
+      },
+      "blade": {
+        "value": 191.15286492418113,
+        "expected": 186.2127884974606,
+        "ratio": 1.0265292006342943,
+        "estimated_interval": [
+          187.06993031493073,
+          195.23579953343153
+        ],
+        "permitted_interval": [
+          158.28087022284151,
+          214.14470677207967
+        ],
+        "biological_bone_length": false,
+        "verdict": "PASS_PROXY_INTERVAL_ONLY"
+      },
+      "pommel_location": {
+        "error": 12.058852285955858,
+        "radius": 2.449760765550239,
+        "verdict": "UNKNOWN_THRESHOLD_OVERLAP",
+        "used_for_fit": false
+      },
+      "axis_bound": {
+        "center_distance": 0.047022712683033055,
+        "guard_projection_fraction": 0.20707024347706354,
+        "upper_bound": 4.77745339105583,
+        "threshold": 3,
+        "basis": "d0+rG+abs(1-t)*rP+abs(t)*rT, conditional on proxy points/radial estimates; not statistical confidence or whole-blade rigidity",
+        "verdict": "UNKNOWN_NOT_CERTIFIED"
+      },
+      "secondary_boundary": {
+        "xy": [
+          489.0438596491228,
+          383.7041467304625
+        ],
+        "radius": 2.449760765550239,
+        "distance_to_original_pommel_target": 5.242532658857424,
+        "primary_endpoint": false,
+        "gate": "NOT_APPLICABLE_SECONDARY_DIAGNOSTIC",
+        "meaning": "Guard-facing seam, not cap center or its distal edge"
+      }
+    }
+  },
+  "selection": "REJECT_A_HOLD_B_UNRESOLVED_NO_PRODUCTION_DEFAULT",
+  "model_info": {
+    "configured_role_model": "gpt-6-luna",
+    "provider_returned_model": null,
+    "backing_image_model": null
+  },
+  "journal_assessment": "DEFER_NEW_POST: R028 completes the exact pending cap hypothesis described in L039; preserve full result now, combine with next guide-presentation study if a distinct sharing topic forms. L039 draft/owner edits and all publication records unchanged.",
+  "next_priority": "PROPOSAL_NOT_RUN: tight guide-only viewport for completeWEAPON, using explicit-cap guide as exploratory common input; fresh fullcanvas control, same canonical criteria and predeclared inverse. Whole sword must remain visible; cropped neutral context disclosed, other material refs unchanged. No raw bbox fit or scale repair.",
+  "limits": [
+    "n1each, persistent role, not blinded or independent",
+    "Local cap changes color and silhouette jointly",
+    "Estimated radii not statistical confidence intervals",
+    "No source adoption or new eight-direction validation; old64frames remain baseline",
+    "Alpha statistics/three-background display do not certify transparent edge quality"
+  ]
+}

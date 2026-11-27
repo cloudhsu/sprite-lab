@@ -1,0 +1,85 @@
+{
+  "case_id": "R028-SE-F03-WEAPON-A-A01",
+  "raw_sha256": "e95816e182be00964f980efadd3691b918420c789987987a723cc793084b574f",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "observed_points": {
+    "pommel": {
+      "xy": [
+        599,
+        487
+      ],
+      "uncertainty_radius_px": 3,
+      "evidence": "整塊灰端帽可見中心，包含上下兩段明暗面"
+    },
+    "guard": {
+      "xy": [
+        582,
+        420
+      ],
+      "uncertainty_radius_px": 3,
+      "evidence": "橫護手中央與刃柄主軸交會區"
+    },
+    "tip": {
+      "xy": [
+        529,
+        200
+      ],
+      "uncertainty_radius_px": 2,
+      "evidence": "上方收尖的墨線端點"
+    }
+  },
+  "material_boundary_guard_side": {
+    "xy": [
+      597,
+      478
+    ],
+    "uncertainty_radius_px": 3,
+    "evidence": "握柄中軸與端帽朝護手側斜接縫交會"
+  },
+  "style": {
+    "status": "SUPPORTED_2D_LINE_FLAT_CEL",
+    "evidence": "輪廓墨線、刃面分色、皮革纏紋與端帽明暗可辨"
+  },
+  "completeness": "SUPPORTED_COMPLETE_COMPONENT",
+  "extra_body_head_armor_or_hand_visible": false,
+  "handedness": {
+    "status": "NOT_APPLICABLE_WEAPON"
+  },
+  "weapon_axis": {
+    "status": "VISUALLY_APPROX_COLLINEAR",
+    "evidence": "目視未見明顯折角；三點中心偏距約0.52、估點保守上界5.23，3px未認證"
+  },
+  "AI_rounded_checks_not_program_authority": {
+    "pommel_guard": {
+      "value": 56.45,
+      "estimated_interval": [
+        51.55,
+        61.34
+      ],
+      "target": 39.9,
+      "verdict": "FAIL"
+    },
+    "guard_tip": {
+      "value": 184.79,
+      "estimated_interval": [
+        180.71,
+        188.87
+      ],
+      "target": 186.21,
+      "verdict": "PASS_PROXY_INTERVAL_ONLY"
+    },
+    "pommel_position_error": 18.24,
+    "guard_position_error": 1.84,
+    "tip_position_error": 4.44,
+    "derived_grip_error": 9.23,
+    "secondary_boundary_distance": 10.72
+  },
+  "verdict": "FAIL_SOURCE_SCALE",
+  "diagnostic_assembly_allowed": false,
+  "production_composite_allowed": false,
+  "review_source": "Actual existing /root/astra_art_review native A review, root transcription; source points preserved, program computes precise measurements separately",
+  "review_scope": "A only; B not reviewed at this step"
+}

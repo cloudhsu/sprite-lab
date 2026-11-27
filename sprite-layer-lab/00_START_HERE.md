@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.22｜2026-11-27｜維護root｜狀態R026／R027來源對照完成／R016基線保留／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.22｜2026-11-27｜維護root｜狀態R028來源對照完成／R016基線保留／正式接受0｜美術接受使用者。
+
+2026-11-27 R028明確端帽對照各1call，共2raw：A柄長與端帽位置FAIL，B名目誤差較近但估點區間跨門檻，仍UNKNOWN；刃長兩組代理區間通過，軸線3px未認證。沒有新人物／動畫，METHOD0.22保留、未採用新生產預設。完整結果先進研究紀錄，待和下一輪合評L040；原39篇日誌不更動。[R028來源與標點](http://127.0.0.1:8765/viewer/?v=R028#version=R028-B&direction=SE&frame=0&inspection=R028-points) · [流程](evidence/experiments/R028/WORKFLOW.md) · [統計](evidence/experiments/R028/STATISTICS.md)。
 
 2026-11-27 R026／R027合計5call、5raw，四個來源組均未採用。R027完整臂手劍1call對連續臂手＋完整劍2call：右手形態支持不等於比例或接觸通過，三份來源皆尺度FAIL。METHOD0.22採用完整部件／角色適用性／組合前補核；0新人物／動畫。下一輪R028端帽導引假設未執行。[來源檢視](http://127.0.0.1:8765/viewer/?v=R027#version=R027-ARM_HAND&direction=SE&frame=0&inspection=R027-sources) · [逐步流程](evidence/experiments/R027/WORKFLOW.md) · [統計](evidence/experiments/R027/STATISTICS.md) · [第39篇日誌](devlogs/index.html)（草稿）。
 

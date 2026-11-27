@@ -1,0 +1,85 @@
+{
+  "case_id": "R028-SE-F03-WEAPON-B-A01",
+  "raw_sha256": "0c540098a9a1a713765f9707cbdda5105c9b4ca819e7f4d620eb7e84336ad56a",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "observed_points": {
+    "pommel": {
+      "xy": [
+        602,
+        478
+      ],
+      "uncertainty_radius_px": 3,
+      "evidence": "整塊灰端帽可見中心，包含亮側面與下方暗面"
+    },
+    "guard": {
+      "xy": [
+        586,
+        419
+      ],
+      "uncertainty_radius_px": 3,
+      "evidence": "橫護手中央與刃柄軸交會區"
+    },
+    "tip": {
+      "xy": [
+        525,
+        193
+      ],
+      "uncertainty_radius_px": 2,
+      "evidence": "刃鋒最上方墨線尖點"
+    }
+  },
+  "material_boundary_guard_side": {
+    "xy": [
+      599,
+      470
+    ],
+    "uncertainty_radius_px": 3,
+    "evidence": "沿皮革柄軸，與端帽朝護手側斜接縫交點"
+  },
+  "style": {
+    "status": "SUPPORTED_2D_LINE_FLAT_CEL",
+    "evidence": "深色外輪廓、刃面分色、皮革纏紋及端帽亮暗面清楚"
+  },
+  "completeness": "SUPPORTED_COMPLETE_COMPONENT",
+  "extra_body_head_armor_or_hand_visible": false,
+  "handedness": {
+    "status": "NOT_APPLICABLE_WEAPON"
+  },
+  "weapon_axis": {
+    "status": "VISUALLY_APPROX_COLLINEAR",
+    "evidence": "未見明顯折角；中心偏距約0.05、估點保守上界4.78，3px未認證"
+  },
+  "AI_rounded_checks_not_program_authority": {
+    "pommel_guard": {
+      "value": 49.92,
+      "estimated_interval": [
+        45.02,
+        54.82
+      ],
+      "target": 39.9,
+      "verdict": "UNKNOWN_THRESHOLD_OVERLAP"
+    },
+    "guard_tip": {
+      "value": 191.15,
+      "estimated_interval": [
+        187.07,
+        195.24
+      ],
+      "target": 186.21,
+      "verdict": "PASS_PROXY_INTERVAL_ONLY"
+    },
+    "pommel_position_error": 12.06,
+    "guard_position_error": 3.05,
+    "tip_position_error": 3.56,
+    "derived_grip_error": 6.8,
+    "secondary_boundary_distance": 5.24
+  },
+  "verdict": "UNKNOWN_SOURCE_SCALE",
+  "diagnostic_assembly_allowed": false,
+  "production_composite_allowed": false,
+  "review_source": "Actual existing /root/astra_art_review native B review, root transcription; source points preserved, program computes precise values separately",
+  "paired_review": "Nominal hilt/pommel errors closer in this pair; hilt estimated intervals overlap, Bblade not closer; n1each, not validated production policy"
+}

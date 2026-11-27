@@ -1,0 +1,58 @@
+{
+  "id": "R028-CODE-LINEAGE",
+  "files": [
+    {
+      "source": "evidence/experiments/R027/dispatch.py",
+      "source_sha256": "3dd271ec6bcd1bb3ef7167e71b2379f34a9b9bd8b2ce46f985019ef3259075f3",
+      "destination": "dispatch.py",
+      "sha256": "670b5913f396996adbfde273a8a4d60acfca4a08399db50d984d04d26ab096bf",
+      "changes": [
+        [
+          "Write-once3-job",
+          "Write-once2-job"
+        ],
+        [
+          "JOBS={\"FULL\":\"R027-SE-F03-FULL-A01\",\"ARM_HAND\":\"R027-SE-F03-ARM_HAND-B01\",\"WEAPON\":\"R027-SE-F03-WEAPON-B01\"}",
+          "JOBS={\"A\":\"R028-SE-F03-WEAPON-A-A01\",\"B\":\"R028-SE-F03-WEAPON-B-A01\"}"
+        ],
+        [
+          "\"total_image_calls\":3",
+          "\"total_image_calls\":2"
+        ],
+        [
+          "if key!=\"FULL\":mapped(\"FULL\",\"continue-split.json\")\n    if key==\"WEAPON\":mapped(\"ARM_HAND\",\"continue-WEAPON.json\")",
+          "if key==\"B\":mapped(\"A\",\"continue-B.json\")"
+        ]
+      ]
+    },
+    {
+      "source": "evidence/experiments/R026/capture_call.py",
+      "source_sha256": "ef4f243b001365d159dbe2c1735980f3b5a99a78ad4195a137a0e4c9ddb58230",
+      "destination": "capture_call.py",
+      "sha256": "e7b6827c998e49e607b8f421989d988292ac5a285b35671f1794e7b313b48819",
+      "changes": "Round/job/group identifiers; cap pair A/B. Capture receipt aligns to 2job guard. Close uses original pre-round bytes anchored at prior R027 last completed job."
+    },
+    {
+      "source": "evidence/experiments/R026/prepare_transport.py",
+      "source_sha256": "beb25afcb4932bc13073711a45f6f01ae8eff51f07e78ca6812e1d427d2ec329",
+      "destination": "prepare_transport.py",
+      "sha256": "9089e8d7ea716d604fdae0046114237e89341a2cd45fc7e5093f27b06df81c76",
+      "changes": "Round/job/group identifiers; cap pair A/B. Capture receipt aligns to 2job guard. Close uses original pre-round bytes anchored at prior R027 last completed job."
+    },
+    {
+      "source": "evidence/experiments/R026/close_hold.py",
+      "source_sha256": "492e93de5d22e93f1ddee9043962a0094b961658e648c5f34ac5a8068a2780ad",
+      "destination": "close_hold.py",
+      "sha256": "e5946306a06de62ddff1a1c117bad529cb5a169eb1725f2ebb55d8d4029ae078",
+      "changes": "Round/job/group identifiers; cap pair A/B. Capture receipt aligns to 2job guard. Close uses original pre-round bytes anchored at prior R027 last completed job."
+    },
+    {
+      "source": "evidence/experiments/R027/analyze_sources.py",
+      "source_sha256": "3d01ae5ceef61e8eca7e1e23d4a8d5442787f111e7d3c082405f4b0634d75806",
+      "destination": "analyze_sources.py",
+      "sha256": "11d3844a9686185155aaf42d42382d01fc4dbc4edb29785c122c15fab7e15c70",
+      "changes": "Round/board height/output label; A/B job keys supplied by dispatch.JOBS, same fixed fullcanvas normalization and raw diagnostics"
+    }
+  ],
+  "image_calls": 0
+}

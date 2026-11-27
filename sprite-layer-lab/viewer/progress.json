@@ -1,6 +1,6 @@
 {
   "id": "SPRITE-STAGE-BOARD-v1",
-  "generated_at_utc": "2026-11-27T15:13:42.559029+00:00",
+  "generated_at_utc": "2026-11-27T15:56:40.884342+00:00",
   "source_authority": "Per-round retained workflow events and explicit frozen legacy imports; UI is read-only.",
   "actions": [
     {
@@ -222574,6 +222574,888 @@
       "journal": "evidence/experiments/R027/workflow-events.jsonl"
     },
     {
+      "id": "R028",
+      "action": "atk01",
+      "direction": "SE",
+      "kind": "RECORDED",
+      "label": "R028／實際步驟紀錄",
+      "frame_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "records": [
+        {
+          "event_id": "R028-S01-CAP-GUIDE-DESIGN",
+          "round_id": "R028",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F03",
+          "stage": "design",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "Freeze original versus explicit endcap guide with unchanged pommel center",
+          "reason": "R027 blade close but hilt too long; missing cap geometry is a separate unproven hypothesis",
+          "inputs": [
+            {
+              "path": "METHOD.md",
+              "kind": "RECORD",
+              "sha256": "e4d6de44c9f78140b3eb81d9baea503895c152c7dc1b1ee82e2f836b807950da",
+              "bytes": 43877,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/e4d6de44c9f78140b3eb81d9baea503895c152c7dc1b1ee82e2f836b807950da.md"
+            },
+            {
+              "path": "evidence/experiments/R027/outcome.json",
+              "kind": "RECORD",
+              "sha256": "2eef9e6660e032d7711103276279a4a1430896c9e8b97970c6b828f3a7d55bda",
+              "bytes": 2251,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/2eef9e6660e032d7711103276279a4a1430896c9e8b97970c6b828f3a7d55bda.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R028/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79",
+              "bytes": 4710,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79.json"
+            },
+            {
+              "path": "evidence/experiments/R028/checks/guide-delta.json",
+              "kind": "RECORD",
+              "sha256": "44b30bdccbb5f73dc6cd01a074ec3d1cf06a754384be0b5215e3802b9cf17667",
+              "bytes": 2105,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/44b30bdccbb5f73dc6cd01a074ec3d1cf06a754384be0b5215e3802b9cf17667.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "image_calls",
+              "verdict": "NOT_RUN",
+              "value": 0
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T15:25:22.484835+00:00",
+          "request_fingerprint": "d3bc5704e94000e6d25fc95df172ea0ba3e628a309b70a3759f3edb9e660beed",
+          "summary": "Freeze original versus explicit endcap guide with unchanged pommel center",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R028/step-evidence/63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79.json",
+              "kind": "RECORD",
+              "sha256": "63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79",
+              "bytes": 4710,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79.json",
+              "original_path": "evidence/experiments/R028/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/44b30bdccbb5f73dc6cd01a074ec3d1cf06a754384be0b5215e3802b9cf17667.json",
+              "kind": "RECORD",
+              "sha256": "44b30bdccbb5f73dc6cd01a074ec3d1cf06a754384be0b5215e3802b9cf17667",
+              "bytes": 2105,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/44b30bdccbb5f73dc6cd01a074ec3d1cf06a754384be0b5215e3802b9cf17667.json",
+              "original_path": "evidence/experiments/R028/checks/guide-delta.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/e4d6de44c9f78140b3eb81d9baea503895c152c7dc1b1ee82e2f836b807950da.md",
+              "kind": "RECORD",
+              "sha256": "e4d6de44c9f78140b3eb81d9baea503895c152c7dc1b1ee82e2f836b807950da",
+              "bytes": 43877,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/e4d6de44c9f78140b3eb81d9baea503895c152c7dc1b1ee82e2f836b807950da.md",
+              "original_path": "METHOD.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/2eef9e6660e032d7711103276279a4a1430896c9e8b97970c6b828f3a7d55bda.json",
+              "kind": "RECORD",
+              "sha256": "2eef9e6660e032d7711103276279a4a1430896c9e8b97970c6b828f3a7d55bda",
+              "bytes": 2251,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/2eef9e6660e032d7711103276279a4a1430896c9e8b97970c6b828f3a7d55bda.json",
+              "original_path": "evidence/experiments/R027/outcome.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R028-S02-EXACT-PREFLIGHT",
+          "round_id": "R028",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F03",
+          "stage": "guide",
+          "execution": "DONE",
+          "verdict": "PASS",
+          "operation": "Bind reviewed cap-guide pair and two exact packets to bounded allowances",
+          "reason": "Guide, endpoint semantics,74standard tests and same-role exact transport reviewed before any image call",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R028/reviews/astra-preflight.json",
+              "kind": "RECORD",
+              "sha256": "4b4c5855b8f0b13854932acbd25b76b5da9781d0a0f2f13d8d0cace0c750d308",
+              "bytes": 1273,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/4b4c5855b8f0b13854932acbd25b76b5da9781d0a0f2f13d8d0cace0c750d308.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R028/contracts/preflight-v1.json",
+              "kind": "RECORD",
+              "sha256": "bd2870976be68eb34f25bef9153aeeb5164951e76c26d0a38112343efd2bfeb7",
+              "bytes": 8613,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/bd2870976be68eb34f25bef9153aeeb5164951e76c26d0a38112343efd2bfeb7.json"
+            },
+            {
+              "path": "evidence/experiments/R028/checks/precall-actual-guards.json",
+              "kind": "RECORD",
+              "sha256": "7266d842b665f8c16a145d8372d72fd92c89a2b68ca5ffdb6a1d38357d9e96ac",
+              "bytes": 172,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/7266d842b665f8c16a145d8372d72fd92c89a2b68ca5ffdb6a1d38357d9e96ac.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "image_calls",
+              "verdict": "NOT_RUN",
+              "value": 0
+            },
+            {
+              "name": "hold_active",
+              "verdict": "PASS",
+              "value": true
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T15:34:26.083648+00:00",
+          "request_fingerprint": "dad956efc7950b725b0032e49166978127bfedbf375286f56a3e8c7c48c87256",
+          "summary": "Bind reviewed cap-guide pair and two exact packets to bounded allowances",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R028/step-evidence/bd2870976be68eb34f25bef9153aeeb5164951e76c26d0a38112343efd2bfeb7.json",
+              "kind": "RECORD",
+              "sha256": "bd2870976be68eb34f25bef9153aeeb5164951e76c26d0a38112343efd2bfeb7",
+              "bytes": 8613,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/bd2870976be68eb34f25bef9153aeeb5164951e76c26d0a38112343efd2bfeb7.json",
+              "original_path": "evidence/experiments/R028/contracts/preflight-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/7266d842b665f8c16a145d8372d72fd92c89a2b68ca5ffdb6a1d38357d9e96ac.json",
+              "kind": "RECORD",
+              "sha256": "7266d842b665f8c16a145d8372d72fd92c89a2b68ca5ffdb6a1d38357d9e96ac",
+              "bytes": 172,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/7266d842b665f8c16a145d8372d72fd92c89a2b68ca5ffdb6a1d38357d9e96ac.json",
+              "original_path": "evidence/experiments/R028/checks/precall-actual-guards.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/4b4c5855b8f0b13854932acbd25b76b5da9781d0a0f2f13d8d0cace0c750d308.json",
+              "kind": "RECORD",
+              "sha256": "4b4c5855b8f0b13854932acbd25b76b5da9781d0a0f2f13d8d0cace0c750d308",
+              "bytes": 1273,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/4b4c5855b8f0b13854932acbd25b76b5da9781d0a0f2f13d8d0cace0c750d308.json",
+              "original_path": "evidence/experiments/R028/reviews/astra-preflight.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "round_id": "R028",
+          "actor": "root+existing Luna/Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F03",
+          "event_id": "R028-S03-RAW-MAPPED",
+          "stage": "generate",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "Retain two exact native artifacts, close consumed allowances",
+          "reason": "B nominal local improvement is not a pass; cap/seam points and uncertainty remain explicit",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R028/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79",
+              "bytes": 4710,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R028/contracts/hold-close-receipt.json",
+              "kind": "RECORD",
+              "sha256": "9bf21dd22fa205e821493c4c82b23015a27f7141609d923b01e3a84a5708a0ea",
+              "bytes": 374,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/9bf21dd22fa205e821493c4c82b23015a27f7141609d923b01e3a84a5708a0ea.json"
+            },
+            {
+              "path": "evidence/experiments/R028/checks/raw-pixel-report.json",
+              "kind": "RECORD",
+              "sha256": "be695e4c533baba76c72e49a4f7eb24b0c1ea3ebf231f46e320c00840d7c0387",
+              "bytes": 1172,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/be695e4c533baba76c72e49a4f7eb24b0c1ea3ebf231f46e320c00840d7c0387.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "new_final_frames",
+              "verdict": "NOT_RUN",
+              "value": 0
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T15:47:41.561984+00:00",
+          "request_fingerprint": "652d79047495b8dadc02b2d214b3bdc319ed87737cdc345687cbc5c395e2b627",
+          "summary": "Retain two exact native artifacts, close consumed allowances",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R028/step-evidence/9bf21dd22fa205e821493c4c82b23015a27f7141609d923b01e3a84a5708a0ea.json",
+              "kind": "RECORD",
+              "sha256": "9bf21dd22fa205e821493c4c82b23015a27f7141609d923b01e3a84a5708a0ea",
+              "bytes": 374,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/9bf21dd22fa205e821493c4c82b23015a27f7141609d923b01e3a84a5708a0ea.json",
+              "original_path": "evidence/experiments/R028/contracts/hold-close-receipt.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/be695e4c533baba76c72e49a4f7eb24b0c1ea3ebf231f46e320c00840d7c0387.json",
+              "kind": "RECORD",
+              "sha256": "be695e4c533baba76c72e49a4f7eb24b0c1ea3ebf231f46e320c00840d7c0387",
+              "bytes": 1172,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/be695e4c533baba76c72e49a4f7eb24b0c1ea3ebf231f46e320c00840d7c0387.json",
+              "original_path": "evidence/experiments/R028/checks/raw-pixel-report.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79.json",
+              "kind": "RECORD",
+              "sha256": "63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79",
+              "bytes": 4710,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79.json",
+              "original_path": "evidence/experiments/R028/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "round_id": "R028",
+          "actor": "root+existing Luna/Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F03",
+          "event_id": "R028-S04-PRIMARY-ENDPOINT-REVIEW",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "Keep A known failure and B unresolved intervals distinct",
+          "reason": "B nominal local improvement is not a pass; cap/seam points and uncertainty remain explicit",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R028/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79",
+              "bytes": 4710,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R028/checks/geometry-report.json",
+              "kind": "RECORD",
+              "sha256": "23ba4dc4ce5f6ef6f08da3a3a619fc5130cf2cb373ebea4fbc0401363199dd55",
+              "bytes": 14391,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/23ba4dc4ce5f6ef6f08da3a3a619fc5130cf2cb373ebea4fbc0401363199dd55.json"
+            },
+            {
+              "path": "evidence/experiments/R028/STATISTICS.md",
+              "kind": "RECORD",
+              "sha256": "7dc96045af2343042595dfd6228dab59472b98ea832cbeeb6cab61250b068d2a",
+              "bytes": 2223,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/7dc96045af2343042595dfd6228dab59472b98ea832cbeeb6cab61250b068d2a.md"
+            },
+            {
+              "path": "evidence/experiments/R028/outcome.json",
+              "kind": "RECORD",
+              "sha256": "ee115d9b56fde2ab479c9760457ae09103a52177d7f2a5a9ddf6b0a2c7a50c09",
+              "bytes": 6908,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/ee115d9b56fde2ab479c9760457ae09103a52177d7f2a5a9ddf6b0a2c7a50c09.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "new_final_frames",
+              "verdict": "NOT_RUN",
+              "value": 0
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T15:47:41.603656+00:00",
+          "request_fingerprint": "275a8f6a053ef0c7ad5ea2625c05b3a7b5fa595097b38986224f9409c3a5fa7f",
+          "summary": "Keep A known failure and B unresolved intervals distinct",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R028/step-evidence/23ba4dc4ce5f6ef6f08da3a3a619fc5130cf2cb373ebea4fbc0401363199dd55.json",
+              "kind": "RECORD",
+              "sha256": "23ba4dc4ce5f6ef6f08da3a3a619fc5130cf2cb373ebea4fbc0401363199dd55",
+              "bytes": 14391,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/23ba4dc4ce5f6ef6f08da3a3a619fc5130cf2cb373ebea4fbc0401363199dd55.json",
+              "original_path": "evidence/experiments/R028/checks/geometry-report.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/7dc96045af2343042595dfd6228dab59472b98ea832cbeeb6cab61250b068d2a.md",
+              "kind": "RECORD",
+              "sha256": "7dc96045af2343042595dfd6228dab59472b98ea832cbeeb6cab61250b068d2a",
+              "bytes": 2223,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/7dc96045af2343042595dfd6228dab59472b98ea832cbeeb6cab61250b068d2a.md",
+              "original_path": "evidence/experiments/R028/STATISTICS.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/ee115d9b56fde2ab479c9760457ae09103a52177d7f2a5a9ddf6b0a2c7a50c09.json",
+              "kind": "RECORD",
+              "sha256": "ee115d9b56fde2ab479c9760457ae09103a52177d7f2a5a9ddf6b0a2c7a50c09",
+              "bytes": 6908,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/ee115d9b56fde2ab479c9760457ae09103a52177d7f2a5a9ddf6b0a2c7a50c09.json",
+              "original_path": "evidence/experiments/R028/outcome.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79.json",
+              "kind": "RECORD",
+              "sha256": "63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79",
+              "bytes": 4710,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79.json",
+              "original_path": "evidence/experiments/R028/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "round_id": "R028",
+          "actor": "root+existing Luna/Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "F03",
+          "event_id": "R028-S05-NO-COMPOSITION",
+          "stage": "compose",
+          "execution": "STOPPED",
+          "verdict": "NOT_APPLICABLE",
+          "operation": "Preserve unadopted weapon sources without hand assembly",
+          "reason": "B nominal local improvement is not a pass; cap/seam points and uncertainty remain explicit",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R028/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79",
+              "bytes": 4710,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R028/ASSESSMENT.md",
+              "kind": "RECORD",
+              "sha256": "7d30ddbf026cb833712385378d2cab78cd03ca44686bbb73a39c7724d5c29a86",
+              "bytes": 2231,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/7d30ddbf026cb833712385378d2cab78cd03ca44686bbb73a39c7724d5c29a86.md"
+            },
+            {
+              "path": "evidence/experiments/R028/WORKFLOW.md",
+              "kind": "RECORD",
+              "sha256": "313d5139864e77ff064f8d3632dd860fd4abb214fbc07f6e86cb21deb745c36d",
+              "bytes": 3465,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/313d5139864e77ff064f8d3632dd860fd4abb214fbc07f6e86cb21deb745c36d.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "new_final_frames",
+              "verdict": "NOT_RUN",
+              "value": 0
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T15:47:41.640335+00:00",
+          "request_fingerprint": "2e4cb142fd8a6cdc48f6f21f98e9b04c444b4ef6138b0f7e32df7144a0e0694e",
+          "summary": "Preserve unadopted weapon sources without hand assembly",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R028/step-evidence/7d30ddbf026cb833712385378d2cab78cd03ca44686bbb73a39c7724d5c29a86.md",
+              "kind": "RECORD",
+              "sha256": "7d30ddbf026cb833712385378d2cab78cd03ca44686bbb73a39c7724d5c29a86",
+              "bytes": 2231,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/7d30ddbf026cb833712385378d2cab78cd03ca44686bbb73a39c7724d5c29a86.md",
+              "original_path": "evidence/experiments/R028/ASSESSMENT.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/313d5139864e77ff064f8d3632dd860fd4abb214fbc07f6e86cb21deb745c36d.md",
+              "kind": "RECORD",
+              "sha256": "313d5139864e77ff064f8d3632dd860fd4abb214fbc07f6e86cb21deb745c36d",
+              "bytes": 3465,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/313d5139864e77ff064f8d3632dd860fd4abb214fbc07f6e86cb21deb745c36d.md",
+              "original_path": "evidence/experiments/R028/WORKFLOW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79.json",
+              "kind": "RECORD",
+              "sha256": "63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79",
+              "bytes": 4710,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79.json",
+              "original_path": "evidence/experiments/R028/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R028-S06-ARCHIVE-TRIAL",
+          "round_id": "R028",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "CLIP",
+          "stage": "archive",
+          "archive_scope": "TRIAL",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "Freeze cap guide pair with known failure and unresolved source kept distinct",
+          "reason": "Actual call mapping, source review, diagram corrections,9output replay and old-data preservation closed; production not adopted",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R028/reviews/astra-final-review.json",
+              "kind": "RECORD",
+              "sha256": "2fd21a2af347155a11429b08635ba201ca2bcc659b54b6849a5640ecc017408e",
+              "bytes": 2274,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/2fd21a2af347155a11429b08635ba201ca2bcc659b54b6849a5640ecc017408e.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R028/outcome.json",
+              "kind": "RECORD",
+              "sha256": "ee115d9b56fde2ab479c9760457ae09103a52177d7f2a5a9ddf6b0a2c7a50c09",
+              "bytes": 6908,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/ee115d9b56fde2ab479c9760457ae09103a52177d7f2a5a9ddf6b0a2c7a50c09.json"
+            },
+            {
+              "path": "evidence/experiments/R028/checks/final-validation.json",
+              "kind": "RECORD",
+              "sha256": "ff0a09f59f0a7de8656533cecc30f596f498af5af5bfabf05db6f8fa9de994f8",
+              "bytes": 715,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/ff0a09f59f0a7de8656533cecc30f596f498af5af5bfabf05db6f8fa9de994f8.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "new_final_frames",
+              "verdict": "NOT_RUN",
+              "value": 0
+            },
+            {
+              "name": "source_result",
+              "verdict": "REVIEW",
+              "value": "A_FAIL_B_UNKNOWN"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T15:56:05.909132+00:00",
+          "request_fingerprint": "80173dfd0cea3940b832419757fae2421249626289d982dd4d9e467bad6c5502",
+          "summary": "Freeze cap guide pair with known failure and unresolved source kept distinct",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R028/step-evidence/ee115d9b56fde2ab479c9760457ae09103a52177d7f2a5a9ddf6b0a2c7a50c09.json",
+              "kind": "RECORD",
+              "sha256": "ee115d9b56fde2ab479c9760457ae09103a52177d7f2a5a9ddf6b0a2c7a50c09",
+              "bytes": 6908,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/ee115d9b56fde2ab479c9760457ae09103a52177d7f2a5a9ddf6b0a2c7a50c09.json",
+              "original_path": "evidence/experiments/R028/outcome.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/ff0a09f59f0a7de8656533cecc30f596f498af5af5bfabf05db6f8fa9de994f8.json",
+              "kind": "RECORD",
+              "sha256": "ff0a09f59f0a7de8656533cecc30f596f498af5af5bfabf05db6f8fa9de994f8",
+              "bytes": 715,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/ff0a09f59f0a7de8656533cecc30f596f498af5af5bfabf05db6f8fa9de994f8.json",
+              "original_path": "evidence/experiments/R028/checks/final-validation.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/2fd21a2af347155a11429b08635ba201ca2bcc659b54b6849a5640ecc017408e.json",
+              "kind": "RECORD",
+              "sha256": "2fd21a2af347155a11429b08635ba201ca2bcc659b54b6849a5640ecc017408e",
+              "bytes": 2274,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/2fd21a2af347155a11429b08635ba201ca2bcc659b54b6849a5640ecc017408e.json",
+              "original_path": "evidence/experiments/R028/reviews/astra-final-review.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        }
+      ],
+      "clip_stages": {
+        "design": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "guide": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "generate": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "register": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "compose": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "frame_review": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "sequence_review": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "archive": {
+          "event_id": "R028-S06-ARCHIVE-TRIAL",
+          "round_id": "R028",
+          "actor": "root+existing Astra",
+          "action": "atk01",
+          "direction": "SE",
+          "frame": "CLIP",
+          "stage": "archive",
+          "archive_scope": "TRIAL",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "Freeze cap guide pair with known failure and unresolved source kept distinct",
+          "reason": "Actual call mapping, source review, diagram corrections,9output replay and old-data preservation closed; production not adopted",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R028/reviews/astra-final-review.json",
+              "kind": "RECORD",
+              "sha256": "2fd21a2af347155a11429b08635ba201ca2bcc659b54b6849a5640ecc017408e",
+              "bytes": 2274,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/2fd21a2af347155a11429b08635ba201ca2bcc659b54b6849a5640ecc017408e.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R028/outcome.json",
+              "kind": "RECORD",
+              "sha256": "ee115d9b56fde2ab479c9760457ae09103a52177d7f2a5a9ddf6b0a2c7a50c09",
+              "bytes": 6908,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/ee115d9b56fde2ab479c9760457ae09103a52177d7f2a5a9ddf6b0a2c7a50c09.json"
+            },
+            {
+              "path": "evidence/experiments/R028/checks/final-validation.json",
+              "kind": "RECORD",
+              "sha256": "ff0a09f59f0a7de8656533cecc30f596f498af5af5bfabf05db6f8fa9de994f8",
+              "bytes": 715,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/ff0a09f59f0a7de8656533cecc30f596f498af5af5bfabf05db6f8fa9de994f8.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "new_final_frames",
+              "verdict": "NOT_RUN",
+              "value": 0
+            },
+            {
+              "name": "source_result",
+              "verdict": "REVIEW",
+              "value": "A_FAIL_B_UNKNOWN"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T15:56:05.909132+00:00",
+          "request_fingerprint": "80173dfd0cea3940b832419757fae2421249626289d982dd4d9e467bad6c5502",
+          "summary": "Freeze cap guide pair with known failure and unresolved source kept distinct",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R028/step-evidence/ee115d9b56fde2ab479c9760457ae09103a52177d7f2a5a9ddf6b0a2c7a50c09.json",
+              "kind": "RECORD",
+              "sha256": "ee115d9b56fde2ab479c9760457ae09103a52177d7f2a5a9ddf6b0a2c7a50c09",
+              "bytes": 6908,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/ee115d9b56fde2ab479c9760457ae09103a52177d7f2a5a9ddf6b0a2c7a50c09.json",
+              "original_path": "evidence/experiments/R028/outcome.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/ff0a09f59f0a7de8656533cecc30f596f498af5af5bfabf05db6f8fa9de994f8.json",
+              "kind": "RECORD",
+              "sha256": "ff0a09f59f0a7de8656533cecc30f596f498af5af5bfabf05db6f8fa9de994f8",
+              "bytes": 715,
+              "role": "output",
+              "snapshot": "evidence/experiments/R028/step-evidence/ff0a09f59f0a7de8656533cecc30f596f498af5af5bfabf05db6f8fa9de994f8.json",
+              "original_path": "evidence/experiments/R028/checks/final-validation.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R028/step-evidence/2fd21a2af347155a11429b08635ba201ca2bcc659b54b6849a5640ecc017408e.json",
+              "kind": "RECORD",
+              "sha256": "2fd21a2af347155a11429b08635ba201ca2bcc659b54b6849a5640ecc017408e",
+              "bytes": 2274,
+              "role": "input",
+              "snapshot": "evidence/experiments/R028/step-evidence/2fd21a2af347155a11429b08635ba201ca2bcc659b54b6849a5640ecc017408e.json",
+              "original_path": "evidence/experiments/R028/reviews/astra-final-review.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "coverage": 0,
+          "expected": 8
+        }
+      },
+      "journal": "evidence/experiments/R028/workflow-events.jsonl"
+    },
+    {
       "id": "R009",
       "action": "atk01",
       "direction": "NW",
@@ -223337,6 +224219,11 @@
     {
       "path": "evidence/experiments/R027/workflow-events.jsonl",
       "sha256": "1e1401d397249281efbc952aee87879b92c38f818cefc398503a9d94c347e468",
+      "kind": "CANONICAL_STAGE_EVENTS"
+    },
+    {
+      "path": "evidence/experiments/R028/workflow-events.jsonl",
+      "sha256": "125f89d7bb59565c9931b9bf50f19f3d41c78ac57339ea665697deb143ab4efe",
       "kind": "CANONICAL_STAGE_EVENTS"
     },
     {

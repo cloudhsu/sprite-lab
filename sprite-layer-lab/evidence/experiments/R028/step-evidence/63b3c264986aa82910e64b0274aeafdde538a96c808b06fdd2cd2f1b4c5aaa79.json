@@ -1,0 +1,138 @@
+{
+  "id": "R028-EXPLICIT-ENDCAP-GUIDE-v1",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.22",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "hypothesis": "A visible metal cap centered on unchanged jPommel may reduce endcap extension beyond the intended grip endpoint",
+  "groups": {
+    "A": "Fresh control: original complete sword guide, no independent cap mesh",
+    "B": "Fresh treatment: same guide plus local gray cap centered on original jPommel"
+  },
+  "changed_factor": "Reference1 local visible endcap geometry, color and silhouette; no claim of isolating color from shape",
+  "fixed": [
+    "unchanged original grip/blade/guard meshes and shared camera",
+    "same pommel center, guard, tip, axis and center-to-guard distance",
+    "same full1024canvas and fixed pixel-center map",
+    "same exact WEAPON prompt core",
+    "same references2/3/4 bytes and order",
+    "same persistent Luna role",
+    "fresh control",
+    "one call each, zero retry"
+  ],
+  "cap": {
+    "id": 17,
+    "world_center": [
+      0.011404362320641476,
+      0.16,
+      1.9356568554817057
+    ],
+    "axis": [
+      -0.34893735911823864,
+      0.0,
+      0.9371460502032696
+    ],
+    "radius": 0.035,
+    "axial_half_length": 0.014,
+    "color": [
+      160,
+      166,
+      178
+    ],
+    "tessellation": 12,
+    "semantics": "Cap center remains original jPommel; its new distal silhouette intentionally extends beyond old bare rod endpoint"
+  },
+  "budgets": {
+    "total_image_calls": 2,
+    "image_calls_per_group": 1,
+    "automatic_retries": 0
+  },
+  "execution_order": [
+    "A",
+    "B"
+  ],
+  "geometry": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "native_conversion": "All jobs fullcanvas: canonical=(native_index+0.5)*1024/raw_side-0.5; radius*=1024/raw_side; no bboxfit",
+    "target_points": {
+      "Rshoulder": [
+        451.03,
+        466.59
+      ],
+      "Relbow": [
+        449.17,
+        417.07
+      ],
+      "guard": [
+        475.54,
+        341.07
+      ],
+      "tip": [
+        428.03,
+        161.02
+      ],
+      "pommel": [
+        485.72,
+        379.65
+      ],
+      "grip_axis_proxy": [
+        480.17,
+        358.61
+      ]
+    },
+    "projected_lengths": {
+      "guard_tip": 186.2127884974606,
+      "pommel_guard": 39.900486212576396,
+      "elbow_to_grip_proxy": 66.17077602688363,
+      "shoulder_to_elbow_proxy": 49.55491902929515
+    },
+    "hand_proxy_anatomy": "NOT_CERTIFIED; no thumb/phalanx truth inferred from block",
+    "actual_image_observations": "NOT_RUN_PRECALL",
+    "anatomical_wrist_target": null
+  },
+  "criteria": {
+    "position_tolerance_norm1024_px": 12,
+    "projected_length_relative_tolerance": 0.15,
+    "hilt_blade_collinearity_norm1024_px": 3,
+    "reason": "Exploratory guide-following thresholds fixed before returns; style/handedness/motion remain separately reviewed; not universal asset standards.",
+    "scope": "Projected guide proxy and weapon measurements only; no anatomical wrist/forearm target, no wrist anatomy PASS from proxy."
+  },
+  "coordinate_mapping": {
+    "A": {
+      "origin": [
+        0,
+        0
+      ],
+      "side": 1024
+    },
+    "B": {
+      "origin": [
+        0,
+        0
+      ],
+      "side": 1024
+    }
+  },
+  "measurement_policy": "Observe native actual endcap CENTER, guard and tip with estimated radii; same pixel-center map and original thresholds. Also record leather/metal boundary separately when visible; no replacement of center by boundary. Derived grip is not contact or anatomical wrist.",
+  "primary_endpoint": "pommel-center to guard projected length and pommel-center position; blade length/position and actual axis remain independent required checks",
+  "source_scope": "Complete unoccluded rigid weapon, not character or arm. HandednessNOT_APPLICABLE_WEAPON. Same2Dfinish/completeness/no-extras review.",
+  "stop": [
+    "Each job once spent",
+    "Ambiguous real call or artifact mapping: inspect same turn, never retry",
+    "Missing or uncertain necessary source point/scale/axis/style blocks adoption",
+    "No returned-bbox fitting, scale/rotation/mirror/warp/translation",
+    "No hand assembly or8direction expansion within this cap trial"
+  ],
+  "history_limit": "Same persistent executor has seen previous failures; not blinded or independent; n1each cannot estimate general success rate",
+  "model_info": {
+    "requested_role_model": "gpt-6-luna",
+    "provider_returned_model": null,
+    "backing_image_model": null
+  },
+  "owner_acceptance": "NOT_REVIEWED",
+  "recorded_at_utc": "2026-11-27T15:25:19.678662+00:00"
+}

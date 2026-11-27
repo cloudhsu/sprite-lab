@@ -1,0 +1,43 @@
+{
+  "id": "R028-GUIDE-DELTA",
+  "status": "PASS_GUIDE_ONLY",
+  "old_control_target_byte_equal": true,
+  "original_parts_equal_B_prefix": true,
+  "cap_center_world_unchanged": true,
+  "changed_native512_pixels": 35,
+  "changed_canonical1024_pixels": 140,
+  "difference_confined_to_added_cap_projection": true,
+  "unchanged_criteria": {
+    "position_tolerance_norm1024_px": 12,
+    "projected_length_relative_tolerance": 0.15,
+    "hilt_blade_collinearity_norm1024_px": 3,
+    "reason": "Exploratory guide-following thresholds fixed before returns; style/handedness/motion remain separately reviewed; not universal asset standards.",
+    "scope": "Projected guide proxy and weapon measurements only; no anatomical wrist/forearm target, no wrist anatomy PASS from proxy."
+  },
+  "changed_mask_sha256": "732d7e0b51a8b9b3b473c188e144adc8d0f44b111d57867c6cb8af97ca3964be",
+  "prompt_core_sha256": "9444358a601ad200a81bbb8983e66e842c563fe77ea9238d59e43fca0dcb2ef4",
+  "same_prompt_except_primary_reference_path": true,
+  "sources": [
+    {
+      "path": "evidence/experiments/R004/variants/V05/model/rig-v5.json",
+      "sha256": "b9af53bac2a25357b14dbe90c72140e1cd540b4db82334be9f18b38abee69304"
+    },
+    {
+      "path": "evidence/experiments/R004/variants/V05/model/F03-mesh.json",
+      "sha256": "45f7ca6094aadae3bfd9dfdc889046112589f536db98c4cc3840e4482fba4b85"
+    },
+    {
+      "path": "evidence/experiments/R004/variants/V05/projection/camera.json",
+      "sha256": "1d64ca013cccc402debc68856f49e453ff3b2b0cd169ad68e0f0aef9b3c52698"
+    },
+    {
+      "path": "evidence/experiments/R004/pose3d_renderer.py",
+      "sha256": "8e2766e661d3e28130e74b56fbcb6a4ae7d532a01f294bfbfb7836ea753daf3b"
+    },
+    {
+      "path": "evidence/experiments/R027/inputs/01-WEAPON-target1024.png",
+      "sha256": "47b747a501d5ea2550dc4386a73e95d7e3e02a5f0b160305fb44631ea109a258"
+    }
+  ],
+  "limits": "Guide only; local color and shape changed jointly; continuous projected center differs from discrete raster pixel center convention by halfpixel, no target recentering"
+}
