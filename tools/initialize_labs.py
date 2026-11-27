@@ -43,7 +43,8 @@ def initialize():
                'devlogs': folder + '/devlogs', 'devlog_web': folder + '/devlogs/index.html',
                'series': folder + '/devlogs/series.json'}
         if lab_id == 'layer':
-            row['legacy_batch'] = folder + '/devlogs/20261126-fb-threads'
+            row['post_metadata_root'] = folder + '/evidence/publications/LAYER-SERIES/posts'
+            row['article_layout'] = 'flat-post-files-v1'
             row['publication_register'] = folder + '/evidence/publications/DEVLOG-20261126/publication-status.json'
         rows.append(row)
         for leaf, description in {
@@ -61,13 +62,13 @@ def initialize():
             new(f'{folder}/evolution.jsonl', json.dumps({'event_id': f'{prefix}-EV-001', 'type': 'LAB_INITIALIZED',
                      'recorded_at_utc': datetime.now(timezone.utc).isoformat(), 'new_image_calls': 0,
                      'method_validation': 'NOT_RUN', 'authority': '../LAB_GOVERNANCE.md'}, ensure_ascii=False) + '\n')
-        new_json(f'{folder}/devlogs/series.json', {'schema_version': 1, 'lab_id': lab_id,
-                 'theme': theme, 'prefix': prefix, 'publication_dates_tracked': False,
-                 'post_urls_tracked': False, 'batches': ['20261126-fb-threads'] if lab_id == 'layer' else [],
+        new_json(f'{folder}/devlogs/series.json', {'schema_version': 2, 'lab_id': lab_id,
+                 'layout': 'flat-post-files-v1' if lab_id == 'layer' else 'empty-series-v1', 'theme': theme, 'prefix': prefix, 'publication_dates_tracked': False,
+                 'post_urls_tracked': False, 'entries': [],
                  'publication_authority': '../evidence/publications/DEVLOG-20261126/publication-status.json' if lab_id == 'layer' else None,
                  'new_entries': []})
         if lab_id == 'layer':
-            items = '<p><a href="20261126-fb-threads/index.html">開啟第 01～22 篇：文案、六張圖與發布紀錄</a></p>'
+            items = '<p>統一日誌由 tools/devlog_series.py 產生；每篇 TXT 與六張 PNG 同層。</p>'
             items += '<h2>下一批選題：尚未撰寫</h2><ol start="23">' + ''.join(f'<li>{html.escape(t)}</li>' for t in TOPICS) + '</ol>'
         else:
             items = '<p>此系列已建立初始目錄；尚未撰寫日誌或產生實驗結果。</p>'
@@ -106,13 +107,8 @@ def initialize():
              'post_id': None, 'theme': None, 'title': None, 'status': 'draft', 'production': 'NOT_WRITTEN',
              'facebook': None, 'threads': [], 'images': [], 'sources': [], 'published_platforms': []})
     new('shared/contracts/ARTIFACTS.md', '# 共用產物身分\n\n每項至少記 lab_id、experiment_id、attempt_id、相對路徑、SHA-256、用途、來源版本與轉換關係。圖層數、產圖呼叫數、完整候選格、獨立 PNG、方向動畫與使用者接受分開計數。模型未暴露的資訊記未知。\n')
-    for n, title in enumerate(TOPICS, 23):
-        folder = f'sprite-layer-lab/devlogs/L{n:03}_{title}'
-        new(f'{folder}/README.md', f'# L{n:03}：{title}\n\n大主題：2D 精靈圖研究｜分圖層生成實驗。\n\n狀態：DRAFT／NOT_WRITTEN。已建立選題位置，文稿與六張配圖尚未製作，不計入現有 22 篇成稿。來源規劃見 docs/後續研究與日誌規劃.md 的對應選題。\n')
-        new(f'{folder}/images/README.md', '# 配圖位置\n\n預計六張 1080×1350 PNG；尚未產生，沒有空白圖代替成果。封面須有系列大主題，實際研究圖與概念插畫分別標示。\n')
-        new_json(f'{folder}/post.json', {'schema_version': 1, 'lab_id': 'layer', 'post_id': f'L{n:03}',
-                 'theme': rows[0]['theme'], 'title': title, 'status': 'draft', 'production': 'NOT_WRITTEN',
-                 'source_plan': 'docs/後續研究與日誌規劃.md', 'images': [], 'published_platforms': []})
+    # Completed article directories are maintained by the series inventory.
+    # Re-running this initializer must never add README, metadata or images/ there.
     new_json('comparisons/CMP001/contract.json', {'schema_version': 1, 'experiment_id': 'CMP001',
              'status': 'DRAFT_NOT_EXECUTABLE', 'groups': [
                  {'id': 'L0', 'lab_id': 'layer', 'guide': '3D_COLOR', 'output': 'LAYERED'},

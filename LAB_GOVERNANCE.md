@@ -1,6 +1,6 @@
 # Sprite Lab 多系列實驗與日誌規範
 
-文件 ID：SPRITE-LAB-GOV-001｜版本 1.0｜2026-11-27｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
+文件 ID：SPRITE-LAB-GOV-001｜版本 1.1｜2026-11-27｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
 
 本文件管理跨 Lab 分工、命名、來源、日誌與檢視政策。各 Lab 的 METHOD、實驗契約及凍結證據繼續管各自方法；建立目錄不代表方法已驗證。實際目錄與大主題唯一索引為 [lab-registry.json](lab-registry.json)。
 
@@ -33,7 +33,9 @@
 
 發布狀態只依使用者確認；不追蹤發布時間及貼文連結。01～06 已確認 Facebook、Threads 均已發布。本機統一格式不代表線上貼文已同步，修訂前素材由 Git 及遷移收據可追溯。
 
-現有 01～22 篇歸 layer，保留篇序與主題資料夾名稱；素材包改放 sprite-layer-lab/devlogs/20261126-fb-threads。舊根目錄入口初期留轉址，後依使用者指示刪除；現行入口為 layer/devlogs/index.html，歷史紀錄仍描述當時路徑。新 layer 選題擬 L023～L033，其餘系列各自從 001 起。
+layer 的 L001～L033 統一放在 sprite-layer-lab/devlogs，各篇採 Lnnn_主題資料夾。每篇資料夾只放發文內容.txt 與六張 PNG，圖片與文章同層，不設 images 子資料夾。系列只保留 devlogs/index.html 一份閱讀網頁。其他 Lab 日誌仍各自獨立、從 001 起。
+
+series.json 管篇號及路徑；來源、審查與製作 metadata 放 evidence/publications/LAYER-SERIES/posts/Lnnn，不混入發文資料夾。現行刷新工具為根目錄 tools/devlog_series.py，只讀 TXT、PNG 與既有發布 ledger，生成網頁、目錄及狀態投影；不改文圖。舊 20261126-fb-threads 已整合移除，原批次輔助檔以 .snapshot 封存於 evidence，見 [ADR-002](docs/decisions/ADR-002-flat-layer-devlogs.md) 及 [MLAB-002](docs/migrations/MLAB-002/WORKFLOW.md)。歷史證據繼續描述當時路徑。
 
 人手 TXT 是目前可複製文案來源。狀態同步不回寫 TXT，不重設作者基準；舊產生器尚未採納的手改須被重建保護攔住。固定 hashtag 沿用使用者稿件，不因套系列主題而改寫正文、作者改字或 hashtags。
 

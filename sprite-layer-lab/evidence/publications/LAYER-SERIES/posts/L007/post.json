@@ -1,0 +1,161 @@
+{
+  "number": 7,
+  "title": "看起來變短的手臂，可能只是換了角度",
+  "folder": "devlogs/L007_看起來變短的手臂_可能只是換了角度",
+  "status": "draft",
+  "release_state": "NOT_PUBLISHED",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n看起來變短的手臂，可能只是換了角度\n\n看 2D 人物時，一條手臂朝鏡頭伸過來，畫面上的長度本來就會變短。這次和 AI 做精靈圖，我也把這個問題放進檢查流程。\n\n如果一律拿平面距離去量，再要求模型把每一條手臂補成一樣長，反而可能把透視修壞。尤其身體轉成斜側面後，上臂、前臂和劍都不會保持同一個投影長度。\n\n我想做的是用共同三維姿勢與相機，先估計這個角度應該看到多少，再跟實際人物圖比。線性代數能提供投影關係，但單看一張圖，並不能唯一還原藏住的肢體長度。\n\n所以這裡保留了界線：有幾何參考，就能更有依據地看偏差；不能因此宣稱，已經從 AI 圖裡完整重建出正確的人體骨架。\n\n這個區分讓我少了一個錯誤目標：不是把畫面上的長度都拉成相同，而是看它是否符合當下的姿勢和視角。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #角色透視 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n看起來變短的手臂，可能只是換了角度\n\n和 AI 做角色時，手臂看起來短，不一定是手臂真的短。朝鏡頭伸的肢體，本來就會縮短它在平面上的投影。",
+    "2/3 我改用共同三維姿勢和相機去看預期投影，再比真正的 2D 圖。不能只量平面距離，就把所有手臂都拉成一樣長。",
+    "3/3 線代能幫忙建立投影關係，但單張圖無法唯一還原隱藏肢體。這次並沒有完成完整的 2D 人體骨架重建。 #角色透視"
+  ],
+  "concept": "perspective",
+  "problem": "把平面距離當骨長，可能誤修正常的投影縮短。",
+  "change": "先看三維姿勢與相機，再比較二維觀測。",
+  "remaining": "單視圖隱藏肢體沒有唯一解；完整骨架重建未完成。",
+  "steps": [
+    [
+      "固定幾何",
+      "先保留共同骨長與姿勢。"
+    ],
+    [
+      "計算投影",
+      "看該角度下的預期平面長度。"
+    ],
+    [
+      "保留未知",
+      "被遮住的部分不能憑空認證。"
+    ]
+  ],
+  "lesson": [
+    "投影長度不是骨長。",
+    "視角不同，平面長度會變。",
+    "有參考，不代表已唯一還原。"
+  ],
+  "evidence": [
+    {
+      "path": "evidence/experiments/R004/variants/V05/renders/NW/F05/complete-right-arm-sword.png",
+      "kind": "GEOMETRY_GUIDE",
+      "label": "完整右臂與劍／無遮擋",
+      "source_version": "R004-G3D-V05",
+      "direction": "NW",
+      "frame": "F05"
+    },
+    {
+      "path": "evidence/experiments/R004/variants/V05/renders/SE/F05/complete-right-arm-sword.png",
+      "kind": "GEOMETRY_GUIDE",
+      "label": "完整右臂與劍／無遮擋",
+      "source_version": "R004-G3D-V05",
+      "direction": "SE",
+      "frame": "F05"
+    }
+  ],
+  "source_rounds": [
+    "R004",
+    "R005",
+    "R014"
+  ],
+  "counts": {
+    "facebook_characters": 407,
+    "threads_characters": [
+      93,
+      56,
+      58
+    ]
+  },
+  "editorial_thread_ceiling": 420,
+  "source_receipts": [
+    {
+      "path": "evidence/experiments/R004/00_README.md",
+      "sha256": "c51601bb576df4514e338312ed5293e7d8ffe5edd600acdeee7c4e51d3de7cdc",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R004/outcome.json",
+      "sha256": "1eca798c7333a499b49bca6976d494a774c79234b77008de67701ebc2ac9b945",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R005/00_README.md",
+      "sha256": "01aaf810fbc9a1b3a4722170d18b709c7c1a78b627d809b99ed3bea24902bbe8",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R005/WORKFLOW.md",
+      "sha256": "ba472c61f9c85afdba376d25438c6da2811bfb3591081215d877427edddbb245",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R005/ASSESSMENT.md",
+      "sha256": "8102019f28a0fd96795d491fdb4f2a46a9517a6d20dcf879bc116ec00b67b505",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R014/00_README.md",
+      "sha256": "73ccfa315c325cfbf0545566beb2d0a325ddac752dd417bf829dd03b2f51b9f4",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R014/WORKFLOW.md",
+      "sha256": "c03cf4e3ffa8ff82c7b540324875c467a9ae9e4e27d1b1d66445ad6a47282348",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R014/STATISTICS.md",
+      "sha256": "c25a6049046c4a93c7a9ca2e73992d0f5a238ab4a09cbd81d7b5740b18e8f031",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R014/ASSESSMENT.md",
+      "sha256": "5959d6c0517b3a156418df12cd39c037ae36986e9dcc6498c6af4ca6d139d9a3",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R014/outcome.json",
+      "sha256": "3cb9dec08b811c0ecbf9fb5c6103359fd86521bf0fb8c4459939019a705e7f0c",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab layer",
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "post_id": "L007",
+  "source_job": "evidence/publications/DEVLOG-20261126",
+  "production": "COMPLETE_DRAFT",
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "ad0443fad9686478a7a9123572ca99fe8b74b4464541bf1100d401e88d57e8b7"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "4b16b21ad0e2cd48dcaa44fbe8b27b28f98e650c8b3f262d0546c2809f9d8b79"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "281410728586e61087d7ed0617f514970f1dcd54667499e8c56b5fb10a83b9fa"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "c37527eb2f829a6eb905798080d0ea2ef22de554e721c9e558e4cd80f8f1e77e"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "b7b1107714f6445febe88c4a4021d7e9905c18299e48b23dfcee79d1a6b67bfd"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "3c585d751be646be682dd2ab0d113ac0ac61713790556f4f8ce1167fe9a4f0b5"
+    }
+  ],
+  "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
+  "published_platforms": [],
+  "publication_evidence": null
+}

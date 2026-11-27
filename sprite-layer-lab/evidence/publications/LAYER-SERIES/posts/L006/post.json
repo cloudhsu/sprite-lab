@@ -1,0 +1,140 @@
+{
+  "number": 6,
+  "title": "八個方向，先從同一個三維動作開始",
+  "folder": "devlogs/L006_八個方向_先從同一個三維動作開始",
+  "status": "published",
+  "release_state": "OWNER_REPORTED_PUBLISHED",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n八個方向，先從同一個三維動作開始\n\n如果八個方向都各自描述一次姿勢，最後很難確認它們是不是在做同一個動作。\n\n因此，我請 AI 先把共同的三維人體、劍和動作建立起來，再用不同方位去看它。平面上看到的色塊、線稿和遮擋，都有同一個姿勢來源，才比較有辦法互相比。\n\n這些色塊不是完成的人物美術。它們比較像一把尺：幫忙看肩、肘、腕、劍尖與腳的位置，也讓我能從別的角度確認一個彎曲是不是合理。\n\n後續正式人物仍然由產圖模型繪製，不能把色塊直接當成最後的 2D 圖。模型畫出來的輪廓可能偏掉，所以還要把實際人物圖拿回來比對。\n\n我想保留的是共同基準，而不是讓八個方向各自長出一套解釋。這一步讓後面的討論比較具體，但沒有讓生成結果自動正確。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #3D輔助2D #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n八個方向，先從同一個三維動作開始\n\n和 AI 做八方向角色，我後來先建立同一個三維動作，再換鏡頭方位。這樣各方向的肩、手、劍和腳，才有共同的比較基準。",
+    "2/3 三維色塊與線稿是導引，不是完成美術。正式 2D 人物還是另外產圖，再比對它有沒有保住原來的姿勢與遮擋。",
+    "3/3 共同基準讓問題容易討論，卻不能保證模型照著畫。圖中有導引與開發試作，兩者的用途分開看。 #3D輔助2D"
+  ],
+  "concept": "perspective",
+  "problem": "各方向分別描述，容易變成各自一套動作。",
+  "change": "同一個三維姿勢，從不同方位投影成導引。",
+  "remaining": "共同幾何不是完成美術，也不是生成保證。",
+  "steps": [
+    [
+      "共同姿勢",
+      "同一人體、劍與動作相位。"
+    ],
+    [
+      "換觀察角度",
+      "輸出色塊、線稿及深度。"
+    ],
+    [
+      "回看人物圖",
+      "比較真正產出的輪廓與位置。"
+    ]
+  ],
+  "lesson": [
+    "先共用動作，再換視角。",
+    "幾何導引與完成圖分開。",
+    "比對的是實際像素。"
+  ],
+  "evidence": [
+    {
+      "path": "evidence/experiments/R004/variants/V05/renders/NW/F05/color-shading.png",
+      "kind": "GEOMETRY_GUIDE",
+      "label": "保留的開發試作",
+      "source_version": "R004-G3D-V05",
+      "direction": "NW",
+      "frame": "F05"
+    },
+    {
+      "path": "evidence/experiments/R004/variants/V05/renders/SE/F05/lineart.png",
+      "kind": "GEOMETRY_GUIDE",
+      "label": "線稿／幾何邊界",
+      "source_version": "R004-G3D-V05",
+      "direction": "SE",
+      "frame": "F05"
+    }
+  ],
+  "source_rounds": [
+    "R004",
+    "R005"
+  ],
+  "counts": {
+    "facebook_characters": 390,
+    "threads_characters": [
+      99,
+      55,
+      55
+    ]
+  },
+  "editorial_thread_ceiling": 420,
+  "source_receipts": [
+    {
+      "path": "evidence/experiments/R004/00_README.md",
+      "sha256": "c51601bb576df4514e338312ed5293e7d8ffe5edd600acdeee7c4e51d3de7cdc",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R004/outcome.json",
+      "sha256": "1eca798c7333a499b49bca6976d494a774c79234b77008de67701ebc2ac9b945",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R005/00_README.md",
+      "sha256": "01aaf810fbc9a1b3a4722170d18b709c7c1a78b627d809b99ed3bea24902bbe8",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R005/WORKFLOW.md",
+      "sha256": "ba472c61f9c85afdba376d25438c6da2811bfb3591081215d877427edddbb245",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R005/ASSESSMENT.md",
+      "sha256": "8102019f28a0fd96795d491fdb4f2a46a9517a6d20dcf879bc116ec00b67b505",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab layer",
+  "publication_evidence": "PUB-004",
+  "published_platforms": [
+    "facebook",
+    "threads"
+  ],
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "local_format_revision": "FMT-001",
+  "online_revision_sync": "NOT_PERFORMED",
+  "post_id": "L006",
+  "source_job": "evidence/publications/DEVLOG-20261126",
+  "production": "COMPLETE_DRAFT",
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "f907980a097aec7f3fe4c211bc4fa76fd56f33848bdf382103930097ba213463"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "73407af856b286dbdca2029e1145177ec997335e9d61006a59a0154e353e49f0"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "3c8855c74fe46fc0589137697c7b9689b00a00442ad60262767f9f67dfa8078b"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "908ceda70b90abaafbb1c0d527e8e6646d89ac61db36f68923be859e9c2aca54"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "a6f0007cc47e048d42965cf955f439e070d12c103bb1c65f2e87dfc67a65bdb2"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "4d33c5fe34ec8c2b2caeb3119e86704a66b842e22ac41b99308eae86ae7664cf"
+    }
+  ],
+  "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json"
+}

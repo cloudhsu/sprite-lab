@@ -29,23 +29,12 @@ def validate(root):
         for line in evolution.read_text(encoding='utf-8').splitlines():
             if line.strip():
                 json.loads(line)
-        if 'legacy_batch' in row:
-            batch = root / row['legacy_batch']
-            manifest = json.loads((batch / 'manifest.json').read_text(encoding='utf-8'))
-            if manifest['topics'] != len(manifest['stories']):
-                issues.append('Topic count drift')
-            heading = '【' + row['theme'] + '】'
-            for story in manifest['stories']:
-                text = (batch / story['folder'] / '發文內容.txt').read_text(encoding='utf-8-sig')
-                if not text.startswith(heading + '\n') or '1/3 ' + heading + '\n' not in text:
-                    issues.append('Missing series heading: ' + str(story['number']))
-                if len(list((batch / story['folder']).glob('*.png'))) != 6:
-                    issues.append('Expected six cards: ' + str(story['number']))
-            for line in (batch / 'SHA256SUMS').read_text(encoding='utf-8').splitlines():
-                digest, name = line.split('  ', 1)
-                import hashlib
-                if hashlib.sha256((batch / name).read_bytes()).hexdigest() != digest:
-                    issues.append('Checksum mismatch: ' + name)
+        if series.get('layout') == 'flat-post-files-v1':
+            from devlog_series import sync
+            try:
+                sync(root, row['id'], check=True)
+            except (ValueError, OSError, KeyError) as error:
+                issues.append(str(error))
     contract = json.loads((root / 'comparisons/CMP001/contract.json').read_text(encoding='utf-8'))
     expected = len(contract['groups']) * len(contract['directions']) * len(contract['frames']) * contract['repetitions']
     if expected != contract['planned_complete_candidates'] or contract['actual_image_calls'] != 0:

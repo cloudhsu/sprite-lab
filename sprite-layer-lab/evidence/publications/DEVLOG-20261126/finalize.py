@@ -1,3 +1,4 @@
+raise SystemExit('Historical batch initializer retired by MLAB-002. Refresh current TXT/PNG reader with python tools/devlog_series.py from repository root. No articles or images changed.')
 from pathlib import Path
 from datetime import datetime,timezone
 import json,hashlib,zipfile,csv

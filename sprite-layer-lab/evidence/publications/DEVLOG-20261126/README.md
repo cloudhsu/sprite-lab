@@ -1,5 +1,7 @@
 # 近期精靈圖實驗日誌：Facebook／Threads素材包
 
+2026-11-27 MLAB-002 當前入口：01～33 已統一為 devlogs/L001_主題～L033_主題，TXT 與六張 PNG 同層，唯一網頁 devlogs/index.html。日常更新於倉庫根目錄執行 `python tools/devlog_series.py`。原 build/compile/prepare/finalize 初始化寫入入口退役；package/sync 轉呼叫共同刷新。下文保留各次歷史狀態與路徑，不能作目前輸出設定。
+
 2026-11-27 MLAB-001：依使用者指示，素材包歸入 `sprite-layer-lab/devlogs/20261126-fb-threads`；系列入口是 `sprite-layer-lab/devlogs/index.html`。22 篇 FB／Threads 主文及 22 張封面皆加「2D 精靈圖研究｜分圖層生成實驗」，包含已發布的本機素材；正文、hashtags 與其餘 110 圖保留。01～06 雙平台發布狀態不變，本機修訂不代表線上貼文已更新。現行組織規範見根目錄 LAB_GOVERNANCE.md；下方較早的輸出位置與狀態描述維持歷史語意。
 
 單獨重繪封面：在 layer 目錄執行 `node evidence/publications/DEVLOG-20261126/render-cards.mjs --page=1`。先確認本機 8765 與 QA 9228 已就緒。日誌元件直接由 HTML 來源重繪，沒有新增 AI 角色圖呼叫。

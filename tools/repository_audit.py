@@ -17,7 +17,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 APP = ROOT / 'sprite-layer-lab'
-DIARY = ROOT / 'sprite-layer-lab/devlogs/20261126-fb-threads'
+DIARY = ROOT / next(row['devlogs'] for row in json.loads((ROOT / 'lab-registry.json').read_text(encoding='utf-8'))['labs'] if row['id'] == 'layer')
 
 
 def git(*args: str) -> bytes:
@@ -31,6 +31,7 @@ def paths(*args: str) -> list[str]:
 def audit(output: Path | None, verify_index: bool) -> dict:
     candidates = paths('ls-files', '--cached', '--others', '--exclude-standard')
     candidates = [p for p in candidates if output is None or (ROOT / p).resolve() != output]
+    candidates = [p for p in candidates if (ROOT / p).is_file()]
     excluded = paths('ls-files', '--others', '--ignored', '--exclude-standard')
     hashes: dict[str, str] = {}
     blobs: dict[str, str] = {}
@@ -46,6 +47,8 @@ def audit(output: Path | None, verify_index: bool) -> dict:
     text_extensions = {'.json', '.jsonl', '.txt', '.md', '.py', '.js', '.mjs', '.html', '.yaml', '.yml', '.csv', '.ps1'}
     for name in candidates:
         file = ROOT / name
+        if not file.is_file():
+            continue  # A tracked path can be deleted during a staged migration.
         data = file.read_bytes()
         size = len(data)
         digest = hashlib.sha256(data).hexdigest()
@@ -107,7 +110,8 @@ def audit(output: Path | None, verify_index: bool) -> dict:
     topic_folders = sorted(p for p in DIARY.iterdir() if p.is_dir())
     diary_counts = {'topics': len(topic_folders), 'texts': len(list(DIARY.glob('*/發文內容.txt'))),
                     'pngs': len(list(DIARY.glob('*/*.png'))), 'files': sum(p.is_file() for p in DIARY.rglob('*'))}
-    diary_ok = (all(diary_counts[key] == count for key, count in {'topics': 22, 'texts': 22, 'pngs': 132}.items())
+    expected_topics = len(json.loads((DIARY / 'series.json').read_text(encoding='utf-8'))['entries'])
+    diary_ok = (all(diary_counts[key] == count for key, count in {'topics': expected_topics, 'texts': expected_topics, 'pngs': expected_topics * 6}.items())
                 and diary_entries == diary_counts['files'] - 1 and not diary_failures)
 
     required = [p.relative_to(ROOT).as_posix() for folder in [APP / 'evidence', DIARY]

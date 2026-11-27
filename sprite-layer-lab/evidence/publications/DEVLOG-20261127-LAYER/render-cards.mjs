@@ -7,7 +7,7 @@ const run=Date.now(),{call,close}=await openPage('http://127.0.0.1:8765/'+base+'
 try{
  await call('Emulation.setDeviceMetricsOverride',{width:1080,height:1350,deviceScaleFactor:1,mobile:false});
  for(const story of selected){
-  const destination=path.resolve(story.folder,'images');if(!destination.startsWith(path.resolve('devlogs')+path.sep))throw Error('Invalid destination');
+  const destination=path.resolve(story.folder);if(!destination.startsWith(path.resolve('devlogs')+path.sep))throw Error('Invalid destination');
   fs.mkdirSync(destination,{recursive:true});
   for(let page=1;page<=6;page++){
    const result=await call('Runtime.evaluate',{expression:`window.renderSocialCard(${story.number},${page})`,awaitPromise:true,returnByValue:true});if(result.exceptionDetails)throw Error(JSON.stringify(result.exceptionDetails));const row=result.result.value;

@@ -22,6 +22,8 @@ def protect_owner_copy(file, wanted, prior_hash):
 
 
 def build(write=False):
+    if write:
+        raise SystemExit('Historical batch --write retired by MLAB-002; preserve owner TXT and historical receipts. Refresh with python tools/devlog_series.py from repository root.')
     THEME = next(x for x in READ(ROOT / 'lab-registry.json')['labs'] if x['id'] == 'layer')['theme']
     old = READ(APP / 'evidence/publications/DEVLOG-20261126/stories.json')
     old_stories = {s['number']: s for s in old['stories']}
@@ -48,7 +50,9 @@ def build(write=False):
     owner_before = subprocess.check_output(['git', 'show', '11bd99d:實驗日誌_FB_Threads_20261126/05_手臂有移動_還不等於真的在揮劍/發文內容.txt'], cwd=ROOT)
     owner_after = subprocess.check_output(['git', 'show', 'bdb9339:實驗日誌_FB_Threads_20261126/05_手臂有移動_還不等於真的在揮劍/發文內容.txt'], cwd=ROOT)
     assert owner_after.replace('目前還是試作動畫'.encode(), '這還是試作動畫'.encode(), 1) == owner_before
-    drafts = {int(p.parent.name[1:4]): p.parent for p in (APP / 'devlogs').glob('L???_*/post.json')}
+    private = APP / 'evidence/publications/LAYER-SERIES/posts'
+    metadata = {int(p.parent.name[1:]): p for p in private.glob('L???/post.json') if 23 <= int(p.parent.name[1:]) <= 33}
+    drafts = {n: APP / READ(p)['folder'] for n, p in metadata.items()}
     assert set(drafts) == set(range(23, 34))
     stories = []
     source_rows = {}
@@ -57,7 +61,7 @@ def build(write=False):
 
     def add(number, body, threads, **meta):
         folder = drafts[number]
-        title = READ(folder / 'post.json')['title']
+        title = READ(metadata[number])['title']
         header = '【' + THEME + '】'
         common = ['獨立遊戲', '遊戲開發', '開發日誌', 'Claude', 'Codex', 'AI協作', 'AIAgent']
         tags = common[:3] + ([meta['tag']] if meta['tag'] not in common else []) + common[3:]
@@ -98,7 +102,7 @@ def build(write=False):
         protect_owner_copy(file, b'\xef\xbb\xbf' + text.encode('utf-8'), prior.get(file.relative_to(APP).as_posix()))
         if write:
             file.write_bytes(b'\xef\xbb\xbf' + text.encode('utf-8'))
-            (folder / 'post.json').write_text(json.dumps(story, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+            metadata[number].write_text(json.dumps({**READ(metadata[number]), **story}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         stories.append(story)
 
     for module in ['posts_a', 'posts_b', 'posts_c']:

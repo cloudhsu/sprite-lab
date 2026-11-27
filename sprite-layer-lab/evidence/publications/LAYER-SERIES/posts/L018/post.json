@@ -1,0 +1,142 @@
+{
+  "number": 18,
+  "title": "照三維肩點貼，甲片卻跑到後頸",
+  "folder": "devlogs/L018_照三維肩點貼_甲片卻跑到後頸",
+  "status": "draft",
+  "release_state": "NOT_PUBLISHED",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n照三維肩點貼，甲片卻跑到後頸\n\n我和 AI 修肩甲時，又碰到一個很有代表性的問題：把新甲貼回三維肩點，成圖卻多出一片貼在後頸的金屬。\n\n原本的近肩與遠肩都還在，新甲又出現在另一個位置，就變成了第三片甲。這表示三維基準和實際人物圖之間，已經存在不能忽略的形狀與位置差異。\n\n後來改以實圖裡看得到的小遠甲和袖根作定位，完整的新來源仍保存，但讓原本的頭髮、頸部和軀幹遮住它大部分。這才把雙遠甲和後頸第三片的問題收回來。\n\n另一個方向也曾把甲片產在錯側。整片平移能把位置拉近，卻修不了朝外的連接帶，最後需要換成正確側的參考再產。\n\n這次讓我更清楚，三維是共同基準，但不能壓過實際畫面。位置對準、朝向合理和遮擋自然，是要分開處理的事。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #角色美術 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n照三維肩點貼，甲片卻跑到後頸\n\n和 AI 修肩甲時，按三維肩點貼回去，竟讓人物多出一片後頸金屬。原本兩肩都還在，新片卻成了第三片。",
+    "2/3 後來改對照實圖的遠甲與袖根，把完整新片放回實際位置，讓髮、頸和身體遮住大部，才消掉重複肩甲。另一側若來源朝向已錯，單純平移仍不夠。",
+    "3/3 三維基準、實圖定位與部件朝向要分開核對。這次修掉定位問題，局部墨線仍待修。 #角色美術"
+  ],
+  "concept": "perspective",
+  "problem": "新甲照幾何肩點貼，卻落到後頸並變成第三片。",
+  "change": "回到真正人物圖的遠甲與袖根登錄，再保留自然遮擋。",
+  "remaining": "平移只修位置，來源錯側與朝向仍需另處理。",
+  "steps": [
+    [
+      "找實際肩位",
+      "看原圖甲面、衣領與袖根。"
+    ],
+    [
+      "移完整來源",
+      "保留整片，不扭局部來湊點。"
+    ],
+    [
+      "處理可見區",
+      "讓髮、頸和軀幹遮住遠肩。"
+    ]
+  ],
+  "lesson": [
+    "幾何正確不代表貼回就正確。",
+    "位置和朝向不能混為一談。",
+    "不能為了露出新甲而造第三肩。"
+  ],
+  "evidence": [
+    {
+      "path": "evidence/experiments/R016/composites/R016-NE-V001/NE-F03.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R016-NE-V001",
+      "direction": "NE",
+      "frame": "F03"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-NE-V004/NE-F03.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R016-NE-V004",
+      "direction": "NE",
+      "frame": "F03"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F05.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R016-V002",
+      "direction": "NW",
+      "frame": "F05"
+    }
+  ],
+  "source_rounds": [
+    "R016"
+  ],
+  "counts": {
+    "facebook_characters": 387,
+    "threads_characters": [
+      89,
+      69,
+      47
+    ]
+  },
+  "editorial_thread_ceiling": 420,
+  "source_receipts": [
+    {
+      "path": "evidence/experiments/R016/00_README.md",
+      "sha256": "fb5b07351d5159979cfc8642a2045c2973b2ba7a389d3f6722126da967905b7e",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/WORKFLOW.md",
+      "sha256": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/STATISTICS.md",
+      "sha256": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/ASSESSMENT.md",
+      "sha256": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/outcome.json",
+      "sha256": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab layer",
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "post_id": "L018",
+  "source_job": "evidence/publications/DEVLOG-20261126",
+  "production": "COMPLETE_DRAFT",
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "dbeaae0cba1325a70b6a7d89451d6a9e5b741844978d94afc89514f701d103bd"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "c7d1810e79a886e176a74ba168c9bf39af8be0eb22e8f7616d67c1de1ea73e51"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "ddcbe97d7f8b63c0776c01c2b836a9edbfb4dd655e8f294c24f4162afc8c7fa2"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "bd62ee1a4b593ca8ee5ee35c66885cebcc9003ab8baab4e5bf1981786bbd7a04"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "fbdfd0e178735649541cf2236d9525f9dc72ff88948b145616eaf07a75081bce"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "01a8847973b1fce9d4e81c47c438e34640d6a9b145bb8795ee838ffac2137f1e"
+    }
+  ],
+  "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
+  "published_platforms": [],
+  "publication_evidence": null
+}

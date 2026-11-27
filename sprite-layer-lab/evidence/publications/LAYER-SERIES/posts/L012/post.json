@@ -1,0 +1,155 @@
+{
+  "number": 12,
+  "title": "方形鞋子，到底是在哪一步變出來的",
+  "folder": "devlogs/L012_方形鞋子_到底是在哪一步變出來的",
+  "status": "draft",
+  "release_state": "NOT_PUBLISHED",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n方形鞋子，到底是在哪一步變出來的\n\n有一版人物圖的鞋子看起來很方，我當時懷疑是不是 3D 底層露了出來。\n\n這個懷疑很合理，因為流程裡確實有三維色塊做定位。我希望的做法，是用它記下貼圖座標，再在沒有 3D 底的新透明畫布上輸出正式成果。\n\n不過，後來和 AI 回查來源時，查到方形鞋輪廓已經存在於 AI 人物原圖。把成圖用純 2D 圖層重播，方鞋還在，所以不能把這次問題直接歸咎於最後漏掉底圖。\n\n這個差別會決定修哪裡。若是合成誤把導引帶進成品，就修輸出流程；若問題已經在生成來源，單純清掉底層並不會讓鞋子變好看。\n\n這次最有用的，是我還能從成圖追回來源。先查清楚錯誤在哪一層發生，再決定下一步，不用只靠最後那張圖猜。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #遊戲美術 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n方形鞋子，到底是在哪一步變出來的\n\n這次 AI 人物圖有一雙方形鞋，我原本懷疑是 3D 定位底層露出來。後來查來源，方形輪廓其實已在 AI 人物原圖裡。",
+    "2/3 用純 2D 圖層重播，方鞋仍存在。這表示單純清掉導引底層，不會解決來源本身的鞋型。要先分清楚是產圖問題，還是合成帶錯圖層。",
+    "3/3 能從成圖追回原圖，這次才有辦法把問題定位清楚。這是開發試作的查核，不是說三維導引永遠不會被模型畫進去。 #遊戲美術"
+  ],
+  "concept": "inspection",
+  "problem": "鞋子像方塊，先懷疑三維底層是否露出。",
+  "change": "回查 AI 原圖，並以純二維圖層重播。",
+  "remaining": "方鞋已在來源；清底圖不會自動修鞋型。",
+  "steps": [
+    [
+      "看正式圖",
+      "確認實際看見的方形輪廓。"
+    ],
+    [
+      "追回原圖",
+      "檢查來源是否已經方形。"
+    ],
+    [
+      "純二維重播",
+      "分辨來源問題與合成問題。"
+    ]
+  ],
+  "lesson": [
+    "先查來源，不先猜原因。",
+    "定位導引和正式RGB分開。",
+    "修對發生錯誤的那一步。"
+  ],
+  "evidence": [
+    {
+      "path": "evidence/experiments/R008/attempts/R008-NW-F05-BODY-A01/raw.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "真實AI BODY原圖／未校準",
+      "source_version": "R008-V002",
+      "direction": "NW",
+      "frame": "F05"
+    },
+    {
+      "path": "evidence/experiments/R009/checks/R008-V002-clean-canvas-replay.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "舊版清空3D重播／方靴仍在",
+      "source_version": "R009-V002",
+      "direction": "NW",
+      "frame": "F05"
+    }
+  ],
+  "source_rounds": [
+    "R008",
+    "R009"
+  ],
+  "counts": {
+    "facebook_characters": 384,
+    "threads_characters": [
+      100,
+      65,
+      61
+    ]
+  },
+  "editorial_thread_ceiling": 420,
+  "source_receipts": [
+    {
+      "path": "evidence/experiments/R008/00_README.md",
+      "sha256": "493133961467c61956bf075847829d18a58eca9db8ab2c53008dc8bd198d4fb2",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R008/WORKFLOW.md",
+      "sha256": "c3b9ef4b9858de51d576b39d6435b2850b015f62732210a5b7bbdcf95d556a63",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R008/STATISTICS.md",
+      "sha256": "40245816f6941d9da04418d9fff35be5d410b92276a41408f3bfc8653a8ca7bb",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R008/ASSESSMENT.md",
+      "sha256": "d99e316e60326c6c632f2c09cc776e1a7632fee3c047c6bfc2c76b81c9d8f11c",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R008/outcome.json",
+      "sha256": "4d8131eec4908afab256260f0537b13ef19bba37a75568dafd23f61573cb8d06",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R009/00_README.md",
+      "sha256": "632da097841f6b18a21d5b0ffa67c81eb2092038a5cca6b1490b9c720d50b5f6",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R009/WORKFLOW.md",
+      "sha256": "d7d5e84152b416434ae9b6f973858d4cc3012818c17ab3e69bce04156e2b0aca",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R009/STATISTICS.md",
+      "sha256": "a64beede8219d8df1ae9003edbc7e224133d7ad6482f478059d6f269264ad419",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R009/ASSESSMENT.md",
+      "sha256": "873eb599699b93d8d34c847ee001951c054bc977874fe9f005110730e1e9ed9e",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab layer",
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "post_id": "L012",
+  "source_job": "evidence/publications/DEVLOG-20261126",
+  "production": "COMPLETE_DRAFT",
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "cfe9afa38a7a70fdd6723e8e93cc9c743484aaf8c304753adba4f474fcde8385"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "e78ce230ddd3b1df0d9984bdd2ddd4f2287570a04d1d8142700ece3d0242198d"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "077d9736866afef9562b687ac03948ff37117f86d229cea1f607d3ffcc09d941"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "79322fa4f0551ea2e6a580d3cc42bc647e8d724beb704daf15cc9d0f85ace930"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "118f5f3d1ba43789d7890552239acf2c2d67cc44bab4c5d278e33a2ffbf772ff"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "f7840afed444d007270c5f9e4f9dccc97188eb163de9970b658fbd9ac14b3642"
+    }
+  ],
+  "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
+  "published_platforms": [],
+  "publication_evidence": null
+}

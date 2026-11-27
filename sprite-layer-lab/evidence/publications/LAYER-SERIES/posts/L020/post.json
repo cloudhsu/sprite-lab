@@ -1,0 +1,171 @@
+{
+  "number": 20,
+  "title": "為什麼連失敗版，也要一起留下來",
+  "folder": "devlogs/L020_為什麼連失敗版_也要一起留下來",
+  "status": "draft",
+  "release_state": "NOT_PUBLISHED",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n為什麼連失敗版，也要一起留下來\n\n這陣子的精靈圖實驗，我不只想留最後比較好看的那張。\n\n我要求 AI 把每一步怎麼做、送了什麼提示詞、用了哪些參考、產出哪些部件，以及後來為什麼改掉，都一起記下來。因為現在這張圖的問題，常常得回頭看前一版，才知道是在哪一步出現。\n\n例如方鞋已經在 AI 原圖裡，或新肩甲貼回去後變成第三片；如果只剩最後成圖，就很難分清楚是來源、定位還是疊序的錯。\n\n資料的管理也分開：目前採用的方法可以繼續調整，已經保存的實驗則保留當時的原圖與判讀。後來發現漏看，就補更正與關聯，不把舊紀錄改成好像當時已經知道答案。\n\n這些紀錄之後也能用來討論怎麼改進流程。不過，留下資料和已經證明方法普遍有效，是兩回事。現在先做到每次改動能追回去，才比較有條件談下一次怎麼做。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #實驗紀錄 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n為什麼連失敗版，也要一起留下來\n\n這陣子和 AI 做精靈圖，我要求不只留最好看的成圖。提示詞、參考、原圖、圖層、定位、失敗和更正都要保存，才能回頭找原因。",
+    "2/3 方鞋可能已在來源裡，第三片肩甲可能是定位和遮擋出了問題。只看最後一張，很難分得清。舊實驗保留當時的判讀，漏看就另補更正。",
+    "3/3 留下資料，是為了下次有依據地討論；不是把檔案存齊，就代表方法普遍有效。 #實驗紀錄"
+  ],
+  "concept": "records",
+  "problem": "只有最後一張，無法判斷錯誤從哪一步開始。",
+  "change": "原圖、提示詞、圖層、配方、判讀與更正一起留。",
+  "remaining": "資料保存完整，不等於方法已被普遍驗證。",
+  "steps": [
+    [
+      "留下當時來源",
+      "文字、圖與輸入順序可回查。"
+    ],
+    [
+      "留下每次選擇",
+      "為何採用、為何退回說清楚。"
+    ],
+    [
+      "另補更正",
+      "不把新發現倒寫成舊知識。"
+    ]
+  ],
+  "lesson": [
+    "失敗也有回查價值。",
+    "現在方法與歷史證據分開。",
+    "記錄不是成效證明。"
+  ],
+  "evidence": [
+    {
+      "path": "evidence/experiments/R009/composites/R009-V002/NW-F05.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R009-V002",
+      "direction": "NW",
+      "frame": "F05"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F05.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R016-V002",
+      "direction": "NW",
+      "frame": "F05"
+    }
+  ],
+  "source_rounds": [
+    "R009",
+    "R011",
+    "R016"
+  ],
+  "counts": {
+    "facebook_characters": 414,
+    "threads_characters": [
+      101,
+      64,
+      45
+    ]
+  },
+  "editorial_thread_ceiling": 420,
+  "source_receipts": [
+    {
+      "path": "evidence/experiments/R009/00_README.md",
+      "sha256": "632da097841f6b18a21d5b0ffa67c81eb2092038a5cca6b1490b9c720d50b5f6",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R009/WORKFLOW.md",
+      "sha256": "d7d5e84152b416434ae9b6f973858d4cc3012818c17ab3e69bce04156e2b0aca",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R009/STATISTICS.md",
+      "sha256": "a64beede8219d8df1ae9003edbc7e224133d7ad6482f478059d6f269264ad419",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R009/ASSESSMENT.md",
+      "sha256": "873eb599699b93d8d34c847ee001951c054bc977874fe9f005110730e1e9ed9e",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R011/00_README.md",
+      "sha256": "a5260af28eea06d9e3b40e51d008944dc95b97e1e6869a56c731127c7df19517",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R011/WORKFLOW.md",
+      "sha256": "d3c56f42cfb0b33daa51fe84a8dce85c6fa96d64fc28dd798a8b91ba8ea58166",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R011/outcome.json",
+      "sha256": "28a59713718642cb1874707b1c5c0e29731a66a63e67f45bd4c884c103a8c5e1",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/00_README.md",
+      "sha256": "fb5b07351d5159979cfc8642a2045c2973b2ba7a389d3f6722126da967905b7e",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/WORKFLOW.md",
+      "sha256": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/STATISTICS.md",
+      "sha256": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/ASSESSMENT.md",
+      "sha256": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/outcome.json",
+      "sha256": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab layer",
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "post_id": "L020",
+  "source_job": "evidence/publications/DEVLOG-20261126",
+  "production": "COMPLETE_DRAFT",
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "e2bdb7f2d412d02344a8eaa49de2b71e18a7748da163dceaa0163e80e8ed987e"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "242e14b54d1da0ab7fd932dc39c0b5c14b8963a13bd598b1218b176cb6c0d6cb"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "57fcfb445b0574f17757ce10114c67e212648fa828862ccfcd528cebb95df0a8"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "09f08ded6f6da456f598d14bd9ef7bd45fa7760977284834e766255bd0b734a5"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "1366c9841fb95ded655c6b59e040b01b26e054cffd1de554e07157a47c321d24"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "b2c45e4283eca39226711d3c5b38512af4eaeaebbfc43008b12256706bd9ebda"
+    }
+  ],
+  "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
+  "published_platforms": [],
+  "publication_evidence": null
+}

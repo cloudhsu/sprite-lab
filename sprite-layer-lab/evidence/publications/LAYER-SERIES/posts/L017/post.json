@@ -1,0 +1,160 @@
+{
+  "number": 17,
+  "title": "手臂不該把肩甲蓋掉",
+  "folder": "devlogs/L017_手臂不該把肩甲蓋掉",
+  "status": "draft",
+  "release_state": "NOT_PUBLISHED",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n手臂不該把肩甲蓋掉\n\n八方向做出來後，我又指出一個很明顯的接合問題：手臂和肩膀接不起來，而且袖子把肩甲蓋掉了。\n\n我希望試的是額外產出肩甲貼圖，放回近端袖根上面。這樣手臂從甲片下面伸出來，才比較像是同一個肩膀，而不是硬把兩塊圖碰在一起。\n\nAI 後來把新肩甲和短袖座分開處理，袖座在手臂下面，金屬甲在袖根上面。原有遮擋較合適的西向與西南向保留，其他方向再逐格檢查。\n\n這也不是單純把一片灰色圖全放最上層。頭髮、頸部和身體在不同角度仍然可能擋住它，舊甲清理太多又會挖掉衣料，過程中都真的出過問題。\n\n後來的接合有改善，但局部仍留下雙銀邊和墨線等畫風殘差。這次比較確定的，是肩甲與袖根的關係要明確，不能只要求手臂端點靠近肩膀。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #分層動畫 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n手臂不該把肩甲蓋掉\n\n八方向做出來後，我指出手臂和肩膀接不起來，袖子還把肩甲蓋掉。這次要 AI 試的是獨立肩甲貼圖，讓金屬蓋在近端袖根上。",
+    "2/3 新甲和短袖座分開：袖座在手臂下，金屬在袖根上。但髮、頸、身體仍要依視角遮住該遮的部分，不能一片灰甲永遠貼最前。",
+    "3/3 接合有改善，雙銀邊和墨線仍待修。圖層的重點不只拆開，而是把部件之間的關係排清楚。 #分層動畫"
+  ],
+  "concept": "layers",
+  "problem": "袖根蓋掉甲片，手臂和肩膀像兩個零件。",
+  "change": "短袖座在下，獨立金屬肩甲覆在近端袖根上。",
+  "remaining": "接合改善，雙銀邊、墨線與布面仍有待修。",
+  "steps": [
+    [
+      "保存完整甲",
+      "先留下完整新甲與袖座來源。"
+    ],
+    [
+      "安排關係",
+      "袖座在下、手臂居中、金屬覆袖。"
+    ],
+    [
+      "保護遮擋",
+      "頭髮、頸部和身體仍依視角在前。"
+    ]
+  ],
+  "lesson": [
+    "近端接合不只是點碰點。",
+    "肩甲不能被袖子吃掉。",
+    "新甲也不能永遠放最前。"
+  ],
+  "evidence": [
+    {
+      "path": "evidence/experiments/R015/composites/R015-V001/SE-F03.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R015-V001",
+      "direction": "SE",
+      "frame": "F03"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F03.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R016-V002",
+      "direction": "SE",
+      "frame": "F03"
+    }
+  ],
+  "source_rounds": [
+    "R015",
+    "R016"
+  ],
+  "counts": {
+    "facebook_characters": 386,
+    "threads_characters": [
+      93,
+      59,
+      50
+    ]
+  },
+  "editorial_thread_ceiling": 420,
+  "source_receipts": [
+    {
+      "path": "evidence/experiments/R015/00_README.md",
+      "sha256": "c07f5662d87342e890300db8bcfa6844cd81e85ba904d6e4ca70d590be34e2a7",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R015/WORKFLOW.md",
+      "sha256": "8977f26544663348f6dae9de01d15784f53a44f4ef600d2a2ee643b99a7cd7d5",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R015/STATISTICS.md",
+      "sha256": "96e0913aa1f3b5634e0644a49c7db4fdae594d820144d7b1ee62fddad41bcb8e",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R015/ASSESSMENT.md",
+      "sha256": "3e9fde0148346d2ba66da72819748d519efa7460a4cb6a40c36469fc89b5465f",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R015/outcome.json",
+      "sha256": "d0665dcfe04ead11bcd7544f5c4bf26e4fc47b3bf267531f55ddf6913477611d",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/00_README.md",
+      "sha256": "fb5b07351d5159979cfc8642a2045c2973b2ba7a389d3f6722126da967905b7e",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/WORKFLOW.md",
+      "sha256": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/STATISTICS.md",
+      "sha256": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/ASSESSMENT.md",
+      "sha256": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/outcome.json",
+      "sha256": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab layer",
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "post_id": "L017",
+  "source_job": "evidence/publications/DEVLOG-20261126",
+  "production": "COMPLETE_DRAFT",
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "7e2b53855634d2f4d724ab8e427c0f409c0cc27bd459a2dccf71b2820ee5b0d0"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "77e984666c3fe16b7d3054901935d2088094d61b8aab36b25a957b6d1786da23"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "0944464d616f092e83e4b23965866db246e3bde91069adcc22e6624495e0f68f"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "1edda7d635d9822005b47531dca3c717f77e21c21f10b9b6e9e9f2cb3a40fed0"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "cd6fab15368af5a8976a18ff60eddd0dc551267d2bb0295c530f758d7ffeece5"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "7a5870b2ab7c57f01a6a8186862c0a76e8415435eebbaf0a07152252df32b576"
+    }
+  ],
+  "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
+  "published_platforms": [],
+  "publication_evidence": null
+}

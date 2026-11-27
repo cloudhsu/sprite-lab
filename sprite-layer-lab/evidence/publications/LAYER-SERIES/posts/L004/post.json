@@ -1,0 +1,161 @@
+{
+  "number": 4,
+  "title": "換個方向，圖層順序也要跟著換",
+  "folder": "devlogs/L004_換個方向_圖層順序也要跟著換",
+  "status": "published",
+  "release_state": "OWNER_REPORTED_PUBLISHED",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n換個方向，圖層順序也要跟著換\n\n把人物拆成圖層後，還有一件事不能偷懶：前後順序不是整套角色共用一份就好。\n\n這次我和 AI 做白髮劍士，已討論的例子就很直接。角色朝左上時，持劍右臂有一部分在身體後；換成右下的對應姿勢，持劍側又可能在前面。如果仍然用同一個疊法，手臂和劍就會穿到奇怪的位置。\n\n因此，產圖先後和合成先後要分開。先產出完整手劍，並不表示最後一定把它放在最上面。最後的排序，還要看視角、軀幹轉向和當下的姿勢。\n\n後來的肩甲問題也再次提醒我，一個部件甚至可能要拆成可見與被遮住的片段。只靠方向名稱排好幾層，還不夠處理所有動作。\n\n我現在比較把疊序當成每格需要確認的關係，而不是一張角色設定好，後面全部照貼。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #分層動畫 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n換個方向，圖層順序也要跟著換\n\n和 AI 做八方向精靈圖後發現，圖層順序不能整套共用。朝左上時藏在身體後的持劍臂，轉到另一個方向，就可能需要放到前面。",
+    "2/3 先產哪個部件，和最後先貼哪個部件，是不同的事。完整手劍可以先生成，但合成時仍要依視角和姿勢決定哪一段可見。",
+    "3/3 這次的做法是逐方向、逐姿勢確認，而不是靠方向名稱保證整段動畫都排對。圖中是開發導引與試作。 #分層動畫"
+  ],
+  "concept": "perspective",
+  "problem": "同一張手劍，換視角後的前後關係會改變。",
+  "change": "把生成順序與合成順序分開管理。",
+  "remaining": "方向只是起點，軀幹轉動與局部遮擋仍要逐格看。",
+  "steps": [
+    [
+      "看方向",
+      "確認人物面向與鏡頭位置。"
+    ],
+    [
+      "看姿勢",
+      "確認軀幹轉動和肢體深度。"
+    ],
+    [
+      "排局部疊序",
+      "需要時拆出前景與後景片段。"
+    ]
+  ],
+  "lesson": [
+    "生成先後不是合成先後。",
+    "同方向也可能有局部變化。",
+    "三維關係要回到成圖核對。"
+  ],
+  "evidence": [
+    {
+      "path": "evidence/experiments/R004/variants/V05/renders/NW/F05/xray-complete.png",
+      "kind": "GEOMETRY_GUIDE",
+      "label": "半透明身體／完整手劍",
+      "source_version": "R004-G3D-V05",
+      "direction": "NW",
+      "frame": "F05"
+    },
+    {
+      "path": "evidence/experiments/R004/variants/V05/renders/SE/F05/xray-complete.png",
+      "kind": "GEOMETRY_GUIDE",
+      "label": "半透明身體／完整手劍",
+      "source_version": "R004-G3D-V05",
+      "direction": "SE",
+      "frame": "F05"
+    }
+  ],
+  "source_rounds": [
+    "R002",
+    "R004",
+    "R016"
+  ],
+  "counts": {
+    "facebook_characters": 382,
+    "threads_characters": [
+      99,
+      57,
+      55
+    ]
+  },
+  "editorial_thread_ceiling": 420,
+  "source_receipts": [
+    {
+      "path": "evidence/experiments/R002/00_README.md",
+      "sha256": "1d4e7d505cd0c84aeb4c3d178f4873725fe842326393801cb48b53dd87a3708d",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R002/outcome.json",
+      "sha256": "ebdbb6e4fa919b7713dc3d036fafa51517daac7f94762d8d46563c8e5be2d05b",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R004/00_README.md",
+      "sha256": "c51601bb576df4514e338312ed5293e7d8ffe5edd600acdeee7c4e51d3de7cdc",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R004/outcome.json",
+      "sha256": "1eca798c7333a499b49bca6976d494a774c79234b77008de67701ebc2ac9b945",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/00_README.md",
+      "sha256": "fb5b07351d5159979cfc8642a2045c2973b2ba7a389d3f6722126da967905b7e",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/WORKFLOW.md",
+      "sha256": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/STATISTICS.md",
+      "sha256": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/ASSESSMENT.md",
+      "sha256": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/outcome.json",
+      "sha256": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab layer",
+  "publication_evidence": "PUB-004",
+  "published_platforms": [
+    "facebook",
+    "threads"
+  ],
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "local_format_revision": "FMT-001",
+  "online_revision_sync": "NOT_PERFORMED",
+  "post_id": "L004",
+  "source_job": "evidence/publications/DEVLOG-20261126",
+  "production": "COMPLETE_DRAFT",
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "027617d9579290109c9ddc9aecb38f476cebc6f05f8f574137b878ed60125563"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "f999ecb1c1b6e5e1534434455b8fdb4749b9b512d861673085783965e79c81e5"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "773c889498284e7ebfba14d5b0a63ebb6e435735cd7ad7276a8424facd596f8b"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "8a4e674bebe188463868186a308ffd9a9bb8d4d7ac0e78e59307bb17acada659"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "4e0fdb2ac89df3bae741db262c05254a9024bb56e93ccf7075c01ba03629e7fa"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "1c08c89ce3dffa6cf1752fc0fcdae70f6ec36da136e9fb5cf44405147e5b6b09"
+    }
+  ],
+  "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json"
+}

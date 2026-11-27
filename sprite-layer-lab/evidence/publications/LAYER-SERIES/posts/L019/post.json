@@ -1,0 +1,134 @@
+{
+  "number": 19,
+  "title": "七次都有回圖，也不能算七次都成功",
+  "folder": "devlogs/L019_七次都有回圖_也不能算七次都成功",
+  "status": "draft",
+  "release_state": "NOT_PUBLISHED",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n七次都有回圖，也不能算七次都成功\n\n如果只問 AI 這次有沒有產出圖片，實驗看起來很容易變成一排綠燈。\n\n拿最近修肩甲的一輪來說，實際呼叫產圖七次，也取回七份對應的原圖。但最後選進成品來源的是六次，另一次因為肩甲錯側沒有採用。七次回圖，並不是七次美術都正確。\n\n過程還有一次存錯路徑，後來用保留的原始產物核對追回，沒有為了這個交付問題再產一張。它和角色畫錯，是不同種類的失敗。\n\n所以我要求把帳分開：有沒有回圖、來源有沒有採用、程式查出什麼、AI 審查發現什麼，以及我實際看到了哪些問題。合成重播相同，只能證明來源和配方能還原，不代表人體與畫風已通過。\n\n這輪確實改善肩臂接合，但東北方向的雙銀邊、西北方向的局部墨線仍留著。數字要能說清楚是哪一種成功，才值得拿來看下一步。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #實驗紀錄 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n七次都有回圖，也不能算七次都成功\n\n最近和 AI 修肩甲的一輪，產圖呼叫七次、取回七份原圖，但最後採用六次來源，另一次錯側未選。回圖率不是美術正確率。",
+    "2/3 另外有一次存錯路徑，用保留的原始產物核對追回，沒有重產。這是交付問題，和人物畫錯不能算成同一種失敗。",
+    "3/3 我把回圖、採用、機器檢查、AI 審查與自己看到的缺陷分開記。接合改善了，雙銀邊和局部墨線仍待修，不能寫成七次全對。 #實驗紀錄"
+  ],
+  "concept": "records",
+  "problem": "只看有沒有回圖，會把不同種類的問題混成一個成功率。",
+  "change": "把工具回圖、來源採用、程式旗標與人工發現分帳。",
+  "remaining": "接合改善仍有雙銀邊與墨線；不能宣稱美術全過。",
+  "steps": [
+    [
+      "回圖帳",
+      "是否取回對應的原始產物。"
+    ],
+    [
+      "採用帳",
+      "哪個來源真的進入選版。"
+    ],
+    [
+      "品質帳",
+      "機器、AI與真人的發現分開。"
+    ]
+  ],
+  "lesson": [
+    "回圖不是美術通過。",
+    "交付錯誤不是解剖錯誤。",
+    "同樣一個數字，要先講清楚單位。"
+  ],
+  "evidence": [
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F03.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R016-V002",
+      "direction": "NE",
+      "frame": "F03"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F05.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R016-V002",
+      "direction": "NW",
+      "frame": "F05"
+    }
+  ],
+  "source_rounds": [
+    "R016"
+  ],
+  "counts": {
+    "facebook_characters": 411,
+    "threads_characters": [
+      99,
+      54,
+      67
+    ]
+  },
+  "editorial_thread_ceiling": 420,
+  "source_receipts": [
+    {
+      "path": "evidence/experiments/R016/00_README.md",
+      "sha256": "fb5b07351d5159979cfc8642a2045c2973b2ba7a389d3f6722126da967905b7e",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/WORKFLOW.md",
+      "sha256": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/STATISTICS.md",
+      "sha256": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/ASSESSMENT.md",
+      "sha256": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/outcome.json",
+      "sha256": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab layer",
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "post_id": "L019",
+  "source_job": "evidence/publications/DEVLOG-20261126",
+  "production": "COMPLETE_DRAFT",
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "4863ad4799dac232b0b7b87236be96c77b61d32ffcc0c378b5b2365e47240996"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "a4c9b2d562bb6087d2e5870d709a2025965f425bdffa1bc095564a5cc729fcd0"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "67643b80c3fb53f46737b2ecc8da8f67c4efd956fc9b31f807ab75e60b292657"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "65880f45fc474bb52d85f740af341a7dee37e172fdcb691ceb46f7dde4a20b7e"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "10e10e21ea17d2899471919e3462b3a5857c02bd6d4eec63c379108004c1c67e"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "99d93ccfcdc00da27a518b056fe8e4b4d01294f10a959eb263a81291311658a9"
+    }
+  ],
+  "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
+  "published_platforms": [],
+  "publication_evidence": null
+}

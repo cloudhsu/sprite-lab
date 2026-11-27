@@ -1,0 +1,172 @@
+{
+  "number": 5,
+  "title": "手臂有移動，還不等於真的在揮劍",
+  "folder": "devlogs/L005_手臂有移動_還不等於真的在揮劍",
+  "status": "published",
+  "release_state": "OWNER_REPORTED_PUBLISHED",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n手臂有移動，還不等於真的在揮劍\n\n前面的分層試作做出來後，我指出了一個更根本的問題：看得到手臂和劍換位置，卻還沒有一段像樣的揮砍。\n\n所以在繼續讓 AI 產圖之前，我先把動作本身說清楚。從平常持劍開始，接著抬肘蓄力、舉劍過頭、前踏出劍、主斬、隨揮，再收回到站姿。每格要有自己的動作要點，組在一起才是一串動作。\n\n這裡不能只移動拿劍的手。揮劍時身體會轉、重心會換，腳也會跟著前踩或形成弓步。如果身體和腳一直固定，只有劍在空中換位置，就少了出力的感覺。\n\n後來改用共同的姿勢導引，才有辦法讓不同方向沿著同樣的相位做。先定義每格在做什麼，比先湊齊幾張人物圖更有用。\n\n目前還是試作動畫，收勢銜接和個別部位都保留待修，但至少要先讓動作有主題。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #角色動畫 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n手臂有移動，還不等於真的在揮劍\n\n前期和 AI 做分層精靈圖，我指出過一個問題：手和劍雖然換了位置，卻還看不出真正的揮砍。",
+    "2/3 後來先把相位排清楚：持劍、蓄力、過頭、前踏、主斬、隨揮、回收、回站姿。身體轉向、重心和腳步也要跟著變，不能只有手臂動。",
+    "3/3 我想先讓每格有動作要點，再談它由哪些圖層組成。這是開發試作的流程調整，收勢銜接仍有待修。 #角色動畫"
+  ],
+  "concept": "perspective",
+  "problem": "只有手臂位移，身體和腳沒有跟著出力。",
+  "change": "先定義八個相位，再讓圖層表達每格動作。",
+  "remaining": "有動作主題後，收勢與節奏仍需連播檢查。",
+  "steps": [
+    [
+      "準備",
+      "持劍、抬肘、舉劍過頭。"
+    ],
+    [
+      "出力",
+      "前踏、主斬與隨揮。"
+    ],
+    [
+      "收回",
+      "回重心，接回起始站姿。"
+    ]
+  ],
+  "lesson": [
+    "每格先有動作要點。",
+    "身體、腳步也要參與。",
+    "圖層服務動作，不是反過來。"
+  ],
+  "evidence": [
+    {
+      "path": "evidence/experiments/R002/composites/R002-FP02/NW-F04.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R002-FP02",
+      "direction": "NW",
+      "frame": "F04"
+    },
+    {
+      "path": "evidence/experiments/R014/composites/R014-V007/NW-F05.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R014-V007",
+      "direction": "NW",
+      "frame": "F05"
+    }
+  ],
+  "source_rounds": [
+    "R002",
+    "R003",
+    "R004",
+    "R014"
+  ],
+  "counts": {
+    "facebook_characters": 392,
+    "threads_characters": [
+      85,
+      63,
+      54
+    ]
+  },
+  "editorial_thread_ceiling": 420,
+  "source_receipts": [
+    {
+      "path": "evidence/experiments/R002/00_README.md",
+      "sha256": "1d4e7d505cd0c84aeb4c3d178f4873725fe842326393801cb48b53dd87a3708d",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R002/outcome.json",
+      "sha256": "ebdbb6e4fa919b7713dc3d036fafa51517daac7f94762d8d46563c8e5be2d05b",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R003/00_README.md",
+      "sha256": "973c6edd1b1a052485b28b9a753f51c2cdd23fc82029048d34045528d2c7b8ef",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R003/outcome.json",
+      "sha256": "9d2928588bc88db3e8f0b1d20fa61de4296c94476673cd33b3c5b0d2dfa48d34",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R004/00_README.md",
+      "sha256": "c51601bb576df4514e338312ed5293e7d8ffe5edd600acdeee7c4e51d3de7cdc",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R004/outcome.json",
+      "sha256": "1eca798c7333a499b49bca6976d494a774c79234b77008de67701ebc2ac9b945",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R014/00_README.md",
+      "sha256": "73ccfa315c325cfbf0545566beb2d0a325ddac752dd417bf829dd03b2f51b9f4",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R014/WORKFLOW.md",
+      "sha256": "c03cf4e3ffa8ff82c7b540324875c467a9ae9e4e27d1b1d66445ad6a47282348",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R014/STATISTICS.md",
+      "sha256": "c25a6049046c4a93c7a9ca2e73992d0f5a238ab4a09cbd81d7b5740b18e8f031",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R014/ASSESSMENT.md",
+      "sha256": "5959d6c0517b3a156418df12cd39c037ae36986e9dcc6498c6af4ca6d139d9a3",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R014/outcome.json",
+      "sha256": "3cb9dec08b811c0ecbf9fb5c6103359fd86521bf0fb8c4459939019a705e7f0c",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab layer",
+  "publication_evidence": "PUB-004",
+  "published_platforms": [
+    "facebook",
+    "threads"
+  ],
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "local_format_revision": "FMT-001",
+  "online_revision_sync": "NOT_PERFORMED",
+  "post_id": "L005",
+  "source_job": "evidence/publications/DEVLOG-20261126",
+  "production": "COMPLETE_DRAFT",
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "01f4e5ae7ace8c5bb21e89f280bf464037cfba8ab8576f5eef095357df6beb18"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "df584cbe118f8c0c0b353a506b136cba5760af46bd9a4f6e7612cc860bc7a072"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "56e025bcd9c7886be42bdfb564d56162387b861817f7c2c21e8cde17e8cbba6d"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "556eabeb6d2cc190d20834ecf35e54e96b415a74a0d433352e2a2e47feb9a932"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "23320caadd3c23fcb4855c72e341d7ddcba4bb60156893ebfa2f6438e2911963"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "a5fc8d1ca76f28d32d945abcc1457f02b1cbfb9ff144a1b00dea7ac776716262"
+    }
+  ],
+  "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json"
+}

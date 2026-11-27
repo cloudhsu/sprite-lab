@@ -1,0 +1,138 @@
+{
+  "number": 29,
+  "post_id": "L029",
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "title": "不知道的產圖模型資訊怎麼記",
+  "folder": "devlogs/L029_不知道的產圖模型資訊怎麼記",
+  "status": "draft",
+  "production": "COMPLETE_DRAFT",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n不知道的產圖模型資訊怎麼記\n\n我先前問過，這些精靈圖到底是用哪個模型畫的。整理 AI 協作紀錄時，才需要把這個問題拆得更清楚。\n\n負責執行產圖的代理、我們要求它使用的模型名稱、真正呼叫的產圖工具，以及工具背後的影像模型，是不同欄位。只知道代理叫什麼，還不足以回答最後那一項。\n\n目前這個專案能記下執行角色、要求的模型和工具，也保留每次回應與來源。底層影像模型沒有在可見資料中暴露，就照實記未知，沒有從名字或畫風猜一個填進去。\n\n這樣做不是為了讓紀錄顯得複雜，而是之後比較方法時，得知道哪些條件真的相同、哪些根本無法確認。否則只是看到相同檔名，就可能把不同批次當成同一條件。\n\n對我來說，可追溯不等於什麼都知道。知道的部分寫清楚，看不到的部分留出界線，下一次討論結果時才不會從一開始就認錯了對象。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n不知道的產圖模型資訊怎麼記\n\n我問過精靈圖用哪個模型畫。AI 執行代理、要求的模型、產圖工具、底層影像模型，其實是不同欄位，不能只用代理名字回答。",
+    "2/3 目前能記下角色、工具和可見回應；底層影像模型沒有暴露，就記未知。我沒有從名稱或畫風猜一個填進去。",
+    "3/3 之後比方法時，才分得清哪些條件相同、哪些無法確認。可追溯不是什麼都知道，而是把知道的範圍說清楚。 #AI協作"
+  ],
+  "published_platforms": [],
+  "evidence": [],
+  "counts": {
+    "facebook_characters": 416,
+    "threads_characters": [
+      97,
+      52,
+      58
+    ]
+  },
+  "tag": "AI協作",
+  "concept": "records",
+  "problem": "代理名字、要求模型與底層影像模型容易混成一項。",
+  "change": "把可見的執行資訊與未暴露的模型資訊分欄。",
+  "remaining": "底層未暴露仍是未知，不從名稱或畫風猜測。",
+  "steps": [
+    [
+      "分開紀錄欄位",
+      "角色、要求模型、工具各自記。"
+    ],
+    [
+      "保存可見回應",
+      "連到真正原圖與呼叫來源。"
+    ],
+    [
+      "未知照實保留",
+      "比較時說明不能確認的條件。"
+    ]
+  ],
+  "lesson": [
+    "名字不是全部模型資訊。",
+    "看不到就保留未知。",
+    "比較先確認實際條件。"
+  ],
+  "problem_boxes": [
+    [
+      "執行角色",
+      "負責送出產圖的代理"
+    ],
+    [
+      "要求模型／工具",
+      "可見欄位分開記錄"
+    ],
+    [
+      "底層影像模型",
+      "本案未暴露，保留未知"
+    ]
+  ],
+  "comparison_rows": [
+    [
+      "可記錄",
+      "角色、要求模型與工具"
+    ],
+    [
+      "可追溯",
+      "呼叫回應與原圖來源"
+    ],
+    [
+      "目前未知",
+      "工具背後的影像模型"
+    ]
+  ],
+  "result_rows": [
+    [
+      "執行角色",
+      "沿用既有產圖代理"
+    ],
+    [
+      "工具",
+      "可見產圖工具紀錄"
+    ],
+    [
+      "影像模型",
+      "未暴露／未知"
+    ],
+    [
+      "效果歸因",
+      "不從代理名字推定"
+    ]
+  ],
+  "sources": [
+    "actors.json",
+    "GOVERNANCE.md",
+    "evidence/experiments/R016/checks/final-call-provenance.json"
+  ],
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "c83e9568e7e0f8bafc17851ea315cb2799b585b086e7da2c157d66e0176138d0"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "bf08c12767df5cd4db5ce5edab424a9cd03b1aafa70961c7601948ff6af04155"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "9f04a20281f938c2bf8bb0a05bfac0c9c670bb4434c669cba9ee3cb2694ec79f"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "3d1a7f66e21f2289224da4166d1b6e90cba88cb6e5f21e4c45f1161cde1a7ff5"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "c79b08f9b03ccc1e71abc819480b632de96afb7c5d0120081c4cb1407bca38d1"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "455fb66a1c5f2ea0eace16b89d6ca0a610b7adf2f5697e0807cae781f93ce907"
+    }
+  ],
+  "independent_editorial_review": "ASTRA_A01_AND_TARGETED_A02_REVIEWED_DRAFT",
+  "source_job": "evidence/publications/DEVLOG-20261127-LAYER",
+  "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
+  "publication_evidence": null,
+  "rebuild_command": "python tools/devlog_series.py --lab layer"
+}

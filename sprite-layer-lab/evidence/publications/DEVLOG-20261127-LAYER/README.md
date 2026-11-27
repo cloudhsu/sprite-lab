@@ -8,7 +8,7 @@
 
 範圍：先前文章略提的節奏、重用、殘邊、刃柄、修補範圍、交付恢復、模型未知、配方重播、圖集、手改稿與資料體積；不寫成方法普遍成功率。每個公開段落保留其必要的試作界線，技術來源／私有路徑放在 sources.json。
 
-建立或更新文稿：在 layer 目錄執行 `python evidence/publications/DEVLOG-20261127-LAYER/build.py --write`；唯讀重查省略 --write。已有手改 TXT 與已記錄版本不同時會停止，不重建首批 22 篇。
+2026-11-27 MLAB-002：原批次 `build.py --write` 已退役，避免逐篇覆寫文章與歷史 receipt。唯讀重查可省略 --write；日常刷新於倉庫根目錄執行 `python tools/devlog_series.py`，只讀目前 TXT／PNG。每篇文圖同層，來源與製作 metadata 已移到 evidence/publications/LAYER-SERIES/posts/Lnnn。
 
 配圖：先確認 8765 和隱藏 QA 9228 就緒，執行 `node evidence/publications/DEVLOG-20261127-LAYER/render-cards.mjs`，可加單一篇序如 23。整理：`python evidence/publications/DEVLOG-20261127-LAYER/package.py`。公開閱讀使用 layer/devlogs/index.html，保持每系列單一入口。
 

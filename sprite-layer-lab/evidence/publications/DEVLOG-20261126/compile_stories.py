@@ -1,3 +1,4 @@
+raise SystemExit('Historical batch initializer retired by MLAB-002. Refresh current TXT/PNG reader with python tools/devlog_series.py from repository root. No articles or images changed.')
 """One authored story source drives public TXT, card text and preview metadata.
 Real evidence images are resized only; captions stay outside. No fabricated gameplay.
 """

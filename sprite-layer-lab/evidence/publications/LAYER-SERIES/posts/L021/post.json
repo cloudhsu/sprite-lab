@@ -1,0 +1,137 @@
+{
+  "number": 21,
+  "title": "把人物變半透明，看看身體後面藏了什麼",
+  "folder": "devlogs/L021_把人物變半透明_看看身體後面藏了什麼",
+  "status": "draft",
+  "release_state": "NOT_PUBLISHED",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n把人物變半透明，看看身體後面藏了什麼\n\n看完整合成圖時，身體會把後面的手臂和劍遮住。這是成圖需要的效果，卻也會讓檢查變得不方便。\n\n所以我最近請 AI 把預覽右側改成半透明，並加上圖層透視。不是只把整張人物淡化，而是讀回保存的來源層，按照原來位置，讓各層以半透明方式疊在一起。\n\n這樣就可以看見身體下面還保留哪些部件，也比較容易看出接點和遮擋。左側動畫仍顯示正式成圖，右側負責檢查，想看正常結果時也能切回完全不透明。\n\n這次沒有重新產角色圖，也沒有修改原始素材。改的是觀察的方法：把原本被遮住、但確實保存在圖層裡的像素顯示出來。\n\n當然，來源沒有畫出的部分，不會因為開了透視就突然出現。這是一個比較方便的檢查工具，不是替人體正確性多蓋一個章。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #開發工具 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n把人物變半透明，看看身體後面藏了什麼\n\n我最近請 AI 把精靈圖預覽右側改成半透明，還能開圖層透視，查看被身體蓋住的手臂和劍。左側仍播正式成圖。",
+    "2/3 透視讀的是已保存的來源層與原座標，不只是把整張 PNG 變淡。這次沒有重產角色圖，也沒有改原始素材。",
+    "3/3 來源沒畫出的部分，不會因為透視就被補出來。它讓檢查比較方便，不代表人體正確性自動通過。 #開發工具"
+  ],
+  "concept": "layers",
+  "problem": "正式遮擋是需要的，但也會擋住要檢查的來源。",
+  "change": "右側讀回來源層，以半透明方式重組觀察。",
+  "remaining": "只顯示保存過的像素，不推測未畫出的隱藏人體。",
+  "steps": [
+    [
+      "讀原來源",
+      "保留正式素材，不重產人物。"
+    ],
+    [
+      "按原座標疊合",
+      "各層半透明，查看交疊位置。"
+    ],
+    [
+      "切回正式圖",
+      "隨時回到完全不透明的成圖。"
+    ]
+  ],
+  "lesson": [
+    "淡化整張與逐層透視不同。",
+    "檢查顯示不改正式素材。",
+    "看得見不等於已認證。"
+  ],
+  "evidence": [
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F05.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R016-V002",
+      "direction": "NW",
+      "frame": "F05"
+    },
+    {
+      "path": "evidence/publications/DEVLOG-20261126/assets/xray-NW-F05.png",
+      "kind": "REAL_VIEWER_CAPTURE",
+      "label": "同一格的圖層透視檢查"
+    }
+  ],
+  "source_rounds": [
+    "preview",
+    "R016"
+  ],
+  "counts": {
+    "facebook_characters": 396,
+    "threads_characters": [
+      96,
+      54,
+      53
+    ]
+  },
+  "editorial_thread_ceiling": 420,
+  "source_receipts": [
+    {
+      "path": "evidence/experiments/R016/00_README.md",
+      "sha256": "fb5b07351d5159979cfc8642a2045c2973b2ba7a389d3f6722126da967905b7e",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/WORKFLOW.md",
+      "sha256": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/STATISTICS.md",
+      "sha256": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/ASSESSMENT.md",
+      "sha256": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R016/outcome.json",
+      "sha256": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/amendments/R016-A002/implementation.json",
+      "sha256": "1e2ecfdedaf0f4f9474c2757d3355f589abe59b4f4adc5e1c9ce84fc4a9df35a",
+      "use": "REPORT_READ_NOT_BROWSER_RERUN"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab layer",
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "post_id": "L021",
+  "source_job": "evidence/publications/DEVLOG-20261126",
+  "production": "COMPLETE_DRAFT",
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "caf64c416d3e4f90f152fca319564dabfc8afb6d3b331efd60d562f9e0ab4b6a"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "f823a020f0a48013e723325eb05ccd681ac6aff4527e66df94071c598fa7d4d7"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "048c17740f9a1282b8b3d182aa9874c5325fb5e58b1b36f3cbef1e64b0a88545"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "c88712200862cf377f5a485e00399ac6641ee9b0b1d9b1e7d67fa24a81c27e55"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "f5429759ec3eedb93c1eb4d1f1f9134d0a92c50bbf5b4d0198632a843d8ee12b"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "048231d38e77dd24234235e6d4ba55dba4a1494ac9fa02426a0167d8097672c1"
+    }
+  ],
+  "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
+  "published_platforms": [],
+  "publication_evidence": null
+}

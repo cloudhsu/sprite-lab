@@ -1,0 +1,135 @@
+{
+  "number": 3,
+  "title": "被身體遮住的劍，不應該被量成短劍",
+  "folder": "devlogs/L003_被身體遮住的劍_不應該被量成短劍",
+  "status": "published",
+  "release_state": "OWNER_REPORTED_PUBLISHED",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n被身體遮住的劍，不應該被量成短劍\n\n角色背向鏡頭時，劍和手臂有一部分藏在身體後面，本來就是正常的。\n\n但在這次 AI 精靈圖實驗裡，這件事會連帶影響檢查。如果把最終圖片裡露出的刀刃，直接當成整把劍的長度，就可能要求模型把劍拉長，或把手搬到不該出現的位置。\n\n所以我要求的是先有完整的手臂與劍，再由圖層去表達遮擋。完整來源負責回答長度和比例，合成圖負責回答這個角度實際看得到多少。\n\n兩張圖要分開留。當成圖只露一小段時，還能回頭確認原本的來源，不必憑看得到的那一截猜整把劍。\n\n這個方法讓我比較能分辨，眼前是來源真的畫短，還是只是被遮住。不過，保留完整來源本身也不是解剖證明，原圖的比例仍然需要檢查。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n被身體遮住的劍，不應該被量成短劍\n\n這次和 AI 做背向鏡頭的精靈圖，有個檢查問題很容易被忽略：只露出半截劍，不代表模型只畫了半把劍。",
+    "2/3 我改成把完整持劍手臂留作來源，再用身體層遮住該遮的地方。完整來源看比例，最終合成看可見範圍。兩者混在一起量，反而可能越修越錯。",
+    "3/3 保留完整來源，至少能回頭分辨是畫短了，還是被擋住。它是檢查依據，仍然要確認原圖本身合理。 #遊戲開發"
+  ],
+  "concept": "layers",
+  "problem": "最終可見長度，不能直接代表完整來源的長度。",
+  "change": "完整來源與遮擋後的合成分別保存。",
+  "remaining": "保存全長只是提供依據，原圖比例仍需核對。",
+  "steps": [
+    [
+      "保留全長",
+      "完整臂與劍先生成並檢查。"
+    ],
+    [
+      "依方向遮擋",
+      "讓身體或其他部件蓋住來源。"
+    ],
+    [
+      "分開判讀",
+      "比例看來源，可見性看成圖。"
+    ]
+  ],
+  "lesson": [
+    "被遮住，不等於不存在。",
+    "全長與露出長度分開量。",
+    "不能為檢查而換手或拉劍。"
+  ],
+  "evidence": [
+    {
+      "path": "evidence/experiments/R002/previews/R002-FP02/NW-F04-complete-source.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "完整手劍來源／無身體",
+      "source_version": "R002-FP02",
+      "direction": "NW",
+      "frame": "F04"
+    },
+    {
+      "path": "evidence/experiments/R002/previews/R002-FP02/NW-F04-unoccluded.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "完整手劍擺位／身體半透明",
+      "source_version": "R002-FP02",
+      "direction": "NW",
+      "frame": "F04"
+    }
+  ],
+  "source_rounds": [
+    "R002",
+    "R004"
+  ],
+  "counts": {
+    "facebook_characters": 373,
+    "threads_characters": [
+      91,
+      67,
+      54
+    ]
+  },
+  "editorial_thread_ceiling": 420,
+  "source_receipts": [
+    {
+      "path": "evidence/experiments/R002/00_README.md",
+      "sha256": "1d4e7d505cd0c84aeb4c3d178f4873725fe842326393801cb48b53dd87a3708d",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R002/outcome.json",
+      "sha256": "ebdbb6e4fa919b7713dc3d036fafa51517daac7f94762d8d46563c8e5be2d05b",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R004/00_README.md",
+      "sha256": "c51601bb576df4514e338312ed5293e7d8ffe5edd600acdeee7c4e51d3de7cdc",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R004/outcome.json",
+      "sha256": "1eca798c7333a499b49bca6976d494a774c79234b77008de67701ebc2ac9b945",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab layer",
+  "publication_evidence": "PUB-002",
+  "published_platforms": [
+    "facebook",
+    "threads"
+  ],
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "local_format_revision": "FMT-001",
+  "online_revision_sync": "NOT_PERFORMED",
+  "post_id": "L003",
+  "source_job": "evidence/publications/DEVLOG-20261126",
+  "production": "COMPLETE_DRAFT",
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "c042406bfe511d4db2d1524cb4b1053b20fa4aaadd9215270487f0d799539e01"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "ec8123fc65fb0a757d7234b9cbe90d2623c5e4965bc90bfad2f90e479fa6e2f6"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "86d544fa4318bd7dfe9447c1923b2296d93b12395c14c2bf2b04e1b78033fe37"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "2162496203ad0d10b8c0a61babb315c3eb2e5d27e248ed9ca986dc19ee12eb60"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "435bb5e45f6a3b4da62c8ba86d5b0a2c1fed3cdda14707c91bbdc25975319b06"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "a98ad1dbf8cfffff84b294d29bb355bea034656c87ec7b70f54a58dbaeac23fe"
+    }
+  ],
+  "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json"
+}

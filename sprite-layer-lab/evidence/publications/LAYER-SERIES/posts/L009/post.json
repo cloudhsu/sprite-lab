@@ -1,0 +1,176 @@
+{
+  "number": 9,
+  "title": "看過持劍手，還得看另一隻手",
+  "folder": "devlogs/L009_看過持劍手_還得看另一隻手",
+  "status": "draft",
+  "release_state": "NOT_PUBLISHED",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n看過持劍手，還得看另一隻手\n\n這次和 AI 做劍士精靈圖，手部檢查不能只看拿劍的那一隻。\n\n其中一版，我指出持劍手的方向已經對了，但空著的手反而像另一隻右手。角色需要的是一左一右，不能因為畫面上的接點合理，就把這個問題放過。\n\n而且，空手沒有劍柄可以當參照，掌面、手背和手指排列反而更需要看清楚。前面有些 AI 審查沒有把問題擋下來，最後仍然要由我在預覽裡指出。\n\n後來的修正把左手掌指和整條左臂的多視角導引也留下來，讓產圖與檢查能對照同一個結構。這比只在文字裡重複強調左手，多了一個實際可看的依據。\n\n局部修正後有左手的像素支持，但我沒有把它擴大成整個角色都驗證完。這次最直接的提醒，就是每一隻手都要有自己的檢查，不能把注意力全放在武器上。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #角色設計 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n看過持劍手，還得看另一隻手\n\n和 AI 做劍士精靈圖時，我曾指出：拿劍那隻手方向對了，空著的手卻像又多了一隻右手。檢查武器手，不能代替檢查另一隻手。",
+    "2/3 後來把左手掌指、掌背和整臂的多視角導引也保存，讓模型和檢查有同一套結構可對照。只寫左手兩個字，沒有真的把問題鎖住。",
+    "3/3 局部修正有改善，但不等於全角色解剖通過。這也提醒我，AI 審查仍可能漏看，實際預覽很重要。 #角色設計"
+  ],
+  "concept": "inspection",
+  "problem": "只注意拿劍那隻手，空手的左右掌指也可能畫錯。",
+  "change": "把空左手與整臂多視角一起作為對照。",
+  "remaining": "局部左手有支持，不代表其他手部已全部認證。",
+  "steps": [
+    [
+      "分開判手別",
+      "持劍手與空手各自確認。"
+    ],
+    [
+      "對照掌背",
+      "看掌面、拇指與指序的關係。"
+    ],
+    [
+      "保留局部圖",
+      "回看真正產出的手，不只看全身。"
+    ]
+  ],
+  "lesson": [
+    "兩隻手都要檢查。",
+    "空手也需要結構參照。",
+    "AI 審查不是免人工檢視。"
+  ],
+  "evidence": [
+    {
+      "path": "evidence/experiments/R006/composites/R006-A-V001/NW-F05.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R006-A-V001",
+      "direction": "NW",
+      "frame": "F05"
+    },
+    {
+      "path": "evidence/experiments/R008/previews/R008-V002/left-hand-after.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "本次空左手／修補後原生局部",
+      "source_version": "R008-V002",
+      "direction": "NW",
+      "frame": "F05"
+    }
+  ],
+  "source_rounds": [
+    "R005",
+    "R006",
+    "R008"
+  ],
+  "counts": {
+    "facebook_characters": 396,
+    "threads_characters": [
+      98,
+      61,
+      55
+    ]
+  },
+  "editorial_thread_ceiling": 420,
+  "source_receipts": [
+    {
+      "path": "evidence/experiments/R005/00_README.md",
+      "sha256": "01aaf810fbc9a1b3a4722170d18b709c7c1a78b627d809b99ed3bea24902bbe8",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R005/WORKFLOW.md",
+      "sha256": "ba472c61f9c85afdba376d25438c6da2811bfb3591081215d877427edddbb245",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R005/ASSESSMENT.md",
+      "sha256": "8102019f28a0fd96795d491fdb4f2a46a9517a6d20dcf879bc116ec00b67b505",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R006/00_README.md",
+      "sha256": "b74f7fe1204654de8d1f61dfe461a080c893da30b021696439f1ee989e89638f",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R006/WORKFLOW.md",
+      "sha256": "255d595072b8ec291bba6da0ad417443ab4014227f1e790a73e01deb6af9d424",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R006/STATISTICS.md",
+      "sha256": "725869fde8c6ac4e34038385351d98db350fe633ff506f99a191d281039be312",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R006/ASSESSMENT.md",
+      "sha256": "063f2b6029b3ce855f43036d82e80656461870859360bbdb2323d6b6f6d079fc",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R006/outcome.json",
+      "sha256": "4614ef7fdf9ef96f49d300c31e34fbe2972ff5f2550bf5ecb39bf669d06bddc6",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R008/00_README.md",
+      "sha256": "493133961467c61956bf075847829d18a58eca9db8ab2c53008dc8bd198d4fb2",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R008/WORKFLOW.md",
+      "sha256": "c3b9ef4b9858de51d576b39d6435b2850b015f62732210a5b7bbdcf95d556a63",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R008/STATISTICS.md",
+      "sha256": "40245816f6941d9da04418d9fff35be5d410b92276a41408f3bfc8653a8ca7bb",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R008/ASSESSMENT.md",
+      "sha256": "d99e316e60326c6c632f2c09cc776e1a7632fee3c047c6bfc2c76b81c9d8f11c",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    },
+    {
+      "path": "evidence/experiments/R008/outcome.json",
+      "sha256": "4d8131eec4908afab256260f0537b13ef19bba37a75568dafd23f61573cb8d06",
+      "use": "REPORT_READ_NOT_REPLAYED_FOR_PUBLICATION"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab layer",
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "post_id": "L009",
+  "source_job": "evidence/publications/DEVLOG-20261126",
+  "production": "COMPLETE_DRAFT",
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "1138d79d519ea7f2535cb65810c38853f5066c4e54830d54054f7843b67deb3d"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "453006e908bea62d9052b120cb6ab656f9ded810a2ff7340865caf4e28b279e3"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "259c767e043f77885de6d7553c7093d4884ed2b4d2cb0479deb4d7077670eeab"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "ab335b05c831ea2bf599fa37f8a23fe88f330a509695df44e9e861319194a78d"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "d11e42324964e6a1b45a1c9f3c1ef8fa8326de1cc839c1ff708a398f1b158146"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "595fe94a81752eb601597f9848738a8596cd78995405695f1e561902455ace42"
+    }
+  ],
+  "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
+  "published_platforms": [],
+  "publication_evidence": null
+}

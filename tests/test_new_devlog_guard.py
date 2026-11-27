@@ -12,6 +12,10 @@ spec.loader.exec_module(module)
 
 
 class NewDevlogGuardTests(unittest.TestCase):
+    def test_retired_batch_write_stops_before_io(self):
+        with self.assertRaisesRegex(SystemExit, 'retired by MLAB-002'):
+            module.build(write=True)
+
     def test_unknown_owner_edit_is_rejected_without_writing(self):
         with tempfile.TemporaryDirectory(prefix='sprite-copy-guard-') as directory:
             folder = Path(directory).resolve()

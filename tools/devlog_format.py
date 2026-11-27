@@ -30,14 +30,14 @@ def main():
     args = parser.parse_args()
     registry = json.loads((ROOT / 'lab-registry.json').read_text(encoding='utf-8'))
     lab = next(row for row in registry['labs'] if row['id'] == args.lab)
-    batch = ROOT / lab['legacy_batch']
+    batch = ROOT / lab['devlogs']
     changes = []
-    for file in sorted(batch.glob('*/發文內容.txt')):
+    for file in sorted(batch.glob(lab['series_prefix'] + '???_*/發文內容.txt')):
         before = file.read_bytes()
         after = normalize_text(before, lab['theme'])
         if before != after:
             changes.append((file, before, after))
-    receipt = ROOT / 'docs/migrations/MLAB-001/text-format.json'
+    receipt = ROOT / 'docs/migrations/MLAB-002/text-format.json'
     if args.apply and changes:
         if receipt.exists():
             raise SystemExit('Existing receipt retained; use a new revision for further copy changes.')
@@ -49,7 +49,7 @@ def main():
                          'after_sha256': hashlib.sha256(after).hexdigest()})
         receipt.parent.mkdir(parents=True, exist_ok=True)
         receipt.write_text(json.dumps({'id': 'MLAB-001-TEXT-FORMAT', 'recorded_at_utc': datetime.now(timezone.utc).isoformat(),
-             'lab_id': args.lab, 'theme': lab['theme'], 'scope': 'All 22 local posts including 01–06 already published',
+             'lab_id': args.lab, 'theme': lab['theme'], 'scope': 'Current registered series posts; bodies and hashtags preserved',
              'body_and_hashtags': 'PRESERVED; only Facebook and Threads-main headings added',
              'online_posts_modified': False, 'files': rows}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(json.dumps({'apply': args.apply, 'changed_posts': len(changes), 'theme': lab['theme']}, ensure_ascii=False))

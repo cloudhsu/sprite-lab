@@ -1,3 +1,4 @@
+raise SystemExit('Historical batch initializer retired by MLAB-002. Refresh current TXT/PNG reader with python tools/devlog_series.py from repository root. No articles or images changed.')
 """One rebuild command for the package or a single story; no publishing action."""
 from pathlib import Path
 import argparse,subprocess,sys,hashlib,json

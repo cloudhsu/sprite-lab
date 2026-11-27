@@ -1,0 +1,137 @@
+{
+  "number": 25,
+  "post_id": "L025",
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "title": "背景去掉了為什麼邊緣還會髒",
+  "folder": "devlogs/L025_背景去掉了為什麼邊緣還會髒",
+  "status": "draft",
+  "production": "COMPLETE_DRAFT",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n背景去掉了為什麼邊緣還會髒\n\n把背景去掉，和把邊緣處理乾淨，是兩件要分開看的工作。\n\n這次和 AI 做精靈圖，有些來源用洋紅色身體作上下文，目的是提供角色比例參考。拆出部件後，邊緣卻留下了殘紫。\n\n問題是，不能看到紫色就全部刪掉。紀錄裡有真正部件邊緣的污染點；那裡同時包含輪廓和半透明過渡，過度清理也可能把本來需要保留的邊一起吃掉。\n\n所以去底的處理、遮罩、原始來源和最後合成都要保留。看見怪邊時，才能回頭分清楚是底色污染、原本的墨線，還是合成後才出現的接痕。\n\n後續檢查仍留下邊緣旗標，並沒有因為圖片已經透明，就把它算成全部乾淨。檢查程式提醒的是值得看哪裡，接下來還需要看實際像素。\n\n這件事讓我更在意部件拆開後的品質。背景可以很快消失，真正的輪廓卻不能跟著一起消失。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #遊戲美術 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n背景去掉了為什麼邊緣還會髒\n\n和 AI 做分層人物時，我們用洋紅色身體作角色比例參考，拆出部件後也留下殘紫。參考不保證比例正確，圖片透明了，也不代表邊緣已乾淨。",
+    "2/3 有些污染就在真部件邊。若只按顏色全部刪掉，輪廓和半透明過渡也可能一起受損，所以原圖、去底處理、遮罩和合成都要留。",
+    "3/3 目前邊緣旗標仍保留，沒有把透明 PNG 當成清理完成。程式能指出值得看的位置，最後還是得看真實像素。 #遊戲美術"
+  ],
+  "published_platforms": [],
+  "evidence": [],
+  "counts": {
+    "facebook_characters": 410,
+    "threads_characters": [
+      104,
+      60,
+      60
+    ]
+  },
+  "tag": "遊戲美術",
+  "concept": "inspection",
+  "problem": "背景移除了，半透明邊緣仍可能留著底色。",
+  "change": "原圖、遮罩與合成分開保存，逐項看污染。",
+  "remaining": "殘邊旗標仍保留；不是所有透明像素都能直接刪。",
+  "steps": [
+    [
+      "先看原始來源",
+      "辨認背景、輪廓與混色區。"
+    ],
+    [
+      "保留處理遮罩",
+      "能追查哪一步移除了像素。"
+    ],
+    [
+      "回到成圖看邊",
+      "旗標與實際輪廓一起判讀。"
+    ]
+  ],
+  "lesson": [
+    "透明不等於乾淨。",
+    "不要只按顏色刪像素。",
+    "原始邊緣必須能追回。"
+  ],
+  "comparison_rows": [
+    [
+      "只看去背",
+      "看見透明背景"
+    ],
+    [
+      "再看輪廓",
+      "檢查殘紫與半透明邊"
+    ],
+    [
+      "保留來源",
+      "避免清理後找不到原像素"
+    ]
+  ],
+  "result_rows": [
+    [
+      "已觀察",
+      "殘紫與部件邊污染"
+    ],
+    [
+      "保留資料",
+      "原圖、遮罩、合成"
+    ],
+    [
+      "檢查狀態",
+      "邊緣旗標仍 REVIEW"
+    ],
+    [
+      "未宣稱",
+      "全部殘邊已修乾淨"
+    ]
+  ],
+  "sources": [
+    "evidence/experiments/R014/ASSESSMENT.md",
+    "evidence/experiments/R016/ASSESSMENT.md"
+  ],
+  "problem_boxes": [
+    [
+      "上下文",
+      "洋紅色身體作比例參考"
+    ],
+    [
+      "拆出來源",
+      "部件邊可能留下殘紫"
+    ],
+    [
+      "判讀",
+      "背景與真正輪廓分開看"
+    ]
+  ],
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "97359cba7bd370315bc8670bf70b25b75b12d290264c5c8a2fd979d4c48b8c86"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "3df6017fd0a4c5beef9407acc691a4c365202e356771cd59ab20bef64a253833"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "afa6902784fe6a4bb08d65bf6e6a825d140ec22be8b8d760e0394431ed9528ad"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "1b8b69a79c28510b639e87a8d62b0e10ee6ccc0cc3fc30b8fde40d35b6abde74"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "ba3193be53fc55bf2a3e15e21674c54656f63f9ad881eb15e525fe51f541d1ea"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "00dd2acbc33779e8216beb71c848aafe3092e1c89fd94826bf1de211899461aa"
+    }
+  ],
+  "independent_editorial_review": "ASTRA_A01_AND_TARGETED_A02_REVIEWED_DRAFT",
+  "source_job": "evidence/publications/DEVLOG-20261127-LAYER",
+  "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
+  "publication_evidence": null,
+  "rebuild_command": "python tools/devlog_series.py --lab layer"
+}
