@@ -1,0 +1,52 @@
+{
+  "status": "PREPARED_PENDING_NO_SKIN_VISUAL_REVIEW",
+  "source": "inputs/03-original-grip.png",
+  "source_sha256": "97f7f476778c54cab1cb8017884a229bcd1f18597e650acf4ebc0616a4a9f493",
+  "crops": [
+    {
+      "part": "guard",
+      "source_xyxy_exclusive": [
+        30,
+        8,
+        430,
+        73
+      ],
+      "paste_xy": [
+        20,
+        10
+      ],
+      "sample_size": [
+        400,
+        65
+      ],
+      "rescale": false,
+      "crop_sha256": "20925850164b0986550e060577a435f2613ee6d7b92abefac3f56776becaa2b1"
+    },
+    {
+      "part": "pommel",
+      "source_xyxy_exclusive": [
+        169,
+        479,
+        278,
+        549
+      ],
+      "paste_xy": [
+        175,
+        100
+      ],
+      "sample_size": [
+        109,
+        70
+      ],
+      "rescale": false,
+      "crop_sha256": "84976c6833cb6f0486bb4b4e4fe71430459af191cc9d2b0c0af9efa6b662a4db"
+    }
+  ],
+  "board_canvas": [
+    460,
+    185
+  ],
+  "board_sha256": "10c9d0a14db98acc294d7afb820a2a327aa933355facea694da57680cb0bbf1d",
+  "routing": "FULL/ARM_HAND original full grip;WEAPON only disconnected metal finish swatches, no hand topology reference",
+  "limits": "Source grouping plus part-specific reference routing policy; not pure layer-count causality; swatches not pose/size/length guides"
+}

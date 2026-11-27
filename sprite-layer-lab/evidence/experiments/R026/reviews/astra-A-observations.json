@@ -1,0 +1,86 @@
+{
+  "id": "R026-A-ASTRA-OBSERVATIONS",
+  "source": "Actual existing /root/astra_art_review final response, root transcription",
+  "raw_sha256": "3fee26f760d09bdb1bc19d68ee2c8b8782ecb18e2bddde74ba8e7f996b68dac8",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "coordinate_space": "RAW_NATIVE_1254",
+  "expected_pose_seen": true,
+  "blind_review": false,
+  "observed_points": {
+    "sleeve_root": {
+      "xy": [
+        555,
+        800
+      ],
+      "uncertainty_radius_px": 20
+    },
+    "elbow": {
+      "xy": [
+        531,
+        659
+      ],
+      "uncertainty_radius_px": 10
+    },
+    "wrist_mouth": {
+      "xy": [
+        581,
+        555
+      ],
+      "uncertainty_radius_px": 5
+    },
+    "palm_center": {
+      "xy": [
+        601,
+        520
+      ],
+      "uncertainty_radius_px": 8
+    },
+    "pommel": {
+      "xy": [
+        617,
+        575
+      ],
+      "uncertainty_radius_px": 4
+    },
+    "guard": {
+      "xy": [
+        589,
+        459
+      ],
+      "uncertainty_radius_px": 4
+    },
+    "tip": {
+      "xy": [
+        515,
+        184
+      ],
+      "uncertainty_radius_px": 2
+    }
+  },
+  "handedness": {
+    "status": "UNKNOWN",
+    "basis": "Thumb over grip and four simplified opposing fingers visible; occluded web/insufficient palm-back markers prevent independent hand identity",
+    "limits": "Readable grasp not RIGHT proof; forearm roll and3D reachability UNKNOWN"
+  },
+  "weapon_axis": {
+    "status": "VISUALLY_APPROX_COLLINEAR",
+    "limits": "No visible kink; central offset about1.8canonicalpx not certified under3px with endpoint uncertainty"
+  },
+  "style": {
+    "status": "SUPPORTED_2D_LINE_FLAT_CEL",
+    "basis": "Dark contour, sleeve folds, separated skin colors and bracer metal values; no need to call guide-block finish complete"
+  },
+  "sleeve_root_independently_locatable": true,
+  "sleeve_root_confidence": "LOW_PROXY_CENTER; broad slanted cloth attachment edge with folds, radius20native",
+  "extra_body_head_armor_or_hand_visible": false,
+  "completeness": "SUPPORTED_COMPLETE_COMPONENT",
+  "wrist_motion": "Visible sleeve/skin boundary connects; anatomical wrist point has no guide target",
+  "actual_wrist_target": null,
+  "verdict": "FAIL_SOURCE_SCALE",
+  "production_composite_allowed": false,
+  "reason": "All4length intervals exceed original tolerance; hand identityUNKNOWN separately blocks adoption",
+  "owner_acceptance": "NOT_REVIEWED"
+}

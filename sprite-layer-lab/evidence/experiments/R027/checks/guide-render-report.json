@@ -1,0 +1,52 @@
+{
+  "id": "R027-FULL-MESH-GUIDE-CHECK",
+  "status": "PASS_GUIDE_ONLY",
+  "frame": "SE/F03",
+  "mesh_sha256": "45f7ca6094aadae3bfd9dfdc889046112589f536db98c4cc3840e4482fba4b85",
+  "camera_sha256": "1d64ca013cccc402debc68856f49e453ff3b2b0cd169ad68e0f0aef9b3c52698",
+  "renderer_sha256": "8e2766e661d3e28130e74b56fbcb6a4ae7d532a01f294bfbfb7836ea753daf3b",
+  "mesh_camera_unchanged": true,
+  "native512_to1024": "2x NEAREST, same origin and camera, not per-part bbox recenter",
+  "part_ids": {
+    "ARM_HAND": [
+      11,
+      12,
+      13
+    ],
+    "WEAPON": [
+      14,
+      15,
+      16
+    ]
+  },
+  "whole_parts_independently_rendered": true,
+  "visible_id_crop_used": false,
+  "recombined_depth_pixels_equal_full": true,
+  "full_target_equal_R026": true,
+  "alpha_pixels1024": {
+    "FULL": 5720,
+    "ARM_HAND": 3296,
+    "WEAPON": 2748
+  },
+  "weapon_pixels_hidden_by_armhand1024": 300,
+  "weapon_pixels_hidden_by_handproxy1024": 212,
+  "limits": "Guide geometry only; proxy13 has no finger anatomy and model has no separate pommel decorationID; no handedness/contact/bone certification",
+  "sources": [
+    {
+      "path": "evidence/experiments/R004/variants/V05/model/F03-mesh.json",
+      "sha256": "45f7ca6094aadae3bfd9dfdc889046112589f536db98c4cc3840e4482fba4b85"
+    },
+    {
+      "path": "evidence/experiments/R004/variants/V05/projection/camera.json",
+      "sha256": "1d64ca013cccc402debc68856f49e453ff3b2b0cd169ad68e0f0aef9b3c52698"
+    },
+    {
+      "path": "evidence/experiments/R004/pose3d_renderer.py",
+      "sha256": "8e2766e661d3e28130e74b56fbcb6a4ae7d532a01f294bfbfb7836ea753daf3b"
+    },
+    {
+      "path": "evidence/experiments/R026/inputs/01-RIGHT-target1024.png",
+      "sha256": "01a40548dd358893daa30d8bea0cf036e1b14c399b590314a176f534ca50245c"
+    }
+  ]
+}

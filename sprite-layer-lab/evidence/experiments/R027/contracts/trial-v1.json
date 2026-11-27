@@ -1,0 +1,167 @@
+{
+  "id": "R027-GROUPING-REFERENCE-POLICY-v1",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.21",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "hypothesis": "Separating rigid sword from continuous arm/hand may constrain weapon proportions with part-specific finish reference while avoiding new wrist seam",
+  "groups": {
+    "A": {
+      "policy": "FULL arm+hand+sword together",
+      "jobs": [
+        "FULL"
+      ],
+      "call_budget": 1
+    },
+    "B": {
+      "policy": "Continuous arm+hand and complete rigid sword separately, relevant ref3 routed by part",
+      "jobs": [
+        "ARM_HAND",
+        "WEAPON"
+      ],
+      "call_budget": 2
+    }
+  },
+  "job_ids": {
+    "FULL": "R027-SE-F03-FULL-A01",
+    "ARM_HAND": "R027-SE-F03-ARM_HAND-B01",
+    "WEAPON": "R027-SE-F03-WEAPON-B01"
+  },
+  "changed_factor": "Production policy package: source grouping, corresponding target membership/task output scope and part-specific ref3 routing",
+  "fixed": [
+    "same underlying F03mesh/camera and full1024canvas",
+    "same world phase and canonical geometry/criteria",
+    "same in-place repaint task semantics",
+    "same material2 and neutral body4 bytes",
+    "FULL/ARM_HAND same original grip ref3",
+    "complete unoccluded source retention",
+    "same existing Luna",
+    "no returned-bbox fit"
+  ],
+  "reference_routing": {
+    "FULL": "Original full grip ref3, same asR026E",
+    "ARM_HAND": "Original full grip ref3 for thumb/finger topology, not its weapon or camera",
+    "WEAPON": "Only no-skin guard/pommel finish swatches from that same original ref3; no complete hand close-up"
+  },
+  "coupled_factors": "This is not a pure layer-count intervention; prompt output scope and relevant reference content necessarily differ. Compare practical two policies and actual1vs2call cost only.",
+  "budgets": {
+    "total_image_calls": 3,
+    "per_job": 1,
+    "automatic_retries": 0
+  },
+  "execution_order": [
+    "FULL",
+    "ARM_HAND",
+    "WEAPON"
+  ],
+  "primary_denominator": "Two source-group candidates, not three independent images or final character frames",
+  "geometry": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "native_conversion": "All jobs fullcanvas: canonical=(native_index+0.5)*1024/raw_side-0.5; radius*=1024/raw_side; no bboxfit",
+    "target_points": {
+      "Rshoulder": [
+        451.03,
+        466.59
+      ],
+      "Relbow": [
+        449.17,
+        417.07
+      ],
+      "guard": [
+        475.54,
+        341.07
+      ],
+      "tip": [
+        428.03,
+        161.02
+      ],
+      "pommel": [
+        485.72,
+        379.65
+      ],
+      "grip_axis_proxy": [
+        480.17,
+        358.61
+      ]
+    },
+    "projected_lengths": {
+      "guard_tip": 186.2127884974606,
+      "pommel_guard": 39.900486212576396,
+      "elbow_to_grip_proxy": 66.17077602688363,
+      "shoulder_to_elbow_proxy": 49.55491902929515
+    },
+    "hand_proxy_anatomy": "NOT_CERTIFIED; no thumb/phalanx truth inferred from block",
+    "actual_image_observations": "NOT_RUN",
+    "anatomical_wrist_target": null
+  },
+  "coordinate_mapping": {
+    "FULL": {
+      "origin": [
+        0,
+        0
+      ],
+      "side": 1024
+    },
+    "ARM_HAND": {
+      "origin": [
+        0,
+        0
+      ],
+      "side": 1024
+    },
+    "WEAPON": {
+      "origin": [
+        0,
+        0
+      ],
+      "side": 1024
+    }
+  },
+  "criteria": {
+    "position_tolerance_norm1024_px": 12,
+    "projected_length_relative_tolerance": 0.15,
+    "hilt_blade_collinearity_norm1024_px": 3,
+    "reason": "Exploratory guide-following thresholds fixed before returns; style/handedness/motion remain separately reviewed; not universal asset standards.",
+    "scope": "Projected guide proxy and weapon measurements only; no anatomical wrist/forearm target, no wrist anatomy PASS from proxy."
+  },
+  "measurement_policy": {
+    "native": "Observe untouched native raw, fixed pixel-center full-canvas conversion to1024; estimated point radii, not statistical intervals",
+    "FULL": "Sleeve_root/elbow/wrist_mouth/palm_center/pommel/guard/tip; grip axis derived from actual guard/pommel, not anatomical wrist",
+    "ARM_HAND": "Sleeve_root/elbow/wrist_mouth/palm_center/handedness/visible finger grasp. No pommel/guard in this source; elbow_to_weapon_grip is NOT_APPLICABLE_SINGLE_SOURCE. Optional directly visible grasp-axis observation separate; unobservableUNKNOWN, never fill from palm or guide.",
+    "WEAPON": "Pommel/guard/tip, unoccluded hilt/blade extents and actual axis; arm/hand checksNOT_APPLICABLE, not wrong/unknownhand counts",
+    "group_B": "If necessary source geometry/style/hand checks supported, diagnostic zero-transform composite. Only here derive grip from actualWEAPON endpoints and measure ARM_HAND elbow to that point as CROSS_SOURCE_DERIVED; then separately review actual grasp/skin occlusion.",
+    "unknown": "Unobservable xy/radius null; inapplicability and unknown distinct; no anatomical wrist target or3D reachability certificate"
+  },
+  "source_gates": {
+    "FULL": "Original complete component/length/hand/style checks",
+    "ARM_HAND": "Continuous fullarmhand, independently locatable root/elbow, 2D finish, supportedRIGHT and actual grasp posture; scale failure or unwanted weapon prevents adoption",
+    "WEAPON": "Full blade/hilt/endcap, no hand/body, lengths and axis reviewed; no visible-ID missing shaft or proxy facets"
+  },
+  "diagnostic_assembly": {
+    "transform": "Identity on shared full canvas, no translation/scale/mirror/rotation/warp, not fit sword into fist",
+    "allowed": "Only after source necessary items supported, use observed palm-back/weapon/finger-front masks when required; masks from actual2D pixels, not proxy13silhouette",
+    "retain": "Original RGBA, all masks, source coordinates, pixel read recipe and alpha composite output; diagnostic source-group image is not final character",
+    "reject": "Finger gap through shaft, floating palm, ambiguous contact/hand/occlusion, invented source attachment or required sword movement/finger stretch; do not count UNKNOWN asPASS"
+  },
+  "formal_character": "Only after source-group checks may use unchanged baseline body/left/feet/shoulder armor in clean transparent canvas, guide RGB never final; not part of current calls",
+  "stop": [
+    "Each job1call spent, zero retries",
+    "Unknown actual-call mapping stops next dispatch; inspect same turn, never resend",
+    "Clear wrong/missing/extra source part or failed scale stops its adoption",
+    "Unknown hand/contact/occlusion stops adoption",
+    "No adaptive crop/prompt/translation after returns",
+    "Do not expand to8directions from n1policy pair"
+  ],
+  "same_executor_history": "Persistent role, expected pose/reference seen, not blinded/independent",
+  "model_info": {
+    "requested_role_model": "gpt-6-luna",
+    "provider_returned_model": null,
+    "backing_image_model": null
+  },
+  "owner_acceptance": "NOT_REVIEWED",
+  "recorded_at_utc": "2026-11-27T14:24:41.981887+00:00"
+}

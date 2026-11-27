@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T13:35:39.663196+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T15:13:42.559029+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1753,6 +1753,29 @@
 - F03／frame_review：DONE、FAIL。Measure observable native points with predeclared inverse; retain V null attachment
 - F03／compose：STOPPED、NOT_APPLICABLE。Reject source pair and stop this viewport trial
 - CLIP／archive：DONE、REVIEW。Freeze rejected fixed-viewport pair and null-preserving observations
+
+### atk01／SE／R026／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R026/workflow-events.jsonl)
+
+- F03／design：DONE、REVIEW。Freeze one contiguous task-opening change with identical four references
+- F03／guide：DONE、PASS。Allow two exact task-directive packets after input/code review
+- F03／generate：DONE、REVIEW。Retain exact A/E artifacts and same-canvas previews
+- F03／frame_review：DONE、FAIL。Compare all4lengths with radial estimates and actual hand/style observations
+- F03／compose：STOPPED、NOT_APPLICABLE。Reject both sources, stop task-opening variations
+- CLIP／archive：DONE、REVIEW。Freeze rejected task-directive pair, stop opening-sentence tuning
+
+### atk01／SE／R027／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R027/workflow-events.jsonl)
+
+- F03／design：DONE、REVIEW。Freeze two source-group policies and part-specific reference routing,3calls maximum
+- F03／guide：DONE、PASS。Bind3exact packets with per-part target/routing and sequential artifact guards
+- F03／generate：IN_PROGRESS、REVIEW。Retain FULL/ARM_HAND exact artifacts, await sameWEAPONcall
+- F03／generate：DONE、REVIEW。Retain all three exact native artifacts; close consumed allowances
+- F03／frame_review：DONE、FAIL。Review each part, distinguish role-inapplicable fields and unknown observations
+- F03／compose：STOPPED、NOT_APPLICABLE。Reject both source-group policies before masks or identity diagnostic
+- CLIP／archive：DONE、REVIEW。Freeze rejected whole versus split source policies with role-aware checks
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

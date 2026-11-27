@@ -1,0 +1,195 @@
+{
+  "id": "R027-ZERO-TRANSFORM-DIAGNOSTIC-ELIGIBILITY-v1",
+  "scope": "Additional evidence gate, not final acceptance; generation-bound measurer unchanged",
+  "source_report_sha256": "5f4475c0a384ef738916b4feadc9261e8be93588eef30af448a3cbed74fcf242",
+  "jobs": {
+    "FULL": {
+      "role": "FULL",
+      "eligible_for_zero_transform_diagnostic": false,
+      "gates": {
+        "source_review_explicit": false,
+        "applicable_length_intervals": false,
+        "required_positions": false,
+        "2D_finish": true,
+        "complete_source": true,
+        "no_extra_parts_explicit": true,
+        "RIGHT_supported": false,
+        "attachment_locatable": true,
+        "axis_proxy_bound": false,
+        "visual_axis_review": false
+      },
+      "required_locations": {
+        "sleeve_root": {
+          "error": 18.374565085792813,
+          "radius": 8.165869218500797,
+          "tolerance": 12,
+          "verdict": "UNKNOWN_THRESHOLD_OVERLAP",
+          "fitted": false
+        },
+        "elbow": {
+          "error": 17.457100437509215,
+          "radius": 6.532695374800638,
+          "tolerance": 12,
+          "verdict": "UNKNOWN_THRESHOLD_OVERLAP",
+          "fitted": false
+        },
+        "grip_axis_proxy": {
+          "error": 9.32067296732029,
+          "radius": 2.4497607655502387,
+          "tolerance": 12,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "fitted": false
+        },
+        "pommel": {
+          "error": 22.300343884064613,
+          "radius": 2.449760765550239,
+          "tolerance": 12,
+          "verdict": "FAIL",
+          "fitted": false
+        },
+        "guard": {
+          "error": 1.509666524945704,
+          "radius": 2.449760765550239,
+          "tolerance": 12,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "fitted": false
+        },
+        "tip": {
+          "error": 1.7588262626307132,
+          "radius": 1.6331738437001595,
+          "tolerance": 12,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "fitted": false
+        }
+      },
+      "optional_grasp_location": {
+        "verdict": "NOT_APPLICABLE_ROLE"
+      },
+      "axis_proxy_bound": {
+        "center_distance": 3.0445460098354182,
+        "guard_projection_fraction": 0.2550303761471844,
+        "upper_bound": 7.735813071099599,
+        "threshold": 3,
+        "basis": "d0+rG+abs(1-t)*rP+abs(t)*rT, conditional on proxy points/radial estimates; not statistical confidence or whole-blade rigidity",
+        "verdict": "UNKNOWN_NOT_CERTIFIED"
+      },
+      "not_claimed": [
+        "source art acceptance",
+        "actual grasp/contact from mixed endpoints",
+        "anatomical wrist target",
+        "3D reachability"
+      ],
+      "unknown_is_not_pass": true
+    },
+    "ARM_HAND": {
+      "role": "ARM_HAND",
+      "eligible_for_zero_transform_diagnostic": false,
+      "gates": {
+        "source_review_explicit": false,
+        "applicable_length_intervals": false,
+        "required_positions": false,
+        "2D_finish": true,
+        "complete_source": true,
+        "no_extra_parts_explicit": true,
+        "RIGHT_supported": true,
+        "attachment_locatable": true,
+        "no_unwanted_weapon_explicit": true,
+        "grasp_posture_supported": true
+      },
+      "required_locations": {
+        "sleeve_root": {
+          "error": 206.78227557358701,
+          "radius": 9.799043062200957,
+          "tolerance": 12,
+          "verdict": "FAIL",
+          "fitted": false
+        },
+        "elbow": {
+          "error": 133.2762493526702,
+          "radius": 9.799043062200957,
+          "tolerance": 12,
+          "verdict": "FAIL",
+          "fitted": false
+        }
+      },
+      "optional_grasp_location": {
+        "error": null,
+        "verdict": "UNKNOWN_UNOBSERVABLE"
+      },
+      "axis_proxy_bound": {
+        "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+      },
+      "not_claimed": [
+        "source art acceptance",
+        "actual grasp/contact from mixed endpoints",
+        "anatomical wrist target",
+        "3D reachability"
+      ],
+      "unknown_is_not_pass": true
+    },
+    "WEAPON": {
+      "role": "WEAPON",
+      "eligible_for_zero_transform_diagnostic": false,
+      "gates": {
+        "source_review_explicit": false,
+        "applicable_length_intervals": false,
+        "required_positions": false,
+        "2D_finish": true,
+        "complete_source": true,
+        "no_extra_parts_explicit": true,
+        "axis_proxy_bound": false,
+        "visual_axis_review": true
+      },
+      "required_locations": {
+        "pommel": {
+          "error": 16.26037022108213,
+          "radius": 2.449760765550239,
+          "tolerance": 12,
+          "verdict": "FAIL",
+          "fitted": false
+        },
+        "guard": {
+          "error": 0.7798900833006432,
+          "radius": 2.449760765550239,
+          "tolerance": 12,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "fitted": false
+        },
+        "tip": {
+          "error": 1.7588262626307132,
+          "radius": 1.6331738437001595,
+          "tolerance": 12,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "fitted": false
+        },
+        "grip_axis_proxy": {
+          "error": 7.132445290496725,
+          "radius": 2.4497607655502387,
+          "tolerance": 12,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "fitted": false
+        }
+      },
+      "optional_grasp_location": {
+        "verdict": "NOT_APPLICABLE_ROLE"
+      },
+      "axis_proxy_bound": {
+        "center_distance": 0.43627333911573934,
+        "guard_projection_fraction": 0.23310639162686703,
+        "upper_bound": 5.145443239414056,
+        "threshold": 3,
+        "basis": "d0+rG+abs(1-t)*rP+abs(t)*rT, conditional on proxy points/radial estimates; not statistical confidence or whole-blade rigidity",
+        "verdict": "UNKNOWN_NOT_CERTIFIED"
+      },
+      "not_claimed": [
+        "source art acceptance",
+        "actual grasp/contact from mixed endpoints",
+        "anatomical wrist target",
+        "3D reachability"
+      ],
+      "unknown_is_not_pass": true
+    }
+  },
+  "group_B_eligible": false,
+  "group_B_contact_status": "NOT_RUN_REQUIRES_ACTUAL_DIAGNOSTIC_COMPOSITE_AND_REVIEW"
+}

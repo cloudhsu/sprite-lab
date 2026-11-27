@@ -1,0 +1,126 @@
+{
+  "id": "R026-TASK-DIRECTIVE-v1",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.21",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "hypothesis": "Changing only the primary task opening to in-place material repaint may reduce source projection errors while retaining complete plausible2D part",
+  "groups": {
+    "A": "Fresh Generate task control",
+    "E": "Fresh in-place material repaint task"
+  },
+  "changed_factor": "One contiguous opening task sentence only, generate vs in-place repaint retaining target landmark positions/projected lengths",
+  "fixed": [
+    "four reference bytes and order",
+    "full1024 canvas and pose/camera",
+    "all other prompt characters including coordinates/hand/style/alpha restrictions",
+    "completeRIGHTarm/hand/fullweapon grouping",
+    "same existing Luna persistent role",
+    "newcontrol A",
+    "one call per group",
+    "same geometry/uncertainty criteria"
+  ],
+  "budgets": {
+    "image_calls_per_group": 1,
+    "total_image_calls": 2,
+    "automatic_retries": 0
+  },
+  "execution_order": [
+    "A",
+    "E"
+  ],
+  "geometry": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "native_conversion": "Both groups identical full-canvas pixel-center map: canonical=(native_index+0.5)*1024/raw_side-0.5; radius*=1024/raw_side; no output-bbox fit",
+    "target_points": {
+      "Rshoulder": [
+        451.03,
+        466.59
+      ],
+      "Relbow": [
+        449.17,
+        417.07
+      ],
+      "guard": [
+        475.54,
+        341.07
+      ],
+      "tip": [
+        428.03,
+        161.02
+      ],
+      "pommel": [
+        485.72,
+        379.65
+      ],
+      "grip_axis_proxy": [
+        480.17,
+        358.61
+      ]
+    },
+    "projected_lengths": {
+      "guard_tip": 186.2127884974606,
+      "pommel_guard": 39.900486212576396,
+      "elbow_to_grip_proxy": 66.17077602688363,
+      "shoulder_to_elbow_proxy": 49.55491902929515
+    },
+    "hand_proxy_anatomy": "NOT_CERTIFIED; no thumb/phalanx truth inferred from block",
+    "actual_image_observations": "NOT_RUN",
+    "anatomical_wrist_target": null
+  },
+  "coordinate_mapping": {
+    "A": {
+      "origin": [
+        0,
+        0
+      ],
+      "side": 1024
+    },
+    "E": {
+      "origin": [
+        0,
+        0
+      ],
+      "side": 1024
+    }
+  },
+  "criteria": {
+    "position_tolerance_norm1024_px": 12,
+    "projected_length_relative_tolerance": 0.15,
+    "hilt_blade_collinearity_norm1024_px": 3,
+    "reason": "Exploratory guide-following thresholds fixed before returns; style/handedness/motion remain separately reviewed; not universal asset standards.",
+    "scope": "Projected guide proxy and weapon measurements only; no anatomical wrist/forearm target, no wrist anatomy PASS from proxy."
+  },
+  "measurement_policy": "Observe raw first. Mark sleeve root, elbow bend, actual wrist mouth, palm center, grip-axis proxy between pommel/guard, guard/tip/pommel separately. Guide Rwrist is grip-axis proxy, not biological wrist. Actual wrist mouth and forearm bone length have no target truth: UNKNOWN, excluded from 12px/15% gates. Sleeve/elbow proxies carry visual uncertainty.",
+  "raw_evaluation": {
+    "scale_lengths": "Record normalized shoulder-to-elbow proxy, elbow-to-grip-axis proxy and sword extents vs guide; no fit. Do not call elbow-to-grip a forearm length.",
+    "location": "separate global offset from shape/length residual",
+    "ownership": "RIGHT hand thumb/palm/finger-wrap must be observable; UNKNOWN not full pass",
+    "parts": "full arm and full straight sword; no body or missing endpoints",
+    "alpha": "retain raw alpha and expose whether truly transparent; no color-key step differs between groups"
+  },
+  "registration": "Native observations then fixed pixel-center conversion; sleeve-root translation diagnostic only when observable, root fit not validation; no rotation/mirror/output-fit/rescale/warp",
+  "compositing": "Only candidate with necessary source checks supported may proceed to fixed-coordinate same-body composition; body/left hand/legs remain original; no guide RGB in final.",
+  "stop": [
+    "one allotted call exhausted per group",
+    "tool unavailable or exact-call mapping unknown; inspect same turn without retry",
+    "missing source endpoint or separately identifiable sleeve attachment prevents adoption",
+    "extra torso/head/shoulder armor/other hand in source",
+    "clear wrong hand or hand identityUNKNOWN prevents adoption",
+    "would need returned-bbox scale, mirror or bone stretching",
+    "do not expand to64from n1pair"
+  ],
+  "style_gate": "2D finished line/flat/cel art independently reviewed; geometric conformity alone cannot adopt blocky3D proxy finish",
+  "unknown_policy": "All seven actual points requested; unobservable point xy/radius null. Dependent measures only UNKNOWN; no fabricated shoulder or wrist. Actual hand/axis review independent of prompt identity.",
+  "ratio_policy": "Preplanned diagnostic, shared endpoints not independent evidence; original individual length/location/axis gates remain authoritative",
+  "transport": "Existing GUI writer via reviewed exact packet loader, no CLI/new role/API fallback",
+  "same_executor_history": "Persistent role, expected pose visible, not blind or independent; no previous raw as reference",
+  "implementation_limit": "Text instruction only; tool exposes no documented hard pixel-lock mode; no promise actual pixels stay locked",
+  "owner_acceptance": "NOT_REVIEWED",
+  "backing_image_model": null,
+  "recorded_at_utc": "2026-11-27T13:45:59.056383+00:00"
+}

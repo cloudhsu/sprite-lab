@@ -1,0 +1,72 @@
+{
+  "id": "R027-ARM_HAND-ASTRA-OBSERVATIONS",
+  "source": "Actual existing /root/astra_art_review final response, root transcription",
+  "raw_sha256": "9122635c1205857dc764774a52f48522551b5df02c22dc143ff2ba1d783def5e",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "coordinate_space": "RAW_NATIVE_1254",
+  "expected_pose_seen": true,
+  "blind_review": false,
+  "observed_points": {
+    "sleeve_root": {
+      "xy": [
+        582,
+        823
+      ],
+      "uncertainty_radius_px": 12
+    },
+    "elbow": {
+      "xy": [
+        555,
+        674
+      ],
+      "uncertainty_radius_px": 12
+    },
+    "wrist_mouth": {
+      "xy": [
+        623,
+        555
+      ],
+      "uncertainty_radius_px": 6
+    },
+    "palm_center": {
+      "xy": [
+        636,
+        515
+      ],
+      "uncertainty_radius_px": 9
+    },
+    "grasp_axis_observed": {
+      "xy": null,
+      "uncertainty_radius_px": null
+    }
+  },
+  "handedness": {
+    "status": "RIGHT_SUPPORTED",
+    "basis": "Thenar pad connects opposing thumb across index, four fingers curl from opposite side and little finger end returns toward palm root; supportsRIGHTpalmar reading",
+    "limits": "Visible2D support only;anatomical wrist/3D roll/reachability not certified"
+  },
+  "weapon_axis": {
+    "status": "NOT_APPLICABLE_SINGLE_SOURCE",
+    "limits": "FULL central3.04 bound7.74 not a3px certificate;ARM weaponaxis inapplicable"
+  },
+  "style": {
+    "status": "SUPPORTED_2D_LINE_FLAT_CEL"
+  },
+  "sleeve_root_independently_locatable": true,
+  "extra_body_head_armor_or_hand_visible": false,
+  "completeness": "SUPPORTED_COMPLETE_COMPONENT",
+  "diagnostic_assembly_allowed": false,
+  "production_composite_allowed": false,
+  "actual_wrist_target": null,
+  "verdict": "FAIL_SOURCE_SCALE",
+  "reason": "Upperarm interval123.65[104.05,143.25]fails target49.55;root/elbow positionsfail;actualshaftaxis/contact unknown",
+  "owner_acceptance": "NOT_REVIEWED",
+  "unwanted_weapon_visible": false,
+  "grasp_posture": {
+    "status": "SUPPORTED_GRASP_POSTURE",
+    "limits": "Flexed fingers/thumb opposition only,grasp-axis point and actualweaponcontactUNKNOWN"
+  }
+}

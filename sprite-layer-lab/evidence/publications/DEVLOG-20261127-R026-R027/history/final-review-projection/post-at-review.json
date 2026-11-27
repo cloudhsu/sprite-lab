@@ -1,0 +1,136 @@
+{
+  "number": 39,
+  "post_id": "L039",
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "title": "手和劍分開畫，組起來就會比較準嗎",
+  "folder": "devlogs/L039_手和劍分開畫，組起來就會比較準嗎",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n手和劍分開畫，組起來就會比較準嗎\n\n前面一直用完整的手臂、手掌和劍一起產圖，比例常常跑掉。這次我想試試，把劍當成獨立部件，會不會比較好控制？\n\n正式拆之前，先用兩張新圖比較任務說法。參考完全一樣，一張要求依圖生成，一張要求沿原位置做材質重繪。這一對裡，後者四段長度都比較接近導引，但仍有三段超出容差，手別也無法確認。比較接近，還不能直接拿去組。\n\n接著固定同一個東南方向、舉劍過頭的動作格，做兩種分組。A 把手臂、手掌、整把劍一起生成，花一次；B 保留手臂和手掌連在一起，整把劍另外生成，花兩次。第三張參考按部件分配：臂手看完整握持圖，劍只取同圖的護手與柄尾材質；兩者的位置與大小依各自的 3D 導引，另有共用材質和灰身體參考。所以結果只能比較這兩套做法，不能說差異全是圖層數造成。\n\n這裡的分層，要保留完整部件。Codex 從同一份 3D 模型，分別渲染臂手和整把劍；原本被手擋住的柄段也在。不能從可見的武器區域直接剪一張，否則要貼進手裡時，背後那一段早就不見了。\n\n回圖交給 Astra 看原生尺寸，再按事前固定的畫布座標量測。拆開的臂手，拇指和指序有足夠證據支持是右手；可是上臂長度約 123.65，導引只有 49.55，仍明顯過長。劍的刃長約 186.37，接近導引 186.21；劍柄卻是 56.65，超過導引 39.90。這些都是共同畫布上的投影值，不是人的實際骨長。\n\n所以兩套來源組都沒有進合成。這時把劍移進拳頭，或把整條手臂縮小，看起來也許比較順，卻會把來源本身的比例問題藏起來。這輪先把原圖留下，沒有做輸出遮罩或人物組合。\n\n檢查也得隨部件改變。單獨的劍沒有左右手問題，應記不適用；只有臂手的來源，還沒有劍的端點，不能直接拿來量肘到劍柄握點。拳內握軸看不清，就記未知，不能拿掌中心補上。右手形態獲支持，也還不代表這隻手已經握住另一張圖的劍。\n\n另外找到一個值得追的線索：原本 3D 握柄只有圓柱，沒有獨立的尾端金屬帽。回圖是不是把原柄底當成加裝端帽的起點？目前只是推測，舊的失敗判定保留。下一輪會固定原柄尾中心，只比較導引有沒有明確畫出端帽。\n\n兩輪合計 5 次產圖、5 張原圖，四個來源組都未採用，沒有新人物或動畫。這次的收穫是拆清楚了：手別較容易判讀、劍刃長度接近，與整套來源可以正確組合，是不同的事情。每組只有一次，也還不能推成普遍成功率。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n手和劍分開畫，組起來就會比較準嗎\n\n固定同一個東南方向舉劍格：A完整臂手劍一起畫，花1次；B連續臂手和完整劍分開畫，花2次。部件參考也依用途分配，這是兩套製作做法的比較，不能把差異全歸給圖層數。導引從同一3D模型各自完整渲染，被手擋住的柄段也保留。",
+    "2/3 拆開的臂手，右手形態獲Astra支持，但上臂投影123.65，導引49.55，仍太長。劍刃186.37接近導引186.21，劍柄卻56.65、導引39.90。兩套來源組都沒進合成；不把劍移進拳頭來藏比例問題。單獨武器的手別是不適用，拳內握軸看不清則是未知，兩者分開記。",
+    "3/3 加上前一輪任務語句比較，合計5次產圖、5原圖，四個來源組都未採用，0新人物／動畫。右手形態有支持，不等於已握住另一張劍。另發現3D柄沒有獨立端帽，下一輪只測明確畫出端帽是否有幫助；目前是待測推測，不改舊FAIL。每組一次，不能推普遍成功率。 #精靈圖"
+  ],
+  "status": "draft",
+  "production": "COMPLETE_DRAFT",
+  "published_platforms": [],
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "460c7cc2d74987aa6c7ab16b361d1793005ad7cd61e21e41b4ceaba39eca0546"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "7b423d1be3a9069a7c51846c53b91718228ea1679574ed29d1f4f4f03836edf7"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "461cd2b1a6d66a2d14c2c8c0910d334b9c8f5701a892c5cb39db8047d99346cc"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "f855dd6fbf241ad4bab21bb768c7e0120f98010b36323aad5c5967585a999099"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "a52a064ab6aa33a371d38a7d7733f232d3d4f22584815473948e881094be8647"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "be7ce1c70b23ca35d45b71fc5acef7317e961055438a2491486da8456c895bca"
+    }
+  ],
+  "concept": "layers",
+  "source_job": "evidence/publications/DEVLOG-20261127-R026-R027",
+  "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
+  "problem": "完整臂手劍比例難控制，拆成兩份來源會不會較容易？",
+  "change": "A完整臂手劍1call；B連續臂手＋完整劍2call，依部件路由相關參考。",
+  "remaining": "兩個來源組都未採用；沒有輸出mask、診斷合成或新人物動畫。",
+  "steps": [
+    [
+      "同一模型，各自保留完整部件",
+      "手後柄段也渲染；不裁可見ID。輸入保留300個原被臂手遮住的武器像素。"
+    ],
+    [
+      "來源先檢查，再決定能否組合",
+      "原生標點，按固定畫布換算；不依回圖bbox縮放，也不移劍套拳。"
+    ],
+    [
+      "按角色分清不適用與未知",
+      "劍沒有手別；臂手還沒有武器端點。實際接觸仍待組合後檢查。"
+    ]
+  ],
+  "lesson": [
+    "右手形態有支持，比例還要另查。",
+    "刃長接近，不代表整把劍合格。",
+    "拆件增加呼叫成本，成功率要靠後續實測。"
+  ],
+  "evidence": [
+    {
+      "path": "evidence/publications/DEVLOG-20261127-R026-R027/assets/task-directive-pair.png",
+      "kind": "REAL_EXPERIMENT_FIXED_CANONICAL_DISPLAY"
+    }
+  ],
+  "cover_evidence": {
+    "path": "evidence/publications/DEVLOG-20261127-R026-R027/assets/all-source-roles.png",
+    "kind": "REAL_EXPERIMENT_FIXED_CANONICAL_DISPLAY"
+  },
+  "cover_caption": "三列是完整、臂手、武器的實際導引與AI來源；分開展示，沒有組合成品",
+  "cover_kind": "真實對照／兩種來源分組、3次產圖，均未採用",
+  "pair_evidence": [
+    {
+      "path": "evidence/publications/DEVLOG-20261127-R026-R027/assets/arm-source.png",
+      "kind": "REAL_EXPERIMENT_FIXED_CANONICAL_DISPLAY"
+    },
+    {
+      "path": "evidence/publications/DEVLOG-20261127-R026-R027/assets/weapon-source.png",
+      "kind": "REAL_EXPERIMENT_FIXED_CANONICAL_DISPLAY"
+    }
+  ],
+  "pair_labels": [
+    "臂手／右手有支持，上臂過長",
+    "完整劍／刃長接近，柄長失敗"
+  ],
+  "comparison_caption": "兩張同為B組的分開來源，非合成。單位是共同1024畫布的投影代理；沒有按輪廓fit。",
+  "flow_evidence": {
+    "path": "evidence/publications/DEVLOG-20261127-R026-R027/assets/actual-guides.png",
+    "kind": "ACTUAL_3D_COMPONENT_GUIDES"
+  },
+  "flow_caption": "同mesh的完整導引；3D只作定位／比較，沒有貼入正式成果。",
+  "result_rows": [
+    [
+      "本輪R027成本",
+      "A 1call對B 2call；2來源組均退回。"
+    ],
+    [
+      "來源檢查",
+      "3張尺度FAIL；手別：右手支持1、未知1、武器不適用1。"
+    ],
+    [
+      "兩輪合計",
+      "R026＋R027：5call／5raw，四個來源組均未採用。"
+    ],
+    [
+      "下一步／未執行",
+      "測明確端帽導引；0新人物／動畫，使用者未接受。"
+    ]
+  ],
+  "problem_evidence_caption": "拆件前的 R026：中間依圖生成，右邊原位材質重繪。兩張都未採用。",
+  "independent_review": "AI_REVIEWED_CORRECTIONS_CLOSED;OWNER_NOT_REVIEWED",
+  "publication_evidence": null,
+  "counts": {
+    "facebook_characters": 1057,
+    "threads_characters": [
+      148,
+      138,
+      129
+    ]
+  },
+  "rebuild_command": "python tools/devlog_series.py --lab layer"
+}

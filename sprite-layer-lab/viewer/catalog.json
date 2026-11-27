@@ -111021,6 +111021,573 @@
           ]
         }
       }
+    },
+    {
+      "id": "R026-A",
+      "label": "R026 A · 依圖生成新控制",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "REJECTED_SOURCE_NO_COMPOSITE",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R026/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（實際turn配置）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "2raw、0新人物／動畫；底層影像模型UNKNOWN。"
+      },
+      "note": "原生來源與canonical診斷分開，兩張未採用，沒有新連播。",
+      "directions": {
+        "SE": {
+          "status": "FAIL_SOURCE_SCALE",
+          "playback_allowed": false,
+          "sequence_label": "單格失敗來源／沒有新動畫",
+          "note": "手別UNKNOWN不算RIGHT通過。",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "舉劍過頭／來源未採用",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R026/attempts/R026-SE-F03-RIGHT-A-A01/raw.png",
+              "source_only": true,
+              "primary_label": "原始完整部件／來源比例失敗，沒有最終合成",
+              "verdict": "FAIL_SOURCE_SCALE",
+              "note": "兩張2D完成度有支持；手別UNKNOWN，臂鏈與柄長仍FAIL。固定整畫布比較，不依回圖fit。",
+              "layers": [
+                {
+                  "id": "RIGHT_COMPLETE",
+                  "label": "原生完整來源／手別尚未支持",
+                  "image": "../evidence/experiments/R026/attempts/R026-SE-F03-RIGHT-A-A01/raw.png",
+                  "sha256": "3fee26f760d09bdb1bc19d68ee2c8b8782ecb18e2bddde74ba8e7f996b68dac8"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R026-pair",
+                  "label": "同canonical裁窗／事前固定逆映射",
+                  "image": "../evidence/experiments/R026/previews/guide-A-E-same-canonical-window.png"
+                },
+                {
+                  "id": "R026-inputs",
+                  "label": "兩組完全共用四參考／非成品",
+                  "image": "../evidence/experiments/R026/previews/task-directive-inputs.png"
+                },
+                {
+                  "id": "R026-target",
+                  "label": "本組實際3D輸入／非成果",
+                  "image": "../evidence/experiments/R026/inputs/01-RIGHT-target1024.png"
+                },
+                {
+                  "id": "R026-backgrounds",
+                  "label": "原生raw三底／未清理",
+                  "image": "../evidence/experiments/R026/previews/A-raw-three-backgrounds.png"
+                },
+                {
+                  "id": "R026-full-canonical",
+                  "label": "完整固定逆映射畫布／非正式人物",
+                  "image": "../evidence/experiments/R026/previews/guide-A-E-canonical.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步流程",
+                  "path": "../evidence/experiments/R026/WORKFLOW.md"
+                },
+                {
+                  "label": "執行契約 v1",
+                  "path": "../evidence/experiments/R026/contracts/trial-v1.json"
+                },
+                {
+                  "label": "唯一任務句差異",
+                  "path": "../evidence/experiments/R026/checks/single-factor-report.json"
+                },
+                {
+                  "label": "實際封包",
+                  "path": "../evidence/experiments/R026/attempts/R026-SE-F03-RIGHT-A-A01/tool-packet.json"
+                },
+                {
+                  "label": "執行映射與模型",
+                  "path": "../evidence/experiments/R026/attempts/R026-SE-F03-RIGHT-A-A01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "原生觀測與UNKNOWN",
+                  "path": "../evidence/experiments/R026/reviews/astra-A-observations.json"
+                },
+                {
+                  "label": "可空值量測",
+                  "path": "../evidence/experiments/R026/checks/geometry-report.json"
+                }
+              ],
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R026-E",
+      "label": "R026 E · 原位材質重繪指令",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "REJECTED_SOURCE_NO_COMPOSITE",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R026/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（實際turn配置）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "2raw、0新人物／動畫；底層影像模型UNKNOWN。"
+      },
+      "note": "原生來源與canonical診斷分開，兩張未採用，沒有新連播。",
+      "directions": {
+        "SE": {
+          "status": "FAIL_SOURCE_SCALE",
+          "playback_allowed": false,
+          "sequence_label": "單格失敗來源／沒有新動畫",
+          "note": "手別UNKNOWN不算RIGHT通過。",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "舉劍過頭／來源未採用",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R026/attempts/R026-SE-F03-RIGHT-E-A01/raw.png",
+              "source_only": true,
+              "primary_label": "原始完整部件／來源比例失敗，沒有最終合成",
+              "verdict": "FAIL_SOURCE_SCALE",
+              "note": "兩張2D完成度有支持；手別UNKNOWN，臂鏈與柄長仍FAIL。固定整畫布比較，不依回圖fit。",
+              "layers": [
+                {
+                  "id": "RIGHT_COMPLETE",
+                  "label": "原生完整來源／手別尚未支持",
+                  "image": "../evidence/experiments/R026/attempts/R026-SE-F03-RIGHT-E-A01/raw.png",
+                  "sha256": "3eefa2ed437d5f52bd847887deca33ff4b06916400bafe8ea722cbd6668975f2"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R026-pair",
+                  "label": "同canonical裁窗／事前固定逆映射",
+                  "image": "../evidence/experiments/R026/previews/guide-A-E-same-canonical-window.png"
+                },
+                {
+                  "id": "R026-inputs",
+                  "label": "兩組完全共用四參考／非成品",
+                  "image": "../evidence/experiments/R026/previews/task-directive-inputs.png"
+                },
+                {
+                  "id": "R026-target",
+                  "label": "本組實際3D輸入／非成果",
+                  "image": "../evidence/experiments/R026/inputs/01-RIGHT-target1024.png"
+                },
+                {
+                  "id": "R026-backgrounds",
+                  "label": "原生raw三底／未清理",
+                  "image": "../evidence/experiments/R026/previews/E-raw-three-backgrounds.png"
+                },
+                {
+                  "id": "R026-full-canonical",
+                  "label": "完整固定逆映射畫布／非正式人物",
+                  "image": "../evidence/experiments/R026/previews/guide-A-E-canonical.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步流程",
+                  "path": "../evidence/experiments/R026/WORKFLOW.md"
+                },
+                {
+                  "label": "執行契約 v1",
+                  "path": "../evidence/experiments/R026/contracts/trial-v1.json"
+                },
+                {
+                  "label": "唯一任務句差異",
+                  "path": "../evidence/experiments/R026/checks/single-factor-report.json"
+                },
+                {
+                  "label": "實際封包",
+                  "path": "../evidence/experiments/R026/attempts/R026-SE-F03-RIGHT-E-A01/tool-packet.json"
+                },
+                {
+                  "label": "執行映射與模型",
+                  "path": "../evidence/experiments/R026/attempts/R026-SE-F03-RIGHT-E-A01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "原生觀測與UNKNOWN",
+                  "path": "../evidence/experiments/R026/reviews/astra-E-observations.json"
+                },
+                {
+                  "label": "可空值量測",
+                  "path": "../evidence/experiments/R026/checks/geometry-report.json"
+                }
+              ],
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R027-FULL",
+      "label": "R027 完整臂手劍／A組1call",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "REJECTED_SOURCE_NO_COMPOSITE",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R027/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（實際turn配置）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "三call屬兩個來源組；沒有新人物／動畫。"
+      },
+      "note": "手別UNKNOWN；柄長FAIL，兩段臂鏈跨門檻未知。",
+      "directions": {
+        "SE": {
+          "status": "FAIL_SOURCE_SCALE",
+          "playback_allowed": false,
+          "sequence_label": "單格來源／無新動畫",
+          "note": "手別UNKNOWN；柄長FAIL，兩段臂鏈跨門檻未知。",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "舉劍過頭／失敗來源",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R027/attempts/R027-SE-F03-FULL-A01/raw.png",
+              "source_only": true,
+              "primary_label": "原生部件來源／未採用，沒有最終合成",
+              "verdict": "FAIL_SOURCE_SCALE",
+              "note": "手別UNKNOWN；柄長FAIL，兩段臂鏈跨門檻未知。",
+              "layers": [
+                {
+                  "id": "FULL",
+                  "label": "完整臂手劍／A組1call／原圖",
+                  "image": "../evidence/experiments/R027/attempts/R027-SE-F03-FULL-A01/raw.png",
+                  "sha256": "a66f3cc7fac006eee1828276e1fa533495d265cc9cec5fdeafc22dae831f9009"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R027-sources",
+                  "label": "實際導引與三份來源／分開顯示，非合成",
+                  "image": "../evidence/experiments/R027/previews/guide-and-source-roles.png"
+                },
+                {
+                  "id": "R027-target",
+                  "label": "本部件完整3D導引／非成果",
+                  "image": "../evidence/experiments/R027/inputs/01-FULL-target1024.png"
+                },
+                {
+                  "id": "R027-bg",
+                  "label": "原生raw三底／未清理",
+                  "image": "../evidence/experiments/R027/previews/FULL-raw-three-backgrounds.png"
+                },
+                {
+                  "id": "R027-window",
+                  "label": "固定共同座標窗／沒有fit",
+                  "image": "../evidence/experiments/R027/previews/FULL-source-canonical-window.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步流程",
+                  "path": "../evidence/experiments/R027/WORKFLOW.md"
+                },
+                {
+                  "label": "執行契約 v1",
+                  "path": "../evidence/experiments/R027/contracts/trial-v1.json"
+                },
+                {
+                  "label": "實際封包",
+                  "path": "../evidence/experiments/R027/attempts/R027-SE-F03-FULL-A01/tool-packet.json"
+                },
+                {
+                  "label": "執行映射與模型",
+                  "path": "../evidence/experiments/R027/attempts/R027-SE-F03-FULL-A01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "原生觀測",
+                  "path": "../evidence/experiments/R027/reviews/astra-FULL-observations.json"
+                },
+                {
+                  "label": "分角色量測",
+                  "path": "../evidence/experiments/R027/checks/source-geometry-report.json"
+                },
+                {
+                  "label": "必要試組條件",
+                  "path": "../evidence/experiments/R027/checks/assembly-eligibility.json"
+                },
+                {
+                  "label": "分母與成本",
+                  "path": "../evidence/experiments/R027/STATISTICS.md"
+                }
+              ],
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R027-ARM_HAND",
+      "label": "R027 連續臂手／B組之1",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "REJECTED_SOURCE_NO_COMPOSITE",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R027/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（實際turn配置）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "三call屬兩個來源組；沒有新人物／動畫。"
+      },
+      "note": "右手可見形態有支持，上臂過長；未驗實際持劍接觸。",
+      "directions": {
+        "SE": {
+          "status": "FAIL_SOURCE_SCALE",
+          "playback_allowed": false,
+          "sequence_label": "單格來源／無新動畫",
+          "note": "右手可見形態有支持，上臂過長；未驗實際持劍接觸。",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "舉劍過頭／失敗來源",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R027/attempts/R027-SE-F03-ARM_HAND-B01/raw.png",
+              "source_only": true,
+              "primary_label": "原生部件來源／未採用，沒有最終合成",
+              "verdict": "FAIL_SOURCE_SCALE",
+              "note": "右手可見形態有支持，上臂過長；未驗實際持劍接觸。",
+              "layers": [
+                {
+                  "id": "ARM_HAND",
+                  "label": "連續臂手／B組之1／原圖",
+                  "image": "../evidence/experiments/R027/attempts/R027-SE-F03-ARM_HAND-B01/raw.png",
+                  "sha256": "9122635c1205857dc764774a52f48522551b5df02c22dc143ff2ba1d783def5e"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R027-sources",
+                  "label": "實際導引與三份來源／分開顯示，非合成",
+                  "image": "../evidence/experiments/R027/previews/guide-and-source-roles.png"
+                },
+                {
+                  "id": "R027-target",
+                  "label": "本部件完整3D導引／非成果",
+                  "image": "../evidence/experiments/R027/inputs/01-ARM_HAND-target1024.png"
+                },
+                {
+                  "id": "R027-bg",
+                  "label": "原生raw三底／未清理",
+                  "image": "../evidence/experiments/R027/previews/ARM_HAND-raw-three-backgrounds.png"
+                },
+                {
+                  "id": "R027-window",
+                  "label": "固定共同座標窗／沒有fit",
+                  "image": "../evidence/experiments/R027/previews/ARM_HAND-source-canonical-window.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步流程",
+                  "path": "../evidence/experiments/R027/WORKFLOW.md"
+                },
+                {
+                  "label": "執行契約 v1",
+                  "path": "../evidence/experiments/R027/contracts/trial-v1.json"
+                },
+                {
+                  "label": "實際封包",
+                  "path": "../evidence/experiments/R027/attempts/R027-SE-F03-ARM_HAND-B01/tool-packet.json"
+                },
+                {
+                  "label": "執行映射與模型",
+                  "path": "../evidence/experiments/R027/attempts/R027-SE-F03-ARM_HAND-B01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "原生觀測",
+                  "path": "../evidence/experiments/R027/reviews/astra-ARM_HAND-observations.json"
+                },
+                {
+                  "label": "分角色量測",
+                  "path": "../evidence/experiments/R027/checks/source-geometry-report.json"
+                },
+                {
+                  "label": "必要試組條件",
+                  "path": "../evidence/experiments/R027/checks/assembly-eligibility.json"
+                },
+                {
+                  "label": "分母與成本",
+                  "path": "../evidence/experiments/R027/STATISTICS.md"
+                }
+              ],
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R027-WEAPON",
+      "label": "R027 完整劍／B組之2",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "REJECTED_SOURCE_NO_COMPOSITE",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R027/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（實際turn配置）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "三call屬兩個來源組；沒有新人物／動畫。"
+      },
+      "note": "刃長接近，柄長及柄尾位置FAIL；沒有手，手別不適用。",
+      "directions": {
+        "SE": {
+          "status": "FAIL_SOURCE_SCALE",
+          "playback_allowed": false,
+          "sequence_label": "單格來源／無新動畫",
+          "note": "刃長接近，柄長及柄尾位置FAIL；沒有手，手別不適用。",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "舉劍過頭／失敗來源",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R027/attempts/R027-SE-F03-WEAPON-B01/raw.png",
+              "source_only": true,
+              "primary_label": "原生部件來源／未採用，沒有最終合成",
+              "verdict": "FAIL_SOURCE_SCALE",
+              "note": "刃長接近，柄長及柄尾位置FAIL；沒有手，手別不適用。",
+              "layers": [
+                {
+                  "id": "WEAPON",
+                  "label": "完整劍／B組之2／原圖",
+                  "image": "../evidence/experiments/R027/attempts/R027-SE-F03-WEAPON-B01/raw.png",
+                  "sha256": "1e39640ef300bbaa1b747fa246a9459eac708b9d012e24273ff00894ba1225dd"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R027-sources",
+                  "label": "實際導引與三份來源／分開顯示，非合成",
+                  "image": "../evidence/experiments/R027/previews/guide-and-source-roles.png"
+                },
+                {
+                  "id": "R027-target",
+                  "label": "本部件完整3D導引／非成果",
+                  "image": "../evidence/experiments/R027/inputs/01-WEAPON-target1024.png"
+                },
+                {
+                  "id": "R027-bg",
+                  "label": "原生raw三底／未清理",
+                  "image": "../evidence/experiments/R027/previews/WEAPON-raw-three-backgrounds.png"
+                },
+                {
+                  "id": "R027-window",
+                  "label": "固定共同座標窗／沒有fit",
+                  "image": "../evidence/experiments/R027/previews/WEAPON-source-canonical-window.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步流程",
+                  "path": "../evidence/experiments/R027/WORKFLOW.md"
+                },
+                {
+                  "label": "執行契約 v1",
+                  "path": "../evidence/experiments/R027/contracts/trial-v1.json"
+                },
+                {
+                  "label": "實際封包",
+                  "path": "../evidence/experiments/R027/attempts/R027-SE-F03-WEAPON-B01/tool-packet.json"
+                },
+                {
+                  "label": "執行映射與模型",
+                  "path": "../evidence/experiments/R027/attempts/R027-SE-F03-WEAPON-B01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "原生觀測",
+                  "path": "../evidence/experiments/R027/reviews/astra-WEAPON-observations.json"
+                },
+                {
+                  "label": "分角色量測",
+                  "path": "../evidence/experiments/R027/checks/source-geometry-report.json"
+                },
+                {
+                  "label": "必要試組條件",
+                  "path": "../evidence/experiments/R027/checks/assembly-eligibility.json"
+                },
+                {
+                  "label": "分母與成本",
+                  "path": "../evidence/experiments/R027/STATISTICS.md"
+                }
+              ],
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              }
+            }
+          ]
+        }
+      }
     }
   ],
   "review_readiness": {

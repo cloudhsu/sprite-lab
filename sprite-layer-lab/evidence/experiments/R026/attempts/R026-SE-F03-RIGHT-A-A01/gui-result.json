@@ -1,0 +1,64 @@
+{
+  "attempt_id": "R026-SE-F03-RIGHT-A-A01",
+  "actual_tool_packet": {
+    "prompt": "Use case: precise 2D game-sprite component generation from a fixed orthographic guide.\nGenerate exactly ONE square1024x1024 RGBA image with genuine transparent background. This is a SINGLE frame, not a sheet. Output ONLY the complete anatomical RIGHT upper arm from its shoulder attachment, elbow, gray forearm bracer, RIGHT gripping hand, sword handle, pommel, crossguard and complete straight blade. Keep the whole unoccluded component even where the real body will later cover it. No torso, head, hair, legs, other arm/hand, shoulder armor, labels, panels, ground or effects in the output.\n\nReference1 is the fixed EDIT TARGET: its colored complete RIGHT arm/hand/sword controls viewpoint, pose, placement, scale and full component silhouette. If neutral gray BODY context also appears in Reference1, it is only same-coordinate context for shoulder/body scale. Do not render, merge, or trace that gray body into the complete isolated RIGHT output; the independent sleeve attachment must remain identifiable. All original colored RIGHT pixels describe the same complete unoccluded part. Convert the block proxy into crisp dark line art with fully filled flat colors and two-step cel shading. Dark navy fitted upper sleeve, curved gray forearm bracer, natural skin, dark leather grip and gray steel sword. Do not leave blocky 3D facets in finished art. Preserve the blank canvas; never enlarge or independently recenter the isolated arm to fill it. Camera is SE front three-quarter, orthographic pitch30 degrees. The selected attack phase is grip above the head. Follow the target projection, not a preferred straight-on hand view.\n\nReference2 is MATERIAL/LINE FINISH only; do not copy its crops as new objects or borrow any pose. Reference3 is anatomical RIGHT grip topology only: thumb opposition and finger wrap, not its wrist angle, camera, arm scale, blade direction or colored edge residue. Do not mirror it. If Reference4 is supplied, it is ONLY a same-coordinate neutral gray body context to understand where the shoulder attaches and the arm size relative to the torso. It supplies no new clothing or hand style. Reference1 remains the same target regardless of Reference4 availability. Do not render Reference4 or any part of its body in the output.\n\nRight shoulder attachment is near(451.03,466.59), elbow bend(449.17,417.07), grip-axis reference(480.17,358.61), crossguard center(475.54,341.07), blade tip(428.03,161.02), pommel center(485.72,379.65) on the1024 square. These are projected guide coordinates, not permission to invent anatomy. The grip-axis reference is a proxy point between guard and pommel, NOT an anatomical wrist joint. Place a natural wrist mouth at the hand-to-bracer transition; no exact wrist-bone target is specified. Keep the shoulder, elbow, real wrist and palm anatomically connected; do not exchange hands or independently stretch bones. Keep a plausible neutral gripping wrist and correct right-thumb root. Fingers close around the handle between pommel and guard. The centerline from pommel through handle, guard center and blade tip is ONE straight axis. Guard is transverse. Preserve the projected blade extent; foreshortening is already in the target. No bent handle or blade/guard offset.\n\nFinish all source surfaces, including the shoulder cap of the sleeve and currently hidden hand/weapon portions. No duplicate shoulder plate. Preserve clean anti-aliased alpha and consistent ink width; no background haze, magenta spill, white matte halo or image references printed into the asset. Exactly one raw result; no second cleaned version. Do not use any previous incorrect hand result as anatomy reference.\n\nINPUT REFERENCES (in this order; inspect only these current-call files):\nImage1 [EDIT_TARGET_COMPLETE_RIGHT_WITH_OPTIONAL_GRAY_CONTEXT]: D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\01-RIGHT-target1024.png\nImage2 [MATERIAL_ONLY]: D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\02-material-only.png\nImage3 [RIGHT_GRIP_TOPOLOGY_NOT_CAMERA]: D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\03-original-grip.png\nImage4 [SEPARATE_NEUTRAL_BODY_CONTEXT]: D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\04-neutral-body-context1024.png",
+    "referenced_image_paths": [
+      "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\01-RIGHT-target1024.png",
+      "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\02-material-only.png",
+      "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\03-original-grip.png",
+      "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\04-neutral-body-context1024.png"
+    ],
+    "transparent_background": true
+  },
+  "actual_submitted_prompt": "Use case: precise 2D game-sprite component generation from a fixed orthographic guide.\nGenerate exactly ONE square1024x1024 RGBA image with genuine transparent background. This is a SINGLE frame, not a sheet. Output ONLY the complete anatomical RIGHT upper arm from its shoulder attachment, elbow, gray forearm bracer, RIGHT gripping hand, sword handle, pommel, crossguard and complete straight blade. Keep the whole unoccluded component even where the real body will later cover it. No torso, head, hair, legs, other arm/hand, shoulder armor, labels, panels, ground or effects in the output.\n\nReference1 is the fixed EDIT TARGET: its colored complete RIGHT arm/hand/sword controls viewpoint, pose, placement, scale and full component silhouette. If neutral gray BODY context also appears in Reference1, it is only same-coordinate context for shoulder/body scale. Do not render, merge, or trace that gray body into the complete isolated RIGHT output; the independent sleeve attachment must remain identifiable. All original colored RIGHT pixels describe the same complete unoccluded part. Convert the block proxy into crisp dark line art with fully filled flat colors and two-step cel shading. Dark navy fitted upper sleeve, curved gray forearm bracer, natural skin, dark leather grip and gray steel sword. Do not leave blocky 3D facets in finished art. Preserve the blank canvas; never enlarge or independently recenter the isolated arm to fill it. Camera is SE front three-quarter, orthographic pitch30 degrees. The selected attack phase is grip above the head. Follow the target projection, not a preferred straight-on hand view.\n\nReference2 is MATERIAL/LINE FINISH only; do not copy its crops as new objects or borrow any pose. Reference3 is anatomical RIGHT grip topology only: thumb opposition and finger wrap, not its wrist angle, camera, arm scale, blade direction or colored edge residue. Do not mirror it. If Reference4 is supplied, it is ONLY a same-coordinate neutral gray body context to understand where the shoulder attaches and the arm size relative to the torso. It supplies no new clothing or hand style. Reference1 remains the same target regardless of Reference4 availability. Do not render Reference4 or any part of its body in the output.\n\nRight shoulder attachment is near(451.03,466.59), elbow bend(449.17,417.07), grip-axis reference(480.17,358.61), crossguard center(475.54,341.07), blade tip(428.03,161.02), pommel center(485.72,379.65) on the1024 square. These are projected guide coordinates, not permission to invent anatomy. The grip-axis reference is a proxy point between guard and pommel, NOT an anatomical wrist joint. Place a natural wrist mouth at the hand-to-bracer transition; no exact wrist-bone target is specified. Keep the shoulder, elbow, real wrist and palm anatomically connected; do not exchange hands or independently stretch bones. Keep a plausible neutral gripping wrist and correct right-thumb root. Fingers close around the handle between pommel and guard. The centerline from pommel through handle, guard center and blade tip is ONE straight axis. Guard is transverse. Preserve the projected blade extent; foreshortening is already in the target. No bent handle or blade/guard offset.\n\nFinish all source surfaces, including the shoulder cap of the sleeve and currently hidden hand/weapon portions. No duplicate shoulder plate. Preserve clean anti-aliased alpha and consistent ink width; no background haze, magenta spill, white matte halo or image references printed into the asset. Exactly one raw result; no second cleaned version. Do not use any previous incorrect hand result as anatomy reference.\n\nINPUT REFERENCES (in this order; inspect only these current-call files):\nImage1 [EDIT_TARGET_COMPLETE_RIGHT_WITH_OPTIONAL_GRAY_CONTEXT]: D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\01-RIGHT-target1024.png\nImage2 [MATERIAL_ONLY]: D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\02-material-only.png\nImage3 [RIGHT_GRIP_TOPOLOGY_NOT_CAMERA]: D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\03-original-grip.png\nImage4 [SEPARATE_NEUTRAL_BODY_CONTEXT]: D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\04-neutral-body-context1024.png",
+  "ordered_reference_paths": [
+    "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\01-RIGHT-target1024.png",
+    "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\02-material-only.png",
+    "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\03-original-grip.png",
+    "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\inputs\\04-neutral-body-context1024.png"
+  ],
+  "transparent_background_requested": true,
+  "tool_call_identity": {
+    "tool": "tools.image_gen__imagegen",
+    "functions_exec_source": "attempt function-call.js executed verbatim",
+    "call_id": null,
+    "unique_exact_output_hint_artifact": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-004c8bc3-1442-4480-a1d6-f9c71bfaaa2f.png",
+    "returned_result_keys": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "raw_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-004c8bc3-1442-4480-a1d6-f9c71bfaaa2f.png",
+  "raw_destination": "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R026\\attempts\\R026-SE-F03-RIGHT-A-A01\\raw.png",
+  "output_hint": "Generated images are saved to C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669 as C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-004c8bc3-1442-4480-a1d6-f9c71bfaaa2f.png by default.",
+  "source_sha256": "3fee26f760d09bdb1bc19d68ee2c8b8782ecb18e2bddde74ba8e7f996b68dac8",
+  "raw_sha256": "3fee26f760d09bdb1bc19d68ee2c8b8782ecb18e2bddde74ba8e7f996b68dac8",
+  "byte_copy_identical": true,
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alpha_channel_present": true,
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "requested_dimensions": [
+    1024,
+    1024
+  ],
+  "exact_backing_image_model_if_exposed": null,
+  "model_info": {
+    "preflight_requested_model": "gpt-6-luna",
+    "backing_image_model": null,
+    "exact_provider_image_model_exposed": null
+  },
+  "preflight": {
+    "status": "MODEL_TRIAL_ALLOWED",
+    "session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+    "sha256": "ae369bf030c2fdba507615f9222fc5cc2f1259e803583a5a6ef88f43e541e741"
+  },
+  "tool_packet_sha256": "6e60412aa6f84bfac400ca04184107d64a397dac6343293dffbd2651f734f386",
+  "raw_artifact_mapping": "copied only from the exact output_hint returned by this single call; no latest/global PNG lookup"
+}

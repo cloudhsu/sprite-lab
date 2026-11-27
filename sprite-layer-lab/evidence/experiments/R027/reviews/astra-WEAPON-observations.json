@@ -1,0 +1,66 @@
+{
+  "id": "R027-WEAPON-ASTRA-OBSERVATIONS",
+  "source": "Actual existing /root/astra_art_review final response, root transcription",
+  "raw_sha256": "1e39640ef300bbaa1b747fa246a9459eac708b9d012e24273ff00894ba1225dd",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "coordinate_space": "RAW_NATIVE_1254",
+  "expected_pose_seen": true,
+  "blind_review": false,
+  "observed_points": {
+    "pommel": {
+      "xy": [
+        601,
+        484
+      ],
+      "uncertainty_radius_px": 3
+    },
+    "guard": {
+      "xy": [
+        583,
+        417
+      ],
+      "uncertainty_radius_px": 3
+    },
+    "tip": {
+      "xy": [
+        526,
+        196
+      ],
+      "uncertainty_radius_px": 2
+    }
+  },
+  "handedness": {
+    "status": "NOT_APPLICABLE_WEAPON"
+  },
+  "weapon_axis": {
+    "status": "VISUALLY_APPROX_COLLINEAR",
+    "limits": "central0.44canonicalpx,conditionalupper5.15,3pxnotcertified"
+  },
+  "style": {
+    "status": "SUPPORTED_2D_LINE_FLAT_CEL",
+    "basis": "Ink/segmentedblade/strapgrip/metalvalues"
+  },
+  "extra_body_head_armor_or_hand_visible": false,
+  "completeness": "SUPPORTED_COMPLETE_COMPONENT",
+  "diagnostic_assembly_allowed": false,
+  "production_composite_allowed": false,
+  "verdict": "FAIL_SOURCE_SCALE",
+  "reason": "Hilt56.65[51.75,61.55]vs39.90FAIL;blade186.37proxyPASS;pommelposition16.26beyond12evenradius",
+  "owner_acceptance": "NOT_REVIEWED",
+  "posthoc_feature_observation": {
+    "leather_metal_boundary": {
+      "xy": [
+        599,
+        473
+      ],
+      "uncertainty_radius_px": 4
+    },
+    "boundary_canonical_error_to_jPommel_approx": 7.3,
+    "pommel_center_canonical_error_approx": 16.3,
+    "scope": "Posthoc diagnostic, not a new gate or replacement landmark"
+  },
+  "next_guide_hypothesis": "Add visible cap centered at unchangedjPommel,old guide has only grip cylinder; compatible with cap appended after old endpoint but no causal proof"
+}

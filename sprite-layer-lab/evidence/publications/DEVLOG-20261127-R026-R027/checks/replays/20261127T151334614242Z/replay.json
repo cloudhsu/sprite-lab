@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "new_image_calls": 0,
+  "original_sources_written": false,
+  "driver_sha256": "3d007042ee32c12fb53d3bf1e477b48eeb7826fe52b93a11db62a58c9edaba4d",
+  "rounds": [
+    {
+      "round": "R026",
+      "isolated_runtime_directory": "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\runtime\\REPLAY-R026-20261127T151334614242Z",
+      "runs": [
+        {
+          "script": "analyze_pair.py",
+          "sha256": "a2d7f477d5c81f382aaf5e9e5324d13a689a0004232d5ef77cff6676050dd193",
+          "exit_code": 0
+        },
+        {
+          "script": "measure_geometry.py",
+          "sha256": "563d57d7a2c2958e0eeb1473cea84d40bfe7ec6dad74873d684337bbbc93d471",
+          "exit_code": 0
+        }
+      ],
+      "exact_recomputed_outputs": [
+        {
+          "path": "checks/raw-pixel-report.json",
+          "sha256": "bb56ac96e2652a1df9d8cceb7b47017266dddb31be4a69005ce5c9aadef82b83",
+          "exact_bytes": true
+        },
+        {
+          "path": "checks/geometry-report.json",
+          "sha256": "ed79439c0729556dd1a74ead5127bcaff3f748c226a6800df3de4152b537904f",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/guide-A-E-canonical.png",
+          "sha256": "254d49be27c80c0721f41006a4bd07aa331fceca68bb4a5b8e47c717260723a4",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/A-raw-three-backgrounds.png",
+          "sha256": "b452a45ec1244b42230e6a04cf006b10f7cb94ae84cc130257d56359a6df244d",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/E-raw-three-backgrounds.png",
+          "sha256": "b40ab933649926ef250d241e8864505b49cdba33cb7168018927b44852bc192d",
+          "exact_bytes": true
+        }
+      ]
+    },
+    {
+      "round": "R027",
+      "isolated_runtime_directory": "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\runtime\\REPLAY-R027-20261127T151334614242Z",
+      "runs": [
+        {
+          "script": "analyze_sources.py",
+          "sha256": "3d01ae5ceef61e8eca7e1e23d4a8d5442787f111e7d3c082405f4b0634d75806",
+          "exit_code": 0
+        },
+        {
+          "script": "measure_parts.py",
+          "sha256": "c6724a8a357282580cec79f1d7c83ee15ba5802c3649ea485c18f5e341a8fa01",
+          "exit_code": 0
+        },
+        {
+          "script": "check_assembly_eligibility.py",
+          "sha256": "63d0e2f8fd35da33df7b5d1a32c05198b6410a4d0cfb2f702237229706b7af07",
+          "exit_code": 0
+        }
+      ],
+      "exact_recomputed_outputs": [
+        {
+          "path": "checks/raw-pixel-report.json",
+          "sha256": "f594e0e5aece59c1976944d1487588428b58bdfbf4ede9f809f84a693d13dae8",
+          "exact_bytes": true
+        },
+        {
+          "path": "checks/source-geometry-report.json",
+          "sha256": "5f4475c0a384ef738916b4feadc9261e8be93588eef30af448a3cbed74fcf242",
+          "exact_bytes": true
+        },
+        {
+          "path": "checks/assembly-eligibility.json",
+          "sha256": "1d4681c8c38297d183cf06d7f4388eaea1d833361c030afed52272234ec708f1",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/guide-and-source-roles.png",
+          "sha256": "3ca3e5ca20aa5b4f602986da9d45f7fb7ea8431764d921fa05fa9cd2b2c59a79",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/FULL-raw-three-backgrounds.png",
+          "sha256": "ab49fb65cfc78369d0f8513fb8f45a0abafe23db3097a934b5f50920749ad21e",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/FULL-source-canonical-window.png",
+          "sha256": "685dede639936f8bb03fff88e3a75cd4ded8cca6c65eb8973c181bb1a0716203",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/ARM_HAND-raw-three-backgrounds.png",
+          "sha256": "2045f5c6691c2d9be2f2c8f17eeac7978e78e9b50144314ef7d0e1ef183aef2d",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/ARM_HAND-source-canonical-window.png",
+          "sha256": "e0cc6a3f6b6a50cbeb85ad8edab05a8ed87351618cc4fc3d8ec4445f6c8b67f0",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/WEAPON-raw-three-backgrounds.png",
+          "sha256": "7d1b542b2b8eacd45b158553500b91834d8d0dbd931afe4babb2eb8b59a28842",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/WEAPON-source-canonical-window.png",
+          "sha256": "0008253062e72d2a407484e968c09a6cad04ccad41d2a4c75ae337197fe65517",
+          "exact_bytes": true
+        }
+      ]
+    }
+  ],
+  "scope": "Stored raw and same AI annotations; not independent anatomy review, stochastic generation or final-art validation",
+  "dependencies": "Same local Python/Pillow/numpy and Windows font, not hermetic cross-platform build"
+}
