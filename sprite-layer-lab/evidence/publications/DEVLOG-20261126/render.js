@@ -15,7 +15,7 @@ window.renderSocialCard=async(number,page)=>{
  let html='',kind='開發預覽・AI 協作',className='';
  const header=title=>`<h1 class="title">${e(title)}</h1>`;
  if(page===1){
-  className='cover';kind=story.cover_evidence?'實際研究圖與說明・未修改人物':'AI 概念插畫・非遊戲實錄';
+  className='cover';kind=story.cover_kind||(story.cover_evidence?'實際研究圖與說明・未修改人物':'AI 概念插畫・非遊戲實錄');
   const theme=(story.series_theme||data.series_theme).split('｜');
   html=`<p class="series-eyebrow">${e(theme[0])}</p><h1 class="series-title">${e(theme.slice(1).join('｜'))}</h1><h2 class="episode-title">${e(story.title)}</h2><p class="lede">${e(story.problem)}</p><div class="cover-art"><img src="${story.cover_evidence?asset(story.cover_evidence.path):conceptPath(story.concept)}" alt="主題配圖"><span class="art-label">${e(story.cover_caption||'概念示意，並非實際工作現場或完成角色素材。')}</span></div><p class="caption">${e(story.change)}</p>`;
  }else if(page===2){

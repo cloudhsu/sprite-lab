@@ -1,0 +1,62 @@
+{
+  "id": "R019-FULL-CAP-OCCLUDER-v1",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.17",
+  "action": "atk01",
+  "direction": "NW",
+  "frame": "F05",
+  "purpose": "Separate original complete-component outline from clipping by comparing full-layer behind foreground occluder with narrow post-clipped cap.",
+  "A": "Exact R016-NW-V004 baseline",
+  "B": "Registered full metal image first, original finalA foreground second with only the known far-cap aperture made transparent; protected head remains foreground and forbids new cap pixels.",
+  "fixed": [
+    "same complete sourceRGBA",
+    "same metal segmentation",
+    "same registration1254/512",
+    "same original A pixels outside aperture",
+    "same head protection",
+    "same pivot/canvas/time",
+    "no new generated art"
+  ],
+  "changed_factor": "visibility/composition strategy as one packet, not attribution to any individual sub-mask",
+  "scope": {
+    "target_outer_arc_roi_native512": [
+      247,
+      215,
+      255,
+      222
+    ],
+    "primary_known_source_ink_xy": [
+      [
+        253,
+        215
+      ],
+      [
+        254,
+        215
+      ],
+      [
+        254,
+        216
+      ]
+    ],
+    "native1254_scope": "full-metal-alpha-support OR old-visible-aperture; exclude protected-head",
+    "protected_region": "existing protected-head mask upscaled NEAREST; no ad-hoc reposition or color paint"
+  },
+  "criteria": {
+    "mechanical": "exact A replay;hashes/coordinates fixed;head and outside scope exact;guide raster0",
+    "visual": "recover exposed original dark arc without new detached dots/tails, third/double cap, holes or new overlap shadows; independently review actual output",
+    "target_coverage": "report changed/visible contribution at each known source point separately; this is diagnostic, not a substitute for image review"
+  },
+  "budgets": {
+    "image_generation_calls": 0,
+    "candidate_outputs": 1,
+    "automatic_retries": 0
+  },
+  "stop": [
+    "head/outside-scope change",
+    "new holes/double cap/registration mismatch",
+    "no visual improvement; retainA, do not change aperture or scale within trial"
+  ],
+  "owner_acceptance": "NOT_REVIEWED",
+  "recorded_at_utc": "2026-11-27T09:09:27.216090+00:00"
+}

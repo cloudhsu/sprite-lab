@@ -1,0 +1,80 @@
+{
+  "id": "R020-RGB-ARC-v1",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.17",
+  "action": "atk01",
+  "direction": "NW",
+  "frame": "F05",
+  "purpose": "Evaluate a local material-composition intervention with whole-image alpha locked, after whole-cap visibility trials created shape/gap defects.",
+  "A": "Exact R016-NW-V004 baseline",
+  "B": "Copy RGB from one connected dark arc of the same complete pauldron via one fixed integer translation into a narrow inner silhouette band; original alpha retained everywhere.",
+  "source": "evidence/experiments/R019/layers/complete-metal1254.png",
+  "baseline": "evidence/experiments/R016/composites/R016-NW-V004/NW-F05.png",
+  "observed_source_endpoints": [
+    [
+      612,
+      522
+    ],
+    [
+      628,
+      537
+    ]
+  ],
+  "observed_target_endpoints": [
+    [
+      605,
+      528
+    ],
+    [
+      621,
+      543
+    ]
+  ],
+  "translation_xy": [
+    -7,
+    6
+  ],
+  "target_roi_half_open1254": [
+    605,
+    527,
+    625,
+    544
+  ],
+  "alpha_support_min": 160,
+  "inner_band": "M & ~binary_erosion(M,3x3 iterations2)",
+  "source_dark_rgb_each_channel_max": 80,
+  "source_alpha_min": 160,
+  "source_connectivity": 8,
+  "source_arc_component_seed": [
+    612,
+    522
+  ],
+  "exclusions": [
+    "outside targetROI",
+    "head protection mask",
+    "interior silver crown farther than2px from alpha-support edge",
+    "x<605 hair/collar side",
+    "y>=544 lower-cap/sleeve edge"
+  ],
+  "allowed_changes": "RGB only in fixed target band, from exact source(x+7,y-6); no alpha/support/pose/scale/registration changes",
+  "mapping": "Store every source/destination coordinate, sourceRGBA, original targetRGBA and outputRGBA; retain complete source and actual mask",
+  "criteria": {
+    "mechanical": "all alpha exact;pixel RGB equals fixed mapped source;outside mask exact;new transparent canvas replay exact;source endpoints give same delta",
+    "visual": "Actual root/Astra see more coherent exposed arc at normal and fixed zoom in3 backgrounds without abrupt end/corner, hard ink, extra silver highlight loss or new disconnected line",
+    "generalization": "One observed case, not blind/inferred success; source/output not naturally co-fitting; no expansion until reviewed separate applicability contract"
+  },
+  "budgets": {
+    "image_calls": 0,
+    "candidate_outputs": 1,
+    "automatic_retries": 0
+  },
+  "stop": [
+    "no eligible arc pixels",
+    "either endpoint incompatible",
+    "alpha/outside-scope change",
+    "abrupt isolated line or highlight damage;keepA,do not extendROI"
+  ],
+  "observations_basis": "Existing Astra inspected prior source and A; endpoints were chosen after seeing these files, not blind validation.",
+  "owner_acceptance": "NOT_REVIEWED",
+  "recorded_at_utc": "2026-11-27T09:18:15.367518+00:00"
+}

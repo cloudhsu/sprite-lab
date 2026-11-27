@@ -1,6 +1,6 @@
 {
   "id": "SPRITE-STAGE-BOARD-v1",
-  "generated_at_utc": "2026-11-27T08:59:00.458633+00:00",
+  "generated_at_utc": "2026-11-27T09:50:18.254345+00:00",
   "source_authority": "Per-round retained workflow events and explicit frozen legacy imports; UI is read-only.",
   "actions": [
     {
@@ -211827,6 +211827,3457 @@
       "journal": "evidence/experiments/R017/workflow-events.jsonl"
     },
     {
+      "id": "R018",
+      "action": "atk01",
+      "direction": "NW",
+      "kind": "RECORDED",
+      "label": "R018／實際步驟紀錄",
+      "frame_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "records": [
+        {
+          "event_id": "R018-S01-FREEZE",
+          "round_id": "R018",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "CLIP",
+          "stage": "design",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "Freeze zero-generation same-source mask comparison before treatment output",
+          "reason": "Complete source already has ink, so isolate visibility clipping before spending image calls",
+          "inputs": [
+            {
+              "path": "METHOD.md",
+              "kind": "RECORD",
+              "sha256": "5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4",
+              "bytes": 31757,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4.md"
+            },
+            {
+              "path": "evidence/experiments/R016/contracts/NW-actual-far-cap-v1.json",
+              "kind": "RECORD",
+              "sha256": "75b0749d218c0fefe23a5529a646393971b84972d5b2c67205e76c9ed6fcc7b5",
+              "bytes": 948,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/75b0749d218c0fefe23a5529a646393971b84972d5b2c67205e76c9ed6fcc7b5.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R018/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4",
+              "bytes": 2672,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4.json"
+            },
+            {
+              "path": "evidence/experiments/R018/inputs/source-receipt.json",
+              "kind": "RECORD",
+              "sha256": "99b67bf82275374eb2cdf460e1bedd84c0617f050516f9f3b41d8a2e0423bb48",
+              "bytes": 4473,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/99b67bf82275374eb2cdf460e1bedd84c0617f050516f9f3b41d8a2e0423bb48.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "new_image_calls",
+              "verdict": "NOT_APPLICABLE",
+              "value": 0
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:04:36.031112+00:00",
+          "request_fingerprint": "fa51d8ed728b14036cd225a98755718adf60574747b1616666e7c7abf75be45b",
+          "summary": "Freeze zero-generation same-source mask comparison before treatment output",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R018/step-evidence/3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4.json",
+              "kind": "RECORD",
+              "sha256": "3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4",
+              "bytes": 2672,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4.json",
+              "original_path": "evidence/experiments/R018/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/99b67bf82275374eb2cdf460e1bedd84c0617f050516f9f3b41d8a2e0423bb48.json",
+              "kind": "RECORD",
+              "sha256": "99b67bf82275374eb2cdf460e1bedd84c0617f050516f9f3b41d8a2e0423bb48",
+              "bytes": 4473,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/99b67bf82275374eb2cdf460e1bedd84c0617f050516f9f3b41d8a2e0423bb48.json",
+              "original_path": "evidence/experiments/R018/inputs/source-receipt.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4.md",
+              "kind": "RECORD",
+              "sha256": "5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4",
+              "bytes": 31757,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4.md",
+              "original_path": "METHOD.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/75b0749d218c0fefe23a5529a646393971b84972d5b2c67205e76c9ed6fcc7b5.json",
+              "kind": "RECORD",
+              "sha256": "75b0749d218c0fefe23a5529a646393971b84972d5b2c67205e76c9ed6fcc7b5",
+              "bytes": 948,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/75b0749d218c0fefe23a5529a646393971b84972d5b2c67205e76c9ed6fcc7b5.json",
+              "original_path": "evidence/experiments/R016/contracts/NW-actual-far-cap-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R018-S02-F04",
+          "round_id": "R018",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F04",
+          "stage": "compose",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "Execute frozen one-pixel source-ink recovery and exact transparent-canvas composition",
+          "reason": "Keep failed treatments too; no new generation or threshold tuning",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R018/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4",
+              "bytes": 2672,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R018/composites/R018-B/NW-F04.png",
+              "kind": "RECORD",
+              "sha256": "96a16c1d736c26fefa09147d085f6ade9b5f07fe38bd0207ba0f3b6928bc7e24",
+              "bytes": 248945,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/96a16c1d736c26fefa09147d085f6ade9b5f07fe38bd0207ba0f3b6928bc7e24.png"
+            },
+            {
+              "path": "evidence/experiments/R018/checks/F04-report.json",
+              "kind": "RECORD",
+              "sha256": "f3448353e4c411051888b7bf4dd2f0bf0acee88936f1d5d717f90914a911566f",
+              "bytes": 1383,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/f3448353e4c411051888b7bf4dd2f0bf0acee88936f1d5d717f90914a911566f.json"
+            },
+            {
+              "path": "evidence/experiments/R018/previews/F04-A-B.png",
+              "kind": "RECORD",
+              "sha256": "9d2b6ab029dba3d2449bd8b7d694e4bc1917baee197b49efc61664f0b22eaecd",
+              "bytes": 99347,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/9d2b6ab029dba3d2449bd8b7d694e4bc1917baee197b49efc61664f0b22eaecd.png"
+            }
+          ],
+          "checks": [
+            {
+              "name": "scope_and_source_invariants",
+              "verdict": "PASS"
+            },
+            {
+              "name": "art_improvement",
+              "verdict": "REVIEW"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:06:34.754156+00:00",
+          "request_fingerprint": "cab14c521ffb799c1d612941ac045b8ae0dffa0f3221657ed0f1c2d8ba55a082",
+          "summary": "Execute frozen one-pixel source-ink recovery and exact transparent-canvas composition",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R018/step-evidence/96a16c1d736c26fefa09147d085f6ade9b5f07fe38bd0207ba0f3b6928bc7e24.png",
+              "kind": "RECORD",
+              "sha256": "96a16c1d736c26fefa09147d085f6ade9b5f07fe38bd0207ba0f3b6928bc7e24",
+              "bytes": 248945,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/96a16c1d736c26fefa09147d085f6ade9b5f07fe38bd0207ba0f3b6928bc7e24.png",
+              "original_path": "evidence/experiments/R018/composites/R018-B/NW-F04.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/f3448353e4c411051888b7bf4dd2f0bf0acee88936f1d5d717f90914a911566f.json",
+              "kind": "RECORD",
+              "sha256": "f3448353e4c411051888b7bf4dd2f0bf0acee88936f1d5d717f90914a911566f",
+              "bytes": 1383,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/f3448353e4c411051888b7bf4dd2f0bf0acee88936f1d5d717f90914a911566f.json",
+              "original_path": "evidence/experiments/R018/checks/F04-report.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/9d2b6ab029dba3d2449bd8b7d694e4bc1917baee197b49efc61664f0b22eaecd.png",
+              "kind": "RECORD",
+              "sha256": "9d2b6ab029dba3d2449bd8b7d694e4bc1917baee197b49efc61664f0b22eaecd",
+              "bytes": 99347,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/9d2b6ab029dba3d2449bd8b7d694e4bc1917baee197b49efc61664f0b22eaecd.png",
+              "original_path": "evidence/experiments/R018/previews/F04-A-B.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4.json",
+              "kind": "RECORD",
+              "sha256": "3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4",
+              "bytes": 2672,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4.json",
+              "original_path": "evidence/experiments/R018/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R018-S02-F05",
+          "round_id": "R018",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "stage": "compose",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "Execute frozen one-pixel source-ink recovery and exact transparent-canvas composition",
+          "reason": "Keep failed treatments too; no new generation or threshold tuning",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R018/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4",
+              "bytes": 2672,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R018/composites/R018-B/NW-F05.png",
+              "kind": "RECORD",
+              "sha256": "0af777b23a02014b85d00b61e207faadd348f53d250420260977a6d13abf8c27",
+              "bytes": 195748,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/0af777b23a02014b85d00b61e207faadd348f53d250420260977a6d13abf8c27.png"
+            },
+            {
+              "path": "evidence/experiments/R018/checks/F05-report.json",
+              "kind": "RECORD",
+              "sha256": "e9d087c3a57ccb05adf5bfe14d9fdf73684b506dbcfeabf1dcda9738125848b3",
+              "bytes": 1318,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/e9d087c3a57ccb05adf5bfe14d9fdf73684b506dbcfeabf1dcda9738125848b3.json"
+            },
+            {
+              "path": "evidence/experiments/R018/previews/F05-A-B.png",
+              "kind": "RECORD",
+              "sha256": "7339404b2b703c99c922d255b7c1c15799edc625251a085e16688084a2a96c47",
+              "bytes": 90069,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/7339404b2b703c99c922d255b7c1c15799edc625251a085e16688084a2a96c47.png"
+            }
+          ],
+          "checks": [
+            {
+              "name": "scope_and_source_invariants",
+              "verdict": "PASS"
+            },
+            {
+              "name": "art_improvement",
+              "verdict": "REVIEW"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:06:35.242560+00:00",
+          "request_fingerprint": "e4291513a30b9d1445b5c59dbdbad60144635872cc4cee13cb3cd649ed884c43",
+          "summary": "Execute frozen one-pixel source-ink recovery and exact transparent-canvas composition",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R018/step-evidence/0af777b23a02014b85d00b61e207faadd348f53d250420260977a6d13abf8c27.png",
+              "kind": "RECORD",
+              "sha256": "0af777b23a02014b85d00b61e207faadd348f53d250420260977a6d13abf8c27",
+              "bytes": 195748,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/0af777b23a02014b85d00b61e207faadd348f53d250420260977a6d13abf8c27.png",
+              "original_path": "evidence/experiments/R018/composites/R018-B/NW-F05.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/e9d087c3a57ccb05adf5bfe14d9fdf73684b506dbcfeabf1dcda9738125848b3.json",
+              "kind": "RECORD",
+              "sha256": "e9d087c3a57ccb05adf5bfe14d9fdf73684b506dbcfeabf1dcda9738125848b3",
+              "bytes": 1318,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/e9d087c3a57ccb05adf5bfe14d9fdf73684b506dbcfeabf1dcda9738125848b3.json",
+              "original_path": "evidence/experiments/R018/checks/F05-report.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/7339404b2b703c99c922d255b7c1c15799edc625251a085e16688084a2a96c47.png",
+              "kind": "RECORD",
+              "sha256": "7339404b2b703c99c922d255b7c1c15799edc625251a085e16688084a2a96c47",
+              "bytes": 90069,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/7339404b2b703c99c922d255b7c1c15799edc625251a085e16688084a2a96c47.png",
+              "original_path": "evidence/experiments/R018/previews/F05-A-B.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4.json",
+              "kind": "RECORD",
+              "sha256": "3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4",
+              "bytes": 2672,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4.json",
+              "original_path": "evidence/experiments/R018/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R018-S02-F06",
+          "round_id": "R018",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F06",
+          "stage": "compose",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "Execute frozen one-pixel source-ink recovery and exact transparent-canvas composition",
+          "reason": "Keep failed treatments too; no new generation or threshold tuning",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R018/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4",
+              "bytes": 2672,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R018/composites/R018-B/NW-F06.png",
+              "kind": "RECORD",
+              "sha256": "6d17ca07bd36ac8a63bbd77830837d298d2c25e7ef13d24469caa7fcd09815c5",
+              "bytes": 193557,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/6d17ca07bd36ac8a63bbd77830837d298d2c25e7ef13d24469caa7fcd09815c5.png"
+            },
+            {
+              "path": "evidence/experiments/R018/checks/F06-report.json",
+              "kind": "RECORD",
+              "sha256": "9ae3a7ee179176b70ae03e7a7726340568ad8120168e393bbcd6c30f5e448a01",
+              "bytes": 1231,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/9ae3a7ee179176b70ae03e7a7726340568ad8120168e393bbcd6c30f5e448a01.json"
+            },
+            {
+              "path": "evidence/experiments/R018/previews/F06-A-B.png",
+              "kind": "RECORD",
+              "sha256": "c1395044f7d55c4603e7c4cec4f5c0e1e82e4631f4a32fe5bb771f55d3c81bf1",
+              "bytes": 91914,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/c1395044f7d55c4603e7c4cec4f5c0e1e82e4631f4a32fe5bb771f55d3c81bf1.png"
+            }
+          ],
+          "checks": [
+            {
+              "name": "scope_and_source_invariants",
+              "verdict": "PASS"
+            },
+            {
+              "name": "art_improvement",
+              "verdict": "REVIEW"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:06:35.761738+00:00",
+          "request_fingerprint": "7a6771ca9357c8cfb78b01a13a22e6847b6328e0534772ab1f8fa402080aa8af",
+          "summary": "Execute frozen one-pixel source-ink recovery and exact transparent-canvas composition",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R018/step-evidence/6d17ca07bd36ac8a63bbd77830837d298d2c25e7ef13d24469caa7fcd09815c5.png",
+              "kind": "RECORD",
+              "sha256": "6d17ca07bd36ac8a63bbd77830837d298d2c25e7ef13d24469caa7fcd09815c5",
+              "bytes": 193557,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/6d17ca07bd36ac8a63bbd77830837d298d2c25e7ef13d24469caa7fcd09815c5.png",
+              "original_path": "evidence/experiments/R018/composites/R018-B/NW-F06.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/9ae3a7ee179176b70ae03e7a7726340568ad8120168e393bbcd6c30f5e448a01.json",
+              "kind": "RECORD",
+              "sha256": "9ae3a7ee179176b70ae03e7a7726340568ad8120168e393bbcd6c30f5e448a01",
+              "bytes": 1231,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/9ae3a7ee179176b70ae03e7a7726340568ad8120168e393bbcd6c30f5e448a01.json",
+              "original_path": "evidence/experiments/R018/checks/F06-report.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/c1395044f7d55c4603e7c4cec4f5c0e1e82e4631f4a32fe5bb771f55d3c81bf1.png",
+              "kind": "RECORD",
+              "sha256": "c1395044f7d55c4603e7c4cec4f5c0e1e82e4631f4a32fe5bb771f55d3c81bf1",
+              "bytes": 91914,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/c1395044f7d55c4603e7c4cec4f5c0e1e82e4631f4a32fe5bb771f55d3c81bf1.png",
+              "original_path": "evidence/experiments/R018/previews/F06-A-B.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4.json",
+              "kind": "RECORD",
+              "sha256": "3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4",
+              "bytes": 2672,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4.json",
+              "original_path": "evidence/experiments/R018/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R018-S03-REJECT-F04",
+          "round_id": "R018",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F04",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "Retain originalA after actual root/Astra image review; reject local candidate",
+          "reason": "Mechanical locality or successful partial ink recovery does not compensate visible new artifacts",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R018/reviews/ASTRA-actual.md",
+              "kind": "RECORD",
+              "sha256": "552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803",
+              "bytes": 516,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803.md"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R018/outcome.json",
+              "kind": "RECORD",
+              "sha256": "907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef",
+              "bytes": 373,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef.json"
+            },
+            {
+              "path": "evidence/experiments/R018/ASSESSMENT.md",
+              "kind": "RECORD",
+              "sha256": "6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4",
+              "bytes": 582,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "candidate_art_selection",
+              "verdict": "FAIL"
+            },
+            {
+              "name": "mechanical_locality",
+              "verdict": "PASS"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:26:44.970513+00:00",
+          "request_fingerprint": "639398b3b2d542038b85065d10c116f3d2ea6746859f681a6dfdcc3a5e8a9b07",
+          "summary": "Retain originalA after actual root/Astra image review; reject local candidate",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R018/step-evidence/907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef.json",
+              "kind": "RECORD",
+              "sha256": "907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef",
+              "bytes": 373,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef.json",
+              "original_path": "evidence/experiments/R018/outcome.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4.md",
+              "kind": "RECORD",
+              "sha256": "6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4",
+              "bytes": 582,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4.md",
+              "original_path": "evidence/experiments/R018/ASSESSMENT.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803.md",
+              "kind": "RECORD",
+              "sha256": "552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803",
+              "bytes": 516,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803.md",
+              "original_path": "evidence/experiments/R018/reviews/ASTRA-actual.md",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R018-S03-REJECT-F05",
+          "round_id": "R018",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "Retain originalA after actual root/Astra image review; reject local candidate",
+          "reason": "Mechanical locality or successful partial ink recovery does not compensate visible new artifacts",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R018/reviews/ASTRA-actual.md",
+              "kind": "RECORD",
+              "sha256": "552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803",
+              "bytes": 516,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803.md"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R018/outcome.json",
+              "kind": "RECORD",
+              "sha256": "907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef",
+              "bytes": 373,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef.json"
+            },
+            {
+              "path": "evidence/experiments/R018/ASSESSMENT.md",
+              "kind": "RECORD",
+              "sha256": "6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4",
+              "bytes": 582,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "candidate_art_selection",
+              "verdict": "FAIL"
+            },
+            {
+              "name": "mechanical_locality",
+              "verdict": "PASS"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:26:44.996598+00:00",
+          "request_fingerprint": "77e32bad1faaef06e98e9a319e15c0ee1625e6589d3afc14d03b623986198436",
+          "summary": "Retain originalA after actual root/Astra image review; reject local candidate",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R018/step-evidence/907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef.json",
+              "kind": "RECORD",
+              "sha256": "907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef",
+              "bytes": 373,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef.json",
+              "original_path": "evidence/experiments/R018/outcome.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4.md",
+              "kind": "RECORD",
+              "sha256": "6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4",
+              "bytes": 582,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4.md",
+              "original_path": "evidence/experiments/R018/ASSESSMENT.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803.md",
+              "kind": "RECORD",
+              "sha256": "552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803",
+              "bytes": 516,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803.md",
+              "original_path": "evidence/experiments/R018/reviews/ASTRA-actual.md",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R018-S03-REJECT-F06",
+          "round_id": "R018",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F06",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "Retain originalA after actual root/Astra image review; reject local candidate",
+          "reason": "Mechanical locality or successful partial ink recovery does not compensate visible new artifacts",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R018/reviews/ASTRA-actual.md",
+              "kind": "RECORD",
+              "sha256": "552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803",
+              "bytes": 516,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803.md"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R018/outcome.json",
+              "kind": "RECORD",
+              "sha256": "907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef",
+              "bytes": 373,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef.json"
+            },
+            {
+              "path": "evidence/experiments/R018/ASSESSMENT.md",
+              "kind": "RECORD",
+              "sha256": "6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4",
+              "bytes": 582,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "candidate_art_selection",
+              "verdict": "FAIL"
+            },
+            {
+              "name": "mechanical_locality",
+              "verdict": "PASS"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:26:45.021296+00:00",
+          "request_fingerprint": "32323320bb4dd8490abcc1b62a861a6d48008cd34a5debb15cd0033b6d990b10",
+          "summary": "Retain originalA after actual root/Astra image review; reject local candidate",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R018/step-evidence/907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef.json",
+              "kind": "RECORD",
+              "sha256": "907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef",
+              "bytes": 373,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef.json",
+              "original_path": "evidence/experiments/R018/outcome.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4.md",
+              "kind": "RECORD",
+              "sha256": "6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4",
+              "bytes": 582,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4.md",
+              "original_path": "evidence/experiments/R018/ASSESSMENT.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803.md",
+              "kind": "RECORD",
+              "sha256": "552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803",
+              "bytes": 516,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803.md",
+              "original_path": "evidence/experiments/R018/reviews/ASTRA-actual.md",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R018-S04-ARCHIVE",
+          "round_id": "R018",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "CLIP",
+          "stage": "archive",
+          "archive_scope": "TRIAL",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "reason": "Respect bounded stop;mechanical validity did not yield a selected art improvement;L035records the case evolution",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R018/reviews/ASTRA-actual.md",
+              "kind": "RECORD",
+              "sha256": "552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803",
+              "bytes": 516,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803.md"
+            },
+            {
+              "path": "evidence/experiments/R018/outcome.json",
+              "kind": "RECORD",
+              "sha256": "907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef",
+              "bytes": 373,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R018/WORKFLOW.md",
+              "kind": "RECORD",
+              "sha256": "75f9deedde2b96b8544cb16be37e22784d4f413306e18b39b480745078a603a5",
+              "bytes": 2285,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/75f9deedde2b96b8544cb16be37e22784d4f413306e18b39b480745078a603a5.md"
+            },
+            {
+              "path": "evidence/experiments/R018/ASSESSMENT.md",
+              "kind": "RECORD",
+              "sha256": "6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4",
+              "bytes": 582,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "source_integrity",
+              "verdict": "PASS"
+            },
+            {
+              "name": "candidate_art_selection",
+              "verdict": "FAIL"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:50:08.327497+00:00",
+          "request_fingerprint": "56695fd34da46ad63d5aecda1240625b8d11627b3ed56ee0e7fcf6fb6ef6683c",
+          "summary": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R018/step-evidence/75f9deedde2b96b8544cb16be37e22784d4f413306e18b39b480745078a603a5.md",
+              "kind": "RECORD",
+              "sha256": "75f9deedde2b96b8544cb16be37e22784d4f413306e18b39b480745078a603a5",
+              "bytes": 2285,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/75f9deedde2b96b8544cb16be37e22784d4f413306e18b39b480745078a603a5.md",
+              "original_path": "evidence/experiments/R018/WORKFLOW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4.md",
+              "kind": "RECORD",
+              "sha256": "6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4",
+              "bytes": 582,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4.md",
+              "original_path": "evidence/experiments/R018/ASSESSMENT.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803.md",
+              "kind": "RECORD",
+              "sha256": "552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803",
+              "bytes": 516,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803.md",
+              "original_path": "evidence/experiments/R018/reviews/ASTRA-actual.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef.json",
+              "kind": "RECORD",
+              "sha256": "907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef",
+              "bytes": 373,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef.json",
+              "original_path": "evidence/experiments/R018/outcome.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        }
+      ],
+      "clip_stages": {
+        "design": {
+          "event_id": "R018-S01-FREEZE",
+          "round_id": "R018",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "CLIP",
+          "stage": "design",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "Freeze zero-generation same-source mask comparison before treatment output",
+          "reason": "Complete source already has ink, so isolate visibility clipping before spending image calls",
+          "inputs": [
+            {
+              "path": "METHOD.md",
+              "kind": "RECORD",
+              "sha256": "5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4",
+              "bytes": 31757,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4.md"
+            },
+            {
+              "path": "evidence/experiments/R016/contracts/NW-actual-far-cap-v1.json",
+              "kind": "RECORD",
+              "sha256": "75b0749d218c0fefe23a5529a646393971b84972d5b2c67205e76c9ed6fcc7b5",
+              "bytes": 948,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/75b0749d218c0fefe23a5529a646393971b84972d5b2c67205e76c9ed6fcc7b5.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R018/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4",
+              "bytes": 2672,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4.json"
+            },
+            {
+              "path": "evidence/experiments/R018/inputs/source-receipt.json",
+              "kind": "RECORD",
+              "sha256": "99b67bf82275374eb2cdf460e1bedd84c0617f050516f9f3b41d8a2e0423bb48",
+              "bytes": 4473,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/99b67bf82275374eb2cdf460e1bedd84c0617f050516f9f3b41d8a2e0423bb48.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "new_image_calls",
+              "verdict": "NOT_APPLICABLE",
+              "value": 0
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:04:36.031112+00:00",
+          "request_fingerprint": "fa51d8ed728b14036cd225a98755718adf60574747b1616666e7c7abf75be45b",
+          "summary": "Freeze zero-generation same-source mask comparison before treatment output",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R018/step-evidence/3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4.json",
+              "kind": "RECORD",
+              "sha256": "3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4",
+              "bytes": 2672,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/3afc71a11ea96dbf86ab3f409f93e8f2a93557d3a2659ce034d39480af055cd4.json",
+              "original_path": "evidence/experiments/R018/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/99b67bf82275374eb2cdf460e1bedd84c0617f050516f9f3b41d8a2e0423bb48.json",
+              "kind": "RECORD",
+              "sha256": "99b67bf82275374eb2cdf460e1bedd84c0617f050516f9f3b41d8a2e0423bb48",
+              "bytes": 4473,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/99b67bf82275374eb2cdf460e1bedd84c0617f050516f9f3b41d8a2e0423bb48.json",
+              "original_path": "evidence/experiments/R018/inputs/source-receipt.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4.md",
+              "kind": "RECORD",
+              "sha256": "5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4",
+              "bytes": 31757,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4.md",
+              "original_path": "METHOD.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/75b0749d218c0fefe23a5529a646393971b84972d5b2c67205e76c9ed6fcc7b5.json",
+              "kind": "RECORD",
+              "sha256": "75b0749d218c0fefe23a5529a646393971b84972d5b2c67205e76c9ed6fcc7b5",
+              "bytes": 948,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/75b0749d218c0fefe23a5529a646393971b84972d5b2c67205e76c9ed6fcc7b5.json",
+              "original_path": "evidence/experiments/R016/contracts/NW-actual-far-cap-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "coverage": 0,
+          "expected": 8
+        },
+        "guide": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "generate": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "register": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "compose": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存3/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 3,
+          "expected": 8,
+          "partial": true
+        },
+        "frame_review": {
+          "execution": "IN_PROGRESS",
+          "verdict": "FAIL",
+          "summary": "留存3/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 3,
+          "expected": 8,
+          "partial": true
+        },
+        "sequence_review": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "archive": {
+          "event_id": "R018-S04-ARCHIVE",
+          "round_id": "R018",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "CLIP",
+          "stage": "archive",
+          "archive_scope": "TRIAL",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "reason": "Respect bounded stop;mechanical validity did not yield a selected art improvement;L035records the case evolution",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R018/reviews/ASTRA-actual.md",
+              "kind": "RECORD",
+              "sha256": "552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803",
+              "bytes": 516,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803.md"
+            },
+            {
+              "path": "evidence/experiments/R018/outcome.json",
+              "kind": "RECORD",
+              "sha256": "907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef",
+              "bytes": 373,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R018/WORKFLOW.md",
+              "kind": "RECORD",
+              "sha256": "75f9deedde2b96b8544cb16be37e22784d4f413306e18b39b480745078a603a5",
+              "bytes": 2285,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/75f9deedde2b96b8544cb16be37e22784d4f413306e18b39b480745078a603a5.md"
+            },
+            {
+              "path": "evidence/experiments/R018/ASSESSMENT.md",
+              "kind": "RECORD",
+              "sha256": "6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4",
+              "bytes": 582,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "source_integrity",
+              "verdict": "PASS"
+            },
+            {
+              "name": "candidate_art_selection",
+              "verdict": "FAIL"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:50:08.327497+00:00",
+          "request_fingerprint": "56695fd34da46ad63d5aecda1240625b8d11627b3ed56ee0e7fcf6fb6ef6683c",
+          "summary": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R018/step-evidence/75f9deedde2b96b8544cb16be37e22784d4f413306e18b39b480745078a603a5.md",
+              "kind": "RECORD",
+              "sha256": "75f9deedde2b96b8544cb16be37e22784d4f413306e18b39b480745078a603a5",
+              "bytes": 2285,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/75f9deedde2b96b8544cb16be37e22784d4f413306e18b39b480745078a603a5.md",
+              "original_path": "evidence/experiments/R018/WORKFLOW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4.md",
+              "kind": "RECORD",
+              "sha256": "6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4",
+              "bytes": 582,
+              "role": "output",
+              "snapshot": "evidence/experiments/R018/step-evidence/6d390c035756ab57249d0e333f8b7d4e3050d99494d21efff2ce664886dfc5f4.md",
+              "original_path": "evidence/experiments/R018/ASSESSMENT.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803.md",
+              "kind": "RECORD",
+              "sha256": "552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803",
+              "bytes": 516,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/552b4440c867f0fe1d7d3c16365015ac6bc63ac98589d640b293eea61746e803.md",
+              "original_path": "evidence/experiments/R018/reviews/ASTRA-actual.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R018/step-evidence/907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef.json",
+              "kind": "RECORD",
+              "sha256": "907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef",
+              "bytes": 373,
+              "role": "input",
+              "snapshot": "evidence/experiments/R018/step-evidence/907dcb61718c5cd7c1284ac4855ed138123255bc6d4c494149bac73aa960d9ef.json",
+              "original_path": "evidence/experiments/R018/outcome.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "coverage": 0,
+          "expected": 8
+        }
+      },
+      "journal": "evidence/experiments/R018/workflow-events.jsonl"
+    },
+    {
+      "id": "R019",
+      "action": "atk01",
+      "direction": "NW",
+      "kind": "RECORDED",
+      "label": "R019／實際步驟紀錄",
+      "frame_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "records": [
+        {
+          "event_id": "R019-S01-FREEZE",
+          "round_id": "R019",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "stage": "design",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "Freeze distinct full-component-behind-occluder strategy after rejected R018 trial",
+          "reason": "Three original dark source pixels lie outside old visibility; assess composition causation before regenerating",
+          "inputs": [
+            {
+              "path": "METHOD.md",
+              "kind": "RECORD",
+              "sha256": "5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4",
+              "bytes": 31757,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4.md"
+            },
+            {
+              "path": "evidence/experiments/R018/checks/F05-report.json",
+              "kind": "RECORD",
+              "sha256": "e9d087c3a57ccb05adf5bfe14d9fdf73684b506dbcfeabf1dcda9738125848b3",
+              "bytes": 1318,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/e9d087c3a57ccb05adf5bfe14d9fdf73684b506dbcfeabf1dcda9738125848b3.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R019/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "9d0758c5d5515e7e0806ae5488ffc878fcd0e85a9a0e3da7cdc9aa1faf7116c3",
+              "bytes": 2220,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/9d0758c5d5515e7e0806ae5488ffc878fcd0e85a9a0e3da7cdc9aa1faf7116c3.json"
+            },
+            {
+              "path": "evidence/experiments/R019/inputs/source-receipt.json",
+              "kind": "RECORD",
+              "sha256": "ac6b223734309cd984031152069d2d5ffdb4f8a6bf359bbcebbd128738a1c29b",
+              "bytes": 1735,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/ac6b223734309cd984031152069d2d5ffdb4f8a6bf359bbcebbd128738a1c29b.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "candidate_budget",
+              "verdict": "PASS",
+              "value": 1
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:09:27.298912+00:00",
+          "request_fingerprint": "fcfed39820705a9e471512db9d6aa2efd1d13bdfb2080fdf2c1de19e0ceeda69",
+          "summary": "Freeze distinct full-component-behind-occluder strategy after rejected R018 trial",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R019/step-evidence/9d0758c5d5515e7e0806ae5488ffc878fcd0e85a9a0e3da7cdc9aa1faf7116c3.json",
+              "kind": "RECORD",
+              "sha256": "9d0758c5d5515e7e0806ae5488ffc878fcd0e85a9a0e3da7cdc9aa1faf7116c3",
+              "bytes": 2220,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/9d0758c5d5515e7e0806ae5488ffc878fcd0e85a9a0e3da7cdc9aa1faf7116c3.json",
+              "original_path": "evidence/experiments/R019/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R019/step-evidence/ac6b223734309cd984031152069d2d5ffdb4f8a6bf359bbcebbd128738a1c29b.json",
+              "kind": "RECORD",
+              "sha256": "ac6b223734309cd984031152069d2d5ffdb4f8a6bf359bbcebbd128738a1c29b",
+              "bytes": 1735,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/ac6b223734309cd984031152069d2d5ffdb4f8a6bf359bbcebbd128738a1c29b.json",
+              "original_path": "evidence/experiments/R019/inputs/source-receipt.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R019/step-evidence/5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4.md",
+              "kind": "RECORD",
+              "sha256": "5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4",
+              "bytes": 31757,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4.md",
+              "original_path": "METHOD.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R019/step-evidence/e9d087c3a57ccb05adf5bfe14d9fdf73684b506dbcfeabf1dcda9738125848b3.json",
+              "kind": "RECORD",
+              "sha256": "e9d087c3a57ccb05adf5bfe14d9fdf73684b506dbcfeabf1dcda9738125848b3",
+              "bytes": 1318,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/e9d087c3a57ccb05adf5bfe14d9fdf73684b506dbcfeabf1dcda9738125848b3.json",
+              "original_path": "evidence/experiments/R018/checks/F05-report.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R019-S02-COMPOSE",
+          "round_id": "R019",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "stage": "compose",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "Retain X intermediate and single B candidate with full metal behind masked original foreground",
+          "reason": "Separate external contour exposure from foreground-aperture support loss without changing source or alignment",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R019/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "9d0758c5d5515e7e0806ae5488ffc878fcd0e85a9a0e3da7cdc9aa1faf7116c3",
+              "bytes": 2220,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/9d0758c5d5515e7e0806ae5488ffc878fcd0e85a9a0e3da7cdc9aa1faf7116c3.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R019/checks/report.json",
+              "kind": "RECORD",
+              "sha256": "1fdb278ca9e44f52d91ea109a2c644b997a0da933fc6ca34cff84ca396e6eefb",
+              "bytes": 1177,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/1fdb278ca9e44f52d91ea109a2c644b997a0da933fc6ca34cff84ca396e6eefb.json"
+            },
+            {
+              "path": "evidence/experiments/R019/previews/A-X-B-three-backgrounds.png",
+              "kind": "RECORD",
+              "sha256": "0ab13c4efe58292e1766c9bb27c13d9e66849a9063f22ace2132027e9de2a001",
+              "bytes": 142668,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/0ab13c4efe58292e1766c9bb27c13d9e66849a9063f22ace2132027e9de2a001.png"
+            },
+            {
+              "path": "evidence/experiments/R019/composites/B-NW-F05.png",
+              "kind": "RECORD",
+              "sha256": "e184bb817d078297527c751c98b75697fcbad577957d18a14f1966b5245d6ecd",
+              "bytes": 197441,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/e184bb817d078297527c751c98b75697fcbad577957d18a14f1966b5245d6ecd.png"
+            }
+          ],
+          "checks": [
+            {
+              "name": "outside_scope_and_head_protection",
+              "verdict": "PASS"
+            },
+            {
+              "name": "art_improvement",
+              "verdict": "REVIEW"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:11:22.105503+00:00",
+          "request_fingerprint": "dfc7f553036b622f124557632fba9226087a103b368baf9a9826fbe29cdb6571",
+          "summary": "Retain X intermediate and single B candidate with full metal behind masked original foreground",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R019/step-evidence/1fdb278ca9e44f52d91ea109a2c644b997a0da933fc6ca34cff84ca396e6eefb.json",
+              "kind": "RECORD",
+              "sha256": "1fdb278ca9e44f52d91ea109a2c644b997a0da933fc6ca34cff84ca396e6eefb",
+              "bytes": 1177,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/1fdb278ca9e44f52d91ea109a2c644b997a0da933fc6ca34cff84ca396e6eefb.json",
+              "original_path": "evidence/experiments/R019/checks/report.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R019/step-evidence/0ab13c4efe58292e1766c9bb27c13d9e66849a9063f22ace2132027e9de2a001.png",
+              "kind": "RECORD",
+              "sha256": "0ab13c4efe58292e1766c9bb27c13d9e66849a9063f22ace2132027e9de2a001",
+              "bytes": 142668,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/0ab13c4efe58292e1766c9bb27c13d9e66849a9063f22ace2132027e9de2a001.png",
+              "original_path": "evidence/experiments/R019/previews/A-X-B-three-backgrounds.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R019/step-evidence/e184bb817d078297527c751c98b75697fcbad577957d18a14f1966b5245d6ecd.png",
+              "kind": "RECORD",
+              "sha256": "e184bb817d078297527c751c98b75697fcbad577957d18a14f1966b5245d6ecd",
+              "bytes": 197441,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/e184bb817d078297527c751c98b75697fcbad577957d18a14f1966b5245d6ecd.png",
+              "original_path": "evidence/experiments/R019/composites/B-NW-F05.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R019/step-evidence/9d0758c5d5515e7e0806ae5488ffc878fcd0e85a9a0e3da7cdc9aa1faf7116c3.json",
+              "kind": "RECORD",
+              "sha256": "9d0758c5d5515e7e0806ae5488ffc878fcd0e85a9a0e3da7cdc9aa1faf7116c3",
+              "bytes": 2220,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/9d0758c5d5515e7e0806ae5488ffc878fcd0e85a9a0e3da7cdc9aa1faf7116c3.json",
+              "original_path": "evidence/experiments/R019/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R019-S03-REJECT-F05",
+          "round_id": "R019",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "Retain originalA after actual root/Astra image review; reject local candidate",
+          "reason": "Mechanical locality or successful partial ink recovery does not compensate visible new artifacts",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R019/reviews/ASTRA-actual.md",
+              "kind": "RECORD",
+              "sha256": "f020db0219c3a2d37b504cde4ba122abb45bfc2950a622bdcad7a52671faedf0",
+              "bytes": 575,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/f020db0219c3a2d37b504cde4ba122abb45bfc2950a622bdcad7a52671faedf0.md"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R019/outcome.json",
+              "kind": "RECORD",
+              "sha256": "051a6817ee7bb95617d2e2880127d5f755a51eeb36fecc30bf9cd0e71755e03f",
+              "bytes": 401,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/051a6817ee7bb95617d2e2880127d5f755a51eeb36fecc30bf9cd0e71755e03f.json"
+            },
+            {
+              "path": "evidence/experiments/R019/ASSESSMENT.md",
+              "kind": "RECORD",
+              "sha256": "eede0aa6cd2d9c3f6d1b0de41e975ca2b3322755a0aad1950db51f6031f1e2fb",
+              "bytes": 558,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/eede0aa6cd2d9c3f6d1b0de41e975ca2b3322755a0aad1950db51f6031f1e2fb.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "candidate_art_selection",
+              "verdict": "FAIL"
+            },
+            {
+              "name": "mechanical_locality",
+              "verdict": "PASS"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:26:45.075113+00:00",
+          "request_fingerprint": "071d439b5077b22c4b08a1fc750b4e17697fb40a0f22899d072f0acae6eea5a8",
+          "summary": "Retain originalA after actual root/Astra image review; reject local candidate",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R019/step-evidence/051a6817ee7bb95617d2e2880127d5f755a51eeb36fecc30bf9cd0e71755e03f.json",
+              "kind": "RECORD",
+              "sha256": "051a6817ee7bb95617d2e2880127d5f755a51eeb36fecc30bf9cd0e71755e03f",
+              "bytes": 401,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/051a6817ee7bb95617d2e2880127d5f755a51eeb36fecc30bf9cd0e71755e03f.json",
+              "original_path": "evidence/experiments/R019/outcome.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R019/step-evidence/eede0aa6cd2d9c3f6d1b0de41e975ca2b3322755a0aad1950db51f6031f1e2fb.md",
+              "kind": "RECORD",
+              "sha256": "eede0aa6cd2d9c3f6d1b0de41e975ca2b3322755a0aad1950db51f6031f1e2fb",
+              "bytes": 558,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/eede0aa6cd2d9c3f6d1b0de41e975ca2b3322755a0aad1950db51f6031f1e2fb.md",
+              "original_path": "evidence/experiments/R019/ASSESSMENT.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R019/step-evidence/f020db0219c3a2d37b504cde4ba122abb45bfc2950a622bdcad7a52671faedf0.md",
+              "kind": "RECORD",
+              "sha256": "f020db0219c3a2d37b504cde4ba122abb45bfc2950a622bdcad7a52671faedf0",
+              "bytes": 575,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/f020db0219c3a2d37b504cde4ba122abb45bfc2950a622bdcad7a52671faedf0.md",
+              "original_path": "evidence/experiments/R019/reviews/ASTRA-actual.md",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R019-S04-ARCHIVE",
+          "round_id": "R019",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "CLIP",
+          "stage": "archive",
+          "archive_scope": "TRIAL",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "reason": "Respect bounded stop;mechanical validity did not yield a selected art improvement;L035records the case evolution",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R019/reviews/ASTRA-actual.md",
+              "kind": "RECORD",
+              "sha256": "f020db0219c3a2d37b504cde4ba122abb45bfc2950a622bdcad7a52671faedf0",
+              "bytes": 575,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/f020db0219c3a2d37b504cde4ba122abb45bfc2950a622bdcad7a52671faedf0.md"
+            },
+            {
+              "path": "evidence/experiments/R019/outcome.json",
+              "kind": "RECORD",
+              "sha256": "051a6817ee7bb95617d2e2880127d5f755a51eeb36fecc30bf9cd0e71755e03f",
+              "bytes": 401,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/051a6817ee7bb95617d2e2880127d5f755a51eeb36fecc30bf9cd0e71755e03f.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R019/WORKFLOW.md",
+              "kind": "RECORD",
+              "sha256": "d33c0eb8c8b7704c9f682bffbcb46c7a58dcfbb7cf1b82166f33cb917546cc9f",
+              "bytes": 2065,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/d33c0eb8c8b7704c9f682bffbcb46c7a58dcfbb7cf1b82166f33cb917546cc9f.md"
+            },
+            {
+              "path": "evidence/experiments/R019/ASSESSMENT.md",
+              "kind": "RECORD",
+              "sha256": "eede0aa6cd2d9c3f6d1b0de41e975ca2b3322755a0aad1950db51f6031f1e2fb",
+              "bytes": 558,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/eede0aa6cd2d9c3f6d1b0de41e975ca2b3322755a0aad1950db51f6031f1e2fb.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "source_integrity",
+              "verdict": "PASS"
+            },
+            {
+              "name": "candidate_art_selection",
+              "verdict": "FAIL"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:50:08.479557+00:00",
+          "request_fingerprint": "2a9543d04fa64d2a7d8e195e1437bf7af23a403ed8a1c85f9a559f361806c360",
+          "summary": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R019/step-evidence/d33c0eb8c8b7704c9f682bffbcb46c7a58dcfbb7cf1b82166f33cb917546cc9f.md",
+              "kind": "RECORD",
+              "sha256": "d33c0eb8c8b7704c9f682bffbcb46c7a58dcfbb7cf1b82166f33cb917546cc9f",
+              "bytes": 2065,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/d33c0eb8c8b7704c9f682bffbcb46c7a58dcfbb7cf1b82166f33cb917546cc9f.md",
+              "original_path": "evidence/experiments/R019/WORKFLOW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R019/step-evidence/eede0aa6cd2d9c3f6d1b0de41e975ca2b3322755a0aad1950db51f6031f1e2fb.md",
+              "kind": "RECORD",
+              "sha256": "eede0aa6cd2d9c3f6d1b0de41e975ca2b3322755a0aad1950db51f6031f1e2fb",
+              "bytes": 558,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/eede0aa6cd2d9c3f6d1b0de41e975ca2b3322755a0aad1950db51f6031f1e2fb.md",
+              "original_path": "evidence/experiments/R019/ASSESSMENT.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R019/step-evidence/f020db0219c3a2d37b504cde4ba122abb45bfc2950a622bdcad7a52671faedf0.md",
+              "kind": "RECORD",
+              "sha256": "f020db0219c3a2d37b504cde4ba122abb45bfc2950a622bdcad7a52671faedf0",
+              "bytes": 575,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/f020db0219c3a2d37b504cde4ba122abb45bfc2950a622bdcad7a52671faedf0.md",
+              "original_path": "evidence/experiments/R019/reviews/ASTRA-actual.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R019/step-evidence/051a6817ee7bb95617d2e2880127d5f755a51eeb36fecc30bf9cd0e71755e03f.json",
+              "kind": "RECORD",
+              "sha256": "051a6817ee7bb95617d2e2880127d5f755a51eeb36fecc30bf9cd0e71755e03f",
+              "bytes": 401,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/051a6817ee7bb95617d2e2880127d5f755a51eeb36fecc30bf9cd0e71755e03f.json",
+              "original_path": "evidence/experiments/R019/outcome.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        }
+      ],
+      "clip_stages": {
+        "design": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "guide": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "generate": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "register": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "compose": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "frame_review": {
+          "execution": "IN_PROGRESS",
+          "verdict": "FAIL",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "sequence_review": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "archive": {
+          "event_id": "R019-S04-ARCHIVE",
+          "round_id": "R019",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "CLIP",
+          "stage": "archive",
+          "archive_scope": "TRIAL",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "reason": "Respect bounded stop;mechanical validity did not yield a selected art improvement;L035records the case evolution",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R019/reviews/ASTRA-actual.md",
+              "kind": "RECORD",
+              "sha256": "f020db0219c3a2d37b504cde4ba122abb45bfc2950a622bdcad7a52671faedf0",
+              "bytes": 575,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/f020db0219c3a2d37b504cde4ba122abb45bfc2950a622bdcad7a52671faedf0.md"
+            },
+            {
+              "path": "evidence/experiments/R019/outcome.json",
+              "kind": "RECORD",
+              "sha256": "051a6817ee7bb95617d2e2880127d5f755a51eeb36fecc30bf9cd0e71755e03f",
+              "bytes": 401,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/051a6817ee7bb95617d2e2880127d5f755a51eeb36fecc30bf9cd0e71755e03f.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R019/WORKFLOW.md",
+              "kind": "RECORD",
+              "sha256": "d33c0eb8c8b7704c9f682bffbcb46c7a58dcfbb7cf1b82166f33cb917546cc9f",
+              "bytes": 2065,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/d33c0eb8c8b7704c9f682bffbcb46c7a58dcfbb7cf1b82166f33cb917546cc9f.md"
+            },
+            {
+              "path": "evidence/experiments/R019/ASSESSMENT.md",
+              "kind": "RECORD",
+              "sha256": "eede0aa6cd2d9c3f6d1b0de41e975ca2b3322755a0aad1950db51f6031f1e2fb",
+              "bytes": 558,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/eede0aa6cd2d9c3f6d1b0de41e975ca2b3322755a0aad1950db51f6031f1e2fb.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "source_integrity",
+              "verdict": "PASS"
+            },
+            {
+              "name": "candidate_art_selection",
+              "verdict": "FAIL"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:50:08.479557+00:00",
+          "request_fingerprint": "2a9543d04fa64d2a7d8e195e1437bf7af23a403ed8a1c85f9a559f361806c360",
+          "summary": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R019/step-evidence/d33c0eb8c8b7704c9f682bffbcb46c7a58dcfbb7cf1b82166f33cb917546cc9f.md",
+              "kind": "RECORD",
+              "sha256": "d33c0eb8c8b7704c9f682bffbcb46c7a58dcfbb7cf1b82166f33cb917546cc9f",
+              "bytes": 2065,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/d33c0eb8c8b7704c9f682bffbcb46c7a58dcfbb7cf1b82166f33cb917546cc9f.md",
+              "original_path": "evidence/experiments/R019/WORKFLOW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R019/step-evidence/eede0aa6cd2d9c3f6d1b0de41e975ca2b3322755a0aad1950db51f6031f1e2fb.md",
+              "kind": "RECORD",
+              "sha256": "eede0aa6cd2d9c3f6d1b0de41e975ca2b3322755a0aad1950db51f6031f1e2fb",
+              "bytes": 558,
+              "role": "output",
+              "snapshot": "evidence/experiments/R019/step-evidence/eede0aa6cd2d9c3f6d1b0de41e975ca2b3322755a0aad1950db51f6031f1e2fb.md",
+              "original_path": "evidence/experiments/R019/ASSESSMENT.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R019/step-evidence/f020db0219c3a2d37b504cde4ba122abb45bfc2950a622bdcad7a52671faedf0.md",
+              "kind": "RECORD",
+              "sha256": "f020db0219c3a2d37b504cde4ba122abb45bfc2950a622bdcad7a52671faedf0",
+              "bytes": 575,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/f020db0219c3a2d37b504cde4ba122abb45bfc2950a622bdcad7a52671faedf0.md",
+              "original_path": "evidence/experiments/R019/reviews/ASTRA-actual.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R019/step-evidence/051a6817ee7bb95617d2e2880127d5f755a51eeb36fecc30bf9cd0e71755e03f.json",
+              "kind": "RECORD",
+              "sha256": "051a6817ee7bb95617d2e2880127d5f755a51eeb36fecc30bf9cd0e71755e03f",
+              "bytes": 401,
+              "role": "input",
+              "snapshot": "evidence/experiments/R019/step-evidence/051a6817ee7bb95617d2e2880127d5f755a51eeb36fecc30bf9cd0e71755e03f.json",
+              "original_path": "evidence/experiments/R019/outcome.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "coverage": 0,
+          "expected": 8
+        }
+      },
+      "journal": "evidence/experiments/R019/workflow-events.jsonl"
+    },
+    {
+      "id": "R020",
+      "action": "atk01",
+      "direction": "NW",
+      "kind": "RECORDED",
+      "label": "R020／實際步驟紀錄",
+      "frame_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "records": [
+        {
+          "event_id": "R020-S01-FREEZE",
+          "round_id": "R020",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "stage": "design",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "Freeze observed arc endpoints, one rigid RGB mapping and fixed-alpha mask before candidate execution",
+          "reason": "R018 missed target, R019 changed silhouette/support; test local material while preserving every alpha value",
+          "inputs": [
+            {
+              "path": "METHOD.md",
+              "kind": "RECORD",
+              "sha256": "5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4",
+              "bytes": 31757,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4.md"
+            },
+            {
+              "path": "evidence/experiments/R019/checks/report.json",
+              "kind": "RECORD",
+              "sha256": "1fdb278ca9e44f52d91ea109a2c644b997a0da933fc6ca34cff84ca396e6eefb",
+              "bytes": 1177,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/1fdb278ca9e44f52d91ea109a2c644b997a0da933fc6ca34cff84ca396e6eefb.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R020/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "62d7ff2740cd3139df2a143f4f8a4842720ee6cebf99858b580093029baee19b",
+              "bytes": 2793,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/62d7ff2740cd3139df2a143f4f8a4842720ee6cebf99858b580093029baee19b.json"
+            },
+            {
+              "path": "evidence/experiments/R020/inputs/source-receipt.json",
+              "kind": "RECORD",
+              "sha256": "7ada92f848202e55791c1cef49f7956cf8a1901bbd2918c68d2fe36c8beb0c41",
+              "bytes": 851,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/7ada92f848202e55791c1cef49f7956cf8a1901bbd2918c68d2fe36c8beb0c41.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "fixed_translation_endpoints",
+              "verdict": "PASS",
+              "value": [
+                -7,
+                6
+              ]
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:18:15.438299+00:00",
+          "request_fingerprint": "6a061b38de0c603ddde8d559d9840e026adfcecbf50aa3d13e7ea50245a13036",
+          "summary": "Freeze observed arc endpoints, one rigid RGB mapping and fixed-alpha mask before candidate execution",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R020/step-evidence/62d7ff2740cd3139df2a143f4f8a4842720ee6cebf99858b580093029baee19b.json",
+              "kind": "RECORD",
+              "sha256": "62d7ff2740cd3139df2a143f4f8a4842720ee6cebf99858b580093029baee19b",
+              "bytes": 2793,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/62d7ff2740cd3139df2a143f4f8a4842720ee6cebf99858b580093029baee19b.json",
+              "original_path": "evidence/experiments/R020/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R020/step-evidence/7ada92f848202e55791c1cef49f7956cf8a1901bbd2918c68d2fe36c8beb0c41.json",
+              "kind": "RECORD",
+              "sha256": "7ada92f848202e55791c1cef49f7956cf8a1901bbd2918c68d2fe36c8beb0c41",
+              "bytes": 851,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/7ada92f848202e55791c1cef49f7956cf8a1901bbd2918c68d2fe36c8beb0c41.json",
+              "original_path": "evidence/experiments/R020/inputs/source-receipt.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R020/step-evidence/5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4.md",
+              "kind": "RECORD",
+              "sha256": "5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4",
+              "bytes": 31757,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4.md",
+              "original_path": "METHOD.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R020/step-evidence/1fdb278ca9e44f52d91ea109a2c644b997a0da933fc6ca34cff84ca396e6eefb.json",
+              "kind": "RECORD",
+              "sha256": "1fdb278ca9e44f52d91ea109a2c644b997a0da933fc6ca34cff84ca396e6eefb",
+              "bytes": 1177,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/1fdb278ca9e44f52d91ea109a2c644b997a0da933fc6ca34cff84ca396e6eefb.json",
+              "original_path": "evidence/experiments/R019/checks/report.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R020-S02-MATERIAL",
+          "round_id": "R020",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "stage": "compose",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "One frozen same-source RGB arc translation, all original alpha retained; exact fresh-canvas replay",
+          "reason": "Test local ink while avoiding shape/gap changes demonstrated in R018/R019",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R020/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "62d7ff2740cd3139df2a143f4f8a4842720ee6cebf99858b580093029baee19b",
+              "bytes": 2793,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/62d7ff2740cd3139df2a143f4f8a4842720ee6cebf99858b580093029baee19b.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R020/checks/report.json",
+              "kind": "RECORD",
+              "sha256": "4c505c8fde154f7df7ee64ab2ea187eeb70db4ff16a50b4717b66786e6e2e279",
+              "bytes": 1203,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/4c505c8fde154f7df7ee64ab2ea187eeb70db4ff16a50b4717b66786e6e2e279.json"
+            },
+            {
+              "path": "evidence/experiments/R020/checks/mapping.json",
+              "kind": "RECORD",
+              "sha256": "79a3e1ad0f03bf7c634d61e4d19e76ee20e70a25904f59ecd33ff0889067c2a0",
+              "bytes": 15249,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/79a3e1ad0f03bf7c634d61e4d19e76ee20e70a25904f59ecd33ff0889067c2a0.json"
+            },
+            {
+              "path": "evidence/experiments/R020/composites/B-NW-F05.png",
+              "kind": "RECORD",
+              "sha256": "c71d3e734e6ef654ecb9acf80c2baf461c0cb7fd9eb436111db35b326d7bf535",
+              "bytes": 195642,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/c71d3e734e6ef654ecb9acf80c2baf461c0cb7fd9eb436111db35b326d7bf535.png"
+            },
+            {
+              "path": "evidence/experiments/R020/previews/A-B-three-backgrounds.png",
+              "kind": "RECORD",
+              "sha256": "28bae2129712891a08e8c270f451615fc0db27a215782ece8ea9a02c99c9c224",
+              "bytes": 53103,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/28bae2129712891a08e8c270f451615fc0db27a215782ece8ea9a02c99c9c224.png"
+            }
+          ],
+          "checks": [
+            {
+              "name": "all_alpha_and_outside_scope",
+              "verdict": "PASS"
+            },
+            {
+              "name": "art_naturalness",
+              "verdict": "REVIEW"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:19:50.336800+00:00",
+          "request_fingerprint": "a25cff257ac8d58dabf30684c1613039e9c856a5b7f8c02b19dda6c1edf874e6",
+          "summary": "One frozen same-source RGB arc translation, all original alpha retained; exact fresh-canvas replay",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R020/step-evidence/4c505c8fde154f7df7ee64ab2ea187eeb70db4ff16a50b4717b66786e6e2e279.json",
+              "kind": "RECORD",
+              "sha256": "4c505c8fde154f7df7ee64ab2ea187eeb70db4ff16a50b4717b66786e6e2e279",
+              "bytes": 1203,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/4c505c8fde154f7df7ee64ab2ea187eeb70db4ff16a50b4717b66786e6e2e279.json",
+              "original_path": "evidence/experiments/R020/checks/report.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R020/step-evidence/79a3e1ad0f03bf7c634d61e4d19e76ee20e70a25904f59ecd33ff0889067c2a0.json",
+              "kind": "RECORD",
+              "sha256": "79a3e1ad0f03bf7c634d61e4d19e76ee20e70a25904f59ecd33ff0889067c2a0",
+              "bytes": 15249,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/79a3e1ad0f03bf7c634d61e4d19e76ee20e70a25904f59ecd33ff0889067c2a0.json",
+              "original_path": "evidence/experiments/R020/checks/mapping.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R020/step-evidence/c71d3e734e6ef654ecb9acf80c2baf461c0cb7fd9eb436111db35b326d7bf535.png",
+              "kind": "RECORD",
+              "sha256": "c71d3e734e6ef654ecb9acf80c2baf461c0cb7fd9eb436111db35b326d7bf535",
+              "bytes": 195642,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/c71d3e734e6ef654ecb9acf80c2baf461c0cb7fd9eb436111db35b326d7bf535.png",
+              "original_path": "evidence/experiments/R020/composites/B-NW-F05.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R020/step-evidence/28bae2129712891a08e8c270f451615fc0db27a215782ece8ea9a02c99c9c224.png",
+              "kind": "RECORD",
+              "sha256": "28bae2129712891a08e8c270f451615fc0db27a215782ece8ea9a02c99c9c224",
+              "bytes": 53103,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/28bae2129712891a08e8c270f451615fc0db27a215782ece8ea9a02c99c9c224.png",
+              "original_path": "evidence/experiments/R020/previews/A-B-three-backgrounds.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R020/step-evidence/62d7ff2740cd3139df2a143f4f8a4842720ee6cebf99858b580093029baee19b.json",
+              "kind": "RECORD",
+              "sha256": "62d7ff2740cd3139df2a143f4f8a4842720ee6cebf99858b580093029baee19b",
+              "bytes": 2793,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/62d7ff2740cd3139df2a143f4f8a4842720ee6cebf99858b580093029baee19b.json",
+              "original_path": "evidence/experiments/R020/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R020-S03-REJECT-F05",
+          "round_id": "R020",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "Retain originalA after actual root/Astra image review; reject local candidate",
+          "reason": "Mechanical locality or successful partial ink recovery does not compensate visible new artifacts",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R020/reviews/ASTRA-actual.md",
+              "kind": "RECORD",
+              "sha256": "d9c33e8ca4d955cdd0e91bddf4d255e953116a4fe67642159052a4ab012de9ea",
+              "bytes": 741,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/d9c33e8ca4d955cdd0e91bddf4d255e953116a4fe67642159052a4ab012de9ea.md"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R020/outcome.json",
+              "kind": "RECORD",
+              "sha256": "1f6adf40537a2ffe481e3d788fcd4536ff7de744656bdc3ca07845457442fd02",
+              "bytes": 369,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/1f6adf40537a2ffe481e3d788fcd4536ff7de744656bdc3ca07845457442fd02.json"
+            },
+            {
+              "path": "evidence/experiments/R020/ASSESSMENT.md",
+              "kind": "RECORD",
+              "sha256": "288c139d559f6aadcc8caf61c08627f70365de941e53f16777ec1ba31ce4fee1",
+              "bytes": 423,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/288c139d559f6aadcc8caf61c08627f70365de941e53f16777ec1ba31ce4fee1.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "candidate_art_selection",
+              "verdict": "FAIL"
+            },
+            {
+              "name": "mechanical_locality",
+              "verdict": "PASS"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:26:45.122272+00:00",
+          "request_fingerprint": "ce9b0665c82a8c6954c3f9b7e8b2cb59cc0cb6853db56543005e5e5e1905783d",
+          "summary": "Retain originalA after actual root/Astra image review; reject local candidate",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R020/step-evidence/1f6adf40537a2ffe481e3d788fcd4536ff7de744656bdc3ca07845457442fd02.json",
+              "kind": "RECORD",
+              "sha256": "1f6adf40537a2ffe481e3d788fcd4536ff7de744656bdc3ca07845457442fd02",
+              "bytes": 369,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/1f6adf40537a2ffe481e3d788fcd4536ff7de744656bdc3ca07845457442fd02.json",
+              "original_path": "evidence/experiments/R020/outcome.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R020/step-evidence/288c139d559f6aadcc8caf61c08627f70365de941e53f16777ec1ba31ce4fee1.md",
+              "kind": "RECORD",
+              "sha256": "288c139d559f6aadcc8caf61c08627f70365de941e53f16777ec1ba31ce4fee1",
+              "bytes": 423,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/288c139d559f6aadcc8caf61c08627f70365de941e53f16777ec1ba31ce4fee1.md",
+              "original_path": "evidence/experiments/R020/ASSESSMENT.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R020/step-evidence/d9c33e8ca4d955cdd0e91bddf4d255e953116a4fe67642159052a4ab012de9ea.md",
+              "kind": "RECORD",
+              "sha256": "d9c33e8ca4d955cdd0e91bddf4d255e953116a4fe67642159052a4ab012de9ea",
+              "bytes": 741,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/d9c33e8ca4d955cdd0e91bddf4d255e953116a4fe67642159052a4ab012de9ea.md",
+              "original_path": "evidence/experiments/R020/reviews/ASTRA-actual.md",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R020-S04-ARCHIVE",
+          "round_id": "R020",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "CLIP",
+          "stage": "archive",
+          "archive_scope": "TRIAL",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "reason": "Respect bounded stop;mechanical validity did not yield a selected art improvement;L035records the case evolution",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R020/reviews/ASTRA-actual.md",
+              "kind": "RECORD",
+              "sha256": "d9c33e8ca4d955cdd0e91bddf4d255e953116a4fe67642159052a4ab012de9ea",
+              "bytes": 741,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/d9c33e8ca4d955cdd0e91bddf4d255e953116a4fe67642159052a4ab012de9ea.md"
+            },
+            {
+              "path": "evidence/experiments/R020/outcome.json",
+              "kind": "RECORD",
+              "sha256": "1f6adf40537a2ffe481e3d788fcd4536ff7de744656bdc3ca07845457442fd02",
+              "bytes": 369,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/1f6adf40537a2ffe481e3d788fcd4536ff7de744656bdc3ca07845457442fd02.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R020/WORKFLOW.md",
+              "kind": "RECORD",
+              "sha256": "9eef154650a6c730e59983f58e66e1f87db985dcf4a304efdf4f5db24cbd685d",
+              "bytes": 1800,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/9eef154650a6c730e59983f58e66e1f87db985dcf4a304efdf4f5db24cbd685d.md"
+            },
+            {
+              "path": "evidence/experiments/R020/ASSESSMENT.md",
+              "kind": "RECORD",
+              "sha256": "288c139d559f6aadcc8caf61c08627f70365de941e53f16777ec1ba31ce4fee1",
+              "bytes": 423,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/288c139d559f6aadcc8caf61c08627f70365de941e53f16777ec1ba31ce4fee1.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "source_integrity",
+              "verdict": "PASS"
+            },
+            {
+              "name": "candidate_art_selection",
+              "verdict": "FAIL"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:50:08.614561+00:00",
+          "request_fingerprint": "cf7e0be9b7dc9283f7a1abeeffb6d7e55d3c51b172ff11c69d00d810029d5f8d",
+          "summary": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R020/step-evidence/9eef154650a6c730e59983f58e66e1f87db985dcf4a304efdf4f5db24cbd685d.md",
+              "kind": "RECORD",
+              "sha256": "9eef154650a6c730e59983f58e66e1f87db985dcf4a304efdf4f5db24cbd685d",
+              "bytes": 1800,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/9eef154650a6c730e59983f58e66e1f87db985dcf4a304efdf4f5db24cbd685d.md",
+              "original_path": "evidence/experiments/R020/WORKFLOW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R020/step-evidence/288c139d559f6aadcc8caf61c08627f70365de941e53f16777ec1ba31ce4fee1.md",
+              "kind": "RECORD",
+              "sha256": "288c139d559f6aadcc8caf61c08627f70365de941e53f16777ec1ba31ce4fee1",
+              "bytes": 423,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/288c139d559f6aadcc8caf61c08627f70365de941e53f16777ec1ba31ce4fee1.md",
+              "original_path": "evidence/experiments/R020/ASSESSMENT.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R020/step-evidence/d9c33e8ca4d955cdd0e91bddf4d255e953116a4fe67642159052a4ab012de9ea.md",
+              "kind": "RECORD",
+              "sha256": "d9c33e8ca4d955cdd0e91bddf4d255e953116a4fe67642159052a4ab012de9ea",
+              "bytes": 741,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/d9c33e8ca4d955cdd0e91bddf4d255e953116a4fe67642159052a4ab012de9ea.md",
+              "original_path": "evidence/experiments/R020/reviews/ASTRA-actual.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R020/step-evidence/1f6adf40537a2ffe481e3d788fcd4536ff7de744656bdc3ca07845457442fd02.json",
+              "kind": "RECORD",
+              "sha256": "1f6adf40537a2ffe481e3d788fcd4536ff7de744656bdc3ca07845457442fd02",
+              "bytes": 369,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/1f6adf40537a2ffe481e3d788fcd4536ff7de744656bdc3ca07845457442fd02.json",
+              "original_path": "evidence/experiments/R020/outcome.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        }
+      ],
+      "clip_stages": {
+        "design": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "guide": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "generate": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "register": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "compose": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "frame_review": {
+          "execution": "IN_PROGRESS",
+          "verdict": "FAIL",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "sequence_review": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "archive": {
+          "event_id": "R020-S04-ARCHIVE",
+          "round_id": "R020",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "CLIP",
+          "stage": "archive",
+          "archive_scope": "TRIAL",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "reason": "Respect bounded stop;mechanical validity did not yield a selected art improvement;L035records the case evolution",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R020/reviews/ASTRA-actual.md",
+              "kind": "RECORD",
+              "sha256": "d9c33e8ca4d955cdd0e91bddf4d255e953116a4fe67642159052a4ab012de9ea",
+              "bytes": 741,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/d9c33e8ca4d955cdd0e91bddf4d255e953116a4fe67642159052a4ab012de9ea.md"
+            },
+            {
+              "path": "evidence/experiments/R020/outcome.json",
+              "kind": "RECORD",
+              "sha256": "1f6adf40537a2ffe481e3d788fcd4536ff7de744656bdc3ca07845457442fd02",
+              "bytes": 369,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/1f6adf40537a2ffe481e3d788fcd4536ff7de744656bdc3ca07845457442fd02.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R020/WORKFLOW.md",
+              "kind": "RECORD",
+              "sha256": "9eef154650a6c730e59983f58e66e1f87db985dcf4a304efdf4f5db24cbd685d",
+              "bytes": 1800,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/9eef154650a6c730e59983f58e66e1f87db985dcf4a304efdf4f5db24cbd685d.md"
+            },
+            {
+              "path": "evidence/experiments/R020/ASSESSMENT.md",
+              "kind": "RECORD",
+              "sha256": "288c139d559f6aadcc8caf61c08627f70365de941e53f16777ec1ba31ce4fee1",
+              "bytes": 423,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/288c139d559f6aadcc8caf61c08627f70365de941e53f16777ec1ba31ce4fee1.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "source_integrity",
+              "verdict": "PASS"
+            },
+            {
+              "name": "candidate_art_selection",
+              "verdict": "FAIL"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:50:08.614561+00:00",
+          "request_fingerprint": "cf7e0be9b7dc9283f7a1abeeffb6d7e55d3c51b172ff11c69d00d810029d5f8d",
+          "summary": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R020/step-evidence/9eef154650a6c730e59983f58e66e1f87db985dcf4a304efdf4f5db24cbd685d.md",
+              "kind": "RECORD",
+              "sha256": "9eef154650a6c730e59983f58e66e1f87db985dcf4a304efdf4f5db24cbd685d",
+              "bytes": 1800,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/9eef154650a6c730e59983f58e66e1f87db985dcf4a304efdf4f5db24cbd685d.md",
+              "original_path": "evidence/experiments/R020/WORKFLOW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R020/step-evidence/288c139d559f6aadcc8caf61c08627f70365de941e53f16777ec1ba31ce4fee1.md",
+              "kind": "RECORD",
+              "sha256": "288c139d559f6aadcc8caf61c08627f70365de941e53f16777ec1ba31ce4fee1",
+              "bytes": 423,
+              "role": "output",
+              "snapshot": "evidence/experiments/R020/step-evidence/288c139d559f6aadcc8caf61c08627f70365de941e53f16777ec1ba31ce4fee1.md",
+              "original_path": "evidence/experiments/R020/ASSESSMENT.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R020/step-evidence/d9c33e8ca4d955cdd0e91bddf4d255e953116a4fe67642159052a4ab012de9ea.md",
+              "kind": "RECORD",
+              "sha256": "d9c33e8ca4d955cdd0e91bddf4d255e953116a4fe67642159052a4ab012de9ea",
+              "bytes": 741,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/d9c33e8ca4d955cdd0e91bddf4d255e953116a4fe67642159052a4ab012de9ea.md",
+              "original_path": "evidence/experiments/R020/reviews/ASTRA-actual.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R020/step-evidence/1f6adf40537a2ffe481e3d788fcd4536ff7de744656bdc3ca07845457442fd02.json",
+              "kind": "RECORD",
+              "sha256": "1f6adf40537a2ffe481e3d788fcd4536ff7de744656bdc3ca07845457442fd02",
+              "bytes": 369,
+              "role": "input",
+              "snapshot": "evidence/experiments/R020/step-evidence/1f6adf40537a2ffe481e3d788fcd4536ff7de744656bdc3ca07845457442fd02.json",
+              "original_path": "evidence/experiments/R020/outcome.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "coverage": 0,
+          "expected": 8
+        }
+      },
+      "journal": "evidence/experiments/R020/workflow-events.jsonl"
+    },
+    {
+      "id": "R021",
+      "action": "atk01",
+      "direction": "NW",
+      "kind": "RECORDED",
+      "label": "R021／實際步驟紀錄",
+      "frame_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "records": [
+        {
+          "event_id": "R021-S01-FREEZE",
+          "round_id": "R021",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "stage": "design",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "Freeze single RGB endpoint-weight contrast, exactly same37 allowed points/source colors as rejected R020",
+          "reason": "Test endpoint harshness without new ROI/source/alpha variables; no iterative tuning within this trial",
+          "inputs": [
+            {
+              "path": "METHOD.md",
+              "kind": "RECORD",
+              "sha256": "5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4",
+              "bytes": 31757,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4.md"
+            },
+            {
+              "path": "evidence/experiments/R020/checks/mapping.json",
+              "kind": "RECORD",
+              "sha256": "79a3e1ad0f03bf7c634d61e4d19e76ee20e70a25904f59ecd33ff0889067c2a0",
+              "bytes": 15249,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/79a3e1ad0f03bf7c634d61e4d19e76ee20e70a25904f59ecd33ff0889067c2a0.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R021/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "339e4549e99eb0e4447a54eb558d46313fdeacbd6b01b541dde0dd2a1d71b123",
+              "bytes": 2079,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/339e4549e99eb0e4447a54eb558d46313fdeacbd6b01b541dde0dd2a1d71b123.json"
+            },
+            {
+              "path": "evidence/experiments/R021/inputs/source-receipt.json",
+              "kind": "RECORD",
+              "sha256": "b2e2d53b4a3383fd25d4285c6e9665057bba5f2135866cc4b77b773d9d646927",
+              "bytes": 807,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/b2e2d53b4a3383fd25d4285c6e9665057bba5f2135866cc4b77b773d9d646927.json"
+            }
+          ],
+          "checks": [
+            {
+              "name": "new_candidate_budget",
+              "verdict": "PASS",
+              "value": 1
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:24:22.193131+00:00",
+          "request_fingerprint": "a11a75ae082dc3c83da441e5a89b175c2f9cf582b17b3f8bb0db84f96146ba7f",
+          "summary": "Freeze single RGB endpoint-weight contrast, exactly same37 allowed points/source colors as rejected R020",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R021/step-evidence/339e4549e99eb0e4447a54eb558d46313fdeacbd6b01b541dde0dd2a1d71b123.json",
+              "kind": "RECORD",
+              "sha256": "339e4549e99eb0e4447a54eb558d46313fdeacbd6b01b541dde0dd2a1d71b123",
+              "bytes": 2079,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/339e4549e99eb0e4447a54eb558d46313fdeacbd6b01b541dde0dd2a1d71b123.json",
+              "original_path": "evidence/experiments/R021/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R021/step-evidence/b2e2d53b4a3383fd25d4285c6e9665057bba5f2135866cc4b77b773d9d646927.json",
+              "kind": "RECORD",
+              "sha256": "b2e2d53b4a3383fd25d4285c6e9665057bba5f2135866cc4b77b773d9d646927",
+              "bytes": 807,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/b2e2d53b4a3383fd25d4285c6e9665057bba5f2135866cc4b77b773d9d646927.json",
+              "original_path": "evidence/experiments/R021/inputs/source-receipt.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R021/step-evidence/5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4.md",
+              "kind": "RECORD",
+              "sha256": "5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4",
+              "bytes": 31757,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/5c60b3ce1a4374178f0b33ec5708bae25c346f9e406678aef767659cd902ecd4.md",
+              "original_path": "METHOD.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R021/step-evidence/79a3e1ad0f03bf7c634d61e4d19e76ee20e70a25904f59ecd33ff0889067c2a0.json",
+              "kind": "RECORD",
+              "sha256": "79a3e1ad0f03bf7c634d61e4d19e76ee20e70a25904f59ecd33ff0889067c2a0",
+              "bytes": 15249,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/79a3e1ad0f03bf7c634d61e4d19e76ee20e70a25904f59ecd33ff0889067c2a0.json",
+              "original_path": "evidence/experiments/R020/checks/mapping.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R021-S02-WEIGHTED-RGB",
+          "round_id": "R021",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "stage": "compose",
+          "execution": "DONE",
+          "verdict": "REVIEW",
+          "operation": "Execute one frozen endpoint-weight change over the original37 source mappings, all alpha exact",
+          "reason": "Compare endpoint readability directly with rejected hard RGB transfer; originalA remains selection reference",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R021/contracts/trial-v1.json",
+              "kind": "RECORD",
+              "sha256": "339e4549e99eb0e4447a54eb558d46313fdeacbd6b01b541dde0dd2a1d71b123",
+              "bytes": 2079,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/339e4549e99eb0e4447a54eb558d46313fdeacbd6b01b541dde0dd2a1d71b123.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R021/checks/report.json",
+              "kind": "RECORD",
+              "sha256": "41f3d40da74129a46c7e570108790d2b4b69ac0a8e379210d511ecf33a435ec3",
+              "bytes": 586,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/41f3d40da74129a46c7e570108790d2b4b69ac0a8e379210d511ecf33a435ec3.json"
+            },
+            {
+              "path": "evidence/experiments/R021/checks/weighted-mapping.json",
+              "kind": "RECORD",
+              "sha256": "d4015583d2798dc7a031aadec6b3c4f5b92c8fe1969b1f8058eaca7bb937e19d",
+              "bytes": 17232,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/d4015583d2798dc7a031aadec6b3c4f5b92c8fe1969b1f8058eaca7bb937e19d.json"
+            },
+            {
+              "path": "evidence/experiments/R021/composites/C-NW-F05.png",
+              "kind": "RECORD",
+              "sha256": "73c98ea49a53e3e7f823da637c8c6292ace94fe33c5a2f4f88e76ebc554590bb",
+              "bytes": 195648,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/73c98ea49a53e3e7f823da637c8c6292ace94fe33c5a2f4f88e76ebc554590bb.png"
+            },
+            {
+              "path": "evidence/experiments/R021/previews/A-B-C-three-backgrounds.png",
+              "kind": "RECORD",
+              "sha256": "0153b010cb813cca10449b72928fe4b3110142e56f3caf495544257d59d37234",
+              "bytes": 64321,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/0153b010cb813cca10449b72928fe4b3110142e56f3caf495544257d59d37234.png"
+            }
+          ],
+          "checks": [
+            {
+              "name": "alpha_outside_and_endpoints",
+              "verdict": "PASS"
+            },
+            {
+              "name": "art_selection",
+              "verdict": "REVIEW"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:24:37.979665+00:00",
+          "request_fingerprint": "4f4bb332a9a4bed99fce34225edf1e1e84e0b368529e8db621f5448f50d8819e",
+          "summary": "Execute one frozen endpoint-weight change over the original37 source mappings, all alpha exact",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R021/step-evidence/41f3d40da74129a46c7e570108790d2b4b69ac0a8e379210d511ecf33a435ec3.json",
+              "kind": "RECORD",
+              "sha256": "41f3d40da74129a46c7e570108790d2b4b69ac0a8e379210d511ecf33a435ec3",
+              "bytes": 586,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/41f3d40da74129a46c7e570108790d2b4b69ac0a8e379210d511ecf33a435ec3.json",
+              "original_path": "evidence/experiments/R021/checks/report.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R021/step-evidence/d4015583d2798dc7a031aadec6b3c4f5b92c8fe1969b1f8058eaca7bb937e19d.json",
+              "kind": "RECORD",
+              "sha256": "d4015583d2798dc7a031aadec6b3c4f5b92c8fe1969b1f8058eaca7bb937e19d",
+              "bytes": 17232,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/d4015583d2798dc7a031aadec6b3c4f5b92c8fe1969b1f8058eaca7bb937e19d.json",
+              "original_path": "evidence/experiments/R021/checks/weighted-mapping.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R021/step-evidence/73c98ea49a53e3e7f823da637c8c6292ace94fe33c5a2f4f88e76ebc554590bb.png",
+              "kind": "RECORD",
+              "sha256": "73c98ea49a53e3e7f823da637c8c6292ace94fe33c5a2f4f88e76ebc554590bb",
+              "bytes": 195648,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/73c98ea49a53e3e7f823da637c8c6292ace94fe33c5a2f4f88e76ebc554590bb.png",
+              "original_path": "evidence/experiments/R021/composites/C-NW-F05.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R021/step-evidence/0153b010cb813cca10449b72928fe4b3110142e56f3caf495544257d59d37234.png",
+              "kind": "RECORD",
+              "sha256": "0153b010cb813cca10449b72928fe4b3110142e56f3caf495544257d59d37234",
+              "bytes": 64321,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/0153b010cb813cca10449b72928fe4b3110142e56f3caf495544257d59d37234.png",
+              "original_path": "evidence/experiments/R021/previews/A-B-C-three-backgrounds.png",
+              "integrity": "OK",
+              "image": true
+            },
+            {
+              "path": "evidence/experiments/R021/step-evidence/339e4549e99eb0e4447a54eb558d46313fdeacbd6b01b541dde0dd2a1d71b123.json",
+              "kind": "RECORD",
+              "sha256": "339e4549e99eb0e4447a54eb558d46313fdeacbd6b01b541dde0dd2a1d71b123",
+              "bytes": 2079,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/339e4549e99eb0e4447a54eb558d46313fdeacbd6b01b541dde0dd2a1d71b123.json",
+              "original_path": "evidence/experiments/R021/contracts/trial-v1.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R021-S03-REJECT",
+          "round_id": "R021",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "F05",
+          "stage": "frame_review",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "Retain originalA after comparing actual start/end and overall readability; close weight trial without retuning",
+          "reason": "Softer start does not remove isolated arc/outer stairs or yield a visible overall improvement",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R021/reviews/ASTRA-actual.md",
+              "kind": "RECORD",
+              "sha256": "fe018c4b0050bfde5cc393c8e4f4d5101c55788b39b27b240ebfe2c3a8d10a5a",
+              "bytes": 710,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/fe018c4b0050bfde5cc393c8e4f4d5101c55788b39b27b240ebfe2c3a8d10a5a.md"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R021/outcome.json",
+              "kind": "RECORD",
+              "sha256": "e9b5fb03f70afddd42a65c4b2026d8100dd2ea0ea0acaf953c27b82aa0572671",
+              "bytes": 476,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/e9b5fb03f70afddd42a65c4b2026d8100dd2ea0ea0acaf953c27b82aa0572671.json"
+            },
+            {
+              "path": "evidence/experiments/R021/ASSESSMENT.md",
+              "kind": "RECORD",
+              "sha256": "d08f6ac0316961eb88dd34bcfdda12e12fe4263b65dbbfc3993fd69ebf422ab4",
+              "bytes": 461,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/d08f6ac0316961eb88dd34bcfdda12e12fe4263b65dbbfc3993fd69ebf422ab4.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "mechanical_scope",
+              "verdict": "PASS"
+            },
+            {
+              "name": "art_selection",
+              "verdict": "FAIL"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:28:37.316317+00:00",
+          "request_fingerprint": "0223d6a7f5c5b47e4e430fcab52e5d1fb920cfa40d72aeecfd7868a45eac28b5",
+          "summary": "Retain originalA after comparing actual start/end and overall readability; close weight trial without retuning",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R021/step-evidence/e9b5fb03f70afddd42a65c4b2026d8100dd2ea0ea0acaf953c27b82aa0572671.json",
+              "kind": "RECORD",
+              "sha256": "e9b5fb03f70afddd42a65c4b2026d8100dd2ea0ea0acaf953c27b82aa0572671",
+              "bytes": 476,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/e9b5fb03f70afddd42a65c4b2026d8100dd2ea0ea0acaf953c27b82aa0572671.json",
+              "original_path": "evidence/experiments/R021/outcome.json",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R021/step-evidence/d08f6ac0316961eb88dd34bcfdda12e12fe4263b65dbbfc3993fd69ebf422ab4.md",
+              "kind": "RECORD",
+              "sha256": "d08f6ac0316961eb88dd34bcfdda12e12fe4263b65dbbfc3993fd69ebf422ab4",
+              "bytes": 461,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/d08f6ac0316961eb88dd34bcfdda12e12fe4263b65dbbfc3993fd69ebf422ab4.md",
+              "original_path": "evidence/experiments/R021/ASSESSMENT.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R021/step-evidence/fe018c4b0050bfde5cc393c8e4f4d5101c55788b39b27b240ebfe2c3a8d10a5a.md",
+              "kind": "RECORD",
+              "sha256": "fe018c4b0050bfde5cc393c8e4f4d5101c55788b39b27b240ebfe2c3a8d10a5a",
+              "bytes": 710,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/fe018c4b0050bfde5cc393c8e4f4d5101c55788b39b27b240ebfe2c3a8d10a5a.md",
+              "original_path": "evidence/experiments/R021/reviews/ASTRA-actual.md",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        },
+        {
+          "event_id": "R021-S04-ARCHIVE",
+          "round_id": "R021",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "CLIP",
+          "stage": "archive",
+          "archive_scope": "TRIAL",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "reason": "Respect bounded stop;mechanical validity did not yield a selected art improvement;L035records the case evolution",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R021/reviews/ASTRA-actual.md",
+              "kind": "RECORD",
+              "sha256": "fe018c4b0050bfde5cc393c8e4f4d5101c55788b39b27b240ebfe2c3a8d10a5a",
+              "bytes": 710,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/fe018c4b0050bfde5cc393c8e4f4d5101c55788b39b27b240ebfe2c3a8d10a5a.md"
+            },
+            {
+              "path": "evidence/experiments/R021/outcome.json",
+              "kind": "RECORD",
+              "sha256": "e9b5fb03f70afddd42a65c4b2026d8100dd2ea0ea0acaf953c27b82aa0572671",
+              "bytes": 476,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/e9b5fb03f70afddd42a65c4b2026d8100dd2ea0ea0acaf953c27b82aa0572671.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R021/WORKFLOW.md",
+              "kind": "RECORD",
+              "sha256": "24739e71db98e6915bd67bf22410a7fad634b1feb63c7fbf501a34f82f3c90a7",
+              "bytes": 1901,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/24739e71db98e6915bd67bf22410a7fad634b1feb63c7fbf501a34f82f3c90a7.md"
+            },
+            {
+              "path": "evidence/experiments/R021/ASSESSMENT.md",
+              "kind": "RECORD",
+              "sha256": "d08f6ac0316961eb88dd34bcfdda12e12fe4263b65dbbfc3993fd69ebf422ab4",
+              "bytes": 461,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/d08f6ac0316961eb88dd34bcfdda12e12fe4263b65dbbfc3993fd69ebf422ab4.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "source_integrity",
+              "verdict": "PASS"
+            },
+            {
+              "name": "candidate_art_selection",
+              "verdict": "FAIL"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:50:08.748304+00:00",
+          "request_fingerprint": "65e7dbd679946e98f85a1baa2e944e86c6946b3b974a9f2a01d9e95d7e81c4f1",
+          "summary": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R021/step-evidence/24739e71db98e6915bd67bf22410a7fad634b1feb63c7fbf501a34f82f3c90a7.md",
+              "kind": "RECORD",
+              "sha256": "24739e71db98e6915bd67bf22410a7fad634b1feb63c7fbf501a34f82f3c90a7",
+              "bytes": 1901,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/24739e71db98e6915bd67bf22410a7fad634b1feb63c7fbf501a34f82f3c90a7.md",
+              "original_path": "evidence/experiments/R021/WORKFLOW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R021/step-evidence/d08f6ac0316961eb88dd34bcfdda12e12fe4263b65dbbfc3993fd69ebf422ab4.md",
+              "kind": "RECORD",
+              "sha256": "d08f6ac0316961eb88dd34bcfdda12e12fe4263b65dbbfc3993fd69ebf422ab4",
+              "bytes": 461,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/d08f6ac0316961eb88dd34bcfdda12e12fe4263b65dbbfc3993fd69ebf422ab4.md",
+              "original_path": "evidence/experiments/R021/ASSESSMENT.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R021/step-evidence/fe018c4b0050bfde5cc393c8e4f4d5101c55788b39b27b240ebfe2c3a8d10a5a.md",
+              "kind": "RECORD",
+              "sha256": "fe018c4b0050bfde5cc393c8e4f4d5101c55788b39b27b240ebfe2c3a8d10a5a",
+              "bytes": 710,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/fe018c4b0050bfde5cc393c8e4f4d5101c55788b39b27b240ebfe2c3a8d10a5a.md",
+              "original_path": "evidence/experiments/R021/reviews/ASTRA-actual.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R021/step-evidence/e9b5fb03f70afddd42a65c4b2026d8100dd2ea0ea0acaf953c27b82aa0572671.json",
+              "kind": "RECORD",
+              "sha256": "e9b5fb03f70afddd42a65c4b2026d8100dd2ea0ea0acaf953c27b82aa0572671",
+              "bytes": 476,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/e9b5fb03f70afddd42a65c4b2026d8100dd2ea0ea0acaf953c27b82aa0572671.json",
+              "original_path": "evidence/experiments/R021/outcome.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ]
+        }
+      ],
+      "clip_stages": {
+        "design": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "guide": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "generate": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "register": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "compose": {
+          "execution": "IN_PROGRESS",
+          "verdict": "REVIEW",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "frame_review": {
+          "execution": "IN_PROGRESS",
+          "verdict": "FAIL",
+          "summary": "留存1/8格的此階段紀錄；單格結果不當作整段完成。",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 1,
+          "expected": 8,
+          "partial": true
+        },
+        "sequence_review": {
+          "execution": "NOT_STARTED",
+          "verdict": "NOT_RUN",
+          "summary": "尚未執行",
+          "artifacts": [],
+          "owner_review": {
+            "status": "NOT_REVIEWED"
+          },
+          "coverage": 0,
+          "expected": 8
+        },
+        "archive": {
+          "event_id": "R021-S04-ARCHIVE",
+          "round_id": "R021",
+          "actor": "root",
+          "action": "atk01",
+          "direction": "NW",
+          "frame": "CLIP",
+          "stage": "archive",
+          "archive_scope": "TRIAL",
+          "execution": "DONE",
+          "verdict": "FAIL",
+          "operation": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "reason": "Respect bounded stop;mechanical validity did not yield a selected art improvement;L035records the case evolution",
+          "inputs": [
+            {
+              "path": "evidence/experiments/R021/reviews/ASTRA-actual.md",
+              "kind": "RECORD",
+              "sha256": "fe018c4b0050bfde5cc393c8e4f4d5101c55788b39b27b240ebfe2c3a8d10a5a",
+              "bytes": 710,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/fe018c4b0050bfde5cc393c8e4f4d5101c55788b39b27b240ebfe2c3a8d10a5a.md"
+            },
+            {
+              "path": "evidence/experiments/R021/outcome.json",
+              "kind": "RECORD",
+              "sha256": "e9b5fb03f70afddd42a65c4b2026d8100dd2ea0ea0acaf953c27b82aa0572671",
+              "bytes": 476,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/e9b5fb03f70afddd42a65c4b2026d8100dd2ea0ea0acaf953c27b82aa0572671.json"
+            }
+          ],
+          "outputs": [
+            {
+              "path": "evidence/experiments/R021/WORKFLOW.md",
+              "kind": "RECORD",
+              "sha256": "24739e71db98e6915bd67bf22410a7fad634b1feb63c7fbf501a34f82f3c90a7",
+              "bytes": 1901,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/24739e71db98e6915bd67bf22410a7fad634b1feb63c7fbf501a34f82f3c90a7.md"
+            },
+            {
+              "path": "evidence/experiments/R021/ASSESSMENT.md",
+              "kind": "RECORD",
+              "sha256": "d08f6ac0316961eb88dd34bcfdda12e12fe4263b65dbbfc3993fd69ebf422ab4",
+              "bytes": 461,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/d08f6ac0316961eb88dd34bcfdda12e12fe4263b65dbbfc3993fd69ebf422ab4.md"
+            }
+          ],
+          "checks": [
+            {
+              "name": "source_integrity",
+              "verdict": "PASS"
+            },
+            {
+              "name": "candidate_art_selection",
+              "verdict": "FAIL"
+            }
+          ],
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "source": null
+          },
+          "frame_ids": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08"
+          ],
+          "catalog_sha256": "55cdf993769d1b1b191d331e307370e3824c5c7a4aff352fbc3b0b083e35e765",
+          "stage_registry_sha256": "fbde6f8bb592190f423e28e8de7f579b08f56c800602cdc050dc2de368d0c751",
+          "record_type": "SPRITE_STAGE_EVENT_V1",
+          "recorded_at_utc": "2026-11-27T09:50:08.748304+00:00",
+          "request_fingerprint": "65e7dbd679946e98f85a1baa2e944e86c6946b3b974a9f2a01d9e95d7e81c4f1",
+          "summary": "Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata",
+          "artifacts": [
+            {
+              "path": "evidence/experiments/R021/step-evidence/24739e71db98e6915bd67bf22410a7fad634b1feb63c7fbf501a34f82f3c90a7.md",
+              "kind": "RECORD",
+              "sha256": "24739e71db98e6915bd67bf22410a7fad634b1feb63c7fbf501a34f82f3c90a7",
+              "bytes": 1901,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/24739e71db98e6915bd67bf22410a7fad634b1feb63c7fbf501a34f82f3c90a7.md",
+              "original_path": "evidence/experiments/R021/WORKFLOW.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R021/step-evidence/d08f6ac0316961eb88dd34bcfdda12e12fe4263b65dbbfc3993fd69ebf422ab4.md",
+              "kind": "RECORD",
+              "sha256": "d08f6ac0316961eb88dd34bcfdda12e12fe4263b65dbbfc3993fd69ebf422ab4",
+              "bytes": 461,
+              "role": "output",
+              "snapshot": "evidence/experiments/R021/step-evidence/d08f6ac0316961eb88dd34bcfdda12e12fe4263b65dbbfc3993fd69ebf422ab4.md",
+              "original_path": "evidence/experiments/R021/ASSESSMENT.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R021/step-evidence/fe018c4b0050bfde5cc393c8e4f4d5101c55788b39b27b240ebfe2c3a8d10a5a.md",
+              "kind": "RECORD",
+              "sha256": "fe018c4b0050bfde5cc393c8e4f4d5101c55788b39b27b240ebfe2c3a8d10a5a",
+              "bytes": 710,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/fe018c4b0050bfde5cc393c8e4f4d5101c55788b39b27b240ebfe2c3a8d10a5a.md",
+              "original_path": "evidence/experiments/R021/reviews/ASTRA-actual.md",
+              "integrity": "OK",
+              "image": false
+            },
+            {
+              "path": "evidence/experiments/R021/step-evidence/e9b5fb03f70afddd42a65c4b2026d8100dd2ea0ea0acaf953c27b82aa0572671.json",
+              "kind": "RECORD",
+              "sha256": "e9b5fb03f70afddd42a65c4b2026d8100dd2ea0ea0acaf953c27b82aa0572671",
+              "bytes": 476,
+              "role": "input",
+              "snapshot": "evidence/experiments/R021/step-evidence/e9b5fb03f70afddd42a65c4b2026d8100dd2ea0ea0acaf953c27b82aa0572671.json",
+              "original_path": "evidence/experiments/R021/outcome.json",
+              "integrity": "OK",
+              "image": false
+            }
+          ],
+          "coverage": 0,
+          "expected": 8
+        }
+      },
+      "journal": "evidence/experiments/R021/workflow-events.jsonl"
+    },
+    {
       "id": "R009",
       "action": "atk01",
       "direction": "NW",
@@ -212540,6 +215991,26 @@
     {
       "path": "evidence/experiments/R017/workflow-events.jsonl",
       "sha256": "5936212d1afd3546e8b02104b34c56969ceb0336cbbf7ff52008edf2de7cea5e",
+      "kind": "CANONICAL_STAGE_EVENTS"
+    },
+    {
+      "path": "evidence/experiments/R018/workflow-events.jsonl",
+      "sha256": "8274bc739bbd94c61029267e2a7dd17997fa4e0c44e2f950a8b43cf5524c663a",
+      "kind": "CANONICAL_STAGE_EVENTS"
+    },
+    {
+      "path": "evidence/experiments/R019/workflow-events.jsonl",
+      "sha256": "9f8e8d8a07fb92de603fe50ed9605a900f449768a959b090425a487a3cc24c55",
+      "kind": "CANONICAL_STAGE_EVENTS"
+    },
+    {
+      "path": "evidence/experiments/R020/workflow-events.jsonl",
+      "sha256": "36168836fe0ecb76717c742a63cf7e2809b3829a3a6a106df149e4050b47f59f",
+      "kind": "CANONICAL_STAGE_EVENTS"
+    },
+    {
+      "path": "evidence/experiments/R021/workflow-events.jsonl",
+      "sha256": "e88d13f6d75988eeaa6809dd4dfb401ccffc75db6e42e868fb0f8ca1d97b3e57",
       "kind": "CANONICAL_STAGE_EVENTS"
     },
     {

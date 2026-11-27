@@ -1,0 +1,180 @@
+{
+  "id": "R021-C",
+  "label": "R021-C · 失敗材質對照／保留A",
+  "status": "REJECTED_KEEP_A",
+  "artifact_kind": "MODEL_ART_DIAGNOSTIC",
+  "review_ready": false,
+  "record": "../evidence/experiments/R021/00_README.md",
+  "method_version": "0.17",
+  "owner_acceptance": "NOT_REVIEWED",
+  "scene_camera": "../evidence/experiments/R015/model/camera.json",
+  "models": {
+    "orchestrator": "root／本機材質合成",
+    "tool": "Pillow compose_locked／0新產圖",
+    "image_model": null,
+    "note": "源自已保存肩甲，本輪只驗材質；候選未採用。"
+  },
+  "directions": {
+    "NW": {
+      "status": "REJECTED_KEEP_A",
+      "playback_allowed": false,
+      "sequence_label": "單格局部失敗對照／非完整動作",
+      "note": "這個候選未取代A，保留來源及實際失敗。",
+      "frames": [
+        {
+          "id": "F05",
+          "phase": "主斬／弓步承重",
+          "duration_ms": 65,
+          "image": "../evidence/experiments/R021/composites/C-NW-F05.png",
+          "composition_record": "../evidence/experiments/R021/composites/C-NW-F05.json",
+          "scene_mesh": "../evidence/experiments/R014/model/F05-mesh.json",
+          "verdict": "候選未採用／保原A",
+          "note": "前膝彎、後腿支撐，髖前移、肩腰扭轉；劍刃在角色面朝方向揮出。；使用者接受另列。",
+          "layers": [
+            {
+              "id": "original-outside-RGB",
+              "label": "original-outside-RGB",
+              "image": "../evidence/experiments/R021/layers/original-outside-RGB.png",
+              "sha256": "e911a9bccee488e4cb515d08735846bed72c08d7f8870339aaa8448ac86310ca",
+              "paste_xy": [
+                0,
+                0
+              ]
+            },
+            {
+              "id": "weighted-source-original-alpha",
+              "label": "weighted-source-original-alpha",
+              "image": "../evidence/experiments/R021/layers/weighted-source-original-alpha.png",
+              "sha256": "c3496564cb5530ffac65a0c6ce0dbb0b57aab018dfd3350aa9e3bdce5367a925",
+              "paste_xy": [
+                0,
+                0
+              ]
+            }
+          ],
+          "diagnostics": [
+            {
+              "id": "baselineA",
+              "label": "保留的原版A",
+              "image": "../evidence/experiments/R016/composites/R016-V002/NW-F05.png"
+            },
+            {
+              "id": "hardB",
+              "label": "已拒絕的R020硬取色",
+              "image": "../evidence/experiments/R020/composites/B-NW-F05.png"
+            },
+            {
+              "id": "three-backgrounds",
+              "label": "同座標A/B/C三底／C未採用",
+              "image": "../evidence/experiments/R021/previews/A-B-C-three-backgrounds.png"
+            },
+            {
+              "id": "small",
+              "label": "512畫布診斷縮覽／非已指定遊戲尺寸",
+              "image": "../evidence/experiments/R021/previews/A-B-C-512-view.png"
+            },
+            {
+              "id": "before",
+              "label": "修正前R015／使用者指出接不起來",
+              "image": "../evidence/experiments/R015/composites/R015-V001/NW-F05.png"
+            },
+            {
+              "id": "cap-full",
+              "label": "完整獨立甲＋袖座新來源",
+              "image": "../evidence/experiments/R016/formal-layers/R016-NW-V004/F05/PAULDRON-and-socket-complete512.png"
+            },
+            {
+              "id": "cap-front",
+              "label": "新肩甲／覆袖根",
+              "image": "../evidence/experiments/R016/formal-layers/R016-NW-V004/F05/NEW-PAULDRON-above-sleeve-1254.png"
+            },
+            {
+              "id": "socket",
+              "label": "袖座／位於手臂下",
+              "image": "../evidence/experiments/R016/formal-layers/R016-NW-V004/F05/SHOULDER-SOCKET-below-sleeve-1254.png"
+            },
+            {
+              "id": "oldcap",
+              "label": "舊甲清理mask",
+              "image": "../evidence/experiments/R016/formal-layers/R016-NW-V004/F05/BODY-old-plate-erased-mask512.png"
+            },
+            {
+              "id": "scope",
+              "label": "本次局部變更範圍",
+              "image": "../evidence/experiments/R016/formal-layers/R016-NW-V004/F05/replacement-mask1254.png"
+            },
+            {
+              "id": "guide",
+              "label": "本格色塊／僅導引",
+              "image": "../evidence/experiments/R014/guides/F05/color-shading.png"
+            },
+            {
+              "id": "lineart",
+              "label": "本格線稿／幾何邊界",
+              "image": "../evidence/experiments/R014/guides/F05/lineart.png"
+            },
+            {
+              "id": "complete-right-guide",
+              "label": "完整右臂與劍／3D幾何",
+              "image": "../evidence/experiments/R014/guides/F05/RIGHT.png"
+            }
+          ],
+          "sources": [
+            {
+              "label": "本輪逐步流程與去留",
+              "path": "../evidence/experiments/R021/WORKFLOW.md"
+            },
+            {
+              "label": "逐點材質對應",
+              "path": "../evidence/experiments/R021/checks/weighted-mapping.json"
+            },
+            {
+              "label": "本輪流程與回饋",
+              "path": "../evidence/experiments/R016/WORKFLOW.md"
+            },
+            {
+              "label": "使用者原始修正",
+              "path": "../evidence/experiments/R016/feedback.json"
+            },
+            {
+              "label": "實際採用來源提示詞",
+              "path": "../evidence/experiments/R016/attempts/R016-NW-PAULDRON-A01/prompt.txt"
+            },
+            {
+              "label": "八格時間與hash",
+              "path": "../evidence/experiments/R016/composites/R016-NW-V004/NW-sequence.json"
+            },
+            {
+              "label": "745ms APNG",
+              "path": "../evidence/experiments/R016/previews/R016-NW-V004/NW-cycle.apng"
+            },
+            {
+              "label": "本輪選版與已知限制",
+              "path": "../evidence/experiments/R016/contracts/selected-directions-v2.json"
+            },
+            {
+              "label": "本輪逐步方法／改善與不足",
+              "path": "../evidence/experiments/R016/WORKFLOW.md"
+            },
+            {
+              "label": "本輪 745ms APNG",
+              "path": "../evidence/experiments/R016/previews/R016-V002/NW-cycle.apng"
+            }
+          ],
+          "motion_reference": {
+            "canvas": [
+              1254,
+              1254
+            ],
+            "pivot": [
+              627.0,
+              959.7679596858778
+            ],
+            "root_motion_owner": "RUNTIME",
+            "ground_y": 959.7679596858778
+          }
+        }
+      ]
+    }
+  }
+}

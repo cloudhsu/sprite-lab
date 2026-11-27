@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.17｜2026-11-27｜維護root｜狀態atk01肩甲修正試作完成／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.18｜2026-11-27｜維護root｜狀態atk01肩甲修正試作完成／正式接受0｜美術接受使用者。
+
+2026-11-27 R018～R021已完成肩甲遮罩與材質對照，6候選均保留原版A，另保留1個中間合成；METHOD0.18補病灶覆蓋／造型／配方身分檢查，沒有新人物修圖採用。[第35篇日誌](devlogs/index.html)記完整演化，失敗版本可在同一viewer選R018-B／R019-B／R020-B／R021-C查看。
 
 2026-11-27 R017已完成四格警示定位與人工已知答案A/B/C試驗，METHOD0.17採用檢查解讀；人物原圖未修，B仍為實驗修法。[開啟R017診斷](http://127.0.0.1:8765/viewer/#version=R017-DIAG&direction=S&frame=1&inspection=R017-protection) · [本輪逐步紀錄](evidence/experiments/R017/WORKFLOW.md) · [第34篇日誌](devlogs/index.html)。
 

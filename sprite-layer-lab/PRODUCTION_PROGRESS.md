@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T08:59:00.458633+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T09:50:18.254345+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1662,6 +1662,46 @@
 [原始紀錄](evidence/experiments/R017/workflow-events.jsonl)
 
 - F05／frame_review：DONE、REVIEW。Replay exact source, localize original checker flags and retain original art bytes
+
+### atk01／NW／R018／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R018/workflow-events.jsonl)
+
+- CLIP／design：DONE、REVIEW。Freeze zero-generation same-source mask comparison before treatment output
+- F04／compose：DONE、REVIEW。Execute frozen one-pixel source-ink recovery and exact transparent-canvas composition
+- F05／compose：DONE、REVIEW。Execute frozen one-pixel source-ink recovery and exact transparent-canvas composition
+- F06／compose：DONE、REVIEW。Execute frozen one-pixel source-ink recovery and exact transparent-canvas composition
+- F04／frame_review：DONE、FAIL。Retain originalA after actual root/Astra image review; reject local candidate
+- F05／frame_review：DONE、FAIL。Retain originalA after actual root/Astra image review; reject local candidate
+- F06／frame_review：DONE、FAIL。Retain originalA after actual root/Astra image review; reject local candidate
+- CLIP／archive：DONE、FAIL。Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata
+
+### atk01／NW／R019／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R019/workflow-events.jsonl)
+
+- F05／design：DONE、REVIEW。Freeze distinct full-component-behind-occluder strategy after rejected R018 trial
+- F05／compose：DONE、REVIEW。Retain X intermediate and single B candidate with full metal behind masked original foreground
+- F05／frame_review：DONE、FAIL。Retain originalA after actual root/Astra image review; reject local candidate
+- CLIP／archive：DONE、FAIL。Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata
+
+### atk01／NW／R020／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R020/workflow-events.jsonl)
+
+- F05／design：DONE、REVIEW。Freeze observed arc endpoints, one rigid RGB mapping and fixed-alpha mask before candidate execution
+- F05／compose：DONE、REVIEW。One frozen same-source RGB arc translation, all original alpha retained; exact fresh-canvas replay
+- F05／frame_review：DONE、FAIL。Retain originalA after actual root/Astra image review; reject local candidate
+- CLIP／archive：DONE、FAIL。Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata
+
+### atk01／NW／R021／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R021/workflow-events.jsonl)
+
+- F05／design：DONE、REVIEW。Freeze single RGB endpoint-weight contrast, exactly same37 allowed points/source colors as rejected R020
+- F05／compose：DONE、REVIEW。Execute one frozen endpoint-weight change over the original37 source mappings, all alpha exact
+- F05／frame_review：DONE、FAIL。Retain originalA after comparing actual start/end and overall readability; close weight trial without retuning
+- CLIP／archive：DONE、FAIL。Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

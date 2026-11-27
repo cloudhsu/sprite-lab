@@ -1,0 +1,67 @@
+{
+  "id": "R018-MASK-v1",
+  "status": "FROZEN_TRIAL",
+  "recorded_at_utc": "2026-11-27T09:04:35.940160+00:00",
+  "method_used": "0.17",
+  "action": "atk01",
+  "hypothesis": "Existing complete NW pauldron dark rim is lost during visibility clipping; restoring eligible original ink can improve the exposed outline without regenerating any source.",
+  "primary_case": "NW-F05",
+  "adjacent_cases": [
+    "NW-F04",
+    "NW-F06"
+  ],
+  "groups": {
+    "A": "R016-NW-V004 exact current final and all layers",
+    "B": "same layers plus previously hidden original-source dark-ink pixels in the one-native-pixel visibility neighbourhood"
+  },
+  "fixed": [
+    "complete sourceRGBA",
+    "source registration and scale",
+    "1254canvas",
+    "pivot [627,959.7679596858778]",
+    "body/right-arm/head sources",
+    "source layer order",
+    "per-frame duration",
+    "all other directions"
+  ],
+  "rule": {
+    "ink_alpha_min": 160,
+    "ink_rgb_each_channel_max": 80,
+    "scope_dilation_native512_radius": 1,
+    "require_original_metal_mask": true,
+    "exclude_original_visible_scope": true,
+    "exclude_protected_head512": true,
+    "final_protected_head_dilation1254_radius": 1,
+    "final_AA_scope_dilation1254_radius": 2
+  },
+  "procedure": "Select original-source ink only, preserve selected512 RGBA, same1254 LANCZOS scale, clip to declared added-scope and protected-head exclusion; append as FORMAL_AI_PATCH and replay from new transparent canvas.",
+  "measurements": [
+    "source selected pixels",
+    "native1254 changedRGBA",
+    "changed pixels outside mask",
+    "protected-head changes",
+    "all previous layer identities/coordinates",
+    "source replay",
+    "same-coordinate light/navy/teal comparisons",
+    "actual original defect and new issues by root/Astra"
+  ],
+  "budgets": {
+    "image_generation_calls": 0,
+    "primary_trials": 3,
+    "candidate_rule_versions": 1,
+    "automatic_retries": 0
+  },
+  "criteria": {
+    "mechanical": "source hash exact;baseline replay exact;no change outside mask/protected region;all old layer identities fixed",
+    "visual": "Astra/root confirm restored exposed rim does not draw through hair/neck or create extra pauldron; mechanical PASS alone cannot promote",
+    "expansion": "Only after three-case visual review; same fixed rule may be tested on remaining NW phases with separate execution receipt; no cross-direction mask reuse"
+  },
+  "stop": [
+    "source mismatch",
+    "no selected ink / no useful improvement -> report failure, do not expand radius",
+    "any hair/neck/body-area damage",
+    "unexpected extra armor",
+    "no threshold tuning after output"
+  ],
+  "owner_acceptance": "NOT_REVIEWED"
+}

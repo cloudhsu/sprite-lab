@@ -1,6 +1,6 @@
 # 實際目錄、來源與改名銜接
 
-文件 ID：SPRITE-LAB-MAP-001｜版本 1.1｜2026-11-27｜狀態 CURRENT STRUCTURE｜分類：內部工程｜維護 root。
+文件 ID：SPRITE-LAB-MAP-001｜版本 1.2｜2026-11-27｜狀態 CURRENT STRUCTURE｜分類：內部工程｜維護 root。
 
 ## 主入口與權威
 
@@ -41,3 +41,5 @@ MLAB-002 記錄同層文圖整合，before.json 保存來源 commit、原路徑�
 METHOD0.17新增警示定位解讀，R017保留四格實圖、人工已知答案與覆核紀錄。R017-DIAG僅為新增診斷入口，顯示的64格仍是原R016試作。日誌增至L034，發布仍依原ledger。
 
 `tools/build_workflow_report.py`的歷史一輪初始化副作用已移除，現在只讀`evidence/workflows/report-sources.json`列出的Markdown，更新既有workflow-content.html／workflows.html。來源文件不寫入；R017保存舊工具快照。`build_stage_board.py`仍按逐步事件產生階段投影。
+
+R018～R021的固定來源對照與局部材質候選均未取代A，方法0.18管理病灶覆蓋、造型與當次配方的真實hash/read-list。L035將四輪合成一篇案例；凍結的renderer版本存evidence/publications/shared-renderers/<sha>.js，current render.js仍是唯一維護來源，快照不是另一份可編輯規格。
