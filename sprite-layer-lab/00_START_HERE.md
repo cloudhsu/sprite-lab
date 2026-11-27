@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.23｜2026-11-28｜維護root｜狀態R029一張武器來源代理支持／R016基線保留／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.24｜2026-11-28｜維護root｜狀態R030臂手A失敗B未知／R029武器候選保留／正式接受0｜美術接受使用者。
+
+2026-11-28 R030 新臂手來源 A／B 各 1call：A 上臂投影191.54 FAIL；固定192近景 B 為54.06，區間48.55–59.58跨原上限56.99，仍 UNKNOWN。B 袖根／肘位置通過，兩張右手閉握及腕掌連續性有 AI 支持；握軸不可觀測，0採用／新人物／動畫。METHOD仍0.23，下一輪先驗固定條件變異。[來源與標點](http://127.0.0.1:8765/viewer/?v=R030#version=R030-B&direction=SE&frame=0&inspection=R030-points) · [逐步流程](evidence/experiments/R030/WORKFLOW.md) · [統計](evidence/experiments/R030/STATISTICS.md) · [L041日誌](devlogs/index.html)（草稿）。
 
 2026-11-28 R029全畫布A／固定352近景B各1call：A柄長／端帽位置UNKNOWN，B兩長度、必要位置與軸上界有支持，保留作後續來源候選。B柄長41.05對目標39.90、刃長186.28對186.21；仍0新人物／動畫／使用者接受。METHOD0.23採用原生canvas核對、可觀測性解讀及完整output_hint路徑追溯，近景政策未升通用預設。[來源與標點](http://127.0.0.1:8765/viewer/?v=R029#version=R029-B&direction=SE&frame=0&inspection=R029-points) · [流程](evidence/experiments/R029/WORKFLOW.md) · [統計](evidence/experiments/R029/STATISTICS.md) · [L040日誌](devlogs/index.html)（草稿）。
 

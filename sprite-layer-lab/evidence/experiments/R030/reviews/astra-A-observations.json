@@ -1,0 +1,88 @@
+{
+  "id": "R030-A-ASTRA-OBSERVATIONS",
+  "source": "Actual existing /root/astra_art_review final response; root transcription",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "coordinate_space": "RAW_NATIVE_1254",
+  "raw_sha256": "d62a1531f4e938da20e4b482a08e4503c6dc6957dea80d1e493c829b46a8ef89",
+  "expected_pose_seen": true,
+  "blind_review": false,
+  "observed_points": {
+    "sleeve_root": {
+      "xy": [
+        596,
+        959
+      ],
+      "uncertainty_radius_px": 12,
+      "evidence": "Middle of complete navy sleeve cut edge; shoulder joint center not visible"
+    },
+    "elbow": {
+      "xy": [
+        512,
+        740
+      ],
+      "uncertainty_radius_px": 14,
+      "evidence": "Outer turn and inner sleeve fold; joint under cloth"
+    },
+    "wrist_mouth": {
+      "xy": [
+        601,
+        542
+      ],
+      "uncertainty_radius_px": 7,
+      "evidence": "Center of gray bracer/skin boundary"
+    },
+    "palm_center": {
+      "xy": [
+        634,
+        486
+      ],
+      "uncertainty_radius_px": 12,
+      "evidence": "Estimated from thenar/palm base/flexed fingers; partly occluded"
+    },
+    "grasp_axis_observed": {
+      "xy": null,
+      "uncertainty_radius_px": null,
+      "evidence": "No shaft or independently visible contact center"
+    }
+  },
+  "handedness": {
+    "status": "RIGHT_SUPPORTED",
+    "evidence": "Palmar thenar returns to wrist, opposing thumb crosses flexed index; other three fingers ordered toward palm base"
+  },
+  "grasp_posture": {
+    "status": "SUPPORTED_GRASP_POSTURE",
+    "limits": "Closed fingers/thumb opposition, actual shaft contact untested"
+  },
+  "arm_wrist_hand_continuity": {
+    "status": "SUPPORTED_CONTINUITY",
+    "evidence": "Both contours continuous through narrowing bracer, wrist mouth and palm base"
+  },
+  "style": {
+    "status": "SUPPORTED_2D_LINE_FLAT_CEL"
+  },
+  "completeness": "SUPPORTED_COMPLETE_COMPONENT",
+  "sleeve_root_independently_locatable": true,
+  "extra_body_head_armor_or_hand_visible": false,
+  "unwanted_weapon_visible": false,
+  "verdict": "FAIL_SOURCE_SCALE",
+  "diagnostic_assembly_allowed": false,
+  "production_composite_allowed": false,
+  "actual_wrist_target": null,
+  "owner_acceptance": "NOT_REVIEWED",
+  "edge_review": {
+    "status": "NO_CONTINUOUS_HALO_IN_REVIEWED_VIEWS",
+    "views": [
+      "normal native light/navy/teal composites",
+      "native palm/wrist/elbow/root details"
+    ],
+    "transparent_direct_preview_mottling_not_reproduced_in_normal_composite": true,
+    "limits": "No all-pixel/all-frame certification; raw alpha untouched"
+  },
+  "limits": [
+    "Upperarm projection failed; actual shoulder attachment and 3D reachability not tested",
+    "Wrist mouth is image boundary, not certified biological joint"
+  ]
+}

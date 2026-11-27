@@ -1,0 +1,87 @@
+{
+  "id": "R030-B-ASTRA-OBSERVATIONS",
+  "source": "Actual existing /root/astra_art_review final response; root transcription",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "coordinate_space": "RAW_NATIVE_1254",
+  "raw_sha256": "0298bd8c166a5f4c91a7b42d5f6e3f70d277bbafb975a0eb354e4e59b2b6d0cf",
+  "expected_pose_seen": true,
+  "blind_review": false,
+  "observed_points": {
+    "sleeve_root": {
+      "xy": [
+        439,
+        1009
+      ],
+      "uncertainty_radius_px": 14,
+      "evidence": "Complete lower navy sleeve curved cut edge; middle between ends"
+    },
+    "elbow": {
+      "xy": [
+        411,
+        657
+      ],
+      "uncertainty_radius_px": 22,
+      "evidence": "Outer contour turn and inner folded sleeve define elbow region; cloth hides actual joint center"
+    },
+    "wrist_mouth": {
+      "xy": [
+        590,
+        304
+      ],
+      "uncertainty_radius_px": 8,
+      "evidence": "Middle of palm-root and gray cuff contact curve"
+    },
+    "palm_center": {
+      "xy": [
+        630,
+        246
+      ],
+      "uncertainty_radius_px": 14,
+      "evidence": "Estimated from palm root/thenar/flexed fingers; partly occluded"
+    },
+    "grasp_axis_observed": {
+      "xy": null,
+      "uncertainty_radius_px": null,
+      "evidence": "Closed fingers hide inside-fist space; axis cannot independently be marked"
+    }
+  },
+  "handedness": {
+    "status": "RIGHT_SUPPORTED",
+    "evidence": "Palm-root to thenar to thumb-root trace, inward thumb presses index by web; other three fingers curl toward palm base"
+  },
+  "grasp_posture": {
+    "status": "SUPPORTED_GRASP_POSTURE",
+    "limits": "Four curled fingers and opposing thumb; actual shaft contact not tested"
+  },
+  "arm_wrist_hand_continuity": {
+    "status": "SUPPORTED_CONTINUITY",
+    "evidence": "Both forearm contours converge to same cuff; palm-root emerges continuously, no visible gap or wrong connection"
+  },
+  "style": {
+    "status": "SUPPORTED_2D_LINE_FLAT_CEL"
+  },
+  "completeness": "SUPPORTED_COMPLETE_COMPONENT",
+  "sleeve_root_independently_locatable": true,
+  "extra_body_head_armor_or_hand_visible": false,
+  "unwanted_weapon_visible": false,
+  "verdict": "UNKNOWN_THRESHOLD_OVERLAP",
+  "diagnostic_assembly_allowed": false,
+  "production_composite_allowed": false,
+  "actual_wrist_target": null,
+  "owner_acceptance": "NOT_REVIEWED",
+  "edge_review": {
+    "status": "NO_CONTINUOUS_HALO_IN_REVIEWED_VIEWS",
+    "views": [
+      "light/navy/teal overview",
+      "native palm/wrist/elbow/root details"
+    ],
+    "limits": "Reviewed views only, no all-pixel/all-frame certificate; no raw alpha cleanup"
+  },
+  "limits": [
+    "Wrist mouth is an image boundary; biological wrist center and 3D reachability unknown",
+    "Hand/pose support from visible2D only; no source assembly/contact tested"
+  ]
+}

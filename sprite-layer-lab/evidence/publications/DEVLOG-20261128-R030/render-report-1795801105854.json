@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "cards": [
+    {
+      "number": 41,
+      "page": 1,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "真實臂手來源對照／尚未取得可採用來源",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n01 / 06\n\n2D 精靈圖研究\n\n分圖層生成實驗\n手臂接近導引，為何仍是未知\n\n完整武器近景有一張支持，連續臂手也能更接近原位置嗎？\n\n左導引、中A失敗、右B未知；同座標同倍率顯示，沒有按回圖配準。\n\nA全畫布／B事前192近景，各一次；回同一1024場景比較。\n\n真實臂手來源對照／尚未取得可採用來源\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R030/assets/canonical-triptych.png",
+          "width": 990,
+          "height": 500
+        }
+      ],
+      "file": "devlogs/L041_手臂接近導引，為何仍是未知/01_主題封面.png"
+    },
+    {
+      "number": 41,
+      "page": 2,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "開發預覽・AI 協作",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n02 / 06\n先看當時的問題\n\n完整武器近景有一張支持，連續臂手也能更接近原位置嗎？\n\n真實來源對照：左兩欄為共同畫布，右欄只是固定閱讀窗；非人物合成。\n\n位置與名目比例較近，長度仍未知；未與武器試組，0新人物／動畫。\n\n開發預覽・AI 協作\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R030/assets/actual-source-pair.png",
+          "width": 1536,
+          "height": 1240
+        }
+      ],
+      "file": "devlogs/L041_手臂接近導引，為何仍是未知/02_當時問題.png"
+    },
+    {
+      "number": 41,
+      "page": 3,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "開發預覽・AI 協作",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n03 / 06\n把畫面放在一起看\n\nA全畫布／B事前192近景，各一次；回同一1024場景比較。\n\nA上臂191.54／尺度失敗\nB上臂54.06／仍未知\n導引49.55；B區間48.55–59.58跨原上限56.99。共同1024場景投影，非生物骨長。\n開發預覽・AI 協作\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R030/assets/A-canonical-detail.png",
+          "width": 400,
+          "height": 550
+        },
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R030/assets/B-canonical-detail.png",
+          "width": 400,
+          "height": 550
+        }
+      ],
+      "file": "devlogs/L041_手臂接近導引，為何仍是未知/03_對照觀察.png"
+    },
+    {
+      "number": 41,
+      "page": 4,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "流程說明圖・依實驗紀錄繪製",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n04 / 06\n這次怎麼處理\n1\n先固定完整臂手近景\n\n3,296個臂手像素全留；B灰身體約留36%，上下文變化明記。\n\n2\n兩組各產一次，再回共同畫布\n\n提示詞和倍率先定；不依回圖外框縮放或重新置中。\n\n3\n中心值與估點範圍一起看\n\nB位置通過，長度範圍仍跨上限；不改半徑讓未知變通過。\n\nA全畫布／B事前192近景，各一次；回同一1024場景比較。\n事前輸入：B完整臂手與同座標局部灰身體；非生成成果。\n\n流程說明圖・依實驗紀錄繪製\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R030/assets/actual-inputs.png",
+          "width": 1120,
+          "height": 1120
+        }
+      ],
+      "file": "devlogs/L041_手臂接近導引，為何仍是未知/04_處理流程.png"
+    },
+    {
+      "number": 41,
+      "page": 5,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "結果說明圖・依實驗紀錄整理",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n05 / 06\n這輪結果與保留問題\n\nA全畫布／B事前192近景，各一次；回同一1024場景比較。\n\n來源與預算\n2call／2raw；FAIL1、UNKNOWN1，0採用。\n改善到哪\nB袖根、肘位置通過；長度範圍仍跨上限。\n手掌與連續性\n兩張AI支持右手閉握；拳內握軸仍不可觀測。\n仍待驗證\n0試組／新人物／動畫；固定條件候選變異待測。\n位置與名目比例較近，長度仍未知；未與武器試組，0新人物／動畫。\n結果說明圖・依實驗紀錄整理\n逐步試作，保留問題",
+      "images": [],
+      "file": "devlogs/L041_手臂接近導引，為何仍是未知/05_結果與限制.png"
+    },
+    {
+      "number": 41,
+      "page": 6,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "實驗心得・不代表普遍保證",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n06 / 06\n這次留下的經驗\n01\n較接近，仍可能是未知。\n02\n右手支持，接觸還要實際驗。\n03\n固定條件看變異，再決定擴產。\n位置與名目比例較近，長度仍未知；未與武器試組，0新人物／動畫。\n實驗心得・不代表普遍保證\n逐步試作，保留問題",
+      "images": [],
+      "file": "devlogs/L041_手臂接近導引，為何仍是未知/06_這次心得.png"
+    }
+  ]
+}

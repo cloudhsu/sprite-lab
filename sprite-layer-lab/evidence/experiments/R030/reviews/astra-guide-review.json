@@ -1,0 +1,24 @@
+{
+  "status": "GUIDES_AND_TRIAL_PREPARATION_APPROVED",
+  "source": "Actual existing /root/astra_art_review final message; root transcription",
+  "scope": "Guide/contract/prompt approval with required source-only wrapper correction before exact preflight; zero calls authorized",
+  "guide_checks": {
+    "arm_pixels_retained": 3296,
+    "body_retained": 13848,
+    "body_total": 38092,
+    "B_crop_and_NEAREST_recomputed_equal": true,
+    "packet_prompt_ref_order_hash_equal": true
+  },
+  "limits": [
+    "Reference3 contains weapon, topology use only; extra weapon rejects output",
+    "Block hand has no finger anatomy; grasp and handedness separate, UNKNOWN remains unknown",
+    "Only upperarm projected length applicable; wrist bone unknown, no derived weapon grip in ARM_HAND"
+  ],
+  "required_correction": "Explicit false for both assembly fields; reject true/missing; separate forearm/wrist/palm continuity review",
+  "root_correction": {
+    "measure_arms_sha256": "372b912849718940ae79fc7cf33f0051cbd66353de7723b9577c9a19e2a67883",
+    "test_path": "tests/test_r030_arm_viewport.py",
+    "exact_preflight_still_required": true
+  },
+  "image_calls_authorized": 0
+}
