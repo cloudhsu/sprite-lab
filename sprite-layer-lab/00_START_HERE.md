@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.22｜2026-11-27｜維護root｜狀態R028來源對照完成／R016基線保留／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.23｜2026-11-28｜維護root｜狀態R029一張武器來源代理支持／R016基線保留／正式接受0｜美術接受使用者。
+
+2026-11-28 R029全畫布A／固定352近景B各1call：A柄長／端帽位置UNKNOWN，B兩長度、必要位置與軸上界有支持，保留作後續來源候選。B柄長41.05對目標39.90、刃長186.28對186.21；仍0新人物／動畫／使用者接受。METHOD0.23採用原生canvas核對、可觀測性解讀及完整output_hint路徑追溯，近景政策未升通用預設。[來源與標點](http://127.0.0.1:8765/viewer/?v=R029#version=R029-B&direction=SE&frame=0&inspection=R029-points) · [流程](evidence/experiments/R029/WORKFLOW.md) · [統計](evidence/experiments/R029/STATISTICS.md) · [L040日誌](devlogs/index.html)（草稿）。
 
 2026-11-27 R028明確端帽對照各1call，共2raw：A柄長與端帽位置FAIL，B名目誤差較近但估點區間跨門檻，仍UNKNOWN；刃長兩組代理區間通過，軸線3px未認證。沒有新人物／動畫，METHOD0.22保留、未採用新生產預設。完整結果先進研究紀錄，待和下一輪合評L040；原39篇日誌不更動。[R028來源與標點](http://127.0.0.1:8765/viewer/?v=R028#version=R028-B&direction=SE&frame=0&inspection=R028-points) · [流程](evidence/experiments/R028/WORKFLOW.md) · [統計](evidence/experiments/R028/STATISTICS.md)。
 

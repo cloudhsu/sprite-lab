@@ -1,0 +1,73 @@
+{
+  "case_id": "R029-SE-F03-WEAPON-A-A01",
+  "raw_sha256": "c7494bcf6659784804124e19dafa35d097dd048b2800c6967e96b7c51b57f343",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "observed_points": {
+    "pommel": {
+      "xy": [
+        594,
+        479
+      ],
+      "uncertainty_radius_px": 3,
+      "evidence": "橢圓灰鋼端帽可見輪廓中心，包含亮面和下側暗面"
+    },
+    "guard": {
+      "xy": [
+        581,
+        421
+      ],
+      "uncertainty_radius_px": 3,
+      "evidence": "橫護手中段與握柄／刃根軸交會"
+    },
+    "tip": {
+      "xy": [
+        528,
+        196
+      ],
+      "uncertainty_radius_px": 2,
+      "evidence": "刃面兩側輪廓上端收尖"
+    }
+  },
+  "material_boundary_guard_side": {
+    "xy": [
+      593,
+      471
+    ],
+    "uncertainty_radius_px": 3,
+    "evidence": "深棕握柄與灰端帽接縫在柄軸交點"
+  },
+  "style": {
+    "status": "SUPPORTED_2D_LINE_FLAT_CEL",
+    "evidence": "墨線、皮革纏紋、刃面及帽明暗分色可辨"
+  },
+  "completeness": "SUPPORTED_COMPLETE_COMPONENT",
+  "extra_body_head_armor_or_hand_visible": false,
+  "handedness": {
+    "status": "NOT_APPLICABLE_WEAPON"
+  },
+  "weapon_axis": {
+    "status": "VISUALLY_APPROX_COLLINEAR",
+    "evidence": "未見明顯折角；中心偏距約0.42canonical，上界約5.15，3px未認證"
+  },
+  "verdict": "UNKNOWN_THRESHOLD_OVERLAP",
+  "diagnostic_assembly_allowed": false,
+  "production_composite_allowed": false,
+  "AI_rounded_checks_not_program_authority": {
+    "pommel_guard": 48.54,
+    "hilt_interval": [
+      43.64,
+      53.44
+    ],
+    "guard_tip": 188.76,
+    "blade_interval": [
+      184.68,
+      192.84
+    ],
+    "pommel_position_error": 11.43
+  },
+  "review_source": "Actual existing /root/astra_art_review A native review, root transcription; program recomputes precise values",
+  "full_path_condition": "Astra independently inspected selected actual output_hint, original source path and raw; both hashes match. A only, no B review here."
+}

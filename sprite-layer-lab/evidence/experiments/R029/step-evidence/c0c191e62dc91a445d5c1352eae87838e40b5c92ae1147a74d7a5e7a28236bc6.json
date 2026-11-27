@@ -1,0 +1,57 @@
+{
+  "status": "GUIDE_ONLY_PRECALL",
+  "source_weapon_sha256": "55741acd44b1d3ba4bef9fa3895052486f94f51003d76f8b7b88d1b4be8b979a",
+  "source_body_sha256": "19e2352a24b895c6aa04fddbaaedff5c3889d88ce59dcde8ffc9a2571e068434",
+  "candidates": [
+    {
+      "roi_xyxy_exclusive": [
+        320,
+        128,
+        608,
+        416
+      ],
+      "side": 288,
+      "weapon_alpha_pixels_retained": 2852,
+      "weapon_alpha_pixels_total": 2852,
+      "body_alpha_pixels_retained": 3008,
+      "body_alpha_pixels_total": 38092
+    },
+    {
+      "roi_xyxy_exclusive": [
+        288,
+        128,
+        640,
+        480
+      ],
+      "side": 352,
+      "weapon_alpha_pixels_retained": 2852,
+      "weapon_alpha_pixels_total": 2852,
+      "body_alpha_pixels_retained": 9624,
+      "body_alpha_pixels_total": 38092
+    },
+    {
+      "roi_xyxy_exclusive": [
+        288,
+        128,
+        672,
+        512
+      ],
+      "side": 384,
+      "weapon_alpha_pixels_retained": 2852,
+      "weapon_alpha_pixels_total": 2852,
+      "body_alpha_pixels_retained": 13976,
+      "body_alpha_pixels_total": 38092
+    }
+  ],
+  "selected": [
+    288,
+    128,
+    640,
+    480
+  ],
+  "selection_reason": "352 balances larger short-hilt presentation and more body context than288;384 leaves the weapon smaller. Exploratory judgment, not proven optimum.",
+  "new_raw_files_read": false,
+  "body_retention_fraction": 0.2526514753754069,
+  "body_is_complete_in_B": false,
+  "coupled_changes": "Object occupancy, resampling and removal of body context all change; cannot attribute to pure resolution or attention"
+}

@@ -1,0 +1,206 @@
+{
+  "id": "R029-PREFLIGHT-CANDIDATE-v1",
+  "status": "PENDING_EXISTING_ASTRA_EXACT_REVIEW",
+  "session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "requested_model": "gpt-6-luna",
+  "backing_image_model": null,
+  "job_ids": {
+    "A": "R029-SE-F03-WEAPON-A-A01",
+    "B": "R029-SE-F03-WEAPON-B-A01"
+  },
+  "budget": {
+    "total_image_calls": 2,
+    "per_job": 1,
+    "automatic_retry": 0
+  },
+  "bound_files": [
+    {
+      "path": "evidence/experiments/R029/contracts/trial-v1.json",
+      "sha256": "2d253605776a611dd28f7ee072a832e3d32ebbc20331a59be666950fa0d94ff2"
+    },
+    {
+      "path": "evidence/experiments/R029/contracts/observation-addendum-v1.json",
+      "sha256": "6dbe053f740e21ffdfacd43a2f5e0340f78f1282f2044dd83ad462fbf23b9fcf"
+    },
+    {
+      "path": "evidence/experiments/R029/contracts/common-core.txt",
+      "sha256": "f8293a42f2d8aa271b5573804d733f4451f312c03e524063a365d00be70c3785"
+    },
+    {
+      "path": "evidence/experiments/R029/contracts/A-core.txt",
+      "sha256": "f8293a42f2d8aa271b5573804d733f4451f312c03e524063a365d00be70c3785"
+    },
+    {
+      "path": "evidence/experiments/R029/contracts/B-core.txt",
+      "sha256": "25e5a7351b9628e5dd07471183e25b04ebbf648ed8ec35a58ca5c538bf4167a9"
+    },
+    {
+      "path": "evidence/experiments/R029/checks/guide-only-viewport-selection.json",
+      "sha256": "c0c191e62dc91a445d5c1352eae87838e40b5c92ae1147a74d7a5e7a28236bc6"
+    },
+    {
+      "path": "evidence/experiments/R029/checks/prompt-coordinate-conversion.json",
+      "sha256": "1538de6db0961ca90b070b8207a93bf85c15724b0c314298158ab07a10ad7b3c"
+    },
+    {
+      "path": "evidence/experiments/R029/checks/preflight-unit.json",
+      "sha256": "1d8af1631acba4a5077e091f66acb95a23b628df10700425ca62f77779e7d621"
+    },
+    {
+      "path": "evidence/experiments/R029/checks/preflight-unit.stdout.log",
+      "sha256": "1350db136e430761569cf40335f7d97649f8ca2a92b5c9dd174731867c7ddbe8"
+    },
+    {
+      "path": "evidence/experiments/R029/checks/preflight-unit.stderr.log",
+      "sha256": "3f8b2d98486c8512caa9cec2e28910f98e25ed16190051250eaa69f6a8e6f3a7"
+    },
+    {
+      "path": "evidence/experiments/R029/checks/code-lineage.json",
+      "sha256": "5e4046cbe0deeaac85e786b87fc75e1a3d4ab1ad83446c3090009d2728ac5244"
+    },
+    {
+      "path": "evidence/experiments/R029/checks/preflight-format.json",
+      "sha256": "87b690f34fa481c034c6338ab740f2b15f207b1e5035f92205e265c907b4b74e"
+    },
+    {
+      "path": "evidence/experiments/R029/reviews/astra-guide-review.json",
+      "sha256": "d17a30de4678f8cc76792cc6236fc3627ad98876a59ed3d266ea16be32827145"
+    },
+    {
+      "path": "evidence/experiments/R029/inputs/source-receipt.json",
+      "sha256": "4c993e5eff0522d6fd81ca5e3b33bb418ac01c7ed455aea9dfc7bc84340ce852"
+    },
+    {
+      "path": "evidence/experiments/R029/prepare.py",
+      "sha256": "2beae38f0c9f1adfdbb272427f9a0d00533f6dbe92defc5cbe99ee94eacc4820"
+    },
+    {
+      "path": "evidence/experiments/R029/prepare_runtime.py",
+      "sha256": "0eda7d815d334020e260743c810e0095415257ea8cf5a028d7df888ff6cf69a8"
+    },
+    {
+      "path": "evidence/experiments/R029/prepare_transport.py",
+      "sha256": "8b7396430ad765571bbedc8b7c16c34f7bee53683e1e47d690a2424614c2a568"
+    },
+    {
+      "path": "evidence/experiments/R029/dispatch.py",
+      "sha256": "fbac3fa2353a9bdd601471c4086940437bb596e879429824f388f7cdf0ba89a7"
+    },
+    {
+      "path": "evidence/experiments/R029/capture_call.py",
+      "sha256": "39c18fab06e2d21dbe118410672d016673fb6ee5034a355c6a0cab9d2e30eaa2"
+    },
+    {
+      "path": "evidence/experiments/R029/close_hold.py",
+      "sha256": "0b6a2e14f74648ed5e7a79cd7aeef752ce7a282dd4860340f2babf5180208656"
+    },
+    {
+      "path": "evidence/experiments/R029/activate_trial.py",
+      "sha256": "be05da3f7a51f9fbf2dad35a862d5340f2a5ac1cc299e98ccdb04f5107acfc77"
+    },
+    {
+      "path": "evidence/experiments/R029/measurement_core.py",
+      "sha256": "3d86b2793a62eab3971d7c1184922618473438e028b7ad295f6f8f9844861863"
+    },
+    {
+      "path": "evidence/experiments/R029/measure_weapons.py",
+      "sha256": "0311cb3cf23a1482e2de7d12c2fa87bf4c97749aa5022a3c0609f5a58a3d4aa1"
+    },
+    {
+      "path": "evidence/experiments/R029/analyze_sources.py",
+      "sha256": "e5e467b16120a430b4ebd44b21705164e8e430fd07e554f75cb91b354f28ab49"
+    },
+    {
+      "path": "actors.json",
+      "sha256": "ec1856b7f4604b5734ea74a10ec94e4eeff1a6c29a0a1ea9409596e66547f320"
+    },
+    {
+      "path": "METHOD.md",
+      "sha256": "e4d6de44c9f78140b3eb81d9baea503895c152c7dc1b1ee82e2f836b807950da"
+    },
+    {
+      "path": "evidence/experiments/R027/check_assembly_eligibility.py",
+      "sha256": "63d0e2f8fd35da33df7b5d1a32c05198b6410a4d0cfb2f702237229706b7af07"
+    },
+    {
+      "path": "evidence/experiments/R028/contracts/trial-v1.json",
+      "sha256": "63b3c264986aa82910e64b0274aeafdde538a96c808b06fdd2cd2f1b4c5aaa79"
+    },
+    {
+      "path": "evidence/experiments/R028/inputs/WEAPON-B-mesh.json",
+      "sha256": "d2d34a8d11a36e92df2ac5e637fc469b58c59365785b766027b482e7146fc213"
+    },
+    {
+      "path": "evidence/experiments/R029/inputs/01-A-target1024.png",
+      "sha256": "55741acd44b1d3ba4bef9fa3895052486f94f51003d76f8b7b88d1b4be8b979a"
+    },
+    {
+      "path": "evidence/experiments/R029/inputs/01-B-native352.png",
+      "sha256": "3048bc9697943dc83f00638ca10683920ba5e1d308bc644c6ed47b349b8e3a87"
+    },
+    {
+      "path": "evidence/experiments/R029/inputs/01-B-target1024.png",
+      "sha256": "010573f95c9b7efa13806c2802d96f98d14fb9f6dd2e7595680cc7de66cedbb6"
+    },
+    {
+      "path": "evidence/experiments/R029/inputs/02-material-only.png",
+      "sha256": "3f421861b9d0b91407b89cb87f1d1381078c315683f5c3a8734c34f22016f83b"
+    },
+    {
+      "path": "evidence/experiments/R029/inputs/03-weapon-finish-swatches.png",
+      "sha256": "10c9d0a14db98acc294d7afb820a2a327aa933355facea694da57680cb0bbf1d"
+    },
+    {
+      "path": "evidence/experiments/R029/inputs/04-A-body1024.png",
+      "sha256": "19e2352a24b895c6aa04fddbaaedff5c3889d88ce59dcde8ffc9a2571e068434"
+    },
+    {
+      "path": "evidence/experiments/R029/inputs/04-B-body1024.png",
+      "sha256": "688fb6a869ae7fe0d2c0256e76cb01773bc06c15ce634aea8a6cacc38af7c566"
+    },
+    {
+      "path": "evidence/experiments/R029/inputs/04-B-native352.png",
+      "sha256": "57391eac8142b5c0b4ddbda5878eba681b97179e967d0fb16f7234ec15300301"
+    },
+    {
+      "path": "evidence/experiments/R029/attempts/R029-SE-F03-WEAPON-A-A01/prompt.txt",
+      "sha256": "4c2861e36a256f02116613e50e8639f50b2fcd2e269758ebcf6e971806a7a914"
+    },
+    {
+      "path": "evidence/experiments/R029/attempts/R029-SE-F03-WEAPON-A-A01/inputs.json",
+      "sha256": "66528ca5de339a983ccb42c7af11afb36017ae514ad3e49984722a2e2a66d957"
+    },
+    {
+      "path": "evidence/experiments/R029/attempts/R029-SE-F03-WEAPON-A-A01/tool-packet.json",
+      "sha256": "0337ab27ba323bfc0a38976e27201349c4f424488bb42e4ed9ea14feee0beba6"
+    },
+    {
+      "path": "evidence/experiments/R029/attempts/R029-SE-F03-WEAPON-A-A01/function-call.js",
+      "sha256": "1bc0e633d3aa5fd7a234ae8d09b098d41c04d5ebd3257c3f4e60372a92a88427"
+    },
+    {
+      "path": "evidence/experiments/R029/attempts/R029-SE-F03-WEAPON-A-A01/dispatch-message.json",
+      "sha256": "1caede265c1658972ee87c3dc0e6f0473730abf306af898deed757306daa6230"
+    },
+    {
+      "path": "evidence/experiments/R029/attempts/R029-SE-F03-WEAPON-B-A01/prompt.txt",
+      "sha256": "b38ddcbc91e1e11dd5c5a7566d7d01eed128825991bc725155da2f39198d6005"
+    },
+    {
+      "path": "evidence/experiments/R029/attempts/R029-SE-F03-WEAPON-B-A01/inputs.json",
+      "sha256": "9ec7295191878d7a2482945dcbc9a288bb8b0913ee23b2e893e6536d10a79c84"
+    },
+    {
+      "path": "evidence/experiments/R029/attempts/R029-SE-F03-WEAPON-B-A01/tool-packet.json",
+      "sha256": "ba08a7060846b849289a195f10172a987befd0e2dad3da86383551294b49fbfb"
+    },
+    {
+      "path": "evidence/experiments/R029/attempts/R029-SE-F03-WEAPON-B-A01/function-call.js",
+      "sha256": "14185b747db4535994330bd6f51c99c74fdeec9bc8c1778b0b822d36f93841d7"
+    },
+    {
+      "path": "evidence/experiments/R029/attempts/R029-SE-F03-WEAPON-B-A01/dispatch-message.json",
+      "sha256": "0089efee6d593600971c19acbe591f13a045f1df6dcbd4f03fd71925be32b2e8"
+    }
+  ]
+}

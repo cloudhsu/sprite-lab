@@ -1,0 +1,189 @@
+{
+  "id": "R029-OUTCOME",
+  "status": "COMPLETED_ONE_SOURCE_SUPPORTED_FOR_FOLLOWUP",
+  "method_used": "0.22",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "fixed_case_count": 1,
+  "component_source_candidates": 2,
+  "image_calls": 2,
+  "raw_images": 2,
+  "automatic_retries": 0,
+  "no_image_calls": 0,
+  "source_scale_fail": 0,
+  "source_scale_unknown": 1,
+  "source_scale_proxy_pass": 1,
+  "technical_source_checks_supported": 1,
+  "applicable_length_fields": 4,
+  "length_field_counts": {
+    "NOT_APPLICABLE_SINGLE_SOURCE": 4,
+    "UNKNOWN_THRESHOLD_OVERLAP": 1,
+    "PASS_PROXY_INTERVAL_ONLY": 3
+  },
+  "program_problem_image_alerts": 1,
+  "program_confirmed_fail_images": 0,
+  "program_unknown_images": 1,
+  "AI_source_geometry_supported": 1,
+  "AI_source_geometry_unknown": 1,
+  "AI_confirmed_scale_fail": 0,
+  "AI_2D_line_flat_cel_supported": 2,
+  "AI_complete_sources_supported": 2,
+  "hand_not_applicable": 2,
+  "AI_hand_unknown": 0,
+  "extra_parts_visible": 0,
+  "AI_reviewed_source_edge_views": 1,
+  "alpha_edge_scope": "B normal light/navy/teal and three enlarged left-blade regions; no visible continuous halo supported there, not all frames or all pixels certified",
+  "shared_observation_warning": "Program uses same AI points; do not add program and AI counts as independent observations",
+  "candidate_B": "RETAIN_EXACT_RAW_AND_FIXED_MAP_FOR_FOLLOWUP_SOURCE_TESTS; no immediate assembly/production permission",
+  "production_framing_default_adopted": false,
+  "new_output_masks": 0,
+  "diagnostic_composites": 0,
+  "new_final_character_frames": 0,
+  "new_animations": 0,
+  "owner_reviewed": 0,
+  "owner_accepted": 0,
+  "owner_acceptance": "NOT_REVIEWED",
+  "source_result_from_review": {
+    "A": "UNKNOWN_THRESHOLD_OVERLAP",
+    "B": "PASS_SOURCE_GEOMETRY_PROXIES"
+  },
+  "paired_values": {
+    "A": {
+      "hilt": {
+        "value": 48.53714630990334,
+        "expected": 39.900486212576396,
+        "ratio": 1.2164550088766768,
+        "estimated_interval": [
+          43.637624778802866,
+          53.43666784100382
+        ],
+        "permitted_interval": [
+          33.91541328068993,
+          45.88555914446285
+        ],
+        "biological_bone_length": false,
+        "verdict": "UNKNOWN_THRESHOLD_OVERLAP"
+      },
+      "blade": {
+        "value": 188.76056265238682,
+        "expected": 186.2127884974606,
+        "ratio": 1.0136820579052817,
+        "estimated_interval": [
+          184.67762804313642,
+          192.84349726163722
+        ],
+        "permitted_interval": [
+          158.28087022284151,
+          214.14470677207967
+        ],
+        "biological_bone_length": false,
+        "verdict": "PASS_PROXY_INTERVAL_ONLY"
+      },
+      "locations": {
+        "guard": {
+          "error": 2.880797223402624,
+          "radius": 2.449760765550239,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        },
+        "pommel": {
+          "error": 11.428665205154177,
+          "radius": 2.449760765550239,
+          "verdict": "UNKNOWN_THRESHOLD_OVERLAP",
+          "used_for_fit": false
+        },
+        "tip": {
+          "error": 3.216124891334608,
+          "radius": 1.6331738437001595,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        }
+      },
+      "axis": {
+        "center_distance": 0.4186988022614423,
+        "guard_projection_fraction": 0.20453549647699676,
+        "upper_bound": 5.151199321884692,
+        "threshold": 3,
+        "basis": "d0+rG+abs(1-t)*rP+abs(t)*rT, conditional on proxy points/radial estimates; not statistical confidence or whole-blade rigidity",
+        "verdict": "UNKNOWN_NOT_CERTIFIED"
+      }
+    },
+    "B": {
+      "hilt": {
+        "value": 41.0525715998962,
+        "expected": 39.900486212576396,
+        "ratio": 1.028873968632409,
+        "estimated_interval": [
+          38.80695756480848,
+          43.298185634983916
+        ],
+        "permitted_interval": [
+          33.91541328068993,
+          45.88555914446285
+        ],
+        "biological_bone_length": false,
+        "verdict": "PASS_PROXY_INTERVAL_ONLY"
+      },
+      "blade": {
+        "value": 186.27855708863788,
+        "expected": 186.2127884974606,
+        "ratio": 1.0003531905177296,
+        "estimated_interval": [
+          184.5943465623221,
+          187.96276761495366
+        ],
+        "permitted_interval": [
+          158.28087022284151,
+          214.14470677207967
+        ],
+        "biological_bone_length": false,
+        "verdict": "PASS_PROXY_INTERVAL_ONLY"
+      },
+      "locations": {
+        "guard": {
+          "error": 0.40256889012417324,
+          "radius": 1.1228070175438596,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        },
+        "pommel": {
+          "error": 1.3990228859441787,
+          "radius": 1.1228070175438596,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        },
+        "tip": {
+          "error": 0.259752054040637,
+          "radius": 0.5614035087719298,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        }
+      },
+      "axis": {
+        "center_distance": 0.48039793231425754,
+        "guard_projection_fraction": 0.18057527082555097,
+        "upper_bound": 2.6246363767630707,
+        "threshold": 3,
+        "basis": "d0+rG+abs(1-t)*rP+abs(t)*rT, conditional on proxy points/radial estimates; not statistical confidence or whole-blade rigidity",
+        "verdict": "PASS_PROXY_AXIS_BOUND_ONLY"
+      }
+    }
+  },
+  "axis_interpretation": "Bcenter distance0.48 slightly larger than A0.42; B passes conditional bound because canonical radial uncertainty is smaller, not proof of straighter drawing",
+  "selection": "A_UNRESOLVED_B_PROXY_SUPPORTED_CANDIDATE_NOT_FINAL_ART",
+  "model_info": {
+    "configured_role_model": "gpt-6-luna",
+    "provider_returned_model": null,
+    "backing_image_model": null
+  },
+  "journal_assessment": "WRITE_L040_WITH_R028: a complete weapon proxy source now supported, after cap-only partial result; distinguish geometry/observability/visible-alpha evidence and final assembly; no repeated general zoom claim",
+  "next_priority": "NOT_RUN: continuous ARM_HAND guide-only fixed close viewport vs fresh fullcanvas control; keep whole limb and actual right-hand evidence, do not reuse overlong R027arm or assume hand/weapon contact; establish exact independent preflight",
+  "limits": [
+    "n1each, same persistent role not blinded/independent",
+    "Framing changes object occupancy, sampling and cropped body context jointly",
+    "No new 3D mesh detail from NN enlargement",
+    "B leather detail simplified, cross-layer/cross-frame style not tested",
+    "Source proxy support not hand contact, shoulder connection, anatomical reach, final character or8direction acceptance"
+  ]
+}

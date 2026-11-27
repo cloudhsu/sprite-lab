@@ -1,0 +1,126 @@
+{
+  "id": "R029-WEAPON-VIEWPORT-v1",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.22",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "hypothesis": "Guide-only close framing of the complete explicit-cap sword may improve short-hilt adherence and canonical point observability",
+  "groups": {
+    "A": "Fresh fullcanvas explicit-cap sword control",
+    "B": "Fresh fixed352viewport explicit-cap sword; neutral context cropped in same coordinates"
+  },
+  "changed_factor": "Framing policy: reference1+reference4 share a fixed crop/resample and prompt landmark coordinate conversion; reduced body context is explicit",
+  "fixed": [
+    "same underlying complete explicit-cap weapon guide and camera",
+    "same world phase and canonical targets/criteria",
+    "refs2/3 bytes/path/order",
+    "same task wording except required image-space coordinates",
+    "existing Luna role",
+    "no prior raw as reference"
+  ],
+  "coordinate_mapping": {
+    "A": {
+      "origin": [
+        0,
+        0
+      ],
+      "side": 1024
+    },
+    "B": {
+      "origin": [
+        288,
+        128
+      ],
+      "side": 352
+    }
+  },
+  "requested_canvas": [
+    1024,
+    1024
+  ],
+  "sampling": "PIL NEAREST352to1024; source guide has no new geometric detail, model internal reference preprocessingUNKNOWN",
+  "coordinate_authority": {
+    "canonical": "Original1024 full scene; target_points/projected_lengths and criteria remain canonical",
+    "request_forward": "request=(canonical_index+0.5-origin)*1024/viewport_side-0.5",
+    "native_inverse": "canonical=origin+(native_index+0.5)*viewport_side/raw_side-0.5",
+    "uncertainty_inverse": "canonical_radius=native_radius*viewport_side/raw_side",
+    "prompt_precision": "Coordinate triplets rounded2decimals in request units; full precision recorded separately; never infer scale from raw endpoints"
+  },
+  "geometry": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "native_conversion": "CANONICAL1024: origin+(native_index+0.5)*viewport_side/actual_raw_side-0.5; radial uncertainty*=viewport_side/actual_raw_side; no raw bbox fit",
+    "target_points": {
+      "Rshoulder": [
+        451.03,
+        466.59
+      ],
+      "Relbow": [
+        449.17,
+        417.07
+      ],
+      "guard": [
+        475.54,
+        341.07
+      ],
+      "tip": [
+        428.03,
+        161.02
+      ],
+      "pommel": [
+        485.72,
+        379.65
+      ],
+      "grip_axis_proxy": [
+        480.17,
+        358.61
+      ]
+    },
+    "projected_lengths": {
+      "guard_tip": 186.2127884974606,
+      "pommel_guard": 39.900486212576396,
+      "elbow_to_grip_proxy": 66.17077602688363,
+      "shoulder_to_elbow_proxy": 49.55491902929515
+    },
+    "hand_proxy_anatomy": "NOT_CERTIFIED; no thumb/phalanx truth inferred from block",
+    "actual_image_observations": "NOT_RUN_PRECALL",
+    "anatomical_wrist_target": null
+  },
+  "criteria": {
+    "position_tolerance_norm1024_px": 12,
+    "projected_length_relative_tolerance": 0.15,
+    "hilt_blade_collinearity_norm1024_px": 3,
+    "reason": "Exploratory guide-following thresholds fixed before returns; style/handedness/motion remain separately reviewed; not universal asset standards.",
+    "scope": "Projected guide proxy and weapon measurements only; no anatomical wrist/forearm target, no wrist anatomy PASS from proxy."
+  },
+  "observation_policy": "Same whole visible cap CENTER primary, guard and tip; guard-facing leather/metal seam secondary only; null if unobservable. Native annotated canvas must match actual raw file.",
+  "scope": "Complete weapon source only. HandednessNOT_APPLICABLE. No hand assembly or final-character adoption in this two-call trial.",
+  "budgets": {
+    "total_image_calls": 2,
+    "per_job": 1,
+    "automatic_retry": 0
+  },
+  "execution_order": [
+    "A",
+    "B"
+  ],
+  "stop": [
+    "Each job once spent; zero retry",
+    "B waits for exact A artifact mapping; ambiguous mapping means inspect same turn",
+    "No missing blade/hilt endpoint or extra arm/hand/body permitted",
+    "Necessary geometry/axis/style unknown blocks adoption",
+    "No output bbox fit/scale/mirror/rotation/warp or post-return ROI tuning",
+    "No8direction expansion from this pair"
+  ],
+  "history_limit": "Same persistent role knows previous poses, not blinded or independent; n1each is descriptive only; R028 cap is exploratory common input, not established default",
+  "model_info": {
+    "requested_role_model": "gpt-6-luna",
+    "provider_returned_model": null,
+    "backing_image_model": null
+  },
+  "owner_acceptance": "NOT_REVIEWED",
+  "recorded_at_utc": "2026-11-27T16:06:23.760478+00:00"
+}

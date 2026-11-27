@@ -1,0 +1,438 @@
+{
+  "id": "R029-WEAPON-GEOMETRY-v1",
+  "contract_sha256": "2d253605776a611dd28f7ee072a832e3d32ebbc20331a59be666950fa0d94ff2",
+  "observation_addendum_sha256": "6dbe053f740e21ffdfacd43a2f5e0340f78f1282f2044dd83ad462fbf23b9fcf",
+  "implementation_sources": [
+    {
+      "path": "evidence/experiments/R029/measurement_core.py",
+      "sha256": "3d86b2793a62eab3971d7c1184922618473438e028b7ad295f6f8f9844861863"
+    },
+    {
+      "path": "evidence/experiments/R027/check_assembly_eligibility.py",
+      "sha256": "63d0e2f8fd35da33df7b5d1a32c05198b6410a4d0cfb2f702237229706b7af07"
+    }
+  ],
+  "scope": "Canonical1024 fixed inverse, AI radial estimates not statistical confidence; not independent anatomy or final art acceptance",
+  "groups": {
+    "A": {
+      "job_key": "WEAPON",
+      "coordinate_space": "CANONICAL1024_FIXED_PIXEL_CENTER_MAP",
+      "factor": 0.8165869218500797,
+      "points": {
+        "pommel": {
+          "xy": [
+            484.9609250398724,
+            391.0534290271132
+          ],
+          "radius": 2.449760765550239,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "guard": {
+          "xy": [
+            474.3452950558214,
+            343.6913875598086
+          ],
+          "radius": 2.449760765550239,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "tip": {
+          "xy": [
+            431.06618819776713,
+            159.95933014354068
+          ],
+          "radius": 1.6331738437001595,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "grip_axis_proxy": {
+          "xy": [
+            479.1705814122082,
+            365.21958822676527
+          ],
+          "radius": 2.4497607655502387,
+          "derived": true,
+          "independent_observation": false,
+          "status": "DERIVED_FROM_WEAPON_ENDPOINTS"
+        }
+      },
+      "lengths": {
+        "shoulder_to_elbow_proxy": {
+          "value": null,
+          "expected": 49.55491902929515,
+          "ratio": null,
+          "estimated_interval": null,
+          "permitted_interval": null,
+          "biological_bone_length": false,
+          "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+        },
+        "elbow_to_grip_proxy": {
+          "value": null,
+          "expected": 66.17077602688363,
+          "ratio": null,
+          "estimated_interval": null,
+          "permitted_interval": null,
+          "biological_bone_length": false,
+          "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+        },
+        "pommel_guard": {
+          "value": 48.53714630990334,
+          "expected": 39.900486212576396,
+          "ratio": 1.2164550088766768,
+          "estimated_interval": [
+            43.637624778802866,
+            53.43666784100382
+          ],
+          "permitted_interval": [
+            33.91541328068993,
+            45.88555914446285
+          ],
+          "biological_bone_length": false,
+          "verdict": "UNKNOWN_THRESHOLD_OVERLAP"
+        },
+        "guard_tip": {
+          "value": 188.76056265238682,
+          "expected": 186.2127884974606,
+          "ratio": 1.0136820579052817,
+          "estimated_interval": [
+            184.67762804313642,
+            192.84349726163722
+          ],
+          "permitted_interval": [
+            158.28087022284151,
+            214.14470677207967
+          ],
+          "biological_bone_length": false,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY"
+        }
+      },
+      "locations": {
+        "guard": {
+          "error": 2.880797223402624,
+          "radius": 2.449760765550239,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        },
+        "pommel": {
+          "error": 11.428665205154177,
+          "radius": 2.449760765550239,
+          "verdict": "UNKNOWN_THRESHOLD_OVERLAP",
+          "used_for_fit": false
+        },
+        "tip": {
+          "error": 3.216124891334608,
+          "radius": 1.6331738437001595,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        }
+      },
+      "axis_center_distance": 0.4186988022614423,
+      "axis_status_from_review": "VISUALLY_APPROX_COLLINEAR",
+      "axis_center_is_not_uncertainty_certificate": true,
+      "scale_verdict": "UNKNOWN_SOURCE_SCALE",
+      "handedness_status": "NOT_APPLICABLE_WEAPON",
+      "source_verdict_from_review": "UNKNOWN_THRESHOLD_OVERLAP",
+      "diagnostic_assembly_allowed_from_review": false,
+      "production_composite_allowed_from_review": false,
+      "cross_source_grip_measurement": "NOT_RUN_SOURCE_GATE; only after actual zero-transform group diagnostic",
+      "translation_applied": false,
+      "group": "A",
+      "coordinate_mapping": {
+        "origin": [
+          0,
+          0
+        ],
+        "side": 1024
+      },
+      "native_canvas": [
+        1254,
+        1254
+      ],
+      "raw_sha256": "c7494bcf6659784804124e19dafa35d097dd048b2800c6967e96b7c51b57f343",
+      "annotation_sha256": "d0579509c678d87e4c8919d0933638a79d825ed9cb3943c854fa0e83b58f6b05",
+      "source_evidence_gate": {
+        "role": "WEAPON",
+        "eligible_for_zero_transform_diagnostic": false,
+        "gates": {
+          "source_review_explicit": false,
+          "applicable_length_intervals": false,
+          "required_positions": false,
+          "2D_finish": true,
+          "complete_source": true,
+          "no_extra_parts_explicit": true,
+          "axis_proxy_bound": false,
+          "visual_axis_review": true
+        },
+        "required_locations": {
+          "pommel": {
+            "error": 11.428665205154177,
+            "radius": 2.449760765550239,
+            "tolerance": 12,
+            "verdict": "UNKNOWN_THRESHOLD_OVERLAP",
+            "fitted": false
+          },
+          "guard": {
+            "error": 2.880797223402624,
+            "radius": 2.449760765550239,
+            "tolerance": 12,
+            "verdict": "PASS_PROXY_INTERVAL_ONLY",
+            "fitted": false
+          },
+          "tip": {
+            "error": 3.216124891334608,
+            "radius": 1.6331738437001595,
+            "tolerance": 12,
+            "verdict": "PASS_PROXY_INTERVAL_ONLY",
+            "fitted": false
+          },
+          "grip_axis_proxy": {
+            "error": 6.68472093965168,
+            "radius": 2.4497607655502387,
+            "tolerance": 12,
+            "verdict": "PASS_PROXY_INTERVAL_ONLY",
+            "fitted": false
+          }
+        },
+        "optional_grasp_location": {
+          "verdict": "NOT_APPLICABLE_ROLE"
+        },
+        "axis_proxy_bound": {
+          "center_distance": 0.4186988022614423,
+          "guard_projection_fraction": 0.20453549647699676,
+          "upper_bound": 5.151199321884692,
+          "threshold": 3,
+          "basis": "d0+rG+abs(1-t)*rP+abs(t)*rT, conditional on proxy points/radial estimates; not statistical confidence or whole-blade rigidity",
+          "verdict": "UNKNOWN_NOT_CERTIFIED"
+        },
+        "not_claimed": [
+          "source art acceptance",
+          "actual grasp/contact from mixed endpoints",
+          "anatomical wrist target",
+          "3D reachability"
+        ],
+        "unknown_is_not_pass": true
+      },
+      "technical_support_excluding_trial_permission": false,
+      "secondary_material_boundary": {
+        "xy": [
+          484.14433811802235,
+          384.5207336523126
+        ],
+        "radius": 2.449760765550239,
+        "distance_to_original_pommel_target": 5.119253527428373,
+        "primary_endpoint": false,
+        "gate": "NOT_APPLICABLE_SECONDARY_DIAGNOSTIC",
+        "meaning": "Guard-facing material seam, not cap center or distal edge"
+      },
+      "final_art_adoption": "NOT_PERFORMED_WEAPON_SOURCE_TRIAL_ONLY"
+    },
+    "B": {
+      "job_key": "WEAPON",
+      "coordinate_space": "CANONICAL1024_FIXED_PIXEL_CENTER_MAP",
+      "factor": 0.2807017543859649,
+      "points": {
+        "pommel": {
+          "xy": [
+            484.9736842105263,
+            380.8333333333333
+          ],
+          "radius": 1.1228070175438596,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "guard": {
+          "xy": [
+            475.14912280701753,
+            340.9736842105263
+          ],
+          "radius": 1.1228070175438596,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "tip": {
+          "xy": [
+            427.99122807017545,
+            160.76315789473685
+          ],
+          "radius": 0.5614035087719298,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "grip_axis_proxy": {
+          "xy": [
+            479.61483253588517,
+            359.09170653907495
+          ],
+          "radius": 1.1228070175438596,
+          "derived": true,
+          "independent_observation": false,
+          "status": "DERIVED_FROM_WEAPON_ENDPOINTS"
+        }
+      },
+      "lengths": {
+        "shoulder_to_elbow_proxy": {
+          "value": null,
+          "expected": 49.55491902929515,
+          "ratio": null,
+          "estimated_interval": null,
+          "permitted_interval": null,
+          "biological_bone_length": false,
+          "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+        },
+        "elbow_to_grip_proxy": {
+          "value": null,
+          "expected": 66.17077602688363,
+          "ratio": null,
+          "estimated_interval": null,
+          "permitted_interval": null,
+          "biological_bone_length": false,
+          "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+        },
+        "pommel_guard": {
+          "value": 41.0525715998962,
+          "expected": 39.900486212576396,
+          "ratio": 1.028873968632409,
+          "estimated_interval": [
+            38.80695756480848,
+            43.298185634983916
+          ],
+          "permitted_interval": [
+            33.91541328068993,
+            45.88555914446285
+          ],
+          "biological_bone_length": false,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY"
+        },
+        "guard_tip": {
+          "value": 186.27855708863788,
+          "expected": 186.2127884974606,
+          "ratio": 1.0003531905177296,
+          "estimated_interval": [
+            184.5943465623221,
+            187.96276761495366
+          ],
+          "permitted_interval": [
+            158.28087022284151,
+            214.14470677207967
+          ],
+          "biological_bone_length": false,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY"
+        }
+      },
+      "locations": {
+        "guard": {
+          "error": 0.40256889012417324,
+          "radius": 1.1228070175438596,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        },
+        "pommel": {
+          "error": 1.3990228859441787,
+          "radius": 1.1228070175438596,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        },
+        "tip": {
+          "error": 0.259752054040637,
+          "radius": 0.5614035087719298,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        }
+      },
+      "axis_center_distance": 0.48039793231425754,
+      "axis_status_from_review": "VISUALLY_APPROX_COLLINEAR",
+      "axis_center_is_not_uncertainty_certificate": true,
+      "scale_verdict": "PASS_PROXY_LENGTHS_ONLY",
+      "handedness_status": "NOT_APPLICABLE_WEAPON",
+      "source_verdict_from_review": "PASS_SOURCE_GEOMETRY_PROXIES",
+      "diagnostic_assembly_allowed_from_review": false,
+      "production_composite_allowed_from_review": false,
+      "cross_source_grip_measurement": "NOT_RUN_SOURCE_GATE; only after actual zero-transform group diagnostic",
+      "translation_applied": false,
+      "group": "B",
+      "coordinate_mapping": {
+        "origin": [
+          288,
+          128
+        ],
+        "side": 352
+      },
+      "native_canvas": [
+        1254,
+        1254
+      ],
+      "raw_sha256": "fab62b630333c46f5d0b452a1776dba3dad1702d50837c08544da84631e518d9",
+      "annotation_sha256": "c3d5299a7c15cb32bccc4834070e96562834df5a35387a4aea85d71dfd8e1c2d",
+      "source_evidence_gate": {
+        "role": "WEAPON",
+        "eligible_for_zero_transform_diagnostic": false,
+        "gates": {
+          "source_review_explicit": false,
+          "applicable_length_intervals": true,
+          "required_positions": true,
+          "2D_finish": true,
+          "complete_source": true,
+          "no_extra_parts_explicit": true,
+          "axis_proxy_bound": true,
+          "visual_axis_review": true
+        },
+        "required_locations": {
+          "pommel": {
+            "error": 1.3990228859441787,
+            "radius": 1.1228070175438596,
+            "tolerance": 12,
+            "verdict": "PASS_PROXY_INTERVAL_ONLY",
+            "fitted": false
+          },
+          "guard": {
+            "error": 0.40256889012417324,
+            "radius": 1.1228070175438596,
+            "tolerance": 12,
+            "verdict": "PASS_PROXY_INTERVAL_ONLY",
+            "fitted": false
+          },
+          "tip": {
+            "error": 0.259752054040637,
+            "radius": 0.5614035087719298,
+            "tolerance": 12,
+            "verdict": "PASS_PROXY_INTERVAL_ONLY",
+            "fitted": false
+          },
+          "grip_axis_proxy": {
+            "error": 0.7350184371832177,
+            "radius": 1.1228070175438596,
+            "tolerance": 12,
+            "verdict": "PASS_PROXY_INTERVAL_ONLY",
+            "fitted": false
+          }
+        },
+        "optional_grasp_location": {
+          "verdict": "NOT_APPLICABLE_ROLE"
+        },
+        "axis_proxy_bound": {
+          "center_distance": 0.48039793231425754,
+          "guard_projection_fraction": 0.18057527082555097,
+          "upper_bound": 2.6246363767630707,
+          "threshold": 3,
+          "basis": "d0+rG+abs(1-t)*rP+abs(t)*rT, conditional on proxy points/radial estimates; not statistical confidence or whole-blade rigidity",
+          "verdict": "PASS_PROXY_AXIS_BOUND_ONLY"
+        },
+        "not_claimed": [
+          "source art acceptance",
+          "actual grasp/contact from mixed endpoints",
+          "anatomical wrist target",
+          "3D reachability"
+        ],
+        "unknown_is_not_pass": true
+      },
+      "technical_support_excluding_trial_permission": true,
+      "secondary_material_boundary": {
+        "xy": [
+          484.13157894736844,
+          376.3421052631579
+        ],
+        "radius": 0.8421052631578947,
+        "distance_to_original_pommel_target": 3.6695025589949704,
+        "primary_endpoint": false,
+        "gate": "NOT_APPLICABLE_SECONDARY_DIAGNOSTIC",
+        "meaning": "Guard-facing material seam, not cap center or distal edge"
+      },
+      "final_art_adoption": "NOT_PERFORMED_WEAPON_SOURCE_TRIAL_ONLY"
+    }
+  }
+}

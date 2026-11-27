@@ -1,0 +1,49 @@
+{
+  "id": "R029-CODE-LINEAGE",
+  "files": [
+    {
+      "source": "evidence/experiments/R028/dispatch.py",
+      "source_sha256": "670b5913f396996adbfde273a8a4d60acfca4a08399db50d984d04d26ab096bf",
+      "destination": "dispatch.py",
+      "sha256": "fbac3fa2353a9bdd601471c4086940437bb596e879429824f388f7cdf0ba89a7",
+      "change": "R028->R029 identifiers only; close-hold prior anchor explicitly changed fromR027 to currentR028 completed B-A01"
+    },
+    {
+      "source": "evidence/experiments/R028/capture_call.py",
+      "source_sha256": "e7b6827c998e49e607b8f421989d988292ac5a285b35671f1794e7b313b48819",
+      "destination": "capture_call.py",
+      "sha256": "39c18fab06e2d21dbe118410672d016673fb6ee5034a355c6a0cab9d2e30eaa2",
+      "change": "R028->R029 identifiers only; close-hold prior anchor explicitly changed fromR027 to currentR028 completed B-A01"
+    },
+    {
+      "source": "evidence/experiments/R028/prepare_transport.py",
+      "source_sha256": "9089e8d7ea716d604fdae0046114237e89341a2cd45fc7e5093f27b06df81c76",
+      "destination": "prepare_transport.py",
+      "sha256": "8b7396430ad765571bbedc8b7c16c34f7bee53683e1e47d690a2424614c2a568",
+      "change": "R028->R029 identifiers only; close-hold prior anchor explicitly changed fromR027 to currentR028 completed B-A01"
+    },
+    {
+      "source": "evidence/experiments/R028/close_hold.py",
+      "source_sha256": "490d86903be1b6b2bb1993f85562192aee3f418335e23b799a0bfd2e7f02d5ce",
+      "destination": "close_hold.py",
+      "sha256": "0b6a2e14f74648ed5e7a79cd7aeef752ce7a282dd4860340f2babf5180208656",
+      "change": "R028->R029 identifiers only; close-hold prior anchor explicitly changed fromR027 to currentR028 completed B-A01"
+    },
+    {
+      "source": "evidence/experiments/R027/measure_parts.py",
+      "source_sha256": "c6724a8a357282580cec79f1d7c83ee15ba5802c3649ea485c18f5e341a8fa01",
+      "destination": "measurement_core.py",
+      "sha256": "3d86b2793a62eab3971d7c1184922618473438e028b7ad295f6f8f9844861863",
+      "change": "Pure functions before original main retained; role names without obsolete jobIDs; analyze_job requires contract mapping, point transform becomes origin+(n+.5)*side/raw_side-.5, radius factor side/raw_side. All verdict/length/axis/unknown logic retained.",
+      "format_note": "Trailing blank line removed before preflight; full AST unchanged from 81-test execution"
+    },
+    {
+      "source": "evidence/experiments/R028/analyze_sources.py",
+      "source_sha256": "11d3844a9686185155aaf42d42382d01fc4dbc4edb29785c122c15fab7e15c70",
+      "destination": "analyze_sources.py",
+      "sha256": "e5e467b16120a430b4ebd44b21705164e8e430fd07e554f75cb91b354f28ab49",
+      "change": "Round/output IDs; raw canvas maps through contract viewport into canonical canvas; both guide columns use common canonical guide, actual cropped inputs remain separate"
+    }
+  ],
+  "image_calls": 0
+}

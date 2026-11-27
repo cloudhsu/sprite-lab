@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "cards": [
+    {
+      "number": 40,
+      "page": 1,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "真實來源對照／一張武器代理支持，非人物完成圖",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n01 / 06\n\n2D 精靈圖研究\n\n分圖層生成實驗\n一張武器來源，走到尺寸檢查通過\n\n刃長接近、短柄仍偏長，完整武器怎麼回同一套尺寸判準？\n\n左3D導引，中A未知、右B幾何代理有支持；同坐標裁窗，尚未組人物\n\n同一完整武器：全畫布與近景，回原坐標用同門檻比較。\n\n真實來源對照／一張武器代理支持，非人物完成圖\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R028-R029/assets/R029-canonical-triptych.png",
+          "width": 990,
+          "height": 850
+        }
+      ],
+      "file": "devlogs/L040_一張武器來源，走到尺寸檢查通過/01_主題封面.png"
+    },
+    {
+      "number": 40,
+      "page": 2,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "開發預覽・AI 協作",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n02 / 06\n先看當時的問題\n\n刃長接近、短柄仍偏長，完整武器怎麼回同一套尺寸判準？\n\n前輪R028：上A原柄底、下B明確端帽。A尺度FAIL、BUNKNOWN；皆未採用。\n\n下一輪R029才出現一張尺寸代理檢查有支持的武器來源。\n\n開發預覽・AI 協作\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R028-R029/assets/R028-cap-source-pair.png",
+          "width": 1536,
+          "height": 1240
+        }
+      ],
+      "file": "devlogs/L040_一張武器來源，走到尺寸檢查通過/02_當時問題.png"
+    },
+    {
+      "number": 40,
+      "page": 3,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "開發預覽・AI 協作",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n03 / 06\n把畫面放在一起看\n\n同一完整武器：全畫布與近景，回原坐標用同門檻比較。\n\nA全畫布／柄長48.54未知\nB固定近景／柄長41.05代理通過\n數字是同一1024像素畫布的投影長度。兩張依事前倍率與原點換回，再取同區放大閱讀。\n開發預覽・AI 協作\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R028-R029/assets/A-canonical-detail.png",
+          "width": 105,
+          "height": 260
+        },
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R028-R029/assets/B-canonical-detail.png",
+          "width": 105,
+          "height": 260
+        }
+      ],
+      "file": "devlogs/L040_一張武器來源，走到尺寸檢查通過/03_對照觀察.png"
+    },
+    {
+      "number": 40,
+      "page": 4,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "流程說明圖・依實驗紀錄繪製",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n04 / 06\n這次怎麼處理\n1\n先分清柄尾中心與材質接縫\n\nR028明確端帽讓名目誤差較近，仍未知；主點不換成較接近的接縫。\n\n2\n完整武器選固定近景\n\nR029武器2852alpha像素全保留；灰身體保留25.27%，取樣／占比／上下文共同變。\n\n3\n回共同坐標逐項檢查\n\n原生標點及半徑只換算一次；尺度、位置、軸與透明可見性各自記。\n\n同一完整武器：全畫布與近景，回原坐標用同門檻比較。\n實際輸入；B的灰身體只有頭肩，沒有輸出為人物像素。\n\n流程說明圖・依實驗紀錄繪製\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R028-R029/assets/actual-viewports.png",
+          "width": 1120,
+          "height": 1120
+        }
+      ],
+      "file": "devlogs/L040_一張武器來源，走到尺寸檢查通過/04_處理流程.png"
+    },
+    {
+      "number": 40,
+      "page": 5,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "結果說明圖・依實驗紀錄整理",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n05 / 06\n這輪結果與保留問題\n\n同一完整武器：全畫布與近景，回原坐標用同門檻比較。\n\n兩輪來源\n4call／4raw：尺度FAIL1、UNKNOWN2、代理支持1。\n本輪A／B\n柄長48.54未知→41.05代理通過；目標39.90。\n軸與透明邊\nB條件上界2.62px；三底所看刃緣未見連續暈。\n後續／未執行\n完整臂手、握持與肩甲待驗；0新人物／動畫。\n保留一張武器來源候選；臂手、實際握持、跨部件與跨格畫風仍待驗。\n結果說明圖・依實驗紀錄整理\n逐步試作，保留問題",
+      "images": [],
+      "file": "devlogs/L040_一張武器來源，走到尺寸檢查通過/05_結果與限制.png"
+    },
+    {
+      "number": 40,
+      "page": 6,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "實驗心得・不代表普遍保證",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n06 / 06\n這次留下的經驗\n01\n相同判準，才看得出來源改善。\n02\n觀測更清楚，不等於畫得更直。\n03\n一個零件有支持，接合還要實際試。\n保留一張武器來源候選；臂手、實際握持、跨部件與跨格畫風仍待驗。\n實驗心得・不代表普遍保證\n逐步試作，保留問題",
+      "images": [],
+      "file": "devlogs/L040_一張武器來源，走到尺寸檢查通過/06_這次心得.png"
+    }
+  ]
+}

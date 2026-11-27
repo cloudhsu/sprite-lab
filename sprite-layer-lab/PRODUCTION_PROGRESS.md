@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T15:56:40.884342+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T17:03:26.220418+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1787,6 +1787,19 @@
 - F03／frame_review：DONE、REVIEW。Keep A known failure and B unresolved intervals distinct
 - F03／compose：STOPPED、NOT_APPLICABLE。Preserve unadopted weapon sources without hand assembly
 - CLIP／archive：DONE、REVIEW。Freeze cap guide pair with known failure and unresolved source kept distinct
+
+### atk01／SE／R029／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R029/workflow-events.jsonl)
+
+- F03／design：DONE、REVIEW。Freeze guide-only352weapon framing and canonical inverse before either new source
+- F03／guide：DONE、PASS。Bind reviewed viewport pair and two exact packets to bounded allowances
+- F03／generate：IN_PROGRESS、REVIEW。Retain A exact full source path proof; B unchanged packet submitted
+- F03／generate：DONE、REVIEW。Retain two exact full-source paths and close consumed allowances
+- F03／frame_review：DONE、REVIEW。Retain B supported geometry proxies and A unresolved intervals
+- F03／compose：STOPPED、NOT_APPLICABLE。Keep one weapon source for followup without claiming hand or character assembly
+- F03／design：DONE、PASS。Adopt source provenance and observation interpretation rules in METHOD0.23
+- CLIP／archive：DONE、REVIEW。Freeze one weapon proxy-supported source and one unresolved control
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 
