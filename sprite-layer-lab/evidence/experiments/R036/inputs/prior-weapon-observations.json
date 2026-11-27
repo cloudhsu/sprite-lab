@@ -1,0 +1,93 @@
+{
+  "case_id": "R029-SE-F03-WEAPON-B-A01",
+  "raw_sha256": "fab62b630333c46f5d0b452a1776dba3dad1702d50837c08544da84631e518d9",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "observed_points": {
+    "pommel": {
+      "xy": [
+        703,
+        902
+      ],
+      "uncertainty_radius_px": 4,
+      "evidence": "整個灰鋼端帽中心，含上側亮斜面、中央灰面與下側暗緣"
+    },
+    "guard": {
+      "xy": [
+        668,
+        760
+      ],
+      "uncertainty_radius_px": 4,
+      "evidence": "橫護手中段與刃根／握柄中軸交會"
+    },
+    "tip": {
+      "xy": [
+        500,
+        118
+      ],
+      "uncertainty_radius_px": 2,
+      "evidence": "兩側墨線上端收尖"
+    }
+  },
+  "material_boundary_guard_side": {
+    "xy": [
+      700,
+      886
+    ],
+    "uncertainty_radius_px": 3,
+    "evidence": "棕色握柄與端帽朝護手側斜接縫之柄軸交點"
+  },
+  "style": {
+    "status": "SUPPORTED_2D_LINE_FLAT_CEL",
+    "evidence": "深色輪廓連續，灰鋼刃面／護手／帽有平塗明暗；握柄皮革細節較簡略"
+  },
+  "completeness": "SUPPORTED_COMPLETE_COMPONENT",
+  "extra_body_head_armor_or_hand_visible": false,
+  "handedness": {
+    "status": "NOT_APPLICABLE_WEAPON"
+  },
+  "weapon_axis": {
+    "status": "VISUALLY_APPROX_COLLINEAR",
+    "evidence": "護手至端帽與刃尖線約0.48canonical；估點保守上界2.62在3px內"
+  },
+  "verdict": "PASS_SOURCE_GEOMETRY_PROXIES",
+  "diagnostic_assembly_allowed": false,
+  "production_composite_allowed": false,
+  "AI_rounded_checks_not_program_authority": {
+    "pommel_guard": 41.05,
+    "hilt_interval": [
+      38.81,
+      43.3
+    ],
+    "guard_tip": 186.28,
+    "blade_interval": [
+      184.59,
+      187.96
+    ],
+    "endpoint_position_errors": [
+      1.4,
+      0.4,
+      0.26
+    ]
+  },
+  "alpha_edge_review": {
+    "status": "NO_VISIBLE_CONTINUOUS_HALO_SUPPORTED_IN_REVIEWED_VIEWS",
+    "views": "Normal three-background previews and three enlarged native left-blade regions on light/navy/teal",
+    "actual_samples": [
+      [
+        581,
+        559
+      ],
+      [
+        612,
+        668
+      ]
+    ],
+    "sample_alpha": 1,
+    "source_RGBA_not_changed": true,
+    "limit": "This one source and reviewed backgrounds/regions, not all pixels or other frames/character acceptance"
+  },
+  "review_source": "Actual existing /root/astra_art_review B native and three-background review, root transcription; no hand/weapon trial assembly or owner acceptance"
+}

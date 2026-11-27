@@ -34,7 +34,7 @@
     slider.disabled=toggle.disabled=restore.disabled=!applicable;
     image.hidden=!entry?.frame;image.style.opacity=applicable?String(alpha):'1';
     if(!applicable){note.textContent=entry?.frame?'導引與分層來源維持原樣顯示。':'選取合成圖後可調整透明度。';return;}
-    if(alpha===1){note.textContent='顯示 100% 正式合成圖。';return;}
+    if(alpha===1){note.textContent=entry.frame.diagnostic_only?'顯示 100% 診斷合成圖；尚未正式採用。':'顯示 100% 正式合成圖。';return;}
     if(!toggle.checked){note.textContent='合成圖半透明預覽；勾選透視圖層可看遮擋後的部件。';return;}
     if(!entry.frame.composition_record){note.textContent='此版本未提供圖層定位，先顯示半透明合成圖。';return;}
     note.textContent='載入透視圖層…';canvas.dataset.state='loading';

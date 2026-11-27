@@ -1,0 +1,175 @@
+{
+  "id": "R037-SE-F03-FULLBODY-CONTACT-DIAGNOSTIC-v1",
+  "status": "FROZEN_DIAGNOSTIC_CONTRACT",
+  "created_at_utc": "2026-11-27T21:22:10.417408+00:00",
+  "lab": "layer",
+  "method_used": "0.26",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "image_call_budget": 0,
+  "retry": 0,
+  "question": "Does replacing only the fixed R036-B contact window introduce defects distinct from shared body/arm/shoulder assembly?",
+  "groups": {
+    "CONTROL": "Complete frozen R031A arm and R029B weapon, original whole-hand-front contact",
+    "CANDIDATE": "Same exact parents/body/socket/cap/order with R036B96contact window replacing only same ROI"
+  },
+  "changed_factor": "Fixed96contact RGBA window only; no source scaling/translation fitting or mask differences between groups",
+  "fixed_inputs": [
+    {
+      "source": "evidence/experiments/R016/formal-layers/R016-SE-V003/F03/BODY-old-pauldron-cleared-1254.png",
+      "copy": "evidence/experiments/R037/inputs/BODY-cleared1254.png",
+      "sha256": "6c30055cd4a63d896b956d63c5d0fd7c9990c45cfdab3eddca7dfbe4ba713445"
+    },
+    {
+      "source": "evidence/experiments/R016/formal-layers/R016-SE-V003/F03/SHOULDER-SOCKET-below-sleeve-1254.png",
+      "copy": "evidence/experiments/R037/inputs/SOCKET1254.png",
+      "sha256": "9bbaa2aed132b8b548f3d128c3fa367a1c65a54b76a1e04cf66910f10ef95225"
+    },
+    {
+      "source": "evidence/experiments/R016/formal-layers/R016-SE-V003/F03/NEW-PAULDRON-above-sleeve-1254.png",
+      "copy": "evidence/experiments/R037/inputs/PAULDRON1254.png",
+      "sha256": "c926269fddeacc845ef27c7a1d40fd9052a260247ddc5d448abeb224656743d5"
+    },
+    {
+      "source": "evidence/experiments/R015/formal-layers/R015-SE-V007/F03/RIGHT-front-mask512.png",
+      "copy": "evidence/experiments/R037/inputs/front-policy512.png",
+      "sha256": "de1e605ca4ed9506da9255583b27cf87133b1eabaed4bb7d5660f676ae71901f"
+    },
+    {
+      "source": "evidence/experiments/R015/formal-layers/R015-SE-V007/pipeline-snapshots/compose_direction.py",
+      "copy": "evidence/experiments/R037/inputs/old-compose.snapshot.py",
+      "sha256": "52abd4128488f77a3415d5fe0c5919f556bd790262e09c81eadf6510b166c210"
+    },
+    {
+      "source": "evidence/experiments/R015/contracts/registration-SE.json",
+      "copy": "evidence/experiments/R037/inputs/body-registration.snapshot.json",
+      "sha256": "381ba7961390eb480337084627f3ffe0cbaf23be098c3d186c3d742e32184ffe"
+    },
+    {
+      "source": "evidence/experiments/R015/guides/SE/F03/landmarks.json",
+      "copy": "evidence/experiments/R037/inputs/old-guide-landmarks.snapshot.json",
+      "sha256": "a4f8b82223145b58388aee923150def4fcf7637dac1885e6de238438b7e1e9c7"
+    },
+    {
+      "source": "evidence/experiments/R015/model/camera.json",
+      "copy": "evidence/experiments/R037/inputs/old-camera.snapshot.json",
+      "sha256": "4e7753d391c55caa61612e7efc553389812a116206d755b54fdb3e2af3cc342c"
+    },
+    {
+      "source": "evidence/experiments/R016/composites/R016-V002/SE-F03.json",
+      "copy": "evidence/experiments/R037/inputs/old-export-recipe.snapshot.json",
+      "sha256": "e4435e3f60366760c415c70005cad35db54d15ea7bbd31b916524d58d414f1c5"
+    },
+    {
+      "source": "evidence/experiments/R031/contracts/trial-v1.json",
+      "copy": "evidence/experiments/R037/inputs/parent-arm-contract.snapshot.json",
+      "sha256": "d4cae70d17173eb81a54f290f72698dd1a0c566c5d095fb18e8149b70d759f1d"
+    },
+    {
+      "source": "evidence/experiments/R036/inputs/source-arm-canonical1024.png",
+      "copy": "evidence/experiments/R037/inputs/complete-arm1024.png",
+      "sha256": "7837360e3e8835a0b267fd95b16bc1411db5203cbd9cde9d6e9cdf8fd66a18a1"
+    },
+    {
+      "source": "evidence/experiments/R036/inputs/source-weapon-canonical1024.png",
+      "copy": "evidence/experiments/R037/inputs/complete-weapon1024.png",
+      "sha256": "c3d62494365abb22376c355561408fc4289dc6e2195754b3832487731968e3ab"
+    },
+    {
+      "source": "evidence/experiments/R036/inputs/source-whole-hand-front1024.png",
+      "copy": "evidence/experiments/R037/inputs/control-right-scene1024.png",
+      "sha256": "c3ae067ad67ca5a9b8a0d9337619651fa4d17735399a7ef56ae789f31eb862d2"
+    },
+    {
+      "source": "evidence/experiments/R036/previews/B-window-replacement-diagnostic1024.png",
+      "copy": "evidence/experiments/R037/inputs/candidate-right-scene1024.png",
+      "sha256": "0c4be79890b66bc5e6b1a6d0398db455c7c72d889052a6598b3ff0c7c4392094"
+    },
+    {
+      "source": "evidence/experiments/R036/previews/B-fixed-window96.png",
+      "copy": "evidence/experiments/R037/inputs/candidate-contact96.png",
+      "sha256": "e4c01470576c045ab74aca84f332101dad794142b73930e2c76bab35109d44ce"
+    },
+    {
+      "source": "evidence/experiments/R036/checkpoints/C001/inventory.json",
+      "copy": "evidence/experiments/R037/inputs/R036-C001.snapshot.json",
+      "sha256": "686ec058c1cb1d35f4878dd64133a7226e33921f40b0367a5f534e32562bbcaa"
+    },
+    {
+      "source": "evidence/experiments/R036/outcome.json",
+      "copy": "evidence/experiments/R037/inputs/R036-outcome.snapshot.json",
+      "sha256": "afc02c83b43001329a49dfa746f5fb63efeb6227acbb6439bbf0b560c587694b"
+    },
+    {
+      "source": "METHOD.md",
+      "copy": "evidence/experiments/R037/inputs/METHOD-used.snapshot.md",
+      "sha256": "d9c2d6ea54199fd138539f7155e22dc8cad96b4204b3644a261a55efdc3f0ccc"
+    },
+    {
+      "source": "runtime/generation-hold.json",
+      "copy": "evidence/experiments/R037/inputs/hold-before.json",
+      "sha256": "2c95b53de86c421d21dd0dac694230290a503fd11f974785fb6838f607aa3fcb"
+    }
+  ],
+  "canvas": [
+    1254,
+    1254
+  ],
+  "pivot": [
+    627.0,
+    959.7679596858778
+  ],
+  "phase_duration_ms": 140,
+  "timing_scope": "SingleF03 diagnostic; no animation or world displacement",
+  "composition": {
+    "right_scene": "Original complete weapon then arm in1024; candidate exact window only; NNwholecanvas1254",
+    "depth_mask": "Reuse existing R015SEF03 front-policy512, NN1254. Old stylized nearest-surface/shoulder override policy; not certified on newarm.",
+    "layers": [
+      "RIGHT-back",
+      "BODY-cleared",
+      "SOCKET-below-sleeve",
+      "RIGHT-front",
+      "PAULDRON-above-sleeve"
+    ],
+    "clean_canvas": true,
+    "guide_RGB_inputs": 0,
+    "whole_parent_sources_retained": true,
+    "unknowns": "Oldvisibility can misclassify new source contours; cannot treat source identity or exact split as anatomy pass"
+  },
+  "criteria": {
+    "mechanical": [
+      "sourcehashmatch",
+      "right split byte-exact reassembly",
+      "freshRGBAcanvas no originalfinal",
+      "candidate-control diff contained in fixedwindow mapped raster support",
+      "all sharedlayer bytes identical",
+      "exact rerender output"
+    ],
+    "visual": [
+      "shoulder cap to navy upperarm continuity at1254 and512gameplaypreview",
+      "upperarm-elbow-forearm readable connection",
+      "forearm-to-grip continuity",
+      "blade continuity to tip",
+      "unexpected body/hair occlusion",
+      "three-background matte inspection"
+    ],
+    "classification": "Both show same shoulder fault=>sharedassembly defect; candidate-only contact fault=>localwindow defect; unobservable=>UNKNOWN",
+    "production_permission": false,
+    "parent_proportion": "UNKNOWN unchanged",
+    "internal_grasp_axis": "UNKNOWN unchanged",
+    "owner_acceptance": "NOT_REVIEWED"
+  },
+  "display": {
+    "native": 1254,
+    "gameplay_preview": 512,
+    "magnified_crop": "same fixed canonical rectangle forboth; no bboxfit",
+    "opacity_preview": "read-side only optional"
+  },
+  "stops": [
+    "Any sourcehash/mapping mismatch=>stop beforecompose",
+    "Any mechanical leak outside mappedwindow=>reject implementation and retain evidence",
+    "Visualdefect=>retainFAIL; no automaticartrepair/generation",
+    "Do not extend to63otherframes on this diagnostic alone"
+  ]
+}

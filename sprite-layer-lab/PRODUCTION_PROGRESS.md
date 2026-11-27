@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T20:03:03.669611+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T21:32:32.155473+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1860,6 +1860,30 @@
 - F03／register：DONE、FAIL。透明度控制有支持，前指核心三分割退回；正式人物0
 - F03／frame_review：DONE、FAIL。透明度控制有支持，前指核心三分割退回；正式人物0
 - CLIP／archive：DONE、FAIL。透明度控制有支持，前指核心三分割退回；正式人物0
+
+### atk01／SE／R036／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R036/workflow-events.jsonl)
+
+- F03／design：DONE、REVIEW。固定兩組96握持視窗上下文對照，預算各1call
+- F03／guide：DONE、PASS。Bind reviewed viewport pair and two exact packets to bounded allowances
+- F03／generate：IN_PROGRESS、NOT_RUN。派送A單次接觸窗工作；實際imagecall數待回讀
+- F03／generate：DONE、NOT_RUN。A一個實際call已唯一映射；未做美術評選
+- F03／generate：IN_PROGRESS、NOT_RUN。B依既有固定條件派送；imagecall結果待回讀
+- F03／generate：DONE、REVIEW。兩個預定call各完成一次，原生RGBA1254回傳與完整產物路徑皆已核對
+- F03／register：DONE、REVIEW。A退回；B只保留局部視覺候選，幾何及正式接受仍未知
+- F03／frame_review：DONE、UNKNOWN。A退回；B只保留局部視覺候選，幾何及正式接受仍未知
+- CLIP／archive：DONE、UNKNOWN。A退回；B只保留局部視覺候選，幾何及正式接受仍未知
+
+### atk01／SE／R037／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R037/workflow-events.jsonl)
+
+- CLIP／design：DONE、UNKNOWN。零生成全身診斷，兩配方只差固定握持窗；可見接續與定位未知分記
+- F03／register：DONE、UNKNOWN。零生成全身診斷，兩配方只差固定握持窗；可見接續與定位未知分記
+- F03／compose：DONE、UNKNOWN。零生成全身診斷，兩配方只差固定握持窗；可見接續與定位未知分記
+- F03／frame_review：DONE、UNKNOWN。零生成全身診斷，兩配方只差固定握持窗；可見接續與定位未知分記
+- CLIP／archive：DONE、UNKNOWN。零生成全身診斷，兩配方只差固定握持窗；可見接續與定位未知分記
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

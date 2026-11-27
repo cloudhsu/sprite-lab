@@ -1,0 +1,235 @@
+{
+  "id": "R036-CONTINUOUS-CONTACT-CONTEXT-v1",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.25",
+  "lab": "layer",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "job_ids": {
+    "A": "R036-SE-F03-CONTACT-A-A01",
+    "B": "R036-SE-F03-CONTACT-B-A01"
+  },
+  "hypothesis": "Co-located original weapon context in the high-detail edit target may preserve visible continuous right-hand/grip interfaces better than an arm-only primary edit target.",
+  "groups": {
+    "A": "Primary edit target: same original arm/hand only; originalweapon shown in same-coordinate ref2 and globalref3",
+    "B": "Primary edit target: same original arm/hand with originalweapon under it; refs2/3/4 unchanged"
+  },
+  "changed_factor": "High-resolution primary edit-target context policy only. Literal task core and references2/3/4 identical; reference1path/content changes, with ordinary alpha-over effects documented.",
+  "fixed": [
+    "Same SE/F03 original complete arm and sword",
+    "Same96window and inverse",
+    "Same reference2weaponwindow/reference3globalcontext/reference4completearm bytes and order",
+    "Same core prompt, style, criteria and existing Luna role",
+    "One call per group, A then B"
+  ],
+  "fixed_inputs": [
+    {
+      "source": "evidence/experiments/R035/inputs/arm-raw.png",
+      "copy": "evidence/experiments/R036/inputs/source-arm-native.png",
+      "sha256": "ea080ef5a25ac8f145262c00a465b3f6b6b1f08a90edc13ee90994209f03008a"
+    },
+    {
+      "source": "evidence/experiments/R035/inputs/weapon-raw.png",
+      "copy": "evidence/experiments/R036/inputs/source-weapon-native.png",
+      "sha256": "fab62b630333c46f5d0b452a1776dba3dad1702d50837c08544da84631e518d9"
+    },
+    {
+      "source": "evidence/experiments/R035/inputs/arm-canonical.png",
+      "copy": "evidence/experiments/R036/inputs/source-arm-canonical1024.png",
+      "sha256": "7837360e3e8835a0b267fd95b16bc1411db5203cbd9cde9d6e9cdf8fd66a18a1"
+    },
+    {
+      "source": "evidence/experiments/R035/inputs/weapon-canonical.png",
+      "copy": "evidence/experiments/R036/inputs/source-weapon-canonical1024.png",
+      "sha256": "c3d62494365abb22376c355561408fc4289dc6e2195754b3832487731968e3ab"
+    },
+    {
+      "source": "evidence/experiments/R035/inputs/baseline-hand-front.png",
+      "copy": "evidence/experiments/R036/inputs/source-whole-hand-front1024.png",
+      "sha256": "c3ae067ad67ca5a9b8a0d9337619651fa4d17735399a7ef56ae789f31eb862d2"
+    },
+    {
+      "source": "evidence/experiments/R035/outcome.json",
+      "copy": "evidence/experiments/R036/inputs/R035-outcome.snapshot.json",
+      "sha256": "ead9fe6af263d64d8a85b2154b52d73d6e7edb4cbf4e8be1ef536a8a70f801bf"
+    },
+    {
+      "source": "evidence/experiments/R035/checkpoints/C001/inventory.json",
+      "copy": "evidence/experiments/R036/inputs/R035-C001.snapshot.json",
+      "sha256": "31a2e6b8732a4cb76b1495668d8bae328b164da41dcfc55df017e05b64a0d8a5"
+    },
+    {
+      "source": "evidence/experiments/R031/reviews/astra-A-observations.json",
+      "copy": "evidence/experiments/R036/inputs/prior-arm-observations.json",
+      "sha256": "615eeacfc7b609932d27ca9bd9285395992319a9af39ed62123b72d6a87b7a6e"
+    },
+    {
+      "source": "evidence/experiments/R029/reviews/astra-B-observations.json",
+      "copy": "evidence/experiments/R036/inputs/prior-weapon-observations.json",
+      "sha256": "c3d5299a7c15cb32bccc4834070e96562834df5a35387a4aea85d71dfd8e1c2d"
+    },
+    {
+      "source": "METHOD.md",
+      "copy": "evidence/experiments/R036/inputs/METHOD-used.snapshot.md",
+      "sha256": "34e95cefa4c58568b5614bf80f0a64abe854d325c14d6ed5d7b4b5904cbd2d30"
+    },
+    {
+      "source": "ART_BRIEF.md",
+      "copy": "evidence/experiments/R036/inputs/ART_BRIEF-used.snapshot.md",
+      "sha256": "c177704564db1eaa5fa2ecf2efb920fd818dc4565b223fd2621eb38cb1d0e6b4"
+    },
+    {
+      "source": "runtime/generation-hold.json",
+      "copy": "evidence/experiments/R036/inputs/hold-before.json",
+      "sha256": "bf718719049f3efbcaa5f98eb2ca7ca04cff205cad35c1b37992961eb79faed4"
+    },
+    {
+      "source": "actors.json",
+      "copy": "evidence/experiments/R036/inputs/actors.snapshot.json",
+      "sha256": "ec1856b7f4604b5734ea74a10ec94e4eeff1a6c29a0a1ea9409596e66547f320"
+    }
+  ],
+  "window": {
+    "crop_half_open": [
+      432,
+      304,
+      528,
+      400
+    ],
+    "request_canvas": [
+      1024,
+      1024
+    ],
+    "coordinate_mapping": {
+      "origin": [
+        432,
+        304
+      ],
+      "side": 96
+    },
+    "whole_window_resampling": "NEAREST96to1024; same original scene scale, not per-part bboxfit",
+    "context_difference_canonical_pixels": 1628,
+    "treatment_scope": "Adds co-located original weapon using ordinary source-over, including transmitted changes through existing fractionalalpha hand. Not a pure layer-count causal experiment.",
+    "expected_edge_crossings": {
+      "top": {
+        "role": "blade_continues_outside_window",
+        "indices": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ]
+      },
+      "bottom": {
+        "role": "forearm_continues_outside_window",
+        "indices": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ]
+      },
+      "left": {
+        "role": "no_foreground_expected",
+        "indices": []
+      },
+      "right": {
+        "role": "no_foreground_expected",
+        "indices": []
+      }
+    },
+    "hand_guard_and_pommel_are_inside_window": true,
+    "original_complete_parts_retained": true,
+    "new_calls": 0
+  },
+  "expected_requested_canvas": [
+    1024,
+    1024
+  ],
+  "output_scope": "One continuous transparent contact-window source containing the whole right hand, wrist/short bracer and visible local parts of the original sword. This is intentionally a partial scene window: blade exits top and forearm exits bottom. Complete parent arm/sword remain untouched and archived; do not count it as a new full arm, full sword, character or animation.",
+  "prior_model_art_as_input": "Intentionally selected previous 2D model sources are allowed as explicit references in this new image-edit trial; only the four submitted refs may be inspected, no unspecified older raws or generator history.",
+  "reference_roles": [
+    "EDIT_TARGET_LOCAL_CONTEXT",
+    "SAME_COORDINATES_WEAPON_GEOMETRY_AND_FINISH",
+    "GLOBAL_REGISTRATION_CONTEXT_ONLY",
+    "ORIGINAL_COMPLETE_RIGHT_ARM_IDENTITY_AND_FINISH"
+  ],
+  "criteria": {
+    "position_tolerance_canonical_px": 3,
+    "native_to_canonical": "origin+(native_index+.5)*96/actual_raw_side-.5; radius*=96/actual_raw_side",
+    "targets": "Bind independent pre-call source-image observations for visible guard-wing tips/pommel and cuff boundary in contracts/source-feature-anchors-v1.json. Native observed points, distinct from3D joints; null staysUNKNOWN.",
+    "interval_decision": "For comparable point pairs, error upper/lower bounds include source+candidate native annotation radii in canonicalunits. upper<=3 supports alignment; lower>3 fails; overlapUNKNOWN. No anatomical bone-length PASS.",
+    "visual": [
+      "AnatomicalRIGHT support, not a mirrored/left hand",
+      "Continuous visible fingers/thumb/palm, no core-polygon cuts",
+      "Plausible grip and natural wrist/cuff attachment",
+      "Guard/pommel/visible blade alignment with same immutable fullweapon",
+      "No duplicate hand/weapon, body, scene, trail or matte",
+      "Light/dark/teal alpha-edge review and expected crop exits"
+    ],
+    "boundary_measurement": "Compare raw fixed-mapped topblade/bottomforearm entry runs to original; record differences, expected exits and left/right unexpected alpha. Mechanical ring stats alone do not certify seam continuity.",
+    "permission": "All outputs remain research candidates. Old arm proportion/grasp-depth UNKNOWN and productionfalse flags stay unchanged; no automatic source adoption or character completion."
+  },
+  "diagnostic_composition": "After both calls mapped, optionally replace exactly this96x96window in a COPY of old whole-hand-front1024 using fixed NN inverse, no bboxfit/translation/feathering/ring restoration. Retain complete parent sources, all generated pixels and recipe; clear old window before new alpha so no old fingers ghost through. This diagnostic may alter the visible local hilt; measure/reject changes rather than claim original sword visible pixels unchanged. Outside window must be byte-identical. No torso or formal sprite.",
+  "budget": {
+    "total_image_calls": 2,
+    "per_job": 1,
+    "automatic_retry": 0
+  },
+  "execution_order": [
+    "A",
+    "B"
+  ],
+  "selection": "Complete both scheduled calls before root/As output artwork selection or review; B waits for unique A turn/call, full output_hint path and exact artifact/raw byte identity, not an art score.",
+  "hold": "Root may install only these exact reviewed hash-bound job allowances while global hold remains active. No replacement roles or services, no CLI fallback.",
+  "stop": [
+    "No image call without reviewed exact packet/refs/function code/preflight",
+    "No automatic retry or uncertain-call resubmission; inspect same turn",
+    "No post-return viewport, target, tolerance or polygon tuning",
+    "Retain all failed/unknown raws at native resolution and alpha",
+    "No sourcefitting/mirroring/warping/weaponshortening or transparentRGB cleanup",
+    "No8direction expansion or production adoption from one local case"
+  ],
+  "model_info": {
+    "requested_role_model": "gpt-6-luna",
+    "session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+    "provider_returned_model": null,
+    "backing_image_model": null
+  },
+  "history_limit": "Persistent role/reviewer know previous case; not blind, n1each, not independent samples; backing model/seed unexposed.",
+  "owner_acceptance": "NOT_REVIEWED",
+  "recorded_at_utc": "2026-11-27T20:30:47.418224+00:00"
+}

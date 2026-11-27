@@ -1,0 +1,123 @@
+{
+  "id": "R031-FIXED-ARM-HAND-REPEATS-v1",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.23",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "question": "Does the unchanged R030-B fixed192 production policy yield supported complete arm/hand sources across two additional candidates?",
+  "groups": {
+    "A": "Fixed192 repeat1",
+    "B": "Fixed192 repeat2, literal same prompt and four references as A"
+  },
+  "design": "Fixed-count descriptive repeat series, no new fullcanvas control, no treatment contrast, no random assignment or independence claim",
+  "fixed": [
+    "R030-B task core bytes",
+    "same four reference bytes/order and common current paths",
+    "same192 viewport and1024 request",
+    "canonical geometry/criteria",
+    "continuous full arm/hand",
+    "same Luna role",
+    "no prior generated raw reference"
+  ],
+  "changed_factor": "Only new executions scheduled; no authored prompt/reference/viewport changes. Internal causes of observed differences are unexposed; job destinations and sequence identity remain outside actual image packet",
+  "coordinate_mapping": {
+    "A": {
+      "origin": [
+        384,
+        320
+      ],
+      "side": 192
+    },
+    "B": {
+      "origin": [
+        384,
+        320
+      ],
+      "side": 192
+    }
+  },
+  "requested_canvas": [
+    1024,
+    1024
+  ],
+  "geometry": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "native_conversion": "canonical=origin+(native+.5)*viewport_side/raw_side-.5; radius*=viewport_side/raw_side; fixed mapping only",
+    "target_points": {
+      "Rshoulder": [
+        451.03,
+        466.59
+      ],
+      "Relbow": [
+        449.17,
+        417.07
+      ],
+      "guard": [
+        475.54,
+        341.07
+      ],
+      "tip": [
+        428.03,
+        161.02
+      ],
+      "pommel": [
+        485.72,
+        379.65
+      ],
+      "grip_axis_proxy": [
+        480.17,
+        358.61
+      ]
+    },
+    "projected_lengths": {
+      "guard_tip": 186.2127884974606,
+      "pommel_guard": 39.900486212576396,
+      "elbow_to_grip_proxy": 66.17077602688363,
+      "shoulder_to_elbow_proxy": 49.55491902929515
+    },
+    "hand_proxy_anatomy": "NOT_CERTIFIED; no thumb/phalanx truth inferred from block",
+    "actual_image_observations": "NOT_RUN_PRECALL",
+    "anatomical_wrist_target": null
+  },
+  "criteria": {
+    "position_tolerance_norm1024_px": 12,
+    "projected_length_relative_tolerance": 0.15,
+    "hilt_blade_collinearity_norm1024_px": 3,
+    "reason": "Exploratory guide-following thresholds fixed before returns; style/handedness/motion remain separately reviewed; not universal asset standards.",
+    "scope": "Projected guide proxy and weapon measurements only; no anatomical wrist/forearm target, no wrist anatomy PASS from proxy."
+  },
+  "observation_policy": "Sleeve_root/elbow/wrist_mouth/palm_center/handedness/visible finger grasp. No pommel/guard in this source; elbow_to_weapon_grip is NOT_APPLICABLE_SINGLE_SOURCE. Optional directly visible grasp-axis observation separate; unobservableUNKNOWN, never fill from palm or guide. Native annotated canvas must match untouched raw. Full hand topology remains independently reviewed; proxy13 is not finger truth.",
+  "source_gates": "Continuous fullarmhand, independently locatable root/elbow, 2D finish, supportedRIGHT and actual grasp posture; scale failure or unwanted weapon prevents adoption",
+  "scope": "Complete continuous arm/hand sources only. No weapon, diagnostic assembly, masks, final character or animation in this two-call trial.",
+  "budgets": {
+    "total_image_calls": 2,
+    "per_job": 1,
+    "automatic_retry": 0
+  },
+  "execution_order": [
+    "A",
+    "B"
+  ],
+  "candidate_selection": "Complete both scheduled calls before source selection; no early stop on a good candidate and no adaptive extra calls. Retain all failed/unknown candidates. Necessary technical support selects follow-up source candidates only, no assembly or owner acceptance.",
+  "historical_context": "R030-B belongs to the same fixed policy but is historical; report new2 and historical-plus-new3 separately, not as three independent cases or a new controlled A/B trial.",
+  "stop": [
+    "Each scheduled job once, no retries; both completed unless transport/role/hash/tool failure",
+    "B waits for unique A turn/call, full exact output_hint path and original/raw byte identity",
+    "Unknown exact call mapping means inspect same turn, never resend",
+    "No prompt, viewport, tolerance, point semantic or radius tuning after output",
+    "No bbox-fit, mirror, warp, translation or limb shortening",
+    "Wrong/unknown hand or unresolved necessary geometry prevents source use; all masks/assembly/final characters out of scope"
+  ],
+  "history_limit": "Persistent Luna and reviewer have seen this pose; not blind or independent. Backing image model identity and seed are not exposed, no attestation of identical internal configuration. New n2 is descriptive only.",
+  "model_info": {
+    "requested_role_model": "gpt-6-luna",
+    "provider_returned_model": null,
+    "backing_image_model": null
+  },
+  "owner_acceptance": "NOT_REVIEWED",
+  "recorded_at_utc": "2026-11-27T17:53:21.769962+00:00"
+}

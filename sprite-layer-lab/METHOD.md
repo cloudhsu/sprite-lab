@@ -2,7 +2,7 @@
 
 
 
-文件 ID：DOC-METHOD｜版本：0.25｜狀態：WORKING／方法研究持續、使用者正式接受0｜日期：2026-11-28（Asia/Taipei）
+文件 ID：DOC-METHOD｜版本：0.26｜狀態：WORKING／方法研究持續、使用者正式接受0｜日期：2026-11-28（Asia/Taipei）
 
 用途：單格分層方法與八方向八格製作規則｜維護：主代理｜審查：Astra｜接受：使用者，尚待審閱｜分類：本機專案方法草案
 
@@ -551,3 +551,16 @@ R034事前以alpha255核心作已知遮擋控制，但實際指腹核心參照25
 程式精確重組與差異侷限只支持機械維度：R035三情境均在524px部件重疊內、arm可精確重組，AI仍分別退回可見分割。統計將控制、生成、標註、mask情境、機械、AI與使用者接受分開。舊臂長／握軸UNKNOWN及正式來源權限不變；本節沒有新人物、八方向動畫或美術接受。
 
 來源：[R034停止流程](evidence/experiments/R034/WORKFLOW.md)、[局部alpha](evidence/experiments/R034/checks/foreground-core-alpha.json)、[R035流程](evidence/experiments/R035/WORKFLOW.md)、[對照數值](evidence/experiments/R035/checks/occlusion-report.json)、[實際覆核](evidence/experiments/R035/reviews/astra-final-review.json)。
+
+
+## 0.26 連續接觸窗與跨窗驗證（R036）
+
+本案例兩張共同生成的局部圖都畫出連續屈指，只有B前臂材質接回原圖。兩組都看到原劍，差別限主編輯圖是否已疊入同位原劍；每組1call只支持本SE/F03案例，不把差異推成普遍成功率或固定層數優勢。
+
+部分scene-window與完整部件、完整人物分開記。保留完整父arm/sword，刃／前臂在已聲明窗邊延伸可屬預期裁窗，但整手／護手／柄尾不可任意被裁。回貼時按原inverse固定縮回，直接替換四通道，分別驗窗內RGBA與候選一致、窗外與基準一致；候選alpha不能再當一次paste遮罩。不按輸出外框fit，不為對接移位、縮劍、羽化或偷偷還原一圈原像素。
+
+還要看上刃兩側墨線與寬度、下前臂輪廓與材質跨窗接續。R036A雖有可讀握持，新增navy袖布接窗外銀灰甲仍退回；位元保護不等於美術成功。手別、可見握持、2D特徵interval、窗口接續、原比例及使用者接受分項保留。
+
+觀測先鎖hash再算數值；source和candidate半徑都計入。B兩點支持、兩點UNKNOWN，袖口合併半徑3.12485超過3，這份註記即使零中心誤差也無法PASS。不得縮半徑或反覆重標把UNKNOWN變過關。這是精度不足而非直接證明畫錯；改案須另輪事前定義新可觀測資料，不回改本輪。
+
+兩個exactcall及完整output_hint原路徑均核位元後才比較，不早挑圖改後續job。正式採用仍0，B只保留局部視覺候選；內握軸、完整臂長與新八方向動畫未驗證。來源：[流程](evidence/experiments/R036/WORKFLOW.md)、[特徵](evidence/experiments/R036/checks/feature-report.json)、[精度](evidence/experiments/R036/checks/precision-budget.json)、[原生覆核](evidence/experiments/R036/reviews/astra-final-review.json)。

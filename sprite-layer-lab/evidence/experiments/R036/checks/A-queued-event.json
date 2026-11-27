@@ -1,0 +1,26 @@
+{
+  "event_id": "R036-S03-A-QUEUED",
+  "round_id": "R036",
+  "actor": "root→existing Luna",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "stage": "generate",
+  "execution": "IN_PROGRESS",
+  "verdict": "NOT_RUN",
+  "operation": "派送A單次接觸窗工作；實際imagecall數待回讀",
+  "reason": "精確預檢已核准，只有A先行；不把派送當產圖完成",
+  "inputs": [
+    "evidence/experiments/R036/contracts/preflight-v1.json"
+  ],
+  "outputs": [
+    "evidence/experiments/R036/attempts/R036-SE-F03-CONTACT-A-A01/dispatch.json"
+  ],
+  "checks": [
+    {
+      "name": "requested_calls_A",
+      "verdict": "NOT_RUN",
+      "value": 1
+    }
+  ]
+}

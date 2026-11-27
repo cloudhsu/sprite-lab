@@ -112995,6 +112995,492 @@
           ]
         }
       }
+    },
+    {
+      "id": "R036-A",
+      "label": "R036 · A連續握持窗／研究來源",
+      "artifact_kind": "GENERATED_PARTIAL_CONTACT_WINDOW",
+      "status": "FAIL_LOCAL_WINDOW_JOIN",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R036/WORKFLOW.md",
+      "models": {
+        "orchestrator": "Existing Luna requested/observed gpt-6-luna",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "每組一次；底層image model未公開。新輸出是局部接觸窗，不算完整人物或動畫。"
+      },
+      "directions": {
+        "SE": {
+          "status": "CONTACT_WINDOW_ONLY",
+          "playback_allowed": false,
+          "frames": [
+            {
+              "id": "F03",
+              "duration_ms": 140,
+              "phase": "SE舉劍過頭／連續握持局部生成",
+              "image": "../evidence/experiments/R036/attempts/R036-SE-F03-CONTACT-A-A01/raw.png",
+              "source_only": true,
+              "primary_label": "新接觸窗原圖／非完整人物",
+              "verdict": "FAIL_LOCAL_WINDOW_JOIN",
+              "note": "可見特徵：FAIL_2D_FEATURE_ALIGNMENT；握持、手別與窗口接縫分項覆核，舊比例UNKNOWN保留。",
+              "layers": [
+                {
+                  "id": "COMPLETE_PARENT_ARM",
+                  "label": "未改完整父手臂／非新人物圖層",
+                  "image": "../evidence/experiments/R036/inputs/source-arm-canonical1024.png",
+                  "sha256": "7837360e3e8835a0b267fd95b16bc1411db5203cbd9cde9d6e9cdf8fd66a18a1"
+                },
+                {
+                  "id": "COMPLETE_PARENT_WEAPON",
+                  "label": "未改完整父劍／局部新窗可能改可見柄",
+                  "image": "../evidence/experiments/R036/inputs/source-weapon-canonical1024.png",
+                  "sha256": "c3d62494365abb22376c355561408fc4289dc6e2195754b3832487731968e3ab"
+                },
+                {
+                  "id": "CONTACT_WINDOW_RAW",
+                  "label": "本次連續接觸窗原圖／部分場景",
+                  "image": "../evidence/experiments/R036/attempts/R036-SE-F03-CONTACT-A-A01/raw.png",
+                  "sha256": "13b03f18e5554c5f593cd674eb1fbb1622e40103eb853c362a21bb2bf0db40a8"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R036-pair",
+                  "label": "A／B本輪原生回圖／非人物",
+                  "image": "../evidence/experiments/R036/previews/A-B-actual-raw-windows.png"
+                },
+                {
+                  "id": "R036-points",
+                  "label": "實際原生可見特徵與半徑／非3D骨點",
+                  "image": "../evidence/experiments/R036/previews/A-actual-native-features.png"
+                },
+                {
+                  "id": "R036-light",
+                  "label": "原生淺底／alpha檢視",
+                  "image": "../evidence/experiments/R036/previews/A-native-light.png"
+                },
+                {
+                  "id": "R036-navy",
+                  "label": "原生深底／alpha檢視",
+                  "image": "../evidence/experiments/R036/previews/A-native-navy.png"
+                },
+                {
+                  "id": "R036-input",
+                  "label": "實際A／B主底與同位劍參考",
+                  "image": "../evidence/experiments/R036/previews/actual-input-windows.png"
+                },
+                {
+                  "id": "R036-replace",
+                  "label": "共同裁窗：原基準對新窗／接縫待審",
+                  "image": "../evidence/experiments/R036/previews/A-replacement-reading.png"
+                },
+                {
+                  "id": "R036-scene",
+                  "label": "原座標1024局部回貼診斷／不是完整人物",
+                  "image": "../evidence/experiments/R036/previews/A-window-replacement-diagnostic1024.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R036/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R036/STATISTICS.md"
+                },
+                {
+                  "label": "checks/feature-report.json",
+                  "path": "../evidence/experiments/R036/checks/feature-report.json"
+                },
+                {
+                  "label": "checks/diagnostic-recipes.json",
+                  "path": "../evidence/experiments/R036/checks/diagnostic-recipes.json"
+                },
+                {
+                  "label": "contracts/preflight-v1.json",
+                  "path": "../evidence/experiments/R036/contracts/preflight-v1.json"
+                },
+                {
+                  "label": "reviews/astra-A-observations.json",
+                  "path": "../evidence/experiments/R036/reviews/astra-A-observations.json"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R036-B",
+      "label": "R036 · B連續握持窗／研究來源",
+      "artifact_kind": "GENERATED_PARTIAL_CONTACT_WINDOW",
+      "status": "LOCAL_VISUAL_SUPPORTED_GEOMETRY_UNKNOWN",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R036/WORKFLOW.md",
+      "models": {
+        "orchestrator": "Existing Luna requested/observed gpt-6-luna",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "每組一次；底層image model未公開。新輸出是局部接觸窗，不算完整人物或動畫。"
+      },
+      "directions": {
+        "SE": {
+          "status": "CONTACT_WINDOW_ONLY",
+          "playback_allowed": false,
+          "frames": [
+            {
+              "id": "F03",
+              "duration_ms": 140,
+              "phase": "SE舉劍過頭／連續握持局部生成",
+              "image": "../evidence/experiments/R036/attempts/R036-SE-F03-CONTACT-B-A01/raw.png",
+              "source_only": true,
+              "primary_label": "新接觸窗原圖／非完整人物",
+              "verdict": "LOCAL_VISUAL_SUPPORTED_GEOMETRY_UNKNOWN",
+              "note": "可見特徵：UNKNOWN_2D_FEATURE_ALIGNMENT；握持、手別與窗口接縫分項覆核，舊比例UNKNOWN保留。",
+              "layers": [
+                {
+                  "id": "COMPLETE_PARENT_ARM",
+                  "label": "未改完整父手臂／非新人物圖層",
+                  "image": "../evidence/experiments/R036/inputs/source-arm-canonical1024.png",
+                  "sha256": "7837360e3e8835a0b267fd95b16bc1411db5203cbd9cde9d6e9cdf8fd66a18a1"
+                },
+                {
+                  "id": "COMPLETE_PARENT_WEAPON",
+                  "label": "未改完整父劍／局部新窗可能改可見柄",
+                  "image": "../evidence/experiments/R036/inputs/source-weapon-canonical1024.png",
+                  "sha256": "c3d62494365abb22376c355561408fc4289dc6e2195754b3832487731968e3ab"
+                },
+                {
+                  "id": "CONTACT_WINDOW_RAW",
+                  "label": "本次連續接觸窗原圖／部分場景",
+                  "image": "../evidence/experiments/R036/attempts/R036-SE-F03-CONTACT-B-A01/raw.png",
+                  "sha256": "8da17074f862d3d45903470727f2af8e6be0f672881de5469eec36b16532731b"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R036-pair",
+                  "label": "A／B本輪原生回圖／非人物",
+                  "image": "../evidence/experiments/R036/previews/A-B-actual-raw-windows.png"
+                },
+                {
+                  "id": "R036-points",
+                  "label": "實際原生可見特徵與半徑／非3D骨點",
+                  "image": "../evidence/experiments/R036/previews/B-actual-native-features.png"
+                },
+                {
+                  "id": "R036-light",
+                  "label": "原生淺底／alpha檢視",
+                  "image": "../evidence/experiments/R036/previews/B-native-light.png"
+                },
+                {
+                  "id": "R036-navy",
+                  "label": "原生深底／alpha檢視",
+                  "image": "../evidence/experiments/R036/previews/B-native-navy.png"
+                },
+                {
+                  "id": "R036-input",
+                  "label": "實際A／B主底與同位劍參考",
+                  "image": "../evidence/experiments/R036/previews/actual-input-windows.png"
+                },
+                {
+                  "id": "R036-replace",
+                  "label": "共同裁窗：原基準對新窗／接縫待審",
+                  "image": "../evidence/experiments/R036/previews/B-replacement-reading.png"
+                },
+                {
+                  "id": "R036-scene",
+                  "label": "原座標1024局部回貼診斷／不是完整人物",
+                  "image": "../evidence/experiments/R036/previews/B-window-replacement-diagnostic1024.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R036/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R036/STATISTICS.md"
+                },
+                {
+                  "label": "checks/feature-report.json",
+                  "path": "../evidence/experiments/R036/checks/feature-report.json"
+                },
+                {
+                  "label": "checks/diagnostic-recipes.json",
+                  "path": "../evidence/experiments/R036/checks/diagnostic-recipes.json"
+                },
+                {
+                  "label": "contracts/preflight-v1.json",
+                  "path": "../evidence/experiments/R036/contracts/preflight-v1.json"
+                },
+                {
+                  "label": "reviews/astra-B-observations.json",
+                  "path": "../evidence/experiments/R036/reviews/astra-B-observations.json"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R037-CONTROL",
+      "label": "R037 · CONTROL單格全身診斷／非正式成果",
+      "artifact_kind": "DIAGNOSTIC_FULLBODY_COMPOSITE",
+      "status": "DIAGNOSTIC_FULLBODY_VISUAL_SUPPORTED_GEOMETRY_UNKNOWN",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R037/WORKFLOW.md",
+      "models": {
+        "orchestrator": "root deterministic composition;existing Luna parents",
+        "image_model": null,
+        "note": "本輪0call；原始生成底層影像模型UNKNOWN。"
+      },
+      "directions": {
+        "SE": {
+          "status": "SINGLE_FRAME_DIAGNOSTIC",
+          "playback_allowed": false,
+          "frames": [
+            {
+              "id": "F03",
+              "duration_ms": 140,
+              "phase": "SE舉劍過頭／單格全身診斷",
+              "image": "../evidence/experiments/R037/composites/CONTROL.png",
+              "primary_label": "全身對照診斷／非正式成果",
+              "verdict": "DIAGNOSTIC_FULLBODY_VISUAL_SUPPORTED_GEOMETRY_UNKNOWN",
+              "source_only": false,
+              "note": "Astra單格未見B獨有斷接；共用cap紫邊／筆觸落差保留，定位與骨長UNKNOWN，正式採用0。",
+              "composition_record": "../evidence/experiments/R037/composites/CONTROL.json",
+              "layers": [
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back／診斷來源，非採用",
+                  "image": "../evidence/experiments/R037/layers/CONTROL/RIGHT-back1254.png",
+                  "sha256": "58306965b0cfdb4a622722ec9a08257fe29cccf958861e4e983ff405c6357416"
+                },
+                {
+                  "id": "BODY-cleared",
+                  "label": "BODY-cleared／診斷來源，非採用",
+                  "image": "../evidence/experiments/R037/inputs/BODY-cleared1254.png",
+                  "sha256": "6c30055cd4a63d896b956d63c5d0fd7c9990c45cfdab3eddca7dfbe4ba713445"
+                },
+                {
+                  "id": "SOCKET-below-sleeve",
+                  "label": "SOCKET-below-sleeve／診斷來源，非採用",
+                  "image": "../evidence/experiments/R037/inputs/SOCKET1254.png",
+                  "sha256": "9bbaa2aed132b8b548f3d128c3fa367a1c65a54b76a1e04cf66910f10ef95225"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front／診斷來源，非採用",
+                  "image": "../evidence/experiments/R037/layers/CONTROL/RIGHT-front1254.png",
+                  "sha256": "3717d8c79916d032803781d0a48ebf48f62da7bf3b3d5b462f5ed91a0e693adc"
+                },
+                {
+                  "id": "PAULDRON-above-sleeve",
+                  "label": "PAULDRON-above-sleeve／診斷來源，非採用",
+                  "image": "../evidence/experiments/R037/inputs/PAULDRON1254.png",
+                  "sha256": "c926269fddeacc845ef27c7a1d40fd9052a260247ddc5d448abeb224656743d5"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R037-pair",
+                  "label": "同512畫布全身對照／固定地面線",
+                  "image": "../evidence/experiments/R037/previews/fullbody-pair-light.png"
+                },
+                {
+                  "id": "R037-dark",
+                  "label": "全身深底對照",
+                  "image": "../evidence/experiments/R037/previews/fullbody-pair-navy.png"
+                },
+                {
+                  "id": "R037-teal",
+                  "label": "全身青底對照",
+                  "image": "../evidence/experiments/R037/previews/fullbody-pair-teal.png"
+                },
+                {
+                  "id": "R037-shoulder",
+                  "label": "固定肩臂裁窗，2×",
+                  "image": "../evidence/experiments/R037/previews/shoulder-pair-fixed-crop.png"
+                },
+                {
+                  "id": "R037-grip",
+                  "label": "固定握持裁窗，2×",
+                  "image": "../evidence/experiments/R037/previews/grip-pair-fixed-crop.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R037/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/input-coordinate-proof.json",
+                  "path": "../evidence/experiments/R037/checks/input-coordinate-proof.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R037/checks/composition.json"
+                },
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R037/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R037/STATISTICS.md"
+                },
+                {
+                  "label": "完整父來源／complete-arm1024.png",
+                  "path": "../evidence/experiments/R037/inputs/complete-arm1024.png"
+                },
+                {
+                  "label": "完整父來源／complete-weapon1024.png",
+                  "path": "../evidence/experiments/R037/inputs/complete-weapon1024.png"
+                },
+                {
+                  "label": "候選局部窗／96",
+                  "path": "../evidence/experiments/R037/inputs/candidate-contact96.png"
+                }
+              ],
+              "diagnostic_only": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R037-CANDIDATE",
+      "label": "R037 · CANDIDATE單格全身診斷／非正式成果",
+      "artifact_kind": "DIAGNOSTIC_FULLBODY_COMPOSITE",
+      "status": "DIAGNOSTIC_FULLBODY_VISUAL_SUPPORTED_GEOMETRY_UNKNOWN",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R037/WORKFLOW.md",
+      "models": {
+        "orchestrator": "root deterministic composition;existing Luna parents",
+        "image_model": null,
+        "note": "本輪0call；原始生成底層影像模型UNKNOWN。"
+      },
+      "directions": {
+        "SE": {
+          "status": "SINGLE_FRAME_DIAGNOSTIC",
+          "playback_allowed": false,
+          "frames": [
+            {
+              "id": "F03",
+              "duration_ms": 140,
+              "phase": "SE舉劍過頭／單格全身診斷",
+              "image": "../evidence/experiments/R037/composites/CANDIDATE.png",
+              "primary_label": "全身對照診斷／非正式成果",
+              "verdict": "DIAGNOSTIC_FULLBODY_VISUAL_SUPPORTED_GEOMETRY_UNKNOWN",
+              "source_only": false,
+              "note": "Astra單格未見B獨有斷接；共用cap紫邊／筆觸落差保留，定位與骨長UNKNOWN，正式採用0。",
+              "composition_record": "../evidence/experiments/R037/composites/CANDIDATE.json",
+              "layers": [
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back／診斷來源，非採用",
+                  "image": "../evidence/experiments/R037/layers/CANDIDATE/RIGHT-back1254.png",
+                  "sha256": "58306965b0cfdb4a622722ec9a08257fe29cccf958861e4e983ff405c6357416"
+                },
+                {
+                  "id": "BODY-cleared",
+                  "label": "BODY-cleared／診斷來源，非採用",
+                  "image": "../evidence/experiments/R037/inputs/BODY-cleared1254.png",
+                  "sha256": "6c30055cd4a63d896b956d63c5d0fd7c9990c45cfdab3eddca7dfbe4ba713445"
+                },
+                {
+                  "id": "SOCKET-below-sleeve",
+                  "label": "SOCKET-below-sleeve／診斷來源，非採用",
+                  "image": "../evidence/experiments/R037/inputs/SOCKET1254.png",
+                  "sha256": "9bbaa2aed132b8b548f3d128c3fa367a1c65a54b76a1e04cf66910f10ef95225"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front／診斷來源，非採用",
+                  "image": "../evidence/experiments/R037/layers/CANDIDATE/RIGHT-front1254.png",
+                  "sha256": "f81d752645e5cedbdf7859fe966714cb8c3314958016d433ad917e663b5bd3dd"
+                },
+                {
+                  "id": "PAULDRON-above-sleeve",
+                  "label": "PAULDRON-above-sleeve／診斷來源，非採用",
+                  "image": "../evidence/experiments/R037/inputs/PAULDRON1254.png",
+                  "sha256": "c926269fddeacc845ef27c7a1d40fd9052a260247ddc5d448abeb224656743d5"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R037-pair",
+                  "label": "同512畫布全身對照／固定地面線",
+                  "image": "../evidence/experiments/R037/previews/fullbody-pair-light.png"
+                },
+                {
+                  "id": "R037-dark",
+                  "label": "全身深底對照",
+                  "image": "../evidence/experiments/R037/previews/fullbody-pair-navy.png"
+                },
+                {
+                  "id": "R037-teal",
+                  "label": "全身青底對照",
+                  "image": "../evidence/experiments/R037/previews/fullbody-pair-teal.png"
+                },
+                {
+                  "id": "R037-shoulder",
+                  "label": "固定肩臂裁窗，2×",
+                  "image": "../evidence/experiments/R037/previews/shoulder-pair-fixed-crop.png"
+                },
+                {
+                  "id": "R037-grip",
+                  "label": "固定握持裁窗，2×",
+                  "image": "../evidence/experiments/R037/previews/grip-pair-fixed-crop.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R037/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/input-coordinate-proof.json",
+                  "path": "../evidence/experiments/R037/checks/input-coordinate-proof.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R037/checks/composition.json"
+                },
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R037/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R037/STATISTICS.md"
+                },
+                {
+                  "label": "完整父來源／complete-arm1024.png",
+                  "path": "../evidence/experiments/R037/inputs/complete-arm1024.png"
+                },
+                {
+                  "label": "完整父來源／complete-weapon1024.png",
+                  "path": "../evidence/experiments/R037/inputs/complete-weapon1024.png"
+                },
+                {
+                  "label": "候選局部窗／96",
+                  "path": "../evidence/experiments/R037/inputs/candidate-contact96.png"
+                }
+              ],
+              "diagnostic_only": true
+            }
+          ]
+        }
+      }
     }
   ],
   "review_readiness": {
