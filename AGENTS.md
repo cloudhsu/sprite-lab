@@ -1,0 +1,12 @@
+# Sprite Lab 工作規則
+
+先讀 [LAB_GOVERNANCE.md](LAB_GOVERNANCE.md) 與 [lab-registry.json](lab-registry.json)，目錄與系列大主題依 registry。各 Lab 方法及實驗契約另有適用範圍。
+
+- 按 Lab 保存 experiments 與 devlogs；跨方法比較歸 comparisons，共用來源歸 shared。
+- 凍結的 experiments/checkpoints/raw/歷史 receipt 不回寫；更正追加 amendment。不得靠換手、縮劍、逐格縮放或重新置中通過檢查。
+- 每步保存目的、輸入版本/hash、prompt、原圖、中間產物、輸出、原始檢查、改善／不足、決策與下一步。UNKNOWN 不算 PASS；AI 判讀不代替使用者接受。
+- 系列日誌各有獨立網頁；文章、Threads 主文和封面顯示 registry 的大主題，保留各篇子標題。發布狀態依使用者確認，不追蹤發布時間與連結。
+- 人手 TXT 是目前文案來源；重建不得覆寫未採納的作者修改。封存、提交、已發布和方法驗證是不同狀態。
+- 沿用既有 Luna／Astra 角色會話，不自行建立替代；原 generation-hold 和目的地保護繼續有效。
+- 優先用 Git diff 與來源 hash 核對變動；按實際變更執行必要檢查。新 Python 測試使用標準 unittest／pytest，不另建自製測試框架。
+- 快取與程序狀態不進版控；正式資料、失敗、日誌及可追溯收據需提交。提交與推送後讀回實際 ref／內容，據實說明未執行事項。

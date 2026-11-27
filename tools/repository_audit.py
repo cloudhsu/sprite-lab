@@ -17,7 +17,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 APP = ROOT / 'sprite-layer-lab'
-DIARY = ROOT / '實驗日誌_FB_Threads_20261126'
+DIARY = ROOT / 'sprite-layer-lab/devlogs/20261126-fb-threads'
 
 
 def git(*args: str) -> bytes:

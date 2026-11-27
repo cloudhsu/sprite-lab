@@ -10,5 +10,11 @@ export async function openPage(url){
  const target=await browser.call('Target.createTarget',{url});let metadata;
  for(let i=0;i<100;i++){const pages=await(await fetch('http://127.0.0.1:9228/json/list')).json();metadata=pages.find(p=>p.id===target.targetId);if(metadata)break;await new Promise(r=>setTimeout(r,20));}
  if(!metadata)throw Error('Owned page not found');const page=await connect(metadata.webSocketDebuggerUrl);
+ let ready=false;
+ for(let i=0;i<50;i++){
+  try{const r=await page.call('Runtime.evaluate',{expression:"document.readyState==='complete' && location.href!=='about:blank'",returnByValue:true});if(r.result?.value){ready=true;break;}}catch{}
+  await new Promise(r=>setTimeout(r,100));
+ }
+ if(!ready){page.ws.close();await browser.call('Target.closeTarget',{targetId:target.targetId});browser.ws.close();throw Error('Owned page did not finish loading');}
  return {call:page.call,close:async()=>{page.ws.close();await browser.call('Target.closeTarget',{targetId:target.targetId});browser.ws.close();}};
 }

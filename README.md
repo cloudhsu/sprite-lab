@@ -1,11 +1,22 @@
 # Sprite Lab
 
-白髮劍士的 2D 八方向分層精靈圖實驗。保存方法演化、提示詞、原始回圖、完整圖層、定位與遮擋配方、合成結果、逐格動畫、失敗案例、程式檢查與人工回饋。
+白髮劍士的 2D 精靈圖方法研究：分層生成、骨架引導整圖、解剖參考與跨方法比較。
+
+規範入口：[LAB_GOVERNANCE.md](LAB_GOVERNANCE.md) · [Lab 索引](lab-registry.json) · [工作規則](AGENTS.md) · [結構與遷移](docs/ARCHITECTURE_AND_FILE_MAP.md)。
+
+| 系列 | 實驗入口 | 獨立日誌網頁 |
+| --- | --- | --- |
+| 分圖層生成 | [layer](sprite-layer-lab/00_START_HERE.md) | [layer 日誌](sprite-layer-lab/devlogs/index.html) |
+| 骨架引導整圖 | [pose](sprite-pose-lab/00_START_HERE.md) | [pose 日誌](sprite-pose-lab/devlogs/index.html) |
+| 解剖結構與姿勢 | [anatomy](sprite-anatomy-lab/00_START_HERE.md) | [anatomy 日誌](sprite-anatomy-lab/devlogs/index.html) |
+| 方法比較 | [comparisons](comparisons/00_START_HERE.md) | [比較日誌](comparisons/devlogs/index.html) |
+
+各系列日誌網頁可直接用瀏覽器開啟。pose、anatomy 和 CMP001 目前只有初始結構，尚未執行新產圖或方法驗證；共用輸入見 [shared](shared/README.md)。L023～L033 為下一批選題位置。
 
 - [專案入口與目前狀態](sprite-layer-lab/00_START_HERE.md)
 - [實驗方法](sprite-layer-lab/METHOD.md)、[文件與證據治理](sprite-layer-lab/GOVERNANCE.md)
 - [實驗歷史](sprite-layer-lab/evidence/experiments/)、[後續補充與更正](sprite-layer-lab/evidence/amendments/)
-- [Facebook／Threads 日誌預覽](實驗日誌_FB_Threads_20261126/index.html)：22 個主題，每個主題一份 TXT、六張 PNG。[發布紀錄](實驗日誌_FB_Threads_20261126/發布紀錄.md)：01～06 的 Facebook、Threads 均已發布，還有 16 篇草稿；不記錄發布時間與貼文連結。
+- [Facebook／Threads 日誌預覽](sprite-layer-lab/devlogs/20261126-fb-threads/index.html)：22 個主題，每個主題一份 TXT、六張 PNG。[發布紀錄](sprite-layer-lab/devlogs/20261126-fb-threads/發布紀錄.md)：01～06 的 Facebook、Threads 均已發布，還有 16 篇草稿；不記錄發布時間與貼文連結。全部本機素材採統一系列主題，與線上貼文修訂分開。
 - [後續研究與日誌規劃](docs/後續研究與日誌規劃.md)：分層效益、檢查漏報、遊戲尺寸、動作擴充，以及現有素材可寫的題目。
 - [Git 納管與目錄更名紀錄](docs/repository-management.md)
 

@@ -1,0 +1,38 @@
+{
+  "id": "MLAB-001-CHECK",
+  "checked_at_utc": "2026-11-27T06:40:53.099360+00:00",
+  "status": "PASS",
+  "source_before_commit": "bdb93392bff479dbd879687eda45f4c03aa39503",
+  "moved_files_byte_equal_before_format": 160,
+  "post_bodies_and_hashtags_preserved": 22,
+  "covers_rebuilt_with_series_heading": 22,
+  "other_PNG_byte_equal": 110,
+  "published_topics_unchanged": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "new_AI_image_calls": 0,
+  "new_labs_generated_images": 0,
+  "native_HTML_card_render": true,
+  "visual_spotcheck": [
+    "cover 01",
+    "cover 22"
+  ],
+  "all_22_cover_layout_overflow": false,
+  "issues_and_rechecks": [
+    {
+      "issue": "QA browser not yet listening on first immediate attempt",
+      "fix": "Probe endpoint readiness before retry",
+      "result": "PASS"
+    },
+    {
+      "issue": "Fresh diary page inspected before navigation completed",
+      "fix": "Wait for document ready state in owned CDP tab",
+      "result": "PASS"
+    }
+  ]
+}

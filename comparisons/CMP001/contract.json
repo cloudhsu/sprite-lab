@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "experiment_id": "CMP001",
+  "status": "DRAFT_NOT_EXECUTABLE",
+  "groups": [
+    {
+      "id": "L0",
+      "lab_id": "layer",
+      "guide": "3D_COLOR",
+      "output": "LAYERED"
+    },
+    {
+      "id": "P0",
+      "lab_id": "pose",
+      "guide": "3D_COLOR",
+      "output": "WHOLE_CHARACTER"
+    },
+    {
+      "id": "P1",
+      "lab_id": "pose",
+      "guide": "SKELETON",
+      "output": "WHOLE_CHARACTER"
+    },
+    {
+      "id": "P2",
+      "lab_id": "pose",
+      "guide": "SKELETON_AND_ANATOMY",
+      "output": "WHOLE_CHARACTER"
+    }
+  ],
+  "directions": [
+    "NW",
+    "SE"
+  ],
+  "frames": [
+    "F01",
+    "F03",
+    "F05"
+  ],
+  "repetitions": 2,
+  "planned_complete_candidates": 48,
+  "actual_image_calls": 0,
+  "input_artifacts": [],
+  "thresholds": null,
+  "retry_policy": null,
+  "not_ready_reason": "Inputs, thresholds and call budgets must be frozen before running."
+}
