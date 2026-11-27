@@ -1,0 +1,1114 @@
+{
+  "id": "DEVLOG-20261127-LAYER",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "status": "DRAFT_NEW_COPY",
+  "new_sprite_image_calls": 0,
+  "new_AI_concept_calls": 0,
+  "style_basis": "Existing project FB/Threads drafts and owner edits; no claim of retrieved personal-style match.",
+  "roles": {
+    "writing_and_card_layout": "root assistant",
+    "original_sprite_calls": "existing Luna role, per historical evidence",
+    "historical_art_reviews": "existing Astra records; not a new editorial approval"
+  },
+  "independent_editorial_review": "ASTRA_A01_AND_TARGETED_A02_REVIEWED_DRAFT",
+  "sources": {
+    "sprite-layer-lab/evidence/experiments/R014/composites/R014-V007/NW-F03.png": "253628d20e8b285e09fdb66f94e11422bafe8ab91eb1c877e5d1544575a05b14",
+    "sprite-layer-lab/evidence/experiments/R014/composites/R014-V007/NW-F05.png": "978f5bdbdd6f636d5373c83084cc33915914d67237794a704d5c608312bd9762",
+    "sprite-layer-lab/evidence/experiments/R014/composites/R014-V007/NW-F07.png": "39844c0f619a24984dd00efdbb9925ab289623172ae87ac55215a7e4187ad7e7",
+    "sprite-layer-lab/action-timeline.json": "7d99b9f04024b0f5c41982559949e2b5a7d85e30cf2520eacb696d355e2c78c7",
+    "sprite-layer-lab/evidence/experiments/R014/ASSESSMENT.md": "5959d6c0517b3a156418df12cd39c037ae36986e9dcc6498c6af4ca6d139d9a3",
+    "sprite-layer-lab/evidence/experiments/R014/composites/R014-V007/NW-F01.png": "d9b1671e86b0644779aef9384f539feba0312bc12dd09572fddbbcfba57f2515",
+    "sprite-layer-lab/evidence/experiments/R014/composites/R014-V007/NW-F08.png": "d9b1671e86b0644779aef9384f539feba0312bc12dd09572fddbbcfba57f2515",
+    "sprite-layer-lab/evidence/experiments/R016/STATISTICS.md": "25266b03c0f91580bdc51b3132c6f40eed722ad7d35d39a87adb7b1bbf7d4afd",
+    "sprite-layer-lab/evidence/experiments/R016/ASSESSMENT.md": "1449cfe7fe220dd7e011e1e66850c460f0d8177766ca95af80248cd16f0d4ce6",
+    "sprite-layer-lab/evidence/experiments/R004/variants/V05/renders/NW/F05/complete-right-arm-sword.png": "e7ac998596a6eb9baffe57e9b52d3573c10ab7f436e165d5d3bf1e5ed5746143",
+    "sprite-layer-lab/evidence/experiments/R004/variants/V05/renders/SE/F05/complete-right-arm-sword.png": "3c195fb14ee0e9d986a73914ccb5124325758279c0520af9b68b2f9c6e048d44",
+    "sprite-layer-lab/METHOD.md": "dad7a0d9daa7a715a4bd6e9c3309f98eb6a20fb9f1dbf2b9c169b5c9b33b474d",
+    "sprite-layer-lab/ANIMATION_REVIEW.md": "dbd6ed274caf3872379530c76b32b82276b0bdccb055cdf2640b08fb8afbcea2",
+    "sprite-layer-lab/ACTION_PRODUCTION_PLAN.md": "44779f3511352bfa1adcb94df7aabd4ce73f7c6f9cde81742d14e88e1ec770fd",
+    "sprite-layer-lab/evidence/experiments/R015/composites/R015-V001/SE-F03.png": "2a3bb9570a5992aefcda743f6c78c249fe49940a8bb48937b0524633390759c5",
+    "sprite-layer-lab/evidence/experiments/R016/composites/R016-V002/SE-F03.png": "77f61d9022cbae5bba7fe725ae80fcd96ceb867eceab254fd5f2fa121e332b55",
+    "sprite-layer-lab/evidence/experiments/R016/outcome.json": "73c0b11a5c6a3545fdf34f3ef8780fec4ba6336e8251c6c550dc44cb2767e099",
+    "sprite-layer-lab/evidence/experiments/R016/WORKFLOW.md": "3cedafbd9af1204fd3d60d5dd54aaa12dc24aa30d8188bf73fc476b87db171cd",
+    "sprite-layer-lab/evidence/experiments/R016/checks/N-NW-raw-delivery-recovery.json": "2bf96788b3f99634e79403261f2cda5fa8b5f1f29fe3e8eb42cb027c52b97a31",
+    "sprite-layer-lab/evidence/experiments/R016/checks/final-call-provenance.json": "f8fec001f456775b2e1c89f6391ee9296fa67bad4e943eeca40b2305e82e23cb",
+    "sprite-layer-lab/actors.json": "ec1856b7f4604b5734ea74a10ec94e4eeff1a6c29a0a1ea9409596e66547f320",
+    "sprite-layer-lab/GOVERNANCE.md": "6ed39c5afbaa2b14df5cbc5a562b5ed64f73ba97fa95cecbf40cac41857577f0",
+    "sprite-layer-lab/evidence/experiments/R016/composites/R016-V002/NW-F05.png": "0f0f83cbf8ba931f891229e93fe1373f20e8e42dce6a5c0c275f063456b9a281",
+    "sprite-layer-lab/evidence/publications/DEVLOG-20261126/assets/xray-NW-F05.png": "2795843deeba24b44ab59e1e09301411ee576c2023ff40398bca9b1218ae3aa4",
+    "sprite-layer-lab/evidence/experiments/R016/composites/R016-V002/N-F01.png": "d0aeb8b9871c9c6219104d4d718094f1f2b6e7916a00829d33889bb1afc8d014",
+    "sprite-layer-lab/evidence/experiments/R016/exports/R016-V002/N-spritesheet-4x2.png": "e235178bc35faa878cfb646c57b40be87dabc3a960704a3ae34fbb9c280e23bd",
+    "sprite-layer-lab/evidence/experiments/R016/exports/R016-V002/atlas.json": "b56882298a3abbfaf8f8fe69479e0112f7fe78dfa1dc1b1c81be416423779022",
+    "sprite-layer-lab/evidence/publications/DEVLOG-20261126/authored-text-baseline.json": "529e98a43374826f3502854a517beabd1a69314de91e55da038a485bfd155f06",
+    "sprite-layer-lab/evidence/publications/DEVLOG-20261126/progress-through-06-check.json": "799ec2e3d97bacc9e7e0d8e0683c19448d0ff13b529c4d3969b20b7b5084aa99",
+    "docs/migrations/MLAB-001/before.json": "46e53a71f3479a829844c016825461bc697a32f391f067b19e9458b724e4b590",
+    "docs/repository-import-20261126/audit.json": "f764ea49fde85543f6b1762f11418c5d8e6daf62aa8de9a600a4a22bba71c2f0",
+    "docs/repository-management.md": "53a4fd9a379d39bedf5808b8ae8420b07b8151e2268c237e3945b397b747ff24",
+    "sprite-layer-lab/evidence/publications/DEVLOG-20261126/assets/perspective-concept.png": "30e306a052e72829855cc7fbe23c0c435766499652cfd142fa1ac4d2ccfc51e4",
+    "sprite-layer-lab/evidence/publications/DEVLOG-20261126/assets/layers-concept.png": "311cddf1187d0bcd204709481eb7930e29f4b6d2ae1638390915eb128a3961ae",
+    "sprite-layer-lab/evidence/publications/DEVLOG-20261126/assets/inspection-concept.png": "ad28282eb82dff9f4274326ac598a9e9590edcc6d9f9347943592fa59ad235ed",
+    "sprite-layer-lab/evidence/publications/DEVLOG-20261126/assets/records-concept.png": "8963e43ae79d74f48f34b015641fb2c885e0e54b34b04e3382946cf0484b7a06"
+  },
+  "stories": [
+    {
+      "number": 23,
+      "post_id": "L023",
+      "lab_id": "layer",
+      "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+      "title": "八格動畫為什麼不是每格播一樣久",
+      "folder": "devlogs/L023_八格動畫為什麼不是每格播一樣久",
+      "status": "draft",
+      "production": "COPY_READY_IMAGES_PENDING",
+      "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n八格動畫為什麼不是每格播一樣久\n\n把揮劍拆成八格之後，還有一件事要決定：每格停多久。\n\n這次和 AI 做的試作，整段是 745 毫秒。舉劍過頭保留 140 毫秒，往前啟斬與主斬各是 65 毫秒。圖的張數相同，播放時間的安排，仍會影響準備、出力和收勢怎麼被看見。\n\n我把每格要做的事放在共同時間表裡，讓八個方向沿用同一串相位。這樣看不同面向時，比較的才是同一次揮劍，而不是每個方向各自猜一套節奏。\n\n不過，時間表存在不代表節奏已經最好。目前的連播仍有回收偏急等問題。要調整，就得把改了哪格、前後時間和實際播放一起留下來，不能只換一張比較好看的靜態圖。\n\n後面如果比較六格和八格，我也會先固定整段時長，再看動作差異。否則一段播得比較慢，很容易被誤以為只是格數比較多就更順。\n\n目前有的是這一套試作安排，還沒有等速與不等速播放的正式盲測結果。先把節奏說清楚，才知道下一次究竟在改什麼。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #角色動畫 #Claude #Codex #AI協作 #AIAgent",
+      "threads": [
+        "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n八格動畫為什麼不是每格播一樣久\n\n和 AI 做八格揮劍時，我也把每格的播放時間分開。現在整段 745 毫秒，舉劍過頭停 140 毫秒，啟斬與主斬各 65 毫秒；八格並不是平均分配。",
+        "2/3 八個方向用同一串相位和時間，才方便比較面向改變後的動作。之後若比六格和八格，也要先固定總時長，不能把慢播當成格數效果。",
+        "3/3 現在回收仍有偏急的問題，這組時間不是已證明的最佳答案。時間表和實際連播都要留，下一次才有依據調整。 #角色動畫"
+      ],
+      "published_platforms": [],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R014/composites/R014-V007/NW-F03.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R014-V007",
+          "direction": "NW",
+          "frame": "F03"
+        },
+        {
+          "path": "evidence/experiments/R014/composites/R014-V007/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R014-V007",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R014/composites/R014-V007/NW-F07.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R014-V007",
+          "direction": "NW",
+          "frame": "F07"
+        }
+      ],
+      "counts": {
+        "facebook_characters": 464,
+        "threads_characters": [
+          114,
+          63,
+          59
+        ]
+      },
+      "tag": "角色動畫",
+      "concept": "perspective",
+      "problem": "八張圖都有了，準備與出劍的節奏仍要安排。",
+      "change": "共用相位時間表，讓不同方向播放同一次動作。",
+      "remaining": "回收偏急仍待修；尚未完成等速與不等速的正式比較。",
+      "steps": [
+        [
+          "先定動作相位",
+          "站姿、蓄力、主斬與回收各有目的。"
+        ],
+        [
+          "保存每格時長",
+          "八方向沿用同一套時間。"
+        ],
+        [
+          "連播再找問題",
+          "改時間後重新看動作與首尾。"
+        ]
+      ],
+      "lesson": [
+        "格數和節奏分開看。",
+        "比較格數時固定總時長。",
+        "時間表不能代替觀看。"
+      ],
+      "pair_labels": [
+        "舉劍過頭的試作相位",
+        "主斬的試作相位"
+      ],
+      "result_rows": [
+        [
+          "整段",
+          "745 毫秒"
+        ],
+        [
+          "舉劍過頭",
+          "140 毫秒"
+        ],
+        [
+          "啟斬／主斬",
+          "各 65 毫秒"
+        ],
+        [
+          "比較狀態",
+          "未作等速盲測"
+        ]
+      ],
+      "sources": [
+        "action-timeline.json",
+        "evidence/experiments/R014/ASSESSMENT.md"
+      ]
+    },
+    {
+      "number": 24,
+      "post_id": "L024",
+      "lab_id": "layer",
+      "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+      "title": "八格不一定要八張新圖",
+      "folder": "devlogs/L024_八格不一定要八張新圖",
+      "status": "draft",
+      "production": "COPY_READY_IMAGES_PENDING",
+      "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n八格不一定要八張新圖\n\n八格動畫，不一定要為八格各產一張全新的圖。\n\n這次和 AI 做揮劍，最後回到站姿的那格，明確重用第一格。首尾是同一張，就能先排除這個接點因為重新產圖而出現的幾何差異。\n\n還有一個比較細的例子：左上方向的隨揮，沿用前一格已經踩穩的身體、空手和雙靴，再換上下一格的完整右臂與劍。這樣保住了前腳落點，以及先前處理過的部位，不必每次都重畫整個人。\n\n但重用也有代價。那次身體停留，省略了原本很小的軀幹傾斜；護手和另一邊護臂靠近，後面接回收也仍然偏急。不是把畫面接起來，就代表動作已經自然。\n\n所以我想留下的不是「少產幾張就成功」這種結論，而是這一格重用了哪個部位、保住什麼、又犧牲什麼。這些都要跟真正的連播一起看。\n\n分圖層讓這種選擇做得到。要不要採用，最後還是看整段動作，而不是只看節省了幾次呼叫。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #分層動畫 #Claude #Codex #AI協作 #AIAgent",
+      "threads": [
+        "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n八格不一定要八張新圖\n\n和 AI 做八格揮劍，有些格不必整個重產。回站姿那格直接重用第一格；左上隨揮也試過沿用身體、空手和雙靴，再換上完整右臂與劍。",
+        "2/3 身體沿用後，前腳、空手和鞋子比較容易維持。但也省去一點軀幹變化，護手靠近另一隻手，接回收仍偏急。重用是有代價的選擇。",
+        "3/3 我會把重用了哪層、保住什麼和剩下問題一起記。少產圖和動作自然，仍然要分開判斷。 #分層動畫"
+      ],
+      "published_platforms": [],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R014/composites/R014-V007/NW-F01.png",
+          "kind": "EXPERIMENT_IMAGE"
+        },
+        {
+          "path": "evidence/experiments/R014/composites/R014-V007/NW-F08.png",
+          "kind": "EXPERIMENT_IMAGE"
+        }
+      ],
+      "counts": {
+        "facebook_characters": 433,
+        "threads_characters": [
+          98,
+          62,
+          49
+        ]
+      },
+      "tag": "分層動畫",
+      "concept": "layers",
+      "problem": "部件可以重用，但停住身體也可能少掉動作。",
+      "change": "隨揮沿用身體、空手和雙靴，換上完整右臂與劍。",
+      "remaining": "回收偏急、護手接近空手及軀幹變化仍須看連播。",
+      "steps": [
+        [
+          "標記重用來源",
+          "首尾共用，或只沿用某個部位。"
+        ],
+        [
+          "保留完整配方",
+          "列出新產與沿用的圖層。"
+        ],
+        [
+          "比較連播代價",
+          "確認省下的動作是否可接受。"
+        ]
+      ],
+      "lesson": [
+        "重用範圍要明說。",
+        "少產圖不代表動作更自然。",
+        "把省略的變化也留下來。"
+      ],
+      "pair_labels": [
+        "起始站姿的真實試作",
+        "回站姿重用同一張"
+      ],
+      "result_rows": [
+        [
+          "首尾",
+          "同一張來源"
+        ],
+        [
+          "隨揮",
+          "沿用身體，換完整右臂與劍"
+        ],
+        [
+          "保住",
+          "前腳、空手與雙靴"
+        ],
+        [
+          "保留問題",
+          "軀幹變化與回收節奏"
+        ]
+      ],
+      "sources": [
+        "evidence/experiments/R014/ASSESSMENT.md",
+        "evidence/experiments/R016/STATISTICS.md"
+      ]
+    },
+    {
+      "number": 25,
+      "post_id": "L025",
+      "lab_id": "layer",
+      "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+      "title": "背景去掉了為什麼邊緣還會髒",
+      "folder": "devlogs/L025_背景去掉了為什麼邊緣還會髒",
+      "status": "draft",
+      "production": "COPY_READY_IMAGES_PENDING",
+      "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n背景去掉了為什麼邊緣還會髒\n\n把背景去掉，和把邊緣處理乾淨，是兩件要分開看的工作。\n\n這次和 AI 做精靈圖，有些來源用洋紅色身體作上下文，目的是提供角色比例參考。拆出部件後，邊緣卻留下了殘紫。\n\n問題是，不能看到紫色就全部刪掉。紀錄裡有真正部件邊緣的污染點；那裡同時包含輪廓和半透明過渡，過度清理也可能把本來需要保留的邊一起吃掉。\n\n所以去底的處理、遮罩、原始來源和最後合成都要保留。看見怪邊時，才能回頭分清楚是底色污染、原本的墨線，還是合成後才出現的接痕。\n\n後續檢查仍留下邊緣旗標，並沒有因為圖片已經透明，就把它算成全部乾淨。檢查程式提醒的是值得看哪裡，接下來還需要看實際像素。\n\n這件事讓我更在意部件拆開後的品質。背景可以很快消失，真正的輪廓卻不能跟著一起消失。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #遊戲美術 #Claude #Codex #AI協作 #AIAgent",
+      "threads": [
+        "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n背景去掉了為什麼邊緣還會髒\n\n和 AI 做分層人物時，我們用洋紅色身體作角色比例參考，拆出部件後也留下殘紫。參考不保證比例正確，圖片透明了，也不代表邊緣已乾淨。",
+        "2/3 有些污染就在真部件邊。若只按顏色全部刪掉，輪廓和半透明過渡也可能一起受損，所以原圖、去底處理、遮罩和合成都要留。",
+        "3/3 目前邊緣旗標仍保留，沒有把透明 PNG 當成清理完成。程式能指出值得看的位置，最後還是得看真實像素。 #遊戲美術"
+      ],
+      "published_platforms": [],
+      "evidence": [],
+      "counts": {
+        "facebook_characters": 410,
+        "threads_characters": [
+          104,
+          60,
+          60
+        ]
+      },
+      "tag": "遊戲美術",
+      "concept": "inspection",
+      "problem": "背景移除了，半透明邊緣仍可能留著底色。",
+      "change": "原圖、遮罩與合成分開保存，逐項看污染。",
+      "remaining": "殘邊旗標仍保留；不是所有透明像素都能直接刪。",
+      "steps": [
+        [
+          "先看原始來源",
+          "辨認背景、輪廓與混色區。"
+        ],
+        [
+          "保留處理遮罩",
+          "能追查哪一步移除了像素。"
+        ],
+        [
+          "回到成圖看邊",
+          "旗標與實際輪廓一起判讀。"
+        ]
+      ],
+      "lesson": [
+        "透明不等於乾淨。",
+        "不要只按顏色刪像素。",
+        "原始邊緣必須能追回。"
+      ],
+      "comparison_rows": [
+        [
+          "只看去背",
+          "看見透明背景"
+        ],
+        [
+          "再看輪廓",
+          "檢查殘紫與半透明邊"
+        ],
+        [
+          "保留來源",
+          "避免清理後找不到原像素"
+        ]
+      ],
+      "result_rows": [
+        [
+          "已觀察",
+          "殘紫與部件邊污染"
+        ],
+        [
+          "保留資料",
+          "原圖、遮罩、合成"
+        ],
+        [
+          "檢查狀態",
+          "邊緣旗標仍 REVIEW"
+        ],
+        [
+          "未宣稱",
+          "全部殘邊已修乾淨"
+        ]
+      ],
+      "sources": [
+        "evidence/experiments/R014/ASSESSMENT.md",
+        "evidence/experiments/R016/ASSESSMENT.md"
+      ],
+      "problem_boxes": [
+        [
+          "上下文",
+          "洋紅色身體作比例參考"
+        ],
+        [
+          "拆出來源",
+          "部件邊可能留下殘紫"
+        ],
+        [
+          "判讀",
+          "背景與真正輪廓分開看"
+        ]
+      ]
+    },
+    {
+      "number": 26,
+      "post_id": "L026",
+      "lab_id": "layer",
+      "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+      "title": "持劍手與劍柄軸線要分開檢查",
+      "folder": "devlogs/L026_持劍手與劍柄軸線要分開檢查",
+      "status": "draft",
+      "production": "COPY_READY_IMAGES_PENDING",
+      "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n持劍手與劍柄軸線要分開檢查\n\n和 AI 做持劍角色時，即使某張看起來像右手握劍，也還要問：劍是不是接得合理。\n\n手別、握點，以及劍刃和劍柄的軸線，不能只用一個「拿劍正確」帶過。完整來源裡要看得到手臂與武器，才能分辨是握點偏了、柄軸不連續，還是身體把其中一段遮住。\n\n我們保留了三維導引的完整手劍，也保留真正的二維人物來源。前者提供姿勢和長度基準，後者才是最後拿來合成的像素；導引筆直，不能代替人物圖也筆直。\n\n尤其斜側面會縮短投影，劍又可能被身體擋住。不能因為畫面只剩短短一截，就要求模型把整把劍改短，或把正確遮住的部分硬畫到身體前面。\n\n目前刃柄軸與握持相關的限制仍有待檢視，沒有完成所有影格的校正結論。把這幾項分開列出，至少能讓下一次修正對準真正的問題。\n\n人物拿著武器，不只是把一把劍放到手邊；手、柄、刃和遮擋的關係，都需要一起成立。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+      "threads": [
+        "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n持劍手與劍柄軸線要分開檢查\n\n和 AI 做劍士，要分別查持劍手別、握點、刃柄軸線和遮擋。不能只因某一項看起來合理，就把整組當成「拿劍正確」。",
+        "2/3 三維導引提供姿勢基準，真正二維來源才是合成像素。斜側面會縮短投影，身體也可能擋住劍；不能因此把整把劍改短。",
+        "3/3 目前相關限制仍待檢視，沒有宣稱全部校正完成。先把手、柄、刃和遮擋的檢查拆清楚，再決定要修哪裡。 #精靈圖"
+      ],
+      "published_platforms": [],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R004/variants/V05/renders/NW/F05/complete-right-arm-sword.png",
+          "kind": "GEOMETRY_GUIDE",
+          "label": "完整右臂與劍／無遮擋",
+          "source_version": "R004-G3D-V05",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/experiments/R004/variants/V05/renders/SE/F05/complete-right-arm-sword.png",
+          "kind": "GEOMETRY_GUIDE",
+          "label": "完整右臂與劍／無遮擋",
+          "source_version": "R004-G3D-V05",
+          "direction": "SE",
+          "frame": "F05"
+        }
+      ],
+      "counts": {
+        "facebook_characters": 444,
+        "threads_characters": [
+          94,
+          57,
+          56
+        ]
+      },
+      "tag": "精靈圖",
+      "concept": "perspective",
+      "problem": "持劍手別、握點與刃柄軸是不同檢查項目。",
+      "change": "用完整手劍來源，分別核對握持與遮擋。",
+      "remaining": "導引不是實圖驗收；刃柄相關限制仍待檢視。",
+      "steps": [
+        [
+          "保留完整武器",
+          "遮住前仍能檢查來源長度。"
+        ],
+        [
+          "分開看握點與軸線",
+          "不用手別通過代替其他項目。"
+        ],
+        [
+          "依視角合成",
+          "投影縮短與畫短分開判讀。"
+        ]
+      ],
+      "lesson": [
+        "手別、握點、軸線分開看。",
+        "被遮住不等於應該縮短。",
+        "量真正輸出的二維圖。"
+      ],
+      "pair_labels": [
+        "左上角度的完整手劍導引",
+        "右下角度的完整手劍導引"
+      ],
+      "result_rows": [
+        [
+          "共同基準",
+          "完整手臂與劍"
+        ],
+        [
+          "實際判讀",
+          "握點、刃柄軸、遮擋"
+        ],
+        [
+          "未知範圍",
+          "不可見部分不猜通過"
+        ],
+        [
+          "目前狀態",
+          "仍有 REVIEW 項目"
+        ]
+      ],
+      "sources": [
+        "METHOD.md",
+        "ANIMATION_REVIEW.md",
+        "ACTION_PRODUCTION_PLAN.md"
+      ]
+    },
+    {
+      "number": 27,
+      "post_id": "L027",
+      "lab_id": "layer",
+      "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+      "title": "只修肩甲怎麼證明其他地方沒變",
+      "folder": "devlogs/L027_只修肩甲怎麼證明其他地方沒變",
+      "status": "draft",
+      "production": "COPY_READY_IMAGES_PENDING",
+      "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n只修肩甲怎麼證明其他地方沒變\n\n修一塊肩甲，我也想知道：其他地方有沒有被一起改掉？\n\n這次和 AI 調整肩臂接合，問題不只有新甲片放在哪裡。清掉舊甲、補回衣料時，也曾出現挖掉背部或留下尖布角的情況。局部修圖，影響未必只停在眼睛看到的那個小區塊。\n\n流程裡因此保留了修補遮罩和原始配方，合成後再比對區域外的像素。原本沒有要修的兩個方向，也保留原圖，確認沒有被這次肩甲處理帶動。\n\n這輪六個方向、四十八格是修圖範圍，另外十六格保留。這是製作清單，不是四十八次人工驗收，也不是說改過的每個肩膀都已經正確。\n\n區外像素相同，能支持的是改動有守住範圍。區內的新肩甲仍可能錯側、雙邊或接痕不自然，所以最後還是要看原生圖與連播。\n\n我希望每次修正都能說清楚改了什麼、沒改什麼，以及新問題在哪裡。這樣局部改善，才不會在下一版變成另一個找不到來源的差異。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #角色美術 #Claude #Codex #AI協作 #AIAgent",
+      "threads": [
+        "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n只修肩甲怎麼證明其他地方沒變\n\n和 AI 修肩甲時，我也要確認其他部位沒被帶動。清舊甲、補衣料曾造成缺口和尖角，所以修補範圍與區外像素都要查。",
+        "2/3 這輪修六向四十八格，另十六格保留原圖。這是製作範圍，不是四十八次人工驗收；區外沒變，也不能證明區內甲片畫對。",
+        "3/3 遮罩、來源和原生圖一起留，才能追問這次到底改了哪裡。局部接合有改善，雙邊與墨線等問題仍待修。 #角色美術"
+      ],
+      "published_platforms": [],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R015/composites/R015-V001/SE-F03.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R015-V001",
+          "direction": "SE",
+          "frame": "F03"
+        },
+        {
+          "path": "evidence/experiments/R016/composites/R016-V002/SE-F03.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R016-V002",
+          "direction": "SE",
+          "frame": "F03"
+        }
+      ],
+      "counts": {
+        "facebook_characters": 443,
+        "threads_characters": [
+          95,
+          58,
+          56
+        ]
+      },
+      "tag": "角色美術",
+      "concept": "layers",
+      "problem": "修補肩甲時，衣料與原本不該動的區域也可能受影響。",
+      "change": "保存修補範圍，核對區外像素與保留方向。",
+      "remaining": "區外沒變只支持改動範圍；區內美術仍需另看。",
+      "steps": [
+        [
+          "保存原圖和遮罩",
+          "明確標出這次允許修改的位置。"
+        ],
+        [
+          "核對區外像素",
+          "檢查未修部位是否被帶動。"
+        ],
+        [
+          "再看新接合",
+          "正確範圍也可能畫出錯誤甲片。"
+        ]
+      ],
+      "lesson": [
+        "範圍和品質分開驗。",
+        "保留方向要真的保留。",
+        "修補仍要回到原圖看。"
+      ],
+      "pair_labels": [
+        "修正前｜同座標肩袖放大",
+        "新增肩甲後｜同座標肩袖放大"
+      ],
+      "focus_box": [
+        423,
+        443,
+        260,
+        260
+      ],
+      "result_rows": [
+        [
+          "修補清單",
+          "六方向／48 格"
+        ],
+        [
+          "保留清單",
+          "兩方向／16 格"
+        ],
+        [
+          "區外檢查",
+          "原有部位的像素比對"
+        ],
+        [
+          "保留限制",
+          "區內雙邊與接痕待修"
+        ]
+      ],
+      "sources": [
+        "evidence/experiments/R016/ASSESSMENT.md",
+        "evidence/experiments/R016/outcome.json",
+        "evidence/experiments/R016/WORKFLOW.md"
+      ]
+    },
+    {
+      "number": 28,
+      "post_id": "L028",
+      "lab_id": "layer",
+      "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+      "title": "圖片存錯位置如何追回同一張",
+      "folder": "devlogs/L028_圖片存錯位置如何追回同一張",
+      "status": "draft",
+      "production": "COPY_READY_IMAGES_PENDING",
+      "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n圖片存錯位置如何追回同一張\n\n產圖工具回了圖，指定的位置卻沒有那張檔案，這時候該不該直接再產一次？\n\n這次 AI 協作真的遇到一次：西北方向的產物被寫到前一次北方向的位置。若只看預定檔案是否存在，會看到一次交付失敗；但它不等於模型沒有產圖。\n\n處理時先保留被覆寫的內容，再沿著當次回應留下的原始產物查回去，分別恢復北和西北方向的來源，並核對內容雜湊。不是從一堆「最新圖片」裡挑一張看起來像的來補。\n\n這次沒有為了這個事故再呼叫產圖。原本的執行紀錄也沒有改成好像從沒出錯，而是另補恢復紀錄，讓後來還能看見哪一步交付出了問題。\n\n所以我會把有沒有回圖、檔案有沒有正確交付，以及人物畫得對不對分開記。前一種問題若靠重新生成蓋過去，後面就很難分清楚到底花了幾次、用了哪張。\n\n這是素材管理的一次補課：能取回圖片還不夠，還要知道它確實屬於哪一次呼叫。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #實驗紀錄 #Claude #Codex #AI協作 #AIAgent",
+      "threads": [
+        "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n圖片存錯位置如何追回同一張\n\nAI 回了圖，指定位置卻沒檔案，未必是模型沒生成。這次西北方向產物誤寫到前一次北方向的位置，先出問題的是交付。",
+        "2/3 我們保留被覆寫內容，從當次回應的原始產物恢復兩份來源，再核對雜湊；沒有從「最新圖片」裡猜，也沒有為此重產。",
+        "3/3 原失敗紀錄保留，恢復另記。有沒有回圖、交付正不正確、人物畫沒畫對，三種帳要分開。 #實驗紀錄"
+      ],
+      "published_platforms": [],
+      "evidence": [],
+      "counts": {
+        "facebook_characters": 445,
+        "threads_characters": [
+          94,
+          57,
+          50
+        ]
+      },
+      "tag": "實驗紀錄",
+      "concept": "records",
+      "problem": "模型有回圖，交付位置卻錯了。",
+      "change": "從當次原始產物恢復來源，並核對內容身分。",
+      "remaining": "恢復檔案不等於美術通過；原交付錯誤仍保留。",
+      "steps": [
+        [
+          "先保留現況",
+          "把被覆寫的內容也保存。"
+        ],
+        [
+          "追當次原始產物",
+          "只取可對應這次呼叫的來源。"
+        ],
+        [
+          "核對後追加更正",
+          "恢復正確位置，不抹掉舊失敗。"
+        ]
+      ],
+      "lesson": [
+        "回圖和交付分開計。",
+        "不要用最新檔名猜來源。",
+        "更正追加，不改寫歷史。"
+      ],
+      "problem_boxes": [
+        [
+          "工具結果",
+          "當次原圖已存在"
+        ],
+        [
+          "交付問題",
+          "西北來源寫到北方向位置"
+        ],
+        [
+          "處理方式",
+          "保留現況，追查精確來源"
+        ]
+      ],
+      "comparison_rows": [
+        [
+          "重新產一張",
+          "會新增呼叫與不同產物"
+        ],
+        [
+          "追回當次來源",
+          "才能保住原呼叫的身分"
+        ],
+        [
+          "本次實際處理",
+          "恢復兩份原圖，未重產"
+        ]
+      ],
+      "result_rows": [
+        [
+          "事故類型",
+          "輸出目的地錯誤"
+        ],
+        [
+          "取回依據",
+          "當次產物與雜湊"
+        ],
+        [
+          "新增產圖",
+          "本次恢復為 0 次"
+        ],
+        [
+          "原始紀錄",
+          "保留失敗，追加恢復收據"
+        ]
+      ],
+      "sources": [
+        "evidence/experiments/R016/checks/N-NW-raw-delivery-recovery.json",
+        "evidence/experiments/R016/checks/final-call-provenance.json"
+      ]
+    },
+    {
+      "number": 29,
+      "post_id": "L029",
+      "lab_id": "layer",
+      "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+      "title": "不知道的產圖模型資訊怎麼記",
+      "folder": "devlogs/L029_不知道的產圖模型資訊怎麼記",
+      "status": "draft",
+      "production": "COPY_READY_IMAGES_PENDING",
+      "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n不知道的產圖模型資訊怎麼記\n\n我先前問過，這些精靈圖到底是用哪個模型畫的。整理 AI 協作紀錄時，才需要把這個問題拆得更清楚。\n\n負責執行產圖的代理、我們要求它使用的模型名稱、真正呼叫的產圖工具，以及工具背後的影像模型，是不同欄位。只知道代理叫什麼，還不足以回答最後那一項。\n\n目前這個專案能記下執行角色、要求的模型和工具，也保留每次回應與來源。底層影像模型沒有在可見資料中暴露，就照實記未知，沒有從名字或畫風猜一個填進去。\n\n這樣做不是為了讓紀錄顯得複雜，而是之後比較方法時，得知道哪些條件真的相同、哪些根本無法確認。否則只是看到相同檔名，就可能把不同批次當成同一條件。\n\n對我來說，可追溯不等於什麼都知道。知道的部分寫清楚，看不到的部分留出界線，下一次討論結果時才不會從一開始就認錯了對象。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #Claude #Codex #AI協作 #AIAgent",
+      "threads": [
+        "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n不知道的產圖模型資訊怎麼記\n\n我問過精靈圖用哪個模型畫。AI 執行代理、要求的模型、產圖工具、底層影像模型，其實是不同欄位，不能只用代理名字回答。",
+        "2/3 目前能記下角色、工具和可見回應；底層影像模型沒有暴露，就記未知。我沒有從名稱或畫風猜一個填進去。",
+        "3/3 之後比方法時，才分得清哪些條件相同、哪些無法確認。可追溯不是什麼都知道，而是把知道的範圍說清楚。 #AI協作"
+      ],
+      "published_platforms": [],
+      "evidence": [],
+      "counts": {
+        "facebook_characters": 416,
+        "threads_characters": [
+          97,
+          52,
+          58
+        ]
+      },
+      "tag": "AI協作",
+      "concept": "records",
+      "problem": "代理名字、要求模型與底層影像模型容易混成一項。",
+      "change": "把可見的執行資訊與未暴露的模型資訊分欄。",
+      "remaining": "底層未暴露仍是未知，不從名稱或畫風猜測。",
+      "steps": [
+        [
+          "分開紀錄欄位",
+          "角色、要求模型、工具各自記。"
+        ],
+        [
+          "保存可見回應",
+          "連到真正原圖與呼叫來源。"
+        ],
+        [
+          "未知照實保留",
+          "比較時說明不能確認的條件。"
+        ]
+      ],
+      "lesson": [
+        "名字不是全部模型資訊。",
+        "看不到就保留未知。",
+        "比較先確認實際條件。"
+      ],
+      "problem_boxes": [
+        [
+          "執行角色",
+          "負責送出產圖的代理"
+        ],
+        [
+          "要求模型／工具",
+          "可見欄位分開記錄"
+        ],
+        [
+          "底層影像模型",
+          "本案未暴露，保留未知"
+        ]
+      ],
+      "comparison_rows": [
+        [
+          "可記錄",
+          "角色、要求模型與工具"
+        ],
+        [
+          "可追溯",
+          "呼叫回應與原圖來源"
+        ],
+        [
+          "目前未知",
+          "工具背後的影像模型"
+        ]
+      ],
+      "result_rows": [
+        [
+          "執行角色",
+          "沿用既有產圖代理"
+        ],
+        [
+          "工具",
+          "可見產圖工具紀錄"
+        ],
+        [
+          "影像模型",
+          "未暴露／未知"
+        ],
+        [
+          "效果歸因",
+          "不從代理名字推定"
+        ]
+      ],
+      "sources": [
+        "actors.json",
+        "GOVERNANCE.md",
+        "evidence/experiments/R016/checks/final-call-provenance.json"
+      ]
+    },
+    {
+      "number": 30,
+      "post_id": "L030",
+      "lab_id": "layer",
+      "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+      "title": "把圖層配方再跑一次能證明什麼",
+      "folder": "devlogs/L030_把圖層配方再跑一次能證明什麼",
+      "status": "draft",
+      "production": "COPY_READY_IMAGES_PENDING",
+      "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n把圖層配方再跑一次能證明什麼\n\n把圖層留下來以後，還有一個很實際的問題：同一張圖能不能再組出來？\n\n這次 AI 精靈圖流程保存的不只人物零件，還有各層來源、遮罩、位置與合成順序。再次重播時，讀的是同一批來源和配方，而不是請模型再畫一張相似的圖。\n\n最近一輪的六十四個邏輯格，做過精確像素重播。這能支持來源和處理關係可還原，也能幫忙追查是否讀錯版本、貼錯座標，或讓導引圖混進輸出。\n\n但這裡有個很容易混淆的地方：一張畫錯的圖，同樣可以被精確重播。東北方向的雙銀邊、西北方向的局部墨線問題，不會因為重播相同就自己消失。\n\n所以我把兩件事分開看。一件是這份成品能不能由保留的來源還原；另一件才是人體、接合和畫風是否合理。前者讓問題查得到，後者仍需要看真圖和動作。\n\n配方的價值，是讓下一次修正有可以核對的起點，而不是替錯圖多蓋一個通過章。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #實驗紀錄 #Claude #Codex #AI協作 #AIAgent",
+      "threads": [
+        "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n把圖層配方再跑一次能證明什麼\n\nAI 精靈圖保留圖層後，我也要能重播合成。來源、遮罩、座標和順序一起留，才能重組同一張，而不是再產一張相似的圖。",
+        "2/3 這輪六十四個邏輯格做過精確像素重播。但錯圖也能重播，雙銀邊和墨線問題不會因為結果一樣就消失。",
+        "3/3 可還原與畫得合理要分開看。配方讓修正有起點，不替人體或美術驗收蓋章。 #實驗紀錄"
+      ],
+      "published_platforms": [],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R016/composites/R016-V002/NW-F05.png",
+          "kind": "EXPERIMENT_IMAGE",
+          "label": "保留的開發試作",
+          "source_version": "R016-V002",
+          "direction": "NW",
+          "frame": "F05"
+        },
+        {
+          "path": "evidence/publications/DEVLOG-20261126/assets/xray-NW-F05.png",
+          "kind": "REAL_VIEWER_CAPTURE",
+          "label": "同一格的圖層透視檢查"
+        }
+      ],
+      "counts": {
+        "facebook_characters": 441,
+        "threads_characters": [
+          96,
+          50,
+          44
+        ]
+      },
+      "tag": "實驗紀錄",
+      "concept": "layers",
+      "problem": "留下零件，還不等於能還原同一份成品。",
+      "change": "把來源、遮罩、座標和疊序一起保存並重播。",
+      "remaining": "重播相同可以重現錯圖，不代替人體與美術驗收。",
+      "steps": [
+        [
+          "固定原始來源",
+          "每層連到實際產物與版本。"
+        ],
+        [
+          "保存處理配方",
+          "遮罩、位移和順序一起記。"
+        ],
+        [
+          "重播再分項判讀",
+          "像素一致與畫面合理分開看。"
+        ]
+      ],
+      "lesson": [
+        "來源與配方一起留。",
+        "錯圖也可以精確重播。",
+        "還原不是美術驗收。"
+      ],
+      "pair_labels": [
+        "實際選版的正式合成",
+        "同一格來源層透視"
+      ],
+      "result_rows": [
+        [
+          "重播範圍",
+          "64 個邏輯格"
+        ],
+        [
+          "機械證據",
+          "精確像素重播一致"
+        ],
+        [
+          "仍有問題",
+          "雙銀邊與局部墨線"
+        ],
+        [
+          "不能代替",
+          "人體及美術接受"
+        ]
+      ],
+      "sources": [
+        "evidence/experiments/R016/outcome.json",
+        "evidence/experiments/R016/ASSESSMENT.md"
+      ]
+    },
+    {
+      "number": 31,
+      "post_id": "L031",
+      "lab_id": "layer",
+      "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+      "title": "圖片離遊戲可用資產還差什麼",
+      "folder": "devlogs/L031_圖片離遊戲可用資產還差什麼",
+      "status": "draft",
+      "production": "COPY_READY_IMAGES_PENDING",
+      "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n圖片離遊戲可用資產還差什麼\n\n一段能播放的角色動畫，離放進遊戲使用，還有一段資料要補齊。\n\n這次和 AI 做的揮劍，已經輸出各方向圖集、逐格順序和播放時間。格子尺寸與角色基準位置也一起保存，讓裁圖和連播不必重新猜人物應該站在哪裡。\n\n但圖片裡的基準點，不等於遊戲的碰撞中心；人物在格內前踏，也不等於它在世界裡走了多少距離。現在的資料把世界位移交給執行端，沒有從 PNG 自動猜出移速或碰撞範圍。\n\n這個區分很實際。只在預覽裡看到腳底穩，還不能說進遊戲後就不會滑步。之後接移動、衝刺或受擊，動畫步幅、實際位移和動作銜接還需要一起驗。\n\n所以我把已經有的圖集、格序、時長和基準點列清楚，也把還沒提供的世界位移與碰撞資料留成未知。目前沒有正式引擎整合完成的結論。\n\n輸出成一包檔案，是方便下一步接手的起點；真正可用，還得把遊戲裡的行為接上去。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #Claude #Codex #AI協作 #AIAgent",
+      "threads": [
+        "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n圖片離遊戲可用資產還差什麼\n\n和 AI 做的揮劍已能輸出圖集、格序、時間和基準位置，但能播放的圖片，還不等於已經接進遊戲。",
+        "2/3 基準點不是碰撞中心，格內前踏也不是世界位移。現在沒有從 PNG 猜移速；未來還要把步幅、執行端移動與動作接點一起驗。",
+        "3/3 已知欄位列清楚，未提供的維持未知。目前沒有正式引擎整合完成的結論，這包資料先讓下一步能接得上。 #遊戲開發"
+      ],
+      "published_platforms": [],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R016/composites/R016-V002/N-F01.png",
+          "kind": "EXPERIMENT_IMAGE"
+        },
+        {
+          "path": "evidence/experiments/R016/exports/R016-V002/N-spritesheet-4x2.png",
+          "kind": "EXPERIMENT_IMAGE"
+        }
+      ],
+      "counts": {
+        "facebook_characters": 437,
+        "threads_characters": [
+          85,
+          62,
+          57
+        ]
+      },
+      "tag": "遊戲開發",
+      "concept": "records",
+      "problem": "能播放不代表世界位移、碰撞和引擎整合都完成。",
+      "change": "把圖集、格序、時長與基準點明確輸出。",
+      "remaining": "正式顯示尺寸、世界位移與碰撞驗證仍未完成。",
+      "steps": [
+        [
+          "輸出可讀圖集",
+          "格序、尺寸與來源一併保留。"
+        ],
+        [
+          "分開基準與碰撞",
+          "不從人物邊框推定遊戲規則。"
+        ],
+        [
+          "留待引擎驗證",
+          "步幅、位移與接點一起看。"
+        ]
+      ],
+      "lesson": [
+        "能播不等於已接入遊戲。",
+        "基準點不等於碰撞中心。",
+        "未知欄位留給實際驗證。"
+      ],
+      "pair_labels": [
+        "保留的單格試作",
+        "同方向的原生圖集"
+      ],
+      "result_rows": [
+        [
+          "圖集",
+          "每方向 4×2 格"
+        ],
+        [
+          "格尺寸",
+          "1254×1254 像素"
+        ],
+        [
+          "播放時間",
+          "745 毫秒"
+        ],
+        [
+          "未知欄位",
+          "世界位移與碰撞中心"
+        ]
+      ],
+      "sources": [
+        "evidence/experiments/R016/exports/R016-V002/atlas.json",
+        "ANIMATION_REVIEW.md"
+      ]
+    },
+    {
+      "number": 32,
+      "post_id": "L032",
+      "lab_id": "layer",
+      "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+      "title": "手改過的稿下次重建會蓋掉嗎",
+      "folder": "devlogs/L032_手改過的稿下次重建會蓋掉嗎",
+      "status": "draft",
+      "production": "COPY_READY_IMAGES_PENDING",
+      "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n手改過的稿下次重建會蓋掉嗎\n\n這幾天除了做圖，我也手改了日誌的文字和 hashtags。其中一篇，把「這還是試作動畫」改成了「目前還是試作動畫」。\n\n一句話很短，卻碰到 AI 協作裡另一個問題：產稿程式、文字檔和網頁預覽，可能各自留著不同版本。下次重新整理素材，如果只拿最早的作者程式重跑，手改的字就可能被蓋回去。\n\n這次先把我的改字獨立提交保存。預覽和可複製文案改讀現在的 TXT，發布狀態則另外記，不再用更新狀態的動作重設作者基準。\n\n重建前也會先比對。尚未採納進作者來源的改稿，會先被保護攔住，讓流程停在覆寫之前。這不表示舊作者程式已經全部同步；固定 hashtags 等手改，仍需要有明確的採納步驟。\n\n我要求留下每一次實驗的版本，發文稿也需要同樣的照顧。文字最後可以繼續改，但現在選用哪一份、怎麼改成這一份，應該能追得回去。\n\n讓 AI 協作，不只是把第一版做出來，也要讓後來人手改過的內容有地方留下來。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #Claude #Codex #AI協作 #AIAgent",
+      "threads": [
+        "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n手改過的稿下次重建會蓋掉嗎\n\n我也手改了 AI 協作日誌，像把「這還是試作動畫」改成「目前還是試作動畫」。產稿程式、TXT 和預覽若不同步，下次重建就可能蓋回舊字。",
+        "2/3 這次先獨立提交我的改稿，預覽讀目前 TXT；發布狀態與作者基準分開。未採納的文字變更，會在重建覆寫之前被攔住。",
+        "3/3 舊作者程式還沒有全部同步，不能當成雙向編輯已完成。版本保留與明確採納，讓現在選用的稿件有跡可循。 #AI協作"
+      ],
+      "published_platforms": [],
+      "evidence": [],
+      "counts": {
+        "facebook_characters": 476,
+        "threads_characters": [
+          106,
+          59,
+          58
+        ]
+      },
+      "tag": "AI協作",
+      "concept": "records",
+      "problem": "人手改過 TXT，重跑舊產稿程式可能蓋回去。",
+      "change": "先保存改稿，讓預覽讀 TXT，另保留重建基準。",
+      "remaining": "舊作者來源仍有待採納的修改，不宣稱完整雙向同步。",
+      "steps": [
+        [
+          "先保存作者修改",
+          "改字與版本點都可取回。"
+        ],
+        [
+          "預覽讀目前稿件",
+          "狀態同步不再重設作者基準。"
+        ],
+        [
+          "重建前先比對",
+          "未採納修改先停在覆寫前。"
+        ]
+      ],
+      "lesson": [
+        "人手稿也是正式來源。",
+        "狀態同步不等於稿件採納。",
+        "保護先於重新生成。"
+      ],
+      "problem_boxes": [
+        [
+          "作者來源",
+          "舊產稿程式的文字"
+        ],
+        [
+          "目前 TXT",
+          "作者手改後的版本"
+        ],
+        [
+          "網頁預覽",
+          "應該跟隨目前可用稿件"
+        ]
+      ],
+      "comparison_rows": [
+        [
+          "原句",
+          "這還是試作動畫"
+        ],
+        [
+          "作者改句",
+          "目前還是試作動畫"
+        ],
+        [
+          "本次保護",
+          "保存改稿，重建前比對"
+        ]
+      ],
+      "result_rows": [
+        [
+          "作者改字",
+          "已有獨立 Git 版本"
+        ],
+        [
+          "預覽來源",
+          "目前 TXT"
+        ],
+        [
+          "重建保護",
+          "未採納改稿先停止"
+        ],
+        [
+          "尚未宣稱",
+          "舊來源已完整雙向同步"
+        ]
+      ],
+      "sources": [
+        "evidence/publications/DEVLOG-20261126/authored-text-baseline.json",
+        "evidence/publications/DEVLOG-20261126/progress-through-06-check.json",
+        "../docs/migrations/MLAB-001/before.json"
+      ],
+      "owner_edit_proof": true
+    },
+    {
+      "number": 33,
+      "post_id": "L033",
+      "lab_id": "layer",
+      "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+      "title": "一份實驗資料為什麼超過1GB",
+      "folder": "devlogs/L033_一份實驗資料為什麼超過1GB",
+      "status": "draft",
+      "production": "COPY_READY_IMAGES_PENDING",
+      "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n一份實驗資料為什麼超過1GB\n\n整理這批 AI 精靈圖實驗時，我也問了一個很直接的問題：資料夾怎麼這麼大？\n\n初期盤點大約 1.47 GiB，已經是兩萬多個檔案。真正留下來的不只有最後人物圖，還有原始回圖、圖層、遮罩、定位、每次合成、預覽、失敗和封存快照。\n\n裡面也有不該當成研究成果納管的東西。瀏覽器設定和其他執行暫存合計約 345 MiB；日誌素材包本身只有三十多 MiB。看到瀏覽器自己的模型檔，也不能就把它認成我們的產圖模型權重。\n\n所以放進 Git 時，我要求排掉快取，保留正式實驗、日誌和追溯需要的資料。不能為了讓目錄好看，就把失敗版或原始圖層刪掉；那樣下次遇到問題，可能只剩一張無從解釋的成圖。\n\n相同內容出現在多個實驗路徑，也另外列出重複量。保留路徑的來源意義，和重複內容如何儲存，是可以分開處理的事。\n\n這些是當時盤點的數字，新增文章和圖片後還會再長。檔案多本身不代表方法有效；對我有用的是，這些資料能不能幫下一次判斷找到依據。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #實驗紀錄 #Claude #Codex #AI協作 #AIAgent",
+      "threads": [
+        "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n一份實驗資料為什麼超過1GB\n\n整理 AI 精靈圖實驗時，初期資料夾約 1.47 GiB、兩萬多檔。原圖、圖層、遮罩、失敗、合成和快照，都比最後一張圖多出很多資料。",
+        "2/3 瀏覽器與其他執行暫存合計約 345 MiB，日誌包只有三十多 MiB。版控排掉快取，正式實驗與追溯資料留下；瀏覽器模型檔也不是產圖模型權重。",
+        "3/3 這是當時盤點，之後還會增加。檔案多不等於研究有效，真正要看的是能不能幫下一次查清楚原因。 #實驗紀錄"
+      ],
+      "published_platforms": [],
+      "evidence": [],
+      "counts": {
+        "facebook_characters": 498,
+        "threads_characters": [
+          106,
+          74,
+          54
+        ]
+      },
+      "tag": "實驗紀錄",
+      "concept": "records",
+      "problem": "成品以外還有大量來源、失敗、快照與瀏覽器暫存。",
+      "change": "先盤點用途，再決定哪些納管、哪些只屬快取。",
+      "remaining": "數字屬初期盤點；檔案多不代表方法有效。",
+      "steps": [
+        [
+          "按用途盤點",
+          "原圖、圖層、失敗與暫存分開看。"
+        ],
+        [
+          "保存正式證據",
+          "快取排除，追溯資料留下。"
+        ],
+        [
+          "記錄盤點版本",
+          "新增素材後不沿用舊數字。"
+        ]
+      ],
+      "lesson": [
+        "先看用途再看體積。",
+        "快取不冒充實驗來源。",
+        "資料要能支持下次判斷。"
+      ],
+      "problem_boxes": [
+        [
+          "正式研究資料",
+          "原圖、圖層、遮罩與失敗"
+        ],
+        [
+          "可重建暫存",
+          "瀏覽器設定與執行快取"
+        ],
+        [
+          "日誌素材",
+          "文稿、配圖與閱讀預覽"
+        ]
+      ],
+      "comparison_rows": [
+        [
+          "納管",
+          "正式實驗與可追溯日誌"
+        ],
+        [
+          "排除",
+          "瀏覽器和執行暫存"
+        ],
+        [
+          "保留理由",
+          "之後能從成圖追回原因"
+        ]
+      ],
+      "result_rows": [
+        [
+          "初期整體",
+          "約 1.47 GiB"
+        ],
+        [
+          "執行暫存",
+          "約 345 MiB"
+        ],
+        [
+          "日誌素材",
+          "三十多 MiB"
+        ],
+        [
+          "數字範圍",
+          "當時盤點，不是今日總量"
+        ]
+      ],
+      "sources": [
+        "../docs/repository-import-20261126/audit.json",
+        "../docs/repository-management.md",
+        "../docs/migrations/MLAB-001/before.json"
+      ]
+    }
+  ],
+  "review_authority": "reviews/ASTRA-A02-context.json"
+}

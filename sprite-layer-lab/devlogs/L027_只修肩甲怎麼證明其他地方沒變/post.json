@@ -1,12 +1,133 @@
 {
-  "schema_version": 1,
-  "lab_id": "layer",
+  "number": 27,
   "post_id": "L027",
-  "theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
   "title": "只修肩甲怎麼證明其他地方沒變",
+  "folder": "devlogs/L027_只修肩甲怎麼證明其他地方沒變",
   "status": "draft",
-  "production": "NOT_WRITTEN",
-  "source_plan": "docs/後續研究與日誌規劃.md",
-  "images": [],
-  "published_platforms": []
+  "production": "COMPLETE_DRAFT",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n只修肩甲怎麼證明其他地方沒變\n\n修一塊肩甲，我也想知道：其他地方有沒有被一起改掉？\n\n這次和 AI 調整肩臂接合，問題不只有新甲片放在哪裡。清掉舊甲、補回衣料時，也曾出現挖掉背部或留下尖布角的情況。局部修圖，影響未必只停在眼睛看到的那個小區塊。\n\n流程裡因此保留了修補遮罩和原始配方，合成後再比對區域外的像素。原本沒有要修的兩個方向，也保留原圖，確認沒有被這次肩甲處理帶動。\n\n這輪六個方向、四十八格是修圖範圍，另外十六格保留。這是製作清單，不是四十八次人工驗收，也不是說改過的每個肩膀都已經正確。\n\n區外像素相同，能支持的是改動有守住範圍。區內的新肩甲仍可能錯側、雙邊或接痕不自然，所以最後還是要看原生圖與連播。\n\n我希望每次修正都能說清楚改了什麼、沒改什麼，以及新問題在哪裡。這樣局部改善，才不會在下一版變成另一個找不到來源的差異。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #角色美術 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n只修肩甲怎麼證明其他地方沒變\n\n和 AI 修肩甲時，我也要確認其他部位沒被帶動。清舊甲、補衣料曾造成缺口和尖角，所以修補範圍與區外像素都要查。",
+    "2/3 這輪修六向四十八格，另十六格保留原圖。這是製作範圍，不是四十八次人工驗收；區外沒變，也不能證明區內甲片畫對。",
+    "3/3 遮罩、來源和原生圖一起留，才能追問這次到底改了哪裡。局部接合有改善，雙邊與墨線等問題仍待修。 #角色美術"
+  ],
+  "published_platforms": [],
+  "evidence": [
+    {
+      "path": "evidence/experiments/R015/composites/R015-V001/SE-F03.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R015-V001",
+      "direction": "SE",
+      "frame": "F03"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F03.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R016-V002",
+      "direction": "SE",
+      "frame": "F03"
+    }
+  ],
+  "counts": {
+    "facebook_characters": 443,
+    "threads_characters": [
+      95,
+      58,
+      56
+    ]
+  },
+  "tag": "角色美術",
+  "concept": "layers",
+  "problem": "修補肩甲時，衣料與原本不該動的區域也可能受影響。",
+  "change": "保存修補範圍，核對區外像素與保留方向。",
+  "remaining": "區外沒變只支持改動範圍；區內美術仍需另看。",
+  "steps": [
+    [
+      "保存原圖和遮罩",
+      "明確標出這次允許修改的位置。"
+    ],
+    [
+      "核對區外像素",
+      "檢查未修部位是否被帶動。"
+    ],
+    [
+      "再看新接合",
+      "正確範圍也可能畫出錯誤甲片。"
+    ]
+  ],
+  "lesson": [
+    "範圍和品質分開驗。",
+    "保留方向要真的保留。",
+    "修補仍要回到原圖看。"
+  ],
+  "pair_labels": [
+    "修正前｜同座標肩袖放大",
+    "新增肩甲後｜同座標肩袖放大"
+  ],
+  "focus_box": [
+    423,
+    443,
+    260,
+    260
+  ],
+  "result_rows": [
+    [
+      "修補清單",
+      "六方向／48 格"
+    ],
+    [
+      "保留清單",
+      "兩方向／16 格"
+    ],
+    [
+      "區外檢查",
+      "原有部位的像素比對"
+    ],
+    [
+      "保留限制",
+      "區內雙邊與接痕待修"
+    ]
+  ],
+  "sources": [
+    "evidence/experiments/R016/ASSESSMENT.md",
+    "evidence/experiments/R016/outcome.json",
+    "evidence/experiments/R016/WORKFLOW.md"
+  ],
+  "images": [
+    {
+      "file": "images/01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "d51a78763f9028d92b30dbfbbcb8c2854b163ab3727174ce8b775cd91407b9cc"
+    },
+    {
+      "file": "images/02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "ee3b0a480e9ec011938a1243e0d8c8edb603c2438872a91838c7cfa209df8662"
+    },
+    {
+      "file": "images/03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "1c1fe928cbe0acd5b09fc76ca330797ab4decfeb1f3b3fae4e74a3a5631c79d6"
+    },
+    {
+      "file": "images/04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "5b50d639727f699e763db95f90fbaff5132056e6dded57f31c1f5913a243ce9e"
+    },
+    {
+      "file": "images/05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "87082290259ed191c6850f1afbfa05110bb7fdc921d699e883cfd6343417716e"
+    },
+    {
+      "file": "images/06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "77cfbbe4c80cd165f07096d06efc208d7008012f32c3c5d0f7c80e64a7c222db"
+    }
+  ],
+  "independent_editorial_review": "ASTRA_A01_AND_TARGETED_A02_REVIEWED_DRAFT"
 }

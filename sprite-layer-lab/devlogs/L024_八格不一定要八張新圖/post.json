@@ -1,12 +1,118 @@
 {
-  "schema_version": 1,
-  "lab_id": "layer",
+  "number": 24,
   "post_id": "L024",
-  "theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
   "title": "八格不一定要八張新圖",
+  "folder": "devlogs/L024_八格不一定要八張新圖",
   "status": "draft",
-  "production": "NOT_WRITTEN",
-  "source_plan": "docs/後續研究與日誌規劃.md",
-  "images": [],
-  "published_platforms": []
+  "production": "COMPLETE_DRAFT",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n八格不一定要八張新圖\n\n八格動畫，不一定要為八格各產一張全新的圖。\n\n這次和 AI 做揮劍，最後回到站姿的那格，明確重用第一格。首尾是同一張，就能先排除這個接點因為重新產圖而出現的幾何差異。\n\n還有一個比較細的例子：左上方向的隨揮，沿用前一格已經踩穩的身體、空手和雙靴，再換上下一格的完整右臂與劍。這樣保住了前腳落點，以及先前處理過的部位，不必每次都重畫整個人。\n\n但重用也有代價。那次身體停留，省略了原本很小的軀幹傾斜；護手和另一邊護臂靠近，後面接回收也仍然偏急。不是把畫面接起來，就代表動作已經自然。\n\n所以我想留下的不是「少產幾張就成功」這種結論，而是這一格重用了哪個部位、保住什麼、又犧牲什麼。這些都要跟真正的連播一起看。\n\n分圖層讓這種選擇做得到。要不要採用，最後還是看整段動作，而不是只看節省了幾次呼叫。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #分層動畫 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n八格不一定要八張新圖\n\n和 AI 做八格揮劍，有些格不必整個重產。回站姿那格直接重用第一格；左上隨揮也試過沿用身體、空手和雙靴，再換上完整右臂與劍。",
+    "2/3 身體沿用後，前腳、空手和鞋子比較容易維持。但也省去一點軀幹變化，護手靠近另一隻手，接回收仍偏急。重用是有代價的選擇。",
+    "3/3 我會把重用了哪層、保住什麼和剩下問題一起記。少產圖和動作自然，仍然要分開判斷。 #分層動畫"
+  ],
+  "published_platforms": [],
+  "evidence": [
+    {
+      "path": "evidence/experiments/R014/composites/R014-V007/NW-F01.png",
+      "kind": "EXPERIMENT_IMAGE"
+    },
+    {
+      "path": "evidence/experiments/R014/composites/R014-V007/NW-F08.png",
+      "kind": "EXPERIMENT_IMAGE"
+    }
+  ],
+  "counts": {
+    "facebook_characters": 433,
+    "threads_characters": [
+      98,
+      62,
+      49
+    ]
+  },
+  "tag": "分層動畫",
+  "concept": "layers",
+  "problem": "部件可以重用，但停住身體也可能少掉動作。",
+  "change": "隨揮沿用身體、空手和雙靴，換上完整右臂與劍。",
+  "remaining": "回收偏急、護手接近空手及軀幹變化仍須看連播。",
+  "steps": [
+    [
+      "標記重用來源",
+      "首尾共用，或只沿用某個部位。"
+    ],
+    [
+      "保留完整配方",
+      "列出新產與沿用的圖層。"
+    ],
+    [
+      "比較連播代價",
+      "確認省下的動作是否可接受。"
+    ]
+  ],
+  "lesson": [
+    "重用範圍要明說。",
+    "少產圖不代表動作更自然。",
+    "把省略的變化也留下來。"
+  ],
+  "pair_labels": [
+    "起始站姿的真實試作",
+    "回站姿重用同一張"
+  ],
+  "result_rows": [
+    [
+      "首尾",
+      "同一張來源"
+    ],
+    [
+      "隨揮",
+      "沿用身體，換完整右臂與劍"
+    ],
+    [
+      "保住",
+      "前腳、空手與雙靴"
+    ],
+    [
+      "保留問題",
+      "軀幹變化與回收節奏"
+    ]
+  ],
+  "sources": [
+    "evidence/experiments/R014/ASSESSMENT.md",
+    "evidence/experiments/R016/STATISTICS.md"
+  ],
+  "images": [
+    {
+      "file": "images/01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "3996bca4bdaec32c09e35a286a1a51e6e46daf683cb8704eb6f2f3272b6013e9"
+    },
+    {
+      "file": "images/02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "4a253c3530f9881af15da0e478b667a4f2fabad164f1128858dab59cb646237a"
+    },
+    {
+      "file": "images/03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "d4fd87474782c69b818ca696e07c38bd85652c7d1e5142d9d5df47a119d3f5ea"
+    },
+    {
+      "file": "images/04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "210005b2203d00cc26b157d07fb07b3eb924155ac593742b67d3e1e7ffcd5182"
+    },
+    {
+      "file": "images/05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "8cc41a89e6c3e018cb63d1712ef6799868ed6c0ca7d708db4aaff98d571d6d8a"
+    },
+    {
+      "file": "images/06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "f7654fa5e1330744c173674fdc640a92515cabfab95cda799d1bca3c5f899f24"
+    }
+  ],
+  "independent_editorial_review": "ASTRA_A01_AND_TARGETED_A02_REVIEWED_DRAFT"
 }

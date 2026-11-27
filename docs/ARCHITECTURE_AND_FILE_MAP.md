@@ -15,7 +15,7 @@
 
 output-path.txt 被 build.py、compile_stories.py、package.py、finalize.py、sync_publication.py、render-cards.mjs、qa-package.mjs 讀取。Python 以 layer 根目錄解析，Node 在 layer 工作目錄解析；統一改為 devlogs/20261126-fb-threads。prepare.py 的新批次路徑同步更新。
 
-repository_audit.py 改讀新包；README／系列入口指向新路徑。舊根目錄 index.html 留轉址。歷史成果／receipt 的絕對路徑、舊 SHA 清單及當時發布狀態維持原值，不是目前輸出設定。
+repository_audit.py 改讀新包；README／系列入口指向新路徑。舊根目錄入口曾留轉址，後依使用者要求刪除；正式資料不在該舊目錄。歷史成果／receipt 的絕對路徑、舊 SHA 清單及當時發布狀態維持原值，不是目前輸出設定。
 
 ## 工具責任
 

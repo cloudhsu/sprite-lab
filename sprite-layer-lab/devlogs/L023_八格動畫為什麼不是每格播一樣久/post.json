@@ -1,12 +1,134 @@
 {
-  "schema_version": 1,
-  "lab_id": "layer",
+  "number": 23,
   "post_id": "L023",
-  "theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
   "title": "八格動畫為什麼不是每格播一樣久",
+  "folder": "devlogs/L023_八格動畫為什麼不是每格播一樣久",
   "status": "draft",
-  "production": "NOT_WRITTEN",
-  "source_plan": "docs/後續研究與日誌規劃.md",
-  "images": [],
-  "published_platforms": []
+  "production": "COMPLETE_DRAFT",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n八格動畫為什麼不是每格播一樣久\n\n把揮劍拆成八格之後，還有一件事要決定：每格停多久。\n\n這次和 AI 做的試作，整段是 745 毫秒。舉劍過頭保留 140 毫秒，往前啟斬與主斬各是 65 毫秒。圖的張數相同，播放時間的安排，仍會影響準備、出力和收勢怎麼被看見。\n\n我把每格要做的事放在共同時間表裡，讓八個方向沿用同一串相位。這樣看不同面向時，比較的才是同一次揮劍，而不是每個方向各自猜一套節奏。\n\n不過，時間表存在不代表節奏已經最好。目前的連播仍有回收偏急等問題。要調整，就得把改了哪格、前後時間和實際播放一起留下來，不能只換一張比較好看的靜態圖。\n\n後面如果比較六格和八格，我也會先固定整段時長，再看動作差異。否則一段播得比較慢，很容易被誤以為只是格數比較多就更順。\n\n目前有的是這一套試作安排，還沒有等速與不等速播放的正式盲測結果。先把節奏說清楚，才知道下一次究竟在改什麼。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #角色動畫 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n八格動畫為什麼不是每格播一樣久\n\n和 AI 做八格揮劍時，我也把每格的播放時間分開。現在整段 745 毫秒，舉劍過頭停 140 毫秒，啟斬與主斬各 65 毫秒；八格並不是平均分配。",
+    "2/3 八個方向用同一串相位和時間，才方便比較面向改變後的動作。之後若比六格和八格，也要先固定總時長，不能把慢播當成格數效果。",
+    "3/3 現在回收仍有偏急的問題，這組時間不是已證明的最佳答案。時間表和實際連播都要留，下一次才有依據調整。 #角色動畫"
+  ],
+  "published_platforms": [],
+  "evidence": [
+    {
+      "path": "evidence/experiments/R014/composites/R014-V007/NW-F03.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R014-V007",
+      "direction": "NW",
+      "frame": "F03"
+    },
+    {
+      "path": "evidence/experiments/R014/composites/R014-V007/NW-F05.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R014-V007",
+      "direction": "NW",
+      "frame": "F05"
+    },
+    {
+      "path": "evidence/experiments/R014/composites/R014-V007/NW-F07.png",
+      "kind": "EXPERIMENT_IMAGE",
+      "label": "保留的開發試作",
+      "source_version": "R014-V007",
+      "direction": "NW",
+      "frame": "F07"
+    }
+  ],
+  "counts": {
+    "facebook_characters": 464,
+    "threads_characters": [
+      114,
+      63,
+      59
+    ]
+  },
+  "tag": "角色動畫",
+  "concept": "perspective",
+  "problem": "八張圖都有了，準備與出劍的節奏仍要安排。",
+  "change": "共用相位時間表，讓不同方向播放同一次動作。",
+  "remaining": "回收偏急仍待修；尚未完成等速與不等速的正式比較。",
+  "steps": [
+    [
+      "先定動作相位",
+      "站姿、蓄力、主斬與回收各有目的。"
+    ],
+    [
+      "保存每格時長",
+      "八方向沿用同一套時間。"
+    ],
+    [
+      "連播再找問題",
+      "改時間後重新看動作與首尾。"
+    ]
+  ],
+  "lesson": [
+    "格數和節奏分開看。",
+    "比較格數時固定總時長。",
+    "時間表不能代替觀看。"
+  ],
+  "pair_labels": [
+    "舉劍過頭的試作相位",
+    "主斬的試作相位"
+  ],
+  "result_rows": [
+    [
+      "整段",
+      "745 毫秒"
+    ],
+    [
+      "舉劍過頭",
+      "140 毫秒"
+    ],
+    [
+      "啟斬／主斬",
+      "各 65 毫秒"
+    ],
+    [
+      "比較狀態",
+      "未作等速盲測"
+    ]
+  ],
+  "sources": [
+    "action-timeline.json",
+    "evidence/experiments/R014/ASSESSMENT.md"
+  ],
+  "images": [
+    {
+      "file": "images/01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "7626616e90edb3405cc9be245a80c3000c562d7151a4115c6d0dd2844d090218"
+    },
+    {
+      "file": "images/02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "7a9120be925f5d6438b47e748e572338f13571391bc15b0eaa0f5910007de6db"
+    },
+    {
+      "file": "images/03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "423afdd402cba177995a1a0f511155d22244524103e225869075cc4ed7ba4a37"
+    },
+    {
+      "file": "images/04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "cdb2f7d596c152f402451332ad5101cc2500967788b6e0cc224de8f00189a59c"
+    },
+    {
+      "file": "images/05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "10c61321fc11a0330fe62f57091d548bb06af7840a8cb0451527cc39adb04aee"
+    },
+    {
+      "file": "images/06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "d6cb0254a5a40adade40eea82ad63f5f795ea1b1679c4517604a24b2acec3a82"
+    }
+  ],
+  "independent_editorial_review": "ASTRA_A01_AND_TARGETED_A02_REVIEWED_DRAFT"
 }
