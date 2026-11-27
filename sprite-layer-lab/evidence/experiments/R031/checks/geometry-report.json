@@ -1,0 +1,363 @@
+{
+  "id": "R031-ARM-GEOMETRY-v1",
+  "groups": {
+    "A": {
+      "job_key": "ARM_HAND",
+      "coordinate_space": "CANONICAL1024_FIXED_PIXEL_CENTER_MAP",
+      "factor": 0.15311004784688995,
+      "points": {
+        "sleeve_root": {
+          "xy": [
+            451.4043062200957,
+            474.37081339712915
+          ],
+          "radius": 3.062200956937799,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "elbow": {
+          "xy": [
+            447.88277511961724,
+            418.17942583732054
+          ],
+          "radius": 3.3684210526315788,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "wrist_mouth": {
+          "xy": [
+            474.98325358851673,
+            365.6626794258373
+          ],
+          "radius": 1.2248803827751196,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "palm_center": {
+          "xy": [
+            481.10765550239233,
+            356.01674641148327
+          ],
+          "radius": 2.1435406698564594,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "grasp_axis_observed": {
+          "xy": null,
+          "radius": null,
+          "status": "UNKNOWN_UNOBSERVABLE"
+        },
+        "grip_axis_proxy": {
+          "xy": null,
+          "radius": null,
+          "status": "NOT_APPLICABLE_SINGLE_SOURCE",
+          "reason": "No weapon endpoints inARM_HAND; optional grasp observation not substituted for weapon-derived proxy"
+        }
+      },
+      "lengths": {
+        "shoulder_to_elbow_proxy": {
+          "value": 56.30162712735975,
+          "expected": 49.55491902929515,
+          "ratio": 1.1361460825730778,
+          "estimated_interval": [
+            49.871005117790375,
+            62.73224913692913
+          ],
+          "permitted_interval": [
+            42.12168117490088,
+            56.98815688368942
+          ],
+          "biological_bone_length": false,
+          "verdict": "UNKNOWN_THRESHOLD_OVERLAP"
+        },
+        "elbow_to_grip_proxy": {
+          "value": null,
+          "expected": 66.17077602688363,
+          "ratio": null,
+          "estimated_interval": null,
+          "permitted_interval": null,
+          "biological_bone_length": false,
+          "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+        },
+        "pommel_guard": {
+          "value": null,
+          "expected": 39.900486212576396,
+          "ratio": null,
+          "estimated_interval": null,
+          "permitted_interval": null,
+          "biological_bone_length": false,
+          "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+        },
+        "guard_tip": {
+          "value": null,
+          "expected": 186.2127884974606,
+          "ratio": null,
+          "estimated_interval": null,
+          "permitted_interval": null,
+          "biological_bone_length": false,
+          "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+        }
+      },
+      "locations": {
+        "sleeve_root": {
+          "error": 7.789811439781278,
+          "radius": 3.062200956937799,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        },
+        "elbow": {
+          "error": 1.699345044771912,
+          "radius": 3.3684210526315788,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        }
+      },
+      "axis_center_distance": null,
+      "axis_status_from_review": "NOT_APPLICABLE_SINGLE_SOURCE",
+      "axis_center_is_not_uncertainty_certificate": true,
+      "scale_verdict": "UNKNOWN_SOURCE_SCALE",
+      "handedness_status": "RIGHT_SUPPORTED",
+      "source_verdict_from_review": "UNKNOWN_THRESHOLD_OVERLAP",
+      "diagnostic_assembly_allowed_from_review": false,
+      "production_composite_allowed_from_review": false,
+      "cross_source_grip_measurement": "NOT_RUN_SOURCE_GATE; only after actual zero-transform group diagnostic",
+      "translation_applied": false,
+      "raw_sha256": "ea080ef5a25ac8f145262c00a465b3f6b6b1f08a90edc13ee90994209f03008a",
+      "annotation_sha256": "615eeacfc7b609932d27ca9bd9285395992319a9af39ed62123b72d6a87b7a6e",
+      "coordinate_mapping": {
+        "origin": [
+          384,
+          320
+        ],
+        "side": 192
+      },
+      "supplementary": {
+        "role": "ARM_HAND",
+        "eligible_for_zero_transform_diagnostic": false,
+        "gates": {
+          "source_review_explicit": false,
+          "applicable_length_intervals": false,
+          "required_positions": true,
+          "2D_finish": true,
+          "complete_source": true,
+          "no_extra_parts_explicit": true,
+          "RIGHT_supported": true,
+          "attachment_locatable": true,
+          "no_unwanted_weapon_explicit": true,
+          "grasp_posture_supported": true,
+          "continuous_forearm_wrist_hand_review": true
+        },
+        "required_locations": {
+          "sleeve_root": {
+            "error": 7.789811439781278,
+            "radius": 3.062200956937799,
+            "tolerance": 12,
+            "verdict": "PASS_PROXY_INTERVAL_ONLY",
+            "fitted": false
+          },
+          "elbow": {
+            "error": 1.699345044771912,
+            "radius": 3.3684210526315788,
+            "tolerance": 12,
+            "verdict": "PASS_PROXY_INTERVAL_ONLY",
+            "fitted": false
+          }
+        },
+        "optional_grasp_location": {
+          "error": null,
+          "verdict": "UNKNOWN_UNOBSERVABLE"
+        },
+        "axis_proxy_bound": {
+          "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+        },
+        "not_claimed": [
+          "source art acceptance",
+          "actual grasp/contact from mixed endpoints",
+          "anatomical wrist target",
+          "3D reachability"
+        ],
+        "unknown_is_not_pass": true
+      },
+      "technical_support_excluding_trial_permission": false,
+      "source_permission": "SOURCE_ONLY_TRIAL_NO_ASSEMBLY",
+      "actual_hand_weapon_contact": "NOT_TESTED",
+      "biological_bones": "NOT_CERTIFIED"
+    },
+    "B": {
+      "job_key": "ARM_HAND",
+      "coordinate_space": "CANONICAL1024_FIXED_PIXEL_CENTER_MAP",
+      "factor": 0.15311004784688995,
+      "points": {
+        "sleeve_root": {
+          "xy": [
+            449.7200956937799,
+            474.37081339712915
+          ],
+          "radius": 2.602870813397129,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "elbow": {
+          "xy": [
+            445.5861244019139,
+            419.2511961722488
+          ],
+          "radius": 3.5215311004784686,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "wrist_mouth": {
+          "xy": [
+            473.60526315789474,
+            366.42822966507174
+          ],
+          "radius": 1.6842105263157894,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "palm_center": {
+          "xy": [
+            481.10765550239233,
+            357.08851674641147
+          ],
+          "radius": 2.2966507177033493,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "grasp_axis_observed": {
+          "xy": null,
+          "radius": null,
+          "status": "UNKNOWN_UNOBSERVABLE"
+        },
+        "grip_axis_proxy": {
+          "xy": null,
+          "radius": null,
+          "status": "NOT_APPLICABLE_SINGLE_SOURCE",
+          "reason": "No weapon endpoints inARM_HAND; optional grasp observation not substituted for weapon-derived proxy"
+        }
+      },
+      "lengths": {
+        "shoulder_to_elbow_proxy": {
+          "value": 55.27442375691763,
+          "expected": 49.55491902929515,
+          "ratio": 1.1154174971861281,
+          "estimated_interval": [
+            49.150021843042026,
+            61.39882567079323
+          ],
+          "permitted_interval": [
+            42.12168117490088,
+            56.98815688368942
+          ],
+          "biological_bone_length": false,
+          "verdict": "UNKNOWN_THRESHOLD_OVERLAP"
+        },
+        "elbow_to_grip_proxy": {
+          "value": null,
+          "expected": 66.17077602688363,
+          "ratio": null,
+          "estimated_interval": null,
+          "permitted_interval": null,
+          "biological_bone_length": false,
+          "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+        },
+        "pommel_guard": {
+          "value": null,
+          "expected": 39.900486212576396,
+          "ratio": null,
+          "estimated_interval": null,
+          "permitted_interval": null,
+          "biological_bone_length": false,
+          "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+        },
+        "guard_tip": {
+          "value": null,
+          "expected": 186.2127884974606,
+          "ratio": null,
+          "estimated_interval": null,
+          "permitted_interval": null,
+          "biological_bone_length": false,
+          "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+        }
+      },
+      "locations": {
+        "sleeve_root": {
+          "error": 7.8903045829929015,
+          "radius": 2.602870813397129,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        },
+        "elbow": {
+          "error": 4.1954476572101465,
+          "radius": 3.5215311004784686,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        }
+      },
+      "axis_center_distance": null,
+      "axis_status_from_review": "NOT_APPLICABLE_SINGLE_SOURCE",
+      "axis_center_is_not_uncertainty_certificate": true,
+      "scale_verdict": "UNKNOWN_SOURCE_SCALE",
+      "handedness_status": "RIGHT_SUPPORTED",
+      "source_verdict_from_review": "UNKNOWN_THRESHOLD_OVERLAP",
+      "diagnostic_assembly_allowed_from_review": false,
+      "production_composite_allowed_from_review": false,
+      "cross_source_grip_measurement": "NOT_RUN_SOURCE_GATE; only after actual zero-transform group diagnostic",
+      "translation_applied": false,
+      "raw_sha256": "bcfff0f017f3b01bb63f814f3af8190ec54b79821e060042cd1c58c81a119141",
+      "annotation_sha256": "6d569a9eee7226fa0d68ee5e18f0bf8d719c3c067839e62a18a27023227ffa20",
+      "coordinate_mapping": {
+        "origin": [
+          384,
+          320
+        ],
+        "side": 192
+      },
+      "supplementary": {
+        "role": "ARM_HAND",
+        "eligible_for_zero_transform_diagnostic": false,
+        "gates": {
+          "source_review_explicit": false,
+          "applicable_length_intervals": false,
+          "required_positions": true,
+          "2D_finish": true,
+          "complete_source": true,
+          "no_extra_parts_explicit": true,
+          "RIGHT_supported": true,
+          "attachment_locatable": true,
+          "no_unwanted_weapon_explicit": true,
+          "grasp_posture_supported": true,
+          "continuous_forearm_wrist_hand_review": true
+        },
+        "required_locations": {
+          "sleeve_root": {
+            "error": 7.8903045829929015,
+            "radius": 2.602870813397129,
+            "tolerance": 12,
+            "verdict": "PASS_PROXY_INTERVAL_ONLY",
+            "fitted": false
+          },
+          "elbow": {
+            "error": 4.1954476572101465,
+            "radius": 3.5215311004784686,
+            "tolerance": 12,
+            "verdict": "PASS_PROXY_INTERVAL_ONLY",
+            "fitted": false
+          }
+        },
+        "optional_grasp_location": {
+          "error": null,
+          "verdict": "UNKNOWN_UNOBSERVABLE"
+        },
+        "axis_proxy_bound": {
+          "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+        },
+        "not_claimed": [
+          "source art acceptance",
+          "actual grasp/contact from mixed endpoints",
+          "anatomical wrist target",
+          "3D reachability"
+        ],
+        "unknown_is_not_pass": true
+      },
+      "technical_support_excluding_trial_permission": false,
+      "source_permission": "SOURCE_ONLY_TRIAL_NO_ASSEMBLY",
+      "actual_hand_weapon_contact": "NOT_TESTED",
+      "biological_bones": "NOT_CERTIFIED"
+    }
+  },
+  "image_calls": 0,
+  "same_cached_observations": true
+}

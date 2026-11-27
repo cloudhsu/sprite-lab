@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "new_image_calls": 0,
+  "original_sources_written": false,
+  "runtime": "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\runtime\\REPLAY-R031-20261127T181014320446Z",
+  "driver_sha256": "e4b9e19d71e1ccc9624c0003d92126b45d365c6729853a46b912270aaca1b355",
+  "runs": [
+    {
+      "script": "analyze_sources.py",
+      "sha256": "505f6d393a1f4ed667827cd4a0d5dfd129dd8029d0b1dd23dc7084c05222cdbb",
+      "exit_code": 0
+    },
+    {
+      "script": "measure_arms.py",
+      "sha256": "ece18b2f940a2b9f50517fbc4f172136058edcbf16b02fc7250863ddf5857a33",
+      "exit_code": 0
+    },
+    {
+      "script": "presentation.py",
+      "sha256": "9d1e7c131e547f82d2d52d3583b334e90ce4c1c73313b5728a2db7f3c09caf0f",
+      "exit_code": 0
+    }
+  ],
+  "exact_outputs": [
+    {
+      "path": "checks/raw-pixel-report.json",
+      "sha256": "73737d333f012cb86aa4b0c425ff8faf9ea2b3664761ea7b1de4b23a95dac85a",
+      "exact_bytes": true
+    },
+    {
+      "path": "checks/geometry-report.json",
+      "sha256": "01a5ce938263f2f8380e36452fa8a600fc35c3c6eb9331555e8d628e815a84c1",
+      "exact_bytes": true
+    },
+    {
+      "path": "previews/guide-and-arm-viewports.png",
+      "sha256": "9f46f64eb0348b9662c72082a98cc19e9e8d057dcde93c9f90e8c1831d6ce4f8",
+      "exact_bytes": true
+    },
+    {
+      "path": "previews/A-raw-three-backgrounds.png",
+      "sha256": "f1f41c80f3bf4048f02dc36289fa1cb212d7f8a308a16ffd4b73ba01e30c6161",
+      "exact_bytes": true
+    },
+    {
+      "path": "previews/A-source-canonical-window.png",
+      "sha256": "fae408a7b454e9130e0d686930755a65de80f309d2242bd1c29ba4bcd2e4bf7a",
+      "exact_bytes": true
+    },
+    {
+      "path": "previews/A-actual-points-canonical.png",
+      "sha256": "c56e6d3e027979ae3c7c8b9e0009f31c0be8a075c5178b7f36dabe8d2dc0daca",
+      "exact_bytes": true
+    },
+    {
+      "path": "previews/B-raw-three-backgrounds.png",
+      "sha256": "f7c174d387812cc0f9c927634c11ce86fbfbb7d2f7277e261272ec0e6c6f3f34",
+      "exact_bytes": true
+    },
+    {
+      "path": "previews/B-source-canonical-window.png",
+      "sha256": "cf03483d271671724bde6864a19202859c3924ee20382639f18dd4d40c31cf9b",
+      "exact_bytes": true
+    },
+    {
+      "path": "previews/B-actual-points-canonical.png",
+      "sha256": "b29195f88a79779bb0fce4b33a43ca89f80bb9bbd9a331922d54fd87a5f7f61f",
+      "exact_bytes": true
+    }
+  ],
+  "catalog_fixture_scope": "Empty isolated catalog only enables rendering2point diagnostics; real shared viewer validated separately, fixture catalog not compared or claimed real",
+  "scope": "Same stored raw and AI points, no independent anatomy or stochastic generation reproduction",
+  "dependencies": "Same local Python/Pillow/numpy/Windowsfont"
+}

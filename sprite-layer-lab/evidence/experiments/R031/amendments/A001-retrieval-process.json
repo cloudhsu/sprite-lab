@@ -1,0 +1,20 @@
+{
+  "id": "R031-A001",
+  "type": "APPENDED_RETRIEVAL_PROCESS_RECORD",
+  "recorded_at_utc": "2026-11-27T18:21:10.892843+00:00",
+  "source_trace": "C:\\Users\\cloud_hsu\\.codex\\sessions\\2026\\11\\18\\rollout-2026-11-18T10-31-30-01a1ec7e-b958-7c41-a61c-63f19eba1669.jsonl",
+  "turn_id": "01a21e2b-ee1d-71d2-8014-3e26f2906fd2",
+  "actual_image_calls_this_job": 1,
+  "image_generation_retries": 0,
+  "retrieval_process_failures": [
+    {
+      "timestamp": "2026-11-27T18:04:13.905Z",
+      "call_id": "call_0f071d7ff4ef496e91b06a09accd11ae",
+      "type": "custom_tool_call_output",
+      "error_text": "Script failed\nWall time 4.3 seconds\nOutput:\n\nScript error:\nexec_command failed: CreateProcess { message: \"Rejected(\\\"Failed to create unified exec process: CreateProcessAsUserW failed: 5 (存取被拒。) | cwd=D:\\\\\\\\Cloud\\\\\\\\sprite-lab\\\\\\\\sprite-layer-lab | cmd=C:\\\\\\\\Users\\\\\\\\cloud_hsu\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Microsoft\\\\\\\\WindowsApps\\\\\\\\pwsh.exe -NoProfile -Command \\\\\\\"try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}\\\\n@'\\\\nimport json,hashlib,shutil\\\\nfrom pathlib import Path\\\\nfr…2663 chars truncated…result.open('x',encoding='utf-8').write(json.dumps(meta,ensure_ascii=False,indent=2)+'\\\\\\\\n')\\\\nprint(json.dumps({'raw_destination':str(raw),'gui_result':str(result),'sha256':raw_sha,'dimensions':size,'mode':mode,'alpha_extrema':alpha_extrema,'output_hint_artifact':str(artifact),'requested_model':pre['requested_model'],'backing_model':None},ensure_ascii=False))\\\\n'@ | python -\\\\\\\" | env_u16_len=3504 | si_flags=256 | creation_flags=134743040\\\")\" }"
+    }
+  ],
+  "subsequent_retrieval": "Exact original artifact copied by cmd route; fullpath and hash verification preserved in checks/B-full-artifact-path.json",
+  "raw_sha256": "bcfff0f017f3b01bb63f814f3af8190ec54b79821e060042cd1c58c81a119141",
+  "frozen_C001_files_modified": false
+}

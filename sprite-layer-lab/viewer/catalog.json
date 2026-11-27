@@ -112294,6 +112294,236 @@
           ]
         }
       }
+    },
+    {
+      "id": "R031-A",
+      "label": "R031 A · 固定192候選1",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "SOURCE_TRIAL_NOT_CHARACTER",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R031/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（實際turn配置）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "底層模型UNKNOWN；來源與人物成果分開計。"
+      },
+      "note": "袖根至肘投影 56.30／導引 49.55；UNKNOWN_SOURCE_SCALE；RIGHT_SUPPORTED。只有臂手來源；未與武器接合。",
+      "directions": {
+        "SE": {
+          "status": "UNKNOWN_THRESHOLD_OVERLAP",
+          "playback_allowed": false,
+          "sequence_label": "單格臂手來源／無新動畫",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "舉劍過頭／連續臂手來源試驗",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R031/attempts/R031-SE-F03-ARM_HAND-A-A01/raw.png",
+              "source_only": true,
+              "primary_label": "原生完整臂手／固定條件重複來源，非人物合成",
+              "verdict": "UNKNOWN_THRESHOLD_OVERLAP",
+              "note": "袖根至肘投影 56.30／導引 49.55；UNKNOWN_SOURCE_SCALE；RIGHT_SUPPORTED。只有臂手來源；未與武器接合。",
+              "layers": [
+                {
+                  "id": "ARM_HAND",
+                  "label": "完整臂手原圖／無武器",
+                  "image": "../evidence/experiments/R031/attempts/R031-SE-F03-ARM_HAND-A-A01/raw.png",
+                  "sha256": "ea080ef5a25ac8f145262c00a465b3f6b6b1f08a90edc13ee90994209f03008a"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R031-guides",
+                  "label": "兩次共同底圖與部分灰上下文／非AI成果",
+                  "image": "../evidence/experiments/R031/previews/actual-guide-viewports.png"
+                },
+                {
+                  "id": "R031-pair",
+                  "label": "共同畫布導引與來源／右側只取固定閱讀窗",
+                  "image": "../evidence/experiments/R031/previews/guide-and-arm-viewports.png"
+                },
+                {
+                  "id": "R031-target",
+                  "label": "本組完整臂手導引／非人物成果",
+                  "image": "../evidence/experiments/R031/inputs/01-target1024.png"
+                },
+                {
+                  "id": "R031-points",
+                  "label": "實際代理點／白十字只標袖根與肘的導引",
+                  "image": "../evidence/experiments/R031/previews/A-actual-points-canonical.png"
+                },
+                {
+                  "id": "R031-backgrounds",
+                  "label": "原生raw三底／未清理alpha",
+                  "image": "../evidence/experiments/R031/previews/A-raw-three-backgrounds.png"
+                },
+                {
+                  "id": "R031-material",
+                  "label": "參考2材質／非比例與姿勢",
+                  "image": "../evidence/experiments/R031/inputs/02-material-only.png"
+                },
+                {
+                  "id": "R031-handref",
+                  "label": "參考3右手拓樸用途／不複製劍、比例或視角",
+                  "image": "../evidence/experiments/R031/inputs/03-original-grip.png"
+                },
+                {
+                  "id": "R031-context",
+                  "label": "參考4灰身體／不輸出其像素",
+                  "image": "../evidence/experiments/R031/inputs/04-body1024.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步流程",
+                  "path": "../evidence/experiments/R031/WORKFLOW.md"
+                },
+                {
+                  "label": "執行契約 v1",
+                  "path": "../evidence/experiments/R031/contracts/trial-v1.json"
+                },
+                {
+                  "label": "實際封包",
+                  "path": "../evidence/experiments/R031/attempts/R031-SE-F03-ARM_HAND-A-A01/tool-packet.json"
+                },
+                {
+                  "label": "實際執行映射與模型",
+                  "path": "../evidence/experiments/R031/attempts/R031-SE-F03-ARM_HAND-A-A01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "原生觀測",
+                  "path": "../evidence/experiments/R031/reviews/astra-A-observations.json"
+                },
+                {
+                  "label": "投影代理與來源檢查",
+                  "path": "../evidence/experiments/R031/checks/geometry-report.json"
+                },
+                {
+                  "label": "結果統計",
+                  "path": "../evidence/experiments/R031/STATISTICS.md"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R031-B",
+      "label": "R031 B · 固定192候選2",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "SOURCE_TRIAL_NOT_CHARACTER",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R031/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（實際turn配置）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "底層模型UNKNOWN；來源與人物成果分開計。"
+      },
+      "note": "袖根至肘投影 55.27／導引 49.55；UNKNOWN_SOURCE_SCALE；RIGHT_SUPPORTED。只有臂手來源；未與武器接合。",
+      "directions": {
+        "SE": {
+          "status": "UNKNOWN_THRESHOLD_OVERLAP",
+          "playback_allowed": false,
+          "sequence_label": "單格臂手來源／無新動畫",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "舉劍過頭／連續臂手來源試驗",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R031/attempts/R031-SE-F03-ARM_HAND-B-A01/raw.png",
+              "source_only": true,
+              "primary_label": "原生完整臂手／固定條件重複來源，非人物合成",
+              "verdict": "UNKNOWN_THRESHOLD_OVERLAP",
+              "note": "袖根至肘投影 55.27／導引 49.55；UNKNOWN_SOURCE_SCALE；RIGHT_SUPPORTED。只有臂手來源；未與武器接合。",
+              "layers": [
+                {
+                  "id": "ARM_HAND",
+                  "label": "完整臂手原圖／無武器",
+                  "image": "../evidence/experiments/R031/attempts/R031-SE-F03-ARM_HAND-B-A01/raw.png",
+                  "sha256": "bcfff0f017f3b01bb63f814f3af8190ec54b79821e060042cd1c58c81a119141"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R031-guides",
+                  "label": "兩次共同底圖與部分灰上下文／非AI成果",
+                  "image": "../evidence/experiments/R031/previews/actual-guide-viewports.png"
+                },
+                {
+                  "id": "R031-pair",
+                  "label": "共同畫布導引與來源／右側只取固定閱讀窗",
+                  "image": "../evidence/experiments/R031/previews/guide-and-arm-viewports.png"
+                },
+                {
+                  "id": "R031-target",
+                  "label": "本組完整臂手導引／非人物成果",
+                  "image": "../evidence/experiments/R031/inputs/01-target1024.png"
+                },
+                {
+                  "id": "R031-points",
+                  "label": "實際代理點／白十字只標袖根與肘的導引",
+                  "image": "../evidence/experiments/R031/previews/B-actual-points-canonical.png"
+                },
+                {
+                  "id": "R031-backgrounds",
+                  "label": "原生raw三底／未清理alpha",
+                  "image": "../evidence/experiments/R031/previews/B-raw-three-backgrounds.png"
+                },
+                {
+                  "id": "R031-material",
+                  "label": "參考2材質／非比例與姿勢",
+                  "image": "../evidence/experiments/R031/inputs/02-material-only.png"
+                },
+                {
+                  "id": "R031-handref",
+                  "label": "參考3右手拓樸用途／不複製劍、比例或視角",
+                  "image": "../evidence/experiments/R031/inputs/03-original-grip.png"
+                },
+                {
+                  "id": "R031-context",
+                  "label": "參考4灰身體／不輸出其像素",
+                  "image": "../evidence/experiments/R031/inputs/04-body1024.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步流程",
+                  "path": "../evidence/experiments/R031/WORKFLOW.md"
+                },
+                {
+                  "label": "執行契約 v1",
+                  "path": "../evidence/experiments/R031/contracts/trial-v1.json"
+                },
+                {
+                  "label": "實際封包",
+                  "path": "../evidence/experiments/R031/attempts/R031-SE-F03-ARM_HAND-B-A01/tool-packet.json"
+                },
+                {
+                  "label": "實際執行映射與模型",
+                  "path": "../evidence/experiments/R031/attempts/R031-SE-F03-ARM_HAND-B-A01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "原生觀測",
+                  "path": "../evidence/experiments/R031/reviews/astra-B-observations.json"
+                },
+                {
+                  "label": "投影代理與來源檢查",
+                  "path": "../evidence/experiments/R031/checks/geometry-report.json"
+                },
+                {
+                  "label": "結果統計",
+                  "path": "../evidence/experiments/R031/STATISTICS.md"
+                }
+              ]
+            }
+          ]
+        }
+      }
     }
   ],
   "review_readiness": {

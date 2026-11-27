@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.24｜2026-11-28｜維護root｜狀態R030臂手A失敗B未知／R029武器候選保留／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.25｜2026-11-28｜維護root｜狀態R031固定臂手兩候選仍未知／R029武器候選保留／正式接受0｜美術接受使用者。
+
+2026-11-28 R031 同一192近景封包兩次新執行，2call／2raw：上臂投影56.30、55.27均UNKNOWN，四項袖根／肘位置通過，兩張右手閉握與腕掌連續有AI支持；0採用／試組／人物／動畫。歷史R030-B另列不改判，METHOD0.23保留。下一步先校準衣袖量點與3D中心是否同位，不追加產圖或放寬門檻；本輪日誌暫緩避免重複L041。[來源與標點](http://127.0.0.1:8765/viewer/?v=R031#version=R031-B&direction=SE&frame=0&inspection=R031-points) · [流程](evidence/experiments/R031/WORKFLOW.md) · [統計](evidence/experiments/R031/STATISTICS.md)。
 
 2026-11-28 R030 新臂手來源 A／B 各 1call：A 上臂投影191.54 FAIL；固定192近景 B 為54.06，區間48.55–59.58跨原上限56.99，仍 UNKNOWN。B 袖根／肘位置通過，兩張右手閉握及腕掌連續性有 AI 支持；握軸不可觀測，0採用／新人物／動畫。METHOD仍0.23，下一輪先驗固定條件變異。[來源與標點](http://127.0.0.1:8765/viewer/?v=R030#version=R030-B&direction=SE&frame=0&inspection=R030-points) · [逐步流程](evidence/experiments/R030/WORKFLOW.md) · [統計](evidence/experiments/R030/STATISTICS.md) · [L041日誌](devlogs/index.html)（草稿）。
 

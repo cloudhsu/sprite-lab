@@ -9,4 +9,5 @@
 - 人手 TXT 是目前文案來源；重建不得覆寫未採納的作者修改。封存、提交、已發布和方法驗證是不同狀態。
 - 沿用既有 Luna／Astra 角色會話，不自行建立替代；原 generation-hold 和目的地保護繼續有效。
 - 優先用 Git diff 與來源 hash 核對變動；按實際變更執行必要檢查。新 Python 測試使用標準 unittest／pytest，不另建自製測試框架。
+- `record_workflow_step.record_event` 函式只寫事件與快照；匯入呼叫後，root 必須明確執行 `sprite-layer-lab/tools/build_stage_board.py` 才刷新進度投影。對外回報網頁狀態前讀回實際輪次／格／階段；CLI recorder 入口已含刷新。
 - 快取與程序狀態不進版控；正式資料、失敗、日誌及可追溯收據需提交。提交與推送後讀回實際 ref／內容，據實說明未執行事項。

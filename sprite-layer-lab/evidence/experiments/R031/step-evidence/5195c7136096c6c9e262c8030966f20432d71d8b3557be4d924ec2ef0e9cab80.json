@@ -1,0 +1,156 @@
+{
+  "id": "R030-OUTCOME-v1",
+  "method_used": "0.23",
+  "method_after": "0.23",
+  "status": "SOURCE_PAIR_COMPLETE_NONE_ADOPTED",
+  "fixed_case_count": 1,
+  "image_calls": 2,
+  "raw_images": 2,
+  "retries": 0,
+  "delivered_raw_calls": 2,
+  "requested_canvas": [
+    1024,
+    1024
+  ],
+  "actual_native_canvas": [
+    1254,
+    1254
+  ],
+  "requested_canvas_conformant_sources": 0,
+  "source_groups": 2,
+  "complete_generated_component_sources": 2,
+  "generated_layer_source_images": 2,
+  "production_ready_layers": 0,
+  "source_scale_fail": 1,
+  "source_scale_unknown": 1,
+  "source_proxy_supported": 0,
+  "applicable_length_fields": {
+    "denominator": 2,
+    "PASS": 0,
+    "FAIL": 1,
+    "UNKNOWN": 1
+  },
+  "inapplicable_length_fields": 6,
+  "required_location_fields": {
+    "denominator": 4,
+    "PASS": 2,
+    "FAIL": 2,
+    "UNKNOWN": 0
+  },
+  "handedness_ai_reviewed": 2,
+  "RIGHT_SUPPORTED": 2,
+  "handedness_unknown": 0,
+  "unobservable_grasp_axis_sources": 2,
+  "program_alert_images": {
+    "denominator": 2,
+    "FAIL": 1,
+    "UNKNOWN": 1
+  },
+  "ai_review_images": {
+    "denominator": 2,
+    "FAIL": 1,
+    "UNKNOWN": 1
+  },
+  "same_image_alerts_not_independent_failures": true,
+  "user_reviewed_sources": 0,
+  "user_accepted_sources": 0,
+  "generated_masks": 0,
+  "diagnostic_composites": 0,
+  "new_final_character_frames": 0,
+  "new_animations": 0,
+  "owner_accepted": 0,
+  "groups": {
+    "A": {
+      "scale": "FAIL_SOURCE_SCALE",
+      "ai_verdict": "FAIL_SOURCE_SCALE",
+      "upperarm": {
+        "value": 191.53620256475867,
+        "expected": 49.55491902929515,
+        "ratio": 3.865129967249651,
+        "estimated_interval": [
+          170.3049425966566,
+          212.76746253286075
+        ],
+        "permitted_interval": [
+          42.12168117490088,
+          56.98815688368942
+        ],
+        "biological_bone_length": false,
+        "verdict": "FAIL"
+      },
+      "locations": {
+        "sleeve_root": {
+          "error": 318.4174644092047,
+          "radius": 9.799043062200957,
+          "tolerance": 12,
+          "verdict": "FAIL",
+          "fitted": false
+        },
+        "elbow": {
+          "error": 189.69093314023058,
+          "radius": 11.432216905901116,
+          "tolerance": 12,
+          "verdict": "FAIL",
+          "fitted": false
+        }
+      },
+      "hand": "RIGHT_SUPPORTED",
+      "technical_source_support": false
+    },
+    "B": {
+      "scale": "UNKNOWN_SOURCE_SCALE",
+      "ai_verdict": "UNKNOWN_THRESHOLD_OVERLAP",
+      "upperarm": {
+        "value": 54.064976886086676,
+        "expected": 49.55491902929515,
+        "ratio": 1.0910113051365362,
+        "estimated_interval": [
+          48.55301516359864,
+          59.576938608574714
+        ],
+        "permitted_interval": [
+          42.12168117490088,
+          56.98815688368942
+        ],
+        "biological_bone_length": false,
+        "verdict": "UNKNOWN_THRESHOLD_OVERLAP"
+      },
+      "locations": {
+        "sleeve_root": {
+          "error": 7.478385708837573,
+          "radius": 2.1435406698564594,
+          "tolerance": 12,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "fitted": false
+        },
+        "elbow": {
+          "error": 4.088090351553588,
+          "radius": 3.3684210526315788,
+          "tolerance": 12,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "fitted": false
+        }
+      },
+      "hand": "RIGHT_SUPPORTED",
+      "technical_source_support": false
+    }
+  },
+  "improvement": "B root/elbow positions supported and nominal/interval upperarm much closer than A; source length interval still overlaps threshold",
+  "adopted_default": false,
+  "next_priority": "Prospectively fixed192 repeated ARM_HAND candidates with a small fixed call budget; no ROI/prompt/gate tuning after returned images. R031 not run/allowed here.",
+  "limits": [
+    "One fixed SE/F03 case, one new image per group, same persistent role, not independent/blinded",
+    "Crop occupancy, resampling, partial gray context and required coordinate wording are a framing package",
+    "Upperarm is a projected sleeve-root/elbow proxy, not biological bone length; cloth makes elbow localization uncertain",
+    "AI radial estimates are not statistical confidence intervals; nominal proximity alone is not PASS",
+    "Right-hand/grasp/continuity support is visible2D only; grasp-axis remains unobservable in both",
+    "Alpha review covers stated views only; no raw cleanup or all-edge certificate",
+    "No source assembly, character, new animation or owner acceptance; old feet and shoulder defects remain"
+  ],
+  "model_info": {
+    "actual_configured_role_model": "gpt-6-luna",
+    "backing_image_model": null
+  },
+  "hold_active": true,
+  "remaining_call_budget": 0
+}

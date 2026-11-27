@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T17:03:26.220418+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T18:16:39.182803+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1800,6 +1800,30 @@
 - F03／compose：STOPPED、NOT_APPLICABLE。Keep one weapon source for followup without claiming hand or character assembly
 - F03／design：DONE、PASS。Adopt source provenance and observation interpretation rules in METHOD0.23
 - CLIP／archive：DONE、REVIEW。Freeze one weapon proxy-supported source and one unresolved control
+
+### atk01／SE／R030／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R030/workflow-events.jsonl)
+
+- F03／design：DONE、REVIEW。固定完整連續臂手的全畫布與192近景對照
+- F03／guide：DONE、PASS。Bind reviewed viewport pair and two exact packets to bounded allowances
+- F03／generate：DONE、REVIEW。A 完整連續臂手一次產圖、原生像素與精確來源核對
+- F03／generate：DONE、REVIEW。B 完整連續臂手一次產圖、原生像素與精確來源核對
+- F03／frame_review：DONE、REVIEW。兩來源原判準量測；A失敗、B未知，均不採用
+- CLIP／archive：DONE、REVIEW。封存兩來源：A失敗、B未知，保留所有原圖與觀測
+
+### atk01／SE／R031／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R031/workflow-events.jsonl)
+
+- F03／design：DONE、REVIEW。固定192近景、同提示詞與參考圖，預定兩次新候選
+- F03／guide：DONE、PASS。Bind reviewed viewport pair and two exact packets to bounded allowances
+- F03／generate：IN_PROGRESS、NOT_RUN。既有Luna核對固定封包與四參考，執行候選1
+- F03／generate：DONE、REVIEW。固定條件候選A：原生來源已交付與完整路徑核對
+- F03／generate：IN_PROGRESS、NOT_RUN。固定條件候選B：同封包第二次預定執行中
+- F03／generate：DONE、REVIEW。固定條件候選B已交付，完整原始路徑與位元核對
+- F03／frame_review：DONE、REVIEW。同封包兩個新來源與歷史候選分開判讀及計數
+- CLIP／archive：DONE、REVIEW。封存同封包兩候選均未知的原始證據
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

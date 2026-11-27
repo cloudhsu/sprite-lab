@@ -53,3 +53,8 @@ idle先採三張來源姿勢的試驗提案：基本持劍、輕微吸氣抬起�
 此專案原有每輪workflow-events、raw／配方、凍結inventory與Markdown報告；現有工具缺少「共用階段狀態、逐步固定快照、整段涵蓋度與同頁檢視」。因此只新增專案記錄器／資料投影，重用原有資料與viewer；既有QC、Luna呼叫及封存流程保留，不改Skill或新增Skill交換格式。
 
 實作： [記錄器](tools/record_workflow_step.py)、[進度投影](tools/build_stage_board.py)、[本輪流程](evidence/experiments/R011/WORKFLOW.md)。這次是專案工作資料；正式Skill候選選取／去識別／匯出仍待後續，沒有把本頁當Skill成效證明。
+
+
+## R031 補記：事件與網頁投影分開刷新
+
+匯入 `record_workflow_step.record_event` 只保存事件與快照。批次呼叫後須明確執行 `python sprite-layer-lab/tools/build_stage_board.py`，對外回報前再讀實際網頁輪次／格／階段；CLI recorder 入口已自帶刷新。R030／R031 原事件完整，之前漏了投影刷新，已補成38筆、零警告並以瀏覽器實際選取驗證。見 [更正與證據](evidence/decisions/R031-PROGRESS-REFRESH/WORKFLOW.md)。原IN_PROGRESS事件不等於當時網頁已即時同步，不回改歷史時間或凍結檔。
