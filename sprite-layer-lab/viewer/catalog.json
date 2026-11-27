@@ -112615,6 +112615,202 @@
           ]
         }
       }
+    },
+    {
+      "id": "R033-A",
+      "label": "R033 · A臂手＋既有完整劍／僅接觸排除",
+      "artifact_kind": "REGISTERED_CONTACT_DIAGNOSTIC_NOT_FINAL_CHARACTER",
+      "status": "REJECT_ONLY_DIAGNOSTIC",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R033/WORKFLOW.md",
+      "models": {
+        "orchestrator": "root／固定逆映射與既有Astra區域觀測",
+        "tool": "OFFLINE_FIXED_REGISTRATION_DIAGNOSTIC",
+        "image_model": null,
+        "note": "本輪image_gen未呼叫；歷史圖由既有Luna產出，底層模型未公開。"
+      },
+      "note": "原座標必要外框接觸排除診斷：UNKNOWN_NOT_EXCLUDED。沒有contact PASS，舊臂長UNKNOWN與採用0不改。",
+      "directions": {
+        "SE": {
+          "status": "CONTACT_DIAGNOSTIC_ONLY",
+          "playback_allowed": false,
+          "sequence_label": "單格定位診斷／0新動畫",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "SE舉劍過頭／原座標部件接觸排除",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R033/previews/A-weapon_then_complete_arm.png",
+              "source_only": true,
+              "primary_label": "手劍定位診斷／非正式人物合成",
+              "verdict": "UNKNOWN_NOT_EXCLUDED",
+              "note": "原座標必要外框接觸排除診斷：UNKNOWN_NOT_EXCLUDED。沒有contact PASS，舊臂長UNKNOWN與採用0不改。",
+              "layers": [
+                {
+                  "id": "COMPLETE_WEAPON_DIAGNOSTIC",
+                  "label": "完整劍／診斷固定映射",
+                  "image": "../evidence/experiments/R033/previews/weapon-fixed-canonical.png",
+                  "sha256": "c3d62494365abb22376c355561408fc4289dc6e2195754b3832487731968e3ab"
+                },
+                {
+                  "id": "COMPLETE_ARM_DIAGNOSTIC",
+                  "label": "完整臂手／診斷固定映射",
+                  "image": "../evidence/experiments/R033/previews/arm-A-fixed-canonical.png",
+                  "sha256": "7837360e3e8835a0b267fd95b16bc1411db5203cbd9cde9d6e9cdf8fd66a18a1"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R033-orders",
+                  "label": "共同裁窗比較兩種完整部件疊序／只供讀圖",
+                  "image": "../evidence/experiments/R033/previews/A-order-reading.png"
+                },
+                {
+                  "id": "R033-reverse",
+                  "label": "完整臂手先、劍後／未採用的另一疊序",
+                  "image": "../evidence/experiments/R033/previews/A-complete_arm_then_weapon.png"
+                },
+                {
+                  "id": "R033-bounds",
+                  "label": "黃手框／青完整柄框／含誤差的保守外框",
+                  "image": "../evidence/experiments/R033/previews/A-expanded-envelopes.png"
+                },
+                {
+                  "id": "R033-arm",
+                  "label": "完整臂手／固定192映射；非正式圖層",
+                  "image": "../evidence/experiments/R033/previews/arm-A-fixed-canonical.png"
+                },
+                {
+                  "id": "R033-weapon",
+                  "label": "完整劍／固定352映射；非正式圖層",
+                  "image": "../evidence/experiments/R033/previews/weapon-fixed-canonical.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步流程",
+                  "path": "../evidence/experiments/R033/WORKFLOW.md"
+                },
+                {
+                  "label": "生效契約v2",
+                  "path": "../evidence/experiments/R033/contracts/trial-v2.json"
+                },
+                {
+                  "label": "原生區域觀測",
+                  "path": "../evidence/experiments/R033/reviews/astra-region-observations.json"
+                },
+                {
+                  "label": "必要外框排除結果",
+                  "path": "../evidence/experiments/R033/checks/contact-report.json"
+                },
+                {
+                  "label": "統計",
+                  "path": "../evidence/experiments/R033/STATISTICS.md"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R033-B",
+      "label": "R033 · B臂手＋既有完整劍／僅接觸排除",
+      "artifact_kind": "REGISTERED_CONTACT_DIAGNOSTIC_NOT_FINAL_CHARACTER",
+      "status": "REJECT_ONLY_DIAGNOSTIC",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R033/WORKFLOW.md",
+      "models": {
+        "orchestrator": "root／固定逆映射與既有Astra區域觀測",
+        "tool": "OFFLINE_FIXED_REGISTRATION_DIAGNOSTIC",
+        "image_model": null,
+        "note": "本輪image_gen未呼叫；歷史圖由既有Luna產出，底層模型未公開。"
+      },
+      "note": "原座標必要外框接觸排除診斷：UNKNOWN_NOT_EXCLUDED。沒有contact PASS，舊臂長UNKNOWN與採用0不改。",
+      "directions": {
+        "SE": {
+          "status": "CONTACT_DIAGNOSTIC_ONLY",
+          "playback_allowed": false,
+          "sequence_label": "單格定位診斷／0新動畫",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "SE舉劍過頭／原座標部件接觸排除",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R033/previews/B-weapon_then_complete_arm.png",
+              "source_only": true,
+              "primary_label": "手劍定位診斷／非正式人物合成",
+              "verdict": "UNKNOWN_NOT_EXCLUDED",
+              "note": "原座標必要外框接觸排除診斷：UNKNOWN_NOT_EXCLUDED。沒有contact PASS，舊臂長UNKNOWN與採用0不改。",
+              "layers": [
+                {
+                  "id": "COMPLETE_WEAPON_DIAGNOSTIC",
+                  "label": "完整劍／診斷固定映射",
+                  "image": "../evidence/experiments/R033/previews/weapon-fixed-canonical.png",
+                  "sha256": "c3d62494365abb22376c355561408fc4289dc6e2195754b3832487731968e3ab"
+                },
+                {
+                  "id": "COMPLETE_ARM_DIAGNOSTIC",
+                  "label": "完整臂手／診斷固定映射",
+                  "image": "../evidence/experiments/R033/previews/arm-B-fixed-canonical.png",
+                  "sha256": "3b4ac73748ef1a99adb670c5f761bd8aee131e5c9d464f046adfcb61554aeb2c"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R033-orders",
+                  "label": "共同裁窗比較兩種完整部件疊序／只供讀圖",
+                  "image": "../evidence/experiments/R033/previews/B-order-reading.png"
+                },
+                {
+                  "id": "R033-reverse",
+                  "label": "完整臂手先、劍後／未採用的另一疊序",
+                  "image": "../evidence/experiments/R033/previews/B-complete_arm_then_weapon.png"
+                },
+                {
+                  "id": "R033-bounds",
+                  "label": "黃手框／青完整柄框／含誤差的保守外框",
+                  "image": "../evidence/experiments/R033/previews/B-expanded-envelopes.png"
+                },
+                {
+                  "id": "R033-arm",
+                  "label": "完整臂手／固定192映射；非正式圖層",
+                  "image": "../evidence/experiments/R033/previews/arm-B-fixed-canonical.png"
+                },
+                {
+                  "id": "R033-weapon",
+                  "label": "完整劍／固定352映射；非正式圖層",
+                  "image": "../evidence/experiments/R033/previews/weapon-fixed-canonical.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步流程",
+                  "path": "../evidence/experiments/R033/WORKFLOW.md"
+                },
+                {
+                  "label": "生效契約v2",
+                  "path": "../evidence/experiments/R033/contracts/trial-v2.json"
+                },
+                {
+                  "label": "原生區域觀測",
+                  "path": "../evidence/experiments/R033/reviews/astra-region-observations.json"
+                },
+                {
+                  "label": "必要外框排除結果",
+                  "path": "../evidence/experiments/R033/checks/contact-report.json"
+                },
+                {
+                  "label": "統計",
+                  "path": "../evidence/experiments/R033/STATISTICS.md"
+                }
+              ]
+            }
+          ]
+        }
+      }
     }
   ],
   "review_readiness": {

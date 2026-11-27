@@ -1,0 +1,86 @@
+{
+  "id": "R031-A-ASTRA-OBSERVATIONS",
+  "source": "Actual existing /root/astra_art_review final response; root transcription",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "coordinate_space": "RAW_NATIVE_1254",
+  "raw_sha256": "ea080ef5a25ac8f145262c00a465b3f6b6b1f08a90edc13ee90994209f03008a",
+  "expected_pose_seen": true,
+  "blind_review": false,
+  "observed_points": {
+    "sleeve_root": {
+      "xy": [
+        443,
+        1011
+      ],
+      "uncertainty_radius_px": 20,
+      "evidence": "Complete broad navy lower curved cut face; unequal corner heights, middle estimated"
+    },
+    "elbow": {
+      "xy": [
+        420,
+        644
+      ],
+      "uncertainty_radius_px": 22,
+      "evidence": "Outer contour turn with inner folds; joint hidden under cloth"
+    },
+    "wrist_mouth": {
+      "xy": [
+        597,
+        301
+      ],
+      "uncertainty_radius_px": 8,
+      "evidence": "Middle of gray cuff/skin boundary under little finger and palm-root"
+    },
+    "palm_center": {
+      "xy": [
+        637,
+        238
+      ],
+      "uncertainty_radius_px": 14,
+      "evidence": "Thenar/palm-root/flexed finger estimates; part of palm occluded"
+    },
+    "grasp_axis_observed": {
+      "xy": null,
+      "uncertainty_radius_px": null,
+      "evidence": "Flexed fingers/thumb hide inside-fist space, no independent grasp axis"
+    }
+  },
+  "handedness": {
+    "status": "RIGHT_SUPPORTED",
+    "evidence": "Palmar thenar wrist-to-thumb-root trace, visible thumbnail, inward thumb over index; four fingers curl in order toward palm-root"
+  },
+  "grasp_posture": {
+    "status": "SUPPORTED_GRASP_POSTURE"
+  },
+  "arm_wrist_hand_continuity": {
+    "status": "SUPPORTED_CONTINUITY",
+    "evidence": "Bracer converges to same cuff and palm-root continuous; no visible gap or wrong connection"
+  },
+  "style": {
+    "status": "SUPPORTED_2D_LINE_FLAT_CEL"
+  },
+  "completeness": "SUPPORTED_COMPLETE_COMPONENT",
+  "sleeve_root_independently_locatable": true,
+  "extra_body_head_armor_or_hand_visible": false,
+  "unwanted_weapon_visible": false,
+  "actual_hand_weapon_contact": "NOT_TESTED",
+  "verdict": "UNKNOWN_THRESHOLD_OVERLAP",
+  "diagnostic_assembly_allowed": false,
+  "production_composite_allowed": false,
+  "owner_acceptance": "NOT_REVIEWED",
+  "edge_review": {
+    "status": "NO_CONTINUOUS_HALO_IN_REVIEWED_VIEWS",
+    "views": [
+      "native normal light/navy/teal composites",
+      "native palm/wrist/elbow/root details"
+    ],
+    "limits": "Reviewed views only; no all-edge certificate, raw alpha unchanged"
+  },
+  "limits": [
+    "No biological wrist truth, actual hand/weapon contact or torso attachment certification",
+    "Observation only, not candidate selection"
+  ]
+}

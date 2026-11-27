@@ -1,0 +1,65 @@
+{
+  "id": "R032-OUTCOME-v1",
+  "method_used": "0.23",
+  "method_after": "0.24",
+  "status": "REFERENCE_CALIBRATION_ONLY_NO_ART_ADOPTION",
+  "fixed_case_count": 1,
+  "image_calls": 0,
+  "raw_images_from_generation": 0,
+  "complete_candidate_character_frames": 0,
+  "production_ready_layers": 0,
+  "new_final_character_frames": 0,
+  "new_animations": 0,
+  "owner_accepted": 0,
+  "primary_unmarked_guide_observations": {
+    "images": 1,
+    "required_points": 2,
+    "independently_localized": 0,
+    "UNKNOWN_UNOBSERVABLE": 2
+  },
+  "optional_distinct_visible_points": 2,
+  "known_coordinate_controls": {
+    "exact_design": "PASS_PROXY_LENGTHS_ONLY",
+    "saved_PNG_recovery_secondary": "PASS_PROXY_LENGTHS_ONLY",
+    "independent_cases": 1
+  },
+  "known_center_length": 49.54856742132183,
+  "different_visible_features_distance_not_graded": 64.90777712454802,
+  "shoulder_cap_samples512": {
+    "projected_cap_samples512": 107,
+    "visible_or_equal_depth_cap_samples512": 0,
+    "occluded_cap_samples512": 107,
+    "nearest_center_sample512_xy": [
+      225,
+      233
+    ],
+    "nearest_center_sample_visible_cap": false,
+    "nearest_sample_is_not_exact_point_visibility_certificate": true,
+    "basis": "Separate actual shoulder-cap triangles versus full arm/hand z-buffer; no mean-depth shortcut or anatomy claim"
+  },
+  "rendered_guide_pixel_equal": true,
+  "half_pixel_convention": "Legacy targets are rounded boundary coordinates, about+.5 from center-index; common endpoint offset cancels from length, not a length-excess explanation",
+  "hypothesis_result": "Unmarked old image definitions are not observable on this guide; interchangeability with rig centers unsupported. Does not establish magnitude of R031 annotation bias.",
+  "source_proxy_supported": 0,
+  "adopted_sources": 0,
+  "production_masks": 0,
+  "contact_diagnostics_performed": 0,
+  "historical_verdicts_rewritten": 0,
+  "historical_raw_or_points_changed": false,
+  "hold_byte_identical": true,
+  "method_changes": [
+    "Explicit landmark kinds and observation provenance",
+    "Require evidence of homologous endpoints before numerical comparison",
+    "Version future boundary/center-index targets instead of shifting old data",
+    "Allow separately contracted reject-only contact screens, with UNKNOWN retained and no adoption permission"
+  ],
+  "next_priority": "R033 proposed zero-call reject-only contact screen of complete existing2D arm/hand and weapon at original fixed inverses. Only clear separation beyond uncertainty may reject; overlap or hidden contact remainsUNKNOWN. Not yet run or approved as an exact contract.",
+  "limits": [
+    "OneSE/F03 scaffold case; no finger anatomy, biological bone or8direction acceptance",
+    "Reviewer saw previous pose/targets, not blind; new markers withheld until primary observations locked",
+    "Known marker PASS only validates mapping/processing, not generated sprite correctness",
+    "Visible rim/material transition64.91 is not comparable to center distance49.55",
+    "No numerical art annotation bias, no retrospective source promotion, no new final characters",
+    "Shoulder-cap visibility claim covers107sample positions in this case, not every continuous point"
+  ]
+}

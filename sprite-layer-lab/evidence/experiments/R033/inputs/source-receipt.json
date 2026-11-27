@@ -1,0 +1,79 @@
+{
+  "id": "R033-SOURCES",
+  "base_commit": "c2afd4d4c14d7814f7af8dd7152dc747228f31d2",
+  "remote_main_equal": true,
+  "inputs": [
+    {
+      "source": "evidence/experiments/R031/attempts/R031-SE-F03-ARM_HAND-A-A01/raw.png",
+      "copy": "evidence/experiments/R033/inputs/arm-A-raw.png",
+      "sha256": "ea080ef5a25ac8f145262c00a465b3f6b6b1f08a90edc13ee90994209f03008a"
+    },
+    {
+      "source": "evidence/experiments/R031/reviews/astra-A-observations.json",
+      "copy": "evidence/experiments/R033/inputs/arm-A-prior-observations.json",
+      "sha256": "615eeacfc7b609932d27ca9bd9285395992319a9af39ed62123b72d6a87b7a6e"
+    },
+    {
+      "source": "evidence/experiments/R031/attempts/R031-SE-F03-ARM_HAND-B-A01/raw.png",
+      "copy": "evidence/experiments/R033/inputs/arm-B-raw.png",
+      "sha256": "bcfff0f017f3b01bb63f814f3af8190ec54b79821e060042cd1c58c81a119141"
+    },
+    {
+      "source": "evidence/experiments/R031/reviews/astra-B-observations.json",
+      "copy": "evidence/experiments/R033/inputs/arm-B-prior-observations.json",
+      "sha256": "6d569a9eee7226fa0d68ee5e18f0bf8d719c3c067839e62a18a27023227ffa20"
+    },
+    {
+      "source": "evidence/experiments/R029/attempts/R029-SE-F03-WEAPON-B-A01/raw.png",
+      "copy": "evidence/experiments/R033/inputs/weapon-raw.png",
+      "sha256": "fab62b630333c46f5d0b452a1776dba3dad1702d50837c08544da84631e518d9"
+    },
+    {
+      "source": "evidence/experiments/R029/reviews/astra-B-observations.json",
+      "copy": "evidence/experiments/R033/inputs/weapon-prior-observations.json",
+      "sha256": "c3d5299a7c15cb32bccc4834070e96562834df5a35387a4aea85d71dfd8e1c2d"
+    },
+    {
+      "source": "evidence/experiments/R031/contracts/trial-v1.json",
+      "copy": "evidence/experiments/R033/inputs/arm-trial.snapshot.json",
+      "sha256": "d4cae70d17173eb81a54f290f72698dd1a0c566c5d095fb18e8149b70d759f1d"
+    },
+    {
+      "source": "evidence/experiments/R029/contracts/trial-v1.json",
+      "copy": "evidence/experiments/R033/inputs/weapon-trial.snapshot.json",
+      "sha256": "2d253605776a611dd28f7ee072a832e3d32ebbc20331a59be666950fa0d94ff2"
+    },
+    {
+      "source": "evidence/experiments/R029/checkpoints/C001/inventory.json",
+      "copy": "evidence/experiments/R033/inputs/R029-C001.snapshot.json",
+      "sha256": "a98fe691b54b801b5f7540263f616703db3434d0bae4e946e0c0020b2b951986"
+    },
+    {
+      "source": "evidence/experiments/R031/checkpoints/C001/inventory.json",
+      "copy": "evidence/experiments/R033/inputs/R031-C001.snapshot.json",
+      "sha256": "66f29b8f14846bbcd91c5c04ab21d20ac0ac3d85c4ef4eff59fb35d0e1b11fdc"
+    },
+    {
+      "source": "evidence/experiments/R032/checkpoints/C001/inventory.json",
+      "copy": "evidence/experiments/R033/inputs/R032-C001.snapshot.json",
+      "sha256": "defd2f664e4706691607d12bc8a8747d94b9e9b7b21ed2adc00ec9830dcb7699"
+    },
+    {
+      "source": "METHOD.md",
+      "copy": "evidence/experiments/R033/inputs/METHOD-used.snapshot.md",
+      "sha256": "e0ee44a100a2c484779c6664fd172d9b968c8c24bd44caa251baa851c14af5b9"
+    },
+    {
+      "source": "runtime/generation-hold.json",
+      "copy": "evidence/experiments/R033/inputs/hold-before.json",
+      "sha256": "bf718719049f3efbcaa5f98eb2ca7ca04cff205cad35c1b37992961eb79faed4"
+    }
+  ],
+  "previous_phase": "R032 zero-generation calibration, method0.24 and reviewed L042 draft committed/pushed/readback.93standard tests,5output replay,42posts252PNG; goal incomplete, old source UNKNOWN unchanged.",
+  "model_info": {
+    "image_generation": "NOT_INVOKED",
+    "historical_requested_role_model": "gpt-6-luna",
+    "historical_backing_image_model": null,
+    "reviewer": "existing Astra"
+  }
+}

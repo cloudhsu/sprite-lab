@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.26｜2026-11-28｜維護root｜狀態R032量點校準／舊臂手UNKNOWN保留／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.27｜2026-11-28｜維護root｜狀態R032量點校準／舊臂手UNKNOWN保留／正式接受0｜美術接受使用者。
+
+2026-11-28 R033零產圖接觸排除：兩組原座標完整臂手＋劍，含誤差外框均未分離，2 UNKNOWN／0 contact PASS。四種完整層疊序供讀圖；0正式人物或動畫，舊判定不改。METHOD0.24保留。[同頁看兩種疊序](http://127.0.0.1:8765/viewer/?v=R033#version=R033-A&direction=SE&frame=0&inspection=R033-orders) · [流程](evidence/experiments/R033/WORKFLOW.md) · [統計](evidence/experiments/R033/STATISTICS.md)。
 
 2026-11-28 R032零產圖校準：未標記導引兩個舊定義主點不可觀測；已知中心49.5486及PNG標記取回通過原換算。肩端面投影107採樣、可見0，僅限本格；可見下緣／交界64.91是另一對特徵，未套關節門檻。METHOD0.24加入量點同位性、座標慣例與獨立reject-only診斷分支；舊R030/R031 UNKNOWN不改，0新來源／人物／動畫。[導引校準](http://127.0.0.1:8765/viewer/?v=R032#version=R032-GUIDE&direction=SE&frame=0&inspection=R032-points) · [流程](evidence/experiments/R032/WORKFLOW.md) · [統計](evidence/experiments/R032/STATISTICS.md) · [L042日誌](devlogs/index.html)（草稿）。
 

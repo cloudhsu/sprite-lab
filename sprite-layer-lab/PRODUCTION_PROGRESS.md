@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T18:57:49.137399+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T19:31:09.926528+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1833,6 +1833,15 @@
 - F03／guide：DONE、REVIEW。先鎖未標記主點null，再驗精確中心與端面可見性
 - F03／frame_review：DONE、REVIEW。完成量點校準與WORKING方法0.24覆核，舊來源判定不變
 - CLIP／archive：DONE、REVIEW。封存單格參照校準，不當新人物或八方向完成
+
+### atk01／SE／R033／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R033/workflow-events.jsonl)
+
+- F03／design：DONE、REVIEW。固定兩組原座標手劍接觸排除診斷；四種疊序預覽均非人物成果
+- F03／register：DONE、UNKNOWN。原座標完整部件四疊序，必要外框仍未知
+- F03／frame_review：DONE、UNKNOWN。既有Astra覆核四診斷圖；握軸與局部前後仍未知
+- CLIP／archive：DONE、UNKNOWN。封存零產圖診斷；0正式人物或動畫採用
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 
