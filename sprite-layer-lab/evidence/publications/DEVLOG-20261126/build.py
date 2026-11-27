@@ -5,8 +5,9 @@ r=Path(__file__).resolve().parent;p=r.parents[2]
 parser=argparse.ArgumentParser();parser.add_argument('--story',type=int);args=parser.parse_args()
 if args.story is not None and not 1<=args.story<=22:raise SystemExit('Story must be 1..22')
 out=(p/Path((r/'output-path.txt').read_text(encoding='utf-8').strip())).resolve()
-if (r/'final-output-hashes.json').exists():
- for row in json.loads((r/'final-output-hashes.json').read_text(encoding='utf-8'))['files']:
+guard=r/('authored-text-baseline.json' if (r/'authored-text-baseline.json').exists() else 'final-output-hashes.json')
+if guard.exists():
+ for row in json.loads(guard.read_text(encoding='utf-8'))['files']:
   file=out/row['path']
   if file.suffix=='.txt' and file.is_file() and hashlib.sha256(file.read_bytes()).hexdigest()!=row['sha256']:raise SystemExit('Manual text change detected;preserve/adopt it before rebuild: '+str(file))
 subprocess.run([sys.executable,'-X','utf8',str(r/'compile_stories.py')],cwd=p,check=True)

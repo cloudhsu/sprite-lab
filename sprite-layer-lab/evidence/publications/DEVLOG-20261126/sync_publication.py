@@ -35,6 +35,11 @@ def sync():
     if not ledger_file.exists():
         return
     ledger = read(ledger_file)
+    baseline = BASE / 'authored-text-baseline.json'
+    if not baseline.exists():
+        original = read(BASE / 'final-output-hashes.json')
+        save(baseline, {'purpose': 'Build guard for owner-edited TXT until changes are adopted in the authoring source; status sync must not reset this baseline.',
+                        'files': [row for row in original['files'] if row['path'].endswith('/發文內容.txt')]})
     states = {}
     for event in ledger['events']:
         assert event['reported_status'] == 'published'
@@ -60,6 +65,18 @@ def sync():
             story['publication_evidence'] = event['id']
             story['published_platforms'] = event.get('platforms') or []
 
+    # Public TXT may contain owner edits made after the initial generation.
+    # Read it for copy/display; never rewrite it during a status update.
+    for story in data['stories']:
+        text = (OUT / story['folder'] / '發文內容.txt').read_text(encoding='utf-8-sig')
+        separator = '═'*22 + '\nThreads：主文與依序回覆\n' + '═'*22
+        facebook, thread_text = text.split(separator, 1)
+        threads = [part.strip() for part in re.split(r'(?m)(?=^[123]/3 )', thread_text) if part.strip()]
+        assert len(threads) == 3 and all(t.startswith(f'{i}/3 ') for i, t in enumerate(threads, 1)), story['number']
+        story.update(facebook=facebook.strip(), threads=threads)
+        story['counts'] = {'facebook_characters': len(story['facebook']), 'threads_characters': [len(t) for t in threads]}
+    copies = {s['number']: s for s in data['stories']}
+
     for story in data['stories']:
         apply(story)
     data['status'] = 'PARTIALLY_PUBLISHED_PACKAGE' if published else 'UNPUBLISHED_DRAFT_PACKAGE'
@@ -71,6 +88,7 @@ def sync():
                     publication_record='發布紀錄.md', publication_basis='OWNER_REPORTED')
     for story in manifest['stories']:
         apply(story)
+        story['counts'] = copies[story['number']]['counts']
     save(OUT / 'manifest.json', manifest)
 
     index = OUT / 'index.html'
@@ -80,12 +98,16 @@ def sync():
     payload = json.loads(text[start:end])
     for story in payload:
         apply(story)
+        for key in ['facebook', 'threads', 'counts']:
+            story[key] = copies[story['number']][key]
     text = text[:start] + json.dumps(payload, ensure_ascii=False) + text[end:]
     text = re.sub(r'全為草稿，由你選擇何時貼出。|已發布\d+篇・草稿\d+篇（依使用者確認）。',
                   f'已發布{published}篇・草稿{draft}篇（依使用者確認）。', text)
     text = text.replace('草稿／6張圖', "${s.status==='published'?'已發布（使用者確認）':'草稿'}／6張圖")
     text = text.replace("${s.status==='published'?'已發布（使用者確認）':'草稿'}／6張圖",
                         "${s.status==='published'?'已發布（'+(s.published_platforms||[]).map(p=>({facebook:'Facebook',threads:'Threads'}[p]||p)).join('、')+'）':'草稿'}／6張圖")
+    text = text.replace("${s.status==='published'?'已發布（'+(s.published_platforms||[]).map(p=>({facebook:'Facebook',threads:'Threads'}[p]||p)).join('、')+'）':'草稿'}／6張圖",
+                        "${s.status==='published'?'已發布（'+((s.published_platforms||[]).map(p=>({facebook:'Facebook',threads:'Threads'}[p]||p)).join('、')||'使用者確認')+'）':'草稿'}／6張圖")
     if 'href="發布紀錄.md"' not in text:
         text = text.replace('<main id="topics">', '<p class="summary" style="max-width:1152px;margin:auto;padding:0 24px"><a href="發布紀錄.md" target="_blank">查看發布紀錄</a></p><main id="topics">')
     write(index, text)
@@ -94,7 +116,9 @@ def sync():
     rows = [row for row in csv.reader(io.StringIO(public_csv.read_text(encoding='utf-8-sig'))) if row]
     for row in rows[1:]:
         event = states.get(int(row[0]))
-        row[3] = '已發布（'+platforms(event)+'）' if event else '草稿'
+        row[3] = '已發布（'+(platforms(event) or '使用者確認')+'）' if event else '草稿'
+        counts = copies[int(row[0])]['counts']
+        row[5:9] = [str(counts['facebook_characters']), *map(str, counts['threads_characters'])]
     buffer = io.StringIO(newline='')
     csv.writer(buffer).writerows(rows)
     write(public_csv, buffer.getvalue(), 'utf-8-sig')
@@ -107,7 +131,7 @@ def sync():
     for row in rows:
         event = states.get(int(row['number']))
         row['status'] = 'published' if event else 'draft'
-        row['reason'] = ('Owner confirmation ' + event['id'] + '; published on ' + ', '.join(event.get('platforms') or [])
+        row['reason'] = ('Owner confirmation ' + event['id'] + '; ' + ('published on ' + ', '.join(event['platforms']) if event.get('platforms') else 'platforms not specified')
                          + '; publication dates and links are not tracked by owner preference'
                          if event else 'Owner selects and publishes;independent editorial review pending')
         writer.writerow(row)
@@ -119,11 +143,11 @@ def sync():
     write(usage, text, 'utf-8-sig')
 
     lines = ['# 日誌發布紀錄', '', f'依使用者確認：**已發布 {published} 篇，草稿 {draft} 篇。**', '',
-             '01～03 的 Facebook 與 Threads 均已發布。依使用者偏好，這份紀錄只管理主題、發布狀態與平台，不記錄發布時間或貼文連結。', '',
+             '平台以逐篇紀錄為準；未明說的欄位留待確認。依使用者偏好，這份紀錄只管理主題、發布狀態與平台，不記錄發布時間或貼文連結。', '',
              '| 編號 | 主題 | 狀態 | 已發布平台 | 依據 |', '| --- | --- | --- | --- | --- |']
     for story in data['stories']:
         event = states.get(story['number'])
-        lines.append(f"| {story['number']:02} | {story['title']} | {'已發布' if event else '草稿'} | {platforms(event) if event else '—'} | {event['id'] if event else '未標記發布'} |")
+        lines.append(f"| {story['number']:02} | {story['title']} | {'已發布' if event else '草稿'} | {(platforms(event) or '待確認') if event else '—'} | {event['id'] if event else '未標記發布'} |")
     for event in ledger['events']:
         lines += ['', '## ' + event['id'], '', '來源：本次對話中的使用者確認。', '']
         for statement in event['verbatim_statements']:
