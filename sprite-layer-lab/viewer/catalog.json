@@ -110145,6 +110145,218 @@
           ]
         }
       }
+    },
+    {
+      "id": "R022-A",
+      "label": "R022 A · 無額外身體參考",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "REJECTED_SOURCE_NO_COMPOSITE",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R022/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（turn_context配置已讀回）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "provider實際模型未回報；每組1call，raw保留原1254尺寸與alpha。"
+      },
+      "note": "SE/F03單格部件；一組一次、共兩次。只展示失敗完整來源與底稿，沒有新人物或新動畫。",
+      "directions": {
+        "SE": {
+          "status": "FAIL_SOURCE_SCALE",
+          "playback_allowed": false,
+          "sequence_label": "單格完整來源／未採用，未製作連播",
+          "note": "不得把來源圖當最終人物成果。",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "過頭準備／完整來源未採用",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R022/attempts/R022-SE-F03-RIGHT-A-A01/raw.png",
+              "source_only": true,
+              "primary_label": "原始完整部件／來源失敗，無最終合成",
+              "verdict": "FAIL_SOURCE_SCALE／右手形態有支持",
+              "note": "兩組臂鏈與柄長都過大；完整raw保留，未縮放修復或貼入人物。",
+              "layers": [
+                {
+                  "id": "RIGHT_COMPLETE",
+                  "label": "完整右臂／手／劍原圖",
+                  "image": "../evidence/experiments/R022/attempts/R022-SE-F03-RIGHT-A-A01/raw.png",
+                  "sha256": "ec71fa7aab03ba5a2fe49491844800d66467cf6883fe6ed7531986d69c1c33a8"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R022-pair",
+                  "label": "共同裁窗：Guide／A／B，未定位",
+                  "image": "../evidence/experiments/R022/previews/guide-A-B-same-window.png"
+                },
+                {
+                  "id": "R022-raw-bg",
+                  "label": "原始alpha三底／未清理",
+                  "image": "../evidence/experiments/R022/previews/A-raw-three-backgrounds.png"
+                },
+                {
+                  "id": "R022-target",
+                  "label": "固定完整部件目標／3D導引",
+                  "image": "../evidence/experiments/R022/inputs/01-complete-RIGHT-target1024.png"
+                },
+                {
+                  "id": "R022-body",
+                  "label": "B額外輸入／灰色身體上下文，未貼入結果",
+                  "image": "../evidence/experiments/R022/inputs/04-neutral-body-context1024.png"
+                },
+                {
+                  "id": "R022-line",
+                  "label": "本格線稿／導引",
+                  "image": "../evidence/experiments/R015/guides/SE/F03/lineart.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步流程與去留",
+                  "path": "../evidence/experiments/R022/WORKFLOW.md"
+                },
+                {
+                  "label": "實際作者提示詞",
+                  "path": "../evidence/experiments/R022/attempts/R022-SE-F03-RIGHT-A-A01/prompt.txt"
+                },
+                {
+                  "label": "實際工具呼叫程式與模型配置",
+                  "path": "../evidence/experiments/R022/attempts/R022-SE-F03-RIGHT-A-A01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "原圖估點／不確定性",
+                  "path": "../evidence/experiments/R022/reviews/astra-A-observations.json"
+                },
+                {
+                  "label": "幾何與整片平移殘差",
+                  "path": "../evidence/experiments/R022/checks/geometry-report.json"
+                }
+              ],
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R022-B",
+      "label": "R022 B · 額外同座標灰身體",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "REJECTED_SOURCE_NO_COMPOSITE",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R022/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（turn_context配置已讀回）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "provider實際模型未回報；每組1call，raw保留原1254尺寸與alpha。"
+      },
+      "note": "SE/F03單格部件；一組一次、共兩次。只展示失敗完整來源與底稿，沒有新人物或新動畫。",
+      "directions": {
+        "SE": {
+          "status": "FAIL_SOURCE_SCALE",
+          "playback_allowed": false,
+          "sequence_label": "單格完整來源／未採用，未製作連播",
+          "note": "不得把來源圖當最終人物成果。",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "過頭準備／完整來源未採用",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R022/attempts/R022-SE-F03-RIGHT-B-A01/raw.png",
+              "source_only": true,
+              "primary_label": "原始完整部件／來源失敗，無最終合成",
+              "verdict": "FAIL_SOURCE_SCALE／右手形態有支持",
+              "note": "兩組臂鏈與柄長都過大；完整raw保留，未縮放修復或貼入人物。",
+              "layers": [
+                {
+                  "id": "RIGHT_COMPLETE",
+                  "label": "完整右臂／手／劍原圖",
+                  "image": "../evidence/experiments/R022/attempts/R022-SE-F03-RIGHT-B-A01/raw.png",
+                  "sha256": "ae67bae15d291cba97d4a9c4bbf938b93848b6b2d5ca108734790fbb623e55f1"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R022-pair",
+                  "label": "共同裁窗：Guide／A／B，未定位",
+                  "image": "../evidence/experiments/R022/previews/guide-A-B-same-window.png"
+                },
+                {
+                  "id": "R022-raw-bg",
+                  "label": "原始alpha三底／未清理",
+                  "image": "../evidence/experiments/R022/previews/B-raw-three-backgrounds.png"
+                },
+                {
+                  "id": "R022-target",
+                  "label": "固定完整部件目標／3D導引",
+                  "image": "../evidence/experiments/R022/inputs/01-complete-RIGHT-target1024.png"
+                },
+                {
+                  "id": "R022-body",
+                  "label": "B額外輸入／灰色身體上下文，未貼入結果",
+                  "image": "../evidence/experiments/R022/inputs/04-neutral-body-context1024.png"
+                },
+                {
+                  "id": "R022-line",
+                  "label": "本格線稿／導引",
+                  "image": "../evidence/experiments/R015/guides/SE/F03/lineart.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步流程與去留",
+                  "path": "../evidence/experiments/R022/WORKFLOW.md"
+                },
+                {
+                  "label": "實際作者提示詞",
+                  "path": "../evidence/experiments/R022/attempts/R022-SE-F03-RIGHT-B-A01/prompt.txt"
+                },
+                {
+                  "label": "實際工具呼叫程式與模型配置",
+                  "path": "../evidence/experiments/R022/attempts/R022-SE-F03-RIGHT-B-A01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "原圖估點／不確定性",
+                  "path": "../evidence/experiments/R022/reviews/astra-B-observations.json"
+                },
+                {
+                  "label": "幾何與整片平移殘差",
+                  "path": "../evidence/experiments/R022/checks/geometry-report.json"
+                }
+              ],
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              }
+            }
+          ]
+        }
+      }
     }
   ],
   "review_readiness": {

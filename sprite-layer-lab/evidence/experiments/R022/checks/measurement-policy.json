@@ -1,0 +1,32 @@
+{
+  "id": "R022-OBSERVATION-POLICY-v1",
+  "contract": "contracts/trial-v2.json",
+  "observations": [
+    "sleeve root",
+    "elbow bend",
+    "actual wrist mouth",
+    "palm center",
+    "pommel",
+    "guard",
+    "tip"
+  ],
+  "derived_grip_proxy": {
+    "formula": "guard + (5/11)*(pommel - guard)",
+    "source": "R004 guard=proxy+.075axis and pommel=proxy-.09axis",
+    "is_independent_observation": false,
+    "dependent_on": [
+      "guard",
+      "pommel"
+    ],
+    "purpose": "compare corresponding guide control chain only, not actual wrist"
+  },
+  "unknowns": [
+    "actual wrist target not independently defined in proxy",
+    "precise biological shoulder and elbow under sleeve",
+    "handedness unless actual thumb/palm pixels support it"
+  ],
+  "registration": "only one full-component translation using observed sleeve root; report elbow/guard/tip residuals; fitted root not independent validation",
+  "raw_observation_before_alignment": true,
+  "thresholds": "contract exploratory image-proxy/weapon gates, not medical anatomy criteria",
+  "two_outputs_only": "do not claim general generation benefit or n independent bone tests from derived points"
+}

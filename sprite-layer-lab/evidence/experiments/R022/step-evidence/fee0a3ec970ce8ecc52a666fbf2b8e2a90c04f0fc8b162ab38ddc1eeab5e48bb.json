@@ -1,0 +1,79 @@
+{
+  "id": "R022-B-ASTRA-OBSERVATIONS-v1",
+  "source": "existing /root/astra_art_review final response; root transcription",
+  "raw_sha256": "ae67bae15d291cba97d4a9c4bbf938b93848b6b2d5ca108734790fbb623e55f1",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "coordinate_space": "RAW_NATIVE_1254",
+  "expected_pose_seen": true,
+  "blind_review": false,
+  "observed_points": {
+    "sleeve_root": {
+      "xy": [
+        548,
+        678
+      ],
+      "uncertainty_radius_px": 13,
+      "kind": "VISIBLE_SLEEVE_ATTACHMENT_PROXY"
+    },
+    "elbow": {
+      "xy": [
+        532,
+        576
+      ],
+      "uncertainty_radius_px": 8,
+      "kind": "VISIBLE_BEND_PROXY"
+    },
+    "wrist_mouth": {
+      "xy": [
+        579,
+        492
+      ],
+      "uncertainty_radius_px": 6,
+      "kind": "BRACER_HAND_TRANSITION_NOT_BONE_TARGET"
+    },
+    "palm_center": {
+      "xy": [
+        592,
+        463
+      ],
+      "uncertainty_radius_px": 6,
+      "kind": "PALM_VISUAL_CENTER"
+    },
+    "pommel": {
+      "xy": [
+        606,
+        502
+      ],
+      "uncertainty_radius_px": 3
+    },
+    "guard": {
+      "xy": [
+        585,
+        420
+      ],
+      "uncertainty_radius_px": 3
+    },
+    "tip": {
+      "xy": [
+        525,
+        194
+      ],
+      "uncertainty_radius_px": 2
+    }
+  },
+  "handedness": {
+    "status": "RIGHT_SUPPORTED",
+    "basis": "Four fingers wrap on image left; right thenar mass connects to thumb base; thumb folds toward index",
+    "limits": "2D visible topology supports right grip; true forearm roll and 3D reachability UNKNOWN"
+  },
+  "completeness": "SUPPORTED_COMPLETE_COMPONENT",
+  "hilt_axis": "APPROXIMATELY_COLLINEAR_VISUALLY",
+  "wrist_motion": "No clear backward fold in projection; 3D rotations UNKNOWN",
+  "verdict": "FAIL_SOURCE_SCALE",
+  "reason": "Arm control-chain/hilt lengths remain over60% above guide; weapon closer but translating sleeve to target displaces it",
+  "production_composite_allowed": false,
+  "owner_acceptance": "NOT_REVIEWED"
+}

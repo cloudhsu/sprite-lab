@@ -1,0 +1,24 @@
+{
+  "id": "R022-AMENDMENT-001",
+  "image_calls_before": 0,
+  "reason": "Rwrist is grip-axis proxy inherited from R004, not anatomical wrist mouth; correct semantics before any generation.",
+  "unchanged": [
+    "reference image bytes",
+    "target pixels",
+    "call budget2",
+    "existing role",
+    "output destination"
+  ],
+  "old_contract": {
+    "path": "contracts/trial-v1.json",
+    "sha256": "21594b5dc0e8770412111cb5a50ee3b7eab45f6eaa2c52812d59d344060b1f2c"
+  },
+  "new_contract": {
+    "path": "contracts/trial-v2.json",
+    "sha256": "b4858851f13edeaad66348dee373de09dd93a1d6a264242c770ad0c9b30fc3cd"
+  },
+  "old_prompt": "prompt-core.txt and attempts/*/*.v1-not-submitted",
+  "new_prompt": "prompt-core-v2.txt; current attempt prompt.txt",
+  "reviewer": "existing /root/astra_art_review",
+  "owner_acceptance": "NOT_REVIEWED"
+}

@@ -38,19 +38,20 @@ function renderLayers(frame) {
   $('layers').replaceChildren();$('source-links').replaceChildren();setLink($('composition-record'),frame?.composition_record);
   for(const layer of frame?.layers||[]){const card=document.createElement('div');card.className='layer-card';const link=document.createElement('a');link.href=localURL(layer.image);link.target='_blank';link.rel='noopener';const image=document.createElement('img');image.src=localURL(layer.image);image.alt=layer.id;image.className='checker';link.append(image);const title=document.createElement('strong');title.textContent=layer.label||layer.id;const hash=document.createElement('code');hash.textContent=layer.sha256?`SHA256 ${layer.sha256.slice(0,16)}…`:'雜湊待記錄';card.append(link,title,hash);$('layers').append(card);}
   for(const item of frame?.sources||[]){const link=document.createElement('a');link.href=localURL(item.path);link.target='_blank';link.rel='noopener';link.textContent=item.label+' ↗';$('source-links').append(link);}
-  $('layer-note').textContent=frame?`本格實際使用 ${(frame.layers||[]).length} 個來源圖層；前後片段可以引用同一來源。點圖層可開啟原圖。`:'每格依需要拆層，不限制層數；產出後列出實際來源與合成配方。';
+  $('layer-note').textContent=frame?(frame.source_only?`本格保留 ${(frame.layers||[]).length} 個未採用的完整部件來源；尚未進入合成。點圖層可開啟原圖。`:`本格實際使用 ${(frame.layers||[]).length} 個來源圖層；前後片段可以引用同一來源。點圖層可開啟原圖。`):'每格依需要拆層，不限制層數；產出後列出實際來源與合成配方。';
 }
 function renderInspection(frame, rebuild=true) {
   const isGuide=currentVersion()?.artifact_kind==='GEOMETRY_GUIDE';
-  const options=frame?[{id:'final',label:isGuide?'色塊＋陰影／3D導引':'最終合成',image:frame.image},...(frame.diagnostics||[])]:[];
+  const primaryLabel=frame?.primary_label||(isGuide?'色塊＋陰影／3D導引':'最終合成');
+  const options=frame?[{id:'final',label:primaryLabel,image:frame.image},...(frame.diagnostics||[])]:[];
   const previous=state.pendingInspection||$('inspection').value||'final';
   if(rebuild){$('inspection').replaceChildren();for(const item of options){const option=document.createElement('option');option.value=item.id;option.textContent=item.label;$('inspection').append(option);}$('inspection').value=options.some(item=>item.id===previous)?previous:'final';}
   state.pendingInspection=null;
   $('inspection').disabled=options.length<2;
   const item=options.find(item=>item.id===$('inspection').value)||options[0];
-  if(item){$('final-image').src=localURL(item.image);$('final-title').textContent=item.id==='final'?(isGuide?'色塊＋陰影／3D導引':'最終合成圖'):item.label;setLink($('download'),item.image);}
+  if(item){$('final-image').src=localURL(item.image);$('final-title').textContent=item.id==='final'?(frame?.primary_label||(isGuide?'色塊＋陰影／3D導引':'最終合成圖')):item.label;setLink($('download'),item.image);}
   else{$('final-title').textContent='最終合成圖';}
-  window.updateCompositePreview?.(frame,{isFinal:item?.id==='final',isGuide});
+  window.updateCompositePreview?.(frame,{isFinal:item?.id==='final'&&!frame?.source_only,isGuide});
 }
 function selectFrame(index, sync=true) {
   state.frame=Math.max(0,Math.min(index,frames().length-1));if(!frames().length)state.frame=0;
@@ -68,6 +69,7 @@ function render() {
   $('readiness-note').textContent=state.catalog?.review_readiness?.message||'';
   const labels={DIAGNOSTIC_REVIEW:'正式人物試產／診斷草案未驗收',GEOMETRY_GUIDE:'3D動作導引／非完成美術',OWNER_REJECTED_MOTION:'動作未通過／保留失敗對照',REVIEW_REQUIRED:'待審閱',EXPERIMENTAL_REVIEW:'方法試驗／美術待驗收',OWNER_REJECTED:'使用者已否定／失敗對照',NOT_GENERATED:'未產出',GENERATING_REFERENCE:'參考圖生成中',GENERATING_LAYERS:'圖層生成中'};
   labels.MODEL_TRIAL='單格模型試產／未驗收';
+  labels.FAIL_SOURCE_SCALE='完整來源比例未通過／未合成';
   const status=direction.status||version?.status||'準備中';
   renderDirections();$('status').textContent=labels[status]||status;$('context-note').textContent=direction.note||version?.note||'等待實際產圖。';setLink($('record-link'),version?.record);
   const depth=state.directionAuthority?.directions?.[state.direction];

@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T09:50:18.254345+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T11:20:05.986989+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1702,6 +1702,21 @@
 - F05／compose：DONE、REVIEW。Execute one frozen endpoint-weight change over the original37 source mappings, all alpha exact
 - F05／frame_review：DONE、FAIL。Retain originalA after comparing actual start/end and overall readability; close weight trial without retuning
 - CLIP／archive：DONE、FAIL。Retain rejected trial and originalA; freeze all source maps, masks, compositions, reviews and corrected metadata
+
+### atk01／SE／R022／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R022/workflow-events.jsonl)
+
+- F03／design：DONE、REVIEW。Freeze two explicit reference packets differing only optional neutral body context; no calls yet
+- F03／design：DONE、REVIEW。Correct Rwrist semantics to grip-axis proxy before calls; preserve v1 as never submitted
+- F03／design：DONE、PASS。Bind reviewed v2 packets and write-once guards to two bounded allowances; keep active hold
+- F03／generate：IN_PROGRESS、REVIEW。Preserve CLI resume failure, recover same existing GUI session without changing image packet
+- F03／generate：DONE、REVIEW。Preserve exact A raw and actual imagegen orchestration trace before visual assessment
+- F03／generate：DONE、REVIEW。Deliver exact B raw through same GUI role and save actual packet execution evidence
+- F03／frame_review：DONE、FAIL。Review full source handedness and projected proxy lengths before registration
+- F03／compose：STOPPED、FAIL。Stop formal masks, registered layer pixels and final character composition
+- F03／design：DONE、PASS。Adopt measurement/provenance safeguards in METHOD0.19 and retain L036 as reviewed draft
+- CLIP／archive：DONE、REVIEW。Archive two rejected complete source candidates and one reviewed draft
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

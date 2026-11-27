@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "scope": "Recompute stored-source diagnostics, not stochastic image generation or new composition",
+  "new_image_calls": 0,
+  "isolated_runtime_directory": "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\runtime\\REPLAY-R022-20261127T110835266515Z",
+  "runtime_path_verified": true,
+  "original_sources_written": false,
+  "runs": [
+    {
+      "script": "analyze_pair.py",
+      "sha256": "29a5e2adab17589857571ec7c0d2a16eaaecc50a53a2b637cf0464d18406ab4f",
+      "exit_code": 0
+    },
+    {
+      "script": "measure_geometry.py",
+      "sha256": "91534528fcc357be7105589257f64cec7075c39c5d52e38883fa377ec3065b8c",
+      "exit_code": 0
+    }
+  ],
+  "exact_recomputed_outputs": [
+    {
+      "path": "checks/raw-pixel-report.json",
+      "sha256": "c0b1fb24342a27d776578458d64c985018180ea52b0a602246b5e885de14158c",
+      "exact_bytes": true
+    },
+    {
+      "path": "checks/geometry-report.json",
+      "sha256": "b17743c34028c7078de811064d1acf81a362333a1312d5ed4ee752fbf58236c1",
+      "exact_bytes": true
+    },
+    {
+      "path": "previews/guide-A-B-raw.png",
+      "sha256": "8e8253dab87e7396bb7660d34d64c032b7a9bd4b4a0242366668f33102ce92c6",
+      "exact_bytes": true
+    },
+    {
+      "path": "previews/A-raw-three-backgrounds.png",
+      "sha256": "10bdd2bbcf4fe7db2c3defb192c328bf40fe9f0e260f1464dc95ed65af6a8c13",
+      "exact_bytes": true
+    },
+    {
+      "path": "previews/B-raw-three-backgrounds.png",
+      "sha256": "e7bba0c884318b8e3e9f9b0f5ffc3a1f2534976d790c37b52a6d3d612ab5c879",
+      "exact_bytes": true
+    }
+  ],
+  "dependencies": "Same installed Python/Pillow/numpy and Windows font as recorded, not a hermetic cross-platform build"
+}

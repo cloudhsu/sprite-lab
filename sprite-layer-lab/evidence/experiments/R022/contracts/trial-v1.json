@@ -1,0 +1,103 @@
+{
+  "id": "R022-CONTEXT-PAIR-v1",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.18",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "purpose": "Compare explicit same-camera body-context reference availability for identical completeRIGHTarm/hand/sword output",
+  "groups": {
+    "A": "current call has target/material/grip references",
+    "B": "same first3 references plus neutral body context in reference4"
+  },
+  "changed_factor": "explicit reference4 and matching INPUTS stanza only; common instruction bytes identical",
+  "fixed": [
+    "pose/projection",
+    "native1024target",
+    "first3 reference bytes and order",
+    "complete component grouping",
+    "style",
+    "transparency request",
+    "no post-keying/cleanup before raw evaluation",
+    "same existing Luna session/model pin",
+    "one raw call per group"
+  ],
+  "budgets": {
+    "image_calls_per_group": 1,
+    "total_image_calls": 2,
+    "automatic_retries": 0
+  },
+  "execution_order": [
+    "A",
+    "B"
+  ],
+  "same_executor_history": "Persistent Luna is reused; not independent/blinded agent sessions. Exact tool prompt/ref packets must be retained, no use of A result as B input; two observed outputs are not a general causal effect.",
+  "geometry": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "native_conversion": "output_norm_x=raw_x*1024/raw_width; y same ratio, square only; no bbox-based recenter or bone fit",
+    "target_points": {
+      "Rshoulder": [
+        451.03,
+        466.59
+      ],
+      "Rwrist": [
+        480.17,
+        358.61
+      ],
+      "Relbow": [
+        449.17,
+        417.07
+      ],
+      "guard": [
+        475.54,
+        341.07
+      ],
+      "tip": [
+        428.03,
+        161.02
+      ],
+      "pommel": [
+        485.72,
+        379.65
+      ]
+    },
+    "projected_lengths": {
+      "upper_arm": 49.55491902929515,
+      "forearm": 66.17077602688363,
+      "guard_tip": 186.2127884974606,
+      "pommel_guard": 39.900486212576396
+    },
+    "hand_proxy_anatomy": "NOT_CERTIFIED; no thumb/phalanx truth inferred from block",
+    "actual_image_observations": "NOT_RUN"
+  },
+  "measurement_policy": "Observe raw before registration; mark actual sleeve root, elbow bend, wrist mouth separately from palm center, pommel/guard/tip. Source endpoints/visible hand evidence require actual pixels; geometry proxy is not image truth.",
+  "raw_evaluation": {
+    "scale_lengths": "record raw normalized upper/forearm and sword lengths vs guide; no fit to hide scale error",
+    "location": "separate global offset from shape/length residual",
+    "ownership": "RIGHT hand thumb/palm/finger-wrap must be observable; UNKNOWN not full pass",
+    "parts": "full arm and full straight sword; no body or missing endpoints",
+    "alpha": "retain raw alpha and expose whether truly transparent; no color-key step differs between groups"
+  },
+  "registration": "Only whole-component shoulder translation for diagnostic preview after raw measurements; wrist/guard/tip are held-out residuals, no scaling/mirror/rotation or per-joint warp.",
+  "compositing": "Only candidate with necessary source checks supported may proceed to fixed-coordinate same-body composition; body/left hand/legs remain original; no guide RGB in final.",
+  "criteria": {
+    "position_tolerance_norm1024_px": 12,
+    "projected_length_relative_tolerance": 0.15,
+    "hilt_blade_collinearity_norm1024_px": 3,
+    "reason": "Exploratory guide-following thresholds fixed before returns; style/handedness/motion remain separately reviewed; not universal asset standards."
+  },
+  "stop": [
+    "tool missing or no exact-call mapping",
+    "one allotted call exhausted per group",
+    "missing shoulder/swordtip or body rendered in component",
+    "clear wrong hand",
+    "requires mirror/stretch/rescale to look correct",
+    "do not extend to64from n=1pair"
+  ],
+  "owner_acceptance": "NOT_REVIEWED",
+  "backing_image_model": null,
+  "recorded_at_utc": "2026-11-27T10:04:53.752447+00:00"
+}

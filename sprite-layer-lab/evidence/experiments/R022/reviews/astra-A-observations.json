@@ -1,0 +1,80 @@
+{
+  "id": "R022-A-ASTRA-OBSERVATIONS-v1",
+  "source": "existing /root/astra_art_review message; root transcription",
+  "raw_sha256": "ec71fa7aab03ba5a2fe49491844800d66467cf6883fe6ed7531986d69c1c33a8",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "coordinate_space": "RAW_NATIVE_1254",
+  "expected_pose_seen": true,
+  "blind_review": false,
+  "observed_points": {
+    "sleeve_root": {
+      "xy": [
+        547,
+        769
+      ],
+      "uncertainty_radius_px": 15,
+      "kind": "VISIBLE_SLEEVE_ATTACHMENT_PROXY"
+    },
+    "elbow": {
+      "xy": [
+        528,
+        644
+      ],
+      "uncertainty_radius_px": 10,
+      "kind": "VISIBLE_BEND_PROXY"
+    },
+    "wrist_mouth": {
+      "xy": [
+        577,
+        529
+      ],
+      "uncertainty_radius_px": 8,
+      "kind": "BRACER_HAND_TRANSITION_NOT_BONE_TARGET"
+    },
+    "palm_center": {
+      "xy": [
+        599,
+        499
+      ],
+      "uncertainty_radius_px": 7,
+      "kind": "PALM_VISUAL_CENTER"
+    },
+    "pommel": {
+      "xy": [
+        611,
+        551
+      ],
+      "uncertainty_radius_px": 3
+    },
+    "guard": {
+      "xy": [
+        583,
+        441
+      ],
+      "uncertainty_radius_px": 3
+    },
+    "tip": {
+      "xy": [
+        519,
+        184
+      ],
+      "uncertainty_radius_px": 2
+    }
+  },
+  "handedness": {
+    "status": "RIGHT_SUPPORTED",
+    "basis": "Thumb and thenar mass connect on visible palm right; thumb presses inward near index while other four fingers wrap from opposite side",
+    "limits": "Visible topology supports right grip; not a certified biological wrist/3D reachability model"
+  },
+  "completeness": "SUPPORTED_COMPLETE_COMPONENT",
+  "hilt_axis": "APPROXIMATELY_COLLINEAR_VISUALLY",
+  "wrist_motion": "No clear backward fold observed; 3D reachability UNKNOWN",
+  "verdict": "FAIL_SOURCE_SCALE",
+  "reason": "Arm control-chain lengths approximately2.1x guide; hilt much too long; whole-shoulder translation cannot correct scale",
+  "production_composite_allowed": false,
+  "B_reviewed": false,
+  "owner_acceptance": "NOT_REVIEWED"
+}

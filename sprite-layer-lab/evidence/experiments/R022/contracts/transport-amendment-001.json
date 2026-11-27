@@ -1,0 +1,26 @@
+{
+  "id": "R022-TRANSPORT-AMENDMENT-001",
+  "status": "SAME_SESSION_RECOVERY_ALLOWED",
+  "reviewer": "existing /root/astra_art_review",
+  "review_source": "Astra final response, transcribed by root",
+  "evidence": "checks/transport-failure-A.json",
+  "existing_session": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "prior_transport": "CLI resume rejected before model call due active writer",
+  "new_transport": "codex_tui send_message_to_thread to same GUI writer; no new role or image API fallback",
+  "same_exact_wrapper_sha256": "ff24694530f0bc4ea61cab25b91239ebf0a7983180b49fa24c5c11563753ede2",
+  "image_calls_before": 0,
+  "remaining_image_calls_A": 1,
+  "remaining_image_calls_B": 1,
+  "automatic_retries": 0,
+  "A_gui_prompt_sha256": "c6f4b293fe1ce26e6da34f1b6f7c7a591af6bcefec113e9a6297a8d3257193a1",
+  "unchanged": [
+    "v2 image prompt",
+    "ordered reference bytes",
+    "model role",
+    "output raw.png destination",
+    "raw alpha preservation"
+  ],
+  "B_condition": "exact-call mapped A raw SHA receipt first; no model call if tool/mapping unknown",
+  "receipt_unknown": "read same session before any further dispatch; never blindly resend",
+  "owner_acceptance": "NOT_REVIEWED"
+}

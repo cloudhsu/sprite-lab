@@ -1,0 +1,35 @@
+{
+  "id": "R022-B-SELECTED-EXECUTION-EVIDENCE",
+  "source_session_trace": "C:\\Users\\cloud_hsu\\.codex\\sessions\\2026\\11\\18\\rollout-2026-11-18T10-31-30-01a1ec7e-b958-7c41-a61c-63f19eba1669.jsonl",
+  "scope": "Only this explicit turn context and its one image-generation orchestration code; no full session copy",
+  "turn_context": {
+    "turn_id": "01a21c92-01c0-7661-8240-e3d4c70de5e1",
+    "cwd": "D:\\Cloud\\image_test\\sprite-layer-lab",
+    "model": "gpt-6-luna",
+    "model_provider_id": null
+  },
+  "calls": [
+    {
+      "timestamp": "2026-11-27T10:36:52.411Z",
+      "type": "custom_tool_call",
+      "call_id": "call_d259d040826b4bed92d1d157ae509b21",
+      "name": "exec",
+      "input": "// @exec: {\"yield_time_ms\": 120000, \"max_output_tokens\": 500}\nconst packetPath = String.raw`D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R022\\attempts\\R022-SE-F03-RIGHT-B-A01\\tool-packet.json`;\nconst read = await tools.exec_command({\n  cmd: `python -c \"from pathlib import Path; print(Path(r'${packetPath}').read_text(encoding='utf-8'),end='')\"`,\n  shell: \"C:\\\\Windows\\\\System32\\\\cmd.exe\",\n  login: false,\n  workdir: \"D:\\\\Cloud\\\\sprite-lab\\\\sprite-layer-lab\",\n  yield_time_ms: 10000,\n  max_output_tokens: 6000\n});\nif (read.exit_code !== 0) throw new Error(`tool packet read failed: ${read.output}`);\nconst packet = JSON.parse(read.output);\nif (!Array.isArray(packet.referenced_image_paths) || packet.referenced_image_paths.length !== 4) {\n  throw new Error(\"unexpected reference packet; stopped before image call\");\n}\nif (packet.referenced_image_paths.some(p => p.includes(\"R022-SE-F03-RIGHT-A-A01/raw.png\"))) {\n  throw new Error(\"A raw detected among B references; stopped before image call\");\n}\nconst result = await tools.image_gen__imagegen(packet);\nstore(\"R022_SE_F03_RIGHT_B_A01_imagegen_result\", result);\ntext(JSON.stringify({\n  output_hint: result.output_hint ?? null,\n  result_keys: Object.keys(result),\n  ordered_reference_paths: packet.referenced_image_paths,\n  transparent_background: packet.transparent_background\n}));\ngeneratedImage(result);\n"
+    }
+  ],
+  "artifact_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-26f23a2b-7c83-4fba-88f4-bfac19ac86ca.png",
+  "raw_sha256": "ae67bae15d291cba97d4a9c4bbf938b93848b6b2d5ca108734790fbb623e55f1",
+  "artifact_byte_identity": true,
+  "provider_returned_model": null,
+  "backing_image_model": null,
+  "model_limits": "turn_context.model is configured orchestration model, not backing image provider identity",
+  "actual_image_calls": 1,
+  "requested_canvas": [
+    1024,
+    1024
+  ],
+  "returned_canvas": [
+    1254,
+    1254
+  ]
+}

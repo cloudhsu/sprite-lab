@@ -1,0 +1,99 @@
+{
+  "id": "DEVLOG-20261127-R022",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "stories": [
+    {
+      "number": 36,
+      "post_id": "L036",
+      "lab_id": "layer",
+      "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+      "title": "多給一張身體參考手臂就會變對嗎",
+      "folder": "devlogs/L036_多給一張身體參考手臂就會變對嗎",
+      "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n多給一張身體參考手臂就會變對嗎\n\n把手臂、手和整把劍放在同一張來源，可以先看完整比例，再靠位置和遮擋組回人物。新的問題是：離開身體單獨畫，模型會不會把部件放大？\n\n這次選右下視角的舉劍格。Codex 固定姿勢、畫布、材質和右手握持參考，交給同一個 Luna 各產一次。A 只有這些參考，B 另外多一張同座標的灰色身體，輸出仍只要完整持劍臂，不把灰身體畫進結果。\n\n回圖後，B 確實比 A 接近目標。可是 Astra 對照原圖估點，發現 B 的袖根到肘、肘到握柄基準，以及劍柄長度，仍各比導引多六成以上。兩張都有可辨的右手包握，尺度卻沒有一起通過。\n\n這也讓整片位移的限制很清楚：B 的劍尖和護手已比較接近原位置，袖根卻偏低。若只把整條手臂往上移去接肩膀，原本接近的武器也會被帶走。這次沒有把手臂縮小來掩蓋問題。\n\n所以兩張原圖都保留，兩組都沒有進正式合成。兩次產圖有回圖，跟做出兩格可用人物，是不同的統計。量測也分開握柄基準與真正腕口，沒有對應導引的部分就留未知。\n\n這是同一格、每組一次的小樣，還不能說多給身體參考就能穩定改善其他動作。接著會比較上下文怎麼放進輸入，而不是繼續替這兩張錯比例的圖調位置。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+      "threads": [
+        "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n多給一張身體參考手臂就會變對嗎\n\n這次固定一格完整持劍臂，Codex 寫相同姿勢、尺度與材質條件，Luna 各產一次；B 只多一張同座標灰身體。回圖後 B 比 A 接近目標，但兩張都沒有採用。",
+        "2/3 Astra 對照原圖估點：B 的袖根到肘、肘到握柄基準，以及劍柄長度，仍各比導引多六成以上。右手握持有可辨證據，尺度卻未過。劍尖和護手較接近原位置，整片移去接肩，反而會把武器一起帶走。",
+        "3/3 兩次有回圖，跟兩格人物可用，要分開統計。這次保留完整來源，不縮小掩蓋比例，也不進正式合成。只有一格、每組一次，不能推成一般成功率；下一輪再比較上下文放進輸入的方式。 #精靈圖"
+      ],
+      "status": "draft",
+      "production": "COPY_READY_IMAGES_PENDING",
+      "published_platforms": [],
+      "images": [],
+      "concept": "layers",
+      "source_job": "evidence/publications/DEVLOG-20261127-R022",
+      "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
+      "problem": "完整部件產得出來，還要驗證它能否接回固定姿勢。",
+      "change": "同一格、相同前三張參考；B只多同座標的灰色身體。",
+      "remaining": "本次各產一次，兩張來源都未採用；沒有新人物、新動畫或使用者接受。",
+      "steps": [
+        [
+          "先固定輸入與量點",
+          "完整右臂／手／劍相同；握柄基準和真正腕口分開。"
+        ],
+        [
+          "原圖先量，再談對位",
+          "以整張畫布換算比較，不依部件大小縮放，也不把肩點擬合算驗證。"
+        ],
+        [
+          "門檻未過就留下失敗",
+          "保留raw、實際提示詞、估點與三底；不為了合成而改短手臂。"
+        ]
+      ],
+      "lesson": [
+        "先驗完整來源，再談貼回身體。",
+        "更接近目標，還要過絕對門檻。",
+        "有回圖、可用成品與人工接受分開算。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/publications/DEVLOG-20261127-R022/assets/A-source.png",
+          "kind": "REAL_EXPERIMENT_SOURCE"
+        }
+      ],
+      "cover_evidence": {
+        "path": "evidence/publications/DEVLOG-20261127-R022/assets/case-overview.png",
+        "kind": "REAL_EXPERIMENT_SOURCE"
+      },
+      "cover_caption": "SE/F03實際輸入與兩張原始部件／皆未採用",
+      "cover_kind": "真實對照裁窗／未修來源；左欄為3D導引",
+      "pair_evidence": [
+        {
+          "path": "evidence/publications/DEVLOG-20261127-R022/assets/A-source.png",
+          "kind": "REAL_EXPERIMENT_SOURCE"
+        },
+        {
+          "path": "evidence/publications/DEVLOG-20261127-R022/assets/B-source.png",
+          "kind": "REAL_EXPERIMENT_SOURCE"
+        }
+      ],
+      "pair_labels": [
+        "A：無額外身體參考／臂鏈約2.1倍",
+        "B：多灰身體／臂鏈仍約1.7倍"
+      ],
+      "comparison_caption": "同一畫布裁窗，未登錄、未依部件縮放；B較近，兩張都未達來源門檻。",
+      "flow_evidence": {
+        "path": "evidence/publications/DEVLOG-20261127-R022/assets/B-body-context-guide-crop.png",
+        "kind": "ACTUAL_INPUT_GUIDE_CROP"
+      },
+      "flow_caption": "實際B組灰身體參考裁窗／只供上下文，未貼入結果",
+      "result_rows": [
+        [
+          "實際呼叫",
+          "2次產圖、2張原圖；無重產。"
+        ],
+        [
+          "來源尺度",
+          "B兩段臂鏈與柄長仍超目標60%以上；兩組均退回。"
+        ],
+        [
+          "掌指與未知",
+          "兩張右手形態有AI支持；腕口真值與三維可達性仍未知。"
+        ],
+        [
+          "正式成果",
+          "0新人物、0新動畫；原始失敗完整保留。"
+        ]
+      ]
+    }
+  ]
+}

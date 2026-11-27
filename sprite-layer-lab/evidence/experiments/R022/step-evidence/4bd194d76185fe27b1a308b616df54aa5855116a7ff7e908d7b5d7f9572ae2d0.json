@@ -1,0 +1,72 @@
+{
+  "id": "R022-OUTCOME",
+  "status": "COMPLETED_REJECTED_SOURCE_TRIAL",
+  "method_used": "0.18 + reviewed pre-call proxy amendment",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "control": "A: complete RIGHT target+material+RIGHT grip",
+  "treatment": "B: same3+same-coordinate neutral gray BODY",
+  "image_calls": 2,
+  "image_calls_by_group": {
+    "A": 1,
+    "B": 1
+  },
+  "raw_images": 2,
+  "no_image_tool_results": 0,
+  "failed_CLI_transports_before_model": 1,
+  "automatic_image_retries": 0,
+  "complete_component_candidates": 2,
+  "component_completeness_supported": 2,
+  "AI_RIGHT_supported": 2,
+  "source_geometry_pass": 0,
+  "source_geometry_fail": 2,
+  "new_complete_character_candidate_frames": 0,
+  "new_formal_composites": 0,
+  "new_animations": 0,
+  "new_formal_masks": 0,
+  "AI_source_reviewed_images": 2,
+  "human_owner_reviewed_images": 0,
+  "owner_accepted": 0,
+  "owner_acceptance": "NOT_REVIEWED",
+  "selected": "KEEP_R016_BASELINE; REJECT_A_AND_B",
+  "source_verdicts": {
+    "A": "FAIL_SOURCE_SCALE",
+    "B": "FAIL_SOURCE_SCALE"
+  },
+  "matched_case_result": "B lengths closer in this pair; arm proxy/hilt still >60% over guide. No general causal/success-rate claim.",
+  "lengths_normalized1024": {
+    "A": {
+      "shoulder_to_elbow_proxy": 103.24578352733002,
+      "elbow_to_grip_proxy": 136.6313263775859,
+      "pommel_guard": 92.68891068982849,
+      "guard_tip": 216.27224076311083
+    },
+    "B": {
+      "shoulder_to_elbow_proxy": 84.31037529262953,
+      "elbow_to_grip_proxy": 109.58127696280992,
+      "pommel_guard": 69.1210803569407,
+      "guard_tip": 190.94170118234754
+    }
+  },
+  "models": {
+    "role_config_from_turn_context": "gpt-6-luna",
+    "provider_returned_model": null,
+    "backing_image_model": null,
+    "tool": "image_gen__imagegen"
+  },
+  "delivery_deviations": [
+    "Requested1024 square, both1254 square; raw retained; fixed whole-canvas normalization predeclared",
+    "FinalLF omitted from actual prompt for both; core/ref identities retained",
+    "A CLI writer conflict recovered through same GUI session before any image call",
+    "A byte-copy command syntax failure recovered without another image call"
+  ],
+  "limits": [
+    "One persistent executor, single paired output at SE/F03; not blinded or independent samples",
+    "Visible sleeve/elbow proxies are not biological bone truth",
+    "Actual wrist/3D reachability UNKNOWN; grip proxy is derived from guard/pommel",
+    "No new cross-frame or eight-direction proof",
+    "AI RIGHT support does not replace owner art acceptance"
+  ],
+  "next_priority": "Separate fixed-pose context presentation from output-component grouping; review a single-factor same-canvas context trial before any new call"
+}
