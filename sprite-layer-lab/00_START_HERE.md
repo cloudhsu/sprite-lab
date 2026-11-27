@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.32｜2026-11-28｜維護root｜狀態R039材質候選退回／研究持續／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.33｜2026-11-28｜維護root｜狀態R039材質候選退回／研究持續／正式接受0｜美術接受使用者。
+
+2026-11-28 R040零生成：完整部件與成圖分開量刀身橫截面，本三格排序與固定相機網格不同；原人物未改，不直接判定補寬。METHOD0.29只採身份／截面／未知紀錄規則。[量測檢視](http://127.0.0.1:8765/viewer/#version=R040-WIDTH&direction=SE&frame=1&inspection=R040-component) · [流程](evidence/experiments/R040/WORKFLOW.md) · [量測表](evidence/experiments/R040/measurements/REPORT.md)。
 
 2026-11-28 R039真實1call材質試驗：只換1988內區RGB，實改1987、外RGBA0／alpha0／6層重播0，但上下端接縫與斷亮紋遭Astra退回，原F02保留。METHOD0.28只採保護與匯出規則。[退回對照](http://127.0.0.1:8765/viewer/#version=R039-CANDIDATE&direction=SE&frame=0&inspection=R039-material) · [流程](evidence/experiments/R039/WORKFLOW.md) · [統計](evidence/experiments/R039/STATISTICS.md) · [L045日誌](devlogs/index.html)（草稿）。
 

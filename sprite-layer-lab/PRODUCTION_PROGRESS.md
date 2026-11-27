@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T22:38:19.266602+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T23:27:54.784673+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1916,6 +1916,16 @@
 - F02／frame_review：DONE、FAIL。真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回
 - F02／sequence_review：DONE、FAIL。真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回
 - CLIP／archive：DONE、FAIL。真實一次材質候選；RGB保護通過，但可見上下端接縫與斷亮紋退回
+
+### atk01／SE／R040／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R040/workflow-events.jsonl)
+
+- CLIP／design：DONE、REVIEW。固定截線並分開量完整刀身部件與成圖可見邊；原人物未改
+- F02／frame_review：DONE、REVIEW。固定截線並分開量完整刀身部件與成圖可見邊；原人物未改
+- F03／frame_review：DONE、REVIEW。固定截線並分開量完整刀身部件與成圖可見邊；原人物未改
+- F04／frame_review：DONE、REVIEW。固定截線並分開量完整刀身部件與成圖可見邊；原人物未改
+- CLIP／archive：DONE、REVIEW。固定截線並分開量完整刀身部件與成圖可見邊；原人物未改
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

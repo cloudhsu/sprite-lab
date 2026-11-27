@@ -2,7 +2,7 @@
 
 
 
-文件 ID：DOC-METHOD｜版本：0.28｜狀態：WORKING／方法研究持續、使用者正式接受0｜日期：2026-11-28（Asia/Taipei）
+文件 ID：DOC-METHOD｜版本：0.29｜狀態：WORKING／方法研究持續、使用者正式接受0｜日期：2026-11-28（Asia/Taipei）
 
 用途：單格分層方法與八方向八格製作規則｜維護：主代理｜審查：Astra｜接受：使用者，尚待審閱｜分類：本機專案方法草案
 
@@ -590,3 +590,12 @@ APNG解碼、原時長、實際來源hash、播放器停止／重播、軟體時
 候選配方只帶現行操作欄位；父finalhash、舊readlog與舊局部修正是歷史來源，不得複製成新結果。輸出PNG後填真final_sha256及本次raster_reads，再驗重播。R039v1兩項缺陷在0call時被Astra擋下，48綁檔保留後修正為v2，123測試通過才准單次生成；凍結與修正不可混寫。
 
 本輪材質候選不採用，沒有新正式圖或完整八方向驗證。刃寬、外輪廓、手別與原骨長未知不變；跨格寬度差先對同相機3D投影與實圖截面查證，不先假設變細必須補寬。來源：[流程](evidence/experiments/R039/WORKFLOW.md)、[套用](evidence/experiments/R039/checks/application.json)、[raw統計](evidence/experiments/R039/checks/raw-source-report.json)、[去留](evidence/experiments/R039/reviews/astra-final-review.json)。
+
+
+## 0.29 先確認部件身份再量跨格投影（R040）
+
+先固定完整父部件、相機、根尖語意、截面位置與估點敏感範圍，再比較部件輪廓與網格。垂直刃軸取截面，不用人物AABB、螢幕水平寬或單一面cos代替。網格保留厚度，投影三角形聯集為準；凸包可能跨空，只能核對。
+
+完整部件的搜尋區先經可見身份確認，唯一前景段兩端均在有限窗才可量；成圖另逐側檢查與部件alpha邊是否相容，遮擋／多段／碰界保留未知。同位置alpha相同仍不能排除別層貢獻。採樣步長不代表輪廓精度，alpha門檻與有限端點擾動都保存分母、未知及範圍，不寫成信賴區間。
+
+R040三個截面與三alpha下，本三格部件寬排序F02>F04>F03，固定網格F03>F02>F04，投影單獨不足解釋這些來源。這不認證網格是美術標準，也不證明F03需補寬；墨線、抗鋸齒、根語意與繞軸轉角仍限制歸因。原人物未改、零生成，只有量測流程改進。[流程](evidence/experiments/R040/WORKFLOW.md) · [全部截面](evidence/experiments/R040/measurements/REPORT.md)。
