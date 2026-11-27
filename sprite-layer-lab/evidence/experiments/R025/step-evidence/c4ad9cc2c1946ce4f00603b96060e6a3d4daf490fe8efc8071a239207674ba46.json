@@ -1,0 +1,73 @@
+{
+  "id": "R025-GUIDE-ONLY-VIEWPORT",
+  "selected_from": "Existing source guide alpha bounds only, before new raw; same ROI covers whole target and body",
+  "canonical_canvas": [
+    1024,
+    1024
+  ],
+  "request_canvas": [
+    1024,
+    1024
+  ],
+  "ROI_xyxy_exclusive": [
+    144,
+    128,
+    848,
+    832
+  ],
+  "ROI_side": 704,
+  "A": {
+    "origin": [
+      0,
+      0
+    ],
+    "side": 1024
+  },
+  "V": {
+    "origin": [
+      144,
+      128
+    ],
+    "side": 704
+  },
+  "forward_boundary_coordinates": "request=(canonical-origin)*1024/side",
+  "native_inverse_boundary_coordinates": "canonical=origin+native*side/raw_side",
+  "annotation_pixel_centers": "Observed integer index denotes pixel center; canonical=origin+(index+0.5)*side/raw_side-0.5",
+  "point_uncertainty": "canonical_radius=native_radius*side/raw_side",
+  "resampling": "Pillow NEAREST source704 to request1024; deterministic sampling of pixel centers, no bbox fit",
+  "native_side_unknown_before_return": true,
+  "read_new_raw_to_select_ROI": false,
+  "limits": "Viewport occupancy and effective raster resolution jointly change; not pure attention or independent source anatomy",
+  "pixel_checks": [
+    {
+      "source": "01-A-target1024.png",
+      "source_sha256": "01a40548dd358893daa30d8bea0cf036e1b14c399b590314a176f534ca50245c",
+      "alpha_bbox": [
+        428,
+        162,
+        496,
+        476
+      ],
+      "outside_ROI_nonzero_alpha": 0,
+      "crop_nonzero_alpha": 5720,
+      "output": "01-V-target1024.png",
+      "output_sha256": "d7c469329afe0b44dede0f135df0684da9d9a13df18e7393976942c9585441f5",
+      "expected_resample_exact": true
+    },
+    {
+      "source": "04-A-body1024.png",
+      "source_sha256": "19e2352a24b895c6aa04fddbaaedff5c3889d88ce59dcde8ffc9a2571e068434",
+      "alpha_bbox": [
+        426,
+        368,
+        600,
+        800
+      ],
+      "outside_ROI_nonzero_alpha": 0,
+      "crop_nonzero_alpha": 38092,
+      "output": "04-V-body1024.png",
+      "output_sha256": "323189a4918fb469bf13cc77407a85de32a8721c2513104ef087e8e5bd2c3c25",
+      "expected_resample_exact": true
+    }
+  ]
+}

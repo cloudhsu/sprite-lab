@@ -1,0 +1,26 @@
+{
+  "id": "R025-ASTRA-PREFLIGHT",
+  "status": "MODEL_TRIAL_ALLOWED",
+  "source": "Actual existing /root/astra_art_review final response, root transcription",
+  "scope": "Same existing Luna, SE/F03 fresh A thenV, one call per group, zero retry",
+  "checked_hashes": {
+    "contracts/trial-v2.json": "9ee9687f47e35a716de7ef087ae09f3d67d48ba2817893a7e7f84de15e221938",
+    "viewport.py": "d6b6638ff2f445c11f5ee797c7c6ba8a07421f6406ed12ea563b8757857c323d",
+    "measure_geometry.py": "546717e915eb0ffadcef88649295469ccc5c895461830126037844803e757989",
+    "dispatch.py": "ec89e4f6e55e2cd8d47f4b2e0014427a07dad0d7abfc2556ff277826390a5403",
+    "attempts/R025-SE-F03-RIGHT-A-A01/tool-packet.json": "5a398c32892e265e3427af1485db78ace87dca1b3351cd6e461c0b11a6006b06",
+    "attempts/R025-SE-F03-RIGHT-V-A01/tool-packet.json": "7b68fef3eaaaa20d55cb35987d1e38501afac704d4fa19ef2660264b44d718d4"
+  },
+  "input_rebuild": "Both V images exactly equal original ROI NEAREST resize; all nontransparent content retained",
+  "coordinate_conflict_closed": "trial-v2 unique group-aware pixel-center inverse; actual packets/inputs bindv2",
+  "conditions": [
+    "V only after A exact-call mapping and raw SHA confirmed",
+    "Observe untouched native raw first",
+    "No returned bbox or point fitting",
+    "UNKNOWN points remain null; never fabricate to run measurement",
+    "Known measure v1 assumes all points and approximate axis; if any missing/bent stop v1 reporting, preserve bound code and append reviewed correction after calls without regeneration"
+  ],
+  "reviewer_model_calls": 0,
+  "reviewer_test_runs": 0,
+  "owner_acceptance": "NOT_REVIEWED"
+}

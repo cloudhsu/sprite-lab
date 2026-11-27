@@ -1,0 +1,92 @@
+{
+  "id": "L038-FACTS",
+  "status": "DRAFT_AI_REVIEWED_TECHNICALLY_VERIFIED",
+  "sources": [
+    {
+      "path": "sprite-layer-lab/evidence/experiments/R025/outcome.json",
+      "sha256": "939ecda03eb2fda6afbc67d449bba20847ec12fc4dba7aeea42eac307d5b34a5"
+    },
+    {
+      "path": "sprite-layer-lab/evidence/experiments/R025/WORKFLOW.md",
+      "sha256": "71e9de77170e03596e20005d33dbbc9e26bb5e9f26b5e4d8e0e447f4f6b77d40"
+    },
+    {
+      "path": "sprite-layer-lab/evidence/experiments/R025/STATISTICS.md",
+      "sha256": "1f6a60e5029086a3d7af68ee33ca8d4963520cc35d9fc2059f1b1c61ad8c8722"
+    },
+    {
+      "path": "sprite-layer-lab/evidence/experiments/R025/ASSESSMENT.md",
+      "sha256": "ff25ad9556d502cbe6442705f82ff5e8c1aa45618875acf91df52343ddf46fb1"
+    },
+    {
+      "path": "sprite-layer-lab/evidence/experiments/R025/contracts/trial-v2.json",
+      "sha256": "9ee9687f47e35a716de7ef087ae09f3d67d48ba2817893a7e7f84de15e221938"
+    },
+    {
+      "path": "sprite-layer-lab/evidence/experiments/R025/checks/viewport-input-report.json",
+      "sha256": "c4ad9cc2c1946ce4f00603b96060e6a3d4daf490fe8efc8071a239207674ba46"
+    },
+    {
+      "path": "sprite-layer-lab/evidence/experiments/R025/checks/geometry-report.json",
+      "sha256": "3b33647309207621fd82d516a90e74452e83052af1e32b61198d9d6444b3ed6d"
+    },
+    {
+      "path": "sprite-layer-lab/evidence/experiments/R025/reviews/astra-measure-v2.json",
+      "sha256": "4de3c56e902c684674de4c423aa239ccfb46cf078cfe1c31a435967e767ca53a"
+    },
+    {
+      "path": "sprite-layer-lab/evidence/experiments/R025/reviews/astra-A-observations.json",
+      "sha256": "3c227d48731fe97e2bd45eae9beb854cc3392af82dda64e8cdc00415c590cf6d"
+    },
+    {
+      "path": "sprite-layer-lab/evidence/experiments/R025/attempts/R025-SE-F03-RIGHT-A-A01/raw.png",
+      "sha256": "a81198fab8bea6ed9955a7a7ee32f5ee4aebc4ee1827b4e304726b5960344cfa"
+    },
+    {
+      "path": "sprite-layer-lab/evidence/experiments/R025/attempts/R025-SE-F03-RIGHT-A-A01/selected-execution-evidence.json",
+      "sha256": "edd0ddb71c6344d84c0cec92e75b509a1066f439abdc337c3f308100b661e6ff"
+    },
+    {
+      "path": "sprite-layer-lab/evidence/experiments/R025/reviews/astra-V-observations.json",
+      "sha256": "56a4b1b410e0bcc0dddb757526052992b17359618c45677a663eeb8565ad2013"
+    },
+    {
+      "path": "sprite-layer-lab/evidence/experiments/R025/attempts/R025-SE-F03-RIGHT-V-A01/raw.png",
+      "sha256": "ffcf55f4dadb01737773ec34af0d1d52c56bb752c1eb0601cd7734092cb34454"
+    },
+    {
+      "path": "sprite-layer-lab/evidence/experiments/R025/attempts/R025-SE-F03-RIGHT-V-A01/selected-execution-evidence.json",
+      "sha256": "57c809d4a2014e9d3ad5184dce07da58d516719575c9a57de38f1d1be83dce75"
+    }
+  ],
+  "audience": "用分圖層製作2D角色的開發者",
+  "promise": "輸入視窗處理要先定逆映射；未知依賴不補點",
+  "voice_basis": "既有layer日誌與作者手改稿",
+  "observed": {
+    "image_calls": 2,
+    "raw_images": 2,
+    "source_geometry_fail": 2,
+    "AI_hand_unknown": 2,
+    "new_final_frames": 0,
+    "new_animations": 0,
+    "owner_accepted": 0
+  },
+  "roles": {
+    "Codex": "contracts/prompts/guide viewport/code/tests/draft/six-card layout",
+    "Luna": "existing role, one raw call per group",
+    "Astra": "existing input/source review, later copy/all-six-card review"
+  },
+  "limits": [
+    "n1per group, persistent role, not blinded/independent",
+    "Input viewport changes occupancy/effective sampling together",
+    "Image proxies and estimated radial uncertainty, not bone truth",
+    "Both hand identities UNKNOWN, V attachment unknown",
+    "No new final art, animation or eight-direction improvement; existing baseline retained"
+  ],
+  "future_not_run": "Prompt-only generation vs in-place repaint instruction; separate contract/preflight",
+  "publication": "draft; no external publishing",
+  "source_refresh": "Source WORKFLOW status/visible wrist wording clarified after actual Astra source review; measurements/raw unchanged; earlier packet retained in history",
+  "review": "evidence/publications/DEVLOG-20261127-R025/reviews/astra-final-review.json",
+  "review_sha256": "6a66ed9a926047b6dc1b5f0d9ca74616b137a1a65e02d84dfbe7146be1163483",
+  "review_status_projection_only": "Source facts, public TXT and six PNG unchanged from final reviewed packet"
+}

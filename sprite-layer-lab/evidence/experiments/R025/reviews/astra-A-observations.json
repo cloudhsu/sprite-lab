@@ -1,0 +1,82 @@
+{
+  "id": "R025-A-ASTRA-OBSERVATIONS",
+  "source": "Actual existing /root/astra_art_review final response, root transcription",
+  "raw_sha256": "a81198fab8bea6ed9955a7a7ee32f5ee4aebc4ee1827b4e304726b5960344cfa",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "coordinate_space": "RAW_NATIVE_1254",
+  "expected_pose_seen": true,
+  "blind_review": false,
+  "observed_points": {
+    "sleeve_root": {
+      "xy": [
+        551,
+        669
+      ],
+      "uncertainty_radius_px": 12
+    },
+    "elbow": {
+      "xy": [
+        522,
+        573
+      ],
+      "uncertainty_radius_px": 9
+    },
+    "wrist_mouth": {
+      "xy": [
+        578,
+        489
+      ],
+      "uncertainty_radius_px": 5
+    },
+    "palm_center": {
+      "xy": [
+        586,
+        467
+      ],
+      "uncertainty_radius_px": 7
+    },
+    "pommel": {
+      "xy": [
+        612,
+        509
+      ],
+      "uncertainty_radius_px": 3
+    },
+    "guard": {
+      "xy": [
+        585,
+        420
+      ],
+      "uncertainty_radius_px": 4
+    },
+    "tip": {
+      "xy": [
+        523,
+        193
+      ],
+      "uncertainty_radius_px": 2
+    }
+  },
+  "handedness": {
+    "status": "UNKNOWN",
+    "basis": "Grip readable but thumb web occluded; visible skin surface insufficient to distinguish palm/back and exclude opposite-side grip",
+    "limits": "No independent RIGHT support; forearm rotation and3D reachability UNKNOWN"
+  },
+  "weapon_axis": {
+    "status": "VISUALLY_APPROX_COLLINEAR",
+    "limits": "No visible kink;3px gate not certified given landmark uncertainty"
+  },
+  "sleeve_root_independently_locatable": true,
+  "extra_body_head_armor_or_hand_visible": false,
+  "completeness": "SUPPORTED_COMPLETE_COMPONENT",
+  "wrist_motion": "Projected wrist connected;3D reachability unknown",
+  "actual_wrist_target": null,
+  "verdict": "FAIL_SOURCE_SCALE",
+  "production_composite_allowed": false,
+  "reason": "Two proxy chains and hilt robustFAIL; blade near target; hand UNKNOWN independently prevents adoption",
+  "owner_acceptance": "NOT_REVIEWED",
+  "alpha_note": "alpha>=1 includes very faint support outside visually meaningful component; alpha>=2bbox[487,190,631,697); not labeled extra body"
+}

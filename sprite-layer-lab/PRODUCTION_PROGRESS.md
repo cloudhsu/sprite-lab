@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T12:49:56.478783+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T13:35:39.663196+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1739,6 +1739,20 @@
 - F03／frame_review：DONE、FAIL。Observe raw landmarks before computed interval comparison
 - F03／compose：STOPPED、NOT_APPLICABLE。Do not compose rejected sources
 - CLIP／archive：DONE、REVIEW。Freeze two rejected source candidates with independent source review
+
+### atk01／SE／R025／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R025/workflow-events.jsonl)
+
+- F03／design：DONE、REVIEW。Freeze guide-only viewport and pixel-center inverse before fresh A/V
+- F03／guide：DONE、PASS。Allow two exact packets after v2 coordinate conflict closed
+- F03／generate：DONE、REVIEW。Retain exact A raw, one actual call mapped
+- F03／frame_review：DONE、FAIL。Observe A native geometry and unknown hand
+- F03／generate：IN_PROGRESS、NOT_RUN。Await existing V turn without retry
+- F03／generate：DONE、REVIEW。Retain exact V native artifact and fixed-inverse preview
+- F03／frame_review：DONE、FAIL。Measure observable native points with predeclared inverse; retain V null attachment
+- F03／compose：STOPPED、NOT_APPLICABLE。Reject source pair and stop this viewport trial
+- CLIP／archive：DONE、REVIEW。Freeze rejected fixed-viewport pair and null-preserving observations
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

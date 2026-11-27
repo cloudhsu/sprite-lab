@@ -1,0 +1,75 @@
+{
+  "id": "R025-OUTCOME",
+  "status": "COMPLETED_REJECTED_SOURCE_PAIR",
+  "method_used": "0.20",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "intervention": "Guide-only predeclared704 viewport of target/body enlarged to1024, canonical pixel-center inverse; fixed original material/grip",
+  "image_calls": 2,
+  "raw_images": 2,
+  "automatic_retries": 0,
+  "transport_failures_before_model": 0,
+  "groups": {
+    "A": {
+      "calls": 1,
+      "source_verdict": "FAIL_SOURCE_SCALE",
+      "handedness": "UNKNOWN"
+    },
+    "V": {
+      "calls": 1,
+      "source_verdict": "FAIL_SOURCE_SCALE",
+      "handedness": "UNKNOWN"
+    }
+  },
+  "component_source_candidates": 2,
+  "visible_component_extents": 2,
+  "independently_locatable_sleeve_root": 1,
+  "AI_RIGHT_supported": 0,
+  "AI_hand_unknown": 2,
+  "confirmed_wrong_hand": 0,
+  "source_geometry_pass": 0,
+  "source_geometry_fail": 2,
+  "known_length_failures": 6,
+  "unknown_required_lengths": 1,
+  "program_geometry_problem_images": 2,
+  "AI_visual_problem_images": 2,
+  "extra_BODY_or_other_parts_visible": 0,
+  "new_formal_output_masks": 0,
+  "new_final_character_frames": 0,
+  "new_animations": 0,
+  "owner_reviewed": 0,
+  "owner_accepted": 0,
+  "owner_acceptance": "NOT_REVIEWED",
+  "selection": "REJECT_A_AND_V_KEEP_EXISTING_BASELINE",
+  "lengths_canonical1024": {
+    "A": {
+      "shoulder_to_elbow_proxy": 81.89108876318143,
+      "elbow_to_grip_proxy": 110.56376684879532,
+      "pommel_guard": 75.94697385743221,
+      "guard_tip": 192.1548925956914
+    },
+    "V": {
+      "shoulder_to_elbow_proxy": null,
+      "elbow_to_grip_proxy": 159.95369399289575,
+      "pommel_guard": 83.98754103033707,
+      "guard_tip": 269.5309880591864
+    }
+  },
+  "pair_result": "V three comparable lengths farther from guide than newA; upper-arm proxy/shoulder translation unknown. One sample each, no general causal effect.",
+  "measurement_improvement": "Retain bound v1, use independently reviewed v2; actual null sleeve attachment leaves upper-arm and root translation unknown, other lengths retained; axis status attributed to image review",
+  "model_info": {
+    "configured_role_model": "gpt-6-luna",
+    "provider_returned_model": null,
+    "backing_image_model": null
+  },
+  "journal_assessment": "New topic: fixed inverse comparison and unknown observation handling; one L038 draft planned, not per-image posts",
+  "next_priority": "Prompt-only generate-vs-in-place repaint first-reference instruction, same full-canvas four inputs; separate contract/review, NOT_RUN",
+  "limits": [
+    "n1per group, persistent role, not blinded/independent",
+    "Input viewport changes occupancy/effective sampling together",
+    "Image proxies and estimated radial uncertainty, not bone truth",
+    "Both hand identities UNKNOWN, V attachment unknown",
+    "No new final art, animation or eight-direction improvement; existing baseline retained"
+  ]
+}

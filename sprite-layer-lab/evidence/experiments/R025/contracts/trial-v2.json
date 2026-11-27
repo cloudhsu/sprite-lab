@@ -1,0 +1,191 @@
+{
+  "id": "R025-FIXED-VIEWPORT-v2",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.20",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "purpose": "Test predeclared guide-only viewport, retaining completeRIGHT grouping and full source content",
+  "groups": {
+    "A": "Fresh full1024canvas control",
+    "V": "Fresh704viewport enlarged to1024request; fixed inverse"
+  },
+  "changed_factor": "Common viewport/resampling of primary target and same-coordinate body context, including corresponding coordinate expressions only",
+  "fixed": [
+    "canonical geometry and pose",
+    "all original nontransparent target/body content",
+    "material and full original grip bytes",
+    "reference order",
+    "completeRIGHT grouping",
+    "semantic prompt excluding necessary mapped coordinate expressions",
+    "transparent output",
+    "same existing Luna",
+    "one call per group"
+  ],
+  "budgets": {
+    "image_calls_per_group": 1,
+    "total_image_calls": 2,
+    "automatic_retries": 0
+  },
+  "execution_order": [
+    "A",
+    "V"
+  ],
+  "geometry": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "native_conversion": "Unique authority: viewport[group].origin/side and declared pixel-center inverse; canonical=origin+(native_index+0.5)*side/raw_side-0.5; uncertainty_radius*=side/raw_side",
+    "target_points": {
+      "Rshoulder": [
+        451.03,
+        466.59
+      ],
+      "Relbow": [
+        449.17,
+        417.07
+      ],
+      "guard": [
+        475.54,
+        341.07
+      ],
+      "tip": [
+        428.03,
+        161.02
+      ],
+      "pommel": [
+        485.72,
+        379.65
+      ],
+      "grip_axis_proxy": [
+        480.17,
+        358.61
+      ]
+    },
+    "projected_lengths": {
+      "guard_tip": 186.2127884974606,
+      "pommel_guard": 39.900486212576396,
+      "elbow_to_grip_proxy": 66.17077602688363,
+      "shoulder_to_elbow_proxy": 49.55491902929515
+    },
+    "hand_proxy_anatomy": "NOT_CERTIFIED; no thumb/phalanx truth inferred from block",
+    "actual_image_observations": "NOT_RUN",
+    "anatomical_wrist_target": null
+  },
+  "criteria": {
+    "position_tolerance_norm1024_px": 12,
+    "projected_length_relative_tolerance": 0.15,
+    "hilt_blade_collinearity_norm1024_px": 3,
+    "reason": "Exploratory guide-following thresholds fixed before returns; style/handedness/motion remain separately reviewed; not universal asset standards.",
+    "scope": "Projected guide proxy and weapon measurements only; no anatomical wrist/forearm target, no wrist anatomy PASS from proxy."
+  },
+  "measurement_policy": "Observe raw first. Mark sleeve root, elbow bend, actual wrist mouth, palm center, grip-axis proxy between pommel/guard, guard/tip/pommel separately. Guide Rwrist is grip-axis proxy, not biological wrist. Actual wrist mouth and forearm bone length have no target truth: UNKNOWN, excluded from 12px/15% gates. Sleeve/elbow proxies carry visual uncertainty.",
+  "viewport": {
+    "id": "R025-GUIDE-ONLY-VIEWPORT",
+    "selected_from": "Existing source guide alpha bounds only, before new raw; same ROI covers whole target and body",
+    "canonical_canvas": [
+      1024,
+      1024
+    ],
+    "request_canvas": [
+      1024,
+      1024
+    ],
+    "ROI_xyxy_exclusive": [
+      144,
+      128,
+      848,
+      832
+    ],
+    "ROI_side": 704,
+    "A": {
+      "origin": [
+        0,
+        0
+      ],
+      "side": 1024
+    },
+    "V": {
+      "origin": [
+        144,
+        128
+      ],
+      "side": 704
+    },
+    "forward_boundary_coordinates": "request=(canonical-origin)*1024/side",
+    "native_inverse_boundary_coordinates": "canonical=origin+native*side/raw_side",
+    "annotation_pixel_centers": "Observed integer index denotes pixel center; canonical=origin+(index+0.5)*side/raw_side-0.5",
+    "point_uncertainty": "canonical_radius=native_radius*side/raw_side",
+    "resampling": "Pillow NEAREST source704 to request1024; deterministic sampling of pixel centers, no bbox fit",
+    "native_side_unknown_before_return": true,
+    "read_new_raw_to_select_ROI": false,
+    "limits": "Viewport occupancy and effective raster resolution jointly change; not pure attention or independent source anatomy",
+    "pixel_checks": [
+      {
+        "source": "01-A-target1024.png",
+        "source_sha256": "01a40548dd358893daa30d8bea0cf036e1b14c399b590314a176f534ca50245c",
+        "alpha_bbox": [
+          428,
+          162,
+          496,
+          476
+        ],
+        "outside_ROI_nonzero_alpha": 0,
+        "crop_nonzero_alpha": 5720,
+        "output": "01-V-target1024.png",
+        "output_sha256": "d7c469329afe0b44dede0f135df0684da9d9a13df18e7393976942c9585441f5",
+        "expected_resample_exact": true
+      },
+      {
+        "source": "04-A-body1024.png",
+        "source_sha256": "19e2352a24b895c6aa04fddbaaedff5c3889d88ce59dcde8ffc9a2571e068434",
+        "alpha_bbox": [
+          426,
+          368,
+          600,
+          800
+        ],
+        "outside_ROI_nonzero_alpha": 0,
+        "crop_nonzero_alpha": 38092,
+        "output": "04-V-body1024.png",
+        "output_sha256": "323189a4918fb469bf13cc77407a85de32a8721c2513104ef087e8e5bd2c3c25",
+        "expected_resample_exact": true
+      }
+    ]
+  },
+  "normalization_policy": "Mark untouched native raw. Use pixel-center inverse for BOTH groups, same canonical1024 units; never infer multiplier/origin from output bbox or landmarks",
+  "pixel_convention_change_from_R024": "For the SAME viewport and returned side, center-vs-boundary correction magnitude=abs(0.5*(side/raw_side-1)); unknown raw side prevents a universal bound. Origin/side viewport inverse itself is not a half-pixel correction. No historical rewrite.",
+  "registration": "Translation-only diagnostic after raw lengths; sleeve-root fit not validation. No production fit/warp/rescale from returned geometry",
+  "raw_evaluation": {
+    "scale_lengths": "Record normalized shoulder-to-elbow proxy, elbow-to-grip-axis proxy and sword extents vs guide; no fit. Do not call elbow-to-grip a forearm length.",
+    "location": "separate global offset from shape/length residual",
+    "ownership": "RIGHT hand thumb/palm/finger-wrap must be observable; UNKNOWN not full pass",
+    "parts": "full arm and full straight sword; no body or missing endpoints",
+    "alpha": "retain raw alpha and expose whether truly transparent; no color-key step differs between groups"
+  },
+  "compositing": "Only candidate with necessary source checks supported may proceed to fixed-coordinate same-body composition; body/left hand/legs remain original; no guide RGB in final.",
+  "stop": [
+    "tool missing or no exact-call mapping",
+    "one allotted call exhausted per group",
+    "missing shoulder/swordtip or body rendered in component",
+    "clear wrong hand",
+    "requires mirror/stretch/rescale to look correct",
+    "do not extend to64from n=1pair",
+    "extra head/torso/shoulder armor/second hand in source output",
+    "sleeve root merged into gray context and cannot be located independently",
+    "Viewport output clips any complete source endpoint"
+  ],
+  "ratio_policy": "Preplanned diagnostic, shared endpoints not independent evidence; original individual length/location/axis gates remain authoritative",
+  "transport": "Existing GUI writer via reviewed exact packet loader, no CLI/new role/API fallback",
+  "same_executor_history": "Persistent role, not blind/independent; newA required; previous failed raw not reference",
+  "source_trial_adoption": "Source geometry necessary only; AI hand/axis/alpha review and owner acceptance separate; UNKNOWN never adoption pass",
+  "owner_acceptance": "NOT_REVIEWED",
+  "backing_image_model": null,
+  "recorded_at_utc": "2026-11-27T13:02:59.963909+00:00",
+  "previous_revision": {
+    "path": "contracts/trial-v1.json",
+    "sha256": "467903b2d822124ab2330d3f7cb69c5243167bfb6f905533d1d26c6fe0d47274",
+    "reason": "Inherited geometry.native_conversion conflicted with fixed viewport inverse; caught by existing Astra before0calls"
+  }
+}

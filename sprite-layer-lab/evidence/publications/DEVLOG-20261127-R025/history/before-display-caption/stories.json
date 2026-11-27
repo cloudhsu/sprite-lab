@@ -1,0 +1,99 @@
+{
+  "id": "DEVLOG-20261127-R025",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "stories": [
+    {
+      "number": 38,
+      "post_id": "L038",
+      "lab_id": "layer",
+      "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+      "title": "放大導引後，怎麼公平比較回圖",
+      "folder": "devlogs/L038_放大導引後，怎麼公平比較回圖",
+      "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n放大導引後，怎麼公平比較回圖\n\n前面幾輪，完整持劍臂常常偏長。這次保留原本的部件分組，換一個小問題：如果讓導引裡的手臂占更大的畫面，回圖會不會比較貼近原姿勢？\n\nCodex 先從既有導引選定方形視窗，確認整條手臂、整把劍和灰色身體都還在裡面。A 用完整畫布，V 把這個固定視窗放大；材質、握持參考、相機和動作格維持相同。條件交給 Astra 審完，再讓同一個 Luna 各產一次。\n\n這裡有個比較時容易漏掉的地方：兩張回圖雖然尺寸相同，代表的原座標範圍卻不同。V 先被放大過，回來就要照事前定好的倍率與原點還原。不能看到回圖太大，才另外找個倍率縮到順眼。\n\n還原後，V 的肘到握柄基準、劍柄和劍刃，仍都超出原容差；這三項也比本輪 A 更偏離。兩張都沒有進正式合成。這一對沒產生可用來源，每組只一次，還不能說放大導引在其他格一定有效或一定無效。\n\n另一個收穫出現在檢查。Astra 看 V 原圖時，能找到肘彎、腕口和劍端，但袖子末端沒有足夠清楚的附著中心。於是袖根保留未知，上臂長度和對肩平移也一起未知；其他看得見的段落仍能計算。這次沒從輪廓最低點硬補一個肩點。\n\n兩張握持都可讀，但掌背與虎口的證據不足以可靠確認右手，手別同樣記未知。提示詞寫了右手，不能直接當成回圖已經畫對。武器軸線的描述也改讀實際審查，不再由程式預填近似共線。\n\n這輪共2次產圖、2張來源退回，沒有新人物、動畫或使用者接受。原圖、固定視窗、逆映射、估點與未知都保留。下一輪停止調視窗，只比較第一張參考的任務語句：依圖生成，或沿原位置做材質重繪，再看模型能保留多少投影。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+      "threads": [
+        "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n放大導引後，怎麼公平比較回圖\n\n這次保留完整持劍臂，A用全畫布，V把事前固定視窗放大，交同一Luna各產一次。回圖尺寸一樣，代表的原座標範圍卻不同，要用先定好的倍率與原點還原，再比較投影長度。",
+        "2/3 還原後，V三項可比長度仍超容差，且比這輪A更偏離；兩張都沒進合成。Astra在V能看到肘、腕和劍端，袖根附著中心卻不清楚，就保留未知，上臂長度與對肩平移也未知；其他已知段仍能量，不從輪廓硬補點。",
+        "3/3 兩張握持可讀，手別證據仍不足，不能因prompt寫右手就算畫對。這輪2次產圖、2來源退回，沒有新動畫或使用者接受。每組一次不推普遍效果；下一輪改比依圖生成與原位材質重繪，保留所有失敗和未知。 #精靈圖"
+      ],
+      "status": "draft",
+      "production": "COPY_READY_IMAGES_PENDING",
+      "published_platforms": [],
+      "images": [],
+      "concept": "layers",
+      "source_job": "evidence/publications/DEVLOG-20261127-R025",
+      "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
+      "problem": "輸入視窗放大了，回圖要還原到共同座標再比較。",
+      "change": "A全畫布，V固定方窗；其他參考與完整部件分組維持。",
+      "remaining": "2次產圖、2來源退回；手別都未知。0新人物／動畫，每組一次不推普遍效果。",
+      "steps": [
+        [
+          "看回圖前先定視窗",
+          "完整手劍及灰身體都保留，倍率、原點與逆映射一併凍結。"
+        ],
+        [
+          "先標原生點，再固定還原",
+          "兩張回圖同尺寸、原座標範圍不同；不依回圖輪廓重新縮放。"
+        ],
+        [
+          "缺哪個點，就留哪項未知",
+          "V袖根不可可靠定位，上臂與對肩平移未知；已知段繼續量。"
+        ]
+      ],
+      "lesson": [
+        "共同座標的比較方式先定清楚。",
+        "看不到的點不補，已知量仍保留。",
+        "prompt寫右手，還要有回圖證據。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/publications/DEVLOG-20261127-R025/assets/V-native-raw.png",
+          "kind": "REAL_NATIVE_RAW_UNEDITED"
+        }
+      ],
+      "cover_evidence": {
+        "path": "evidence/publications/DEVLOG-20261127-R025/assets/canonical-pair.png",
+        "kind": "REAL_EXPERIMENT_FIXED_INVERSE_DISPLAY"
+      },
+      "cover_caption": "左為3D導引，中A／右V為固定逆映射後的失敗來源；非成品",
+      "cover_kind": "實際來源／依事前座標還原，未依輪廓fit",
+      "pair_evidence": [
+        {
+          "path": "evidence/publications/DEVLOG-20261127-R025/assets/A-canonical.png",
+          "kind": "REAL_EXPERIMENT_FIXED_INVERSE_DISPLAY"
+        },
+        {
+          "path": "evidence/publications/DEVLOG-20261127-R025/assets/V-canonical.png",
+          "kind": "REAL_EXPERIMENT_FIXED_INVERSE_DISPLAY"
+        }
+      ],
+      "pair_labels": [
+        "A全畫布／刃長192.2",
+        "V固定視窗／刃長269.5"
+      ],
+      "comparison_caption": "數字為共同1024單位，導引刃長186.2。未按回圖bbox fit；V上臂代理仍未知。",
+      "flow_evidence": {
+        "path": "evidence/publications/DEVLOG-20261127-R025/assets/actual-inputs.png",
+        "kind": "ACTUAL_INPUT_GUIDE_COMPARISON"
+      },
+      "flow_caption": "A/V實際輸入導引，未拿回圖選視窗。",
+      "result_rows": [
+        [
+          "實際回圖",
+          "2call／2raw，無重試；兩張來源退回。"
+        ],
+        [
+          "可觀測量",
+          "V三段長度FAIL，上臂與肩點平移UNKNOWN。"
+        ],
+        [
+          "手形與軸線",
+          "兩手別UNKNOWN；軸線依實圖審查，不預填直線。"
+        ],
+        [
+          "正式成果",
+          "0新人物／動畫，使用者尚未檢視接受。"
+        ]
+      ]
+    }
+  ]
+}

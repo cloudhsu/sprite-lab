@@ -1,0 +1,19 @@
+{
+  "id": "SPRITE-WORKFLOW-STAGES-v1",
+  "version": 1,
+  "owner": "root",
+  "authority": "Shared production-stage identifiers and display labels; execution facts come from retained per-round workflow events, owner decisions from linked original reviews.",
+  "stages": [
+    {"id":"design","label":"動作設計","scope":"clip","deliverable":"逐格主題、時長、起終姿、循環／銜接與固定條件"},
+    {"id":"guide","label":"3D與線稿導引","scope":"frame","deliverable":"色塊／線稿、完整手劍、掌指／足向與深度"},
+    {"id":"generate","label":"部件產圖","scope":"frame","deliverable":"實際prompt、有序參考、工具回傳、raw與失敗圖"},
+    {"id":"register","label":"定位與疊序","scope":"frame","deliverable":"含3D定位預覽、錨點、整層變換、遮罩與疊序"},
+    {"id":"compose","label":"乾淨2D合成","scope":"frame","deliverable":"正式圖層、固定座標配方、新透明畫布的最終PNG"},
+    {"id":"frame_review","label":"逐格檢查","scope":"frame","deliverable":"雙手／全臂／劍／足部、深淺底、邊緣、固定pivot與裁切，問題及未知分項記錄"},
+    {"id":"sequence_review","label":"連播與銜接","scope":"clip","deliverable":"同方向完整逐格、循環／連段、節奏、落足／尺度與首尾檢查"},
+    {"id":"archive","label":"去留與封存","scope":"clip","deliverable":"保留／退回原因、使用者接受狀態、完整來源與hash清單；封存不代表合格"}
+  ],
+  "execution_states": ["NOT_STARTED","PLANNED","IN_PROGRESS","DONE","STOPPED"],
+  "verdicts": ["NOT_RUN","PASS","FAIL","REVIEW","UNKNOWN","NOT_APPLICABLE"],
+  "owner_review_states": ["NOT_REVIEWED","PENDING","ACCEPTED","ACCEPTED_WITH_FLAWS","REJECTED"]
+}

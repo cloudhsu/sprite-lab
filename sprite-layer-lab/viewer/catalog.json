@@ -110793,6 +110793,234 @@
           ]
         }
       }
+    },
+    {
+      "id": "R025-A",
+      "label": "R025 A · 全畫布新控制",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "REJECTED_SOURCE_NO_COMPOSITE",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R025/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（實際turn配置）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "2raw、0新人物／動畫；底層影像模型UNKNOWN。"
+      },
+      "note": "原生來源與canonical診斷分開，兩張未採用，沒有新連播。",
+      "directions": {
+        "SE": {
+          "status": "FAIL_SOURCE_SCALE",
+          "playback_allowed": false,
+          "sequence_label": "單格失敗來源／沒有新動畫",
+          "note": "手別UNKNOWN不算RIGHT通過。",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "舉劍過頭／來源未採用",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R025/attempts/R025-SE-F03-RIGHT-A-A01/raw.png",
+              "source_only": true,
+              "primary_label": "原始完整部件／來源比例失敗，沒有最終合成",
+              "verdict": "FAIL_SOURCE_SCALE",
+              "note": "手別UNKNOWN；V袖根與上臂長亦UNKNOWN。固定逆映射只供比較，不依回圖fit。",
+              "layers": [
+                {
+                  "id": "RIGHT_COMPLETE",
+                  "label": "原生完整來源／手別尚未支持",
+                  "image": "../evidence/experiments/R025/attempts/R025-SE-F03-RIGHT-A-A01/raw.png",
+                  "sha256": "a81198fab8bea6ed9955a7a7ee32f5ee4aebc4ee1827b4e304726b5960344cfa"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R025-pair",
+                  "label": "同canonical裁窗／事前固定逆映射",
+                  "image": "../evidence/experiments/R025/previews/guide-A-V-same-canonical-window.png"
+                },
+                {
+                  "id": "R025-inputs",
+                  "label": "真實A/V輸入視窗／非成品",
+                  "image": "../evidence/experiments/R025/previews/actual-input-viewports.png"
+                },
+                {
+                  "id": "R025-target",
+                  "label": "本組實際3D輸入／非成果",
+                  "image": "../evidence/experiments/R025/inputs/01-A-target1024.png"
+                },
+                {
+                  "id": "R025-backgrounds",
+                  "label": "原生raw三底／未清理",
+                  "image": "../evidence/experiments/R025/previews/A-raw-three-backgrounds.png"
+                },
+                {
+                  "id": "R025-full-canonical",
+                  "label": "完整固定逆映射畫布／非正式人物",
+                  "image": "../evidence/experiments/R025/previews/guide-A-V-canonical.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步流程",
+                  "path": "../evidence/experiments/R025/WORKFLOW.md"
+                },
+                {
+                  "label": "執行契約v2",
+                  "path": "../evidence/experiments/R025/contracts/trial-v2.json"
+                },
+                {
+                  "label": "固定視窗與像素中心",
+                  "path": "../evidence/experiments/R025/checks/viewport-input-report.json"
+                },
+                {
+                  "label": "實際封包",
+                  "path": "../evidence/experiments/R025/attempts/R025-SE-F03-RIGHT-A-A01/tool-packet.json"
+                },
+                {
+                  "label": "執行映射與模型",
+                  "path": "../evidence/experiments/R025/attempts/R025-SE-F03-RIGHT-A-A01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "原生觀測與UNKNOWN",
+                  "path": "../evidence/experiments/R025/reviews/astra-A-observations.json"
+                },
+                {
+                  "label": "可空值量測",
+                  "path": "../evidence/experiments/R025/checks/geometry-report.json"
+                }
+              ],
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R025-V",
+      "label": "R025 V · 事前704固定視窗",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "REJECTED_SOURCE_NO_COMPOSITE",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R025/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（實際turn配置）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "2raw、0新人物／動畫；底層影像模型UNKNOWN。"
+      },
+      "note": "原生來源與canonical診斷分開，兩張未採用，沒有新連播。",
+      "directions": {
+        "SE": {
+          "status": "FAIL_SOURCE_SCALE",
+          "playback_allowed": false,
+          "sequence_label": "單格失敗來源／沒有新動畫",
+          "note": "手別UNKNOWN不算RIGHT通過。",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "舉劍過頭／來源未採用",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R025/attempts/R025-SE-F03-RIGHT-V-A01/raw.png",
+              "source_only": true,
+              "primary_label": "原始完整部件／來源比例失敗，沒有最終合成",
+              "verdict": "FAIL_SOURCE_SCALE",
+              "note": "手別UNKNOWN；V袖根與上臂長亦UNKNOWN。固定逆映射只供比較，不依回圖fit。",
+              "layers": [
+                {
+                  "id": "RIGHT_COMPLETE",
+                  "label": "原生完整來源／手別尚未支持",
+                  "image": "../evidence/experiments/R025/attempts/R025-SE-F03-RIGHT-V-A01/raw.png",
+                  "sha256": "ffcf55f4dadb01737773ec34af0d1d52c56bb752c1eb0601cd7734092cb34454"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R025-pair",
+                  "label": "同canonical裁窗／事前固定逆映射",
+                  "image": "../evidence/experiments/R025/previews/guide-A-V-same-canonical-window.png"
+                },
+                {
+                  "id": "R025-inputs",
+                  "label": "真實A/V輸入視窗／非成品",
+                  "image": "../evidence/experiments/R025/previews/actual-input-viewports.png"
+                },
+                {
+                  "id": "R025-target",
+                  "label": "本組實際3D輸入／非成果",
+                  "image": "../evidence/experiments/R025/inputs/01-V-target1024.png"
+                },
+                {
+                  "id": "R025-backgrounds",
+                  "label": "原生raw三底／未清理",
+                  "image": "../evidence/experiments/R025/previews/V-raw-three-backgrounds.png"
+                },
+                {
+                  "id": "R025-full-canonical",
+                  "label": "完整固定逆映射畫布／非正式人物",
+                  "image": "../evidence/experiments/R025/previews/guide-A-V-canonical.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步流程",
+                  "path": "../evidence/experiments/R025/WORKFLOW.md"
+                },
+                {
+                  "label": "執行契約v2",
+                  "path": "../evidence/experiments/R025/contracts/trial-v2.json"
+                },
+                {
+                  "label": "固定視窗與像素中心",
+                  "path": "../evidence/experiments/R025/checks/viewport-input-report.json"
+                },
+                {
+                  "label": "實際封包",
+                  "path": "../evidence/experiments/R025/attempts/R025-SE-F03-RIGHT-V-A01/tool-packet.json"
+                },
+                {
+                  "label": "執行映射與模型",
+                  "path": "../evidence/experiments/R025/attempts/R025-SE-F03-RIGHT-V-A01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "原生觀測與UNKNOWN",
+                  "path": "../evidence/experiments/R025/reviews/astra-V-observations.json"
+                },
+                {
+                  "label": "可空值量測",
+                  "path": "../evidence/experiments/R025/checks/geometry-report.json"
+                }
+              ],
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              }
+            }
+          ]
+        }
+      }
     }
   ],
   "review_readiness": {
