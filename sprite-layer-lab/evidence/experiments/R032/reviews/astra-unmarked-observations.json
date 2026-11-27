@@ -1,0 +1,50 @@
+{
+  "id": "R032-ASTRA-UNMARKED-OBSERVATIONS",
+  "source": "Actual existing /root/astra_art_review protocol approval and unmarked observation response; root transcription",
+  "protocol_status": "APPROVED_FOR_ZERO_IMAGE_CALL_CALIBRATION",
+  "contract_sha256": "2ec06078f321d148243d2e54963c90c21841099010b8dbc683d7a4724fc45160",
+  "input_sha256": "8b8eb4b4be97263c13e5eb987e17b1dbaba4883924a5cc4e759d96e9f9b2b2eb",
+  "image_kind": "GUIDE_ONLY_NOT_MODEL_OUTPUT",
+  "native_canvas": [
+    1024,
+    1024
+  ],
+  "observed_points": {
+    "sleeve_root": {
+      "xy": null,
+      "uncertainty_radius_px": null,
+      "evidence": "深藍袖身下端輪廓完整，可見兩級收窄及一段平底。側面明暗色帶一直延伸到下緣，沒有可區分的切面上界，無法依原定義定位完整切面的中心。"
+    },
+    "elbow": {
+      "xy": null,
+      "uncertainty_radius_px": null,
+      "evidence": "能看見臂段轉向，以及灰色與深藍色相接的階梯邊。原定義使用的內側衣褶收束點在圖中缺席，無法用它和外側轉折共同圈定肘彎。"
+    }
+  },
+  "optional_distinct_points": {
+    "cutface_center_visible": {
+      "xy": null,
+      "uncertainty_radius_px": null
+    },
+    "lower_rim_visible": {
+      "xy": [
+        352,
+        831
+      ],
+      "uncertainty_radius_px": 7,
+      "evidence": "取深藍袖身最低可見水平輪廓段的中點。此點描述下緣。"
+    },
+    "elbow_transition_visible": {
+      "xy": [
+        363,
+        485
+      ],
+      "uncertainty_radius_px": 14,
+      "evidence": "取灰色斜段與深藍直段相接的階梯帶中段。交界有寬度與斜率，中央只能估點。"
+    }
+  },
+  "prior_pose_and_targets_seen": true,
+  "new_marker_or_projection_results_seen": false,
+  "scope": "SingleSE/F03guide; two unobservable primary points do not establish size of R031 annotation bias",
+  "image_generation_calls": 0
+}

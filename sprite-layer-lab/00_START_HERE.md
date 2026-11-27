@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.25｜2026-11-28｜維護root｜狀態R031固定臂手兩候選仍未知／R029武器候選保留／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.26｜2026-11-28｜維護root｜狀態R032量點校準／舊臂手UNKNOWN保留／正式接受0｜美術接受使用者。
+
+2026-11-28 R032零產圖校準：未標記導引兩個舊定義主點不可觀測；已知中心49.5486及PNG標記取回通過原換算。肩端面投影107採樣、可見0，僅限本格；可見下緣／交界64.91是另一對特徵，未套關節門檻。METHOD0.24加入量點同位性、座標慣例與獨立reject-only診斷分支；舊R030/R031 UNKNOWN不改，0新來源／人物／動畫。[導引校準](http://127.0.0.1:8765/viewer/?v=R032#version=R032-GUIDE&direction=SE&frame=0&inspection=R032-points) · [流程](evidence/experiments/R032/WORKFLOW.md) · [統計](evidence/experiments/R032/STATISTICS.md) · [L042日誌](devlogs/index.html)（草稿）。
 
 2026-11-28 R031 同一192近景封包兩次新執行，2call／2raw：上臂投影56.30、55.27均UNKNOWN，四項袖根／肘位置通過，兩張右手閉握與腕掌連續有AI支持；0採用／試組／人物／動畫。歷史R030-B另列不改判，METHOD0.23保留。下一步先校準衣袖量點與3D中心是否同位，不追加產圖或放寬門檻；本輪日誌暫緩避免重複L041。[來源與標點](http://127.0.0.1:8765/viewer/?v=R031#version=R031-B&direction=SE&frame=0&inspection=R031-points) · [流程](evidence/experiments/R031/WORKFLOW.md) · [統計](evidence/experiments/R031/STATISTICS.md)。
 
@@ -26,6 +28,6 @@
 
 [詳細流程與每次演化](evidence/experiments/R016/WORKFLOW.md) · [統計](evidence/experiments/R016/STATISTICS.md) · [改善與不足](evidence/experiments/R016/ASSESSMENT.md) · [原生圖集](evidence/experiments/R016/exports/R016-V002/atlas.json) · [文件治理](GOVERNANCE.md) · [全部流程HTML](http://127.0.0.1:8765/viewer/?view=workflow)。
 
-64格重播與局部範圍、圖集／APNG、網頁已驗證。NE雙銀邊、NW墨線與既有R015其他解剖限制仍REVIEW；不以代理審查代替使用者接受。原圖、prompt、失敗、圖層與討論全保留。R016當輪方法為0.16，目前方法見METHOD0.21；Skill未修改／未匯出。idle、move、dash、atk02/03、cast、hurt仍依[ACTION_PRODUCTION_PLAN](ACTION_PRODUCTION_PLAN.md)後續安排。
+64格重播與局部範圍、圖集／APNG、網頁已驗證。NE雙銀邊、NW墨線與既有R015其他解剖限制仍REVIEW；不以代理審查代替使用者接受。原圖、prompt、失敗、圖層與討論全保留。R016當輪方法為0.16，目前方法見METHOD0.24；Skill未修改／未匯出。idle、move、dash、atk02/03、cast、hurt仍依[ACTION_PRODUCTION_PLAN](ACTION_PRODUCTION_PLAN.md)後續安排。
 
 2026-11-23 檢視器更新：右側人物預設50%不透明度，可切換圖層透視查看遮住的部件，或按「100% 原圖」還原；左側動畫與原始素材不變。[變更與驗證紀錄](evidence/amendments/R016-A002/README.md)。

@@ -1,0 +1,193 @@
+{
+  "id": "R032-REFERENCE-SEMANTICS-CALIBRATION-v1",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.23",
+  "lab": "layer",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "hypothesis": "The image sleeve-root cut-face/elbow-bend proxies may not be interchangeable with projected3D joint centers; unchanged guide known-answer checks can expose visibility/semantic limitations.",
+  "reason": "R030B and R031A/B have supported root/elbow locations but upperarm intervals remainUNKNOWN; preserve those verdicts and first calibrate reference semantics before generating more candidates.",
+  "fixed_inputs": [
+    {
+      "source": "evidence/experiments/R004/variants/V05/model/F03-mesh.json",
+      "copy": "evidence/experiments/R032/inputs/F03-mesh.json",
+      "sha256": "45f7ca6094aadae3bfd9dfdc889046112589f536db98c4cc3840e4482fba4b85"
+    },
+    {
+      "source": "evidence/experiments/R004/variants/V05/model/rig-v5.json",
+      "copy": "evidence/experiments/R032/inputs/rig-v5.json",
+      "sha256": "b9af53bac2a25357b14dbe90c72140e1cd540b4db82334be9f18b38abee69304"
+    },
+    {
+      "source": "evidence/experiments/R004/variants/V05/projection/camera.json",
+      "copy": "evidence/experiments/R032/inputs/camera.json",
+      "sha256": "1d64ca013cccc402debc68856f49e453ff3b2b0cd169ad68e0f0aef9b3c52698"
+    },
+    {
+      "source": "evidence/experiments/R004/pose3d_renderer.py",
+      "copy": "evidence/experiments/R032/inputs/pose3d_renderer.py",
+      "sha256": "8e2766e661d3e28130e74b56fbcb6a4ae7d532a01f294bfbfb7836ea753daf3b"
+    },
+    {
+      "source": "evidence/experiments/R004/build_3d_guides_v05.py",
+      "copy": "evidence/experiments/R032/inputs/guide-construction.snapshot.py",
+      "sha256": "8d256c89af95c41001b0d84d6b000681401dbcd86d88763ef6cc4015c0a1ad06"
+    },
+    {
+      "source": "evidence/experiments/R031/inputs/01-target1024.png",
+      "copy": "evidence/experiments/R032/inputs/unmarked-near192-to1024.png",
+      "sha256": "8b8eb4b4be97263c13e5eb987e17b1dbaba4883924a5cc4e759d96e9f9b2b2eb"
+    },
+    {
+      "source": "evidence/experiments/R031/inputs/01-canonical-arm1024.png",
+      "copy": "evidence/experiments/R032/inputs/unmarked-canonical1024.png",
+      "sha256": "44362c78f7f1880950327ef498be16d0232dec01e9ba5903bc22bc67763bf87c"
+    },
+    {
+      "source": "evidence/experiments/R031/measurement_core.py",
+      "copy": "evidence/experiments/R032/inputs/legacy-measurement-core.snapshot.py",
+      "sha256": "3d86b2793a62eab3971d7c1184922618473438e028b7ad295f6f8f9844861863"
+    },
+    {
+      "source": "evidence/experiments/R031/contracts/trial-v1.json",
+      "copy": "evidence/experiments/R032/inputs/legacy-trial.snapshot.json",
+      "sha256": "d4cae70d17173eb81a54f290f72698dd1a0c566c5d095fb18e8149b70d759f1d"
+    },
+    {
+      "source": "evidence/experiments/R031/reviews/astra-A-observations.json",
+      "copy": "evidence/experiments/R032/inputs/prior-A-observations.snapshot.json",
+      "sha256": "615eeacfc7b609932d27ca9bd9285395992319a9af39ed62123b72d6a87b7a6e"
+    },
+    {
+      "source": "evidence/experiments/R031/reviews/astra-B-observations.json",
+      "copy": "evidence/experiments/R032/inputs/prior-B-observations.snapshot.json",
+      "sha256": "6d569a9eee7226fa0d68ee5e18f0bf8d719c3c067839e62a18a27023227ffa20"
+    },
+    {
+      "source": "METHOD.md",
+      "copy": "evidence/experiments/R032/inputs/METHOD-used.snapshot.md",
+      "sha256": "95b1c9a73f094d1d4039baddd56d5915be84c6656fa3dfc6d18cd52ddd56c960"
+    },
+    {
+      "source": "runtime/generation-hold.json",
+      "copy": "evidence/experiments/R032/inputs/hold-before.json",
+      "sha256": "bf718719049f3efbcaa5f98eb2ca7ca04cff205cad35c1b37992961eb79faed4"
+    }
+  ],
+  "primary_cases": 1,
+  "budgets": {
+    "image_generation_calls": 0,
+    "new_roles": 0,
+    "new_final_characters": 0,
+    "new_animations": 0
+  },
+  "hold_policy": "Keep runtime generation-hold byte-identical; install no allowances and invoke no Luna/image tools.",
+  "controls": {
+    "algebraic_joint_cap_center": "Identify id11 cylinder by22vertices; its first/second cap centers must equal rig Rshoulder/Relbow. Orthographic projected ring mean equals projected center within1e-8 canonical units.",
+    "coordinate_convention": "Renderer samples raster boundary coordinates atindex+.5. Report boundary512, boundary1024=2*boundary512, center-index1024=boundary1024-.5 separately. Compare legacy targets to both; never silently shift old targets or observations.",
+    "known_marker_positive": "After unmarked observations are locked, render explicitly diagnostic center markers from exact projected center-index coordinates. Feed exact designed marker centers through unchanged old mapper/measurer as algebraic positive control, not human/anatomy certification.",
+    "unmarked_guide_transfer": "Existing Astra reads untouched fixed192 guide using original sleeve-root/elbow image definitions. Evaluate with unchanged legacy criteria. Missing features/unknown points staynull; do not substitute exact3D points.",
+    "surface_semantics": "Report cap center, lower projected ring extreme and any actually visible surface separately; optional image cutface center/rim observations cannot replace primary sleeve_root or be relabeled joints."
+  },
+  "legacy_geometry": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "native_conversion": "canonical=origin+(native+.5)*viewport_side/raw_side-.5; radius*=viewport_side/raw_side; fixed mapping only",
+    "target_points": {
+      "Rshoulder": [
+        451.03,
+        466.59
+      ],
+      "Relbow": [
+        449.17,
+        417.07
+      ],
+      "guard": [
+        475.54,
+        341.07
+      ],
+      "tip": [
+        428.03,
+        161.02
+      ],
+      "pommel": [
+        485.72,
+        379.65
+      ],
+      "grip_axis_proxy": [
+        480.17,
+        358.61
+      ]
+    },
+    "projected_lengths": {
+      "guard_tip": 186.2127884974606,
+      "pommel_guard": 39.900486212576396,
+      "elbow_to_grip_proxy": 66.17077602688363,
+      "shoulder_to_elbow_proxy": 49.55491902929515
+    },
+    "hand_proxy_anatomy": "NOT_CERTIFIED; no thumb/phalanx truth inferred from block",
+    "actual_image_observations": "NOT_RUN_PRECALL",
+    "anatomical_wrist_target": null
+  },
+  "legacy_criteria": {
+    "position_tolerance_norm1024_px": 12,
+    "projected_length_relative_tolerance": 0.15,
+    "hilt_blade_collinearity_norm1024_px": 3,
+    "reason": "Exploratory guide-following thresholds fixed before returns; style/handedness/motion remain separately reviewed; not universal asset standards.",
+    "scope": "Projected guide proxy and weapon measurements only; no anatomical wrist/forearm target, no wrist anatomy PASS from proxy."
+  },
+  "guide_mapping": {
+    "origin": [
+      384,
+      320
+    ],
+    "side": 192
+  },
+  "observation_protocol": {
+    "primary_source": "inputs/unmarked-near192-to1024.png",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "primary_definition_source": "inputs/prior-B-observations.snapshot.json observed_points sleeve_root/elbow evidence, with priorA wording retained for context",
+    "primary_points": [
+      "sleeve_root",
+      "elbow"
+    ],
+    "optional_distinct_points": [
+      "cutface_center_visible",
+      "lower_rim_visible",
+      "elbow_transition_visible"
+    ],
+    "unknown": "Guide has no cloth folds or finger anatomy; if named feature or point cannot be independently localized, use null, not supplied target coordinates.",
+    "ordering": "Get existing Astra unmarked observations before exposing newly rendered markers, projected feature calculations or diagnostic images. Save/hash observation file before marker generation.",
+    "blinding_limit": "Reviewer has seen expected pose and old target numbers in prior work; not blind. New marker withholding reduces extra anchoring only."
+  },
+  "criteria": {
+    "world_center_identity_epsilon": 1e-10,
+    "projected_ring_center_epsilon": 1e-08,
+    "legacy_rounding_coordinate_epsilon": 0.0051,
+    "old_position_tolerance": 12,
+    "old_projected_length_relative_tolerance": 0.15,
+    "interpretation": "Unmarked UNKNOWN is an observability/calibration limitation, not automatic false-failure proof. A surface/center difference does not prove generated art correct. Old UNKNOWN/FAIL and adoption0 remain unchanged."
+  },
+  "analysis_order": [
+    "Contract and inputs fixed",
+    "Astra protocol review",
+    "Unmarked guide observation saved/hash locked",
+    "Algebraic projection, cap surface visibility and designed marker control",
+    "Compare same old metric, document differences and limitations",
+    "Independent existing Astra review and shared viewer/workflow"
+  ],
+  "stop": [
+    "No new generation or role replacement",
+    "No historical point/radius/target/verdict edits or source fitting",
+    "If geometry lineage or mapping ambiguous, recordUNKNOWN instead of inferring equality",
+    "No promoting guide-only checks to art acceptance or8direction animation validation"
+  ],
+  "owner_acceptance": "NOT_REVIEWED",
+  "recorded_at_utc": "2026-11-27T18:29:24.076506+00:00"
+}

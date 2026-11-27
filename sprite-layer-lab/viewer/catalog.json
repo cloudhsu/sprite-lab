@@ -112524,6 +112524,97 @@
           ]
         }
       }
+    },
+    {
+      "id": "R032-GUIDE",
+      "label": "R032 · 零產圖量點校準",
+      "artifact_kind": "CALIBRATION_GUIDE_NOT_MODEL_SOURCE",
+      "status": "GUIDE_ONLY_CALIBRATION",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R032/WORKFLOW.md",
+      "models": {
+        "orchestrator": "root／Python與既有Astra觀測",
+        "tool": "OFFLINE_GEOMETRY_CALIBRATION",
+        "image_model": null,
+        "note": "image_gen未呼叫；非人物或動畫驗收。"
+      },
+      "note": "零產圖校準：未標記主點不可觀測；已知標記控制通過。沒有把舊來源改判通過，也沒有新人物。",
+      "directions": {
+        "SE": {
+          "status": "CALIBRATION_ONLY",
+          "playback_allowed": false,
+          "sequence_label": "單格導引校準／0新動畫",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "SE舉劍過頭／定位量點校準",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R032/inputs/unmarked-near192-to1024.png",
+              "source_only": true,
+              "primary_label": "量點校準導引／非AI人物成果",
+              "verdict": "UNKNOWN_UNOBSERVABLE_PRIMARY_POINTS",
+              "note": "零產圖校準：未標記主點不可觀測；已知標記控制通過。沒有把舊來源改判通過，也沒有新人物。",
+              "layers": [
+                {
+                  "id": "GUIDE_ONLY",
+                  "label": "既有未標記導引／不是正式2D圖層",
+                  "image": "../evidence/experiments/R032/inputs/unmarked-near192-to1024.png",
+                  "sha256": "8b8eb4b4be97263c13e5eb987e17b1dbaba4883924a5cc4e759d96e9f9b2b2eb"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R032-points",
+                  "label": "中心與可見邊界／不同語意，不替換主點",
+                  "image": "../evidence/experiments/R032/previews/center-versus-visible-features.png"
+                },
+                {
+                  "id": "R032-markers",
+                  "label": "已知中心標記控制／非圖像解剖觀測",
+                  "image": "../evidence/experiments/R032/previews/marked-control.png"
+                },
+                {
+                  "id": "R032-visibility",
+                  "label": "肩端面投影107、可見0／紫色不是人物貼圖",
+                  "image": "../evidence/experiments/R032/previews/cap-surface-visibility-labeled.png"
+                },
+                {
+                  "id": "R032-canonical",
+                  "label": "原共同1024導引／未改動、非人物成果",
+                  "image": "../evidence/experiments/R032/inputs/unmarked-canonical1024.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步校準流程",
+                  "path": "../evidence/experiments/R032/WORKFLOW.md"
+                },
+                {
+                  "label": "事前契約",
+                  "path": "../evidence/experiments/R032/contracts/trial-v1.json"
+                },
+                {
+                  "label": "未標記原生觀測",
+                  "path": "../evidence/experiments/R032/reviews/astra-unmarked-observations.json"
+                },
+                {
+                  "label": "觀測鎖定順序",
+                  "path": "../evidence/experiments/R032/checks/observation-lock.json"
+                },
+                {
+                  "label": "精確控制與可見性結果",
+                  "path": "../evidence/experiments/R032/checks/calibration-report.json"
+                },
+                {
+                  "label": "統計與範圍",
+                  "path": "../evidence/experiments/R032/STATISTICS.md"
+                }
+              ]
+            }
+          ]
+        }
+      }
     }
   ],
   "review_readiness": {

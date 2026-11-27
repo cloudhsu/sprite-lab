@@ -1,0 +1,514 @@
+{
+  "id": "R032-CALIBRATION-v1",
+  "image_generation_calls": 0,
+  "new_model_sources": 0,
+  "new_final_characters": 0,
+  "new_animations": 0,
+  "driver_sha256": "c6154ccd94176b53f48c29e6bb818539a3232e20027bba54ad7e7cebd9d434ff",
+  "contract_sha256": "2ec06078f321d148243d2e54963c90c21841099010b8dbc683d7a4724fc45160",
+  "unmarked_observation_sha256": "7f6646c3774bdf7a82224e4af3d6dc03d95eaebf9f129884604aaf50dded6e57",
+  "observation_lock_sha256": "62a288d9c14dc4f97d34c00fbf93a6ecb54a00a49276df9aec5990d10e72bd02",
+  "known_geometry": {
+    "id11_cylinder_cap_centers_equal_rig_joints": true,
+    "world_center_errors": [
+      0.0,
+      0.0
+    ],
+    "rings": [
+      {
+        "joint": "Rshoulder",
+        "center_index1024": [
+          450.52548556129574,
+          466.0857587051859
+        ],
+        "projected_ring_mean_error": 8.038873388460929e-14,
+        "lower_projected_ring_extreme": [
+          452.2992856306768,
+          476.55277736830647
+        ],
+        "lower_extreme_offset_from_center": [
+          1.7738000693810818,
+          10.467018663120541
+        ],
+        "lower_extreme_is_not_joint_center": true,
+        "surface_visibility_not_inferred_from_projection": true
+      },
+      {
+        "joint": "Relbow",
+        "center_index1024": [
+          448.6730222399461,
+          416.5718322485987
+        ],
+        "projected_ring_mean_error": 8.038873388460929e-14,
+        "lower_projected_ring_extreme": [
+          450.4468223093271,
+          427.0388509117193
+        ],
+        "lower_extreme_offset_from_center": [
+          1.773800069381025,
+          10.467018663120598
+        ],
+        "lower_extreme_is_not_joint_center": true,
+        "surface_visibility_not_inferred_from_projection": true
+      }
+    ],
+    "full_guide_replay_pixel_equal": true,
+    "cap_visibility": {
+      "projected_cap_samples512": 107,
+      "visible_or_equal_depth_cap_samples512": 0,
+      "occluded_cap_samples512": 107,
+      "nearest_center_sample512_xy": [
+        225,
+        233
+      ],
+      "nearest_center_sample_visible_cap": false,
+      "nearest_sample_is_not_exact_point_visibility_certificate": true,
+      "basis": "Separate actual shoulder-cap triangles versus full arm/hand z-buffer; no mean-depth shortcut or anatomy claim"
+    }
+  },
+  "coordinate_convention": {
+    "Rshoulder": {
+      "boundary512": [
+        225.51274278064787,
+        233.29287935259296
+      ],
+      "boundary1024": [
+        451.02548556129574,
+        466.5857587051859
+      ],
+      "center_index1024": [
+        450.52548556129574,
+        466.0857587051859
+      ],
+      "legacy_target": [
+        451.03,
+        466.59
+      ],
+      "legacy_minus_boundary1024": [
+        0.0045144387042341805,
+        0.004241294814050889
+      ],
+      "legacy_minus_center_index1024": [
+        0.5045144387042342,
+        0.5042412948140509
+      ],
+      "legacy_matches_boundary_within_rounding": true
+    },
+    "Relbow": {
+      "boundary512": [
+        224.58651111997304,
+        208.53591612429935
+      ],
+      "boundary1024": [
+        449.1730222399461,
+        417.0718322485987
+      ],
+      "center_index1024": [
+        448.6730222399461,
+        416.5718322485987
+      ],
+      "legacy_target": [
+        449.17,
+        417.07
+      ],
+      "legacy_minus_boundary1024": [
+        -0.0030222399460626548,
+        -0.0018322485987027903
+      ],
+      "legacy_minus_center_index1024": [
+        0.49697776005393735,
+        0.4981677514012972
+      ],
+      "legacy_matches_boundary_within_rounding": true
+    }
+  },
+  "unmarked_guide": {
+    "job_key": "ARM_HAND",
+    "coordinate_space": "CANONICAL1024_FIXED_PIXEL_CENTER_MAP",
+    "factor": 0.1875,
+    "points": {
+      "sleeve_root": {
+        "xy": null,
+        "radius": null,
+        "status": "UNKNOWN_UNOBSERVABLE"
+      },
+      "elbow": {
+        "xy": null,
+        "radius": null,
+        "status": "UNKNOWN_UNOBSERVABLE"
+      },
+      "wrist_mouth": {
+        "xy": null,
+        "radius": null,
+        "status": "UNKNOWN_UNOBSERVABLE"
+      },
+      "palm_center": {
+        "xy": null,
+        "radius": null,
+        "status": "UNKNOWN_UNOBSERVABLE"
+      },
+      "grasp_axis_observed": {
+        "xy": null,
+        "radius": null,
+        "status": "UNKNOWN_UNOBSERVABLE"
+      },
+      "grip_axis_proxy": {
+        "xy": null,
+        "radius": null,
+        "status": "NOT_APPLICABLE_SINGLE_SOURCE",
+        "reason": "No weapon endpoints inARM_HAND; optional grasp observation not substituted for weapon-derived proxy"
+      }
+    },
+    "lengths": {
+      "shoulder_to_elbow_proxy": {
+        "value": null,
+        "expected": 49.55491902929515,
+        "ratio": null,
+        "estimated_interval": null,
+        "permitted_interval": null,
+        "biological_bone_length": false,
+        "verdict": "UNKNOWN_UNOBSERVABLE"
+      },
+      "elbow_to_grip_proxy": {
+        "value": null,
+        "expected": 66.17077602688363,
+        "ratio": null,
+        "estimated_interval": null,
+        "permitted_interval": null,
+        "biological_bone_length": false,
+        "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+      },
+      "pommel_guard": {
+        "value": null,
+        "expected": 39.900486212576396,
+        "ratio": null,
+        "estimated_interval": null,
+        "permitted_interval": null,
+        "biological_bone_length": false,
+        "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+      },
+      "guard_tip": {
+        "value": null,
+        "expected": 186.2127884974606,
+        "ratio": null,
+        "estimated_interval": null,
+        "permitted_interval": null,
+        "biological_bone_length": false,
+        "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+      }
+    },
+    "locations": {
+      "sleeve_root": {
+        "error": null,
+        "verdict": "UNKNOWN_UNOBSERVABLE"
+      },
+      "elbow": {
+        "error": null,
+        "verdict": "UNKNOWN_UNOBSERVABLE"
+      }
+    },
+    "axis_center_distance": null,
+    "axis_status_from_review": "NOT_APPLICABLE_SINGLE_SOURCE",
+    "axis_center_is_not_uncertainty_certificate": true,
+    "scale_verdict": "UNKNOWN_SOURCE_SCALE",
+    "handedness_status": "NOT_APPLICABLE_GUIDE_CALIBRATION",
+    "source_verdict_from_review": "UNMARKED_GUIDE_OBSERVABILITY_ONLY",
+    "diagnostic_assembly_allowed_from_review": false,
+    "production_composite_allowed_from_review": false,
+    "cross_source_grip_measurement": "NOT_RUN_SOURCE_GATE; only after actual zero-transform group diagnostic",
+    "translation_applied": false
+  },
+  "exact_designed_marker_control": {
+    "job_key": "ARM_HAND",
+    "coordinate_space": "CANONICAL1024_FIXED_PIXEL_CENTER_MAP",
+    "factor": 0.1875,
+    "points": {
+      "sleeve_root": {
+        "xy": [
+          450.52548556129574,
+          466.0857587051859
+        ],
+        "radius": 0.0,
+        "status": "OBSERVED_IMAGE_PROXY"
+      },
+      "elbow": {
+        "xy": [
+          448.6730222399461,
+          416.5718322485987
+        ],
+        "radius": 0.0,
+        "status": "OBSERVED_IMAGE_PROXY"
+      },
+      "wrist_mouth": {
+        "xy": null,
+        "radius": null,
+        "status": "UNKNOWN_UNOBSERVABLE"
+      },
+      "palm_center": {
+        "xy": null,
+        "radius": null,
+        "status": "UNKNOWN_UNOBSERVABLE"
+      },
+      "grasp_axis_observed": {
+        "xy": null,
+        "radius": null,
+        "status": "UNKNOWN_UNOBSERVABLE"
+      },
+      "grip_axis_proxy": {
+        "xy": null,
+        "radius": null,
+        "status": "NOT_APPLICABLE_SINGLE_SOURCE",
+        "reason": "No weapon endpoints inARM_HAND; optional grasp observation not substituted for weapon-derived proxy"
+      }
+    },
+    "lengths": {
+      "shoulder_to_elbow_proxy": {
+        "value": 49.54856742132183,
+        "expected": 49.55491902929515,
+        "ratio": 0.9998718268923098,
+        "estimated_interval": [
+          49.54856742132183,
+          49.54856742132183
+        ],
+        "permitted_interval": [
+          42.12168117490088,
+          56.98815688368942
+        ],
+        "biological_bone_length": false,
+        "verdict": "PASS_PROXY_INTERVAL_ONLY"
+      },
+      "elbow_to_grip_proxy": {
+        "value": null,
+        "expected": 66.17077602688363,
+        "ratio": null,
+        "estimated_interval": null,
+        "permitted_interval": null,
+        "biological_bone_length": false,
+        "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+      },
+      "pommel_guard": {
+        "value": null,
+        "expected": 39.900486212576396,
+        "ratio": null,
+        "estimated_interval": null,
+        "permitted_interval": null,
+        "biological_bone_length": false,
+        "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+      },
+      "guard_tip": {
+        "value": null,
+        "expected": 186.2127884974606,
+        "ratio": null,
+        "estimated_interval": null,
+        "permitted_interval": null,
+        "biological_bone_length": false,
+        "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+      }
+    },
+    "locations": {
+      "sleeve_root": {
+        "error": 0.7132980458804012,
+        "radius": 0.0,
+        "verdict": "PASS_PROXY_INTERVAL_ONLY",
+        "used_for_fit": false
+      },
+      "elbow": {
+        "error": 0.70367464251915,
+        "radius": 0.0,
+        "verdict": "PASS_PROXY_INTERVAL_ONLY",
+        "used_for_fit": false
+      }
+    },
+    "axis_center_distance": null,
+    "axis_status_from_review": "NOT_APPLICABLE_SINGLE_SOURCE",
+    "axis_center_is_not_uncertainty_certificate": true,
+    "scale_verdict": "PASS_PROXY_LENGTHS_ONLY",
+    "handedness_status": "NOT_APPLICABLE_GUIDE_CALIBRATION",
+    "source_verdict_from_review": "DESIGNED_MARKER_COORDINATE_CONTROL_NOT_ART",
+    "diagnostic_assembly_allowed_from_review": false,
+    "production_composite_allowed_from_review": false,
+    "cross_source_grip_measurement": "NOT_RUN_SOURCE_GATE; only after actual zero-transform group diagnostic",
+    "translation_applied": false
+  },
+  "rendered_marker_recovery_secondary": {
+    "scope": "Additional implementation diagnostic, not a new primary result or anatomy observation",
+    "markers": {
+      "sleeve_root": {
+        "color": [
+          255,
+          32,
+          32
+        ],
+        "pixels": 61,
+        "recovered_native_center": [
+          357.0,
+          781.0
+        ],
+        "rounding_radius_native": 0.7071067811865476
+      },
+      "elbow": {
+        "color": [
+          32,
+          255,
+          64
+        ],
+        "pixels": 61,
+        "recovered_native_center": [
+          347.0,
+          517.0
+        ],
+        "rounding_radius_native": 0.7071067811865476
+      }
+    },
+    "result": {
+      "job_key": "ARM_HAND",
+      "coordinate_space": "CANONICAL1024_FIXED_PIXEL_CENTER_MAP",
+      "factor": 0.1875,
+      "points": {
+        "sleeve_root": {
+          "xy": [
+            450.53125,
+            466.03125
+          ],
+          "radius": 0.13258252147247768,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "elbow": {
+          "xy": [
+            448.65625,
+            416.53125
+          ],
+          "radius": 0.13258252147247768,
+          "status": "OBSERVED_IMAGE_PROXY"
+        },
+        "wrist_mouth": {
+          "xy": null,
+          "radius": null,
+          "status": "UNKNOWN_UNOBSERVABLE"
+        },
+        "palm_center": {
+          "xy": null,
+          "radius": null,
+          "status": "UNKNOWN_UNOBSERVABLE"
+        },
+        "grasp_axis_observed": {
+          "xy": null,
+          "radius": null,
+          "status": "UNKNOWN_UNOBSERVABLE"
+        },
+        "grip_axis_proxy": {
+          "xy": null,
+          "radius": null,
+          "status": "NOT_APPLICABLE_SINGLE_SOURCE",
+          "reason": "No weapon endpoints inARM_HAND; optional grasp observation not substituted for weapon-derived proxy"
+        }
+      },
+      "lengths": {
+        "shoulder_to_elbow_proxy": {
+          "value": 49.535498634817436,
+          "expected": 49.55491902929515,
+          "ratio": 0.9996081035978238,
+          "estimated_interval": [
+            49.27033359187248,
+            49.800663677762394
+          ],
+          "permitted_interval": [
+            42.12168117490088,
+            56.98815688368942
+          ],
+          "biological_bone_length": false,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY"
+        },
+        "elbow_to_grip_proxy": {
+          "value": null,
+          "expected": 66.17077602688363,
+          "ratio": null,
+          "estimated_interval": null,
+          "permitted_interval": null,
+          "biological_bone_length": false,
+          "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+        },
+        "pommel_guard": {
+          "value": null,
+          "expected": 39.900486212576396,
+          "ratio": null,
+          "estimated_interval": null,
+          "permitted_interval": null,
+          "biological_bone_length": false,
+          "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+        },
+        "guard_tip": {
+          "value": null,
+          "expected": 186.2127884974606,
+          "ratio": null,
+          "estimated_interval": null,
+          "permitted_interval": null,
+          "biological_bone_length": false,
+          "verdict": "NOT_APPLICABLE_SINGLE_SOURCE"
+        }
+      },
+      "locations": {
+        "sleeve_root": {
+          "error": 0.7489680400390559,
+          "radius": 0.13258252147247768,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        },
+        "elbow": {
+          "error": 0.7444398061630026,
+          "radius": 0.13258252147247768,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "used_for_fit": false
+        }
+      },
+      "axis_center_distance": null,
+      "axis_status_from_review": "NOT_APPLICABLE_SINGLE_SOURCE",
+      "axis_center_is_not_uncertainty_certificate": true,
+      "scale_verdict": "PASS_PROXY_LENGTHS_ONLY",
+      "handedness_status": "NOT_APPLICABLE_GUIDE_CALIBRATION",
+      "source_verdict_from_review": "SECONDARY_RENDERED_MARKER_RECOVERY_NOT_ART",
+      "diagnostic_assembly_allowed_from_review": false,
+      "production_composite_allowed_from_review": false,
+      "cross_source_grip_measurement": "NOT_RUN_SOURCE_GATE; only after actual zero-transform group diagnostic",
+      "translation_applied": false
+    }
+  },
+  "optional_distinct_visible_features": {
+    "cutface_center_visible": {
+      "xy": null,
+      "radius": null,
+      "semantic": "cutface_center_visible",
+      "substituted_for_primary": false
+    },
+    "lower_rim_visible": {
+      "xy": [
+        449.59375,
+        475.40625
+      ],
+      "radius": 1.3125,
+      "semantic": "lower_rim_visible",
+      "substituted_for_primary": false
+    },
+    "elbow_transition_visible": {
+      "xy": [
+        451.65625,
+        410.53125
+      ],
+      "radius": 2.625,
+      "semantic": "elbow_transition_visible",
+      "substituted_for_primary": false
+    }
+  },
+  "optional_visible_feature_pair": {
+    "distance": 64.90777712454802,
+    "old_length_gate_applied": false,
+    "reason": "Distinct visible rim/material-transition endpoints are not certified homologues of shoulder/elbow centers; no ratio/grading against bone proxy"
+  },
+  "interpretation_limits": [
+    "Unmarked primary points remainnull; no numerical R031 annotation bias can be inferred",
+    "Marker PASS validates known-coordinate mapping/arithmetic only; guide has no finger/cloth anatomy truth",
+    "Ring edge/surface and joint center are distinct features; do not swap meanings to pass",
+    "Half-pixel convention must be reported separately; constant offset does not explain segment-length excess",
+    "All R030/R031 results and adoption0 retained, no retrospective promotion"
+  ]
+}

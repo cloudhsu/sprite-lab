@@ -1,0 +1,81 @@
+{
+  "id": "R032-SOURCES",
+  "base_commit": "524ca4ab25630e30e827b391d230051e4713d6bc",
+  "remote_main_equal": true,
+  "previous_goal_turn_classification": "PROGRESS: R031 two actual fixed calls, bothUNKNOWN,143file frozen source plus retrieval amendment and L041 retained, stage projection repaired/browser-reviewed, committed/pushed/readback. Full goal remains incomplete.",
+  "inputs": [
+    {
+      "source": "evidence/experiments/R004/variants/V05/model/F03-mesh.json",
+      "copy": "evidence/experiments/R032/inputs/F03-mesh.json",
+      "sha256": "45f7ca6094aadae3bfd9dfdc889046112589f536db98c4cc3840e4482fba4b85"
+    },
+    {
+      "source": "evidence/experiments/R004/variants/V05/model/rig-v5.json",
+      "copy": "evidence/experiments/R032/inputs/rig-v5.json",
+      "sha256": "b9af53bac2a25357b14dbe90c72140e1cd540b4db82334be9f18b38abee69304"
+    },
+    {
+      "source": "evidence/experiments/R004/variants/V05/projection/camera.json",
+      "copy": "evidence/experiments/R032/inputs/camera.json",
+      "sha256": "1d64ca013cccc402debc68856f49e453ff3b2b0cd169ad68e0f0aef9b3c52698"
+    },
+    {
+      "source": "evidence/experiments/R004/pose3d_renderer.py",
+      "copy": "evidence/experiments/R032/inputs/pose3d_renderer.py",
+      "sha256": "8e2766e661d3e28130e74b56fbcb6a4ae7d532a01f294bfbfb7836ea753daf3b"
+    },
+    {
+      "source": "evidence/experiments/R004/build_3d_guides_v05.py",
+      "copy": "evidence/experiments/R032/inputs/guide-construction.snapshot.py",
+      "sha256": "8d256c89af95c41001b0d84d6b000681401dbcd86d88763ef6cc4015c0a1ad06"
+    },
+    {
+      "source": "evidence/experiments/R031/inputs/01-target1024.png",
+      "copy": "evidence/experiments/R032/inputs/unmarked-near192-to1024.png",
+      "sha256": "8b8eb4b4be97263c13e5eb987e17b1dbaba4883924a5cc4e759d96e9f9b2b2eb"
+    },
+    {
+      "source": "evidence/experiments/R031/inputs/01-canonical-arm1024.png",
+      "copy": "evidence/experiments/R032/inputs/unmarked-canonical1024.png",
+      "sha256": "44362c78f7f1880950327ef498be16d0232dec01e9ba5903bc22bc67763bf87c"
+    },
+    {
+      "source": "evidence/experiments/R031/measurement_core.py",
+      "copy": "evidence/experiments/R032/inputs/legacy-measurement-core.snapshot.py",
+      "sha256": "3d86b2793a62eab3971d7c1184922618473438e028b7ad295f6f8f9844861863"
+    },
+    {
+      "source": "evidence/experiments/R031/contracts/trial-v1.json",
+      "copy": "evidence/experiments/R032/inputs/legacy-trial.snapshot.json",
+      "sha256": "d4cae70d17173eb81a54f290f72698dd1a0c566c5d095fb18e8149b70d759f1d"
+    },
+    {
+      "source": "evidence/experiments/R031/reviews/astra-A-observations.json",
+      "copy": "evidence/experiments/R032/inputs/prior-A-observations.snapshot.json",
+      "sha256": "615eeacfc7b609932d27ca9bd9285395992319a9af39ed62123b72d6a87b7a6e"
+    },
+    {
+      "source": "evidence/experiments/R031/reviews/astra-B-observations.json",
+      "copy": "evidence/experiments/R032/inputs/prior-B-observations.snapshot.json",
+      "sha256": "6d569a9eee7226fa0d68ee5e18f0bf8d719c3c067839e62a18a27023227ffa20"
+    },
+    {
+      "source": "METHOD.md",
+      "copy": "evidence/experiments/R032/inputs/METHOD-used.snapshot.md",
+      "sha256": "95b1c9a73f094d1d4039baddd56d5915be84c6656fa3dfc6d18cd52ddd56c960"
+    },
+    {
+      "source": "runtime/generation-hold.json",
+      "copy": "evidence/experiments/R032/inputs/hold-before.json",
+      "sha256": "bf718719049f3efbcaa5f98eb2ca7ca04cff205cad35c1b37992961eb79faed4"
+    }
+  ],
+  "prior_checkpoint_sha256": "66f29b8f14846bbcd91c5c04ab21d20ac0ac3d85c4ef4eff59fb35d0e1b11fdc",
+  "image_calls": 0,
+  "limits": "No new3D/body/anatomy model. Existing arbitrary scaffold and image observations only; no final art.",
+  "model_info": {
+    "image_model": "NOT_INVOKED",
+    "historical_backing_image_model": null,
+    "reviewer_role": "existing Astra"
+  }
+}

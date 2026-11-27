@@ -1,0 +1,188 @@
+{
+  "id": "R031-OUTCOME-v1",
+  "method_used": "0.23",
+  "method_after": "0.23",
+  "status": "FIXED_REPEATS_COMPLETE_SOURCE_ONLY",
+  "fixed_case_count": 1,
+  "new_image_calls": 2,
+  "image_calls": 2,
+  "raw_images": 2,
+  "retries": 0,
+  "scheduled_jobs_completed": 2,
+  "complete_generated_component_sources": 2,
+  "complete_candidate_character_frames": 0,
+  "generated_layer_source_images": 2,
+  "production_ready_layers": 0,
+  "source_scale_states": {
+    "UNKNOWN_SOURCE_SCALE": 2
+  },
+  "applicable_length_fields": {
+    "denominator": 2,
+    "states": {
+      "UNKNOWN_THRESHOLD_OVERLAP": 2
+    }
+  },
+  "inapplicable_length_fields": 6,
+  "required_location_fields": {
+    "denominator": 4,
+    "states": {
+      "PASS_PROXY_INTERVAL_ONLY": 4
+    }
+  },
+  "handedness_ai_reviewed": 2,
+  "handedness_states": {
+    "RIGHT_SUPPORTED": 2
+  },
+  "source_proxy_supported": 0,
+  "followup_source_candidates": [],
+  "source_quality_support_is_not_adoption": true,
+  "program_geometry_alert_sources": {
+    "denominator": 2,
+    "source_keys": [
+      "A",
+      "B"
+    ],
+    "count": 2,
+    "uses_stored_AI_points": true
+  },
+  "ai_review_images": {
+    "denominator": 2,
+    "verdicts": {
+      "A": "UNKNOWN_THRESHOLD_OVERLAP",
+      "B": "UNKNOWN_THRESHOLD_OVERLAP"
+    }
+  },
+  "program_and_AI_same_images_not_independent_failures": true,
+  "user_reviewed_sources": 0,
+  "user_accepted_sources": 0,
+  "generated_masks": 0,
+  "diagnostic_composites": 0,
+  "adopted_sources": 0,
+  "new_final_character_frames": 0,
+  "new_animations": 0,
+  "owner_accepted": 0,
+  "historical_fixed192_source": {
+    "round": "R030",
+    "group": "B",
+    "raw_sha256": "0298bd8c166a5f4c91a7b42d5f6e3f70d277bbafb975a0eb354e4e59b2b6d0cf",
+    "scale": "UNKNOWN_SOURCE_SCALE",
+    "upperarm": {
+      "value": 54.064976886086676,
+      "expected": 49.55491902929515,
+      "ratio": 1.0910113051365362,
+      "estimated_interval": [
+        48.55301516359864,
+        59.576938608574714
+      ],
+      "permitted_interval": [
+        42.12168117490088,
+        56.98815688368942
+      ],
+      "biological_bone_length": false,
+      "verdict": "UNKNOWN_THRESHOLD_OVERLAP"
+    },
+    "technical_support": false,
+    "kept_original_unknown": true
+  },
+  "historical_plus_new_description": {
+    "source_images": 3,
+    "fixed_cases": 1,
+    "new_source_images": 2,
+    "historical_source_images": 1,
+    "technical_support_count": 0,
+    "general_success_rate_claimed": false
+  },
+  "groups": {
+    "A": {
+      "scale": "UNKNOWN_SOURCE_SCALE",
+      "upperarm": {
+        "value": 56.30162712735975,
+        "expected": 49.55491902929515,
+        "ratio": 1.1361460825730778,
+        "estimated_interval": [
+          49.871005117790375,
+          62.73224913692913
+        ],
+        "permitted_interval": [
+          42.12168117490088,
+          56.98815688368942
+        ],
+        "biological_bone_length": false,
+        "verdict": "UNKNOWN_THRESHOLD_OVERLAP"
+      },
+      "locations": {
+        "sleeve_root": {
+          "error": 7.789811439781278,
+          "radius": 3.062200956937799,
+          "tolerance": 12,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "fitted": false
+        },
+        "elbow": {
+          "error": 1.699345044771912,
+          "radius": 3.3684210526315788,
+          "tolerance": 12,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "fitted": false
+        }
+      },
+      "hand": "RIGHT_SUPPORTED",
+      "technical_source_support": false,
+      "raw_sha256": "ea080ef5a25ac8f145262c00a465b3f6b6b1f08a90edc13ee90994209f03008a"
+    },
+    "B": {
+      "scale": "UNKNOWN_SOURCE_SCALE",
+      "upperarm": {
+        "value": 55.27442375691763,
+        "expected": 49.55491902929515,
+        "ratio": 1.1154174971861281,
+        "estimated_interval": [
+          49.150021843042026,
+          61.39882567079323
+        ],
+        "permitted_interval": [
+          42.12168117490088,
+          56.98815688368942
+        ],
+        "biological_bone_length": false,
+        "verdict": "UNKNOWN_THRESHOLD_OVERLAP"
+      },
+      "locations": {
+        "sleeve_root": {
+          "error": 7.8903045829929015,
+          "radius": 2.602870813397129,
+          "tolerance": 12,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "fitted": false
+        },
+        "elbow": {
+          "error": 4.1954476572101465,
+          "radius": 3.5215311004784686,
+          "tolerance": 12,
+          "verdict": "PASS_PROXY_INTERVAL_ONLY",
+          "fitted": false
+        }
+      },
+      "hand": "RIGHT_SUPPORTED",
+      "technical_source_support": false,
+      "raw_sha256": "bcfff0f017f3b01bb63f814f3af8190ec54b79821e060042cd1c58c81a119141"
+    }
+  },
+  "model_info": {
+    "actual_configured_role_model": "gpt-6-luna",
+    "backing_image_model": null,
+    "seed": null
+  },
+  "adopted_default": false,
+  "next_priority": "If necessary source support exists, preflight a separate actual2D hand/weapon contact diagnostic using complete fixed-map sources; otherwise revisit component grouping/observability in another controlled trial, keeping these results.",
+  "limits": [
+    "New2 literal-identical packets, historical1 separately; only one SE/F03 case, not independent or blinded",
+    "Backing model identity and seed unexposed; describe observed call differences without seed-only attribution",
+    "Upperarm sleeve/elbow projected proxies and AI radius estimates, not biological bone or statistical confidence",
+    "Visible right-hand/grasp/continuity support separate; no weapon-derived grip in ARM_HAND, actual contact untested",
+    "No source-only trial permission for masks/assembly/final characters; owner art acceptance unreviewed",
+    "Prior shoulders/boot identity and new8direction animation remain unresolved; old64frame preservation not new validation"
+  ],
+  "authored_policy_groups": 1,
+  "source_candidates": 2
+}

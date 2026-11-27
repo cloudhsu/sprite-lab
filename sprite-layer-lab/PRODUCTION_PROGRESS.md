@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T18:16:39.182803+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T18:57:49.137399+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1824,6 +1824,15 @@
 - F03／generate：DONE、REVIEW。固定條件候選B已交付，完整原始路徑與位元核對
 - F03／frame_review：DONE、REVIEW。同封包兩個新來源與歷史候選分開判讀及計數
 - CLIP／archive：DONE、REVIEW。封存同封包兩候選均未知的原始證據
+
+### atk01／SE／R032／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R032/workflow-events.jsonl)
+
+- F03／design：DONE、REVIEW。固定零產圖的中心／可見表面量點校準契約
+- F03／guide：DONE、REVIEW。先鎖未標記主點null，再驗精確中心與端面可見性
+- F03／frame_review：DONE、REVIEW。完成量點校準與WORKING方法0.24覆核，舊來源判定不變
+- CLIP／archive：DONE、REVIEW。封存單格參照校準，不當新人物或八方向完成
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 
