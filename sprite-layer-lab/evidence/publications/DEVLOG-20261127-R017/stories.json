@@ -1,0 +1,108 @@
+{
+  "id": "DEVLOG-20261127-R017",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "stories": [
+    {
+      "number": 34,
+      "post_id": "L034",
+      "lab_id": "layer",
+      "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+      "title": "56張都有警示就代表56張都畫錯嗎",
+      "folder": "devlogs/L034_56張都有警示就代表56張都畫錯嗎",
+      "status": "draft",
+      "production": "COPY_READY_IMAGES_PENDING",
+      "published_platforms": [],
+      "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n56張都有警示就代表56張都畫錯嗎\n\n這輪繼續檢查白髮劍士的邊緣，原本的程式把 56 張不同成圖都標了警示。這個數字看起來很嚴重，但真的要修之前，得先知道它標到哪裡。\n\nCodex 把警示位置畫出來，Astra 再對照實圖。結果發現，檢查會把半透明的灰白像素一起算進去，連深色外框之間的刀面亮部也可能被標記。警示確實有觸發，白暈卻還需要另外確認。\n\n為了比較修法，這次另做了有原始答案的圖形測試：保留乾淨版本，只在副本邊緣加入已知的白色混色，再分開測只改顏色與只刪透明度。\n\n只改顏色的候選讓深藍圖形的白圈明顯減少，透明度完整保留，但還有 16 個像素被警示。反過來，把被標記的像素刪掉，雖然警示歸零，乾淨淺色圖形的邊也被削掉，另一條正常半透明金屬甚至整條消失。\n\n這次先把檢查順序補清楚：找到警示位置、看不同底色，再決定哪些地方需要修。測試圖形只有幾種顏色，還沒證明取鄰色的方法能安全用在衣服、墨線和金屬交界。四張實際人物圖這輪都保留原樣，接下來才針對確認有污染的局部繼續試。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+      "threads": [
+        "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n56張都有警示就代表56張都畫錯嗎\n\n上輪 56 張不同成圖都觸發邊緣警示，這輪先抽 4 張定位。Codex 畫出位置、Astra 對照實圖後，發現刀面內部的正常灰白亮部也會命中。要修之前，先確認警示到底標到哪裡。",
+        "2/3 我們另用有原始答案的圖形測試：只改顏色的候選減少了已知白圈，保住透明度，仍留 16 個警示像素。只刪被標像素則能消掉警示，卻削壞正常淺色邊，甚至讓半透明金屬條整條消失。",
+        "3/3 所以這次先補上警示定位和多底色對照。取鄰色的修法還沒驗證不同材質交界，四張人物圖保留原樣；這些圖形測試也不等於整套角色已修好。 #精靈圖"
+      ],
+      "concept": "layers",
+      "problem": "56張都觸發近灰像素警示，先確認標記位置，再決定怎麼修。",
+      "change": "分開看RGB、alpha與實際畫面，不用消除警示的數字代替畫對。",
+      "remaining": "四張人物圖保留原樣；圖形測試尚未證明跨材質取色安全，也沒有完成整套角色修復。",
+      "steps": [
+        [
+          "保留原圖",
+          "固定四格實際圖與來源，標出警示；刀面與細劍尖先保護。"
+        ],
+        [
+          "另做已知答案",
+          "乾淨圖形另存副本，加入已知白混色；分開比較RGB與alpha。"
+        ],
+        [
+          "回到實圖判讀",
+          "對照淺灰白、深藍、青綠底；只有確認污染才進入局部修補。"
+        ]
+      ],
+      "lesson": [
+        "警示要先定位，不能整張直接清除。",
+        "改顏色與改透明度，分組比較才知道差別。",
+        "人工圖形測試通過，仍需驗真實材質與細線。"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/experiments/R017/previews/S-F02-blade-protection-v2.png",
+          "kind": "EXPERIMENT_DIAGNOSTIC"
+        },
+        {
+          "path": "evidence/experiments/R017/previews/clean-metal-B.png",
+          "kind": "EXPERIMENT_DIAGNOSTIC"
+        },
+        {
+          "path": "evidence/experiments/R017/previews/clean-metal-C.png",
+          "kind": "EXPERIMENT_DIAGNOSTIC"
+        }
+      ],
+      "cover_evidence": {
+        "path": "evidence/experiments/R017/previews/blade-warning-explainer.png",
+        "kind": "EXPERIMENT_DIAGNOSTIC"
+      },
+      "cover_caption": "實際開發圖與警示說明／四張人物圖未修改",
+      "pair_evidence": [
+        {
+          "path": "evidence/experiments/R017/previews/translucent-metal-B.png",
+          "kind": "EXPERIMENT_DIAGNOSTIC"
+        },
+        {
+          "path": "evidence/experiments/R017/previews/translucent-metal-C.png",
+          "kind": "EXPERIMENT_DIAGNOSTIC"
+        }
+      ],
+      "pair_labels": [
+        "B只處理RGB：正常金屬條保留",
+        "C只刪警示alpha：金屬條消失"
+      ],
+      "comparison_caption": "程式建立的已知答案測試，不是新人物圖。",
+      "flow_evidence": {
+        "path": "evidence/experiments/R017/previews/synthetic-A-B-C.png",
+        "kind": "EXPERIMENT_DIAGNOSTIC"
+      },
+      "flow_caption": "人工圖形A/B/C對照／不是角色成品",
+      "result_rows": [
+        [
+          "實際人物",
+          "四格只量測與定位，原始PNG位元組保留。"
+        ],
+        [
+          "只修RGB",
+          "已知白圈減少，alpha不變；仍留16個警示像素。"
+        ],
+        [
+          "只刪alpha",
+          "消掉警示，也刪掉正常半透明金屬條880個像素。"
+        ],
+        [
+          "適用範圍",
+          "簡單圖形的已知答案測試；跨材質取色仍未驗證。"
+        ]
+      ],
+      "source_job": "evidence/publications/DEVLOG-20261127-R017",
+      "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
+      "images": [],
+      "authoritative_copy": "Current public TXT; no rebuilding over owner edits",
+      "rebuild_command": "python tools/devlog_series.py"
+    }
+  ]
+}

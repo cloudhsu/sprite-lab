@@ -1,0 +1,183 @@
+{
+  "scope": "four diagnostic frames, not56 independent defects",
+  "rows": [
+    {
+      "direction": "S",
+      "frame": "F02",
+      "purpose": "Highest prior flag ratio; blade-interior false-positive protection",
+      "input": "evidence/experiments/R016/composites/R016-V002/S-F02.png",
+      "sha256": "0735bf398cbaaabba8bc6bde21d73de9e54f865a63dc50228503a3279209ebb3",
+      "unchanged_output": "evidence/experiments/R017/composites/R017-DIAG/S-F02.png",
+      "RGBA_changes": 0,
+      "guide_raster_reads": 0,
+      "checker": {
+        "edge_pixel_count": 19886,
+        "fringe_pixel_count": 1580,
+        "fringe_fraction_of_edge": 0.0795,
+        "bbox": [
+          436,
+          318,
+          722,
+          860
+        ]
+      },
+      "flagged_near_alpha_support_boundary_le3px": 114,
+      "flagged_inside_alpha_support_gt3px": 1466,
+      "distance_definition": "Euclidean distance to alpha<=5, not anatomical/material truth",
+      "cap_crop_native1254": [
+        512,
+        528,
+        616,
+        613
+      ],
+      "confirmed_halo_count": null,
+      "actual_repair_applied": false,
+      "art_verdict": "REVIEW_INHERITED_DEFECTS",
+      "owner_acceptance": "NOT_REVIEWED",
+      "source_replay_RGBA_difference": 0,
+      "protected_blade": {
+        "box": [
+          510,
+          330,
+          517,
+          494
+        ],
+        "points": [
+          {
+            "xy": [
+              511,
+              411
+            ],
+            "rgba": [
+              203,
+              203,
+              211,
+              242
+            ],
+            "flagged": true
+          },
+          {
+            "xy": [
+              515,
+              411
+            ],
+            "rgba": [
+              193,
+              193,
+              201,
+              249
+            ],
+            "flagged": true
+          }
+        ],
+        "flagged_pixels_in_box": 1008,
+        "interpretation": "Astra observed legitimate blade interior between dark outline rails; RGB flag cannot establish halo"
+      }
+    },
+    {
+      "direction": "NW",
+      "frame": "F05",
+      "purpose": "Lowest prior ratio; known faint/stepped pauldron outline",
+      "input": "evidence/experiments/R016/composites/R016-V002/NW-F05.png",
+      "sha256": "0f0f83cbf8ba931f891229e93fe1373f20e8e42dce6a5c0c275f063456b9a281",
+      "unchanged_output": "evidence/experiments/R017/composites/R017-DIAG/NW-F05.png",
+      "RGBA_changes": 0,
+      "guide_raster_reads": 0,
+      "checker": {
+        "edge_pixel_count": 5272,
+        "fringe_pixel_count": 100,
+        "fringe_fraction_of_edge": 0.019,
+        "bbox": [
+          255,
+          361,
+          619,
+          774
+        ]
+      },
+      "flagged_near_alpha_support_boundary_le3px": 64,
+      "flagged_inside_alpha_support_gt3px": 36,
+      "distance_definition": "Euclidean distance to alpha<=5, not anatomical/material truth",
+      "cap_crop_native1254": [
+        558,
+        506,
+        645,
+        584
+      ],
+      "confirmed_halo_count": null,
+      "actual_repair_applied": false,
+      "art_verdict": "REVIEW_INHERITED_DEFECTS",
+      "owner_acceptance": "NOT_REVIEWED",
+      "source_replay_RGBA_difference": 0
+    },
+    {
+      "direction": "NE",
+      "frame": "F03",
+      "purpose": "Opaque/internal double rim is not an alpha-only defect",
+      "input": "evidence/experiments/R016/composites/R016-V002/NE-F03.png",
+      "sha256": "158c5161ed8139e5a8d274d385e217d2b0f39df507933bb4ea8c00a1b4e6da1a",
+      "unchanged_output": "evidence/experiments/R017/composites/R017-DIAG/NE-F03.png",
+      "RGBA_changes": 0,
+      "guide_raster_reads": 0,
+      "checker": {
+        "edge_pixel_count": 15612,
+        "fringe_pixel_count": 691,
+        "fringe_fraction_of_edge": 0.0443,
+        "bbox": [
+          519,
+          265,
+          715,
+          976
+        ]
+      },
+      "flagged_near_alpha_support_boundary_le3px": 110,
+      "flagged_inside_alpha_support_gt3px": 581,
+      "distance_definition": "Euclidean distance to alpha<=5, not anatomical/material truth",
+      "cap_crop_native1254": [
+        628,
+        564,
+        727,
+        650
+      ],
+      "confirmed_halo_count": null,
+      "actual_repair_applied": false,
+      "art_verdict": "REVIEW_INHERITED_DEFECTS",
+      "owner_acceptance": "NOT_REVIEWED",
+      "source_replay_RGBA_difference": 0
+    },
+    {
+      "direction": "W",
+      "frame": "F05",
+      "purpose": "Byte-retained R015 inherited source and thin sword tip control",
+      "input": "evidence/experiments/R016/composites/R016-V002/W-F05.png",
+      "sha256": "50679cd6270246d98291017b28a5871b9d42d56fb54b97a0bb39fdb24bf38d72",
+      "unchanged_output": "evidence/experiments/R017/composites/R017-DIAG/W-F05.png",
+      "RGBA_changes": 0,
+      "guide_raster_reads": 0,
+      "checker": {
+        "edge_pixel_count": 18022,
+        "fringe_pixel_count": 914,
+        "fringe_fraction_of_edge": 0.0507,
+        "bbox": [
+          87,
+          484,
+          663,
+          908
+        ]
+      },
+      "flagged_near_alpha_support_boundary_le3px": 143,
+      "flagged_inside_alpha_support_gt3px": 771,
+      "distance_definition": "Euclidean distance to alpha<=5, not anatomical/material truth",
+      "cap_crop_native1254": [
+        460,
+        400,
+        740,
+        680
+      ],
+      "confirmed_halo_count": null,
+      "actual_repair_applied": false,
+      "art_verdict": "REVIEW_INHERITED_DEFECTS",
+      "owner_acceptance": "NOT_REVIEWED",
+      "source_replay_RGBA_difference": 0
+    }
+  ]
+}

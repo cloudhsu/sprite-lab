@@ -1,0 +1,79 @@
+{
+  "id": "R017-CONTRACT-v1",
+  "status": "FROZEN_TRIAL",
+  "recorded_at_utc": "2026-11-27T08:33:55.296194+00:00",
+  "method_version": "0.16",
+  "action": "atk01",
+  "purpose": "Calibrate fringe warnings before destructive sprite cleanup",
+  "cases": [
+    {
+      "direction": "S",
+      "frame": "F02",
+      "purpose": "Highest prior flag ratio; blade-interior false-positive protection"
+    },
+    {
+      "direction": "NW",
+      "frame": "F05",
+      "purpose": "Lowest prior ratio; known faint/stepped pauldron outline"
+    },
+    {
+      "direction": "NE",
+      "frame": "F03",
+      "purpose": "Opaque/internal double rim is not an alpha-only defect"
+    },
+    {
+      "direction": "W",
+      "frame": "F05",
+      "purpose": "Byte-retained R015 inherited source and thin sword tip control"
+    }
+  ],
+  "actual_art_treatment": "DIAGNOSTICS_ONLY_ALL_RGBA_RETAINED; no confirmed contamination mask, so do not apply repair to actual art",
+  "synthetic_groups": {
+    "A": "unchanged input",
+    "B": "copy nearest alpha>=250 RGB within Euclidean3px only at near-gray flagged pixels; alpha fixed; no valid neighbour means leave unchanged",
+    "C": "set alpha=0 only at near-gray flagged pixels, keep all RGB; deliberate warning-minimizing ablation, not a production recommendation"
+  },
+  "synthetic_truth": "Analytical anti-aliased navy shape / pale neutral shape / translucent neutral blade. Known white mix (85%) injected into navy AA only; clean truth retained. Fixtures are code-native measurements, not generated game art.",
+  "invariants": [
+    "real art bytes unchanged",
+    "fixed1254canvas",
+    "pivot [627,959.7679596858778] inherited",
+    "same group input hash",
+    "B alpha unchanged",
+    "C RGB unchanged",
+    "no fitting/resizing source art",
+    "no new guides in final art"
+  ],
+  "metrics": [
+    "exact existing checker result",
+    "flag pixel map",
+    "nearest-transparent distance distribution",
+    "counts within protected blade region",
+    "known-answer composite MAE/RMSE over white/navy/teal in fixed test bounds",
+    "alpha absolute error",
+    "support changes",
+    "unresolved flagged pixels"
+  ],
+  "criteria": {
+    "real_art_promotion": "NONE_THIS_ROUND; unknown true contamination stays UNKNOWN",
+    "synthetic_candidate": "Must reduce known-corruption composite error without changing alpha or harming clean controls; scope limited to tested fixture materials",
+    "checker_policy": "Warning remains warning; cannot count generic near-gray semitransparency as confirmed halo or auto-clear pixels"
+  },
+  "budgets": {
+    "image_generation_calls": 0,
+    "actual_frames": 4,
+    "synthetic_inputs": 4,
+    "processing_groups": 3,
+    "automatic_retries": 0
+  },
+  "stop_conditions": [
+    "source/hash mismatch",
+    "any real-art RGBA change",
+    "B alpha change",
+    "C RGB change",
+    "no threshold tuning after observing treatment results"
+  ],
+  "owner_acceptance": "NOT_REVIEWED",
+  "collision_center": "UNKNOWN_UNCHANGED",
+  "runtime_world_displacement": "NOT_SUPPLIED_NOT_BAKED"
+}

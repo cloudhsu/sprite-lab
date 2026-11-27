@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "cards": [
+    {
+      "number": 34,
+      "page": 1,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "實際研究圖與說明・未修改人物",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n01 / 06\n\n2D 精靈圖研究\n\n分圖層生成實驗\n56張都有警示就代表56張都畫錯嗎\n\n56張都觸發近灰像素警示，先確認標記位置，再決定怎麼修。\n\n實際開發圖與警示說明／四張人物圖未修改\n\n分開看RGB、alpha與實際畫面，不用消除警示的數字代替畫對。\n\n實際研究圖與說明・未修改人物\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/experiments/R017/previews/blade-warning-explainer.png",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "file": "devlogs/L034_56張都有警示就代表56張都畫錯嗎/01_主題封面.png"
+    },
+    {
+      "number": 34,
+      "page": 2,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "開發預覽・AI 協作",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n02 / 06\n先看當時的問題\n\n56張都觸發近灰像素警示，先確認標記位置，再決定怎麼修。\n\n保留的實際開發試作\n\n四張人物圖保留原樣；圖形測試尚未證明跨材質取色安全，也沒有完成整套角色修復。\n\n開發預覽・AI 協作\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/experiments/R017/previews/S-F02-blade-protection-v2.png",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "file": "devlogs/L034_56張都有警示就代表56張都畫錯嗎/02_當時問題.png"
+    },
+    {
+      "number": 34,
+      "page": 3,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "開發預覽・AI 協作",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n03 / 06\n把畫面放在一起看\n\n分開看RGB、alpha與實際畫面，不用消除警示的數字代替畫對。\n\nB只處理RGB：正常金屬條保留\nC只刪警示alpha：金屬條消失\n程式建立的已知答案測試，不是新人物圖。\n開發預覽・AI 協作\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/experiments/R017/previews/translucent-metal-B.png",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "url": "http://127.0.0.1:8765/evidence/experiments/R017/previews/translucent-metal-C.png",
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "file": "devlogs/L034_56張都有警示就代表56張都畫錯嗎/03_對照觀察.png"
+    },
+    {
+      "number": 34,
+      "page": 4,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "流程說明圖・依實驗紀錄繪製",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n04 / 06\n這次怎麼處理\n1\n保留原圖\n\n固定四格實際圖與來源，標出警示；刀面與細劍尖先保護。\n\n2\n另做已知答案\n\n乾淨圖形另存副本，加入已知白混色；分開比較RGB與alpha。\n\n3\n回到實圖判讀\n\n對照淺灰白、深藍、青綠底；只有確認污染才進入局部修補。\n\n分開看RGB、alpha與實際畫面，不用消除警示的數字代替畫對。\n人工圖形A/B/C對照／不是角色成品\n\n流程說明圖・依實驗紀錄繪製\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/experiments/R017/previews/synthetic-A-B-C.png",
+          "width": 1200,
+          "height": 1040
+        }
+      ],
+      "file": "devlogs/L034_56張都有警示就代表56張都畫錯嗎/04_處理流程.png"
+    },
+    {
+      "number": 34,
+      "page": 5,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "結果說明圖・依實驗紀錄整理",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n05 / 06\n這輪結果與保留問題\n\n分開看RGB、alpha與實際畫面，不用消除警示的數字代替畫對。\n\n實際人物\n四格只量測與定位，原始PNG位元組保留。\n只修RGB\n已知白圈減少，alpha不變；仍留16個警示像素。\n只刪alpha\n消掉警示，也刪掉正常半透明金屬條880個像素。\n適用範圍\n簡單圖形的已知答案測試；跨材質取色仍未驗證。\n四張人物圖保留原樣；圖形測試尚未證明跨材質取色安全，也沒有完成整套角色修復。\n結果說明圖・依實驗紀錄整理\n逐步試作，保留問題",
+      "images": [],
+      "file": "devlogs/L034_56張都有警示就代表56張都畫錯嗎/05_結果與限制.png"
+    },
+    {
+      "number": 34,
+      "page": 6,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "實驗心得・不代表普遍保證",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n06 / 06\n這次留下的經驗\n01\n警示要先定位，不能整張直接清除。\n02\n改顏色與改透明度，分組比較才知道差別。\n03\n人工圖形測試通過，仍需驗真實材質與細線。\n四張人物圖保留原樣；圖形測試尚未證明跨材質取色安全，也沒有完成整套角色修復。\n實驗心得・不代表普遍保證\n逐步試作，保留問題",
+      "images": [],
+      "file": "devlogs/L034_56張都有警示就代表56張都畫錯嗎/06_這次心得.png"
+    }
+  ]
+}

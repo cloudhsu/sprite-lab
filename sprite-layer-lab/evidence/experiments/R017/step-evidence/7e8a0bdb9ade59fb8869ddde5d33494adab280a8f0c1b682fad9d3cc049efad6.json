@@ -1,0 +1,73 @@
+{
+  "direction": "S",
+  "frame": "F02",
+  "purpose": "Highest prior flag ratio; blade-interior false-positive protection",
+  "input": "evidence/experiments/R016/composites/R016-V002/S-F02.png",
+  "sha256": "0735bf398cbaaabba8bc6bde21d73de9e54f865a63dc50228503a3279209ebb3",
+  "unchanged_output": "evidence/experiments/R017/composites/R017-DIAG/S-F02.png",
+  "RGBA_changes": 0,
+  "guide_raster_reads": 0,
+  "checker": {
+    "edge_pixel_count": 19886,
+    "fringe_pixel_count": 1580,
+    "fringe_fraction_of_edge": 0.0795,
+    "bbox": [
+      436,
+      318,
+      722,
+      860
+    ]
+  },
+  "flagged_near_alpha_support_boundary_le3px": 114,
+  "flagged_inside_alpha_support_gt3px": 1466,
+  "distance_definition": "Euclidean distance to alpha<=5, not anatomical/material truth",
+  "cap_crop_native1254": [
+    512,
+    528,
+    616,
+    613
+  ],
+  "confirmed_halo_count": null,
+  "actual_repair_applied": false,
+  "art_verdict": "REVIEW_INHERITED_DEFECTS",
+  "owner_acceptance": "NOT_REVIEWED",
+  "source_replay_RGBA_difference": 0,
+  "protected_blade": {
+    "box": [
+      510,
+      330,
+      517,
+      494
+    ],
+    "points": [
+      {
+        "xy": [
+          511,
+          411
+        ],
+        "rgba": [
+          203,
+          203,
+          211,
+          242
+        ],
+        "flagged": true
+      },
+      {
+        "xy": [
+          515,
+          411
+        ],
+        "rgba": [
+          193,
+          193,
+          201,
+          249
+        ],
+        "flagged": true
+      }
+    ],
+    "flagged_pixels_in_box": 1008,
+    "interpretation": "Astra observed legitimate blade interior between dark outline rails; RGB flag cannot establish halo"
+  }
+}

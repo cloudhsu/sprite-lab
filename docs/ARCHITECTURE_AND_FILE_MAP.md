@@ -35,3 +35,9 @@ MLAB-001 記錄第一次搬目錄與統一大主題；當時的 22 張封面曾�
 MLAB-002 記錄同層文圖整合，before.json 保存來源 commit、原路徑、新路徑與 231 份受保護檔案的 SHA。33 TXT、198 PNG 全部只搬移，位元組不變。原日期批次的輔助檔移到 evidence/publications/DEVLOG-20261126/layout-archive-MLAB-002，以 .snapshot 標示當時投影。詳見 [流程紀錄](migrations/MLAB-002/WORKFLOW.md)。
 
 恢復時先按 before.json 的 commit/path 讀取原始物件，另開可審閱變更，不直接 reset／clean 工作目錄。組織規則見 [ADR-001](decisions/ADR-001-multi-lab-and-devlogs.md)；其日期批次布局由 [ADR-002](decisions/ADR-002-flat-layer-devlogs.md) 取代，其他多 Lab 邊界維持。
+
+## R017現行研究與流程閱讀
+
+METHOD0.17新增警示定位解讀，R017保留四格實圖、人工已知答案與覆核紀錄。R017-DIAG僅為新增診斷入口，顯示的64格仍是原R016試作。日誌增至L034，發布仍依原ledger。
+
+`tools/build_workflow_report.py`的歷史一輪初始化副作用已移除，現在只讀`evidence/workflows/report-sources.json`列出的Markdown，更新既有workflow-content.html／workflows.html。來源文件不寫入；R017保存舊工具快照。`build_stage_board.py`仍按逐步事件產生階段投影。

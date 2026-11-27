@@ -15,19 +15,19 @@ window.renderSocialCard=async(number,page)=>{
  let html='',kind='開發預覽・AI 協作',className='';
  const header=title=>`<h1 class="title">${e(title)}</h1>`;
  if(page===1){
-  className='cover';kind='AI 概念插畫・非遊戲實錄';
+  className='cover';kind=story.cover_evidence?'實際研究圖與說明・未修改人物':'AI 概念插畫・非遊戲實錄';
   const theme=(story.series_theme||data.series_theme).split('｜');
-  html=`<p class="series-eyebrow">${e(theme[0])}</p><h1 class="series-title">${e(theme.slice(1).join('｜'))}</h1><h2 class="episode-title">${e(story.title)}</h2><p class="lede">${e(story.problem)}</p><div class="cover-art"><img src="${conceptPath(story.concept)}" alt="主題概念插畫"><span class="art-label">概念示意，並非實際工作現場或完成角色素材。</span></div><p class="caption">${e(story.change)}</p>`;
+  html=`<p class="series-eyebrow">${e(theme[0])}</p><h1 class="series-title">${e(theme.slice(1).join('｜'))}</h1><h2 class="episode-title">${e(story.title)}</h2><p class="lede">${e(story.problem)}</p><div class="cover-art"><img src="${story.cover_evidence?asset(story.cover_evidence.path):conceptPath(story.concept)}" alt="主題配圖"><span class="art-label">${e(story.cover_caption||'概念示意，並非實際工作現場或完成角色素材。')}</span></div><p class="caption">${e(story.change)}</p>`;
  }else if(page===2){
   if(story.problem_boxes){kind='資料說明圖・依保留紀錄整理';html=header('先看當時的問題')+`<p class="lede">${e(story.problem)}</p>`+boxes(story.problem_boxes)+`<div class="note">${e(story.remaining)}</div>`;}
   else html=header('先看當時的問題')+`<p class="lede">${e(story.problem)}</p>`+picture(refs[0],refs[0].kind==='GEOMETRY_GUIDE'?'保留的三維導引／非人物成品':'保留的實際開發試作')+`<p class="caption">${e(story.remaining)}</p>`;
  }else if(page===3){
-  const pairLabels=story.pair_labels||labels[number];
+  const pairLabels=story.pair_labels||labels[number],pair=story.pair_evidence||refs;
   if(story.comparison_rows){kind='關係說明圖・依保留紀錄整理';html=header('把關係分開看')+`<p class="lede">${e(story.change)}</p>`+dataTable(story.comparison_rows)+`<div class="note">${e(story.remaining)}</div>`;}
-  else html=header('把畫面放在一起看')+`<p class="lede">${e(story.change)}</p><div class="pair">${picture(refs[0],pairLabels[0],story.focus_box)}${picture(refs[1],pairLabels[1],story.focus_box)}</div><div class="note">${e(story.remaining)}</div>`;
+  else html=header('把畫面放在一起看')+`<p class="lede">${e(story.change)}</p><div class="pair">${picture(pair[0],pairLabels[0],story.focus_box)}${picture(pair[1],pairLabels[1],story.focus_box)}</div><div class="note">${e(story.comparison_caption||story.remaining)}</div>`;
  }else if(page===4){
   kind='流程說明圖・依實驗紀錄繪製';
-  html=header('這次怎麼處理')+`<div class="flow">${story.steps.map(([title,text],i)=>`<div class="step"><span class="num">${i+1}</span><div><h3>${e(title)}</h3><p>${e(text)}</p></div></div>`).join('')}</div><div class="concept-band"><img src="${conceptPath(story.concept)}" alt="概念插畫"><p>${e(story.change)}<br><small>插畫為概念示意。</small></p></div>`;
+  html=header('這次怎麼處理')+`<div class="flow">${story.steps.map(([title,text],i)=>`<div class="step"><span class="num">${i+1}</span><div><h3>${e(title)}</h3><p>${e(text)}</p></div></div>`).join('')}</div><div class="concept-band"><img src="${story.flow_evidence?asset(story.flow_evidence.path):conceptPath(story.concept)}" alt="流程配圖"><p>${e(story.change)}<br><small>${e(story.flow_caption||'插畫為概念示意。')}</small></p></div>`;
  }else if(page===5){
   className='result';html=header('這輪結果與保留問題');
   if(story.result_rows){kind='結果說明圖・依實驗紀錄整理';html+=`<p class="lede">${e(story.change)}</p>`+dataTable(story.result_rows);}

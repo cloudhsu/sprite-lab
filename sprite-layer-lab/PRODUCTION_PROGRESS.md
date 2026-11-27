@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-20T09:13:24.603954+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T08:59:00.458633+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1633,6 +1633,35 @@
 - F08／frame_review：DONE、REVIEW。六向以root/Astra實圖審查選版；W/SW沿用未重審，13px新碎片精確清除，其他EDGE/STYLE與舊解剖限制保留。
 - CLIP／sequence_review：DONE、REVIEW。瀏覽器實播兩輪並核對八格hash／相位順序、固定pivot及745ms時間；圖像接合另依逐格審查。
 - CLIP／archive：DONE、REVIEW。保存本向實際來源、mask、配方、失敗與去留理由；C001完整性另外由inventory逐檔回讀。
+
+### atk01／S／R017／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R017/workflow-events.jsonl)
+
+- CLIP／design：DONE、REVIEW。Freeze four-case diagnostics and synthetic A/B/C before treatment execution
+- F02／frame_review：DONE、REVIEW。Replay exact source, localize original checker flags and retain original art bytes
+- F02／frame_review：DONE、REVIEW。Execute frozen RGB-only and alpha-only ablations against known clean and corrupted pixel truth
+- F02／frame_review：DONE、REVIEW。Improve readable same-coordinate crops and add diagnostic views to existing viewer
+- CLIP／design：DONE、REVIEW。Adopt diagnostic interpretation only; retain RGB candidate experimental; independent Astra reviewed new journal and six cards
+- CLIP／archive：DONE、REVIEW。Close diagnostic trial after measured controls, independent review and browser checks; freeze source bundle
+
+### atk01／NW／R017／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R017/workflow-events.jsonl)
+
+- F05／frame_review：DONE、REVIEW。Replay exact source, localize original checker flags and retain original art bytes
+
+### atk01／NE／R017／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R017/workflow-events.jsonl)
+
+- F03／frame_review：DONE、REVIEW。Replay exact source, localize original checker flags and retain original art bytes
+
+### atk01／W／R017／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R017/workflow-events.jsonl)
+
+- F05／frame_review：DONE、REVIEW。Replay exact source, localize original checker flags and retain original art bytes
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 
