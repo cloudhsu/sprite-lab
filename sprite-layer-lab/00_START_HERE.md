@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.19｜2026-11-27｜維護root｜狀態R022來源對照完成／R016基線保留／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.20｜2026-11-27｜維護root｜狀態R023／R024來源對照完成／R016基線保留／正式接受0｜美術接受使用者。
+
+2026-11-27 R023／R024各完成一對新控制／處理，共4call、4raw；主目標加入灰身體及握持參考縮半皆未產生可用來源，4張全退回。R024 D較新A接近但四項長度仍全超容差。METHOD0.20採用參考呈現紀錄與刃／柄比診斷，不宣稱提高生成成功率。[R023來源對照](http://127.0.0.1:8765/viewer/?v=R023-R024#version=R023-A&direction=SE&frame=0&inspection=R023-pair) · [R024來源對照](http://127.0.0.1:8765/viewer/?v=R023-R024#version=R024-D&direction=SE&frame=0&inspection=R024-pair) · [R024流程](evidence/experiments/R024/WORKFLOW.md) · [第37篇日誌](devlogs/index.html)。四個新入口沿用同一viewer，未產新人物／動畫；日誌是草稿。
 
 2026-11-27 R022以同一SE/F03完整持劍臂，比較有無額外灰身體上下文：2call／2raw，B較接近但兩段臂鏈與柄長仍超目標60%以上，兩組均退回，0新正式人物。METHOD0.19採用量點語義、區間與來源先驗／實際執行證據的流程改善。 [A來源](http://127.0.0.1:8765/viewer/?v=R022-SOURCE-1#version=R022-A&direction=SE&frame=0&inspection=final) · [B來源](http://127.0.0.1:8765/viewer/?v=R022-SOURCE-1#version=R022-B&direction=SE&frame=0&inspection=R022-pair) · [逐步流程](evidence/experiments/R022/WORKFLOW.md) · [統計](evidence/experiments/R022/STATISTICS.md) · [第36篇日誌](devlogs/index.html)。兩個入口都在同一檢視器，raw清楚標為來源失敗，沒有新連播。
 
@@ -12,6 +14,6 @@
 
 [詳細流程與每次演化](evidence/experiments/R016/WORKFLOW.md) · [統計](evidence/experiments/R016/STATISTICS.md) · [改善與不足](evidence/experiments/R016/ASSESSMENT.md) · [原生圖集](evidence/experiments/R016/exports/R016-V002/atlas.json) · [文件治理](GOVERNANCE.md) · [全部流程HTML](http://127.0.0.1:8765/viewer/?view=workflow)。
 
-64格重播與局部範圍、圖集／APNG、網頁已驗證。NE雙銀邊、NW墨線與既有R015其他解剖限制仍REVIEW；不以代理審查代替使用者接受。原圖、prompt、失敗、圖層與討論全保留。R016當輪方法為0.16，目前方法見METHOD0.19；Skill未修改／未匯出。idle、move、dash、atk02/03、cast、hurt仍依[ACTION_PRODUCTION_PLAN](ACTION_PRODUCTION_PLAN.md)後續安排。
+64格重播與局部範圍、圖集／APNG、網頁已驗證。NE雙銀邊、NW墨線與既有R015其他解剖限制仍REVIEW；不以代理審查代替使用者接受。原圖、prompt、失敗、圖層與討論全保留。R016當輪方法為0.16，目前方法見METHOD0.20；Skill未修改／未匯出。idle、move、dash、atk02/03、cast、hurt仍依[ACTION_PRODUCTION_PLAN](ACTION_PRODUCTION_PLAN.md)後續安排。
 
 2026-11-23 檢視器更新：右側人物預設50%不透明度，可切換圖層透視查看遮住的部件，或按「100% 原圖」還原；左側動畫與原始素材不變。[變更與驗證紀錄](evidence/amendments/R016-A002/README.md)。

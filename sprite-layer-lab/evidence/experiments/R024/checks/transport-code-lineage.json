@@ -1,0 +1,97 @@
+{
+  "id": "R024-TRANSPORT-LINEAGE",
+  "records": [
+    {
+      "source": "evidence/experiments/R023/dispatch.py",
+      "source_sha256": "56f770f04787dd666ca199b525bc584d08bd08a711e6ca0ceba8f71bb9c0b632",
+      "output": "dispatch.py",
+      "sha256": "d4d958d3d07c77156248e21034af00e72be046d0d79bc8621b3de87a9c464747",
+      "literal_changes": [
+        {
+          "before": "R023",
+          "after": "R024",
+          "occurrences": 3
+        },
+        {
+          "before": "\"C\"",
+          "after": "\"D\"",
+          "occurrences": 2
+        },
+        {
+          "before": "continue-C",
+          "after": "continue-D",
+          "occurrences": 1
+        },
+        {
+          "before": "Expected A or C",
+          "after": "Expected A or D",
+          "occurrences": 1
+        }
+      ],
+      "algorithm_changed": false
+    },
+    {
+      "source": "evidence/experiments/R023/prepare_transport.py",
+      "source_sha256": "bad3f2ba96a813a45b671af29137eee6fee9dbdc807b759ee3c1e1afd9dbfb7f",
+      "output": "prepare_transport.py",
+      "sha256": "457800f3ed70417079af05d39021dce4f571b311de7b109f2b453647ea5bb15a",
+      "literal_changes": [
+        {
+          "before": "R023",
+          "after": "R024",
+          "occurrences": 4
+        },
+        {
+          "before": "\"AC\"",
+          "after": "\"AD\"",
+          "occurrences": 1
+        },
+        {
+          "before": "\"C\"",
+          "after": "\"D\"",
+          "occurrences": 1
+        }
+      ],
+      "algorithm_changed": false
+    },
+    {
+      "source": "evidence/experiments/R023/capture_call.py",
+      "source_sha256": "597fa099d968ec39f9a74303cd846d8648055907b7149e731cd59a2322c7a68d",
+      "output": "capture_call.py",
+      "sha256": "9fb2044ef6426bd9df3a2ea76e6a9bb2f013172f27a76d17d2044ef89a792205",
+      "literal_changes": [
+        {
+          "before": "R023",
+          "after": "R024",
+          "occurrences": 3
+        },
+        {
+          "before": "\"C\"",
+          "after": "\"D\"",
+          "occurrences": 1
+        },
+        {
+          "before": "continue-C",
+          "after": "continue-D",
+          "occurrences": 1
+        },
+        {
+          "before": "before_C",
+          "after": "before_D",
+          "occurrences": 1
+        }
+      ],
+      "algorithm_changed": false
+    },
+    {
+      "source": "tests/test_r023_dispatch_guard.py",
+      "source_sha256": "ffe11d0cf84663de8d6da90b53318a0fc19ce395d8c7ca1ab7471daa87f9a520",
+      "output": "tests/test_r024_dispatch_guard.py",
+      "sha256": "2c62eb4055b5b2bed0799d21f79fec7e292c921496cc72c1e4299ca9d1d0fc8f",
+      "algorithm_changed": false,
+      "changes": "round namespace and treatmentC toD only"
+    }
+  ],
+  "role_session_reused": true,
+  "image_calls": 0
+}

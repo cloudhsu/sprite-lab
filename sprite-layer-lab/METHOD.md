@@ -2,7 +2,7 @@
 
 
 
-文件 ID：DOC-METHOD｜版本：0.19｜狀態：WORKING／方法研究持續、使用者正式接受0｜日期：2026-11-27（Asia/Taipei）
+文件 ID：DOC-METHOD｜版本：0.20｜狀態：WORKING／方法研究持續、使用者正式接受0｜日期：2026-11-27（Asia/Taipei）
 
 用途：單格分層方法與八方向八格製作規則｜維護：主代理｜審查：Astra｜接受：使用者，尚待審閱｜分類：本機專案方法草案
 
@@ -463,3 +463,17 @@ R022使用0.18與預審量點修訂，以SE/F03比較相同完整右臂／手／
 派送程式結束不是模型或產圖成功。須看內層exit、實際工具事件、exact-call artifact與raw hash；模型前失敗不混入imagegen失敗分母。既有CLI helper尚未正確傳遞內層exit，本輪保留故障證據，經review恢復同一GUI writer、未建立替代角色。未知回執先讀原會話，不盲目重送；每組一次額度不因存檔或觀察失敗自動增加。
 
 來源：[逐步流程](evidence/experiments/R022/WORKFLOW.md)、[統計](evidence/experiments/R022/STATISTICS.md)、[實際估點／區間與平移殘差](evidence/experiments/R022/checks/geometry-report.json)、[去留](evidence/experiments/R022/ASSESSMENT.md)。本節採用檢查與證據管理改善，不宣稱生成品質已達標或使用者已接受。
+
+## 0.20 參考呈現與同軸武器的比例診斷（R023／R024）
+
+R023只在主目標透明處加入同座標灰BODY，原RIGHT的5720個非零alpha像素RGBA全保留；R024另比較同一握持參考前景1倍／0.5倍，同透明畫布。每輪新控制及處理各1call，四張均來源尺度FAIL，0新正式人物。R024 D在本對較近，仍非可用來源；灰BODY或半尺寸參考皆未升正式預設。
+
+完整、剛性、同軸直劍在既有正交投影下，刃與柄有相同軸向縮短因子；等比倍率和平移不改刃／柄比。因而刃長接近而柄長過大不能全以共同投影縮短解釋。仍先按原定個別長度／位置／軸線門檻檢查，再用比值定位問題；共用端點不是新增獨立證據，不用比值倒推出未知三維手臂。R023比值為後見分析，R024才事前列診斷，不能回寫成舊輪次接受判準。
+
+輸入呈現試驗要凍結參考內容、畫布、背景、中心、倍率、插值法及每個槽位；縮小前景也改變有效細節與抗鋸齒，不能宣稱只改注意力。底層參考預處理未揭露就UNKNOWN。新的控制需重新產，不能挑較好歷史圖充當當輪控制；同一持久會話、各一次不是獨立或盲驗，不估一般成功率。
+
+實際執行若透過已審JS檔讀取JSON封包，須核對loader路徑、檔案hash、原prompt、refs順序、exact artifact與raw；不能因trace沒有直接貼出imagegen字串就判定沒呼叫，也不能僅憑派送成功判定已產圖。不明回執先讀原事件，0新imagecall的解析修正與產圖重試分開記。
+
+後續固定輸入視窗只可由既有導引事前選定，同座標導引共用轉換，連同邊界、像素中心與逆映射凍結。新回圖先原生標點，再按固定映射比較；不得讀回圖bbox、吸附肩點或武器端點調倍率。這是下一輪待驗設計，尚無品質效果證據，亦不解禁generation-hold。
+
+來源：[R023流程](evidence/experiments/R023/WORKFLOW.md)、[R024流程](evidence/experiments/R024/WORKFLOW.md)、[R024統計](evidence/experiments/R024/STATISTICS.md)、[R024量測](evidence/experiments/R024/checks/geometry-report.json)。本節採用可追溯檢查與實驗定義；原八方向64格與美術限制保留，使用者接受仍0。

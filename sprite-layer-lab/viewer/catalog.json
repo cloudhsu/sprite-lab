@@ -110357,6 +110357,442 @@
           ]
         }
       }
+    },
+    {
+      "id": "R023-A",
+      "label": "R023 A · 獨立目標＋身體參考",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "REJECTED_SOURCE_NO_COMPOSITE",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R023/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（實際turn配置）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "兩張source、0新正式合成；影像底層未揭露。"
+      },
+      "note": "同一格各一次，C只有主圖新增灰BODY；兩張均退回，沒有新動畫。",
+      "directions": {
+        "SE": {
+          "status": "FAIL_SOURCE_SCALE",
+          "playback_allowed": false,
+          "sequence_label": "單格原始來源／未採用，未製作連播",
+          "note": "此處是失敗來源，沒有新最終人物。",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "過頭準備／完整來源未採用",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R023/attempts/R023-SE-F03-RIGHT-A-A01/raw.png",
+              "source_only": true,
+              "primary_label": "原始完整部件／來源比例失敗，沒有最終合成",
+              "verdict": "FAIL_SOURCE_SCALE",
+              "note": "右手可見形態有支持，臂鏈與柄長仍未過；不縮放raw補救。",
+              "layers": [
+                {
+                  "id": "RIGHT_COMPLETE",
+                  "label": "完整右臂／手／劍原始來源",
+                  "image": "../evidence/experiments/R023/attempts/R023-SE-F03-RIGHT-A-A01/raw.png",
+                  "sha256": "baf8ac4559d71708f51be514d2f37c65275ae3b1e2619e12ea47d8532834dee6"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R023-pair",
+                  "label": "Guide／新A／C同窗對照",
+                  "image": "../evidence/experiments/R023/previews/guide-A-C-same-window.png"
+                },
+                {
+                  "id": "R023-inputs",
+                  "label": "實際輸入與新增BODY mask／非結果",
+                  "image": "../evidence/experiments/R023/previews/input-A-C-and-added-mask.png"
+                },
+                {
+                  "id": "R023-target",
+                  "label": "本組主目標／3D輸入，非成品",
+                  "image": "../evidence/experiments/R023/inputs/01-A-isolated-target1024.png"
+                },
+                {
+                  "id": "R023-backgrounds",
+                  "label": "原始alpha三底／未清理",
+                  "image": "../evidence/experiments/R023/previews/A-raw-three-backgrounds.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步工作流程",
+                  "path": "../evidence/experiments/R023/WORKFLOW.md"
+                },
+                {
+                  "label": "凍結契約",
+                  "path": "../evidence/experiments/R023/contracts/trial-v2.json"
+                },
+                {
+                  "label": "實際工具封包",
+                  "path": "../evidence/experiments/R023/attempts/R023-SE-F03-RIGHT-A-A01/tool-packet.json"
+                },
+                {
+                  "label": "真實執行與模型配置",
+                  "path": "../evidence/experiments/R023/attempts/R023-SE-F03-RIGHT-A-A01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "估點與未知",
+                  "path": "../evidence/experiments/R023/reviews/astra-A-observations.json"
+                },
+                {
+                  "label": "投影量測",
+                  "path": "../evidence/experiments/R023/checks/geometry-report.json"
+                },
+                {
+                  "label": "後見刃柄比診斷",
+                  "path": "../evidence/experiments/R023/checks/weapon-ratio-diagnostic.json"
+                }
+              ],
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R023-C",
+      "label": "R023 C · 主目標也加入灰身體",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "REJECTED_SOURCE_NO_COMPOSITE",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R023/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（實際turn配置）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "兩張source、0新正式合成；影像底層未揭露。"
+      },
+      "note": "同一格各一次，C只有主圖新增灰BODY；兩張均退回，沒有新動畫。",
+      "directions": {
+        "SE": {
+          "status": "FAIL_SOURCE_SCALE",
+          "playback_allowed": false,
+          "sequence_label": "單格原始來源／未採用，未製作連播",
+          "note": "此處是失敗來源，沒有新最終人物。",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "過頭準備／完整來源未採用",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R023/attempts/R023-SE-F03-RIGHT-C-A01/raw.png",
+              "source_only": true,
+              "primary_label": "原始完整部件／來源比例失敗，沒有最終合成",
+              "verdict": "FAIL_SOURCE_SCALE",
+              "note": "右手可見形態有支持，臂鏈與柄長仍未過；不縮放raw補救。",
+              "layers": [
+                {
+                  "id": "RIGHT_COMPLETE",
+                  "label": "完整右臂／手／劍原始來源",
+                  "image": "../evidence/experiments/R023/attempts/R023-SE-F03-RIGHT-C-A01/raw.png",
+                  "sha256": "f9d557bf75890af9bb02ff50f87f2c181f2625f282ea0672d957f2944d8c940a"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R023-pair",
+                  "label": "Guide／新A／C同窗對照",
+                  "image": "../evidence/experiments/R023/previews/guide-A-C-same-window.png"
+                },
+                {
+                  "id": "R023-inputs",
+                  "label": "實際輸入與新增BODY mask／非結果",
+                  "image": "../evidence/experiments/R023/previews/input-A-C-and-added-mask.png"
+                },
+                {
+                  "id": "R023-target",
+                  "label": "本組主目標／3D輸入，非成品",
+                  "image": "../evidence/experiments/R023/inputs/01-C-target-with-body1024.png"
+                },
+                {
+                  "id": "R023-backgrounds",
+                  "label": "原始alpha三底／未清理",
+                  "image": "../evidence/experiments/R023/previews/C-raw-three-backgrounds.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步工作流程",
+                  "path": "../evidence/experiments/R023/WORKFLOW.md"
+                },
+                {
+                  "label": "凍結契約",
+                  "path": "../evidence/experiments/R023/contracts/trial-v2.json"
+                },
+                {
+                  "label": "實際工具封包",
+                  "path": "../evidence/experiments/R023/attempts/R023-SE-F03-RIGHT-C-A01/tool-packet.json"
+                },
+                {
+                  "label": "真實執行與模型配置",
+                  "path": "../evidence/experiments/R023/attempts/R023-SE-F03-RIGHT-C-A01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "估點與未知",
+                  "path": "../evidence/experiments/R023/reviews/astra-C-observations.json"
+                },
+                {
+                  "label": "投影量測",
+                  "path": "../evidence/experiments/R023/checks/geometry-report.json"
+                },
+                {
+                  "label": "後見刃柄比診斷",
+                  "path": "../evidence/experiments/R023/checks/weapon-ratio-diagnostic.json"
+                }
+              ],
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R024-A",
+      "label": "R024 A · 圖三原尺寸控制",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "REJECTED_SOURCE_NO_COMPOSITE",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R024/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（實際turn配置）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "兩張source、0新正式合成；影像底層未揭露。"
+      },
+      "note": "同一格各一次，只改圖三前景倍率及伴隨細節變化；兩張均退回，沒有新動畫。",
+      "directions": {
+        "SE": {
+          "status": "FAIL_SOURCE_SCALE",
+          "playback_allowed": false,
+          "sequence_label": "單格原始來源／未採用，未製作連播",
+          "note": "此處是失敗來源，沒有新最終人物。",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "過頭準備／完整來源未採用",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R024/attempts/R024-SE-F03-RIGHT-A-A01/raw.png",
+              "source_only": true,
+              "primary_label": "原始完整部件／來源比例失敗，沒有最終合成",
+              "verdict": "FAIL_SOURCE_SCALE",
+              "note": "右手可見形態有支持，臂鏈與柄長仍未過；不縮放raw補救。",
+              "layers": [
+                {
+                  "id": "RIGHT_COMPLETE",
+                  "label": "完整右臂／手／劍原始來源",
+                  "image": "../evidence/experiments/R024/attempts/R024-SE-F03-RIGHT-A-A01/raw.png",
+                  "sha256": "b1e2112f58fffaaf3ed1335ada0d4bd8e7fd4bc9b0eefb98bfde71d30db81172"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R024-pair",
+                  "label": "Guide／新A／D同窗對照",
+                  "image": "../evidence/experiments/R024/previews/guide-A-D-same-window.png"
+                },
+                {
+                  "id": "R024-ref3",
+                  "label": "實際圖三呈現尺寸／非結果",
+                  "image": "../evidence/experiments/R024/previews/ref3-A-D-same-canvas.png"
+                },
+                {
+                  "id": "R024-target",
+                  "label": "本組主目標／3D輸入，非成品",
+                  "image": "../evidence/experiments/R024/inputs/01-RIGHT-target1024.png"
+                },
+                {
+                  "id": "R024-backgrounds",
+                  "label": "原始alpha三底／未清理",
+                  "image": "../evidence/experiments/R024/previews/A-raw-three-backgrounds.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步工作流程",
+                  "path": "../evidence/experiments/R024/WORKFLOW.md"
+                },
+                {
+                  "label": "凍結契約",
+                  "path": "../evidence/experiments/R024/contracts/trial-v1.json"
+                },
+                {
+                  "label": "實際工具封包",
+                  "path": "../evidence/experiments/R024/attempts/R024-SE-F03-RIGHT-A-A01/tool-packet.json"
+                },
+                {
+                  "label": "真實執行與模型配置",
+                  "path": "../evidence/experiments/R024/attempts/R024-SE-F03-RIGHT-A-A01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "估點與未知",
+                  "path": "../evidence/experiments/R024/reviews/astra-A-observations.json"
+                },
+                {
+                  "label": "投影量測",
+                  "path": "../evidence/experiments/R024/checks/geometry-report.json"
+                },
+                {
+                  "label": "事前刃柄比診斷",
+                  "path": "../evidence/experiments/R024/checks/weapon-ratio-diagnostic.json"
+                }
+              ],
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R024-D",
+      "label": "R024 D · 圖三整張縮至一半",
+      "artifact_kind": "MODEL_COMPONENT_SOURCE",
+      "status": "REJECTED_SOURCE_NO_COMPOSITE",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R024/WORKFLOW.md",
+      "models": {
+        "orchestrator": "gpt-6-luna（實際turn配置）",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "兩張source、0新正式合成；影像底層未揭露。"
+      },
+      "note": "同一格各一次，只改圖三前景倍率及伴隨細節變化；兩張均退回，沒有新動畫。",
+      "directions": {
+        "SE": {
+          "status": "FAIL_SOURCE_SCALE",
+          "playback_allowed": false,
+          "sequence_label": "單格原始來源／未採用，未製作連播",
+          "note": "此處是失敗來源，沒有新最終人物。",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "過頭準備／完整來源未採用",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R024/attempts/R024-SE-F03-RIGHT-D-A01/raw.png",
+              "source_only": true,
+              "primary_label": "原始完整部件／來源比例失敗，沒有最終合成",
+              "verdict": "FAIL_SOURCE_SCALE",
+              "note": "右手可見形態有支持，臂鏈與柄長仍未過；不縮放raw補救。",
+              "layers": [
+                {
+                  "id": "RIGHT_COMPLETE",
+                  "label": "完整右臂／手／劍原始來源",
+                  "image": "../evidence/experiments/R024/attempts/R024-SE-F03-RIGHT-D-A01/raw.png",
+                  "sha256": "85f3efff18b1c46fefaa40bfc16291e03a327761ef160844f8c61113c60db51f"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R024-pair",
+                  "label": "Guide／新A／D同窗對照",
+                  "image": "../evidence/experiments/R024/previews/guide-A-D-same-window.png"
+                },
+                {
+                  "id": "R024-ref3",
+                  "label": "實際圖三呈現尺寸／非結果",
+                  "image": "../evidence/experiments/R024/previews/ref3-A-D-same-canvas.png"
+                },
+                {
+                  "id": "R024-target",
+                  "label": "本組主目標／3D輸入，非成品",
+                  "image": "../evidence/experiments/R024/inputs/01-RIGHT-target1024.png"
+                },
+                {
+                  "id": "R024-backgrounds",
+                  "label": "原始alpha三底／未清理",
+                  "image": "../evidence/experiments/R024/previews/D-raw-three-backgrounds.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "逐步工作流程",
+                  "path": "../evidence/experiments/R024/WORKFLOW.md"
+                },
+                {
+                  "label": "凍結契約",
+                  "path": "../evidence/experiments/R024/contracts/trial-v1.json"
+                },
+                {
+                  "label": "實際工具封包",
+                  "path": "../evidence/experiments/R024/attempts/R024-SE-F03-RIGHT-D-A01/tool-packet.json"
+                },
+                {
+                  "label": "真實執行與模型配置",
+                  "path": "../evidence/experiments/R024/attempts/R024-SE-F03-RIGHT-D-A01/selected-execution-evidence.json"
+                },
+                {
+                  "label": "估點與未知",
+                  "path": "../evidence/experiments/R024/reviews/astra-D-observations.json"
+                },
+                {
+                  "label": "投影量測",
+                  "path": "../evidence/experiments/R024/checks/geometry-report.json"
+                },
+                {
+                  "label": "事前刃柄比診斷",
+                  "path": "../evidence/experiments/R024/checks/weapon-ratio-diagnostic.json"
+                }
+              ],
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              }
+            }
+          ]
+        }
+      }
     }
   ],
   "review_readiness": {

@@ -45,3 +45,6 @@ METHOD0.17新增警示定位解讀，R017保留四格實圖、人工已知答案
 R018～R021的固定來源對照與局部材質候選均未取代A，方法0.18管理病灶覆蓋、造型與當次配方的真實hash/read-list。L035將四輪合成一篇案例；凍結的renderer版本存evidence/publications/shared-renderers/<sha>.js，current render.js仍是唯一維護來源，快照不是另一份可編輯規格。
 
 R022新增完整持劍臂的上下文對照，2call／2raw、兩組來源退回。METHOD0.19管代理點語義、來源先驗與計算／採用分欄；L036記錄本格結果。viewer的source_only與primary_label只區分來源預覽與最終合成，不授予美術接受；同一catalog仍為入口。角色會話保持原ID，CLI writer衝突改經同一GUI writer恢復；兩個實際imagegen程式與模型配置留在各attempt的selected-execution-evidence.json，不複製整份私人會話。
+
+
+R023／R024保留四張完整來源原圖，全部未採用；METHOD0.20管理輸入呈現、同軸刃柄比例診斷與實際JS loader映射，沒有新美術升格。L037合一篇，系列37篇／222圖、01～06已發布不變；viewer同入口可選R023-A/C與R024-A/D，只顯示單格失敗來源及參考／三底／量測，不冒充新動畫。流程來源77份，凍結輪次C001不回寫。

@@ -1,0 +1,66 @@
+{
+  "id": "R023-OUTCOME",
+  "status": "COMPLETED_REJECTED_SOURCE_PAIR",
+  "method_used": "0.19",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "intervention": "Add gray BODY to primary target outside RIGHT nonzero alpha; same separate BODY reference remains",
+  "image_calls": 2,
+  "raw_images": 2,
+  "groups": {
+    "A": {
+      "calls": 1,
+      "source_verdict": "FAIL_SOURCE_SCALE"
+    },
+    "C": {
+      "calls": 1,
+      "source_verdict": "FAIL_SOURCE_SCALE"
+    }
+  },
+  "automatic_retries": 0,
+  "transport_failures_before_model": 0,
+  "trace_parser_corrections": 1,
+  "complete_component_candidates": 2,
+  "component_endpoints_visible": 2,
+  "AI_RIGHT_supported": 2,
+  "source_geometry_pass": 0,
+  "source_geometry_fail": 2,
+  "extra_BODY_or_other_parts_visible": 0,
+  "new_final_character_frames": 0,
+  "new_masks": 0,
+  "new_animations": 0,
+  "owner_reviewed": 0,
+  "owner_accepted": 0,
+  "owner_acceptance": "NOT_REVIEWED",
+  "selection": "REJECT_A_AND_C_KEEP_EXISTING_BASELINE",
+  "lengths_normalized1024": {
+    "A": {
+      "shoulder_to_elbow_proxy": 92.11520345153716,
+      "elbow_to_grip_proxy": 128.67945398878757,
+      "pommel_guard": 89.52712826432999,
+      "guard_tip": 187.3671103766867
+    },
+    "C": {
+      "shoulder_to_elbow_proxy": 109.32510113229897,
+      "elbow_to_grip_proxy": 140.63038296914775,
+      "pommel_guard": 98.43175473193915,
+      "guard_tip": 213.5105450487864
+    }
+  },
+  "pair_result": "C arm-chain/hilt errors larger in these two outputs; both fail necessary gates. No general causal estimate.",
+  "posthoc_diagnostic": "Straight rigid weapon blade/hilt ratio around2.1 versus guide4.67; common uniform perspective shortening cannot alone explain difference. Not a new gate or independent evidence.",
+  "model_info": {
+    "configured_role_model": "gpt-6-luna",
+    "provider_returned_model": null,
+    "backing_image_model": null
+  },
+  "journal_assessment": "New ratio/presentation question identified; group with next controlled presentation trial before writing another article, avoid repeating L036",
+  "next_priority": "Fresh control vs smaller same-content grip-reference foreground, same canvas/background, all other inputs unchanged. NOT_RUN.",
+  "limits": [
+    "One new output per group, same persistent role, not blinded",
+    "Point estimates and radial uncertainty from AI review, not biological bone truth",
+    "Wrist target/3D reachability UNKNOWN",
+    "No new accepted final character or eight-direction art validation"
+  ]
+}

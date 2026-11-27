@@ -1,0 +1,68 @@
+{
+  "id": "R024-OUTCOME",
+  "status": "COMPLETED_REJECTED_SOURCE_PAIR",
+  "method_used": "0.19",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "intervention": "Same full grip reference3 at1x versus0.5x on equal transparent canvas; effective detail necessarily changes",
+  "image_calls": 2,
+  "raw_images": 2,
+  "automatic_retries": 0,
+  "transport_failures_before_model": 0,
+  "groups": {
+    "A": {
+      "calls": 1,
+      "source_verdict": "FAIL_SOURCE_SCALE"
+    },
+    "D": {
+      "calls": 1,
+      "source_verdict": "FAIL_SOURCE_SCALE"
+    }
+  },
+  "complete_component_candidates": 2,
+  "AI_RIGHT_supported": 2,
+  "source_geometry_pass": 0,
+  "source_geometry_fail": 2,
+  "program_geometry_problem_images": 2,
+  "AI_visual_problem_images": 2,
+  "extra_BODY_or_other_parts_visible": 0,
+  "input_preparation_masks": 1,
+  "new_formal_output_masks": 0,
+  "new_final_character_frames": 0,
+  "new_animations": 0,
+  "owner_reviewed": 0,
+  "owner_accepted": 0,
+  "owner_acceptance": "NOT_REVIEWED",
+  "selection": "REJECT_A_AND_D_KEEP_EXISTING_BASELINE",
+  "lengths_normalized1024": {
+    "A": {
+      "shoulder_to_elbow_proxy": 111.51719529950246,
+      "elbow_to_grip_proxy": 158.91108593924443,
+      "pommel_guard": 105.43778429962761,
+      "guard_tip": 291.9283969583991
+    },
+    "D": {
+      "shoulder_to_elbow_proxy": 96.85423159973924,
+      "elbow_to_grip_proxy": 140.5659254288828,
+      "pommel_guard": 83.69119647034522,
+      "guard_tip": 225.7800080458859
+    }
+  },
+  "pair_result": "D four absolute lengths closer than fresh A, all four estimated intervals still fail15pct gate; no stable causal estimate",
+  "ratio_diagnostic": "Blade/hilt A2.77 D2.70 versus guide4.67; shared endpoints, not independent evidence or new gate",
+  "model_info": {
+    "configured_role_model": "gpt-6-luna",
+    "provider_returned_model": null,
+    "backing_image_model": null
+  },
+  "journal_assessment": "Combine R023/R024 into one new diagnostic/presentation article rather than duplicate L036",
+  "next_priority": "Predeclared input viewport or source grouping trial only after independent review; no automatic further calls",
+  "limits": [
+    "One new image per group, same persistent role, expected pose seen, not blinded or independent",
+    "Ref3 downsampling changes effective finger detail; hidden provider preprocessing UNKNOWN",
+    "AI image proxy points and estimated radial uncertainty, not statistical intervals or biological bone truth",
+    "True wrist target, finger contact and3D reachability UNKNOWN",
+    "No new accepted full character or eight-direction art validation"
+  ]
+}

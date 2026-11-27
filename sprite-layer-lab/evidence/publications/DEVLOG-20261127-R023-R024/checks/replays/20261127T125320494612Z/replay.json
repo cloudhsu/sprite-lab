@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "new_image_calls": 0,
+  "scope": "Stored raw diagnostics, not stochastic generation or new composition",
+  "original_sources_written": false,
+  "driver_sha256": "967114684b30545fe778a1c1d2f325ab555ef8cfa79836a39ddde3c23ec3566f",
+  "rounds": [
+    {
+      "round": "R023",
+      "runs": [
+        {
+          "script": "analyze_pair.py",
+          "script_sha256": "58f93b7ab2a9864e4ee05a323a7ddd9a9fd43d8e5ac00e9ed5d06ab5b6155fb3",
+          "exit_code": 0
+        },
+        {
+          "script": "measure_geometry.py",
+          "script_sha256": "204e86c3ce453d1b20912f0e395e760bd971015757b9a95949d46193de5e12ae",
+          "exit_code": 0
+        }
+      ],
+      "isolated_runtime_directory": "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\runtime\\REPLAY-R023-20261127T125320494612Z",
+      "runtime_path_verified": true,
+      "exact_recomputed_outputs": [
+        {
+          "path": "checks/raw-pixel-report.json",
+          "sha256": "dc3ac5a80f30f005bd5edc45d7a0515b03a0fdbcacbdd4090e60c78b93adc71a",
+          "exact_bytes": true
+        },
+        {
+          "path": "checks/geometry-report.json",
+          "sha256": "d07b0a6b61f443d12f664fa7a4152ba0d47990a96eb1b155123c17594eb18702",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/guide-A-C-raw.png",
+          "sha256": "60b800309737cf6cf96a51de65ceee9ee58f4314b1d83dd95bdf833b56fa05fc",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/A-raw-three-backgrounds.png",
+          "sha256": "c9668d5c21b91d515e4a802249bd141706ead2c0a75390c037af25c119d0d00b",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/C-raw-three-backgrounds.png",
+          "sha256": "6ae1027499f24af4f509f0c43179e486e22f247c0dfe86d6aa704f453e7f7e56",
+          "exact_bytes": true
+        }
+      ]
+    },
+    {
+      "round": "R024",
+      "runs": [
+        {
+          "script": "analyze_pair.py",
+          "script_sha256": "46a20d497981956543faac540b95320686235a1711088e6c918e36797f73c72d",
+          "exit_code": 0
+        },
+        {
+          "script": "measure_geometry.py",
+          "script_sha256": "774b473986020e6678f13ad5a450f93312e9c21486261d86cd44adb3f96d7e51",
+          "exit_code": 0
+        }
+      ],
+      "isolated_runtime_directory": "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\runtime\\REPLAY-R024-20261127T125320494612Z",
+      "runtime_path_verified": true,
+      "exact_recomputed_outputs": [
+        {
+          "path": "checks/raw-pixel-report.json",
+          "sha256": "1f96170924bc5af8ba6f326b3edd067fd097647c0a37789348c10d487c766ed9",
+          "exact_bytes": true
+        },
+        {
+          "path": "checks/geometry-report.json",
+          "sha256": "8dbe56db1f3733cb81f322d0f831f769781920f10875252a4c27ba59593e3e0a",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/guide-A-D-raw.png",
+          "sha256": "296c327d57a5d178ff24b585c31f80585a0c111185ff4725d93bf97b03e5b813",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/A-raw-three-backgrounds.png",
+          "sha256": "04de7a93ef6c8aad3527ed8ab720208d252723ee14b69d70ce89b4631520b6a8",
+          "exact_bytes": true
+        },
+        {
+          "path": "previews/D-raw-three-backgrounds.png",
+          "sha256": "1cf2f0296649683632d5b3e6a711cb8caebaae970630b4013f48b5653ad8a031",
+          "exact_bytes": true
+        }
+      ]
+    }
+  ],
+  "dependencies": "Same local Python/Pillow/numpy and Windows font; not hermetic cross-platform build"
+}

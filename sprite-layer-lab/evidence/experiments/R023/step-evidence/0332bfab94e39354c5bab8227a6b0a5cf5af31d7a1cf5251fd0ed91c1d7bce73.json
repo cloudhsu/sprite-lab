@@ -1,0 +1,116 @@
+{
+  "id": "R023-PRIMARY-CONTEXT-v2",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.19",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "purpose": "Test additional same-coordinate neutral BODY context inside primary complete-RIGHT target while separate BODY reference remains constant",
+  "groups": {
+    "A": "New control call: same4 R022B reference bytes",
+    "C": "New treatment call: only primary image1 gains gray BODY outside original RIGHT support"
+  },
+  "changed_factor": "Image1 additional primary gray BODY context; not pure spatial packing because separate reference4 remains",
+  "fixed": [
+    "camera/pose/native1024canvas",
+    "original nonzero RIGHT RGBA pixels in target1",
+    "reference2/3/4 bytes and order",
+    "same common prompt core",
+    "completeRIGHTarm/hand/sword output grouping",
+    "same style/transparency request",
+    "no raw cleanup before comparison",
+    "same existing Luna session/model pin",
+    "one image call per new group, no retry"
+  ],
+  "budgets": {
+    "image_calls_per_group": 1,
+    "total_image_calls": 2,
+    "automatic_retries": 0
+  },
+  "execution_order": [
+    "A",
+    "C"
+  ],
+  "same_executor_history": "Same persistent Luna; no independent/blinded sessions. Repeated4thBODY info in C is part of intervention. Keep actual packets; never use A raw as C reference.",
+  "geometry": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "native_conversion": "output_norm_x=raw_x*1024/raw_width; y same ratio, square only; no bbox-based recenter or bone fit",
+    "target_points": {
+      "Rshoulder": [
+        451.03,
+        466.59
+      ],
+      "Relbow": [
+        449.17,
+        417.07
+      ],
+      "guard": [
+        475.54,
+        341.07
+      ],
+      "tip": [
+        428.03,
+        161.02
+      ],
+      "pommel": [
+        485.72,
+        379.65
+      ],
+      "grip_axis_proxy": [
+        480.17,
+        358.61
+      ]
+    },
+    "projected_lengths": {
+      "guard_tip": 186.2127884974606,
+      "pommel_guard": 39.900486212576396,
+      "elbow_to_grip_proxy": 66.17077602688363,
+      "shoulder_to_elbow_proxy": 49.55491902929515
+    },
+    "hand_proxy_anatomy": "NOT_CERTIFIED; no thumb/phalanx truth inferred from block",
+    "actual_image_observations": "NOT_RUN",
+    "anatomical_wrist_target": null
+  },
+  "measurement_policy": "Observe raw first. Mark sleeve root, elbow bend, actual wrist mouth, palm center, grip-axis proxy between pommel/guard, guard/tip/pommel separately. Guide Rwrist is grip-axis proxy, not biological wrist. Actual wrist mouth and forearm bone length have no target truth: UNKNOWN, excluded from 12px/15% gates. Sleeve/elbow proxies carry visual uncertainty.",
+  "raw_evaluation": {
+    "scale_lengths": "Record normalized shoulder-to-elbow proxy, elbow-to-grip-axis proxy and sword extents vs guide; no fit. Do not call elbow-to-grip a forearm length.",
+    "location": "separate global offset from shape/length residual",
+    "ownership": "RIGHT hand thumb/palm/finger-wrap must be observable; UNKNOWN not full pass",
+    "parts": "full arm and full straight sword; no body or missing endpoints",
+    "alpha": "retain raw alpha and expose whether truly transparent; no color-key step differs between groups"
+  },
+  "registration": "Only whole-component sleeve-root translation for diagnostic preview after raw measurements; elbow/grip proxy/guard/tip held out. Actual wrist mouth independent observation with no guide truth. No scaling/mirror/rotation/warp.",
+  "compositing": "Only candidate with necessary source checks supported may proceed to fixed-coordinate same-body composition; body/left hand/legs remain original; no guide RGB in final.",
+  "criteria": {
+    "position_tolerance_norm1024_px": 12,
+    "projected_length_relative_tolerance": 0.15,
+    "hilt_blade_collinearity_norm1024_px": 3,
+    "reason": "Exploratory guide-following thresholds fixed before returns; style/handedness/motion remain separately reviewed; not universal asset standards.",
+    "scope": "Projected guide proxy and weapon measurements only; no anatomical wrist/forearm target, no wrist anatomy PASS from proxy."
+  },
+  "stop": [
+    "tool missing or no exact-call mapping",
+    "one allotted call exhausted per group",
+    "missing shoulder/swordtip or body rendered in component",
+    "clear wrong hand",
+    "requires mirror/stretch/rescale to look correct",
+    "do not extend to64from n=1pair",
+    "extra head/torso/shoulder armor/second hand in source output",
+    "sleeve root merged into gray context and cannot be located independently"
+  ],
+  "transport": "Same existing GUI Luna writer via codex_tui; no known-conflicting CLI resume attempt or new session",
+  "input_difference_receipt": "checks/input-pixel-report.json",
+  "parent_geometry_contract": {
+    "path": "evidence/experiments/R022/contracts/trial-v2.json",
+    "sha256": "b4858851f13edeaad66348dee373de09dd93a1d6a264242c770ad0c9b30fc3cd"
+  },
+  "historical_comparator": "R022B is historical, not the new control output",
+  "owner_acceptance": "NOT_REVIEWED",
+  "backing_image_model": null,
+  "supersedes": "contracts/trial-v1.json (local R023 draft, never submitted)",
+  "amendment_reason": "Remove stale parent revision fields and contradictory first3-fixed clause; only refs2/3/4 fixed while ref1 adds gray BODY",
+  "recorded_at_utc": "2026-11-27T11:31:47.454113+00:00"
+}

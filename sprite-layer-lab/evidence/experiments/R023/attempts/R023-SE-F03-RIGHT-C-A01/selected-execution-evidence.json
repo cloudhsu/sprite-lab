@@ -1,0 +1,38 @@
+{
+  "id": "R023-C-SELECTED-EXECUTION",
+  "source_trace": "C:\\Users\\cloud_hsu\\.codex\\sessions\\2026\\11\\18\\rollout-2026-11-18T10-31-30-01a1ec7e-b958-7c41-a61c-63f19eba1669.jsonl",
+  "scope": "Only explicit R023 turn context and its single generation orchestration; no full session/base64 copy",
+  "turn_context": {
+    "turn_id": "01a21cd6-8f1d-7e23-8e34-1bb394de1cf4",
+    "cwd": "D:\\Cloud\\image_test\\sprite-layer-lab",
+    "model": "gpt-6-luna",
+    "model_provider_id": null
+  },
+  "calls": [
+    {
+      "timestamp": "2026-11-27T11:50:43.017Z",
+      "call_id": "call_066e7df26a7942288ef1cba124424820",
+      "code": "// @exec: {\"yield_time_ms\": 120000, \"max_output_tokens\": 600}\nconst scriptPath = String.raw`D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R023\\attempts\\R023-SE-F03-RIGHT-C-A01\\function-call.js`;\nconst read = await tools.exec_command({\n  cmd: `python -c \"from pathlib import Path; print(Path(r'${scriptPath}').read_text(encoding='utf-8'),end='')\"`,\n  shell: \"C:\\\\Windows\\\\System32\\\\cmd.exe\",\n  login: false,\n  workdir: \"D:\\\\Cloud\\\\sprite-lab\\\\sprite-layer-lab\",\n  yield_time_ms: 10000,\n  max_output_tokens: 3000\n});\nif (read.exit_code !== 0) throw new Error(`function-call.js read failed: ${read.output}`);\nconst AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;\nconst run = new AsyncFunction(\"tools\", \"store\", \"text\", \"generatedImage\", read.output);\nawait run(tools, store, text, generatedImage);\n",
+      "execution_route": "REVIEWED_FILE_LOADER"
+    }
+  ],
+  "output_evidence": {
+    "timestamp": "2026-11-27T11:51:32.976Z",
+    "exact_artifact_name_in_output": true
+  },
+  "executed_script_matches_reviewed_hash": true,
+  "executed_script_sha256": "80fde38fd41c03b2882a8df048d0f04963d3b65b81d194ee0be4088e4e5964d1",
+  "executed_script": "// @exec: {\"yield_time_ms\": 120000, \"max_output_tokens\": 600}\nconst packetPath = String.raw`D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R023\\attempts\\R023-SE-F03-RIGHT-C-A01\\tool-packet.json`;\nconst read = await tools.exec_command({\n  cmd: `python -c \"from pathlib import Path; print(Path(r'${packetPath}').read_text(encoding='utf-8'),end='')\"`,\n  shell: \"C:\\\\Windows\\\\System32\\\\cmd.exe\", login: false,\n  workdir: \"D:\\\\Cloud\\\\sprite-lab\\\\sprite-layer-lab\", yield_time_ms: 10000, max_output_tokens: 6000\n});\nif (read.exit_code !== 0) throw new Error(\"Packet read failed before image call\");\nconst packet = JSON.parse(read.output);\nif (packet.referenced_image_paths.length !== 4 || packet.transparent_background !== true || packet.referenced_image_paths.some(p=>p.endsWith(\"raw.png\"))) {\n  throw new Error(\"Unexpected reference packet; stop before image call\");\n}\nconst result = await tools.image_gen__imagegen(packet);\nstore(\"R023_C_exact_imagegen_result\", result);\ntext(JSON.stringify({output_hint:result.output_hint??null,result_keys:Object.keys(result),ordered_reference_paths:packet.referenced_image_paths,transparent_background:packet.transparent_background}));\ngeneratedImage(result);\n",
+  "actual_packet_equals_authored": true,
+  "packet_json_sha256": "fa66bfb42786b703d734547545a5771c2ceedbc388454be85b80dd0d70434939",
+  "raw_sha256": "f9d557bf75890af9bb02ff50f87f2c181f2625f282ea0672d957f2944d8c940a",
+  "artifact_byte_identity": true,
+  "actual_image_calls": 1,
+  "provider_returned_model": null,
+  "backing_image_model": null,
+  "model_limits": "Configured role model is exposed; image model/provider not attested",
+  "returned_canvas": [
+    1254,
+    1254
+  ]
+}

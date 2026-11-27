@@ -1,0 +1,115 @@
+{
+  "id": "R024-REF3-SCALE-v1",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.19",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "purpose": "Compare original versus half-size full grip reference foreground on the same transparent canvas",
+  "groups": {
+    "A": "Fresh control, original full image3 at1x",
+    "D": "Fresh treatment, same full image3 at0.5x centered on original canvas"
+  },
+  "changed_factor": "Reference3 foreground presentation size and its unavoidable effective-raster-detail change only",
+  "fixed": [
+    "primary RIGHT guide bytes and source geometry",
+    "reference2/4 bytes and all reference order",
+    "common prompt core",
+    "ref3 canvas/background/center/content identity",
+    "completeRIGHTarm/hand/sword output grouping",
+    "camera/phase/native1024request",
+    "unchanged raw before observation",
+    "same existing Luna",
+    "one call per new group"
+  ],
+  "budgets": {
+    "image_calls_per_group": 1,
+    "total_image_calls": 2,
+    "automatic_retries": 0
+  },
+  "execution_order": [
+    "A",
+    "D"
+  ],
+  "same_executor_history": "Same persistent Luna; not blinded or independent. R023A is historical only, new control A required.",
+  "geometry": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "native_conversion": "output_norm_x=raw_x*1024/raw_width; y same ratio, square only; no bbox-based recenter or bone fit",
+    "target_points": {
+      "Rshoulder": [
+        451.03,
+        466.59
+      ],
+      "Relbow": [
+        449.17,
+        417.07
+      ],
+      "guard": [
+        475.54,
+        341.07
+      ],
+      "tip": [
+        428.03,
+        161.02
+      ],
+      "pommel": [
+        485.72,
+        379.65
+      ],
+      "grip_axis_proxy": [
+        480.17,
+        358.61
+      ]
+    },
+    "projected_lengths": {
+      "guard_tip": 186.2127884974606,
+      "pommel_guard": 39.900486212576396,
+      "elbow_to_grip_proxy": 66.17077602688363,
+      "shoulder_to_elbow_proxy": 49.55491902929515
+    },
+    "hand_proxy_anatomy": "NOT_CERTIFIED; no thumb/phalanx truth inferred from block",
+    "actual_image_observations": "NOT_RUN",
+    "anatomical_wrist_target": null
+  },
+  "measurement_policy": "Observe raw first. Mark sleeve root, elbow bend, actual wrist mouth, palm center, grip-axis proxy between pommel/guard, guard/tip/pommel separately. Guide Rwrist is grip-axis proxy, not biological wrist. Actual wrist mouth and forearm bone length have no target truth: UNKNOWN, excluded from 12px/15% gates. Sleeve/elbow proxies carry visual uncertainty.",
+  "raw_evaluation": {
+    "scale_lengths": "Record normalized shoulder-to-elbow proxy, elbow-to-grip-axis proxy and sword extents vs guide; no fit. Do not call elbow-to-grip a forearm length.",
+    "location": "separate global offset from shape/length residual",
+    "ownership": "RIGHT hand thumb/palm/finger-wrap must be observable; UNKNOWN not full pass",
+    "parts": "full arm and full straight sword; no body or missing endpoints",
+    "alpha": "retain raw alpha and expose whether truly transparent; no color-key step differs between groups"
+  },
+  "registration": "Only whole-component sleeve-root translation for diagnostic preview after raw measurements; elbow/grip proxy/guard/tip held out. Actual wrist mouth independent observation with no guide truth. No scaling/mirror/rotation/warp.",
+  "compositing": "Only candidate with necessary source checks supported may proceed to fixed-coordinate same-body composition; body/left hand/legs remain original; no guide RGB in final.",
+  "criteria": {
+    "position_tolerance_norm1024_px": 12,
+    "projected_length_relative_tolerance": 0.15,
+    "hilt_blade_collinearity_norm1024_px": 3,
+    "reason": "Exploratory guide-following thresholds fixed before returns; style/handedness/motion remain separately reviewed; not universal asset standards.",
+    "scope": "Projected guide proxy and weapon measurements only; no anatomical wrist/forearm target, no wrist anatomy PASS from proxy."
+  },
+  "stop": [
+    "tool missing or no exact-call mapping",
+    "one allotted call exhausted per group",
+    "missing shoulder/swordtip or body rendered in component",
+    "clear wrong hand",
+    "requires mirror/stretch/rescale to look correct",
+    "do not extend to64from n=1pair",
+    "extra head/torso/shoulder armor/second hand in source output",
+    "sleeve root merged into gray context and cannot be located independently"
+  ],
+  "reporting_priority": "Blade/hilt ratio diagnostic, absolute projected lengths and RIGHT observable support; no geometry-only adoption if hand becomes UNKNOWN",
+  "ratio_policy": "Preplanned diagnostic, shared endpoints not independent evidence; original individual length/location/axis gates remain authoritative",
+  "transport": "Existing GUI writer via reviewed exact packet loader, no CLI/new role/API fallback",
+  "reference_preparation": "checks/reference-presentation.json",
+  "parent_geometry_contract": {
+    "path": "evidence/experiments/R023/contracts/trial-v2.json",
+    "sha256": "0332bfab94e39354c5bab8227a6b0a5cf5af31d7a1cf5251fd0ed91c1d7bce73"
+  },
+  "owner_acceptance": "NOT_REVIEWED",
+  "backing_image_model": null,
+  "recorded_at_utc": "2026-11-27T12:10:31.425811+00:00"
+}

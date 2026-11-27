@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T11:20:05.986989+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T12:49:56.478783+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1717,6 +1717,28 @@
 - F03／compose：STOPPED、FAIL。Stop formal masks, registered layer pixels and final character composition
 - F03／design：DONE、PASS。Adopt measurement/provenance safeguards in METHOD0.19 and retain L036 as reviewed draft
 - CLIP／archive：DONE、REVIEW。Archive two rejected complete source candidates and one reviewed draft
+
+### atk01／SE／R023／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R023/workflow-events.jsonl)
+
+- F03／design：DONE、REVIEW。Freeze a new control and primary-body-context treatment without changing original RIGHT pixels
+- F03／design：DONE、PASS。Bind reviewed A/C exact packets and five tested guards to two fresh allowances
+- F03／generate：DONE、REVIEW。Preserve both exact source artifacts and reviewed-file execution routes
+- F03／frame_review：DONE、FAIL。Review raw native source proportions and right-hand evidence independently
+- F03／compose：STOPPED、FAIL。Stop formal masks and character assembly; keep full raw sources
+- CLIP／archive：DONE、REVIEW。Freeze completed source-context pair and defer duplicate diary until combined-stage assessment
+
+### atk01／SE／R024／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R024/workflow-events.jsonl)
+
+- F03／design：DONE、REVIEW。Freeze full versus half-size grip-reference presentation on identical canvas
+- F03／design：DONE、PASS。Bind exact reference-size A/D packets to two reviewed allowances
+- F03／generate：DONE、REVIEW。Retain two exact raw artifacts from same existing Luna
+- F03／frame_review：DONE、FAIL。Observe raw landmarks before computed interval comparison
+- F03／compose：STOPPED、NOT_APPLICABLE。Do not compose rejected sources
+- CLIP／archive：DONE、REVIEW。Freeze two rejected source candidates with independent source review
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

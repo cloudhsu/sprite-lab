@@ -1,0 +1,77 @@
+{
+  "id": "R023-C-ASTRA-OBSERVATIONS",
+  "source": "existing /root/astra_art_review final response; root transcription",
+  "raw_sha256": "f9d557bf75890af9bb02ff50f87f2c181f2625f282ea0672d957f2944d8c940a",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "coordinate_space": "RAW_NATIVE_1254",
+  "expected_pose_seen": true,
+  "blind_review": false,
+  "observed_points": {
+    "sleeve_root": {
+      "xy": [
+        558,
+        778
+      ],
+      "uncertainty_radius_px": 17
+    },
+    "elbow": {
+      "xy": [
+        526,
+        648
+      ],
+      "uncertainty_radius_px": 10
+    },
+    "wrist_mouth": {
+      "xy": [
+        581,
+        541
+      ],
+      "uncertainty_radius_px": 7
+    },
+    "palm_center": {
+      "xy": [
+        598,
+        494
+      ],
+      "uncertainty_radius_px": 7
+    },
+    "pommel": {
+      "xy": [
+        613,
+        555
+      ],
+      "uncertainty_radius_px": 3
+    },
+    "guard": {
+      "xy": [
+        584,
+        438
+      ],
+      "uncertainty_radius_px": 3
+    },
+    "tip": {
+      "xy": [
+        518,
+        185
+      ],
+      "uncertainty_radius_px": 2
+    }
+  },
+  "handedness": {
+    "status": "RIGHT_SUPPORTED",
+    "confidence": "MODERATE",
+    "basis": "Thumb outside index connects to image-right thenar; opposing fingers wrap handle",
+    "limits": "Thumb straighter, webbing less clear than A; true finger contact, roll and3D reachability UNKNOWN"
+  },
+  "sleeve_root_independently_locatable": true,
+  "extra_body_head_armor_or_hand_visible": false,
+  "completeness": "SUPPORTED_COMPLETE_COMPONENT",
+  "actual_wrist_target": null,
+  "verdict": "FAIL_SOURCE_SCALE",
+  "production_composite_allowed": false,
+  "reason": "Arm chains2.21/2.13x and hilt2.47x; blade point estimate1.147x but interval crosses15%; primary gray-body context did not yield a usable component in this pair",
+  "owner_acceptance": "NOT_REVIEWED"
+}
