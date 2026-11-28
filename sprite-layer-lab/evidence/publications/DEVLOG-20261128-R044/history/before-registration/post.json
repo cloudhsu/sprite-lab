@@ -1,0 +1,95 @@
+{
+  "number": 49,
+  "post_id": "L049",
+  "lab_id": "layer",
+  "series_theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "title": "紫邊在肩甲旁，來源卻在袖座",
+  "folder": "devlogs/L049_紫邊在肩甲旁，來源卻在袖座",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n紫邊在肩甲旁，來源卻在袖座\n\n肩甲下面一直有一小段紫邊。我原本準備修肩甲的透明邊緣，先把圖層拆開看，才發現修補對象選錯了。\n\n銀色肩甲移開後，紫帶還在。沿著那幾個點回查，真正有顏色的是底下的袖座；有些點甚至幾乎不透明。如果只檢查接近透明的邊緣像素，就會漏掉最醒目的那一段紫紅。\n\n這輪由Codex核對各層像素、寫程式重組，Astra獨立看圖。沒有請Luna重新產圖，也沒有動已經接得上的肩根。\n\n我們先鎖住一個很小的範圍：99個像素，只改RGB。顏色從同一片袖座內側的深藍布面取，原有透明度、位置、疊圖順序和其他四層全部保留。正常布面與金屬墨線另設保護點，候選只做一份。\n\n結果在淺底、深藍底和青底的放大對照裡，兩段明顯的紫紅色減弱了。程式讀回也是袖座與最終圖各99點RGB改變，透明度和範圍外都是0差。這是同一次修改，不能相加成198個問題。\n\n但右端仍有一小段偏平的灰紫色帶，深藍底也有微紫。最近的取色點被重複用在幾個像素上，原本的陰影可能被抹平；因此還要看有沒有新增色階或墨線缺口。Astra在這次看的條件下未見新斷口，仍只保留局部候選。\n\n縮到512全身觀看，差異其實很小。我們又把原版和候選放回同一組前後格，保留90、140、65毫秒的節奏，播一次停在末格。三格內容與時長可以驗證，動起來是否閃色還不能只靠程式宣布通過；它也不是完整八格攻擊。\n\n這次最有用的改善，是動手前多做了逐層歸因。看見哪裡不順，先查那個像素究竟由哪一層貢獻，再決定修什麼。紫色從原畫、去背還是其他處理來，現在還不知道，先不替它編原因。\n\n原圖層、99點遮罩、取色座標、兩份合成與短動畫都留著。下一步先看短序列的色邊變化，再決定是否值得處理剩下那段；這一格還沒經我正式接受，其他方向也不能套這份遮罩。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜分圖層生成實驗】\n\n紫邊在肩甲旁，來源卻在袖座\n\n原本想修肩甲的紫邊，移開銀色肩甲才發現紫帶仍在，來源其實是底下袖座；部分像素幾乎不透明。Codex逐層核對和合成，Astra獨立看圖，這輪沒有請Luna重產。",
+    "2/3 先鎖99點，只從同一片深藍布面取RGB，透明度、座標、疊序和其他四層不動。三底放大對照的兩段紫紅減弱；程式核對alpha與範圍外0差。右端仍有短灰紫和平色，512全身差異很小，暫留局部候選。",
+    "3/3 原版與候選已放回同一組前後格，90／140／65ms播一次。三格內容和時長驗證不等於動起來無閃色，也不是完整八格攻擊。原圖、遮罩、取色表與合成都保留；下一步先看短序列，我還沒正式接受。先查像素來自哪一層，再修那一層。 #精靈圖"
+  ],
+  "status": "draft",
+  "production": "COPY_READY_IMAGES_PENDING",
+  "published_platforms": [],
+  "images": [],
+  "concept": "layers",
+  "source_job": "evidence/publications/DEVLOG-20261128-R044",
+  "publication_authority": "../evidence/publications/DEVLOG-20261126/publication-status.json",
+  "problem": "銀色肩甲拿掉，下面的紫帶為什麼還在？",
+  "change": "先逐層找來源，再只改袖座99點RGB。",
+  "remaining": "短灰紫帶仍在，512 全身差異很小；實際播放是否閃色仍待目視。",
+  "problem_remaining": "alpha不變，只證明沒有切邊；美術效果要另看。",
+  "steps": [
+    [
+      "先查來源層",
+      "移開頂層，紫帶仍在袖座下弧。"
+    ],
+    [
+      "鎖99點再動手",
+      "同布面取RGB，保護alpha與其他四層。"
+    ],
+    [
+      "三底與短序列",
+      "看殘色、新色階；三格不是完整攻擊。"
+    ]
+  ],
+  "lesson": [
+    "先核對實際貢獻的圖層。",
+    "高alpha像素也可能有可見色邊。",
+    "保留輪廓後，仍要檢查新色階。"
+  ],
+  "evidence": [
+    {
+      "path": "evidence/publications/DEVLOG-20261128-R044/assets/source-attribution-8x.png",
+      "kind": "ACTUAL_SOURCE_OR_RGB_CONTRAST_DIAGNOSTIC"
+    }
+  ],
+  "problem_evidence_caption": "實際同窗分層：右上移開銀色肩甲，紫帶仍在；下方是袖座與肩甲單層。",
+  "cover_evidence": {
+    "path": "evidence/publications/DEVLOG-20261128-R044/assets/edge-pair-8x-teal.png",
+    "kind": "ACTUAL_SOURCE_OR_RGB_CONTRAST_DIAGNOSTIC"
+  },
+  "cover_caption": "同一原生座標窗放大8倍；左原色、右99點RGB候選。",
+  "cover_kind": "真實圖層對照／局部候選",
+  "pair_evidence": [
+    {
+      "path": "evidence/publications/DEVLOG-20261128-R044/assets/CONTROL-same-window8x.png",
+      "kind": "ACTUAL_SOURCE_OR_RGB_CONTRAST_DIAGNOSTIC"
+    },
+    {
+      "path": "evidence/publications/DEVLOG-20261128-R044/assets/RGB-B-same-window8x.png",
+      "kind": "ACTUAL_SOURCE_OR_RGB_CONTRAST_DIAGNOSTIC"
+    }
+  ],
+  "pair_labels": [
+    "原色／袖座紫帶",
+    "99點RGB／仍有殘色"
+  ],
+  "comparison_caption": "兩段紫紅減弱；不是全部消失。透明度與輪廓完全保留，不能當整格接受。",
+  "flow_evidence": {
+    "path": "evidence/publications/DEVLOG-20261128-R044/assets/fullbody-pair-512-teal.png",
+    "kind": "ACTUAL_SOURCE_OR_RGB_CONTRAST_DIAGNOSTIC"
+  },
+  "flow_caption": "相同512全身尺度，改善很小；肩根與動作沒有改。",
+  "result_rows": [
+    [
+      "來源定位",
+      "主要在袖座，部分近不透明。"
+    ],
+    [
+      "實際修改",
+      "99點RGB；alpha與範圍外0差。"
+    ],
+    [
+      "局部結果",
+      "三底紫紅減弱，仍有灰紫／平色。"
+    ],
+    [
+      "動作／接受",
+      "兩條三格診斷；作者尚未驗收。"
+    ]
+  ]
+}

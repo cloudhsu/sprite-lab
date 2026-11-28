@@ -1,0 +1,61 @@
+{
+  "id": "R044-ADDITIONAL-THREE-EXPOSURE-DIAGNOSTIC",
+  "status": "FROZEN_TRIAL",
+  "registered_before_sequence_export": true,
+  "base_trial_sha256": "1aa504f5bd558f0dd5538373aaf68caa735fb3cf4e4b5d43f1ae326330e03b3d",
+  "candidate_count_unchanged": 1,
+  "reason": "Astra local review suggests temporal check; no second RGB edit.",
+  "common_neighbors": [
+    {
+      "source": "evidence/experiments/R038/inputs/F02-common.png",
+      "copy": "inputs/F02-common.png",
+      "sha256": "17feb74077a56aa4b0988829707d3bf99ff7b35353c51320e31cd66985b5b1a6"
+    },
+    {
+      "source": "evidence/experiments/R038/inputs/F02-common.json",
+      "copy": "inputs/F02-common.json",
+      "sha256": "0561790278061d0b9a259255e68febf029f890866f98dbc3bcc26f687040c4c5"
+    },
+    {
+      "source": "evidence/experiments/R038/inputs/F04-common.png",
+      "copy": "inputs/F04-common.png",
+      "sha256": "88bc7d0d9b0560889009523d1fb90a08d67b12229e0676bfa9b6ed53e77b759f"
+    },
+    {
+      "source": "evidence/experiments/R038/inputs/F04-common.json",
+      "copy": "inputs/F04-common.json",
+      "sha256": "6684d6f0061c0b62c8cdc1fe14f385e5a7a3accd455c84be8e336f4e689cafa7"
+    },
+    {
+      "source": "action-timeline.json",
+      "copy": "inputs/timeline-used.json",
+      "sha256": "7d99b9f04024b0f5c41982559949e2b5a7d85e30cf2520eacb696d355e2c78c7"
+    }
+  ],
+  "middle": [
+    "composites/CONTROL.png",
+    "composites/RGB-B.png"
+  ],
+  "middle_sha256": [
+    "edf8c37a8e8193930ff1802587472c3a3fd76db08a48700e71cca437f85e2f23",
+    "1de6a74b36ee9705a8e95055bbd20c0a6cd2ce9ea2e04e035b0c3b3d92ddede9"
+  ],
+  "durations_ms": [
+    90,
+    140,
+    65
+  ],
+  "mode": "once then holdF04; no wrap scored",
+  "mechanical_criteria": [
+    "Neighbors samebytes",
+    "Only F03 differs,99RGB;allalpha unchanged",
+    "Originalcanvas1254/pivot no local reposition",
+    "APNG threeframe RGBA and timing exact"
+  ],
+  "art_motion": "Record separately; ordered still strips do not establish live perceptual flicker acceptance",
+  "new_calls": 0,
+  "new_sources": 0,
+  "new_candidates": 0,
+  "full_eightframe_attack": false,
+  "owner_acceptance": "NOT_REVIEWED"
+}

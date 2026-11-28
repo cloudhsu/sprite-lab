@@ -1,8 +1,8 @@
 # 分層方法最小試產計畫
 
-文件 ID：DOC-PLAN｜版本：0.31｜狀態：WORKING／單格流程至八方向八格｜日期：2026-11-28（Asia/Taipei）
+文件 ID：DOC-PLAN｜版本：0.32｜狀態：WORKING／單格流程至八方向八格｜日期：2026-11-28（Asia/Taipei）
 用途：安排代表格試驗、atk01八方向及後續全動作製作｜維護：主代理｜審查：Astra｜接受：使用者，尚待審閱｜分類：本機專案工作紀錄
-目前方法來源：[METHOD.md](METHOD.md) 0.30；記錄規則：[GOVERNANCE.md](GOVERNANCE.md) 0.5。各輪生成時的方法快照維持原值，R005使用0.11、R006使用0.12，不回寫為當前方法版本。R005/V004與R006 A/B新否決、生成受控停止、下一個F05完整腕掌導引前置條件，見[審查恢復流程](evidence/experiments/R006/REVIEW_RECOVERY.md)。
+目前方法來源：[METHOD.md](METHOD.md) 0.31；記錄規則：[GOVERNANCE.md](GOVERNANCE.md) 0.5。各輪生成時的方法快照維持原值，R005使用0.11、R006使用0.12，不回寫為當前方法版本。R005/V004與R006 A/B新否決、生成受控停止、下一個F05完整腕掌導引前置條件，見[審查恢復流程](evidence/experiments/R006/REVIEW_RECOVERY.md)。
 
 ## R012補記左右鞋配對（FB-057）
 
@@ -255,3 +255,7 @@ R034控制停止／target未執行；R035已知控制支持計算，但三種前
 ## R043無圖：參照效果無觀測
 
 同前三ref／mask，只換ref4同畫布guide及角色段。142全套通過，guide准用，但一次服務input moderation400/violence未返回圖。R043額度關0，METHOD0.30沿用；新來源品質未知，不寫guide成功／失敗。本輪不新增日誌，保留待稿brief。後續先做既有圖層的透明邊緣與肩臂接合零生成工作，不改本請求繞過審核。既有64候選保留，非新方法八方向驗證。
+
+## R044局部色邊來源歸層
+
+零生成一候選，SOCKET而非PAULDRON造成主要紫帶；99點RGB改善、alpha與mask外0差，仍有灰紫／平色。兩條F02→F03→F04診斷保持90/140/65ms，下一步先獨立看live閃色，尚未整格／八方向採用。R043服務未回圖，參照效果無觀測；不重試或改prompt繞過。METHOD0.31只採來源歸層與RGB/alpha分驗，不推廣本格取色規則。

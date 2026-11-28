@@ -2,7 +2,7 @@
 
 
 
-文件 ID：DOC-METHOD｜版本：0.30｜狀態：WORKING／方法研究持續、使用者正式接受0｜日期：2026-11-28（Asia/Taipei）
+文件 ID：DOC-METHOD｜版本：0.31｜狀態：WORKING／方法研究持續、使用者正式接受0｜日期：2026-11-28（Asia/Taipei）
 
 用途：單格分層方法與八方向八格製作規則｜維護：主代理｜審查：Astra｜接受：使用者，尚待審閱｜分類：本機專案方法草案
 
@@ -610,3 +610,11 @@ R040三個截面與三alpha下，本三格部件寬排序F02>F04>F03，固定網
 範圍檢查須先查原生像素，再查合成座標。固定mask映回native時記像素中心映射、閾值與遮擋例外，原raw不改；不能先做有損縮圖，讓越界點消失。R042v1在0call時被2508→1254單點反例擋下，76綁檔與舊test保留；v2先native再canonical、139全套／8直接控制通過才准一次。實際raw1254兩套同報2630，不當兩次獨立失敗。
 
 候選用新透明畫布及當次來源hash／readlog重組，原BODY像素與slot外RGBA保護。alpha0隱藏RGB若無法由既有alpha-over配方精確表示便拒絕，不能輸出後偷偷補數值。來源模型、傳輸、完整性、風格、幾何、AI去留與使用者接受分欄。R042來源未套用，沒有新正式格／動畫；來源：[流程](evidence/experiments/R042/WORKFLOW.md)、[清底](evidence/experiments/R042/checks/clearance-proof.json)、[原生報告](evidence/experiments/R042/checks/raw-source-report.json)、[退回](evidence/experiments/R042/reviews/astra-source.json)。
+
+## 透明邊緣與可見色邊先作來源歸層（R044）
+
+合成圖某部件附近有色邊時，先按現有來源／座標逐層取RGBA，並以移開疑似頂層的原位診斷確認實際貢獻者。視覺位置不是圖層身份；不要直接修看似相鄰的肩甲，也不由洋紅顏色推定去背方式。R044 SE/F03主要紫帶來自SOCKET，部分alpha近不透明；只檢低alpha會漏掉。
+
+局部修色前固定原圖hash、真正寫入mask、保護點、同材質供色表、單一候選預算與去留條件。色值變更與alpha／輪廓變更分開量測；以相同canvas/pivot/order在新透明畫布重組，證明其他層與mask外RGBA不變。三底與實際縮覽檢查改善之外，也查新色階／平色及輪廓缺口。配方角色FORMAL_AI_ART只指原AI來源，衍生RGB操作須另記，不能暗示正式採用。
+
+R044僅證明一格99點同布面取色減弱局部紫紅；仍有灰紫與平色，512差異小，使用者未接受。99點mask、閾值與最近鄰取色不作跨格通用規則。短序列沿既有90／140／65ms只替換中格；pixel與時長通過不等於live動作接受。[流程](evidence/experiments/R044/WORKFLOW.md)與[統計](evidence/experiments/R044/STATISTICS.md)保留本格限制。

@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-28T01:16:52.516709+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-28T01:54:05.666605+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1957,6 +1957,18 @@
 - F02／generate：DONE、NOT_APPLICABLE。唯一工具請求input moderation400，0回圖，來源品質無觀測，關閉額度
 - F02／frame_review：DONE、UNKNOWN。唯一工具請求input moderation400，0回圖，來源品質無觀測，關閉額度
 - CLIP／archive：DONE、UNKNOWN。唯一工具請求input moderation400，0回圖，來源品質無觀測，關閉額度
+
+### atk01／SE／R044／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R044/workflow-events.jsonl)
+
+- CLIP／design：DONE、PASS。來源歸層後零生成袖座99點RGB對照；兩條三格診斷
+- F03／generate：DONE、NOT_APPLICABLE。來源歸層後零生成袖座99點RGB對照；兩條三格診斷
+- F03／register：DONE、PASS。來源歸層後零生成袖座99點RGB對照；兩條三格診斷
+- F03／compose：DONE、PASS。來源歸層後零生成袖座99點RGB對照；兩條三格診斷
+- F03／frame_review：DONE、REVIEW。來源歸層後零生成袖座99點RGB對照；兩條三格診斷
+- F03／sequence_review：DONE、UNKNOWN。來源歸層後零生成袖座99點RGB對照；兩條三格診斷
+- CLIP／archive：DONE、REVIEW。局部修色候選保留，原圖層與短序列凍結；非完整方向採用
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 
