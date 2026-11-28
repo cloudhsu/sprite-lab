@@ -1,0 +1,14 @@
+{
+  "id": "R042-IMPLEMENTATION-CLARIFICATION-v2",
+  "original_trial": "contracts/trial-v1.json",
+  "changed_artistic_scope": false,
+  "native_extent_gate": "Map fixedslot/root masks to native square canvas via nearestpixelcenters, test every native alpha>=40 before canonicalmapping. Then also require canonicalextent gate.",
+  "reason": "Preflightv1counterexample2508opaqueintruder can vanish in1254NN; no candidate/imagecall yet.",
+  "raw_native_pixels_unchanged": true,
+  "thresholds_masks_references_prompt_budget_unchanged": true,
+  "additional_test": "2508nativepixel0,0 rejected even though canonicalNN reportwouldpass",
+  "historical_sources": "history/preflight-v1/source-crosswalk.json",
+  "new_standard_suite": 139,
+  "direct_new_controls": 8,
+  "image_calls": 0
+}

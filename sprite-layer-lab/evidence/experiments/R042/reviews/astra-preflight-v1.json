@@ -1,0 +1,15 @@
+{
+  "source": "Actual existing /root/astra_art_review preflight response;root transcription",
+  "status": "BLOCKED_NATIVE_DOWNSAMPLE_BEFORE_EXTENT_CHECK",
+  "candidate_sha256": "2f7f44ab4662a8f3a5925a58f30596c9dbfb1f81110a1cfb8d9f9c0673c4e2f5",
+  "bound_files_verified": 76,
+  "external_test_verified": true,
+  "fourrefs_literalprompt_function_guard_hold_verified": true,
+  "findings": 1,
+  "counterexample": "2508x2508 raw opaque pixel at0,0 outside bothmasks can vanish when NEAREST1254 precedes extentgate",
+  "required_fix": "Nativepixel extentgate via mappedfrozen masks before canonical gate, or refuse allnonnativecanvases",
+  "root_choice": "Preserve fullsquarecanvaspolicy; add nativepixel gate, do not narrow to1254only",
+  "core_lineage_amendment_sha256": "f23777d17f32a5ea41d7c25c06e30aea3b720f78bc03d363588b0c98b56ddf55",
+  "image_calls": 0,
+  "R042_allowance_installed": false
+}

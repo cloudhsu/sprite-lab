@@ -1,0 +1,53 @@
+{
+  "job_id": "R042-SE-F02-VISIBLE-BLADE-A01",
+  "actual_tool_packet": {
+    "prompt": "Generate ONE isolated replacement STEEL BLADE for an existing 2D game sprite. Output a real transparent RGBA PNG on the ENTIRE 1254x1254 canvas. The blade is a small part at its ORIGINAL ABSOLUTE POSITION, not an object centered or fitted to the canvas. Leave the rest genuinely transparent. Do not output a character, hand, crossguard, grip, pommel, ground, shadow, text, arrows, colors from masks, or a background.\n\nReference1 is the original F02 white-haired swordsman's pose and ABSOLUTE COORDINATE MASTER. Use only its blade orientation and size: the visible blade base enters the crossguard near pixel (559,533); the tip is near (574,337), with top-left canvas origin. The blade runs almost upward with a small rightward lean, about197 pixels from base to tip. Keep these two locations and this F02 orientation. Do not copy an adjacent frame's angle. Do not move, rotate, recenter, scale-to-fit, crop, or enlarge the blade. The emitted blade should be complete to its base, including the small lower part that will be hidden under the original guard seam.\n\nReference2 is a same-canvas INSTRUCTION MASK, not artwork. White indicates the allowed visible replacement region; black is protected. Root occlusion is intentional: the original guard and its narrow upper seam remain from the old sprite. Make a coherent blade whose base will join naturally behind that existing seam. Do not generate the guard or fingers to solve the join. Keep the tip and two outside edges complete; do not cut the blade against the mask. If a shape cannot fit, preserve the actual shape rather than inventing a straight mask boundary.\n\nReference3 is a nearest-neighbor32x enlargement of an actual8x13 steel sample from the adjacent frame, MATERIAL ONLY: clean light-silver and cool-gray two-face cel shading, clear value division and fine, coherent dark ink. It has no pose, width, anatomy or size authority. Redraw the TWO OUTER EDGES and the blade-face shading together, using slender straight-sword design, consistent neutral lighting, and simple readable two-tone faces. Do not merely recolor the old soft blade interior or preserve its wide blurred ink. Do not hard-copy another frame's measured width. Avoid painterly gradients, broken highlight streaks, extra outlines, glow, motion trails and textured metal.\n\nReference4 is a4x nearest-neighbor crop of the ORIGINAL F02 blade and protected guard for close reading of this pose's entry and outline. It is context, not a new output canvas. Return only the isolated blade in the full original1254x1254 coordinate system, with smooth natural alpha edges, no checkerboard or opaque fill. Exactly one image.",
+    "referenced_image_paths": [
+      "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R042\\inputs\\01-F02-coordinate-master1254.png",
+      "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R042\\inputs\\02-visible-blade-allowed-slot1254.png",
+      "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R042\\inputs\\03-steel-material-only32x.png",
+      "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R042\\inputs\\04-original-F02-blade-guard-context4x.png"
+    ],
+    "transparent_background": true
+  },
+  "actual_submitted_prompt": "Generate ONE isolated replacement STEEL BLADE for an existing 2D game sprite. Output a real transparent RGBA PNG on the ENTIRE 1254x1254 canvas. The blade is a small part at its ORIGINAL ABSOLUTE POSITION, not an object centered or fitted to the canvas. Leave the rest genuinely transparent. Do not output a character, hand, crossguard, grip, pommel, ground, shadow, text, arrows, colors from masks, or a background.\n\nReference1 is the original F02 white-haired swordsman's pose and ABSOLUTE COORDINATE MASTER. Use only its blade orientation and size: the visible blade base enters the crossguard near pixel (559,533); the tip is near (574,337), with top-left canvas origin. The blade runs almost upward with a small rightward lean, about197 pixels from base to tip. Keep these two locations and this F02 orientation. Do not copy an adjacent frame's angle. Do not move, rotate, recenter, scale-to-fit, crop, or enlarge the blade. The emitted blade should be complete to its base, including the small lower part that will be hidden under the original guard seam.\n\nReference2 is a same-canvas INSTRUCTION MASK, not artwork. White indicates the allowed visible replacement region; black is protected. Root occlusion is intentional: the original guard and its narrow upper seam remain from the old sprite. Make a coherent blade whose base will join naturally behind that existing seam. Do not generate the guard or fingers to solve the join. Keep the tip and two outside edges complete; do not cut the blade against the mask. If a shape cannot fit, preserve the actual shape rather than inventing a straight mask boundary.\n\nReference3 is a nearest-neighbor32x enlargement of an actual8x13 steel sample from the adjacent frame, MATERIAL ONLY: clean light-silver and cool-gray two-face cel shading, clear value division and fine, coherent dark ink. It has no pose, width, anatomy or size authority. Redraw the TWO OUTER EDGES and the blade-face shading together, using slender straight-sword design, consistent neutral lighting, and simple readable two-tone faces. Do not merely recolor the old soft blade interior or preserve its wide blurred ink. Do not hard-copy another frame's measured width. Avoid painterly gradients, broken highlight streaks, extra outlines, glow, motion trails and textured metal.\n\nReference4 is a4x nearest-neighbor crop of the ORIGINAL F02 blade and protected guard for close reading of this pose's entry and outline. It is context, not a new output canvas. Return only the isolated blade in the full original1254x1254 coordinate system, with smooth natural alpha edges, no checkerboard or opaque fill. Exactly one image.",
+  "ordered_reference_paths": [
+    "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R042\\inputs\\01-F02-coordinate-master1254.png",
+    "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R042\\inputs\\02-visible-blade-allowed-slot1254.png",
+    "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R042\\inputs\\03-steel-material-only32x.png",
+    "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R042\\inputs\\04-original-F02-blade-guard-context4x.png"
+  ],
+  "transparent_background_requested": true,
+  "tool_call_identity": {
+    "tool": "image_gen.imagegen",
+    "wrapper": "evidence/experiments/R042/attempts/R042-SE-F02-VISIBLE-BLADE-A01/function-call.js",
+    "call_specific_output_hint": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-7f81d1df-962f-484e-b93e-a9c66b613022.png",
+    "result_keys": [
+      "image_url",
+      "output_hint"
+    ]
+  },
+  "raw_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-7f81d1df-962f-484e-b93e-a9c66b613022.png",
+  "raw_destination": "D:\\Cloud\\sprite-lab\\sprite-layer-lab\\evidence\\experiments\\R042\\attempts\\R042-SE-F02-VISIBLE-BLADE-A01\\raw.png",
+  "source_sha256": "b0c11ae9cc4728e4edd143017d03166cb80aca062b4f39a9c54b1368e02e9046",
+  "raw_sha256": "b0c11ae9cc4728e4edd143017d03166cb80aca062b4f39a9c54b1368e02e9046",
+  "byte_copy_identical": true,
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alpha": {
+    "present": true,
+    "extrema": [
+      0,
+      255
+    ],
+    "transparent_pixels_exist": true
+  },
+  "exact_backing_image_model_if_exposed": null,
+  "limits": [
+    "The built-in result exposed a call-specific output_hint and transparent_background=true; no exact backing image model identifier was exposed.",
+    "Dimensions and alpha extrema were read from the exact copied artifact."
+  ]
+}

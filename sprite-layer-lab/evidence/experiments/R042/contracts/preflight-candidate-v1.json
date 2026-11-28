@@ -1,0 +1,337 @@
+{
+  "id": "R042-PREFLIGHT-CANDIDATE-v1",
+  "status": "AWAITING_EXISTING_ASTRA_EXACT_REVIEW",
+  "session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "requested_model": "gpt-6-luna",
+  "job_ids": {
+    "CANDIDATE": "R042-SE-F02-VISIBLE-BLADE-A01"
+  },
+  "budget": {
+    "total_image_calls": 1,
+    "per_job": 1,
+    "automatic_retry": 0
+  },
+  "bound_files": [
+    {
+      "path": "evidence/experiments/R042/activate_trial.py",
+      "sha256": "a9873e3b1b242349e1d0548ddd2b7ab868395907440f5fab356836105ddf43a7"
+    },
+    {
+      "path": "evidence/experiments/R042/analyze_apply.py",
+      "sha256": "5175e89a3b0bc7ae64171415b3e3d0c928ab0656da9097b8058644a3fe9163d5"
+    },
+    {
+      "path": "evidence/experiments/R042/attempts/R042-SE-F02-VISIBLE-BLADE-A01/dispatch-message.json",
+      "sha256": "998bf4bfb6132a4b4c9f2099e7a6df6fdc9223f2cb31ae413aa061f689be25b9"
+    },
+    {
+      "path": "evidence/experiments/R042/attempts/R042-SE-F02-VISIBLE-BLADE-A01/function-call.js",
+      "sha256": "6ba316c07d29f4380616dbe60b7fdf5945743a309de1def32d4acd6581c013b5"
+    },
+    {
+      "path": "evidence/experiments/R042/attempts/R042-SE-F02-VISIBLE-BLADE-A01/inputs.json",
+      "sha256": "1e61d1264ead4f91e7638a0d66e7be1e796020f22d65b4ffee61e600f917e145"
+    },
+    {
+      "path": "evidence/experiments/R042/attempts/R042-SE-F02-VISIBLE-BLADE-A01/prompt.txt",
+      "sha256": "d2e10b31f93011b33e9d3f98cd1022f1e546e077a1affb2af3415db77c2713b0"
+    },
+    {
+      "path": "evidence/experiments/R042/attempts/R042-SE-F02-VISIBLE-BLADE-A01/tool-packet.json",
+      "sha256": "17a5429061d2c139eaa1f166a50a441ce9096b73b1b98dbe375d95758832b462"
+    },
+    {
+      "path": "evidence/experiments/R042/blade_core.py",
+      "sha256": "6844715e799031bd4eed66dd63ba863fe40bec536bee9b5ecc7a837f6caa9e5f"
+    },
+    {
+      "path": "evidence/experiments/R042/build_preflight.py",
+      "sha256": "f7f0c8ee177d23dbf4193c1c59ac0040f0db9a2e902659d4fb0a6d30d1736eb1"
+    },
+    {
+      "path": "evidence/experiments/R042/capture_call.py",
+      "sha256": "ba6bc448f1a598a79a0aa3159bfbe1bced812079898b5d1e3c2fa5e69659fc2c"
+    },
+    {
+      "path": "evidence/experiments/R042/checks/clearance-current-core-replay.json",
+      "sha256": "4111eceef7b3e60c746cdd47f9cdffef71e38bc80cb701317799bbf0b7acc115"
+    },
+    {
+      "path": "evidence/experiments/R042/checks/clearance-proof.json",
+      "sha256": "364a9a31ce8ec965cde2614c9b609ba1d87cfc348b77c8b533e28512ae928ef4"
+    },
+    {
+      "path": "evidence/experiments/R042/checks/input-provenance.json",
+      "sha256": "0a9f009cda6c85070e7f20682ef1b9e681dbccc241ed239690234afe7c03b5be"
+    },
+    {
+      "path": "evidence/experiments/R042/checks/preflight-unit-v1-result.json",
+      "sha256": "7b41b2c602cf13c4f603b6513d362062207db4916bcfdda0b405e692cb2f65a3"
+    },
+    {
+      "path": "evidence/experiments/R042/checks/preflight-unit-v1.stderr.log",
+      "sha256": "a9ce0cfcdb250a6dc1cb990683784b258a6fa99a72e0ccc8c71d215cfa241de8"
+    },
+    {
+      "path": "evidence/experiments/R042/checks/preflight-unit-v1.stdout.log",
+      "sha256": "1350db136e430761569cf40335f7d97649f8ca2a92b5c9dd174731867c7ddbe8"
+    },
+    {
+      "path": "evidence/experiments/R042/checks/stack-reconnaissance.json",
+      "sha256": "e8a2ed0fe7d37c7979d7dc715271f4c8acd00311cfbeda4289802d0d89429eb0"
+    },
+    {
+      "path": "evidence/experiments/R042/checks/transport-lineage.json",
+      "sha256": "b8316ed735f9336db4925e9b25450effa50cc614e205eb613963f32389ce5112"
+    },
+    {
+      "path": "evidence/experiments/R042/checks/turn-classification.json",
+      "sha256": "5c5ce8f21f428ba49dcd30e4437b5deecc28e80add6bbe82d09bdae8ab93de2c"
+    },
+    {
+      "path": "evidence/experiments/R042/close_hold.py",
+      "sha256": "f7d29d6d9dd869e4accac4c468969675a5680477e713a7e15fb2bbd04d5421bf"
+    },
+    {
+      "path": "evidence/experiments/R042/composites/F02-no-blade-diagnostic1254.png",
+      "sha256": "ac2d43a147de5245ad61656d66c0df1d86b103c8f4fd330b062c813fd915a2b5"
+    },
+    {
+      "path": "evidence/experiments/R042/composites/F02-original-blade-reinserted1254.png",
+      "sha256": "17feb74077a56aa4b0988829707d3bf99ff7b35353c51320e31cd66985b5b1a6"
+    },
+    {
+      "path": "evidence/experiments/R042/contracts/clearance-proposal-v1.json",
+      "sha256": "d6fc2a58b5d659f66b3d96564a7942a082b72673078efe71eae2597ca1bd3f5c"
+    },
+    {
+      "path": "evidence/experiments/R042/contracts/trial-v1.json",
+      "sha256": "fe0900a46f697480287ebc897477deb3bac1d2d77ed3476a020ad3f23b02f84e"
+    },
+    {
+      "path": "evidence/experiments/R042/dispatch.py",
+      "sha256": "17375064fc2ca2f7a15ed2bca8582f638c54739ec1155b7f5d0eec1f5237ac3e"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/01-F02-coordinate-master1254.png",
+      "sha256": "17feb74077a56aa4b0988829707d3bf99ff7b35353c51320e31cd66985b5b1a6"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/02-visible-blade-allowed-slot1254.png",
+      "sha256": "b4a9d72594ce3ab562409f220de6b148c54f6129182edb3a52f56d5b30188ec0"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/03-steel-material-only32x.png",
+      "sha256": "d317c98ab64b6ea02699f632e4a7c8843efce8c6d68c9a8a945ca63b0d55791e"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/04-original-F02-blade-guard-context4x.png",
+      "sha256": "53ab7a7e3c96683aa5ca6eb183451730aede3136226ec043072c6b568838c9b9"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/actors-used.snapshot.json",
+      "sha256": "ec1856b7f4604b5734ea74a10ec94e4eeff1a6c29a0a1ea9409596e66547f320"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/ART_BRIEF-used.snapshot.md",
+      "sha256": "c177704564db1eaa5fa2ecf2efb920fd818dc4565b223fd2621eb38cb1d0e6b4"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/camera-used.snapshot.json",
+      "sha256": "4e7753d391c55caa61612e7efc553389812a116206d755b54fdb3e2af3cc342c"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/CURRENT-BODY-old-pauldron-cleared1254.png",
+      "sha256": "b4f6968cd930425e87afac926e633d0a27045519a41ea9a437d82c8b9930d2df"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/CURRENT-NEW-PAULDRON-above-sleeve1254.png",
+      "sha256": "594ca607ed3f23887058cddfbdb506f1ed98b6498d5a63238fc49a0ce6c4d40e"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/CURRENT-ORIGINAL-outside-repair1254.png",
+      "sha256": "8b9d1e715bbb08c2e27e98f036f6c8824fb307eea52205a47749af43aed8da58"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/CURRENT-RIGHT-back1254.png",
+      "sha256": "4e33ce54b04058252529b2cb795b888ce997a07aa97058e710450688cc9a0a05"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/CURRENT-RIGHT-front1254.png",
+      "sha256": "99ebdc927948c913c8a1cccabedb2c52096c39c08d71f077bd1a31a43f698da2"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/CURRENT-SHOULDER-SOCKET-below-sleeve1254.png",
+      "sha256": "4559483bda38f0319255a77938634245aeecd70a8598d4fbc5ebec66759f7351"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/deliberate-root-occlusion1254.png",
+      "sha256": "f3c3577ab55b130992b03293631c9120e58dbcd631b1e979ed3c10e55903b2da"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/F02-complete-RIGHT1254.png",
+      "sha256": "903811f5e0f635476fd927dd5b403620373ba2379c6d929ddd511e8fe5613f17"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/F02-complete-RIGHT512.png",
+      "sha256": "0d41157180af7e9571b9632d5b2d3532cf4d868229d6d83c956ffaa64ee006c3"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/F02-current-recipe.snapshot.json",
+      "sha256": "0561790278061d0b9a259255e68febf029f890866f98dbc3bcc26f687040c4c5"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/F02-mesh.snapshot.json",
+      "sha256": "49c3c99d23f7e4c2cd7bb17b0109d5f05577199a359f6082c8a789e86f888985"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/F02-old-three-layer-final1254.png",
+      "sha256": "bea6838163f564d358df5203a6943818c9343f5993b63e95766530238be307d6"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/F02-original1254.png",
+      "sha256": "17feb74077a56aa4b0988829707d3bf99ff7b35353c51320e31cd66985b5b1a6"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/F02-three-layer-recipe.snapshot.json",
+      "sha256": "7edf4a74f10a5cd6893be1b049b30367dfd4db9fd9c9ec6f45a8997463e07e83"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/F03-current-completeWEAPON1254.png",
+      "sha256": "a5c7ed52d407b6b04c6af9ac878427f187c5324d9cbc25305a0cb39bf273aba9"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/F03-current-final1254.png",
+      "sha256": "edf8c37a8e8193930ff1802587472c3a3fd76db08a48700e71cca437f85e2f23"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/F03-steel-style8x13.png",
+      "sha256": "3ec9dcfe74113622a3c48c47c35683baa21d93f40ab752c851038877026f60ef"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/F04-original1254.png",
+      "sha256": "88bc7d0d9b0560889009523d1fb90a08d67b12229e0676bfa9b6ed53e77b759f"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/hold-before.json",
+      "sha256": "682b927b452a321538a34d65c4ac9fd35b0825d71a41a4d33f18d2ba831eb81f"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/METHOD-used.snapshot.md",
+      "sha256": "9225ab17b51112a56b34d4aef9bb71134a2aa1001d1c21ff4c3057e9a41cd8e3"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/observations-used.snapshot.json",
+      "sha256": "481f6a8a99bca804f0fc8583d9a15fdc4d73a034b96663039275acf9ad0c0765"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/old-blade-removal-mask1254.png",
+      "sha256": "87a2772aa4d1e9bdae80b957c0fc82e042a4e77caef746d0195f837bd19112d7"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/OLD-BODY1254.png",
+      "sha256": "44e9540a2acf110ed7c1fec45e2e68e1996dc00431ea65f6816627f97db12fbb"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/OLD-RIGHT-back1254.png",
+      "sha256": "4e33ce54b04058252529b2cb795b888ce997a07aa97058e710450688cc9a0a05"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/OLD-RIGHT-front1254.png",
+      "sha256": "accfde3b03877a2ec0dd36b463044589dbfb99d1d49710b9e0c8d4b4f018da56"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/projector-used.snapshot.py",
+      "sha256": "8e2766e661d3e28130e74b56fbcb6a4ae7d532a01f294bfbfb7836ea753daf3b"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/R041-C001.snapshot.json",
+      "sha256": "28e4a07550ca4ba1c066cce802416796ddffdf19be5aa5e3365d7577f7c17e21"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/R041-outcome.snapshot.json",
+      "sha256": "3439e8ac7ae083a5c44a38b43070a8bcf7d8abc5995d2589c7d0cafaf1285584"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/R041-review.snapshot.json",
+      "sha256": "aba90ba7c2254547139890cb43ae8b46b1e4087c0f645becc7065719ec129144"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/replacement-slot1254.png",
+      "sha256": "8e52d29a45ca5e3436ba7a708c66b50ccb46fb9b3b4692be9a180a2717e93a64"
+    },
+    {
+      "path": "evidence/experiments/R042/inputs/visible-body-protection1254.png",
+      "sha256": "b1aefd3581cab3f7b9ca670237b08ddbfeb5d44296df3864196b58b910b4142f"
+    },
+    {
+      "path": "evidence/experiments/R042/layers/F02-original-BODY-cleanplate1254.png",
+      "sha256": "17a439736f741efaacdd2b23092b6348765abafd71717f83758ff7d405acc077"
+    },
+    {
+      "path": "evidence/experiments/R042/prepare_clearance.py",
+      "sha256": "e1599ae24d051442c2137200d82cbb27d2281dff906613d89ad051d6399e05f4"
+    },
+    {
+      "path": "evidence/experiments/R042/prepare_inputs.py",
+      "sha256": "20ac3b38aa178e898c6405f9148a8a797fd75da2c0cb491e8349678ee4e925d7"
+    },
+    {
+      "path": "evidence/experiments/R042/prepare_transport.py",
+      "sha256": "a53377669944e93d38708616699ceae83d843ddd6d55e4f29ae962f9170755c0"
+    },
+    {
+      "path": "evidence/experiments/R042/prepare_trial.py",
+      "sha256": "83419be35bd3f5af2fdf87d2ed7ca3b5af120da7a1e89c7acaefcf7ad1c7e514"
+    },
+    {
+      "path": "evidence/experiments/R042/previews/CLEARED-clearance-reading.png",
+      "sha256": "23c56223f4ad64ffe81436f88ee241403efde8fa169b0523631a1d1942be0ab5"
+    },
+    {
+      "path": "evidence/experiments/R042/previews/CONTROL-clearance-reading.png",
+      "sha256": "403df7082b2cc46efb90275bb58643b044b38310a076b10debafc8f0c406e4d5"
+    },
+    {
+      "path": "evidence/experiments/R042/previews/F02-planned-slot1254.png",
+      "sha256": "9efcb26494f1b741dd1df7de04238c4203c895c8d28c05f4770a3970e210f419"
+    },
+    {
+      "path": "evidence/experiments/R042/previews/REINSERTED-clearance-reading.png",
+      "sha256": "4b2d81363e53ed70ecc744fb9c143916eb8485da7b383e5786b023ade56bfc9e"
+    },
+    {
+      "path": "evidence/experiments/R042/previews/SLOT-clearance-reading.png",
+      "sha256": "ccc8241a21c09a3eb149349121e6db179618f8efb320e9a312922831445f570c"
+    },
+    {
+      "path": "evidence/experiments/R042/reviews/astra-clearance.json",
+      "sha256": "52c429078e8566b5cd79833017ac33fc4b6449c819a347b2c7363694346dc72f"
+    },
+    {
+      "path": "evidence/experiments/R042/reviews/luna-health.json",
+      "sha256": "87813821e9d25e5db8df1b081acce0e609bed903f8c871bc26e3d8194b777710"
+    },
+    {
+      "path": "evidence/experiments/R042/verify_exact_artifact.py",
+      "sha256": "9beccbd6d940b62a5872a2dd64519a3333b5375fc5b6e9cf1cd0b1b7f33cd70f"
+    }
+  ],
+  "external_test_source": {
+    "path": "tests/test_r042_blade_replacement.py",
+    "sha256": "f52b7acb8a3632636cfab803617cc69e7864ac66629d1bb6ab69697de34feb34"
+  },
+  "standard_tests_passed": 138,
+  "direct_new_controls": 7,
+  "scope": "Complete exposedblade above retainedold3pxguardseam. Rawfullsource preserved; originalBODY restoration, bladefrontofBODY, alloutsideRGBAexact. Candidate art/axis/hiddenroot notaccepted by tests.",
+  "source_gates": "NativeA/zeroalpha/square, no significantoffslot outside explicitrootocclusion, AIbladeidentity/base/tip required beforeapply; lowAAfringes separatevisualcheck. Nominalbase8px/tip10px proxies only, not exactphysicalgeometry.",
+  "review_requirements": [
+    "Actuallyview fourpacketrefs",
+    "Clearance/removal/reinsert exactproof andguardunknownband",
+    "Literalprompt/functioncode and refs/input/packet hashes",
+    "Newblade_core and analyze_apply source gates/exactfreshlayerrecipe",
+    "Onejob activehold/writeonce/lastR039close anchor",
+    "138standardtests +7directcontrols",
+    "No images yet; exactLunahealthrole/backingUNKNOWN"
+  ]
+}

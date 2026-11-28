@@ -2,7 +2,7 @@
 
 
 
-文件 ID：DOC-METHOD｜版本：0.29｜狀態：WORKING／方法研究持續、使用者正式接受0｜日期：2026-11-28（Asia/Taipei）
+文件 ID：DOC-METHOD｜版本：0.30｜狀態：WORKING／方法研究持續、使用者正式接受0｜日期：2026-11-28（Asia/Taipei）
 
 用途：單格分層方法與八方向八格製作規則｜維護：主代理｜審查：Astra｜接受：使用者，尚待審閱｜分類：本機專案方法草案
 
@@ -599,3 +599,14 @@ APNG解碼、原時長、實際來源hash、播放器停止／重播、軟體時
 完整部件的搜尋區先經可見身份確認，唯一前景段兩端均在有限窗才可量；成圖另逐側檢查與部件alpha邊是否相容，遮擋／多段／碰界保留未知。同位置alpha相同仍不能排除別層貢獻。採樣步長不代表輪廓精度，alpha門檻與有限端點擾動都保存分母、未知及範圍，不寫成信賴區間。
 
 R040三個截面與三alpha下，本三格部件寬排序F02>F04>F03，固定網格F03>F02>F04，投影單獨不足解釋這些來源。這不認證網格是美術標準，也不證明F03需補寬；墨線、抗鋸齒、根語意與繞軸轉角仍限制歸因。原人物未改、零生成，只有量測流程改進。[流程](evidence/experiments/R040/WORKFLOW.md) · [全部截面](evidence/experiments/R040/measurements/REPORT.md)。
+
+
+## 0.30 先還原原層，再驗完整來源（R042）
+
+移除舊部件前，先證明原父圖層能提供被遮住的BODY／背景；在核可範圍清除、原部件放回後須逐位還原。不能只蓋一片較細新刃在烘焙舊刀之上，也不從合成alpha猜補髮絲。各方向／相位須重新核層序；R042只證明F02刃位於BODY前，不能全方向照用。
+
+根部混色無法歸屬時可明列保留窄接縫帶；完整原父部件與新raw仍保留。新來源須先驗全部位置／比例與可見端點，再遮擋。R042完整刀刃根偏82px，雖有清楚兩面steel仍退回；不得用遮罩裁到guard把多餘長度藏起來。
+
+範圍檢查須先查原生像素，再查合成座標。固定mask映回native時記像素中心映射、閾值與遮擋例外，原raw不改；不能先做有損縮圖，讓越界點消失。R042v1在0call時被2508→1254單點反例擋下，76綁檔與舊test保留；v2先native再canonical、139全套／8直接控制通過才准一次。實際raw1254兩套同報2630，不當兩次獨立失敗。
+
+候選用新透明畫布及當次來源hash／readlog重組，原BODY像素與slot外RGBA保護。alpha0隱藏RGB若無法由既有alpha-over配方精確表示便拒絕，不能輸出後偷偷補數值。來源模型、傳輸、完整性、風格、幾何、AI去留與使用者接受分欄。R042來源未套用，沒有新正式格／動畫；來源：[流程](evidence/experiments/R042/WORKFLOW.md)、[清底](evidence/experiments/R042/checks/clearance-proof.json)、[原生報告](evidence/experiments/R042/checks/raw-source-report.json)、[退回](evidence/experiments/R042/reviews/astra-source.json)。

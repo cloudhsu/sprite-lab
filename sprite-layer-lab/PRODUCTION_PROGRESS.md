@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-27T23:51:09.611147+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-28T00:36:42.090868+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1934,6 +1934,18 @@
 - CLIP／design：DONE、REVIEW。同預定F03新舊完整來源比較；人物未改，無新動畫
 - F03／frame_review：DONE、REVIEW。同預定F03新舊完整來源比較；人物未改，無新動畫
 - CLIP／archive：DONE、REVIEW。同預定F03新舊完整來源比較；人物未改，無新動畫
+
+### atk01／SE／R042／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R042/workflow-events.jsonl)
+
+- F02／guide：DONE、REVIEW。原BODY清底、保留guard3px未知帶，v2原生檢查通過後既有Luna一次產透明blade
+- F02／design：DONE、PASS。原BODY清底、保留guard3px未知帶，v2原生檢查通過後既有Luna一次產透明blade
+- F02／generate：IN_PROGRESS、NOT_RUN。原BODY清底、保留guard3px未知帶，v2原生檢查通過後既有Luna一次產透明blade
+- F02／generate：DONE、REVIEW。一次透明blade原圖已核正確來源；原生/合成範圍各2630非root顯著越界，不套用
+- F02／frame_review：DONE、FAIL。一次透明blade原圖已核正確來源；原生/合成範圍各2630非root顯著越界，不套用
+- F02／frame_review：DONE、FAIL。完整來源幾何退回，原BODY清底／回放可重現；不套用長刃
+- CLIP／archive：DONE、FAIL。完整來源幾何退回，原BODY清底／回放可重現；不套用長刃
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

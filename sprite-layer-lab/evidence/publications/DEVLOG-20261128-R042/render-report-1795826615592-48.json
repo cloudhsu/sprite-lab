@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "cards": [
+    {
+      "number": 48,
+      "page": 1,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "真實來源對照／未採用候選",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n01 / 06\n\n2D 精靈圖研究\n\n分圖層生成實驗\n先看完整刀刃，再談遮擋\n\n刀尖接近原位，刃根卻低了約82px，怎麼貼？\n\n左為原人物局部，右為完整模型刀刃來源；同窗同3倍，右圖未套用。\n\n先還原原圖層，再檢查完整來源，拒絕裁短掩錯。\n\n真實來源對照／未採用候選\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R042/assets/full-source-length-pair.png",
+          "width": 760,
+          "height": 1085
+        }
+      ],
+      "file": "devlogs/L048_先看完整刀刃，再談遮擋/01_主題封面.png"
+    },
+    {
+      "number": 48,
+      "page": 2,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "開發預覽・AI 協作",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n02 / 06\n先看當時的問題\n\n刀尖接近原位，刃根卻低了約82px，怎麼貼？\n\n實際清底診斷：只用原BODY還原白髮，護手與握手保留；不是新合成人物。\n\n清底可重播，沒有因此產生可驗收的新人物。\n\n開發預覽・AI 協作\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R042/assets/CLEARED-clearance-reading.png",
+          "width": 400,
+          "height": 1090
+        }
+      ],
+      "file": "devlogs/L048_先看完整刀刃，再談遮擋/02_當時問題.png"
+    },
+    {
+      "number": 48,
+      "page": 3,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "開發預覽・AI 協作",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n03 / 06\n把畫面放在一起看\n\n先還原原圖層，再檢查完整來源，拒絕裁短掩錯。\n\n原F02／護手入口\n完整新刀刃／來源退回\n新畫面軸長約279px，原約197px；根偏82px、尖偏2px。沒有剪到允許區後宣稱貼合。\n開發預覽・AI 協作\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R042/assets/original-same-window.png",
+          "width": 345,
+          "height": 975
+        },
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R042/assets/raw-full-blade-same-window.png",
+          "width": 345,
+          "height": 975
+        }
+      ],
+      "file": "devlogs/L048_先看完整刀刃，再談遮擋/03_對照觀察.png"
+    },
+    {
+      "number": 48,
+      "page": 4,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "流程說明圖・依實驗紀錄繪製",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n04 / 06\n這次怎麼處理\n1\n原BODY清底／原刀回放\n\n白髮和背景有原層可用，原刀放回RGBA差0。\n\n2\n原生圖先檢查\n\nv1漏檢在0call修正；139全套、8直接控制通過。\n\n3\n完整來源先判定\n\n尖偏2px、根偏82px；不裁短、不縮放，未套用。\n\n先還原原圖層，再檢查完整來源，拒絕裁短掩錯。\n原刀放回全圖差0只驗重播；切分身份另由Astra看圖，混色帶仍未知。\n\n流程說明圖・依實驗紀錄繪製\n逐步試作，保留問題",
+      "images": [
+        {
+          "url": "http://127.0.0.1:8765/evidence/publications/DEVLOG-20261128-R042/assets/REINSERTED-clearance-reading.png",
+          "width": 400,
+          "height": 1090
+        }
+      ],
+      "file": "devlogs/L048_先看完整刀刃，再談遮擋/04_處理流程.png"
+    },
+    {
+      "number": 48,
+      "page": 5,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "結果說明圖・依實驗紀錄整理",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n05 / 06\n這輪結果與保留問題\n\n先還原原圖層，再檢查完整來源，拒絕裁短掩錯。\n\n實際產圖\n1call／1raw，0重試；完整來源退回。\n清底重播\n原刀放回RGBA差0；沒有猜補髮絲。\n來源範圍\n2,630像素越界；不是人眼缺陷個數。\n合成／接受\n0新合成、0動畫；作者尚未接受。\n完整刀刃來源退回；3px護手混色仍未知。\n結果說明圖・依實驗紀錄整理\n逐步試作，保留問題",
+      "images": [],
+      "file": "devlogs/L048_先看完整刀刃，再談遮擋/05_結果與限制.png"
+    },
+    {
+      "number": 48,
+      "page": 6,
+      "overflow": false,
+      "contentHeight": 1150,
+      "scrollHeight": 1150,
+      "kind": "實驗心得・不代表普遍保證",
+      "seriesTheme": "2D 精靈圖研究｜分圖層生成實驗",
+      "text": "AI 精靈圖實驗日誌\n06 / 06\n這次留下的經驗\n01\n完整來源合理後，再談遮擋。\n02\n移除舊部件，先找真正的底層。\n03\n兩端一起看；位移救不了這張長刃。\n完整刀刃來源退回；3px護手混色仍未知。\n實驗心得・不代表普遍保證\n逐步試作，保留問題",
+      "images": [],
+      "file": "devlogs/L048_先看完整刀刃，再談遮擋/06_這次心得.png"
+    }
+  ]
+}

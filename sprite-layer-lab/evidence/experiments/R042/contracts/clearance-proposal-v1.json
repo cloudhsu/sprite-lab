@@ -1,0 +1,52 @@
+{
+  "id": "R042-CLEARANCE-PROPOSAL-v1",
+  "status": "PRE_CALL_DIAGNOSTIC_PENDING_ASTRA",
+  "guard_dark_line": [
+    [
+      549.0,
+      535.0
+    ],
+    [
+      557.0,
+      534.0
+    ],
+    [
+      561.0,
+      532.0
+    ],
+    [
+      565.0,
+      532.0
+    ],
+    [
+      568.0,
+      530.0
+    ]
+  ],
+  "cut_rule": "piecewise linear interpolation, endsegments linearly extrapolated, 3nativepx up; keep original seam below",
+  "upper_old_support_ROI": [
+    532,
+    326,
+    594,
+    510
+  ],
+  "root_support_ROI": [
+    534,
+    510,
+    579,
+    537
+  ],
+  "actual_old_support": "alpha>0 of fullRIGHT within allowedabove-cutregion; no alpha clamping",
+  "new_search_bounds": [
+    528,
+    325,
+    599,
+    537
+  ],
+  "margin": "6pxEuclidean aroundoldsupport, taperto0inlast12px beforecut",
+  "protect_visible_BODY": "BODYalpha>0 and originalRIGHTfrontalpha==0 excluded fromslot",
+  "background_source": "OriginalBODY layer, not inpainted or alphainverted",
+  "unobservable": "Root/guard mixed AA pixel attribution UNKNOWN; keep original3px band and allbelowcut",
+  "candidate_source": "Complete visible blade raw retained; active segment above originalguard seam. No hardcut if source exits allowed region away from deliberate rootocclusion: reject orUNKNOWN.",
+  "not_approved_for_generation": true
+}

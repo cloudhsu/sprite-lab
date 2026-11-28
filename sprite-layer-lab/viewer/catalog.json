@@ -115716,6 +115716,104 @@
           ]
         }
       }
+    },
+    {
+      "id": "R042-SOURCE",
+      "label": "R042 · 完整刀刃來源退回／未套用",
+      "artifact_kind": "DIAGNOSTIC_SOURCE_ONLY",
+      "status": "REJECTED_SOURCE_GEOMETRY",
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R042/WORKFLOW.md",
+      "directions": {
+        "SE": {
+          "status": "刃根偏82px／來源幾何退回",
+          "playback_allowed": false,
+          "frames": [
+            {
+              "id": "F02",
+              "image": "../evidence/experiments/R042/attempts/R042-SE-F02-VISIBLE-BLADE-A01/raw.png",
+              "duration_ms": 90,
+              "source_only": true,
+              "diagnostic_only": true,
+              "primary_label": "未採用完整刀刃原圖／尚未合成",
+              "phase": "來源格式／範圍或位置未通過",
+              "verdict": "REJECTED_BASE_LOCATION_AND_EXTENT",
+              "note": "單一刀身與兩面steel可辨，但刃根偏82px、2630顯著越界。原F02保留；沒有裁短來源或產出新合成。",
+              "layers": [
+                {
+                  "id": "RAW-BLADE",
+                  "label": "完整模型原圖／未套用",
+                  "image": "../evidence/experiments/R042/attempts/R042-SE-F02-VISIBLE-BLADE-A01/raw.png",
+                  "sha256": "b0c11ae9cc4728e4edd143017d03166cb80aca062b4f39a9c54b1368e02e9046"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R042-cleared",
+                  "label": "清底診斷／原BODY還原",
+                  "image": "../evidence/experiments/R042/previews/CLEARED-clearance-reading.png"
+                },
+                {
+                  "id": "R042-slot",
+                  "label": "事前允許區",
+                  "image": "../evidence/experiments/R042/previews/SLOT-clearance-reading.png"
+                },
+                {
+                  "id": "R042-length",
+                  "label": "完整來源／原F02同窗比較",
+                  "image": "../evidence/experiments/R042/previews/full-source-length-pair.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R042/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/raw-source-report.json",
+                  "path": "../evidence/experiments/R042/checks/raw-source-report.json"
+                },
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R042/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R042/STATISTICS.md"
+                },
+                {
+                  "label": "reviews/astra-source.json",
+                  "path": "../evidence/experiments/R042/reviews/astra-source.json"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R042/outcome.json"
+                },
+                {
+                  "label": "checks/translation-invariance.json",
+                  "path": "../evidence/experiments/R042/checks/translation-invariance.json"
+                },
+                {
+                  "label": "attempts/R042-SE-F02-VISIBLE-BLADE-A01/prompt.txt",
+                  "path": "../evidence/experiments/R042/attempts/R042-SE-F02-VISIBLE-BLADE-A01/prompt.txt"
+                },
+                {
+                  "label": "inputs/F02-complete-RIGHT1254.png",
+                  "path": "../evidence/experiments/R042/inputs/F02-complete-RIGHT1254.png"
+                },
+                {
+                  "label": "layers/F02-original-BODY-cleanplate1254.png",
+                  "path": "../evidence/experiments/R042/layers/F02-original-BODY-cleanplate1254.png"
+                },
+                {
+                  "label": "inputs/replacement-slot1254.png",
+                  "path": "../evidence/experiments/R042/inputs/replacement-slot1254.png"
+                }
+              ]
+            }
+          ]
+        }
+      }
     }
   ],
   "review_readiness": {
