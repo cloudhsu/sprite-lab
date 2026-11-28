@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-28T03:52:57.306365+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-28T04:39:59.067386+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -2074,6 +2074,26 @@
 - F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
 - F05／compose：DONE、NOT_APPLICABLE。無指定新甲，全部原層保留；不刪最後持劍臂
 - F05／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+
+### atk01／NW／R049／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R049/workflow-events.jsonl)
+
+- F07／design：DONE、PASS。追三點直接深度與26來源，固定856點核心及四控制一候選
+- F07／compose：DONE、PASS。原位抽層重播後，分開跨袖座13點與front19點
+- F07／frame_review：DONE、REVIEW。三底靜格支持E局部去尖角；紫邊保留、作者尚未驗收
+- CLIP／archive：DONE、REVIEW。封存一格候選，R050完整NW另立契約；日誌待整向結果避免重複
+
+### atk01／NW／R050／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R050/workflow-events.jsonl)
+
+- CLIP／design：DONE、PASS。NW每相位沿舊甲，F07沿已驗E；4–6層，完整八曝光745ms，作者尚未驗收
+- CLIP／compose：DONE、PASS。NW每相位沿舊甲，F07沿已驗E；4–6層，完整八曝光745ms，作者尚未驗收
+- CLIP／frame_review：DONE、REVIEW。NW每相位沿舊甲，F07沿已驗E；4–6層，完整八曝光745ms，作者尚未驗收
+- CLIP／sequence_review：DONE、REVIEW。NW每相位沿舊甲，F07沿已驗E；4–6層，完整八曝光745ms，作者尚未驗收
+- CLIP／generate：DONE、NOT_APPLICABLE。沿111份已釘來源，F07重用原值衍生層；無新模型回圖
+- CLIP／archive：DONE、REVIEW。完整NW八格候選保留；三底接合與甲族有支持，作者尚未驗收
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

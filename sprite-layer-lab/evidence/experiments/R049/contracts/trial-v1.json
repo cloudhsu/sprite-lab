@@ -1,0 +1,257 @@
+{
+  "id": "R049-NW-F07-CORE-ORDER",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.34",
+  "previous_goal_turn": "PROGRESS: R048sourcegate,232frozenfiles,L052,remotef7fed92; nowactualNW/F07repaircontrast",
+  "fixed_case": {
+    "direction": "NW",
+    "id": "F07",
+    "phase": "回重心／收劍",
+    "duration_ms": 110,
+    "recipe": "evidence/experiments/R016/composites/R016-V002/NW-F07.json",
+    "image": "evidence/experiments/R016/composites/R016-V002/NW-F07.png",
+    "layer_order": [
+      "ORIGINAL-outside-repair",
+      "RIGHT-back",
+      "BODY-old-pauldron-cleared",
+      "SHOULDER-SOCKET-below-sleeve",
+      "RIGHT-front",
+      "NEW-PAULDRON-above-sleeve"
+    ],
+    "layer_count": 6,
+    "named_new_cap_count": 1,
+    "source_ablation_applicable": true,
+    "cleanup_and_aperture_masks": [
+      {
+        "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/BODY-old-plate-erased-mask512.png",
+        "nonzero_pixels": 0,
+        "pixels": 262144
+      },
+      {
+        "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/BODY-cloth-copy-mask512.png",
+        "nonzero_pixels": 0,
+        "pixels": 262144
+      },
+      {
+        "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/cap-visible-scope-mask512.png",
+        "nonzero_pixels": 320,
+        "pixels": 262144
+      },
+      {
+        "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/actual-far-cap-visible-aperture512.png",
+        "nonzero_pixels": 320,
+        "pixels": 262144
+      }
+    ],
+    "registration_metadata": [
+      "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/actual-far-shoulder-registration.json"
+    ],
+    "pivot": [
+      627.0,
+      959.7679596858778
+    ],
+    "display_native_window": [
+      562,
+      484,
+      677,
+      593
+    ],
+    "BODY_source_phase": null
+  },
+  "hypothesis": "After exactoriginal-RGBA partition, moving only verified oldcapcore above RIGHT-front can reduce the documentedblue intrusion without inventinghiddenbody, shifting arm or overriding all3Ddepth.",
+  "inputs": [
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F07.json",
+      "sha256": "a40eec74d72fe96f2affac582c5ba4f2bf1ea39882a0853a658f80137869b4ff"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F07.png",
+      "sha256": "452ab3cbf67f26cf24809ce5d19232eecf883aa3ad6110a03065adc3f7151e3d"
+    },
+    {
+      "path": "evidence/experiments/R048/checkpoints/C001/inventory.json",
+      "sha256": "5f3632fac174fa87cabf585a2bab177f367cb3a995fbe4c07c686d05486e96da"
+    },
+    {
+      "path": "evidence/experiments/R048/reviews/astra-final.json",
+      "sha256": "3398ded6d71994933e99079a1556865a900f53c09d2964d3bdcb2a3a9fd760ca"
+    },
+    {
+      "path": "evidence/experiments/R014/compose_atlas.py",
+      "sha256": "a7115e24a1ec782c60d0680a4e4d04aa3cd7e8a1e77b0293682dcee5701f8f31"
+    },
+    {
+      "path": "evidence/experiments/R014/assemble_registered.py",
+      "sha256": "9adb8918f72553e02ee00a09e64b3fd90aaa75e6c59c7f1361f749247699b78c"
+    },
+    {
+      "path": "evidence/experiments/R014/guides/F07/depth-ids.npz",
+      "sha256": "b06f0ac26e2d0ce309b1588b658a3a6fcafea30853ddf3a2f65d20afa67a0071"
+    },
+    {
+      "path": "evidence/experiments/R014/guides/F07/RIGHT-front-mask.png",
+      "sha256": "52396ace7dd4765e7365e8926e183696d2ef4ff517effa40a50e3a4def6c8f5a"
+    },
+    {
+      "path": "evidence/experiments/R014/model/F07-mesh.json",
+      "sha256": "3928848805c2a91b3f213908e31c6c1d91c02f7de1ef80edaf5b3da4b39d81ac"
+    },
+    {
+      "path": "evidence/experiments/R014/model/F07-landmarks.json",
+      "sha256": "9b2b3ead516247b63c7b3b9723d4a8d53243e8807d0168ce7875a2aa9081db99"
+    },
+    {
+      "path": "evidence/experiments/R014/derived/RIGHT-CONTEXT-A02-EDGES/F07-complete.png",
+      "sha256": "1e4038f4d76f4e07cbb52db74eca9415d89200fe404a3fe96a0a13e12dbc0f6a"
+    },
+    {
+      "path": "evidence/experiments/R014/formal-layers/R014-V004/F07/RIGHT-complete-registered.png",
+      "sha256": "907fe806a8856f69277cfb8706d0385e2c833ead8066aed7a5a7a612cdab04b5"
+    },
+    {
+      "path": "evidence/experiments/R014/formal-layers/R014-V004/F07/RIGHT-front.png",
+      "sha256": "cc4fe525c2fa594f7ebad5d27200353c29ca59697e4a777288a8df0e3f889fb0"
+    },
+    {
+      "path": "evidence/experiments/R014/formal-layers/R014-V004/F07/RIGHT-back.png",
+      "sha256": "4951760be62152011d2fbcf7782c18a17a69af69b7e900334d05ba89bf349d8a"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/ORIGINAL-outside-repair1254.png",
+      "sha256": "63bfe6bf429f1c464e604e0455302f4ed2f1b2ec46dfff2e6d8827eaa920b9bb"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/RIGHT-back-SCOPED1254.png",
+      "sha256": "e4a40a3042650a49144a21cb95ca3d13e085a36b3b1335b806b9eba873153a40"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "a2560d60cb784dd71efc54b9206f66523e508a6a608b0c6bbd9851dbb87a51b8"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "2a867db0fa469f20a814198da3fe1cd6b7b44fbe66aa8598fd2725d1d5c71885"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/RIGHT-front-SCOPED1254.png",
+      "sha256": "31962a68da4fb6b95d1e1a2164b7587d3b20be5cdbd8f5e979560016f6d6431e"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "ede994b93f66bdbb52730b24e3f152fa031d170a8bff8f6c28438fce2c69133e"
+    },
+    {
+      "path": "evidence/experiments/R046/partition_core.py",
+      "sha256": "a404492adbbc1fbb803516b0635eeafa54bdd23eb207698b0a01b8662dc88ad4",
+      "role": "Previous authoritative operator/source andhistoricalchanges"
+    },
+    {
+      "path": "evidence/experiments/R048/composites/FAILED-PREFLIGHT/NW-F07-OMIT.png",
+      "sha256": "d2c3e6fc1f590a9290c105bdbe660453a3c16f48b8e3b3c600a1eb9a8cbaf1ce",
+      "role": "Previous authoritative operator/source andhistoricalchanges"
+    },
+    {
+      "path": "evidence/experiments/R048/composites/FAILED-PREFLIGHT/NW-F07-OMIT.json",
+      "sha256": "2cf449fbeb5a55a9960abd1b87f99a92432669feaf7aafe3ea86346e226fec7c",
+      "role": "Previous authoritative operator/source andhistoricalchanges"
+    },
+    {
+      "path": "evidence/experiments/R014/repair_shoulder_visibility.py",
+      "sha256": "da8066d574a8cabe22ded034fef768f989600c0dbc72213c34fe5fabcf80f7a4",
+      "role": "Previous authoritative operator/source andhistoricalchanges"
+    },
+    {
+      "path": "METHOD.md",
+      "sha256": "7d03478a45bc553488abee884c8736c72fbc9760e2893ab436b6cb4818de6192",
+      "role": "Currentcontextsnapshot",
+      "copy": "inputs/METHOD-used.md"
+    },
+    {
+      "path": "runtime/generation-hold.json",
+      "sha256": "99aae1619e001495ff7d6d204f25042dda88fa82d7124b4a6d4f84f093211ef0",
+      "role": "Currentcontextsnapshot",
+      "copy": "inputs/hold-before.json"
+    }
+  ],
+  "trace_sha256": "5326f9cfeb1244af6b21d0a763c343c6bc68dcfc97e9025ae0ea80700a03e5ee",
+  "operator": {
+    "path": "evidence/experiments/R046/partition_core.py",
+    "sha256": "a404492adbbc1fbb803516b0635eeafa54bdd23eb207698b0a01b8662dc88ad4",
+    "reuse": "No newpartitionimplementation"
+  },
+  "mask": {
+    "path": "contracts/verified-metal-core-mask1254.png",
+    "sha256": "e425dfb9a0c8b7f9a7a368db69804786fa4edb14ab87d39163a38d680d7722e5",
+    "selection": "CurrentR016BODYROI[595,518,640,560),alpha>=200,meanRGB>=85,spread<=40,8-connectedcomponent at(621,538); no dilation/feather orcandidate-dependenttuning",
+    "pixels": 856,
+    "native_bbox": [
+      597,
+      520,
+      637,
+      558
+    ],
+    "alpha_range": [
+      242,
+      255
+    ],
+    "meaning": "Verified neutralmetalcore only, notentirecap orunseenanatomy"
+  },
+  "preflight_support_counts": {
+    "core_socket_overlap": 15,
+    "core_front_overlap": 19,
+    "core_both_overlap": 0
+  },
+  "comparisons": [
+    {
+      "id": "A",
+      "purpose": "Originalsixlayer control withnewcap"
+    },
+    {
+      "id": "B",
+      "purpose": "R048topoffbaseline; sourcechoiceA→B"
+    },
+    {
+      "id": "C",
+      "purpose": "OriginalBODYpartition, core immediatelyafterBODY; require exactB allRGBA"
+    },
+    {
+      "id": "D",
+      "purpose": "Same core afterSOCKET, beforeRIGHT-front; socketorderC→D"
+    },
+    {
+      "id": "E",
+      "purpose": "Same core afterRIGHT-front; frontorderD→E; sole artcandidate"
+    }
+  ],
+  "fixed": "1254canvas/pivot/xy, sourceRGBAvalues, allarm/hand/sword/hair/foot sourcebytes; parentraw/guide retained; no sourcecut-maskedit, no postexportalpha patch",
+  "criteria": [
+    "Originalsumuint16 restoresBODY exactly",
+    "C allRGBA equals B andB matchesR048PNG",
+    "C→D differencesonlycore&socket support;D→E onlycore&front",
+    "Newcleantransparentcanvas,guideRGBreads0,actualnewfinalhash/readlogs",
+    "Actualthreebackgrounds:intrusionreduced,no newlyobservedhardmetalledge,clothcut orfloatingcap",
+    "Currentthreepoint fullstack attributionbefore/after; donotassume C/D/Ealphaidentical",
+    "LookF06/F07/F08orderedstills before consideringfullNW, do notswapisolatedframeintoanim"
+  ],
+  "budgets": {
+    "image_calls": 0,
+    "new_raws": 0,
+    "core_masks": 1,
+    "art_candidates": 1,
+    "control_compositions": 4,
+    "retunes": 0,
+    "full_direction_candidates": 0
+  },
+  "stop": [
+    "Anyhash/operator/partition/replay/supportviolation",
+    "ExistingAstra rejectsmaskidentity",
+    "OneE reviewed;retainfailureifmixedboundarymakesitunacceptable, do notexpandmaskuntilgreen",
+    "FullNW expansion needsnewallphasecontract"
+  ],
+  "owner_review": {
+    "status": "NOT_REVIEWED"
+  },
+  "live1x": "UNKNOWN",
+  "generation_hold": "Activeunchanged; noLunainvocation orR043retry",
+  "journal_decision": "Evaluateafterresult; existingL050alreadyexplainedpartition. PrefercombinewithsubsequentNWsourcepolicy result ifonlylocalreapplication, avoidrepetitivetopic."
+}

@@ -1,6 +1,10 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.40｜2026-11-28｜維護root｜狀態R048來源門檻改善／NW擴向停止／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.42｜2026-11-28｜維護root｜狀態R050 NW八格肩甲候選／正式接受0｜美術接受使用者。
+
+2026-11-28 R050：NW完整8曝光，逐相位沿舊甲，只F07沿R049E；4–6層、37貼放，三底有序圖支持甲族與接合，原紫邊保留，作者尚未驗收。[完整NW候選](http://127.0.0.1:8765/viewer/#version=R050-POLICY&direction=NW&frame=0&inspection=final) · [流程](evidence/experiments/R050/WORKFLOW.md)。
+
+2026-11-28 R049：NW/F07原甲856點核心原位抽層重播一致；跨袖座13點仍有尖角，再跨右臂前景片19點才消除。局部E三底有AI支持，作者尚未驗收；R050另立NW8來源政策。[流程](evidence/experiments/R049/WORKFLOW.md)。
 
 2026-11-28 R048完成16代表格來源對照（12撤甲／4NA）及64格拓撲。NW/F07完整疊序露出手臂切甲，按契約停止NW8候選，方法0.34增加存留層遮擋門檻；作者尚未驗收。[失敗證據](evidence/experiments/R048/WORKFLOW.md)。
 
