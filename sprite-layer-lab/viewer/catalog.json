@@ -115814,6 +115814,111 @@
           ]
         }
       }
+    },
+    {
+      "id": "R043-GUIDE",
+      "label": "R043 · 輸入導引已備／服務未回圖",
+      "artifact_kind": "GEOMETRY_GUIDE",
+      "status": "INPUT_MODERATION_NO_RETURN",
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R043/WORKFLOW.md",
+      "models": {
+        "orchestrator": "ExistingLunaobservedgpt-6-luna",
+        "tool": "image_gen__imagegen",
+        "image_model": null,
+        "note": "本輪1請求0回圖，影像模型未回報。"
+      },
+      "directions": {
+        "SE": {
+          "status": "僅輸入guide／無模型來源",
+          "playback_allowed": false,
+          "frames": [
+            {
+              "id": "F02",
+              "phase": "參照4輸入準備；模型觀測缺失",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R043/inputs/04-F02-blade-geometry-native1254.png",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F02-mesh.json",
+              "verdict": "NO_RETURN_SOURCE_QUALITY_UNOBSERVED",
+              "note": "唯一請求被服務input moderation400擋下；guide不是模型回圖或最終人物，品質與參照效果無觀測。",
+              "layers": [
+                {
+                  "id": "GUIDE-INPUT-ONLY",
+                  "label": "單刃導引／只作輸入",
+                  "image": "../evidence/experiments/R043/inputs/04-F02-blade-geometry-native1254.png",
+                  "sha256": "b9e56b9507925e6b4cfa318ddbe273938e2cadd3fa35a8affa16d7f1f64eb85c"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R043-overlay",
+                  "label": "導引疊回原護手／非模型成品",
+                  "image": "../evidence/experiments/R043/previews/GUIDE-over-original-guard1254.png"
+                },
+                {
+                  "id": "R043-base",
+                  "label": "完整刃根終止邊／5倍診斷",
+                  "image": "../evidence/experiments/R043/previews/guide-over-guard-same-window5x.png"
+                },
+                {
+                  "id": "R043-control",
+                  "label": "R042歷史來源／不同回合且已退回",
+                  "image": "../evidence/experiments/R043/inputs/CONTROL-R042-raw1254.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R043/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R043/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R043/outcome.json"
+                },
+                {
+                  "label": "contracts/guide-calibration-v1.json",
+                  "path": "../evidence/experiments/R043/contracts/guide-calibration-v1.json"
+                },
+                {
+                  "label": "contracts/hold-close-receipt.json",
+                  "path": "../evidence/experiments/R043/contracts/hold-close-receipt.json"
+                },
+                {
+                  "label": "attempts/R043-SE-F02-VISIBLE-BLADE-A01/prompt.txt",
+                  "path": "../evidence/experiments/R043/attempts/R043-SE-F02-VISIBLE-BLADE-A01/prompt.txt"
+                },
+                {
+                  "label": "attempts/R043-SE-F02-VISIBLE-BLADE-A01/selected-no-image-execution.json",
+                  "path": "../evidence/experiments/R043/attempts/R043-SE-F02-VISIBLE-BLADE-A01/selected-no-image-execution.json"
+                },
+                {
+                  "label": "publication-brief-deferred.json",
+                  "path": "../evidence/experiments/R043/publication-brief-deferred.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "source_only": true,
+              "diagnostic_only": true,
+              "primary_label": "輸入單刃導引／本輪未回圖"
+            }
+          ]
+        }
+      }
     }
   ],
   "review_readiness": {

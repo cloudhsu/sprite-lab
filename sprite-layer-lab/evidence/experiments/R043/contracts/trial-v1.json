@@ -1,0 +1,92 @@
+{
+  "id": "R043-REF4-GEOMETRY-v1",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.30",
+  "lab": "layer",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F02",
+  "job_ids": {
+    "CANDIDATE": "R043-SE-F02-VISIBLE-BLADE-A01"
+  },
+  "hypothesis": "Reference4fullcanvasgeometry with clearbaseend may improve sourcebasetermination versus R042magnifiedcontext",
+  "control": "FrozenR042onecallsource, no freshcontrolgeneration; originalF02also retained",
+  "candidate": "Onefreshisolatedbladeusingnewref4, samefirst3refs andcriteria",
+  "budgets": {
+    "total_image_calls": 1,
+    "per_job": 1,
+    "automatic_retry": 0
+  },
+  "fixed": [
+    "Guard/grip/arm/body/boots/canvas/pivot from original",
+    "ObservedF02base[559,533]r4,tip[574,337]r5",
+    "OriginalBODYcleanplate, no newhairpaint",
+    "SameF03B/F04and90/140/65ms for laterthreeframecomparison"
+  ],
+  "changed_factors": [
+    "Reference4image representation/magnification/context",
+    "Onlyreference4roleparagraph"
+  ],
+  "causal_scope": "One reference-substitution policy bundle; not isolated contribution of magnification, context or contour. Persistent Luna role/unknown image backend; no seed, independence or generalrate claim.",
+  "requested_canvas_prompt_only": [
+    1254,
+    1254
+  ],
+  "explicit_size_tool_parameter": false,
+  "mapping": "Square wholecanvasNEAREST to1254 only; raw preserved, no objectfit/perpartscale; nonsquare orno nativeA refuse",
+  "source_gate": {
+    "significant_alpha_threshold": 40,
+    "nonroot_significant_pixels_outside_slot_required": 0,
+    "root_occlusion_mask": "inputs/deliberate-root-occlusion1254.png",
+    "low_alpha_outside": "Recordall1..39pixels, visualAAclipping stillrequired; notautopass",
+    "native_transparency": "Require nativeA and realzero-alpha background; noalpha normalization",
+    "identity": "Bladeonlysource, fulltip/twoedges; newhands/guard/extraobjects reject orUNKNOWN",
+    "location": "AIobserve rawbase/tipbeforecomparison; baseclearancewithin8px andtipwithin10px ofauthorednominalrequired fordiagnosticapplication; unknownpoints refuse",
+    "length": "Recordsourcebase-tipvsoldvisibleaxis, distinctrootsemantics; not physical3Dacceptance",
+    "native_extent": "UnmodifiedR042v2: masks mapped tonativepixelcenters, every nativealpha>=40 checked beforecanonicalmapping; bothgatesrequired"
+  },
+  "composition": "Freshcanvas threeplanes: ORIGINALoutside-slot, originalBODYwithin-slot, candidateBLADEwithin-slot. Original3pxrootband/guardandalloutsideRGBAexact. No silentlycropping significant offslot source, noinversealpha, no guideRGB.",
+  "mechanical": [
+    "Original3layerandcurrent6layerreplay0",
+    "Removal/restoration identityreviewapproved",
+    "Oldblade reinsert0",
+    "Otherfivecurrentlayersalpha0inslot",
+    "AllBODYsourcepixelsoriginal",
+    "OutsideRGBAexact",
+    "Freshrecipehash/readlogs andexactreplay"
+  ],
+  "visual": [
+    "No silverstep/doubleink/notch atoldguardseam",
+    "No straightmaskcutnearwhitehair",
+    "No residualoldtip/oldlongink",
+    "Twofacematerialcontinuous",
+    "Originalpose/root/tipmaintained",
+    "SameF03B/F04threeframestillsandgame512comparison; actualtimingvsdirect1xfeel distinguished"
+  ],
+  "unknowns": [
+    "Blade/guardmixedAAidentityinpreserved3pxband",
+    "Hiddenhandle/forearm anatomy andoldhand/bootacceptance unchanged",
+    "Networkimagebackingmodelunexposed"
+  ],
+  "stop": [
+    "Preflight/role/hold/hash mismatch stopnocall",
+    "Onecall0retry",
+    "Sourceextent/identity/location fails -> retainraw, do not trim/fit to pass",
+    "AnyoutsideRGBAchange rejectimplementation",
+    "Anyseam orstyledefect retainfailure, no scopewidening"
+  ],
+  "complete_parent_rule": "Keep originalcompleteRIGHT andallparents plusfullnewraw; activeocclusionmask isnotshortenedsourceanatomy",
+  "production_allowed": false,
+  "owner_acceptance": "NOT_REVIEWED",
+  "guide": {
+    "source": "contracts/guide-calibration-v1.json",
+    "sha256": "9b38e324f89e58b5310df3a9e958f9420e3bf66800cfb369b1b63c4fe356477d",
+    "image": "inputs/04-F02-blade-geometry-native1254.png",
+    "sha256_image": "b9e56b9507925e6b4cfa318ddbe273938e2cadd3fa35a8affa16d7f1f64eb85c",
+    "input_only": true,
+    "export_forbidden_hashes": [
+      "b9e56b9507925e6b4cfa318ddbe273938e2cadd3fa35a8affa16d7f1f64eb85c",
+      "5295f9e50115f93bc0875d3d211063c003873f34f9714cd0e69f01211aeef5ae"
+    ]
+  }
+}

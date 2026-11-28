@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-28T00:36:42.090868+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-28T01:16:52.516709+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1946,6 +1946,17 @@
 - F02／frame_review：DONE、FAIL。一次透明blade原圖已核正確來源；原生/合成範圍各2630非root顯著越界，不套用
 - F02／frame_review：DONE、FAIL。完整來源幾何退回，原BODY清底／回放可重現；不套用長刃
 - CLIP／archive：DONE、FAIL。完整來源幾何退回，原BODY清底／回放可重現；不套用長刃
+
+### atk01／SE／R043／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R043/workflow-events.jsonl)
+
+- F02／guide：DONE、REVIEW。原3D單刃投影只校準輸入guide，第4參照替換；精確產圖封包審查中
+- F02／design：IN_PROGRESS、NOT_RUN。原3D單刃投影只校準輸入guide，第4參照替換；精確產圖封包審查中
+- F02／generate：IN_PROGRESS、NOT_RUN。精確核可後，既有Luna一次產單刃，僅第4參照替換
+- F02／generate：DONE、NOT_APPLICABLE。唯一工具請求input moderation400，0回圖，來源品質無觀測，關閉額度
+- F02／frame_review：DONE、UNKNOWN。唯一工具請求input moderation400，0回圖，來源品質無觀測，關閉額度
+- CLIP／archive：DONE、UNKNOWN。唯一工具請求input moderation400，0回圖，來源品質無觀測，關閉額度
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

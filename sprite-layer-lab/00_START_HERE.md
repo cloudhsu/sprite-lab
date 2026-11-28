@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.35｜2026-11-28｜維護root｜狀態R039材質候選退回／研究持續／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.36｜2026-11-28｜維護root｜狀態R039材質候選退回／研究持續／正式接受0｜美術接受使用者。
+
+2026-11-28 R043同畫布單刃guide可重播，僅ref4參照bundle變更；一次工具請求被input審核以violence/400擋下，0回圖，品質與guide效果無觀測。額度已關0，暫緩新文章，原48篇保留。[輸入導引](http://127.0.0.1:8765/viewer/#version=R043-GUIDE&direction=SE&frame=0&inspection=final) · [流程](evidence/experiments/R043/WORKFLOW.md) · [統計](evidence/experiments/R043/STATISTICS.md)。
 
 2026-11-28 R042實際1call：清底／原刃回放RGBA差0；新刀尖近原位，但刃根偏82px、2630顯著越界，完整來源退回，未裁短貼回。METHOD0.30採原層還原與原生檢查。[完整來源](http://127.0.0.1:8765/viewer/#version=R042-SOURCE&direction=SE&frame=0&inspection=final) · [流程](evidence/experiments/R042/WORKFLOW.md) · [統計](evidence/experiments/R042/STATISTICS.md)。
 
