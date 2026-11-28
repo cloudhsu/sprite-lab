@@ -1,0 +1,153 @@
+{
+  "id": "R046-NE-F03-OLD-CAP-PARTITION-ORDER",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.31",
+  "case": "atk01 NE/F03",
+  "source_parent": "R045 frozen44files; R016-V002 original6layer frame remains available",
+  "hypothesis": "Verified oldBODYmetal core can be separate RGBA ownership with exact same-position replay. Moving this one component above sleeve may preserve singlecap appearance without a duplicate newcap.",
+  "mask": {
+    "path": "contracts/verified-metal-core-mask1254.png",
+    "sha256": "94c732817108f3d66a62b61b53052102999a26606e94a7605bd57758342d0cd4",
+    "pixels": 2418,
+    "native_bbox": [
+      646,
+      577,
+      713,
+      636
+    ],
+    "selection": "NativeBODY ROI[636,570,724,641),alpha>=200,meanRGB>=85,RGBspread<=40,8connectedcomponent at(674,610); no dilation or feather.",
+    "alpha_range": [
+      242,
+      255
+    ],
+    "meaning": "Verified neutral-metal core only, not full anatomical cap segmentation. Mixed/dark/unknown boundary retainedBODY."
+  },
+  "inputs": [
+    {
+      "path": "evidence/experiments/R045/checkpoints/C001/inventory.json",
+      "sha256": "7fc77c2ea14b2512594e7c1096073a044073bc7472cb9168553b23b155118cfd"
+    },
+    {
+      "path": "evidence/experiments/R045/outcome.json",
+      "sha256": "ad7991eacd7a364a4ee20e6ced270429d5f59a7fbf517cbfa695cd07612c3653"
+    },
+    {
+      "path": "evidence/experiments/R045/reviews/astra-ablation.json",
+      "sha256": "b0d87c9465c3c2b8418d6d83319ccd6a309fe5dcf64b0cfda729f407d3742f98"
+    },
+    {
+      "path": "evidence/experiments/R045/checks/native-arc-attribution.json",
+      "sha256": "25ddff38a5e9a7ccd5405481689fa028b8f2ee10a3c38eea72699e613e041972"
+    },
+    {
+      "path": "evidence/experiments/R045/composites/CONTROL.png",
+      "sha256": "158c5161ed8139e5a8d274d385e217d2b0f39df507933bb4ea8c00a1b4e6da1a"
+    },
+    {
+      "path": "evidence/experiments/R045/composites/OMIT-TOP-DIAGNOSTIC.png",
+      "sha256": "387f21baaf59fdb6cff728c54e9acc049d8ffe6dae4d4813c58672f47b394bb0"
+    },
+    {
+      "path": "evidence/experiments/R045/composites/OMIT-TOP-DIAGNOSTIC.json",
+      "sha256": "455d9ffd8a565896eb7838c332dd5fb16cb5d38c589a53a708595f7b25d983f0"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/ORIGINAL-outside-repair1254.png",
+      "sha256": "4eb17af006a5b6c76050a80c964cc73fc79993dc4ee7927de4f7f7f0ae66d914"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/RIGHT-back-SCOPED1254.png",
+      "sha256": "0011086d08d534be4db56e77250487327e2b9385816ba720c3c05a3d15ff46d1"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "89d7a3aa10e0c94def650c31d212e559bda2ecf95fa20635cc979bcb3fe99e26"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "d4cf1294336157d143e898651fe1c8b19b5a52b01bd0b6b91768341437de1554"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/RIGHT-front-SCOPED1254.png",
+      "sha256": "6e91d5e65b99e3b2008cd57c7d19e6df174374f92ab4ad8d777768f7a9210d50"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-NE-V003/F03/BODY-registered512.png",
+      "sha256": "c508b136ca9721c60253603a1f1ea4edc365d94aa04f8c440d72e3e70ed4039f",
+      "role": "Retained complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-NE-BODY-A01/raw.png",
+      "sha256": "dfa71cdb279da929ebeb31fb9fb502105a20481e023d17999e555aa277b69853",
+      "role": "Retained complete parent BODY raw"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-NE-V003/F03/RIGHT-edge-rejoined512.png",
+      "sha256": "afd47d7e251cd1c1b97a824e6e4238303d97bd979f88682079b849d354b32ab9",
+      "role": "Retained complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-NE-RIGHT-A01/raw.png",
+      "sha256": "fefc10326b5fa6d0f69bec284f896d22cdacb308b02a52d02bf87796091eedfe",
+      "role": "Retained complete parent RIGHT raw"
+    },
+    {
+      "path": "METHOD.md",
+      "sha256": "d760c421a25f624584af2fd08a348340ee90b05a0816af9708463002c739da6d",
+      "copy": "inputs/METHOD-used.md"
+    },
+    {
+      "path": "runtime/generation-hold.json",
+      "sha256": "99aae1619e001495ff7d6d204f25042dda88fa82d7124b4a6d4f84f093211ef0",
+      "copy": "inputs/hold-before.json"
+    }
+  ],
+  "baseline_recipe": "evidence/experiments/R045/composites/OMIT-TOP-DIAGNOSTIC.json",
+  "comparisons": [
+    {
+      "id": "A-ORIGINAL-DUPLICATE",
+      "purpose": "FrozenR045originalsixlayer control, existing"
+    },
+    {
+      "id": "B-SINGLE-CAP-BASELINE",
+      "purpose": "FrozenR045topoff five layers; sourcechoice effect A→B"
+    },
+    {
+      "id": "C-SPLIT-ORIGINAL-POSITION",
+      "purpose": "BODYbinarypartition then core immediatelyafterBODY; exact B replay required"
+    },
+    {
+      "id": "D-SPLIT-ABOVE-SLEEVE",
+      "purpose": "Same BODY/core raster bytes as C, only core layer moves after RIGHT-front; one diagnostic candidate"
+    }
+  ],
+  "changed_factors_separated": "A→B removesredundant newsource; B→C changesownership only; C→D only changeslayerorder. Do not attribute all visualimprovement to extraction/order.",
+  "criteria": [
+    "BODYremaining+coreuint16 perchannel reconstruct originalexactly",
+    "No alpha masking multiplication or source RGB edit",
+    "C allRGBA equal B",
+    "D differs C only where core overlaps later SOCKET/RIGHT-front, otherwise exact",
+    "A/B sourceeffect separate from C/D order effect",
+    "Astra one silverarc, sleeve/upback continuous, no new gap or swallowed cloth",
+    "Zero3DguideRGB; new transparentcanvas, originalpivot/xy"
+  ],
+  "budgets": {
+    "image_tool_calls": 0,
+    "new_source_images": 0,
+    "art_candidates": 1,
+    "core_masks": 1
+  },
+  "stop": [
+    "Any hash/partition/replay/support violation",
+    "Core source identity rejected byAstra",
+    "OneD exported and reviewed; no adjustmask after seeing candidate"
+  ],
+  "unknowns": [
+    "Mixedboundary remainsBODY",
+    "Full hiddenbody not reconstructed",
+    "Otherframes/directions unmodified",
+    "Full8x8 and owner acceptance incomplete"
+  ],
+  "operator_sha256": "a404492adbbc1fbb803516b0635eeafa54bdd23eb207698b0a01b8662dc88ad4",
+  "owner_acceptance": "NOT_REVIEWED"
+}

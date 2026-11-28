@@ -1,0 +1,60 @@
+{
+  "status": "EXACT_ALPHA_UNION_EQUAL_BUT_QUANTIZED_EXPORT_DIFFERS",
+  "affected_pixels": 1,
+  "rows": [
+    {
+      "xy": [
+        658,
+        620
+      ],
+      "C_RGBA": [
+        120,
+        116,
+        127,
+        253
+      ],
+      "D_RGBA": [
+        132,
+        125,
+        136,
+        254
+      ],
+      "groups": {
+        "C": {
+          "source_alphas_in_order": [
+            0,
+            30,
+            0,
+            253,
+            49,
+            0
+          ],
+          "exact_union_alpha_fraction": [
+            73283,
+            289
+          ],
+          "exact_union_float": 253.57439446366783,
+          "pillow_final_alpha": 253
+        },
+        "D": {
+          "source_alphas_in_order": [
+            0,
+            30,
+            0,
+            49,
+            0,
+            253
+          ],
+          "exact_union_alpha_fraction": [
+            73283,
+            289
+          ],
+          "exact_union_float": 253.57439446366783,
+          "pillow_final_alpha": 254
+        }
+      }
+    }
+  ],
+  "interpretation": "Sources preserve every RGBA value; order changes intermediate8bit alpha-over rounding. Exact unquantized union equal. Do not patch outputalpha to hide1level difference. This doesnot certify RGB correctness or art.",
+  "corrected_claim": "Do not claim C_D fullalpha0diff; actual C_D alpha change1pixel, sourcealpha edits0."
+}

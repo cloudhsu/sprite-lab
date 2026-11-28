@@ -1,0 +1,105 @@
+{
+  "id": "R045-NE-F03-DOUBLE-ARC-ATTRIBUTION",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.31",
+  "prior_turn_classification": "PROGRESS: R043 no-image outcome archived, R044 localRGB candidate frozen and L049 draft published to local reader; commits remotely readback verified.",
+  "priority": "Determine whether visible shoulder doubled edge is caused by layer assembly before any art regeneration or pixel edit.",
+  "fixed_case": {
+    "direction": "NE",
+    "frame": "F03",
+    "action": "atk01",
+    "version": "R016-V002",
+    "native_canvas": [
+      1254,
+      1254
+    ],
+    "window": [
+      625,
+      558,
+      725,
+      646
+    ],
+    "recipe": "evidence/experiments/R016/composites/R016-V002/NE-F03.json"
+  },
+  "input_source_commit": "964187919195d9e9f4ddaa1c44f596d3d4623545",
+  "inputs": [
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F03.png",
+      "sha256": "158c5161ed8139e5a8d274d385e217d2b0f39df507933bb4ea8c00a1b4e6da1a"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F03.json",
+      "sha256": "6e721a2d5e5a7e138c6511725ab170b9fd01952c95c161c72db293efa496fee5"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/ORIGINAL-outside-repair1254.png",
+      "sha256": "4eb17af006a5b6c76050a80c964cc73fc79993dc4ee7927de4f7f7f0ae66d914"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/RIGHT-back-SCOPED1254.png",
+      "sha256": "0011086d08d534be4db56e77250487327e2b9385816ba720c3c05a3d15ff46d1"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "89d7a3aa10e0c94def650c31d212e559bda2ecf95fa20635cc979bcb3fe99e26"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "d4cf1294336157d143e898651fe1c8b19b5a52b01bd0b6b91768341437de1554"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/RIGHT-front-SCOPED1254.png",
+      "sha256": "6e91d5e65b99e3b2008cd57c7d19e6df174374f92ab4ad8d777768f7a9210d50"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "45d16a8a9976028b2874ecc357a39f69261b5aa82921004ed18723f80c9de31d"
+    },
+    {
+      "path": "METHOD.md",
+      "copy": "inputs/METHOD-used.md",
+      "sha256": "d760c421a25f624584af2fd08a348340ee90b05a0816af9708463002c739da6d"
+    },
+    {
+      "path": "runtime/generation-hold.json",
+      "copy": "inputs/hold-before.json",
+      "sha256": "99aae1619e001495ff7d6d204f25042dda88fa82d7124b4a6d4f84f093211ef0"
+    }
+  ],
+  "H1": "Outerbrightarc is retained old cap in BODY or other lower layer; innerarc in newtopcap. Removing top should leave outerarc in lower composite, whose contributing layer must be identified.",
+  "H2": "Both brightarcs already belong to one topcap source, suggesting intrinsic rim structure or source styling rather than duplicatecap compositing.",
+  "control": "Exact full sixlayer composition; replay matches parentRGBA.",
+  "changed_factor": "Presence/absence of top NEW-PAULDRON layer for ablation only. Originalnative RGBA of all6layers, transforms and order fixed.",
+  "additional_inspection": "Six original singlelayers and exact cumulative prefixes, samecoordinatewindow, to attribute remainingarc without assuming BODY ownership. These are source-inspection planes, not additional artwork treatments.",
+  "diagnostic_budget": {
+    "image_tool_calls": 0,
+    "art_candidates": 0,
+    "primary_control_ablation_pairs": 1,
+    "source_plane_inspection": "All6source layers and prefixes"
+  },
+  "criteria": [
+    "Control allRGBA equal original",
+    "Ablation equals exact original lower5 prefix",
+    "Outside topcap nonzeroalpha support full/ablatedRGBA unchanged",
+    "Native per-source alpha must accompany any visual arc ownership claim",
+    "All source bytes, hold, pivot, all nonselected frames preserved",
+    "No anatomy or artacceptance implied by layer/source checks"
+  ],
+  "stop": [
+    "Any source/hash/coordinate mismatch",
+    "One ablation pair completed; no source edits",
+    "If no clear arc ownership, UNKNOWN and preserve alternatives; no forced conclusion"
+  ],
+  "statistics": "One NE/F03 hypothesis test. Prior16cells are selection survey controls, not16newquality failures. Singlelayers/prefixes are not independent generatedsamples.",
+  "not_tested": [
+    "Human artacceptance",
+    "True3D anatomy",
+    "Full8direction animationquality",
+    "Live1x flicker"
+  ],
+  "next_priority": [
+    "If genuine assemblyduplicate, design bounded correction using valid original sources; do not infer hiddenBODY pixels",
+    "If intrinsicrim, preserve assembly and inspect source/style acrosssame-direction phases before proposing newgeneration",
+    "Continue representative eightdirection validation, preserving perview occlusion"
+  ]
+}
