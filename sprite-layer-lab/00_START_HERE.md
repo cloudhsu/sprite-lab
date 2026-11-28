@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.45｜2026-11-28｜維護root｜狀態R051八向條件整合／已知缺陷保留／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.46｜2026-11-28｜維護root｜狀態R051八向條件整合／已知缺陷保留／正式接受0｜美術接受使用者。
+
+本次研究交付與新目錄重播入口：[DELIVERY_HANDOFF.md](DELIVERY_HANDOFF.md)。完整要求、25條覆蓋、48份凍結清單與64＋1檔新目錄重播均可追查；人物已知缺陷、未知及作者尚未驗收保留。
 
 2026-11-28 R051：八方向64曝光整合，NE/NW沿既有政策、其餘六向原版保留；主動作一次745ms停F08、循環另列。原Astra全56姿勢6欄覆核，17格19欄明標缺，手別／左右靴／承重未認證，作者尚未驗收。[整包檢視](http://127.0.0.1:8765/viewer/#version=R051-INTEGRATED&direction=NW&frame=0&inspection=final) · [流程](evidence/experiments/R051/WORKFLOW.md) · [分項結果](evidence/experiments/R051/reviews/ART_MATRIX.md)。
 
@@ -62,7 +64,7 @@
 
 [詳細流程與每次演化](evidence/experiments/R016/WORKFLOW.md) · [統計](evidence/experiments/R016/STATISTICS.md) · [改善與不足](evidence/experiments/R016/ASSESSMENT.md) · [原生圖集](evidence/experiments/R016/exports/R016-V002/atlas.json) · [文件治理](GOVERNANCE.md) · [全部流程HTML](http://127.0.0.1:8765/viewer/?view=workflow)。
 
-64格重播與局部範圍、圖集／APNG、網頁已驗證。NE雙銀邊、NW墨線與既有R015其他解剖限制仍REVIEW；不以代理審查代替使用者接受。原圖、prompt、失敗、圖層與討論全保留。R016當輪方法為0.16，目前方法見METHOD0.28；Skill未修改／未匯出。idle、move、dash、atk02/03、cast、hurt仍依[ACTION_PRODUCTION_PLAN](ACTION_PRODUCTION_PLAN.md)後續安排。
+64格重播與局部範圍、圖集／APNG、網頁已驗證。NE雙銀邊、NW墨線與既有R015其他解剖限制仍REVIEW；不以代理審查代替使用者接受。原圖、prompt、失敗、圖層與討論全保留。R016當輪方法為0.16，目前方法見[METHOD.md](METHOD.md)（現行0.39）；Skill未修改／未匯出。idle、move、dash、atk02/03、cast、hurt仍依[ACTION_PRODUCTION_PLAN](ACTION_PRODUCTION_PLAN.md)後續安排。
 
 2026-11-23 檢視器更新：右側人物預設50%不透明度，可切換圖層透視查看遮住的部件，或按「100% 原圖」還原；左側動畫與原始素材不變。[變更與驗證紀錄](evidence/amendments/R016-A002/README.md)。
 

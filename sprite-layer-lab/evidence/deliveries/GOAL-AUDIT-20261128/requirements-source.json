@@ -1,0 +1,271 @@
+{
+  "source": "REQUEST.md: complete user request in this conversation; stored goal objective is truncated and is not the scope authority",
+  "evaluation": "Root direct evidence check plus existing Astra independent coverage review; quality acceptance is separate",
+  "requirements": [
+    {
+      "id": "RQ01",
+      "requirement": "依實際檔案讀治理、現行方法、最新實驗及回饋；先排問題再實作",
+      "evidence": [
+        "AGENTS.md",
+        "LAB_GOVERNANCE.md",
+        "lab-registry.json",
+        "sprite-layer-lab/EXPERIMENT_PLAN.md",
+        "sprite-layer-lab/evidence/experiments/R017/WORKFLOW.md",
+        "sprite-layer-lab/evidence/experiments/R052/WORKFLOW.md"
+      ],
+      "limits": "問題優先序與實作已發生，後續可研究項仍列明。"
+    },
+    {
+      "id": "RQ02",
+      "requirement": "layer範圍及多Lab分工",
+      "evidence": [
+        "LAB_GOVERNANCE.md",
+        "lab-registry.json",
+        "sprite-layer-lab/METHOD.md"
+      ],
+      "limits": "pose/anatomy/comparisons獨立初始化不冒充已做；歷史比較仍依原資料追溯。"
+    },
+    {
+      "id": "RQ03",
+      "requirement": "每格/方向不固定圖層數，實際比較一起與分開生成",
+      "evidence": [
+        "sprite-layer-lab/evidence/experiments/R006/ASSESSMENT.md",
+        "sprite-layer-lab/evidence/experiments/R027/STATISTICS.md",
+        "sprite-layer-lab/evidence/experiments/R027/outcome.json",
+        "sprite-layer-lab/evidence/experiments/R051/inputs/source-index.json"
+      ],
+      "limits": "R027兩組皆退回且分組/輸出scope/ref同變，沒有普遍較佳分組或成本節省結論。"
+    },
+    {
+      "id": "RQ04",
+      "requirement": "保留完整臂/手/劍及來源，再以位置與遮擋合成",
+      "evidence": [
+        "sprite-layer-lab/evidence/experiments/R051/inputs/source-index.json",
+        "sprite-layer-lab/evidence/experiments/R052/inputs/source-index.json",
+        "sprite-layer-lab/evidence/experiments/R053/checks/composition.json"
+      ],
+      "limits": "完整父件保存不等於其解剖或比例已全數正確。"
+    },
+    {
+      "id": "RQ05",
+      "requirement": "檢查手腳左右、掌向、肩肘腕、握持/刃柄與身體動作",
+      "evidence": [
+        "sprite-layer-lab/evidence/experiments/R051/reviews/art-matrix.json",
+        "sprite-layer-lab/evidence/experiments/R051/reviews/ART_MATRIX.md",
+        "sprite-layer-lab/evidence/experiments/R027/STATISTICS.md"
+      ],
+      "limits": "56姿勢336欄已看；手別/左右靴/承重未認證，遮擋與細節不足留未知。"
+    },
+    {
+      "id": "RQ06",
+      "requirement": "按方向與相位決定疊序",
+      "evidence": [
+        "sprite-layer-lab/evidence/experiments/R048/WORKFLOW.md",
+        "sprite-layer-lab/evidence/experiments/R049/WORKFLOW.md",
+        "sprite-layer-lab/evidence/experiments/R050/WORKFLOW.md",
+        "sprite-layer-lab/evidence/experiments/R051/inputs/source-index.json"
+      ],
+      "limits": "NW/F07是已驗例外；不向其他格複製mask或全方向統一順序。"
+    },
+    {
+      "id": "RQ07",
+      "requirement": "3D/線稿/色塊及投影作定位比較，不把不可見當比例失敗",
+      "evidence": [
+        "sprite-layer-lab/evidence/experiments/R040/STATISTICS.md",
+        "sprite-layer-lab/evidence/experiments/R051/contracts/AD003-viewer-reference-links.json",
+        "sprite-layer-lab/evidence/experiments/R051/checks/viewer-browser.json"
+      ],
+      "limits": "3D是參照；AI關節觀測與模型深度均非真實解剖認證。"
+    },
+    {
+      "id": "RQ08",
+      "requirement": "區分透視縮短/真正比例問題，未知另標",
+      "evidence": [
+        "sprite-layer-lab/evidence/experiments/R027/STATISTICS.md",
+        "sprite-layer-lab/evidence/experiments/R040/ASSESSMENT.md",
+        "sprite-layer-lab/evidence/experiments/R051/reviews/art-matrix.json"
+      ],
+      "limits": "代理長度區間/被擋刃面/掌指不足不填PASS。"
+    },
+    {
+      "id": "RQ09",
+      "requirement": "乾淨透明畫布輸出、保留中間層/mask/合成",
+      "evidence": [
+        "sprite-layer-lab/tools/export_locked_frame.py",
+        "sprite-layer-lab/evidence/experiments/R009/checks/guide-free-replay.json",
+        "sprite-layer-lab/evidence/experiments/R051/checks/raster-reads.json",
+        "sprite-layer-lab/evidence/experiments/R053/checks/replay.json"
+      ],
+      "limits": "直接guide讀取有角色/hash守門；不能偵測歷史AI來源內已烘焙的proxy形狀。"
+    },
+    {
+      "id": "RQ10",
+      "requirement": "先代表小對照，驗後擴atk01完整八向",
+      "evidence": [
+        "sprite-layer-lab/evidence/experiments/R046/ASSESSMENT.md",
+        "sprite-layer-lab/evidence/experiments/R047/WORKFLOW.md",
+        "sprite-layer-lab/evidence/experiments/R049/WORKFLOW.md",
+        "sprite-layer-lab/evidence/experiments/R050/WORKFLOW.md",
+        "sprite-layer-lab/evidence/experiments/R051/STATISTICS.md"
+      ],
+      "limits": "八向交付為條件整合與驗證結果；六向原版48曝光清楚標記，非8向皆新改善。"
+    },
+    {
+      "id": "RQ11",
+      "requirement": "查地面/錨點/位移/非等速時長/銜接",
+      "evidence": [
+        "sprite-layer-lab/action-timeline.json",
+        "sprite-layer-lab/evidence/experiments/R051/checks/viewer-browser.json",
+        "sprite-layer-lab/evidence/experiments/R051/checks/ground-browser.json",
+        "sprite-layer-lab/evidence/experiments/R051/READSIDE.md"
+      ],
+      "limits": "主745ms一次停F08，loop另診斷；runtime位移未烘焙，不據此認證承重或GPU/主觀1x。"
+    },
+    {
+      "id": "RQ12",
+      "requirement": "其他動作沿既有規劃，達門檻再擴",
+      "evidence": [
+        "sprite-layer-lab/action-catalog.json",
+        "sprite-layer-lab/ACTION_PRODUCTION_PLAN.md"
+      ],
+      "limits": "idle/move/dash/atk02/03/cast/hurt屬後續規劃，沒有假造新動畫。"
+    },
+    {
+      "id": "RQ13",
+      "requirement": "先固定假設/版本hash/對照/因素/判準/額度/停止",
+      "evidence": [
+        "sprite-layer-lab/evidence/experiments/R027/contracts/trial-v1.json",
+        "sprite-layer-lab/evidence/experiments/R051/contracts/trial-v1.json",
+        "sprite-layer-lab/evidence/experiments/R052/contracts/trial-v1.json",
+        "sprite-layer-lab/evidence/experiments/R053/contracts/trial-v1.json"
+      ],
+      "limits": "優先單因子；早期分組共變因素已明列限制，R05365點先鎖再出唯一候選。"
+    },
+    {
+      "id": "RQ14",
+      "requirement": "保存實際prompt/模型資訊/全部原圖失敗/中間層/配方/逐格動畫檢查",
+      "evidence": [
+        "sprite-layer-lab/evidence/experiments/R027/checkpoints/C001/inventory.json",
+        "sprite-layer-lab/evidence/experiments/R043/STATISTICS.md",
+        "sprite-layer-lab/evidence/experiments/R051/checkpoints/C001/inventory.json",
+        "sprite-layer-lab/evidence/experiments/R053/checkpoints/C001/inventory.json"
+      ],
+      "limits": "無回圖輪次記0raw，不補造；R000過去未提供影像仍明標無法重現。"
+    },
+    {
+      "id": "RQ15",
+      "requirement": "底層模型未知記UNKNOWN，與要求的角色模型分開",
+      "evidence": [
+        "sprite-layer-lab/actors.json",
+        "sprite-layer-lab/evidence/experiments/R027/outcome.json",
+        "sprite-layer-lab/evidence/experiments/R051/checks/default-entrypoint.json"
+      ],
+      "limits": "requested gpt-6-luna不等於底層圖像模型；工具回傳沒有名稱。"
+    },
+    {
+      "id": "RQ16",
+      "requirement": "calls/來源組/層/合成/程式/AI/作者接受分母分開",
+      "evidence": [
+        "sprite-layer-lab/evidence/experiments/R027/STATISTICS.md",
+        "sprite-layer-lab/evidence/experiments/R051/STATISTICS.md",
+        "sprite-layer-lab/evidence/experiments/R052/STATISTICS.md",
+        "sprite-layer-lab/evidence/experiments/R053/STATISTICS.md"
+      ],
+      "limits": "同源AI標點與程式錯誤不當兩倍獨立樣本；明標19欄不是缺陷總數。"
+    },
+    {
+      "id": "RQ17",
+      "requirement": "逐步記操作/改善/不足/改案原因；凍結追加更正",
+      "evidence": [
+        "sprite-layer-lab/evolution.jsonl",
+        "sprite-layer-lab/GOVERNANCE.md",
+        "sprite-layer-lab/evidence/experiments/R051/WORKFLOW.md",
+        "sprite-layer-lab/evidence/experiments/R052/checks/EXECUTION_NOTES.md"
+      ],
+      "limits": "早期摘要/manifest與新stage events的格式不同，未冒充完整逐字聊天。"
+    },
+    {
+      "id": "RQ18",
+      "requirement": "原Luna/Astra角色/技能、hold與目的地保護；不可替代角色",
+      "evidence": [
+        "sprite-layer-lab/actors.json",
+        "sprite-layer-lab/runtime/generation-hold.json",
+        "sprite-layer-lab/evidence/experiments/R043/ASSESSMENT.md",
+        "sprite-layer-lab/evidence/experiments/R053/reviews/astra-package.json"
+      ],
+      "limits": "R043終止不重試，後續可獨立工作0新生成；root確定性合成沒有冒稱Luna新圖。"
+    },
+    {
+      "id": "RQ19",
+      "requirement": "同一研究檢視器選版/方向/逐格/連播/底稿/層/成品",
+      "evidence": [
+        "sprite-layer-lab/viewer/index.html",
+        "sprite-layer-lab/viewer/catalog.json",
+        "sprite-layer-lab/evidence/experiments/R051/checks/viewer-browser.json",
+        "sprite-layer-lab/evidence/experiments/R053/checks/viewer-browser.json"
+      ],
+      "limits": "單格診斷停用播放；三格只標診斷，主八向預設R051不偷換。"
+    },
+    {
+      "id": "RQ20",
+      "requirement": "有新發現/失敗教訓才寫新日誌",
+      "evidence": [
+        "sprite-layer-lab/evidence/experiments/R043/outcome.json",
+        "sprite-layer-lab/evidence/publications/DEVLOG-20261128-R052-R053/WORKFLOW.md"
+      ],
+      "limits": "R043未湊新篇；R052/R053合一篇L055；本交付核對無新研究發現，不加L056。"
+    },
+    {
+      "id": "RQ21",
+      "requirement": "延續最大篇號/系列主題；每篇1TXT+6PNG同層/evidence另存",
+      "evidence": [
+        "lab-registry.json",
+        "sprite-layer-lab/devlogs/series.json",
+        "sprite-layer-lab/evidence/publications/LAYER-SERIES/posts/L055/post.json"
+      ],
+      "limits": "現在55篇330圖，發文夾7檔，不含images子夾。"
+    },
+    {
+      "id": "RQ22",
+      "requirement": "同一日誌網頁搜尋/圖片/複製/發布；保作者手稿及舊發布",
+      "evidence": [
+        "sprite-layer-lab/devlogs/index.html",
+        "sprite-layer-lab/devlogs/SHA256SUMS",
+        "sprite-layer-lab/evidence/publications/DEVLOG-20261126/publication-status.json",
+        "sprite-layer-lab/evidence/publications/DEVLOG-20261128-R052-R053/checks/reader-browser.json"
+      ],
+      "limits": "6篇雙平台已發/49草稿；本機整理不代表外部發文，不記日期和連結。"
+    },
+    {
+      "id": "RQ23",
+      "requirement": "實測/推論/限制/未來分清；配圖優先真實證據",
+      "evidence": [
+        "sprite-layer-lab/evidence/publications/DEVLOG-20261128-R052-R053/asset-receipt.json",
+        "sprite-layer-lab/evidence/publications/DEVLOG-20261128-R052-R053/reviews/astra-A01.json",
+        "sprite-layer-lab/evidence/publications/DEVLOG-20261128-R052-R053/reviews/astra-final-review.json"
+      ],
+      "limits": "A01收窄歸因、A02七檔核可；概念與真實用途有圖說。"
+    },
+    {
+      "id": "RQ24",
+      "requirement": "完整階段經原Astra後root整合驗證/commit/push/讀回",
+      "evidence": [
+        "sprite-layer-lab/evidence/deliveries/R052-R053/integration-browser.json",
+        "sprite-layer-lab/evidence/deliveries/R052-R053/repository-audit.json",
+        "sprite-layer-lab/evidence/git/readbacks/333811d90ceb69a92fb5b6d80cf398cfd23a0b08.json"
+      ],
+      "limits": "原研究261變更已遠端ref/bytes讀回；本行政交付提交另由root最後讀回。"
+    },
+    {
+      "id": "RQ25",
+      "requirement": "完成標準：方法對照/可重播/案例/八向結果/演化/日誌網頁",
+      "evidence": [
+        "sprite-layer-lab/evidence/deliveries/GOAL-AUDIT-20261128/REQUEST.md",
+        "sprite-layer-lab/evidence/deliveries/GOAL-AUDIT-20261128/reviews/astra-coverage.json",
+        "sprite-layer-lab/evidence/experiments/R051/outcome.json",
+        "sprite-layer-lab/evidence/experiments/R053/outcome.json"
+      ],
+      "limits": "交付完成不等於品質全過；17格19欄已知、手別/靴/承重/1x未知與作者未驗收保留。"
+    }
+  ]
+}

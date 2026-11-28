@@ -1,0 +1,570 @@
+{
+  "status": "ROOT_DELIVERY_REQUIREMENTS_PROVEN_CONTENT_SCOPE",
+  "source": "4ae1e53419e1c1574ba335e69f4812f3a83d136643eb849606524fa55ec83623",
+  "requirements": [
+    {
+      "id": "RQ01",
+      "requirement": "依實際檔案讀治理、現行方法、最新實驗及回饋；先排問題再實作",
+      "evidence": [
+        {
+          "path": "AGENTS.md",
+          "sha256": "8824095f69876b073cbd6b09c2e455d8d7238a39959428c0d14923a1f0588574"
+        },
+        {
+          "path": "LAB_GOVERNANCE.md",
+          "sha256": "de2deefd46031ac7781645b225fd2c33d12c71ab3e8f8d665d2f9844f1c438a1"
+        },
+        {
+          "path": "lab-registry.json",
+          "sha256": "fb5ad1bb423278136e8a76e16db9fac231f06ee00d83bf74324b6b82bf7fb1ce"
+        },
+        {
+          "path": "sprite-layer-lab/EXPERIMENT_PLAN.md",
+          "sha256": "93c965d080883df5b1f72e62f34ef33cb7e80704387fcec86e0c38ed99cdf260"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R017/WORKFLOW.md",
+          "sha256": "21815654bebc3696d3071b0b7728e4e184541ca577da4cb276f4b72c179b2c8c"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R052/WORKFLOW.md",
+          "sha256": "c820061ee3bc786db1d941349857ac268997fc0b45c1506da8cb037fa08a6664"
+        }
+      ],
+      "limits": "問題優先序與實作已發生，後續可研究項仍列明。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ02",
+      "requirement": "layer範圍及多Lab分工",
+      "evidence": [
+        {
+          "path": "LAB_GOVERNANCE.md",
+          "sha256": "de2deefd46031ac7781645b225fd2c33d12c71ab3e8f8d665d2f9844f1c438a1"
+        },
+        {
+          "path": "lab-registry.json",
+          "sha256": "fb5ad1bb423278136e8a76e16db9fac231f06ee00d83bf74324b6b82bf7fb1ce"
+        },
+        {
+          "path": "sprite-layer-lab/METHOD.md",
+          "sha256": "d646ff1610b0dd94feef8d53b914a43b5cc0628e8f858d53f731e0ea4bac78e0"
+        }
+      ],
+      "limits": "pose/anatomy/comparisons獨立初始化不冒充已做；歷史比較仍依原資料追溯。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ03",
+      "requirement": "每格/方向不固定圖層數，實際比較一起與分開生成",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R006/ASSESSMENT.md",
+          "sha256": "063f2b6029b3ce855f43036d82e80656461870859360bbdb2323d6b6f6d079fc"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R027/STATISTICS.md",
+          "sha256": "595143c97ff81718d5c1443573c01dd9768d0b3aeca6c202ba28dc8c054bfd4f"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R027/outcome.json",
+          "sha256": "2eef9e6660e032d7711103276279a4a1430896c9e8b97970c6b828f3a7d55bda"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/inputs/source-index.json",
+          "sha256": "2497206a6d4c231386290c74084d568c4de3f6aee8b5ee3478688a16040b2be5"
+        }
+      ],
+      "limits": "R027兩組皆退回且分組/輸出scope/ref同變，沒有普遍較佳分組或成本節省結論。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ04",
+      "requirement": "保留完整臂/手/劍及來源，再以位置與遮擋合成",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/inputs/source-index.json",
+          "sha256": "2497206a6d4c231386290c74084d568c4de3f6aee8b5ee3478688a16040b2be5"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R052/inputs/source-index.json",
+          "sha256": "560bb68f639c87ed922f4c61589d4f88ae427aa1bf3a7e1a943cae50965903f1"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R053/checks/composition.json",
+          "sha256": "60dd0807cc83e483d3090c2b9db970dfaafae06931a80c1df86660a1ef6531ca"
+        }
+      ],
+      "limits": "完整父件保存不等於其解剖或比例已全數正確。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ05",
+      "requirement": "檢查手腳左右、掌向、肩肘腕、握持/刃柄與身體動作",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/reviews/art-matrix.json",
+          "sha256": "32161cac0fa29ba2f0ef290bc3465aa6e4593d65ce180782a8e5c3b48364172e"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/reviews/ART_MATRIX.md",
+          "sha256": "6953ac73c2decfe45416a0b1fd715773678b92bcbb66aba0c6ac48e3321d614e"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R027/STATISTICS.md",
+          "sha256": "595143c97ff81718d5c1443573c01dd9768d0b3aeca6c202ba28dc8c054bfd4f"
+        }
+      ],
+      "limits": "56姿勢336欄已看；手別/左右靴/承重未認證，遮擋與細節不足留未知。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ06",
+      "requirement": "按方向與相位決定疊序",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R048/WORKFLOW.md",
+          "sha256": "fbebb5de425afa97b8e24014c29a60770884c6d05a97a537637f1103f7c89dc1"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R049/WORKFLOW.md",
+          "sha256": "ab5243faeb71c9d5bcce14b7263b92d7cc8b1b33d1c63c88f047793c7b39f5b9"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R050/WORKFLOW.md",
+          "sha256": "12a9c3272b3845bb19c28ef776e6380dd21ce92f0e7c7194b04d6650c6fe57ea"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/inputs/source-index.json",
+          "sha256": "2497206a6d4c231386290c74084d568c4de3f6aee8b5ee3478688a16040b2be5"
+        }
+      ],
+      "limits": "NW/F07是已驗例外；不向其他格複製mask或全方向統一順序。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ07",
+      "requirement": "3D/線稿/色塊及投影作定位比較，不把不可見當比例失敗",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R040/STATISTICS.md",
+          "sha256": "4ac98f9b2708207214ee890741726b9f80e8261dc21a57d594900973cb292b87"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/contracts/AD003-viewer-reference-links.json",
+          "sha256": "e305b32c868624f9fcc03e1a65daadaf569016dde03be58038f6fd73fa5c7a29"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/checks/viewer-browser.json",
+          "sha256": "772c92662fa46a766080ce767b8a20d4c4237a5a2696ed7d790b01fd58d79bd1"
+        }
+      ],
+      "limits": "3D是參照；AI關節觀測與模型深度均非真實解剖認證。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ08",
+      "requirement": "區分透視縮短/真正比例問題，未知另標",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R027/STATISTICS.md",
+          "sha256": "595143c97ff81718d5c1443573c01dd9768d0b3aeca6c202ba28dc8c054bfd4f"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R040/ASSESSMENT.md",
+          "sha256": "bddd8473f6f33dfc443494e798c159e2b63f393a87346c13ee45e33febc6bdd3"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/reviews/art-matrix.json",
+          "sha256": "32161cac0fa29ba2f0ef290bc3465aa6e4593d65ce180782a8e5c3b48364172e"
+        }
+      ],
+      "limits": "代理長度區間/被擋刃面/掌指不足不填PASS。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ09",
+      "requirement": "乾淨透明畫布輸出、保留中間層/mask/合成",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/tools/export_locked_frame.py",
+          "sha256": "668e55ced612a33b7c938c68b54f165bd56dff1c38db14893293bab6f57fa74a"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R009/checks/guide-free-replay.json",
+          "sha256": "a2116bbec2a686363571e7966f9a0384d71ca9de780b2202c3a220c95b462852"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/checks/raster-reads.json",
+          "sha256": "62643918fea5118e5901c013bf3074e9856a19e3c2bb7c8d01250151cb0e7707"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R053/checks/replay.json",
+          "sha256": "9a196d6f84a41985e42599fb33d641e878396da317d54c3e2817201210668b91"
+        }
+      ],
+      "limits": "直接guide讀取有角色/hash守門；不能偵測歷史AI來源內已烘焙的proxy形狀。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ10",
+      "requirement": "先代表小對照，驗後擴atk01完整八向",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R046/ASSESSMENT.md",
+          "sha256": "441beb01659c89c0b420c101c851a4c9829dbd152699f632917e900273b50630"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R047/WORKFLOW.md",
+          "sha256": "548bb85c08f70f7271e4bc8626c13766eb74fd81d2e807d0aefd287f8e21d2ef"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R049/WORKFLOW.md",
+          "sha256": "ab5243faeb71c9d5bcce14b7263b92d7cc8b1b33d1c63c88f047793c7b39f5b9"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R050/WORKFLOW.md",
+          "sha256": "12a9c3272b3845bb19c28ef776e6380dd21ce92f0e7c7194b04d6650c6fe57ea"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/STATISTICS.md",
+          "sha256": "37ccca0f820b2d2a24b3ff3300e885425381f3e92f8129a097e4beac002165fc"
+        }
+      ],
+      "limits": "八向交付為條件整合與驗證結果；六向原版48曝光清楚標記，非8向皆新改善。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ11",
+      "requirement": "查地面/錨點/位移/非等速時長/銜接",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/action-timeline.json",
+          "sha256": "7d99b9f04024b0f5c41982559949e2b5a7d85e30cf2520eacb696d355e2c78c7"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/checks/viewer-browser.json",
+          "sha256": "772c92662fa46a766080ce767b8a20d4c4237a5a2696ed7d790b01fd58d79bd1"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/checks/ground-browser.json",
+          "sha256": "d044caf65a60d630dbaaff9d9f507c3b9f9822127af17cb5c90586ce1be553db"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/READSIDE.md",
+          "sha256": "7d3d2aa2bf64287ee933d812345a7c3958fdfc38e13a8425ec71d8c0085d0419"
+        }
+      ],
+      "limits": "主745ms一次停F08，loop另診斷；runtime位移未烘焙，不據此認證承重或GPU/主觀1x。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ12",
+      "requirement": "其他動作沿既有規劃，達門檻再擴",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/action-catalog.json",
+          "sha256": "506893bcccaf83d12f179c9ce6a700589de325cfbdd921237e8f2fa2105dd3cf"
+        },
+        {
+          "path": "sprite-layer-lab/ACTION_PRODUCTION_PLAN.md",
+          "sha256": "44779f3511352bfa1adcb94df7aabd4ce73f7c6f9cde81742d14e88e1ec770fd"
+        }
+      ],
+      "limits": "idle/move/dash/atk02/03/cast/hurt屬後續規劃，沒有假造新動畫。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ13",
+      "requirement": "先固定假設/版本hash/對照/因素/判準/額度/停止",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R027/contracts/trial-v1.json",
+          "sha256": "aff5c00ab492cac74cb5967416bd203c5ade08a63f2df0f622e578e70784427c"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/contracts/trial-v1.json",
+          "sha256": "f614e366bf0ba8932fdce92dd62605dc20fe1df75bcfcc5a8915b03c0cd7e320"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R052/contracts/trial-v1.json",
+          "sha256": "25af1f0d03f2db3a46efc5707b5199451368919c22c6ced30c53c1c75f896854"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R053/contracts/trial-v1.json",
+          "sha256": "8ee64aca249d1762e7f1e2ec1034f6f1b8882ccdb253ae401d49da4dcea1b496"
+        }
+      ],
+      "limits": "優先單因子；早期分組共變因素已明列限制，R05365點先鎖再出唯一候選。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ14",
+      "requirement": "保存實際prompt/模型資訊/全部原圖失敗/中間層/配方/逐格動畫檢查",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R027/checkpoints/C001/inventory.json",
+          "sha256": "39a7b132d296ae8118691fd18ab0d5370737bc66b008b16c91fd3f14c8ff0da3"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R043/STATISTICS.md",
+          "sha256": "6106596cc5e2eff18f9ee010b3d880954c6dcd7e9a9dada6a3b08ac7601c5d49"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/checkpoints/C001/inventory.json",
+          "sha256": "f27ac2e5ad98afb24a5ce22b991c647abafffb98b54d4b0bca6f43b893da3800"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R053/checkpoints/C001/inventory.json",
+          "sha256": "85a540b9db887ff97dd740266f6641e87662f9a1dfe5fb96e13b61edf735c853"
+        }
+      ],
+      "limits": "無回圖輪次記0raw，不補造；R000過去未提供影像仍明標無法重現。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ15",
+      "requirement": "底層模型未知記UNKNOWN，與要求的角色模型分開",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/actors.json",
+          "sha256": "ec1856b7f4604b5734ea74a10ec94e4eeff1a6c29a0a1ea9409596e66547f320"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R027/outcome.json",
+          "sha256": "2eef9e6660e032d7711103276279a4a1430896c9e8b97970c6b828f3a7d55bda"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/checks/default-entrypoint.json",
+          "sha256": "fd33cc270864edf4ca84884b5a3345bc65e6d98487815bc2779ae85b5ad44d51"
+        }
+      ],
+      "limits": "requested gpt-6-luna不等於底層圖像模型；工具回傳沒有名稱。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ16",
+      "requirement": "calls/來源組/層/合成/程式/AI/作者接受分母分開",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R027/STATISTICS.md",
+          "sha256": "595143c97ff81718d5c1443573c01dd9768d0b3aeca6c202ba28dc8c054bfd4f"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/STATISTICS.md",
+          "sha256": "37ccca0f820b2d2a24b3ff3300e885425381f3e92f8129a097e4beac002165fc"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R052/STATISTICS.md",
+          "sha256": "79a999fc58231a0f34eb2df7db43e5267e7f64790a2844c9e3fca0ebab70617c"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R053/STATISTICS.md",
+          "sha256": "81f1c55ead69bb4fcc9325e4515008ed452a21966c333ea4067690252d75d61f"
+        }
+      ],
+      "limits": "同源AI標點與程式錯誤不當兩倍獨立樣本；明標19欄不是缺陷總數。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ17",
+      "requirement": "逐步記操作/改善/不足/改案原因；凍結追加更正",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/evolution.jsonl",
+          "sha256": "3a4299573790831b61f0c73af8fbb4f651ae1c82e8f2828bb011371d1fa46998"
+        },
+        {
+          "path": "sprite-layer-lab/GOVERNANCE.md",
+          "sha256": "6ed39c5afbaa2b14df5cbc5a562b5ed64f73ba97fa95cecbf40cac41857577f0"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/WORKFLOW.md",
+          "sha256": "43abf3aefa8f80c53a0bad64884b158646b215a63049988699444f75d6e3e812"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R052/checks/EXECUTION_NOTES.md",
+          "sha256": "a75e614dfcca08cb1060eea2d3360074a64b14fb13ff857c870a09d75666fc32"
+        }
+      ],
+      "limits": "早期摘要/manifest與新stage events的格式不同，未冒充完整逐字聊天。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ18",
+      "requirement": "原Luna/Astra角色/技能、hold與目的地保護；不可替代角色",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/actors.json",
+          "sha256": "ec1856b7f4604b5734ea74a10ec94e4eeff1a6c29a0a1ea9409596e66547f320"
+        },
+        {
+          "path": "sprite-layer-lab/runtime/generation-hold.json",
+          "sha256": "99aae1619e001495ff7d6d204f25042dda88fa82d7124b4a6d4f84f093211ef0"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R043/ASSESSMENT.md",
+          "sha256": "65948715648cb34744b53e80e3fc6793abab30df796de51779d261a39b910fd9"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R053/reviews/astra-package.json",
+          "sha256": "729e51eb426dc2907e50b32e5cc2c16f503443e444a7f20744d6edcf5a521138"
+        }
+      ],
+      "limits": "R043終止不重試，後續可獨立工作0新生成；root確定性合成沒有冒稱Luna新圖。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ19",
+      "requirement": "同一研究檢視器選版/方向/逐格/連播/底稿/層/成品",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/viewer/index.html",
+          "sha256": "583a373ca3e298f307afedb3b605e0e62f8650b08e2ca0cc28c0255064b8b570"
+        },
+        {
+          "path": "sprite-layer-lab/viewer/catalog.json",
+          "sha256": "e39f52c36e66df36d4d49900e7273b4567e9098f08a5d2b124f9a0c757267bdf"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/checks/viewer-browser.json",
+          "sha256": "772c92662fa46a766080ce767b8a20d4c4237a5a2696ed7d790b01fd58d79bd1"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R053/checks/viewer-browser.json",
+          "sha256": "83072d0caf334d84dd150fc99f2bc5adb08bc20896df7a9aa95e16043d319a78"
+        }
+      ],
+      "limits": "單格診斷停用播放；三格只標診斷，主八向預設R051不偷換。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ20",
+      "requirement": "有新發現/失敗教訓才寫新日誌",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R043/outcome.json",
+          "sha256": "19ef6e85597cc4fca07e1f34b751dac95d624d7a56af8b105c7ca96da6a67705"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/publications/DEVLOG-20261128-R052-R053/WORKFLOW.md",
+          "sha256": "bac3ac776e224cb9309cc43654c995987246eb4c25223e67e126e35244529428"
+        }
+      ],
+      "limits": "R043未湊新篇；R052/R053合一篇L055；本交付核對無新研究發現，不加L056。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ21",
+      "requirement": "延續最大篇號/系列主題；每篇1TXT+6PNG同層/evidence另存",
+      "evidence": [
+        {
+          "path": "lab-registry.json",
+          "sha256": "fb5ad1bb423278136e8a76e16db9fac231f06ee00d83bf74324b6b82bf7fb1ce"
+        },
+        {
+          "path": "sprite-layer-lab/devlogs/series.json",
+          "sha256": "cf83039023695a340602e43fa756251e63a63b3866c7cf8e006865f947dd8364"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/publications/LAYER-SERIES/posts/L055/post.json",
+          "sha256": "889a0f63c7f86a0092db9d2d4530bb0ddef1bbcf0e58b968b0688ffa1fc0213d"
+        }
+      ],
+      "limits": "現在55篇330圖，發文夾7檔，不含images子夾。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ22",
+      "requirement": "同一日誌網頁搜尋/圖片/複製/發布；保作者手稿及舊發布",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/devlogs/index.html",
+          "sha256": "6b63adc4a17fcb320e35f571f63bcc5d04b1ca3d4c721fd046af861c91aa2d18"
+        },
+        {
+          "path": "sprite-layer-lab/devlogs/SHA256SUMS",
+          "sha256": "046d2992f4b2591f0f4cd3b7e7efb6640f3d3d484f2f6c40fec99059d43932ef"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/publications/DEVLOG-20261126/publication-status.json",
+          "sha256": "b6fd6bf538d5868a20002902ad5a665c313801300ae940ae2fb50dd02b26889a"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/publications/DEVLOG-20261128-R052-R053/checks/reader-browser.json",
+          "sha256": "e358350ca46f3edb23ec0a617d079f5ba6cd78ff672e1d25994c4c01f784b37d"
+        }
+      ],
+      "limits": "6篇雙平台已發/49草稿；本機整理不代表外部發文，不記日期和連結。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ23",
+      "requirement": "實測/推論/限制/未來分清；配圖優先真實證據",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/evidence/publications/DEVLOG-20261128-R052-R053/asset-receipt.json",
+          "sha256": "2639ac843f90f5ec4c18065acb7efc20ef06e579f3545605a7b434643fc4067d"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/publications/DEVLOG-20261128-R052-R053/reviews/astra-A01.json",
+          "sha256": "83090b497916e67f28b0df3c0b5de5e7a87f538fa9d862d03f88c53ad461e731"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/publications/DEVLOG-20261128-R052-R053/reviews/astra-final-review.json",
+          "sha256": "3a126e271adecd1006413afbfe6bff69a4c6aaa37f8b6f706db0c18cbfca001b"
+        }
+      ],
+      "limits": "A01收窄歸因、A02七檔核可；概念與真實用途有圖說。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ24",
+      "requirement": "完整階段經原Astra後root整合驗證/commit/push/讀回",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/evidence/deliveries/R052-R053/integration-browser.json",
+          "sha256": "5147a228e5da526fa0325fcac781baf3ed6c0f836abc0a3e27c52136f76078df"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/deliveries/R052-R053/repository-audit.json",
+          "sha256": "83c68ecca18ab649c29dec87fd910657284bcab8b036da4e050f76b44ac323ec"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/git/readbacks/333811d90ceb69a92fb5b6d80cf398cfd23a0b08.json",
+          "sha256": "58454610b653f8203c6345ed3a7dfb4d5ec34f943ebd8b7ffb1f06f3ba6b242a"
+        }
+      ],
+      "limits": "原研究261變更已遠端ref/bytes讀回；本行政交付提交另由root最後讀回。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    },
+    {
+      "id": "RQ25",
+      "requirement": "完成標準：方法對照/可重播/案例/八向結果/演化/日誌網頁",
+      "evidence": [
+        {
+          "path": "sprite-layer-lab/evidence/deliveries/GOAL-AUDIT-20261128/REQUEST.md",
+          "sha256": "d3c29f74f047f12f939974f8b25b7a37edf250d0ff8f8f96f15a40e4d565fbe4"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/deliveries/GOAL-AUDIT-20261128/reviews/astra-coverage.json",
+          "sha256": "c6004f2f24513dad00e0ab92ff860b2fac23daa298c9e15e0dbb3d1f83d45420"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R051/outcome.json",
+          "sha256": "9e3407c154c846d55ed6b94b5514746225649a20b4e016b5730724564dd56208"
+        },
+        {
+          "path": "sprite-layer-lab/evidence/experiments/R053/outcome.json",
+          "sha256": "a46955035a718c83041b31ca8d65d6199435ca0592a6797e8dabc68e282dfbb3"
+        }
+      ],
+      "limits": "交付完成不等於品質全過；17格19欄已知、手別/靴/承重/1x未知與作者未驗收保留。",
+      "verdict": "PROVEN_DELIVERY_WITH_RECORDED_LIMITS"
+    }
+  ],
+  "quality_status": "PARTIAL_KNOWN_DEFECTS_AND_UNOBSERVABLE_ANATOMY",
+  "owner_review": "NOT_REVIEWED",
+  "basis": "Root read actual requirements andrecords; semantic support also independentlyreviewed byexistingAstra. Existence/hash checks alone do not certifyquality.",
+  "final_gate": "Root must finishAstrahandoff review,commit,push andactualremote readback before goalcomplete."
+}
