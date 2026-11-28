@@ -117865,6 +117865,1910 @@
           ]
         }
       }
+    },
+    {
+      "id": "R047-CONTROL",
+      "label": "R047 · NE八格原雙來源對照",
+      "artifact_kind": "COMPLETE_DIRECTION_DIAGNOSTIC",
+      "status": "NE_CAP_SOURCE_CONSISTENCY_SUPPORTED_OWNER_NOT_REVIEWED",
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md",
+      "models": {
+        "orchestrator": "root exactsource export; existing Luna art",
+        "image_model": null,
+        "note": "本輪0imagecalls；原底層模型未公開。"
+      },
+      "directions": {
+        "NE": {
+          "status": "八格甲緣與可見接合有支持／共同缺陷保留",
+          "playback_allowed": true,
+          "playback_mode": "loop",
+          "sequence_label": "完整8曝光 · 745ms · F08回用F01／非正式採用",
+          "note": "首尾同姿勢合計180ms為原時長；只支援NE本政策，其他方向未套用。",
+          "frames": [
+            {
+              "id": "F01",
+              "phase": "平常持劍",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R047/composites/CONTROL/F01.png",
+              "composition_record": "../evidence/experiments/R047/composites/CONTROL/F01.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F01-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/ORIGINAL-outside-repair1254.png",
+                  "sha256": "33c50122891a6047b5ac502826eeef40115bcb8ae2eda5c1177ecf30859a7f15"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/RIGHT-back-SCOPED1254.png",
+                  "sha256": "a24a20bf01ffd97e44f5d75babfeae9ad7a63f1856cc33a90d0b274bb1f6fa00"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "5f214b1ed45f353cf4c3d02eb91b5a39986e65ceae69225e0f569c8f5c966073"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "a542dfb47222ed66e171654a572706d271729e6955be9e9eb61442bbf9b85b00"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/RIGHT-front-SCOPED1254.png",
+                  "sha256": "76c442753a35027a59b2f328fbc6c577366548c3af15bda419d7a1302c09fa82"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "878c411f739519db57c213b3b829ed8ad305db8c52e3de24b0d1fbbfabcdd687"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F01-F04.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F01 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F01.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/CONTROL.json",
+                  "path": "../evidence/experiments/R047/sequences/CONTROL.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／原版診斷"
+            },
+            {
+              "id": "F02",
+              "phase": "抬肘／蓄力",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R047/composites/CONTROL/F02.png",
+              "composition_record": "../evidence/experiments/R047/composites/CONTROL/F02.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F02-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F02/ORIGINAL-outside-repair1254.png",
+                  "sha256": "bd06d0828918a9f5c90b824d2d948b42fe382f22f7081897e86ff545b38c89dd"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F02/RIGHT-back-SCOPED1254.png",
+                  "sha256": "784393ecfac18c8d67fcdbfd4542b753f946eb7abb2c2ee76bfa4317f3dd4a1f"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "881a52de4be2641e6fa442c509b73b1d96af73e4edaf2f8f9597ddbcd5f1c8e3"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "9871cbc4d3b7abd50e13956033a507be93c8ed27363ae4d0069e609add2534a8"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F02/RIGHT-front-SCOPED1254.png",
+                  "sha256": "110a9b63965a6d2d21e1b46ca69b634d73fb1f4d729f03263f87024e65d1de66"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "26a01d6832c2ef5a073d1a616b0a23fc4ad191cc48ece8d1f7811f4d1fbf8fa4"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F01-F04.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F02 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F02.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/CONTROL.json",
+                  "path": "../evidence/experiments/R047/sequences/CONTROL.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／原版診斷"
+            },
+            {
+              "id": "F03",
+              "phase": "舉劍過頭",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R047/composites/CONTROL/F03.png",
+              "composition_record": "../evidence/experiments/R047/composites/CONTROL/F03.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F03/ORIGINAL-outside-repair1254.png",
+                  "sha256": "4eb17af006a5b6c76050a80c964cc73fc79993dc4ee7927de4f7f7f0ae66d914"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F03/RIGHT-back-SCOPED1254.png",
+                  "sha256": "0011086d08d534be4db56e77250487327e2b9385816ba720c3c05a3d15ff46d1"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F03/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "89d7a3aa10e0c94def650c31d212e559bda2ecf95fa20635cc979bcb3fe99e26"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F03/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "d4cf1294336157d143e898651fe1c8b19b5a52b01bd0b6b91768341437de1554"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F03/RIGHT-front-SCOPED1254.png",
+                  "sha256": "6e91d5e65b99e3b2008cd57c7d19e6df174374f92ab4ad8d777768f7a9210d50"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F03/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "45d16a8a9976028b2874ecc357a39f69261b5aa82921004ed18723f80c9de31d"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F01-F04.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F03 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F03.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/CONTROL.json",
+                  "path": "../evidence/experiments/R047/sequences/CONTROL.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／原版診斷"
+            },
+            {
+              "id": "F04",
+              "phase": "前踏／啟斬",
+              "duration_ms": 65,
+              "image": "../evidence/experiments/R047/composites/CONTROL/F04.png",
+              "composition_record": "../evidence/experiments/R047/composites/CONTROL/F04.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F04-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F04/ORIGINAL-outside-repair1254.png",
+                  "sha256": "6b6867e9ebe51cd115d78fd07a5038f733a86594c0c35b8c003ab8375d878f45"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F04/RIGHT-back-SCOPED1254.png",
+                  "sha256": "b6564cbb42013c71ac00f7da8f526a25ac668b5b6bdef6f707bc538303e82fdb"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F04/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "007b61fc5ad9e13b5a5e0231a172268f7d6533e5f7e8be8bb202a0fff0a4c3b0"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F04/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "f8c33965e5654f13dc7b53bd4c2f71515fabc9b5e1d7438498dd0cb19489470d"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F04/RIGHT-front-SCOPED1254.png",
+                  "sha256": "505ba4190029d47dffab76d18ecddd1d684d1547358a8b803d5df213acb80a7b"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F04/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "97488846687feb872acfea901046718e2961fac994a4971a2cffb378a0dbef2d"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F01-F04.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F04 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F04.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/CONTROL.json",
+                  "path": "../evidence/experiments/R047/sequences/CONTROL.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／原版診斷"
+            },
+            {
+              "id": "F05",
+              "phase": "主斬／弓步承重",
+              "duration_ms": 65,
+              "image": "../evidence/experiments/R047/composites/CONTROL/F05.png",
+              "composition_record": "../evidence/experiments/R047/composites/CONTROL/F05.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F05-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F05/ORIGINAL-outside-repair1254.png",
+                  "sha256": "1f9067d5f9e0b77cd6dc538b607fadbf33eae53a27e67d79f7f6b725689e82c4"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F05/RIGHT-back-SCOPED1254.png",
+                  "sha256": "3879508018ffae1b1a64a7c2f5c060cef155afde9ad69b5cd7c13e4860dd9d20"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F05/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "d2f75a6389259b2a2e2b55d994ad7fa6e4346eb89f17b29b34719da193b72dd7"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F05/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "32297f4fce70553a9f39a47a94369aa5b3ec0f2382fb2dfc8adeac6cc8c2d99b"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F05/RIGHT-front-SCOPED1254.png",
+                  "sha256": "49a4fd479095c6f6d2667abfc9f64852d673f1c10a6b78c97fc77ab8c3e4d263"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F05/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "77edd9d81ef76e27d4858df9d3d67e40230d5d9f643762cf91cd7c312ec96bd3"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F05-F08.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F05 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F05.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/CONTROL.json",
+                  "path": "../evidence/experiments/R047/sequences/CONTROL.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／原版診斷"
+            },
+            {
+              "id": "F06",
+              "phase": "隨揮／壓低收勢",
+              "duration_ms": 95,
+              "image": "../evidence/experiments/R047/composites/CONTROL/F06.png",
+              "composition_record": "../evidence/experiments/R047/composites/CONTROL/F06.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F06-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F06/ORIGINAL-outside-repair1254.png",
+                  "sha256": "e1ceb5925f5e211ceb384b99d7b01aa208407aff3c41062ba393f9c1a25f38e1"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F06/RIGHT-back-SCOPED1254.png",
+                  "sha256": "077fa228dbdab6395a3e68fb26f51259c379cc69521b15d19d8fe7bd3ccd4dd5"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F06/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "d2f75a6389259b2a2e2b55d994ad7fa6e4346eb89f17b29b34719da193b72dd7"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F06/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "e4c1ff73ae2dbf186624bad5b3267ccd5a5b71093a23d48cf6b1a19ec601bd5d"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F06/RIGHT-front-SCOPED1254.png",
+                  "sha256": "2c792ce111c5b710f7f49c46d11d671fcf7a88aa73df14a01d2c374e5d2aaaa0"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F06/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "5601533d30782b04b7e07c47f94a4e625e884b9b909e461f84606d371adceb42"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F05-F08.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F06 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F06.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/CONTROL.json",
+                  "path": "../evidence/experiments/R047/sequences/CONTROL.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／原版診斷"
+            },
+            {
+              "id": "F07",
+              "phase": "回重心／收劍",
+              "duration_ms": 110,
+              "image": "../evidence/experiments/R047/composites/CONTROL/F07.png",
+              "composition_record": "../evidence/experiments/R047/composites/CONTROL/F07.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F07-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F07/ORIGINAL-outside-repair1254.png",
+                  "sha256": "3e455de45f48fba39f7ea321b12c21d0d3588a242ea8f5722cd2a4121b5c37dd"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F07/RIGHT-back-SCOPED1254.png",
+                  "sha256": "be6aa57d80a6a3ae24dd25024c2e69991e79e6eba2670c33ed7110b33defb957"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F07/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "664ebcb8b01097d3ffbd7b093fcd185864d79b2b8d66aa29348defef9641ee27"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F07/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "f5b3509d509dfd8b809b5a82a05048b4bd5b7ce9b4b7d2d8e2c1ac353fe06d14"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F07/RIGHT-front-SCOPED1254.png",
+                  "sha256": "79c2976b287f01d512f5ad9d602160a09ba58a70805580b3fb519d661d5c1c12"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F07/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "9b9c9eefb6e33105f9774169471ed707235659ea39c110d26505eee633fb3aa9"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F05-F08.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F07 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F07.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/CONTROL.json",
+                  "path": "../evidence/experiments/R047/sequences/CONTROL.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／原版診斷"
+            },
+            {
+              "id": "F08",
+              "phase": "回到原站姿",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R047/composites/CONTROL/F08.png",
+              "composition_record": "../evidence/experiments/R047/composites/CONTROL/F08.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F08-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/ORIGINAL-outside-repair1254.png",
+                  "sha256": "33c50122891a6047b5ac502826eeef40115bcb8ae2eda5c1177ecf30859a7f15"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/RIGHT-back-SCOPED1254.png",
+                  "sha256": "a24a20bf01ffd97e44f5d75babfeae9ad7a63f1856cc33a90d0b274bb1f6fa00"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "5f214b1ed45f353cf4c3d02eb91b5a39986e65ceae69225e0f569c8f5c966073"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "a542dfb47222ed66e171654a572706d271729e6955be9e9eb61442bbf9b85b00"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/RIGHT-front-SCOPED1254.png",
+                  "sha256": "76c442753a35027a59b2f328fbc6c577366548c3af15bda419d7a1302c09fa82"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "878c411f739519db57c213b3b829ed8ad305db8c52e3de24b0d1fbbfabcdd687"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F05-F08.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F08 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F08.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/CONTROL.json",
+                  "path": "../evidence/experiments/R047/sequences/CONTROL.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／原版診斷"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "R047-SINGLE-SOURCE",
+      "label": "R047 · NE八格單來源肩甲候選",
+      "artifact_kind": "COMPLETE_DIRECTION_DIAGNOSTIC",
+      "status": "NE_CAP_SOURCE_CONSISTENCY_SUPPORTED_OWNER_NOT_REVIEWED",
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md",
+      "models": {
+        "orchestrator": "root exactsource export; existing Luna art",
+        "image_model": null,
+        "note": "本輪0imagecalls；原底層模型未公開。"
+      },
+      "directions": {
+        "NE": {
+          "status": "八格甲緣與可見接合有支持／共同缺陷保留",
+          "playback_allowed": true,
+          "playback_mode": "loop",
+          "sequence_label": "完整8曝光 · 745ms · F08回用F01／非正式採用",
+          "note": "首尾同姿勢合計180ms為原時長；只支援NE本政策，其他方向未套用。",
+          "frames": [
+            {
+              "id": "F01",
+              "phase": "平常持劍",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F01.png",
+              "composition_record": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F01.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F01-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/ORIGINAL-outside-repair1254.png",
+                  "sha256": "33c50122891a6047b5ac502826eeef40115bcb8ae2eda5c1177ecf30859a7f15"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/RIGHT-back-SCOPED1254.png",
+                  "sha256": "a24a20bf01ffd97e44f5d75babfeae9ad7a63f1856cc33a90d0b274bb1f6fa00"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "5f214b1ed45f353cf4c3d02eb91b5a39986e65ceae69225e0f569c8f5c966073"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "a542dfb47222ed66e171654a572706d271729e6955be9e9eb61442bbf9b85b00"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/RIGHT-front-SCOPED1254.png",
+                  "sha256": "76c442753a35027a59b2f328fbc6c577366548c3af15bda419d7a1302c09fa82"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F01-F04.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F01 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F01.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/SINGLE-SOURCE.json",
+                  "path": "../evidence/experiments/R047/sequences/SINGLE-SOURCE.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／單來源候選，未接受"
+            },
+            {
+              "id": "F02",
+              "phase": "抬肘／蓄力",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F02.png",
+              "composition_record": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F02.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F02-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F02/ORIGINAL-outside-repair1254.png",
+                  "sha256": "bd06d0828918a9f5c90b824d2d948b42fe382f22f7081897e86ff545b38c89dd"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F02/RIGHT-back-SCOPED1254.png",
+                  "sha256": "784393ecfac18c8d67fcdbfd4542b753f946eb7abb2c2ee76bfa4317f3dd4a1f"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "881a52de4be2641e6fa442c509b73b1d96af73e4edaf2f8f9597ddbcd5f1c8e3"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "9871cbc4d3b7abd50e13956033a507be93c8ed27363ae4d0069e609add2534a8"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F02/RIGHT-front-SCOPED1254.png",
+                  "sha256": "110a9b63965a6d2d21e1b46ca69b634d73fb1f4d729f03263f87024e65d1de66"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F01-F04.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F02 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F02.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/SINGLE-SOURCE.json",
+                  "path": "../evidence/experiments/R047/sequences/SINGLE-SOURCE.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／單來源候選，未接受"
+            },
+            {
+              "id": "F03",
+              "phase": "舉劍過頭",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F03.png",
+              "composition_record": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F03.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F03/ORIGINAL-outside-repair1254.png",
+                  "sha256": "4eb17af006a5b6c76050a80c964cc73fc79993dc4ee7927de4f7f7f0ae66d914"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F03/RIGHT-back-SCOPED1254.png",
+                  "sha256": "0011086d08d534be4db56e77250487327e2b9385816ba720c3c05a3d15ff46d1"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F03/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "89d7a3aa10e0c94def650c31d212e559bda2ecf95fa20635cc979bcb3fe99e26"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F03/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "d4cf1294336157d143e898651fe1c8b19b5a52b01bd0b6b91768341437de1554"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F03/RIGHT-front-SCOPED1254.png",
+                  "sha256": "6e91d5e65b99e3b2008cd57c7d19e6df174374f92ab4ad8d777768f7a9210d50"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F01-F04.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F03 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F03.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/SINGLE-SOURCE.json",
+                  "path": "../evidence/experiments/R047/sequences/SINGLE-SOURCE.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／單來源候選，未接受"
+            },
+            {
+              "id": "F04",
+              "phase": "前踏／啟斬",
+              "duration_ms": 65,
+              "image": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F04.png",
+              "composition_record": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F04.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F04-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F04/ORIGINAL-outside-repair1254.png",
+                  "sha256": "6b6867e9ebe51cd115d78fd07a5038f733a86594c0c35b8c003ab8375d878f45"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F04/RIGHT-back-SCOPED1254.png",
+                  "sha256": "b6564cbb42013c71ac00f7da8f526a25ac668b5b6bdef6f707bc538303e82fdb"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F04/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "007b61fc5ad9e13b5a5e0231a172268f7d6533e5f7e8be8bb202a0fff0a4c3b0"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F04/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "f8c33965e5654f13dc7b53bd4c2f71515fabc9b5e1d7438498dd0cb19489470d"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F04/RIGHT-front-SCOPED1254.png",
+                  "sha256": "505ba4190029d47dffab76d18ecddd1d684d1547358a8b803d5df213acb80a7b"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F01-F04.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F04 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F04.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/SINGLE-SOURCE.json",
+                  "path": "../evidence/experiments/R047/sequences/SINGLE-SOURCE.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／單來源候選，未接受"
+            },
+            {
+              "id": "F05",
+              "phase": "主斬／弓步承重",
+              "duration_ms": 65,
+              "image": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F05.png",
+              "composition_record": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F05.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F05-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F05/ORIGINAL-outside-repair1254.png",
+                  "sha256": "1f9067d5f9e0b77cd6dc538b607fadbf33eae53a27e67d79f7f6b725689e82c4"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F05/RIGHT-back-SCOPED1254.png",
+                  "sha256": "3879508018ffae1b1a64a7c2f5c060cef155afde9ad69b5cd7c13e4860dd9d20"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F05/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "d2f75a6389259b2a2e2b55d994ad7fa6e4346eb89f17b29b34719da193b72dd7"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F05/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "32297f4fce70553a9f39a47a94369aa5b3ec0f2382fb2dfc8adeac6cc8c2d99b"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F05/RIGHT-front-SCOPED1254.png",
+                  "sha256": "49a4fd479095c6f6d2667abfc9f64852d673f1c10a6b78c97fc77ab8c3e4d263"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F05-F08.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F05 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F05.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/SINGLE-SOURCE.json",
+                  "path": "../evidence/experiments/R047/sequences/SINGLE-SOURCE.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／單來源候選，未接受"
+            },
+            {
+              "id": "F06",
+              "phase": "隨揮／壓低收勢",
+              "duration_ms": 95,
+              "image": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F06.png",
+              "composition_record": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F06.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F06-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F06/ORIGINAL-outside-repair1254.png",
+                  "sha256": "e1ceb5925f5e211ceb384b99d7b01aa208407aff3c41062ba393f9c1a25f38e1"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F06/RIGHT-back-SCOPED1254.png",
+                  "sha256": "077fa228dbdab6395a3e68fb26f51259c379cc69521b15d19d8fe7bd3ccd4dd5"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F06/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "d2f75a6389259b2a2e2b55d994ad7fa6e4346eb89f17b29b34719da193b72dd7"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F06/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "e4c1ff73ae2dbf186624bad5b3267ccd5a5b71093a23d48cf6b1a19ec601bd5d"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F06/RIGHT-front-SCOPED1254.png",
+                  "sha256": "2c792ce111c5b710f7f49c46d11d671fcf7a88aa73df14a01d2c374e5d2aaaa0"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F05-F08.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F06 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F06.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/SINGLE-SOURCE.json",
+                  "path": "../evidence/experiments/R047/sequences/SINGLE-SOURCE.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／單來源候選，未接受"
+            },
+            {
+              "id": "F07",
+              "phase": "回重心／收劍",
+              "duration_ms": 110,
+              "image": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F07.png",
+              "composition_record": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F07.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F07-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F07/ORIGINAL-outside-repair1254.png",
+                  "sha256": "3e455de45f48fba39f7ea321b12c21d0d3588a242ea8f5722cd2a4121b5c37dd"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F07/RIGHT-back-SCOPED1254.png",
+                  "sha256": "be6aa57d80a6a3ae24dd25024c2e69991e79e6eba2670c33ed7110b33defb957"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F07/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "664ebcb8b01097d3ffbd7b093fcd185864d79b2b8d66aa29348defef9641ee27"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F07/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "f5b3509d509dfd8b809b5a82a05048b4bd5b7ce9b4b7d2d8e2c1ac353fe06d14"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F07/RIGHT-front-SCOPED1254.png",
+                  "sha256": "79c2976b287f01d512f5ad9d602160a09ba58a70805580b3fb519d661d5c1c12"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F05-F08.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F07 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F07.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/SINGLE-SOURCE.json",
+                  "path": "../evidence/experiments/R047/sequences/SINGLE-SOURCE.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／單來源候選，未接受"
+            },
+            {
+              "id": "F08",
+              "phase": "回到原站姿",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F08.png",
+              "composition_record": "../evidence/experiments/R047/composites/SINGLE-SOURCE/F08.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F08-mesh.json",
+              "verdict": "REVIEW_NE_CAP_SOURCE_POLICY_WITH_LIMITS",
+              "note": "各相位自己的原BODY甲；原來源RGBA和座標不動，撤層後成品alpha可以改變。原紫邊、掌足等限制保留，live一倍速感知未知；作者尚未驗收。F08逐byte重用F01；745ms原節奏。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/ORIGINAL-outside-repair1254.png",
+                  "sha256": "33c50122891a6047b5ac502826eeef40115bcb8ae2eda5c1177ecf30859a7f15"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/RIGHT-back-SCOPED1254.png",
+                  "sha256": "a24a20bf01ffd97e44f5d75babfeae9ad7a63f1856cc33a90d0b274bb1f6fa00"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "5f214b1ed45f353cf4c3d02eb91b5a39986e65ceae69225e0f569c8f5c966073"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "a542dfb47222ed66e171654a572706d271729e6955be9e9eb61442bbf9b85b00"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-NE-V004/F01/RIGHT-front-SCOPED1254.png",
+                  "sha256": "76c442753a35027a59b2f328fbc6c577366548c3af15bda419d7a1302c09fa82"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R047-shoulders",
+                  "label": "F01–F04三底來源政策對照／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "R047-late",
+                  "label": "F05–F08：窄甲與回收／局部3倍",
+                  "image": "../evidence/experiments/R047/previews/shoulders-teal-F05-F08.png"
+                },
+                {
+                  "id": "R047-whole",
+                  "label": "原畫布512全身與固定地面線",
+                  "image": "../evidence/experiments/R047/previews/wholebody-512-F05-F08.png"
+                },
+                {
+                  "id": "R047-diff",
+                  "label": "F08 實際RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R047/checks/difference-F08.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "現行流程／含AM001更正",
+                  "path": "../evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R047/STATISTICS.md"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R047/outcome.json"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R047/contracts/trial-v1.json"
+                },
+                {
+                  "label": "checks/composition.json",
+                  "path": "../evidence/experiments/R047/checks/composition.json"
+                },
+                {
+                  "label": "checks/animation-export.json",
+                  "path": "../evidence/experiments/R047/checks/animation-export.json"
+                },
+                {
+                  "label": "reviews/astra-art.json",
+                  "path": "../evidence/experiments/R047/reviews/astra-art.json"
+                },
+                {
+                  "label": "sequences/SINGLE-SOURCE.json",
+                  "path": "../evidence/experiments/R047/sequences/SINGLE-SOURCE.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "NE完整八格／單來源候選，未接受"
+            }
+          ]
+        }
+      }
     }
   ],
   "review_readiness": {

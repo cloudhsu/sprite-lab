@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.38｜2026-11-28｜維護root｜狀態R039材質候選退回／研究持續／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.39｜2026-11-28｜維護root｜狀態R039材質候選退回／研究持續／正式接受0｜美術接受使用者。
+
+2026-11-28 R047零生成NE完整八格：逐相位保留原BODY甲，只撤冗餘新甲；甲緣一致與可見接合有AI支持，原紫邊等缺陷保留。8曝光／7不同影像，原745ms與F08重用F01不變。[完整方向對照](http://127.0.0.1:8765/viewer/#version=R047-SINGLE-SOURCE&direction=NE&frame=0&inspection=final) · [流程](evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md)。
 
 2026-11-28 R045／R046零生成：NE/F03雙銀弧分屬BODY舊甲與新頂層。原金屬核心2418點可抽層原位重播0差，改序247交疊點含1點alpha取整差；單格接合可留，但原鄰格仍雙圈，NE序列替換暫緩。[四階段與三格對照](http://127.0.0.1:8765/viewer/#version=R046-D&direction=NE&frame=1&inspection=final) · [流程](evidence/experiments/R046/WORKFLOW.md)。
 

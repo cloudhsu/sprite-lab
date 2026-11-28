@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-28T02:33:59.993778+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-28T03:00:54.702774+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1988,6 +1988,17 @@
 - F03／frame_review：DONE、REVIEW。原甲核心抽層：原位0差、改序247；三格紋飾不一致暫緩替換
 - F03／sequence_review：DONE、FAIL。原甲核心抽層：原位0差、改序247；三格紋飾不一致暫緩替換
 - CLIP／archive：DONE、REVIEW。單格核心拆層可重播；跨格紋飾不一致，原NE動畫不替換
+
+### atk01／NE／R047／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R047/workflow-events.jsonl)
+
+- CLIP／design：DONE、PASS。NE八格來源政策：各自原甲、同座標／原時長，候選保留
+- CLIP／compose：DONE、PASS。NE八格來源政策：各自原甲、同座標／原時長，候選保留
+- CLIP／frame_review：DONE、REVIEW。NE八格來源政策：各自原甲、同座標／原時長，候選保留
+- CLIP／sequence_review：DONE、REVIEW。NE八格來源政策：各自原甲、同座標／原時長，候選保留
+- CLIP／generate：DONE、NOT_APPLICABLE。不呼叫產圖；沿用85檔已釘hash的原始部件與完整父來源
+- CLIP／archive：DONE、REVIEW。NE完整八格來源政策候選保留，原64格不替換；正式接受0
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

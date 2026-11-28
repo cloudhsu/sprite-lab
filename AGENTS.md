@@ -11,3 +11,4 @@
 - 優先用 Git diff 與來源 hash 核對變動；按實際變更執行必要檢查。新 Python 測試使用標準 unittest／pytest，不另建自製測試框架。
 - `record_workflow_step.record_event` 函式只寫事件與快照；匯入呼叫後，root 必須明確執行 `sprite-layer-lab/tools/build_stage_board.py` 才刷新進度投影。對外回報網頁狀態前讀回實際輪次／格／階段；CLI recorder 入口已含刷新。
 - 快取與程序狀態不進版控；正式資料、失敗、日誌及可追溯收據需提交。提交與推送後讀回實際 ref／內容，據實說明未執行事項。
+- 新增／修訂文稿、圖卡及檢視器時，`owner_review.status=NOT_REVIEWED` 應以「作者尚未驗收」等明確未審閱用語表達；UNKNOWN 只描述未觀測的品質。不要把這兩種狀態合併成未知，也不為此回寫既有作者稿或凍結證據。
