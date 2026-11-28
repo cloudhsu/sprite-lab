@@ -1,0 +1,28 @@
+"""Same intended pose, historical-source comparison; zero new generation."""
+from pathlib import Path
+from datetime import datetime,timezone
+import hashlib,json,shutil
+import numpy as np
+from PIL import Image
+BASE=Path(__file__).resolve().parent;APP=BASE.parents[2]
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+read=lambda p:json.loads(p.read_text('utf-8-sig'))
+def save(p,v):
+    with p.open('x',encoding='utf-8') as f:json.dump(v,f,ensure_ascii=False,indent=2);f.write('\n')
+def main():
+    for n in ['inputs','contracts','checks','reviews','previews','measurements']:(BASE/n).mkdir()
+    pairs=[('R015/formal-layers/R015-SE-V007/F03/RIGHT-complete1254.png','A-old-component1254.png'),('R015/formal-layers/R015-SE-V007/F03/RIGHT-edge-rejoined512.png','A-old-component512.png'),('R016/composites/R016-V002/SE-F03.json','A-old-recipe.snapshot.json'),('R016/composites/R016-V002/SE-F03.png','A-old-final1254.png'),('R015/attempts/R015-SE-RIGHT-A01/raw.png','A-old-parent-atlas.png'),('R040/inputs/F03-component1254.png','B-current-component1254.png'),('R040/inputs/F03-weapon-canonical1024.png','B-current-component1024.png'),('R040/inputs/F03-final1254.png','B-current-final1254.png'),('R038/inputs/F03-CANDIDATE.json','B-current-recipe.snapshot.json'),('R040/inputs/native-axis-observations.snapshot.json','B-existing-observations.snapshot.json'),('R040/inputs/F03-mesh.snapshot.json','F03-mesh.snapshot.json'),('R040/inputs/F03-guide-landmarks.snapshot.json','F03-guide-landmarks.snapshot.json'),('R040/inputs/camera-used.snapshot.json','camera-used.snapshot.json'),('R040/inputs/projector-used.snapshot.py','projector-used.snapshot.py'),('R040/width_core.py','width_core.py'),('R040/outcome.json','R040-outcome.snapshot.json'),('R040/checkpoints/C001/inventory.json','R040-C001.snapshot.json'),('R040/measurements/summary.csv','R040-widths.snapshot.csv'),('R040/contracts/trial-v1.json','R040-trial.snapshot.json')]
+    pairs=[('evidence/experiments/'+src,dst) for src,dst in pairs]+[('METHOD.md','METHOD-used.snapshot.md'),('ART_BRIEF.md','ART_BRIEF-used.snapshot.md'),('actors.json','actors-used.snapshot.json'),('runtime/generation-hold.json','hold-before.json')]
+    rows=[]
+    for source,name in pairs:
+        dst=BASE/'inputs'/name;shutil.copyfile(APP/source,dst);rows.append({'source':source,'copy':dst.relative_to(BASE).as_posix(),'sha256':sha(dst)})
+    im=Image.open(BASE/'inputs/A-old-component512.png').convert('RGBA').resize((1254,1254),Image.Resampling.LANCZOS)
+    assert np.array_equal(np.array(im),np.array(Image.open(BASE/'inputs/A-old-component1254.png').convert('RGBA')))
+    im=Image.open(BASE/'inputs/B-current-component1024.png').convert('RGBA').resize((1254,1254),Image.Resampling.NEAREST)
+    assert np.array_equal(np.array(im),np.array(Image.open(BASE/'inputs/B-current-component1254.png').convert('RGBA')))
+    recipe=read(BASE/'inputs/A-old-recipe.snapshot.json');assert recipe['source_cells']['RIGHT']['path'].endswith('R015-SE-V007/F03/RIGHT-edge-rejoined512.png')
+    save(BASE/'checks/input-provenance.json',{'status':'PASS_FIXED_HISTORICAL_INPUTS','sources':rows,'A_mapping':'Original512 LANCZOS1254 exact','B_mapping':'Samefullcanvas1024 NEAREST1254 exact, no bboxfit','source_contexts':'A wholeARM_HAND_SWORD atlas extraction; B later WEAPON-only source. Different historical calls and contexts, not randomized generation comparison.','intended_pose':'Both linked to SE F03 original camera and mesh, generated silhouette pose agreement not assumed','image_calls':0})
+    save(BASE/'checks/turn-classification.json',{'previous_goal_turn':'PROGRESS','previous_commit':'e3ef28de2d8447d476069b074eec1826193e6f81','evidence':'R04096files frozen,4374 profiles+9mesh,method0.29,L046,175remotechangedfiles verified','unfinished':['fullatk01eightdirections','ownerartacceptance','oldhands/boots/hiddengeometryunknowns'],'priority':'Same intended pose historical-source contrast before new width/art edit'})
+    save(BASE/'contracts/proposal-v1.json',{'id':'R041-SAME-POSE-SOURCES-v1','recorded_at_utc':datetime.now(timezone.utc).isoformat(),'status':'PRE_DATA_DESIGN_PENDING_OLD_SOURCE_LANDMARKS','lab':'layer','action':'atk01','direction':'SE','frame':'F03','method_used':'0.29','hypothesis':'Determine whether F03 blade-width discontinuity was already present in the original same-intended-pose source, or current source changed its observable magnitude.','A':'Old completeARM_HAND_SWORD parent mapped exactly asoriginal recipe','B':'Current completeWEAPON source from R040, no new crop or fit','fixed':['Intended F03 mesh/camera','Native1254canvas','Fractions.35/.50/.65','Alpha64/128/192','Searchspan48,step.125','Independent oldroot/tip before width results, current landmarks frozenR038','81offsets perthreshold/fraction; finite sensitivity only','Preconfirmedblade-only entire search window','Component and final visibility lanes separate','1px edge consistency only'], 'causal_limits':'Different historical calls, generation contexts, source detail and antialias filters; this is diagnostic retrospective source evidence, not effect estimate of layer splitting or new prompt.','budget':{'image_calls':0,'new_generated_candidates':0,'retries':0},'stop_conditions':['Unknown landmarks/occlusion keep UNKNOWN','Do not tune points, fit source or widen/thin artwork','No new call without separate reviewed contract'],'source_sha256':sha(BASE/'checks/input-provenance.json'),'measurement_kernel_sha256':sha(BASE/'inputs/width_core.py'),'owner_acceptance':'NOT_REVIEWED'})
+    print(json.dumps({'status':'R041_INPUTS_READY','source_copies':len(rows),'image_calls':0}))
+if __name__=='__main__':main()

@@ -115437,6 +115437,285 @@
           ]
         }
       }
+    },
+    {
+      "id": "R041-A",
+      "label": "R041 · 原F03完整持劍來源／未改圖",
+      "artifact_kind": "DIAGNOSTIC_HISTORICAL_SOURCE_COMPARISON",
+      "status": "SOURCE_WIDTH_DIAGNOSTIC_ONLY",
+      "review_ready": false,
+      "record": "../evidence/experiments/R041/WORKFLOW.md",
+      "method_version": "0.16",
+      "scene_camera": "../evidence/experiments/R015/model/camera.json",
+      "models": {
+        "image_model": null,
+        "note": "本輪零生成；歷史模型資訊見父來源。"
+      },
+      "directions": {
+        "SE": {
+          "status": "原F03來源診斷／非正式採用",
+          "playback_allowed": false,
+          "note": "只比較F03，未新增逐格動畫",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "舉劍過頭",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R041/inputs/A-old-final1254.png",
+              "composition_record": "../evidence/experiments/R016/composites/R016-V002/SE-F03.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "verdict": "HISTORICAL_SOURCE_MEASUREMENT_ONLY_ART_UNKNOWN",
+              "note": "同預定姿勢的歷史來源對照；不同生成／AA混雜，非拆層因果勝率。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F03/ORIGINAL-outside-repair1254.png",
+                  "sha256": "a2b6fce32f0414d10009d7f1ef6776513f72e3bcd543e0451b3d335165ae9f16",
+                  "paste_xy": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F03/RIGHT-back-SCOPED1254.png",
+                  "sha256": "9f27dc78a4f21aa991779117027c6f2180964d92bed19db5249a1b3501513033",
+                  "paste_xy": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F03/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "3713ee29b9bce9f5145a14f463fc62c62365fba8b6a54474e6fbdacc189fad56",
+                  "paste_xy": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F03/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "9bbaa2aed132b8b548f3d128c3fa367a1c65a54b76a1e04cf66910f10ef95225",
+                  "paste_xy": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F03/RIGHT-front-SCOPED1254.png",
+                  "sha256": "c04cd6db033866d3243d7baab5469adfb8e05d6571636c8bfe31d13759c61ca2",
+                  "paste_xy": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-SE-V003/F03/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "a28f8007c439c75d7c0e9dd925b3bf4fe05b29a2c021416e7ab81c0584a7a5f7",
+                  "paste_xy": [
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R041-pair",
+                  "label": "新舊部件／同座標同3倍裁窗",
+                  "image": "../evidence/experiments/R041/previews/component-same-window-pair.png"
+                },
+                {
+                  "id": "R041-final-pair",
+                  "label": "新舊原成圖／同裁窗",
+                  "image": "../evidence/experiments/R041/previews/final-same-window-pair.png"
+                },
+                {
+                  "id": "R041-component",
+                  "label": "完整部件／截線",
+                  "image": "../evidence/experiments/R041/previews/A-old-component-measured1254.png"
+                },
+                {
+                  "id": "R041-final",
+                  "label": "原成圖／逐側可見邊",
+                  "image": "../evidence/experiments/R041/previews/A-old-final-measured1254.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R041/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R041/STATISTICS.md"
+                },
+                {
+                  "label": "measurements/REPORT.md",
+                  "path": "../evidence/experiments/R041/measurements/REPORT.md"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R041/contracts/trial-v1.json"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R041/outcome.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "原合成圖／本輪未改人物"
+            }
+          ]
+        }
+      },
+      "owner_acceptance": "NOT_REVIEWED",
+      "notes": "肩甲接合修正試作；原手部、腳部及解剖限制仍依R015，不宣告全面正確。"
+    },
+    {
+      "id": "R041-B",
+      "label": "R041 · 現F03武器來源／未改圖",
+      "artifact_kind": "DIAGNOSTIC_HISTORICAL_SOURCE_COMPARISON",
+      "status": "SOURCE_WIDTH_DIAGNOSTIC_ONLY",
+      "review_ready": false,
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R041/WORKFLOW.md",
+      "models": {
+        "image_model": null,
+        "note": "本輪零生成；歷史模型資訊見父來源。"
+      },
+      "directions": {
+        "SE": {
+          "status": "原F03來源診斷／非正式採用",
+          "playback_allowed": false,
+          "note": "只比較F03，未新增逐格動畫",
+          "frames": [
+            {
+              "id": "F03",
+              "phase": "舉劍過頭",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R041/inputs/B-current-final1254.png",
+              "composition_record": "../evidence/experiments/R038/inputs/F03-CANDIDATE.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "verdict": "HISTORICAL_SOURCE_MEASUREMENT_ONLY_ART_UNKNOWN",
+              "note": "同預定姿勢的歷史來源對照；不同生成／AA混雜，非拆層因果勝率。",
+              "layers": [
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back／診斷引用",
+                  "image": "../evidence/experiments/R037/layers/CANDIDATE/RIGHT-back1254.png",
+                  "sha256": "58306965b0cfdb4a622722ec9a08257fe29cccf958861e4e983ff405c6357416"
+                },
+                {
+                  "id": "BODY-cleared",
+                  "label": "BODY-cleared／診斷引用",
+                  "image": "../evidence/experiments/R037/inputs/BODY-cleared1254.png",
+                  "sha256": "6c30055cd4a63d896b956d63c5d0fd7c9990c45cfdab3eddca7dfbe4ba713445"
+                },
+                {
+                  "id": "SOCKET-below-sleeve",
+                  "label": "SOCKET-below-sleeve／診斷引用",
+                  "image": "../evidence/experiments/R037/inputs/SOCKET1254.png",
+                  "sha256": "9bbaa2aed132b8b548f3d128c3fa367a1c65a54b76a1e04cf66910f10ef95225"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front／診斷引用",
+                  "image": "../evidence/experiments/R037/layers/CANDIDATE/RIGHT-front1254.png",
+                  "sha256": "f81d752645e5cedbdf7859fe966714cb8c3314958016d433ad917e663b5bd3dd"
+                },
+                {
+                  "id": "PAULDRON-above-sleeve",
+                  "label": "PAULDRON-above-sleeve／診斷引用",
+                  "image": "../evidence/experiments/R037/inputs/PAULDRON1254.png",
+                  "sha256": "c926269fddeacc845ef27c7a1d40fd9052a260247ddc5d448abeb224656743d5"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "R041-pair",
+                  "label": "新舊部件／同座標同3倍裁窗",
+                  "image": "../evidence/experiments/R041/previews/component-same-window-pair.png"
+                },
+                {
+                  "id": "R041-final-pair",
+                  "label": "新舊原成圖／同裁窗",
+                  "image": "../evidence/experiments/R041/previews/final-same-window-pair.png"
+                },
+                {
+                  "id": "R041-component",
+                  "label": "完整部件／截線",
+                  "image": "../evidence/experiments/R041/previews/B-current-component-measured1254.png"
+                },
+                {
+                  "id": "R041-final",
+                  "label": "原成圖／逐側可見邊",
+                  "image": "../evidence/experiments/R041/previews/B-current-final-measured1254.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "WORKFLOW.md",
+                  "path": "../evidence/experiments/R041/WORKFLOW.md"
+                },
+                {
+                  "label": "STATISTICS.md",
+                  "path": "../evidence/experiments/R041/STATISTICS.md"
+                },
+                {
+                  "label": "measurements/REPORT.md",
+                  "path": "../evidence/experiments/R041/measurements/REPORT.md"
+                },
+                {
+                  "label": "contracts/trial-v1.json",
+                  "path": "../evidence/experiments/R041/contracts/trial-v1.json"
+                },
+                {
+                  "label": "outcome.json",
+                  "path": "../evidence/experiments/R041/outcome.json"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "原合成圖／本輪未改人物"
+            }
+          ]
+        }
+      }
     }
   ],
   "review_readiness": {

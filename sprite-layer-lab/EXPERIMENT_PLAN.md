@@ -1,6 +1,6 @@
 # 分層方法最小試產計畫
 
-文件 ID：DOC-PLAN｜版本：0.28｜狀態：WORKING／單格流程至八方向八格｜日期：2026-11-28（Asia/Taipei）
+文件 ID：DOC-PLAN｜版本：0.29｜狀態：WORKING／單格流程至八方向八格｜日期：2026-11-28（Asia/Taipei）
 用途：安排代表格試驗、atk01八方向及後續全動作製作｜維護：主代理｜審查：Astra｜接受：使用者，尚待審閱｜分類：本機專案工作紀錄
 目前方法來源：[METHOD.md](METHOD.md) 0.29；記錄規則：[GOVERNANCE.md](GOVERNANCE.md) 0.5。各輪生成時的方法快照維持原值，R005使用0.11、R006使用0.12，不回寫為當前方法版本。R005/V004與R006 A/B新否決、生成受控停止、下一個F05完整腕掌導引前置條件，見[審查恢復流程](evidence/experiments/R006/REVIEW_RECOVERY.md)。
 
@@ -243,3 +243,7 @@ R034控制停止／target未執行；R035已知控制支持計算，但三種前
 ## R040量測完成／輪廓介入另立契約
 
 零生成，4374截線設定與9網格截面可重算；不是4374獨立樣本。三格部件與投影寬排序不同；先確認身份再量、完整父來源和成圖可見性分開，無法辨認的邊保留未知。原人物未改；下一輪依Astra建議優先一格輪廓對照，禁止直接縮放整把刀或把F03補寬。完整atk01八方向仍未完成。
+
+## R041同姿勢來源診斷完成／下一個實作
+
+舊A中點25.660px，現B14.183px，B729設定精確重現R040；兩路各1458設定不作獨立樣本。METHOD0.29沿用，人物未改。下一輪：One bounded SE/F02 complete visibleBLADE candidate, originalF02 control. Lock visibleblade-root-at-guard and tip locations, keep guard,grip and character layers fixed. Repaint both outer contours andtwo-facesteel together; no hardcopy14.183px width. First prove removedoldblade reveals correct background/hair from original stack, avoid doubleink or hairerasure. Keep same F03B/F04 for temporal diagnosis; separatepreflight beforecall.

@@ -1,0 +1,192 @@
+{
+  "id": "R041-SAME-POSE-SOURCE-WIDTH-v1",
+  "status": "PREREGISTERED_PENDING_SUPPORT_REVIEW",
+  "lab": "layer",
+  "method_used": "0.29",
+  "action": "atk01",
+  "direction": "SE",
+  "frames": {
+    "F03": {
+      "A-old": {
+        "root": [
+          580,
+          403
+        ],
+        "tip": [
+          524,
+          187
+        ],
+        "root_radius": 4,
+        "tip_radius": 4,
+        "search_rect_half_open": [
+          480,
+          235,
+          625,
+          360
+        ],
+        "planned_endpoints_bbox": [
+          [
+            493.1361488880416,
+            246.45989629937606
+          ],
+          [
+            610.8638511119584,
+            343.54010370062394
+          ]
+        ],
+        "all_81x3_profiles_inside_rectangle": true,
+        "component_sha256": "6af612442a30ec5ac96634a49a656b858892b7abd140faffbd5da09616562916",
+        "final_sha256": "77f61d9022cbae5bba7fe725ae80fcd96ceb867eceab254fd5f2fa121e332b55"
+      },
+      "B-current": {
+        "root": [
+          579,
+          411
+        ],
+        "tip": [
+          525,
+          198
+        ],
+        "root_radius": 4,
+        "tip_radius": 3,
+        "search_rect_half_open": [
+          480,
+          240,
+          630,
+          365
+        ],
+        "planned_endpoints_bbox": [
+          [
+            493.9703246611098,
+            257.2457626312093
+          ],
+          [
+            610.2256080815205,
+            351.9220710386206
+          ]
+        ],
+        "all_81x3_profiles_inside_rectangle": true,
+        "component_sha256": "a5c7ed52d407b6b04c6af9ac878427f187c5324d9cbc25305a0cb39bf273aba9",
+        "final_sha256": "edf8c37a8e8193930ff1802587472c3a3fd76db08a48700e71cca437f85e2f23"
+      }
+    }
+  },
+  "hypothesis": "Compare old and current source at same intended pose; determine source-history width difference, no causal generation-context inference",
+  "changed_factor": "Historical wholeARM_HAND_SWORD source vs currentWEAPON source; not a controlled fresh generation trial",
+  "scope": "Layer geometry and cross-frame consistency diagnostic; not independent anatomy or whole-pose experiment.",
+  "fractions": [
+    0.35,
+    0.5,
+    0.65
+  ],
+  "alpha_thresholds": [
+    64,
+    128,
+    192
+  ],
+  "nominal_alpha": 128,
+  "search_span_native_px": 48,
+  "sampling_step_native_px": 0.125,
+  "edge_compatibility_tolerance_px": 1,
+  "component_rule": "Only unique run within entire preconfirmed blade-only search rectangle, both edges strictly inside finite window; origin may be outside. Multiple runs, window truncation or unconfirmed region UNKNOWN.",
+  "composite_rule": "Run containing origin; component also contains origin; each edge compared with component at same threshold. Delta>1px UNKNOWN on that side, whole width UNKNOWN if either unknown. Compatible alpha does not exclude coincident other layers.",
+  "endpoint_sensitivity": "9 offsets (zero+8 radius-circle points) each endpoint, 81 pairs per frame/fraction/threshold. Recompute axes and finite windows. Report finite tested ranges and all unknown counts, not confidence interval or continuous bound.",
+  "geometry_rule": "Original camera_project on all blade triangles, 3D base center = mean(vertices[0:4]), tip=vertices[8]. Triangle union authoritative; convex hull only cross-check. Disconnected union UNKNOWN. Blade thickness retained.",
+  "coordinate_caveat": "Image samples are integer pixel centers; old geometric projection uses continuous canvas coordinates and renderer samples x+.5. No fit/half-pixel shift applied; width is translation-invariant but edge sampling retains this convention limitation.",
+  "semantic_caveat": "Visible blade-root center at guard is not exactly mesh base-center. Corresponding fractional sections are diagnostic proxies, not proven same material slice. Alpha includes ink and AA; mesh has no ink.",
+  "decision_rule": "Describe per-frame widths/ranges and trend ordering. No prespecified physical-width artistic acceptance tolerance, so no pass/fail claim. Projection alone insufficient only within measured sources/policies, not unique diagnosis of blade roll, physical width, or style.",
+  "controls": [
+    "rotated known rectangle",
+    "edge-on thickness",
+    "gapped triangle union versus hull",
+    "fractional alpha",
+    "origin outside unique run",
+    "finite window truncation",
+    "one-sided attached hair",
+    "unconfirmed region"
+  ],
+  "budget": {
+    "image_calls": 0,
+    "new_generated_candidates": 0,
+    "retries": 0
+  },
+  "stop_conditions": [
+    "No new generation",
+    "Unconfirmed identity or clipping stays UNKNOWN",
+    "Stop and append amendment if coordinate/source assumptions change"
+  ],
+  "input_provenance_sha256": "d766c7daac343af09389b2333cc3630beb8bbb18498bd665b26927302cccf85e",
+  "source_code_sha256": "1a1bd781a5ba8e847e33734d01133e5dc2e395eb05eea96c1586d4e9866eada6",
+  "recorded_at_utc": "2026-11-27T23:46:27.890218+00:00",
+  "groups": {
+    "A-old": {
+      "root": [
+        580,
+        403
+      ],
+      "tip": [
+        524,
+        187
+      ],
+      "root_radius": 4,
+      "tip_radius": 4,
+      "search_rect_half_open": [
+        480,
+        235,
+        625,
+        360
+      ],
+      "planned_endpoints_bbox": [
+        [
+          493.1361488880416,
+          246.45989629937606
+        ],
+        [
+          610.8638511119584,
+          343.54010370062394
+        ]
+      ],
+      "all_81x3_profiles_inside_rectangle": true,
+      "component_sha256": "6af612442a30ec5ac96634a49a656b858892b7abd140faffbd5da09616562916",
+      "final_sha256": "77f61d9022cbae5bba7fe725ae80fcd96ceb867eceab254fd5f2fa121e332b55"
+    },
+    "B-current": {
+      "root": [
+        579,
+        411
+      ],
+      "tip": [
+        525,
+        198
+      ],
+      "root_radius": 4,
+      "tip_radius": 3,
+      "search_rect_half_open": [
+        480,
+        240,
+        630,
+        365
+      ],
+      "planned_endpoints_bbox": [
+        [
+          493.9703246611098,
+          257.2457626312093
+        ],
+        [
+          610.2256080815205,
+          351.9220710386206
+        ]
+      ],
+      "all_81x3_profiles_inside_rectangle": true,
+      "component_sha256": "a5c7ed52d407b6b04c6af9ac878427f187c5324d9cbc25305a0cb39bf273aba9",
+      "final_sha256": "edf8c37a8e8193930ff1802587472c3a3fd76db08a48700e71cca437f85e2f23"
+    }
+  },
+  "causal_limits": "Historical calls, contexts, AA filters and visible blade shapes differ. Fixed camera/intended pose do not force generated pixels to same 3D orientation. No attribution of difference to splitting alone.",
+  "comparison_rules": "Run both lanes independently using own frozen root/tip; compare matched t and alpha finite ranges, all unknown counts; check B matches R040 exactly; original neighbors are contextual measured references, not fresh samples.",
+  "role_models": {
+    "Astra": "Existing /root/astra_art_review",
+    "Luna_called": false,
+    "backing_image_model": "UNKNOWN_NO_CALL"
+  }
+}

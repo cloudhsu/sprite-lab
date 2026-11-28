@@ -1,0 +1,39 @@
+{
+  "id": "R041-SAME-POSE-SOURCES-v1",
+  "recorded_at_utc": "2026-11-27T23:43:23.716075+00:00",
+  "status": "PRE_DATA_DESIGN_PENDING_OLD_SOURCE_LANDMARKS",
+  "lab": "layer",
+  "action": "atk01",
+  "direction": "SE",
+  "frame": "F03",
+  "method_used": "0.29",
+  "hypothesis": "Determine whether F03 blade-width discontinuity was already present in the original same-intended-pose source, or current source changed its observable magnitude.",
+  "A": "Old completeARM_HAND_SWORD parent mapped exactly asoriginal recipe",
+  "B": "Current completeWEAPON source from R040, no new crop or fit",
+  "fixed": [
+    "Intended F03 mesh/camera",
+    "Native1254canvas",
+    "Fractions.35/.50/.65",
+    "Alpha64/128/192",
+    "Searchspan48,step.125",
+    "Independent oldroot/tip before width results, current landmarks frozenR038",
+    "81offsets perthreshold/fraction; finite sensitivity only",
+    "Preconfirmedblade-only entire search window",
+    "Component and final visibility lanes separate",
+    "1px edge consistency only"
+  ],
+  "causal_limits": "Different historical calls, generation contexts, source detail and antialias filters; this is diagnostic retrospective source evidence, not effect estimate of layer splitting or new prompt.",
+  "budget": {
+    "image_calls": 0,
+    "new_generated_candidates": 0,
+    "retries": 0
+  },
+  "stop_conditions": [
+    "Unknown landmarks/occlusion keep UNKNOWN",
+    "Do not tune points, fit source or widen/thin artwork",
+    "No new call without separate reviewed contract"
+  ],
+  "source_sha256": "d766c7daac343af09389b2333cc3630beb8bbb18498bd665b26927302cccf85e",
+  "measurement_kernel_sha256": "1a1bd781a5ba8e847e33734d01133e5dc2e395eb05eea96c1586d4e9866eada6",
+  "owner_acceptance": "NOT_REVIEWED"
+}

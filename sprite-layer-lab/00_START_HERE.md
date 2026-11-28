@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.33｜2026-11-28｜維護root｜狀態R039材質候選退回／研究持續／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.34｜2026-11-28｜維護root｜狀態R039材質候選退回／研究持續／正式接受0｜美術接受使用者。
+
+2026-11-28 R041零生成同預定SE/F03來源比較：舊中點刀寬25.660px、現行14.183px，固定網格13.600px；不同歷史生成／AA混雜，不判拆層因果或美術接受。METHOD0.29沿用。[新舊來源](http://127.0.0.1:8765/viewer/#version=R041-B&direction=SE&frame=0&inspection=R041-pair) · [流程](evidence/experiments/R041/WORKFLOW.md) · [量測表](evidence/experiments/R041/measurements/REPORT.md)。
 
 2026-11-28 R040零生成：完整部件與成圖分開量刀身橫截面，本三格排序與固定相機網格不同；原人物未改，不直接判定補寬。METHOD0.29只採身份／截面／未知紀錄規則。[量測檢視](http://127.0.0.1:8765/viewer/#version=R040-WIDTH&direction=SE&frame=1&inspection=R040-component) · [流程](evidence/experiments/R040/WORKFLOW.md) · [量測表](evidence/experiments/R040/measurements/REPORT.md)。
 
