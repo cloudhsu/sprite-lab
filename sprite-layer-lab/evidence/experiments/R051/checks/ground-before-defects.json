@@ -1,0 +1,19 @@
+{
+  "status": "BEFORE_FIX_TWO_SYNTHETIC_DEFECTS_REPRODUCED",
+  "loaded_script": "http://127.0.0.1:8765/viewer/motion-reference.js?v=R011.3",
+  "cases": [
+    {
+      "case": "Bothdeclarationsvalid,butcurrenty940vsbase960",
+      "expected_current_ground_y": 940,
+      "observed_line_y": 960,
+      "defect": "Lineusesfirstgroundwhilelabelclaims current"
+    },
+    {
+      "case": "Currentno declarationandnocamera, basehasdeclaration",
+      "expected_line_y": null,
+      "observed_line_y": 960,
+      "defect": "Borrowedbasegroundwithoutcurrentauthority"
+    }
+  ],
+  "scope": "Synthetic metadata arguments to actualviewerreadside; originalframes/PNGs unchanged; cache disabledonlytoreproduce knownpre-fixsource"
+}

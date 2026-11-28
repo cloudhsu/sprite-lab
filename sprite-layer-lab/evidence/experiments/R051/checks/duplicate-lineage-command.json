@@ -1,0 +1,8 @@
+{
+  "status": "PROTECTED_EXISTING_OUTPUT_NO_MUTATION",
+  "operation": "Root repeated complete_lineage.py after context compaction, incorrectly checking amendments/ rather than contracts/ for AD005.",
+  "result": "Existing AD005 was verified up to exclusive save; FileExistsError stopped the repeated write.",
+  "image_calls": 0,
+  "art_changes": 0,
+  "lesson": "Check the exact contracts/AD005 path before rerunning an exclusive-output step; do not treat a duplicate command as an image generation failure."
+}

@@ -85,7 +85,7 @@ function render() {
   $('reference-panel').hidden=!version?.reference?.image;
   if(version?.reference?.image){$('reference-image').src=localURL(version.reference.image);setLink($('reference-link'),version.reference.image);$('reference-note').textContent=version.reference.note||'角色基準，尚未等同完成動畫格。';}
   $('reference-details').replaceChildren();for(const item of version?.reference?.details||[]){const card=document.createElement('div');card.className='layer-card';const link=document.createElement('a');link.href=localURL(item.image);link.target='_blank';link.rel='noopener';const image=document.createElement('img');image.src=localURL(item.image);image.alt=item.label;image.className='checker';link.append(image);const label=document.createElement('strong');label.textContent=item.label;const note=document.createElement('p');note.textContent=item.note||'';card.append(link,label,note);$('reference-details').append(card);}
-  const models=version?.models||{};$('model-note').textContent=`執行代理：${models.orchestrator||'待確認'} ｜ 產圖工具：${models.tool||'待確認'} ｜ 底層產圖模型：${models.image_model||'未公開／尚未確認'}。${models.note||''}`;
+  const models=version?.models||{};$('model-note').textContent=`執行代理：${models.orchestrator||'待確認'} ｜ 產圖工具：${models.tool||'待確認'} ｜ 底層產圖模型：${models.image_model||'工具回傳未提供／尚未確認'}。${models.note||''}`;
   if(version?.artifact_kind==='GEOMETRY_GUIDE')$('model-note').textContent='本版本是本機3D模型的幾何渲染，沒有AI產圖呼叫。相機採正交投影，包含投影縮短與逐像素深度遮擋。手指與完成美術仍待產圖與審查。';
 }
 async function load() {

@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-28T04:39:59.067386+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-28T05:39:42.871077+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -2094,6 +2094,150 @@
 - CLIP／sequence_review：DONE、REVIEW。NW每相位沿舊甲，F07沿已驗E；4–6層，完整八曝光745ms，作者尚未驗收
 - CLIP／generate：DONE、NOT_APPLICABLE。沿111份已釘來源，F07重用原值衍生層；無新模型回圖
 - CLIP／archive：DONE、REVIEW。完整NW八格候選保留；三底接合與甲族有支持，作者尚未驗收
+
+### atk01／N／R051／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+
+- CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／compose：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／sequence_review：DONE、REVIEW。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- F01／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F02／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F03／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F04／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F05／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F06／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F07／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F08／frame_review：DONE、REVIEW。AI六欄分項覆核；F08逐byte沿F01同圖，不另算獨特姿勢。局部支持與未知並存，不當整格通過。
+- CLIP／archive：DONE、REVIEW。八向整合來源與一次/循環模式可重播；保留該向分項缺陷與未知，作者尚未驗收
+
+### atk01／NE／R051／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+
+- CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／compose：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／sequence_review：DONE、REVIEW。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- F01／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F02／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F03／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F04／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F05／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F06／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F07／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F08／frame_review：DONE、FAIL。AI六欄分項覆核；F08逐byte沿F01同圖，不另算獨特姿勢。有明標可見問題，非作者拒絕。
+- CLIP／archive：DONE、REVIEW。八向整合來源與一次/循環模式可重播；保留該向分項缺陷與未知，作者尚未驗收
+
+### atk01／E／R051／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+
+- CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／compose：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／sequence_review：DONE、REVIEW。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- F01／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F02／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F03／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F04／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F05／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F06／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F07／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F08／frame_review：DONE、REVIEW。AI六欄分項覆核；F08逐byte沿F01同圖，不另算獨特姿勢。局部支持與未知並存，不當整格通過。
+- CLIP／archive：DONE、REVIEW。八向整合來源與一次/循環模式可重播；保留該向分項缺陷與未知，作者尚未驗收
+
+### atk01／SE／R051／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+
+- CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／compose：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／sequence_review：DONE、REVIEW。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- F01／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F02／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F03／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F04／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F05／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F06／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F07／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F08／frame_review：DONE、REVIEW。AI六欄分項覆核；F08逐byte沿F01同圖，不另算獨特姿勢。局部支持與未知並存，不當整格通過。
+- CLIP／archive：DONE、REVIEW。八向整合來源與一次/循環模式可重播；保留該向分項缺陷與未知，作者尚未驗收
+
+### atk01／S／R051／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+
+- CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／compose：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／sequence_review：DONE、REVIEW。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- F01／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F02／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F03／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F04／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F05／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F06／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F07／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F08／frame_review：DONE、FAIL。AI六欄分項覆核；F08逐byte沿F01同圖，不另算獨特姿勢。有明標可見問題，非作者拒絕。
+- CLIP／archive：DONE、REVIEW。八向整合來源與一次/循環模式可重播；保留該向分項缺陷與未知，作者尚未驗收
+
+### atk01／SW／R051／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+
+- CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／compose：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／sequence_review：DONE、REVIEW。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- F01／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F02／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F03／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F04／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F05／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F06／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F07／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F08／frame_review：DONE、REVIEW。AI六欄分項覆核；F08逐byte沿F01同圖，不另算獨特姿勢。局部支持與未知並存，不當整格通過。
+- CLIP／archive：DONE、REVIEW。八向整合來源與一次/循環模式可重播；保留該向分項缺陷與未知，作者尚未驗收
+
+### atk01／W／R051／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+
+- CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／compose：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／sequence_review：DONE、REVIEW。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- F01／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F02／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F03／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F04／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F05／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F06／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F07／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F08／frame_review：DONE、REVIEW。AI六欄分項覆核；F08逐byte沿F01同圖，不另算獨特姿勢。局部支持與未知並存，不當整格通過。
+- CLIP／archive：DONE、REVIEW。八向整合來源與一次/循環模式可重播；保留該向分項缺陷與未知，作者尚未驗收
+
+### atk01／NW／R051／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+
+- CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／compose：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- CLIP／sequence_review：DONE、REVIEW。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
+- F01／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F02／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F03／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F04／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F05／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F06／frame_review：DONE、REVIEW。AI六欄分項覆核；局部支持與未知並存，不當整格通過。
+- F07／frame_review：DONE、FAIL。AI六欄分項覆核；有明標可見問題，非作者拒絕。
+- F08／frame_review：DONE、FAIL。AI六欄分項覆核；F08逐byte沿F01同圖，不另算獨特姿勢。有明標可見問題，非作者拒絕。
+- CLIP／archive：DONE、REVIEW。八向整合來源與一次/循環模式可重播；保留該向分項缺陷與未知，作者尚未驗收
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

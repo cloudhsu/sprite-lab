@@ -1,0 +1,81 @@
+{
+  "status": "PASS_CURRENT_GROUND_AND_CACHE_WITH_LEGACY_FALLBACK",
+  "loaded_script": "http://127.0.0.1:8765/viewer/motion-reference.js?v=R051.1",
+  "served_script_sha256": "7b1c98937a62e5036147983c19c21da28179e1ee9ee287083e5cfcf3984ed998",
+  "normal_cache_enabled": true,
+  "resource_transfer_size": 0,
+  "synthetic_cases": [
+    {
+      "case": "Bothvaliddifferentground",
+      "line_y": 940,
+      "expected": 940,
+      "drift_note": true
+    },
+    {
+      "case": "Missingcurrentauthority",
+      "line_y": null,
+      "expected": null
+    },
+    {
+      "case": "badcanvas",
+      "line_y": null,
+      "expected": null
+    },
+    {
+      "case": "badpivot",
+      "line_y": null,
+      "expected": null
+    },
+    {
+      "case": "outofrange",
+      "line_y": null,
+      "expected": null
+    },
+    {
+      "case": "nonfinite",
+      "line_y": null,
+      "expected": null
+    }
+  ],
+  "legacy_fallback": {
+    "version": "R004-G3D-V01",
+    "ground_y": 397.29139353782284,
+    "source": "version.scene_camera"
+  },
+  "real_declared_ground_y": 959.7679596858778,
+  "sprite_before": {
+    "src": "http://127.0.0.1:8765/evidence/experiments/R050/composites/POLICY/F01.png",
+    "rect": [
+      58,
+      642,
+      321,
+      321
+    ],
+    "transform": "none",
+    "left": "auto",
+    "top": "auto",
+    "natural": [
+      1254,
+      1254
+    ]
+  },
+  "sprite_after": {
+    "src": "http://127.0.0.1:8765/evidence/experiments/R050/composites/POLICY/F01.png",
+    "rect": [
+      58,
+      642,
+      321,
+      321
+    ],
+    "transform": "none",
+    "left": "auto",
+    "top": "auto",
+    "natural": [
+      1254,
+      1254
+    ]
+  },
+  "toggle_sprite_source_style_and_position_unchanged": true,
+  "scope": "Actualreadsidebrowser,6syntheticmetadata cases pluslegacy/realdata; no art/anatomy acceptance",
+  "owner": "NOT_REVIEWED"
+}

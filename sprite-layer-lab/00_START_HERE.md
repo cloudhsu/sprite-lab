@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.42｜2026-11-28｜維護root｜狀態R050 NW八格肩甲候選／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.43｜2026-11-28｜維護root｜狀態R051八向條件整合／已知缺陷保留／正式接受0｜美術接受使用者。
+
+2026-11-28 R051：八方向64曝光整合，NE/NW沿既有政策、其餘六向原版保留；主動作一次745ms停F08、循環另列。原Astra全56姿勢6欄覆核，17格19欄明標缺，手別／左右靴／承重未認證，作者尚未驗收。[整包檢視](http://127.0.0.1:8765/viewer/#version=R051-INTEGRATED&direction=NW&frame=0&inspection=final) · [流程](evidence/experiments/R051/WORKFLOW.md) · [分項結果](evidence/experiments/R051/reviews/ART_MATRIX.md)。
 
 2026-11-28 R050：NW完整8曝光，逐相位沿舊甲，只F07沿R049E；4–6層、37貼放，三底有序圖支持甲族與接合，原紫邊保留，作者尚未驗收。[完整NW候選](http://127.0.0.1:8765/viewer/#version=R050-POLICY&direction=NW&frame=0&inspection=final) · [流程](evidence/experiments/R050/WORKFLOW.md)。
 
