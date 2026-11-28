@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-28T03:00:54.702774+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-28T03:52:57.306365+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -1999,6 +1999,81 @@
 - CLIP／sequence_review：DONE、REVIEW。NE八格來源政策：各自原甲、同座標／原時長，候選保留
 - CLIP／generate：DONE、NOT_APPLICABLE。不呼叫產圖；沿用85檔已釘hash的原始部件與完整父來源
 - CLIP／archive：DONE、REVIEW。NE完整八格來源政策候選保留，原64格不替換；正式接受0
+
+### atk01／NW／R048／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+
+- CLIP／design：DONE、PASS。64格來源盤點，先凍結16代表格／12撤甲與4NA；NW擴向需獨立預審
+- F03／compose：DONE、PASS。指定新甲撤層診斷
+- F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+- F05／compose：DONE、PASS。指定新甲撤層診斷
+- F05／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+- F07／frame_review：DONE、FAIL。NW擴向預審失敗：RIGHT-front銳角切甲；停止8格候選，另存兩張失敗診斷
+- CLIP／archive：DONE、REVIEW。封存16代表對照與F07阻擋；方法改善但NW整向候選0，作者尚未驗收
+
+### atk01／N／R048／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+
+- F03／compose：DONE、PASS。指定新甲撤層診斷
+- F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+- F05／compose：DONE、PASS。指定新甲撤層診斷
+- F05／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+
+### atk01／NE／R048／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+
+- F03／compose：DONE、PASS。指定新甲撤層診斷
+- F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+- F05／compose：DONE、PASS。指定新甲撤層診斷
+- F05／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+
+### atk01／E／R048／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+
+- F03／compose：DONE、PASS。指定新甲撤層診斷
+- F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+- F05／compose：DONE、PASS。指定新甲撤層診斷
+- F05／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+
+### atk01／SE／R048／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+
+- F03／compose：DONE、PASS。指定新甲撤層診斷
+- F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+- F05／compose：DONE、PASS。指定新甲撤層診斷
+- F05／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+
+### atk01／S／R048／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+
+- F03／compose：DONE、PASS。指定新甲撤層診斷
+- F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+- F05／compose：DONE、PASS。指定新甲撤層診斷
+- F05／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+
+### atk01／SW／R048／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+
+- F03／compose：DONE、NOT_APPLICABLE。無指定新甲，全部原層保留；不刪最後持劍臂
+- F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+- F05／compose：DONE、NOT_APPLICABLE。無指定新甲，全部原層保留；不刪最後持劍臂
+- F05／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+
+### atk01／W／R048／實際步驟紀錄
+
+[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+
+- F03／compose：DONE、NOT_APPLICABLE。無指定新甲，全部原層保留；不刪最後持劍臂
+- F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
+- F05／compose：DONE、NOT_APPLICABLE。無指定新甲，全部原層保留；不刪最後持劍臂
+- F05／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 

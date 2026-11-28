@@ -1,0 +1,4173 @@
+{
+  "id": "R048-PHASE-SPECIFIC-CAP-DEPENDENCE",
+  "status": "PREREGISTERED_BEFORE_DIAGNOSTIC_EXPORT",
+  "recorded_at_utc": "2026-11-28T03:44:23.627163+00:00",
+  "method_used": "0.33",
+  "hypothesis": "Actual retained component identity, not direction name or cleanup-label/alpha, determines whether a newcap is redundant. N/F03 and N/F05 may differ. NW omission may improve bright stepped duplicate edges while preserving hair/collar occlusion.",
+  "source_index_sha256": "112b2185d25da156e88c525f904565a4ab37257b184cc3fa9e113a318c8e7b47",
+  "inputs": [
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F01.json",
+      "sha256": "64101f3ca82158c720565adcda7773c75bd3669b87811a89deb85d1358c0d6bf",
+      "bytes": 14163,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F01.png",
+      "sha256": "d0aeb8b9871c9c6219104d4d718094f1f2b6e7916a00829d33889bb1afc8d014",
+      "bytes": 177131,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F01/ORIGINAL-outside-repair1254.png",
+      "sha256": "13ce3543ac018f629f44f1ce9540c70c930442efbf32eab695726fed6b95b1fc",
+      "bytes": 164019,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F01/RIGHT-back-SCOPED1254.png",
+      "sha256": "bb2795a404a7473c1f01c5b25bdcfd14ab5512f56fbaa9903c764fec29c2625b",
+      "bytes": 13356,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F01/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "8c5d5387b466f0f127fde20f293e7027c34ca72c567ace4f1401240a19d499a1",
+      "bytes": 15805,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F01/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "2ea48f7eaacb21e51b56f6ba4bf6fa2c04b8c58777cf85bf27225766742cfb12",
+      "bytes": 9948,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F01/RIGHT-front-SCOPED1254.png",
+      "sha256": "a2be244ced6fae3e2d7374c14a25ab41e9a065c7c9fa2f5f2a1256a1cdd07abb",
+      "bytes": 7402,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F01/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "077652df8ab58904eb26d80d7c7f56bb3ed1906088b38f510c53bc0e30e15028",
+      "bytes": 15101,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-N-V004/F01/BODY-registered512.png",
+      "sha256": "a5b706587ab3cedda1457bda65e74a64d1ad9239214bd37d9ad567bcf0246627",
+      "bytes": 33605,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-N-BODY-A01/raw.png",
+      "sha256": "172e860d89de84b028f170d8518b3cb1776fe4903a76174f5654d9c68eddb2f8",
+      "bytes": 1428944,
+      "role": "Complete parent BODY raw"
+    },
+    {
+      "path": "evidence/experiments/R015/derived/N-RIGHT-repair-A02/F01-complete512.png",
+      "sha256": "635b51d82017bff7ffa2569f1e827c402b639fb18fecc1e4094f244069a4ca3b",
+      "bytes": 9741,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-N-RIGHT-REPAIR-A02/raw.png",
+      "sha256": "c69ea85560a9cb22af9e1eb5d6ce32dade720ec5c3b33512970a5cf093b0b52d",
+      "bytes": 1279691,
+      "role": "Complete parent RIGHT raw"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F01/BODY-old-plate-erased-mask512.png",
+      "sha256": "464285d588281d6ad9d94dc895847b15fe4e9918172a76253730c9b664e3ae17",
+      "bytes": 443,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F01/BODY-cloth-copy-mask512.png",
+      "sha256": "48d525ab27d964a98ca19c97a94b8a4d398c6b426fc375b864f81e21f554cba6",
+      "bytes": 454,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F01/cap-visible-scope-mask512.png",
+      "sha256": "fb6c21c92c89f511637c921b8b33661c8ea563bca4855bb187743c63aefdda67",
+      "bytes": 498,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F02.json",
+      "sha256": "f7f966872801051b093a08ad85c32c3079fd00cd192f378b92267c7509f7357e",
+      "bytes": 14170,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F02.png",
+      "sha256": "55b55df9fa32d87ac5d2402d3b8677a39dd4369d4d2af84a62b1ec6fe216c865",
+      "bytes": 186631,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F02/ORIGINAL-outside-repair1254.png",
+      "sha256": "f086c0b34be918a90cd694edba651df9c2c6000afc7835e2bc32b30ccfbe35d0",
+      "bytes": 172967,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F02/RIGHT-back-SCOPED1254.png",
+      "sha256": "9057db94b2e096f49da153aac365e13024bf8e2f0092835635ca8cc2c93bd263",
+      "bytes": 12319,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "d8a1271a8f4167b557ca78ff4dfd12bea8b30f1979d246ed33fccd2e5ad35044",
+      "bytes": 17128,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "01f021e446cb757a4aff6114827131d63295cbdb4e635f4f2c79b2121dea26ab",
+      "bytes": 9769,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F02/RIGHT-front-SCOPED1254.png",
+      "sha256": "e6cba09a3467ba0b98ca0a7db0143ac3d434d7884b780d6876af4e9a195fd0ac",
+      "bytes": 11415,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "ca5c755a4a1256a1f6736d921e2b622e35400663fb6cc5bc5661f9078c28fe5e",
+      "bytes": 14406,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-N-V004/F02/BODY-registered512.png",
+      "sha256": "e12b21e55c72bfa18cc767bc673d686742970ec02e8ff29fff8cc20067476886",
+      "bytes": 32944,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/derived/N-RIGHT-repair-A02/F02-complete512.png",
+      "sha256": "1812f482ba5adacbfb4c471dd073b85e46cc197a6556ed50ab53a3501dfd957a",
+      "bytes": 12438,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F02/BODY-old-plate-erased-mask512.png",
+      "sha256": "1c64b290cd7a67ee75d421d13b822a10cf173ecf429bf404ece9eb07c238fbc8",
+      "bytes": 450,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F02/BODY-cloth-copy-mask512.png",
+      "sha256": "0c5b41cc70e8cd02807df7eee9249759d1f67177f591672d163fb181aa03eec9",
+      "bytes": 449,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F02/cap-visible-scope-mask512.png",
+      "sha256": "cd640955763453bcb257d101b4ef6a23aea79d0d8f4c246223b3c6d739dcef8a",
+      "bytes": 510,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F03.json",
+      "sha256": "c73be5c26aa7956c48db5fbad577907abb0f06cf41d6ac778f40a3ea9dfbaea9",
+      "bytes": 14176,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F03.png",
+      "sha256": "5d35a76855ca1e97f0696ca938befdcea524152d71bcd7cc36f6cbceea9f5810",
+      "bytes": 179477,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F03/ORIGINAL-outside-repair1254.png",
+      "sha256": "c7fb7364818028eb0186620d638eb72e78c37ac1ade5bb70005437b2de7fba81",
+      "bytes": 165569,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F03/RIGHT-back-SCOPED1254.png",
+      "sha256": "5d6b7af23b093722e260ecf2b009b8b52d9efdefadf0b2ba8e0cdaddd9af9b3e",
+      "bytes": 10497,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F03/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "73041efeceeada454470cb18eaced73cfff79c1ecff34be476e931394cd0dccc",
+      "bytes": 16902,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F03/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "b7ed5701dfd0ad61509a75f02e9157d90ba26212ff99cd973e9326bb62f6c0c5",
+      "bytes": 9493,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F03/RIGHT-front-SCOPED1254.png",
+      "sha256": "28e67cffa135b80098b162ce8e93f346716ea342dc69d6f0e960c11cc7e5e908",
+      "bytes": 11101,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F03/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "bb5331065a5d52f58c9be292e7e60f588195ae15fb69fba3848f7e867ab1e28d",
+      "bytes": 14878,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-N-V004/F03/BODY-registered512.png",
+      "sha256": "2972f66460419fee363281e180e4c91830a5c1474276eb73628a197d9680aba3",
+      "bytes": 32751,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/derived/N-RIGHT-repair-A02/F03-complete512.png",
+      "sha256": "141c1f96a1c14e92d04f428426bac02a1f89367bb09c4ab5260f63989bf2ec18",
+      "bytes": 11471,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F03/BODY-old-plate-erased-mask512.png",
+      "sha256": "b3a0824bbb8b6613504f13a5a6246c355942670a48dfbca5cbfed4fa4e6428dd",
+      "bytes": 432,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F03/BODY-cloth-copy-mask512.png",
+      "sha256": "705c5763f0100e3cbcb4f9047ec28cf5f65f0031c5f8ca937d5b46ee15c7f5a6",
+      "bytes": 440,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F03/cap-visible-scope-mask512.png",
+      "sha256": "d18a0449ab2bc7a6c7c5ca58999ef1b3b9fe61d435680d74a2caa7ad6607b819",
+      "bytes": 507,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F04.json",
+      "sha256": "202534af2e29337acbb746eb35406637f29aeebd6128b3b00308479dc2d7c23e",
+      "bytes": 14174,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F04.png",
+      "sha256": "d6babddfd5f3aa4a90d9fd55ef02760fc1b0a0b7555c9f3dfef09a4e7ff0b550",
+      "bytes": 179610,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F04/ORIGINAL-outside-repair1254.png",
+      "sha256": "82ce00656664a0b42b9d2c17f56b05a972fd15c436f445ce2171d6c1398cf51a",
+      "bytes": 163563,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F04/RIGHT-back-SCOPED1254.png",
+      "sha256": "459adeee8a41c45a5ba818c50b24a0fd638ab73bf28da1464fd149049c718465",
+      "bytes": 11035,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F04/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "f22fa552651147b3138eb363c7c3ba00fba95d3fc2718dd3564286b393f1c15f",
+      "bytes": 17901,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F04/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "1e70c9e284cd9b59acc37e9478b75f604706bc0fd95907349d167df0e759a5d4",
+      "bytes": 10174,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F04/RIGHT-front-SCOPED1254.png",
+      "sha256": "373d22ef10987a7df529d0117b2c63f2179e1304cd04fcbdb6c43a14595d80be",
+      "bytes": 11390,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F04/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "26337535a6e72fd91980d6bb5eabe376dcffd4204c2c69a4ee5cee6b29857b87",
+      "bytes": 14604,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-N-V004/F04/BODY-registered512.png",
+      "sha256": "914de0075c386cc011d2a58b37aafe40b54292bc2ec151497aac1eac591283de",
+      "bytes": 30723,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/derived/N-RIGHT-repair-A02/F04-complete512.png",
+      "sha256": "3f37fde558dac6f86d1eef02006d85504650e3914888722c0d00e6b4b1408716",
+      "bytes": 12843,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F04/BODY-old-plate-erased-mask512.png",
+      "sha256": "60df4f2942fff6fba50e15bf3b6e1a463086391591cd13eef39200456edf017b",
+      "bytes": 437,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F04/BODY-cloth-copy-mask512.png",
+      "sha256": "60df4f2942fff6fba50e15bf3b6e1a463086391591cd13eef39200456edf017b",
+      "bytes": 437,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F04/cap-visible-scope-mask512.png",
+      "sha256": "b0b1f0084ffacc22378808d3c4c813802518884edb7e50f97bab63302c835f81",
+      "bytes": 521,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F05.json",
+      "sha256": "5c5ee047f40a1a4245ef79c05015d42dd8fed1f623661091d3c2dcf0794e3cc6",
+      "bytes": 15172,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F05.png",
+      "sha256": "5c69e1f850d7a4b0e18b300ab1e584f532abb7fa4228dbd1ca6df3a01fb94a1f",
+      "bytes": 161471,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F05/ORIGINAL-outside-repair1254.png",
+      "sha256": "d90655adbdea8043fb16aa4a392fc671859e8993e93ba5ae00f59b764c1e42f4",
+      "bytes": 144166,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F05/RIGHT-back-SCOPED1254.png",
+      "sha256": "d4b728b6333b65a0ac270d16fcefd96580d37a0021b3202a7a9a5384ba2c77c2",
+      "bytes": 17097,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F05/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "af5b5743f303a4db12fb4ee6a96248118431d4d4870ffbec487e8d7f3c4c258e",
+      "bytes": 22077,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F05/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "6d73fd2da50b292b64aa85d2aac7a8350332d716e28b90c2071023cfb92903af",
+      "bytes": 10213,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F05/RIGHT-front-SCOPED1254.png",
+      "sha256": "5b0c88174a612989849a0c65663ab50c6c0ddccb0f3a77d2e55fe3948c101336",
+      "bytes": 7629,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F05/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "bd063bae6e1c67ae2d810eaf6e617a0bee4510328b5bf0989f70387b54623875",
+      "bytes": 13641,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/derived/N-F05-BODY-repair/BODY-registered512.png",
+      "sha256": "3ff7493fadb5b05baa725931ec5336288b877c4984ed6d1a30b021fec804face",
+      "bytes": 31101,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-N-F05-BODY-REPAIR-A02/raw.png",
+      "sha256": "2e811cd03e966f44d6fff2abc2b303b3c9103b613153e34700a82d7f3cf653ac",
+      "bytes": 243501,
+      "role": "Complete parent BODY raw"
+    },
+    {
+      "path": "evidence/experiments/R015/derived/N-RIGHT-repair-A02/F05-complete512.png",
+      "sha256": "45c3f77349b9c4776855b06bc9191522a4f9f8500431ef655a343c7729338b02",
+      "bytes": 11402,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F05/BODY-old-plate-erased-mask512.png",
+      "sha256": "adeae0833ab1080038f423b21e4ab9774b5d945c4e5b269fd5f2d90ee130bab2",
+      "bytes": 412,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F05/BODY-cloth-copy-mask512.png",
+      "sha256": "f1ca0cdb5f38f8ab34cb58339c270af3b128f20998b15ab2edf6017d8c60addf",
+      "bytes": 411,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F05/cap-visible-scope-mask512.png",
+      "sha256": "6d7a7aa26bc0208d8303f2d54759799e1a730bb939629df3dc5cb999157ed384",
+      "bytes": 574,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F06.json",
+      "sha256": "5810910ad79a333432c977a6b4a7e83711152a8f525f6888cf99e5efc383aa9d",
+      "bytes": 15201,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F06.png",
+      "sha256": "656cc1f90db6d274b148d90d5807af0af8a6910ff717ef30368868a832b4dc8d",
+      "bytes": 148261,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F06/ORIGINAL-outside-repair1254.png",
+      "sha256": "5644b9bc0ed7bf87f0825a76df77cf9efe147e955202998b8bd7efd5ec9c837f",
+      "bytes": 131887,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F06/RIGHT-back-SCOPED1254.png",
+      "sha256": "1a624f15b38de4dc4d918e884ddf009a83f4888b46b17760d507fccbed7d7826",
+      "bytes": 17428,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F06/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "af5b5743f303a4db12fb4ee6a96248118431d4d4870ffbec487e8d7f3c4c258e",
+      "bytes": 22077,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F06/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "d223c85000331db1d5e54186a1f3676224e1eb7fc7c5785abbe9e13310ecafcb",
+      "bytes": 9742,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F06/RIGHT-front-SCOPED1254.png",
+      "sha256": "b9d48fb4e05bc12ffdfe24eb061eaca1d015695b23986150a29084c5c4bd63aa",
+      "bytes": 6277,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F06/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "21fbbf27da2f8a4e13de89ca9b6e06d4cb048332d17975bbe69c373b4af83221",
+      "bytes": 13964,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/derived/N-RIGHT-repair-A02/fragment-clean-F06/RIGHT-complete512.png",
+      "sha256": "a5794cf944b00cfcabfe0338969d4fc0fb579b4067e480c808788d400a8168c3",
+      "bytes": 8100,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F06/BODY-old-plate-erased-mask512.png",
+      "sha256": "adeae0833ab1080038f423b21e4ab9774b5d945c4e5b269fd5f2d90ee130bab2",
+      "bytes": 412,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F06/BODY-cloth-copy-mask512.png",
+      "sha256": "f1ca0cdb5f38f8ab34cb58339c270af3b128f20998b15ab2edf6017d8c60addf",
+      "bytes": 411,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F06/cap-visible-scope-mask512.png",
+      "sha256": "6d7a7aa26bc0208d8303f2d54759799e1a730bb939629df3dc5cb999157ed384",
+      "bytes": 574,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F07.json",
+      "sha256": "3b7c38db2678ffac7c210f97d70564f6ff460eadbe7a563e7f279f3c16af90ff",
+      "bytes": 14187,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F07.png",
+      "sha256": "8ede920aa52dbba31ccbcf96d32555cc0fcd1d6eacfac5b3a0c40f95b4d997aa",
+      "bytes": 176698,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F07/ORIGINAL-outside-repair1254.png",
+      "sha256": "6357d24ccf6c37b0bc22c8e456fd44209f9eeba76852f0cc1078b8812296bacc",
+      "bytes": 160941,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F07/RIGHT-back-SCOPED1254.png",
+      "sha256": "edad2f05c39186bd2c1bd4e923b245bcb5ef182f87f4612264d69f839350d475",
+      "bytes": 11855,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F07/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "319b136bc333f734b211e45d7fe8681244392782f787615029ae296ea55de9b4",
+      "bytes": 17313,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F07/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "fc01561acd7868bebf4a37069e601bf81c1fd97959e81b591424fe58fa1b3ddd",
+      "bytes": 9815,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F07/RIGHT-front-SCOPED1254.png",
+      "sha256": "31961595571c5859c53c6fb37066841cd068f28f539f94d4812793f7123386cc",
+      "bytes": 11663,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F07/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "f4a72bb5ed6d1815e6776217a5a6f2a87a895e7b1c04ff781effb12f25d2c2ba",
+      "bytes": 15087,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-N-V004/F07/BODY-registered512.png",
+      "sha256": "b45e5dc6cc80a60e203327dc8145463783c543979597b061d273fd8c976107b5",
+      "bytes": 33073,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/derived/N-RIGHT-repair-A02/F07-complete512.png",
+      "sha256": "4786f697dba59c0562f6d8e07c5f43ab7708fc4e1965a9a1bad049286156321c",
+      "bytes": 10002,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F07/BODY-old-plate-erased-mask512.png",
+      "sha256": "52f2f6fba529f612cb79c5cf3be3e94c886c8227d8cba91d1095af84cc1dd47f",
+      "bytes": 443,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F07/BODY-cloth-copy-mask512.png",
+      "sha256": "28dbed5d233ef15a3c681170cdb4838376743046178938ee2e7ffcbaeb081d82",
+      "bytes": 445,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-N-V002/F07/cap-visible-scope-mask512.png",
+      "sha256": "39dff8369a212adfc4e887414627b183a4ec6f2b99b3df6525b70452d599d754",
+      "bytes": 517,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F08.json",
+      "sha256": "9b939326b676cf5a0e32581fc156bf0976a472b3338b0d392cb79d9b2592907f",
+      "bytes": 14192,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/N-F08.png",
+      "sha256": "d0aeb8b9871c9c6219104d4d718094f1f2b6e7916a00829d33889bb1afc8d014",
+      "bytes": 177131,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F01.json",
+      "sha256": "7492e035bad13d53cd2cb47d7d004f2fcb155060b7c496c10477372e993f486f",
+      "bytes": 13473,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F01.png",
+      "sha256": "2657835d5accde83652e28e98897cf0c8923ba7a7ea4c0751258a173b290dac3",
+      "bytes": 165506,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F01/ORIGINAL-outside-repair1254.png",
+      "sha256": "33c50122891a6047b5ac502826eeef40115bcb8ae2eda5c1177ecf30859a7f15",
+      "bytes": 154560,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F01/RIGHT-back-SCOPED1254.png",
+      "sha256": "a24a20bf01ffd97e44f5d75babfeae9ad7a63f1856cc33a90d0b274bb1f6fa00",
+      "bytes": 10559,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F01/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "5f214b1ed45f353cf4c3d02eb91b5a39986e65ceae69225e0f569c8f5c966073",
+      "bytes": 18861,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F01/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "a542dfb47222ed66e171654a572706d271729e6955be9e9eb61442bbf9b85b00",
+      "bytes": 8453,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F01/RIGHT-front-SCOPED1254.png",
+      "sha256": "76c442753a35027a59b2f328fbc6c577366548c3af15bda419d7a1302c09fa82",
+      "bytes": 8410,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F01/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "878c411f739519db57c213b3b829ed8ad305db8c52e3de24b0d1fbbfabcdd687",
+      "bytes": 14011,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-NE-V003/F01/BODY-registered512.png",
+      "sha256": "93d2c53a4798aa04f949dfeef08c269c163b45e5166bc5856a6d749090ab6d5c",
+      "bytes": 32579,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-NE-BODY-A01/raw.png",
+      "sha256": "dfa71cdb279da929ebeb31fb9fb502105a20481e023d17999e555aa277b69853",
+      "bytes": 1295879,
+      "role": "Complete parent BODY raw"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-NE-V003/F01/RIGHT-edge-rejoined512.png",
+      "sha256": "ec21da02760144580df4244eee8f7653a9dc9e069cd1948c13963d6e48350636",
+      "bytes": 10587,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-NE-RIGHT-A01/raw.png",
+      "sha256": "fefc10326b5fa6d0f69bec284f896d22cdacb308b02a52d02bf87796091eedfe",
+      "bytes": 1282000,
+      "role": "Complete parent RIGHT raw"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F01/BODY-old-plate-erased-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F01/BODY-cloth-copy-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F01/cap-visible-scope-mask512.png",
+      "sha256": "01cf1743024185de9be4817b67071e25a2583e0759b0cadf5469758745309ca3",
+      "bytes": 497,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F01/actual-BODY-cap-visible-aperture512.png",
+      "sha256": "01cf1743024185de9be4817b67071e25a2583e0759b0cadf5469758745309ca3",
+      "bytes": 497,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F01/actual-BODY-shoulder-registration.json",
+      "sha256": "c3bc4de4dbb97fa2452bddd969506f18a8c55961762a09e833cecdb4f965fdff",
+      "bytes": 679,
+      "role": "Historical registration metadata only"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F02.json",
+      "sha256": "63439e9ec0cfb5f91f3980dcc6a6759641be76b38b53533b7b1fecbb1042a066",
+      "bytes": 13889,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F02.png",
+      "sha256": "1271b5c026e11b376d866e4094b66d55fe5292077af0cdac258111404f1311b6",
+      "bytes": 172084,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F02/ORIGINAL-outside-repair1254.png",
+      "sha256": "bd06d0828918a9f5c90b824d2d948b42fe382f22f7081897e86ff545b38c89dd",
+      "bytes": 161202,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F02/RIGHT-back-SCOPED1254.png",
+      "sha256": "784393ecfac18c8d67fcdbfd4542b753f946eb7abb2c2ee76bfa4317f3dd4a1f",
+      "bytes": 16368,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "881a52de4be2641e6fa442c509b73b1d96af73e4edaf2f8f9597ddbcd5f1c8e3",
+      "bytes": 19104,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "9871cbc4d3b7abd50e13956033a507be93c8ed27363ae4d0069e609add2534a8",
+      "bytes": 8193,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F02/RIGHT-front-SCOPED1254.png",
+      "sha256": "110a9b63965a6d2d21e1b46ca69b634d73fb1f4d729f03263f87024e65d1de66",
+      "bytes": 12444,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "26a01d6832c2ef5a073d1a616b0a23fc4ad191cc48ece8d1f7811f4d1fbf8fa4",
+      "bytes": 14542,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-NE-V003/F02/BODY-registered512.png",
+      "sha256": "d46cbddfc1e35f8ebf818af09026ae813e314061a303b309d43a22ff86d1b5a3",
+      "bytes": 32952,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-NE-V003/F02/RIGHT-edge-rejoined512.png",
+      "sha256": "098343cedb27c558bdffef45153ab78d093d1ae6a251e8dbe7075552d9339caf",
+      "bytes": 12344,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F02/BODY-old-plate-erased-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F02/BODY-cloth-copy-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F02/cap-visible-scope-mask512.png",
+      "sha256": "1eef9a53fe78be71f696d62a01e1504780c1836794b2d78ab15fb8d4e527cf49",
+      "bytes": 491,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F02/actual-BODY-cap-visible-aperture512.png",
+      "sha256": "1eef9a53fe78be71f696d62a01e1504780c1836794b2d78ab15fb8d4e527cf49",
+      "bytes": 491,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F02/actual-BODY-shoulder-registration.json",
+      "sha256": "23ea62b661b3fcaae1383cdb1c8415cfc7dd47bdb665673fade3a83a5a5a6338",
+      "bytes": 679,
+      "role": "Historical registration metadata only"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F03.json",
+      "sha256": "6e721a2d5e5a7e138c6511725ab170b9fd01952c95c161c72db293efa496fee5",
+      "bytes": 13892,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F03.png",
+      "sha256": "158c5161ed8139e5a8d274d385e217d2b0f39df507933bb4ea8c00a1b4e6da1a",
+      "bytes": 174016,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/ORIGINAL-outside-repair1254.png",
+      "sha256": "4eb17af006a5b6c76050a80c964cc73fc79993dc4ee7927de4f7f7f0ae66d914",
+      "bytes": 162991,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/RIGHT-back-SCOPED1254.png",
+      "sha256": "0011086d08d534be4db56e77250487327e2b9385816ba720c3c05a3d15ff46d1",
+      "bytes": 11316,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "89d7a3aa10e0c94def650c31d212e559bda2ecf95fa20635cc979bcb3fe99e26",
+      "bytes": 18898,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "d4cf1294336157d143e898651fe1c8b19b5a52b01bd0b6b91768341437de1554",
+      "bytes": 7873,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/RIGHT-front-SCOPED1254.png",
+      "sha256": "6e91d5e65b99e3b2008cd57c7d19e6df174374f92ab4ad8d777768f7a9210d50",
+      "bytes": 8444,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "45d16a8a9976028b2874ecc357a39f69261b5aa82921004ed18723f80c9de31d",
+      "bytes": 14374,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-NE-V003/F03/BODY-registered512.png",
+      "sha256": "c508b136ca9721c60253603a1f1ea4edc365d94aa04f8c440d72e3e70ed4039f",
+      "bytes": 33184,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-NE-V003/F03/RIGHT-edge-rejoined512.png",
+      "sha256": "afd47d7e251cd1c1b97a824e6e4238303d97bd979f88682079b849d354b32ab9",
+      "bytes": 13247,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/BODY-old-plate-erased-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/BODY-cloth-copy-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/cap-visible-scope-mask512.png",
+      "sha256": "dbd748f7d467f10585e7b46584db16ff5bcf2072fb99c1372aa533659ee13f68",
+      "bytes": 488,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/actual-BODY-cap-visible-aperture512.png",
+      "sha256": "dbd748f7d467f10585e7b46584db16ff5bcf2072fb99c1372aa533659ee13f68",
+      "bytes": 488,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F03/actual-BODY-shoulder-registration.json",
+      "sha256": "f9f45ce9a7b670eeb9ff42b9357ee20077514a299e7858b374410f49375d4d82",
+      "bytes": 680,
+      "role": "Historical registration metadata only"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F04.json",
+      "sha256": "14cba19a48462873eaabe56d23f92e318661a9f30189d148249f27845cfde7f1",
+      "bytes": 13891,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F04.png",
+      "sha256": "9f1cdcaabf3bf599e4057102702073ed3152746e42cc7b63d748817c8a0b7d3e",
+      "bytes": 183810,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F04/ORIGINAL-outside-repair1254.png",
+      "sha256": "6b6867e9ebe51cd115d78fd07a5038f733a86594c0c35b8c003ab8375d878f45",
+      "bytes": 173752,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F04/RIGHT-back-SCOPED1254.png",
+      "sha256": "b6564cbb42013c71ac00f7da8f526a25ac668b5b6bdef6f707bc538303e82fdb",
+      "bytes": 14396,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F04/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "007b61fc5ad9e13b5a5e0231a172268f7d6533e5f7e8be8bb202a0fff0a4c3b0",
+      "bytes": 18769,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F04/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "f8c33965e5654f13dc7b53bd4c2f71515fabc9b5e1d7438498dd0cb19489470d",
+      "bytes": 9021,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F04/RIGHT-front-SCOPED1254.png",
+      "sha256": "505ba4190029d47dffab76d18ecddd1d684d1547358a8b803d5df213acb80a7b",
+      "bytes": 11679,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F04/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "97488846687feb872acfea901046718e2961fac994a4971a2cffb378a0dbef2d",
+      "bytes": 14422,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-NE-V003/F04/BODY-registered512.png",
+      "sha256": "a313299e41ccc1c6d7054d6c72b24f3a45bf42b743479b558618cfc0685b4446",
+      "bytes": 32479,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-NE-V003/F04/RIGHT-edge-rejoined512.png",
+      "sha256": "d2f81069069d0a72ce704674dbb4371cc2c8cc7755c0d3c77d8d7c0c690e2016",
+      "bytes": 15536,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F04/BODY-old-plate-erased-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F04/BODY-cloth-copy-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F04/cap-visible-scope-mask512.png",
+      "sha256": "a8b3a8cb0a83148d07e2ab521f250cce21513edeba9a0ae2deaabc15655dd2fe",
+      "bytes": 487,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F04/actual-BODY-cap-visible-aperture512.png",
+      "sha256": "a8b3a8cb0a83148d07e2ab521f250cce21513edeba9a0ae2deaabc15655dd2fe",
+      "bytes": 487,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F04/actual-BODY-shoulder-registration.json",
+      "sha256": "2409e4bca008c394cda308333ab504dc8751216bdc6bd689b1689328f7a9eb39",
+      "bytes": 678,
+      "role": "Historical registration metadata only"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F05.json",
+      "sha256": "8c535f76f9cda21d6951a305c344d39dfeb40c9463e026e2de1522b153df017c",
+      "bytes": 13888,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F05.png",
+      "sha256": "279cd7fe1360e139dda744f2d2d0ab76e3f85f36be76f47d8cf08d9cb14d5dba",
+      "bytes": 201353,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F05/ORIGINAL-outside-repair1254.png",
+      "sha256": "1f9067d5f9e0b77cd6dc538b607fadbf33eae53a27e67d79f7f6b725689e82c4",
+      "bytes": 195738,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F05/RIGHT-back-SCOPED1254.png",
+      "sha256": "3879508018ffae1b1a64a7c2f5c060cef155afde9ad69b5cd7c13e4860dd9d20",
+      "bytes": 10810,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F05/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "d2f75a6389259b2a2e2b55d994ad7fa6e4346eb89f17b29b34719da193b72dd7",
+      "bytes": 13714,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F05/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "32297f4fce70553a9f39a47a94369aa5b3ec0f2382fb2dfc8adeac6cc8c2d99b",
+      "bytes": 7624,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F05/RIGHT-front-SCOPED1254.png",
+      "sha256": "49a4fd479095c6f6d2667abfc9f64852d673f1c10a6b78c97fc77ab8c3e4d263",
+      "bytes": 7959,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F05/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "77edd9d81ef76e27d4858df9d3d67e40230d5d9f643762cf91cd7c312ec96bd3",
+      "bytes": 12274,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-NE-V003/F05/BODY-registered512.png",
+      "sha256": "cf18b91a0da92925ef32a68239447b5220ee50ef4604269050b69a261fe4d97e",
+      "bytes": 35430,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-NE-V003/F05/RIGHT-edge-rejoined512.png",
+      "sha256": "2e1a5d5c2f590876a3e098fdca6162dd18b456c5e583738caae72924ef92dca6",
+      "bytes": 15303,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F05/BODY-old-plate-erased-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F05/BODY-cloth-copy-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F05/cap-visible-scope-mask512.png",
+      "sha256": "b0686665185006aa1ebdb4c1a54973949422822e3a34fdb0d4f9784416eb176f",
+      "bytes": 446,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F05/actual-BODY-cap-visible-aperture512.png",
+      "sha256": "b0686665185006aa1ebdb4c1a54973949422822e3a34fdb0d4f9784416eb176f",
+      "bytes": 446,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F05/actual-BODY-shoulder-registration.json",
+      "sha256": "60cf081a689b2fe60fb36733f7e09eeda08b1a83326e0efa06c1b813bb9e0cc7",
+      "bytes": 677,
+      "role": "Historical registration metadata only"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F06.json",
+      "sha256": "ca8f3927009d68a6c1284ab16ff731b7d4cc92e680347359d94a916f1ff6392c",
+      "bytes": 13893,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F06.png",
+      "sha256": "bd4143f91699ace5e19403f9f00d660aceca24f4addf8d255acc5141fb5a76c3",
+      "bytes": 187001,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F06/ORIGINAL-outside-repair1254.png",
+      "sha256": "e1ceb5925f5e211ceb384b99d7b01aa208407aff3c41062ba393f9c1a25f38e1",
+      "bytes": 181762,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F06/RIGHT-back-SCOPED1254.png",
+      "sha256": "077fa228dbdab6395a3e68fb26f51259c379cc69521b15d19d8fe7bd3ccd4dd5",
+      "bytes": 11531,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F06/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "d2f75a6389259b2a2e2b55d994ad7fa6e4346eb89f17b29b34719da193b72dd7",
+      "bytes": 13714,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F06/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "e4c1ff73ae2dbf186624bad5b3267ccd5a5b71093a23d48cf6b1a19ec601bd5d",
+      "bytes": 8854,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F06/RIGHT-front-SCOPED1254.png",
+      "sha256": "2c792ce111c5b710f7f49c46d11d671fcf7a88aa73df14a01d2c374e5d2aaaa0",
+      "bytes": 7361,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F06/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "5601533d30782b04b7e07c47f94a4e625e884b9b909e461f84606d371adceb42",
+      "bytes": 12190,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-NE-V003/F06/RIGHT-edge-rejoined512.png",
+      "sha256": "b6295ea62f7a19222f67ba3da6d3ee26f8b37edbeccd5833445fe5a0db9938e1",
+      "bytes": 11883,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F06/BODY-old-plate-erased-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F06/BODY-cloth-copy-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F06/cap-visible-scope-mask512.png",
+      "sha256": "b0686665185006aa1ebdb4c1a54973949422822e3a34fdb0d4f9784416eb176f",
+      "bytes": 446,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F06/actual-BODY-cap-visible-aperture512.png",
+      "sha256": "b0686665185006aa1ebdb4c1a54973949422822e3a34fdb0d4f9784416eb176f",
+      "bytes": 446,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F06/actual-BODY-shoulder-registration.json",
+      "sha256": "013664635e197a115e12cf075e73e0752b755f1bd1cb31b80374b4095d9fa394",
+      "bytes": 678,
+      "role": "Historical registration metadata only"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F07.json",
+      "sha256": "8dda5429011fe176c8779280192c00ff394f656a6e7ab555d832c08f40a7773d",
+      "bytes": 13898,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F07.png",
+      "sha256": "e27fc5c352316a9c93d88a36a21d15de0ddabe3cf631dd92b8304abe26bd8a3e",
+      "bytes": 166835,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F07/ORIGINAL-outside-repair1254.png",
+      "sha256": "3e455de45f48fba39f7ea321b12c21d0d3588a242ea8f5722cd2a4121b5c37dd",
+      "bytes": 155838,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F07/RIGHT-back-SCOPED1254.png",
+      "sha256": "be6aa57d80a6a3ae24dd25024c2e69991e79e6eba2670c33ed7110b33defb957",
+      "bytes": 11761,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F07/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "664ebcb8b01097d3ffbd7b093fcd185864d79b2b8d66aa29348defef9641ee27",
+      "bytes": 18983,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F07/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "f5b3509d509dfd8b809b5a82a05048b4bd5b7ce9b4b7d2d8e2c1ac353fe06d14",
+      "bytes": 7912,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F07/RIGHT-front-SCOPED1254.png",
+      "sha256": "79c2976b287f01d512f5ad9d602160a09ba58a70805580b3fb519d661d5c1c12",
+      "bytes": 8589,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F07/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "9b9c9eefb6e33105f9774169471ed707235659ea39c110d26505eee633fb3aa9",
+      "bytes": 14484,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-NE-V003/F07/BODY-registered512.png",
+      "sha256": "c7f5bb0978c038213334c29163f3d1b079b5a085c2a886bc3da88dd328287503",
+      "bytes": 31909,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-NE-V003/F07/RIGHT-edge-rejoined512.png",
+      "sha256": "639b1a7392be677f6e6b1e435feca19818d69673cbc4051c3ce9e6bd4f5f1683",
+      "bytes": 11171,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F07/BODY-old-plate-erased-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F07/BODY-cloth-copy-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F07/cap-visible-scope-mask512.png",
+      "sha256": "a8d50d7509908df97e4f2dda881a3933477230b79b2c18f4d309fc7e14dad766",
+      "bytes": 491,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F07/actual-BODY-cap-visible-aperture512.png",
+      "sha256": "a8d50d7509908df97e4f2dda881a3933477230b79b2c18f4d309fc7e14dad766",
+      "bytes": 491,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NE-V004/F07/actual-BODY-shoulder-registration.json",
+      "sha256": "597352a51e0ab304ac9e00cf8eda51cccf0e83056da4b5312120e0c927087954",
+      "bytes": 659,
+      "role": "Historical registration metadata only"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F08.json",
+      "sha256": "fa14483158d95793a3173f1e1a23b174a5e426690e2b6bf0367aa4b34231cfa6",
+      "bytes": 13502,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NE-F08.png",
+      "sha256": "2657835d5accde83652e28e98897cf0c8923ba7a7ea4c0751258a173b290dac3",
+      "bytes": 165506,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F01.json",
+      "sha256": "1795d38ef2e00d5f0b853264c01f08561bb6b310dcaf7e3b495a04071fd607ec",
+      "bytes": 13967,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F01.png",
+      "sha256": "f3d458178da096373f7141bca0086f1ebb20b60b4c5eed9ebbc65a6537ba72a7",
+      "bytes": 147674,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F01/ORIGINAL-outside-repair1254.png",
+      "sha256": "e6efbe4caaf4c10fb3a564be03e2876222084b604c1c935dab653756c220fc22",
+      "bytes": 126079,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F01/RIGHT-back-SCOPED1254.png",
+      "sha256": "e698513da208b7f54941437cf49fe5938850c5a37b1e1d653e9cbf142c8b0d07",
+      "bytes": 12886,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F01/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "1c8ef1bac350fb3f57d9f5d4340467cab7d800742ef1fbfdd75963e69197c23e",
+      "bytes": 25726,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F01/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "425fcd190e8f4b380597290fcbd512f2125bb335af767a7c5548c4344c76a0cb",
+      "bytes": 10799,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F01/RIGHT-front-SCOPED1254.png",
+      "sha256": "6f3a96581d296751357184df6c6b795e62b577edfdc8f112ab923f2fb6780763",
+      "bytes": 12526,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F01/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "19a1ccac9dc6692dea4aa46875290f2d4e51ee6940e245c9193a0320efdca430",
+      "bytes": 18366,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-E-V003/F01/BODY-registered512.png",
+      "sha256": "73ef6639718c74e235820584abf0cfd6ab23c4e57d1e26fe07ad1650b6e44091",
+      "bytes": 30235,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-E-BODY-A01/raw.png",
+      "sha256": "b50472f900eb080103777270481da4ccd6bb3a8a0aa1cb160c77315e62fa8c25",
+      "bytes": 1302148,
+      "role": "Complete parent BODY raw"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-E-V003/F01/RIGHT-edge-rejoined512.png",
+      "sha256": "7cc0e11d0cae9d4d0f650bf4f6a0eefbfc80d9521679e12c2bb266b334cf0b19",
+      "bytes": 10325,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-E-RIGHT-A01/raw.png",
+      "sha256": "4c8d4b389d9a76d6b335ad00c71a972c7cf28789aebf3202bd2ec59dd186ebe6",
+      "bytes": 1293705,
+      "role": "Complete parent RIGHT raw"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F01/BODY-old-plate-erased-mask512.png",
+      "sha256": "f1c84e0fd2f52d12346668dc9792ec0b39117802683f22643fd22e1558ade352",
+      "bytes": 474,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F01/BODY-cloth-copy-mask512.png",
+      "sha256": "0c9634afacd49f19c95c7d48ea0690565a2d6a602cee5dae22b9558b03562e18",
+      "bytes": 482,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F01/cap-visible-scope-mask512.png",
+      "sha256": "03fc5c704fb25be35eaabcdbf0503524ef989b2bfbf2c78e6800310d03d93927",
+      "bytes": 529,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F02.json",
+      "sha256": "62498e1af808747a022e8d9cfdcb692397f6d0ab5f3d01c81dacaec51a800e1c",
+      "bytes": 13975,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F02.png",
+      "sha256": "04d258462c6464969a45e987374df97ba2762b9fc22b7564b1d613a3092d2613",
+      "bytes": 151467,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F02/ORIGINAL-outside-repair1254.png",
+      "sha256": "3c2b2e8b9628b0d15a1bc9ae850049ccfb1b911ca10904fd92cabf828d19ad49",
+      "bytes": 130971,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F02/RIGHT-back-SCOPED1254.png",
+      "sha256": "1b56dc9fb899518a05e4021c2b9494a5990130f929c01094e7759c30a8dfdf5f",
+      "bytes": 17479,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "8ccf0ddc70691f2f5e815977a88a808d4c8d356e27e1a71b8f592b18d528dbbc",
+      "bytes": 21576,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "c71aa7d266e674d2b3555b1704496d8672366a2d4b1f4e868409f996c67a1362",
+      "bytes": 10319,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F02/RIGHT-front-SCOPED1254.png",
+      "sha256": "d8a705f538016ba439d237bc31a003bdbffe4e63debce3e76ba8791bda53e855",
+      "bytes": 22882,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "90eeb0229ef519faf06b505599248c52e43f7c971edcef7589085ff602c68f07",
+      "bytes": 17981,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-E-V003/F02/BODY-registered512.png",
+      "sha256": "d028d07bdf16abfd57ccaf4a79bb3d6bb54be8d5551652620ae0839414a649d5",
+      "bytes": 30597,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-E-V003/F02/RIGHT-edge-rejoined512.png",
+      "sha256": "51650be1e2ab25eb64c40372bc342e40f70d410919b9a8d5a48be1f86eb84589",
+      "bytes": 10259,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F02/BODY-old-plate-erased-mask512.png",
+      "sha256": "ef27317176dd47002c9cfc50d4cdb729cc4104e31dc4325ed26dffbb6b3f8f86",
+      "bytes": 459,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F02/BODY-cloth-copy-mask512.png",
+      "sha256": "ef27317176dd47002c9cfc50d4cdb729cc4104e31dc4325ed26dffbb6b3f8f86",
+      "bytes": 459,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F02/cap-visible-scope-mask512.png",
+      "sha256": "e7273449babb6d52dd5fd7efdda22564cf884346e93c39591a927af6792e5095",
+      "bytes": 525,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F03.json",
+      "sha256": "204207eb8cbd7f287b67267a380f92eb3f16f01a5d5cdf47d0c97487be5074e6",
+      "bytes": 13979,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F03.png",
+      "sha256": "406c448c2ac35675f9df2d085637662058076c8228c2b28cb6e49f76e7b06c89",
+      "bytes": 171741,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F03/ORIGINAL-outside-repair1254.png",
+      "sha256": "a44077d55f41cfb945943333c1d20755d7f9f6697437cf1ed21b5a96b2b151cb",
+      "bytes": 150635,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F03/RIGHT-back-SCOPED1254.png",
+      "sha256": "ba5d0d16a894e5f0424fcb3db763757eeda0d2a9719df0aed0b743a1c8a888a3",
+      "bytes": 14592,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F03/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "81481365c1ca5ff7cbf51da14738db9d2c5cdeb7a2b5601a399e15cbc3e886c8",
+      "bytes": 22786,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F03/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "3a9b356b0ca8f3fe0c7c776ad5ec1973c8f80a3fe70e2573e03501a2ddaed9b5",
+      "bytes": 11968,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F03/RIGHT-front-SCOPED1254.png",
+      "sha256": "ea3946c4cc860f2fa54d5e577f053f769f4d9202173420ee46dc5c9bd7f08471",
+      "bytes": 13774,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F03/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "9c73121da148d90b8faf7456f718b0f2eb739cadbf707f4797f761bbee021ead",
+      "bytes": 18222,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-E-V003/F03/BODY-registered512.png",
+      "sha256": "f85f1ec9c608d92eda3082f205f1d695b8ea438ec2af5939fdaadc84bceb7c5e",
+      "bytes": 31857,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-E-V003/F03/RIGHT-edge-rejoined512.png",
+      "sha256": "a8bf374dcd2042926186e5d20a5df675e0e81dd992a66835d49f2ede3f718bb7",
+      "bytes": 13350,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F03/BODY-old-plate-erased-mask512.png",
+      "sha256": "1cb2ed321a6fcb2ab1b9c689e44066fefdb058829c3b51bc0b704dcbffdcf8b5",
+      "bytes": 474,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F03/BODY-cloth-copy-mask512.png",
+      "sha256": "bada75ac43c5e1c7b7a89bfa02e9fb9bbb51fda25039fead07fac40eb7c531d6",
+      "bytes": 482,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F03/cap-visible-scope-mask512.png",
+      "sha256": "768f0234b9a35a5d7f3a987d0954e647becbf611a8cd272ad2e2de12e845b1ec",
+      "bytes": 536,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F04.json",
+      "sha256": "e296bddf98f6648de8a95eb737ec3f6f96cce368a16050855ec839acadd62e47",
+      "bytes": 13973,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F04.png",
+      "sha256": "09dd71b61f340b07717d6e11f047526e4af5b89e2096075ce1c61d898bc9ab23",
+      "bytes": 173186,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F04/ORIGINAL-outside-repair1254.png",
+      "sha256": "2416e3ae5725a095d1d8356a27056acde4615a698f51871c2ad3fe5959e8ca3d",
+      "bytes": 148127,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F04/RIGHT-back-SCOPED1254.png",
+      "sha256": "01d63c38777e941bb321e8aacf4543155a192c9642a43132ecc64e989fff3111",
+      "bytes": 10470,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F04/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "eb52e7b3c23a5568b5a2c667fb2a694e5c17ee0cdbf22d180f1d77f82bb6b8e8",
+      "bytes": 29686,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F04/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "4a214c7a88419f5501fbd64de609cc182bba03fc9bb68799343c14f8b863cf63",
+      "bytes": 10737,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F04/RIGHT-front-SCOPED1254.png",
+      "sha256": "3dca20b2616b59f50e82dbddf8e96536027a0072e82bbc4b919d758a8f75e74c",
+      "bytes": 17347,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F04/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "6424e949503c6119086f2fd7e099d5e8b436e25277d999bb882025ce1c68c466",
+      "bytes": 18579,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-E-V003/F04/BODY-registered512.png",
+      "sha256": "2d2661ef0638634c0f309b40ef43ca54c2fde24aec235bca7581b69dc64990fd",
+      "bytes": 32232,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-E-V003/F04/RIGHT-edge-rejoined512.png",
+      "sha256": "c42380d051c28de53693b83eb329f5e72f13f89680c4b156f95d21c828af45f3",
+      "bytes": 11919,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F04/BODY-old-plate-erased-mask512.png",
+      "sha256": "11fa8b1aff6f594116f6acbe21e722f31fcef72329f232dca67f22ddc074519f",
+      "bytes": 472,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F04/BODY-cloth-copy-mask512.png",
+      "sha256": "a5c6e6a0a6788f075457ee4762786e743f239284dc0bd554fd9d1d34f7a02444",
+      "bytes": 475,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F04/cap-visible-scope-mask512.png",
+      "sha256": "de4d123378eab223dcd27191bfff8db5af1ecbe70d45523308529b714521c7ef",
+      "bytes": 564,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F05.json",
+      "sha256": "3b00b77e726cc1e9032ccdb780a48b49983d59f66d9fd9ed3c7e47a7c8d8d40b",
+      "bytes": 13981,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F05.png",
+      "sha256": "bd1b62b6118115c9a16b27e721a436968880a7deb166a5b02fc5bd89c986f0d6",
+      "bytes": 193094,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F05/ORIGINAL-outside-repair1254.png",
+      "sha256": "cb963f05fd03a311807c1a40879c3b7ae3972a5aacda4086489888c6f1ad91e7",
+      "bytes": 175759,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F05/RIGHT-back-SCOPED1254.png",
+      "sha256": "f6a15748c59353df592acdba49177ca980bf4111e4510fa76480c5f29ef84c94",
+      "bytes": 14783,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F05/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "7bfa0e4c7105267573902fdcb5d651127670a4307474e9d5da9c125592ba6527",
+      "bytes": 19820,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F05/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "df50b2f776574272f799d25ba68300723a02b3552f1f25ade8cee22ffe2b6694",
+      "bytes": 12513,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F05/RIGHT-front-SCOPED1254.png",
+      "sha256": "d7db17d9cecf4bfadc75c8e6a769a6a415b875ce6966ff997d5789edc00d3aab",
+      "bytes": 17450,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F05/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "9a4295c5b54c0269804afe2c4c952250cdfdfeefc7f74dbcc9fa6da16007ff80",
+      "bytes": 18875,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-E-V003/F05/BODY-registered512.png",
+      "sha256": "fddd2da2b6c30273de2bafcf650dc7ee46bdc5c70446dff18904bbfe3d6c8870",
+      "bytes": 32926,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-E-V003/F05/RIGHT-edge-rejoined512.png",
+      "sha256": "519a4e9bdd475f3a17538d976cd7344ca812447b705c187b3a751c15174ee4ec",
+      "bytes": 14449,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F05/BODY-old-plate-erased-mask512.png",
+      "sha256": "709d640263fa5362eadf2f564868091d52f7cb30095ad2fdfee506a9f17cb5ae",
+      "bytes": 472,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F05/BODY-cloth-copy-mask512.png",
+      "sha256": "17978aa373bce52ddc22d5ad8ba70a58f68e07e6c2a9d7d99f0f029cbb2410a7",
+      "bytes": 477,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F05/cap-visible-scope-mask512.png",
+      "sha256": "79f2cea1ebbbb85141fa2d320115d1be74fee2ffde024aa8398b38cd81bd8658",
+      "bytes": 544,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F06.json",
+      "sha256": "e6b480f6ee33f99fd464426dcc909005ebd70a14568fa1964d5a18538ecd6b3b",
+      "bytes": 13985,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F06.png",
+      "sha256": "3e347776528ffbf857156620e1391278ecbc2dad203061486e92cb6faf421f02",
+      "bytes": 187646,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F06/ORIGINAL-outside-repair1254.png",
+      "sha256": "eecca5bb494d85c0ed7ce031ef456a9bc5867664f47061471a90cb4312ba03cf",
+      "bytes": 170144,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F06/RIGHT-back-SCOPED1254.png",
+      "sha256": "10a4d2fa4fe41f744766ef4bac661b7503ce801f157d67aa3e8c2dd0c96fc49a",
+      "bytes": 16688,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F06/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "7bfa0e4c7105267573902fdcb5d651127670a4307474e9d5da9c125592ba6527",
+      "bytes": 19820,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F06/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "c781b707c6703c84d94f6bf536ee9e9a5cd8cea1bfb961ef10e8b5938c013567",
+      "bytes": 12298,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F06/RIGHT-front-SCOPED1254.png",
+      "sha256": "894ba6e8468a1f805eba5e43dd7eba4fd967524706b96d0577cf36e54dd1222d",
+      "bytes": 16908,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F06/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "ce7de1948d4565a2abf59c59df2e6be55116b1a4d313d8a9a118270d59706c6a",
+      "bytes": 18625,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-E-V003/F06/RIGHT-edge-rejoined512.png",
+      "sha256": "986158f3654455abb6aa8a126a8793de46cd0384b99d018ca22341d55078805d",
+      "bytes": 12854,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F06/BODY-old-plate-erased-mask512.png",
+      "sha256": "709d640263fa5362eadf2f564868091d52f7cb30095ad2fdfee506a9f17cb5ae",
+      "bytes": 472,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F06/BODY-cloth-copy-mask512.png",
+      "sha256": "17978aa373bce52ddc22d5ad8ba70a58f68e07e6c2a9d7d99f0f029cbb2410a7",
+      "bytes": 477,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F06/cap-visible-scope-mask512.png",
+      "sha256": "79f2cea1ebbbb85141fa2d320115d1be74fee2ffde024aa8398b38cd81bd8658",
+      "bytes": 544,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F07.json",
+      "sha256": "f8154d5f2271e6a42b12421d852ec32879383fd2ca19cf46aad512e24ca7b133",
+      "bytes": 13980,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F07.png",
+      "sha256": "0954d09275a73c0164f7fbcc262e78cccc6623bb95815446c297c0b91a7dd136",
+      "bytes": 150724,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F07/ORIGINAL-outside-repair1254.png",
+      "sha256": "8144f1cb084697439102532306bf91e24f92595b3f38d433a094d4b877d4810f",
+      "bytes": 130094,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F07/RIGHT-back-SCOPED1254.png",
+      "sha256": "4f68a53059839bfdc2518b96600daec0bbc04216f1bc57949174d48b7af34715",
+      "bytes": 10265,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F07/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "e9b21a1cb1703cd9685e636d311aef81acc4c9827194b7ff79b2b4a0d89fa4ad",
+      "bytes": 24019,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F07/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "35bdb5bb9046ae71264c85310cd9819c249480e9c21989daf90ed618bb05a011",
+      "bytes": 10637,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F07/RIGHT-front-SCOPED1254.png",
+      "sha256": "6125382b602c887a2816539d442355f781cf1664d1c55afb7e36850c8446fe76",
+      "bytes": 18700,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F07/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "21d903afed2eecbe1f23e3c674c215d0c6cea3e0eb03d350d39055a75fd060ed",
+      "bytes": 17603,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-E-V003/F07/BODY-registered512.png",
+      "sha256": "9fe3daae8c23670597a648c7f085de3588260f62f0df93c1f672b4bfd171480c",
+      "bytes": 30933,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-E-V003/F07/RIGHT-edge-rejoined512.png",
+      "sha256": "7e9b8fc35312fed4736e12dacbc3e1472bfaf342c0fff0583ca2881532f13702",
+      "bytes": 10666,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F07/BODY-old-plate-erased-mask512.png",
+      "sha256": "90b75be6e4fc892eec46648a141aac05e516de2f29717ecd951d0aaaa8f45e7a",
+      "bytes": 469,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F07/BODY-cloth-copy-mask512.png",
+      "sha256": "0a4ce78b9292df135d951037731c5ae01e707b388dca1f2fde48accb2a4857ee",
+      "bytes": 470,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-E-V002/F07/cap-visible-scope-mask512.png",
+      "sha256": "27ae29235664d88522772ea4a3cc41464608fd41b60f8c90b145bd3222544bc4",
+      "bytes": 538,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F08.json",
+      "sha256": "b72d0857608438e8cb496a3e94de003e66218738c1c99836924e567b1d1bf20f",
+      "bytes": 13996,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/E-F08.png",
+      "sha256": "f3d458178da096373f7141bca0086f1ebb20b60b4c5eed9ebbc65a6537ba72a7",
+      "bytes": 147674,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F01.json",
+      "sha256": "23d381afa481d2fe09f848ac7be8e92fb46b12c79b6e51ce7e31df8643014a39",
+      "bytes": 13477,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F01.png",
+      "sha256": "effe05453dbda60c11d49069bd58720f9cda197c2c317259aeea683c4295dd38",
+      "bytes": 175002,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F01/ORIGINAL-outside-repair1254.png",
+      "sha256": "0ddb4cd45d2505065e231ece74c9cfc7ea33774d9ffdbf4328d729fae3e49b1d",
+      "bytes": 159511,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F01/RIGHT-back-SCOPED1254.png",
+      "sha256": "0c30bbb3894490d822b50c7082675b15ba56c2dd707362f197a1b476d17f9c68",
+      "bytes": 11460,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F01/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "0456deae37f1bc9bc115306ed3a11495e85d2a53ac26ae80f8fd74c6f3536854",
+      "bytes": 19540,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F01/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "ce1da7f6446c94181e55a011c7f138fc3a5fec9cfd990d5e2e59ffd0813ee45d",
+      "bytes": 13309,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F01/RIGHT-front-SCOPED1254.png",
+      "sha256": "4da7ce9e52b6fc9b1985a95e95f39f67e7224db55d1241da82c6d3a93bfc8f0f",
+      "bytes": 10399,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F01/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "3d82db3c88ddb58687f747c8092b82b792e1d427a67ab52f7d2bffbfb6993168",
+      "bytes": 17806,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SE-V007/F01/BODY-registered512.png",
+      "sha256": "f61ca2f719cb3637ea1423579016baa746f2be9cc52c4b5299124a984c49e93f",
+      "bytes": 33210,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-SE-BODY-A01/raw.png",
+      "sha256": "975e487caf01ffcbd3cdb913b3660d1252e0fe1b6d1548b38925e6a75d332796",
+      "bytes": 1424810,
+      "role": "Complete parent BODY raw"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SE-V007/F01/RIGHT-edge-rejoined512.png",
+      "sha256": "842bbcdeec64a10049d7fd406b9e40686b1547395bcc90fc089daa05483cd3b1",
+      "bytes": 10900,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-SE-RIGHT-A01/raw.png",
+      "sha256": "235dfa74b6b87dc1808191c729b57777efa8b2809f55a27fcdf28bf81c328679",
+      "bytes": 1290977,
+      "role": "Complete parent RIGHT raw"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F01/BODY-old-plate-erased-mask512.png",
+      "sha256": "08a53be66a20bc19819acb83d733a7986a8681c605538cc2c681e9879a3076fe",
+      "bytes": 461,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F01/BODY-cloth-copy-mask512.png",
+      "sha256": "739b68ba3df0d5c863c65d715a5e2b0525ddcb09db95062d7b6ef579b4fdd8b1",
+      "bytes": 490,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F01/cap-visible-scope-mask512.png",
+      "sha256": "daf2159b12eb1ce7b4b2b1c43a3bfb7e8c1195941e3fbb517225eae0cc788d11",
+      "bytes": 521,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F02.json",
+      "sha256": "0561790278061d0b9a259255e68febf029f890866f98dbc3bcc26f687040c4c5",
+      "bytes": 13826,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F02.png",
+      "sha256": "17feb74077a56aa4b0988829707d3bf99ff7b35353c51320e31cd66985b5b1a6",
+      "bytes": 186454,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F02/ORIGINAL-outside-repair1254.png",
+      "sha256": "8b9d1e715bbb08c2e27e98f036f6c8824fb307eea52205a47749af43aed8da58",
+      "bytes": 168714,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F02/RIGHT-back-SCOPED1254.png",
+      "sha256": "4e33ce54b04058252529b2cb795b888ce997a07aa97058e710450688cc9a0a05",
+      "bytes": 12256,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "b4f6968cd930425e87afac926e633d0a27045519a41ea9a437d82c8b9930d2df",
+      "bytes": 17324,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "4559483bda38f0319255a77938634245aeecd70a8598d4fbc5ebec66759f7351",
+      "bytes": 12717,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F02/RIGHT-front-SCOPED1254.png",
+      "sha256": "99ebdc927948c913c8a1cccabedb2c52096c39c08d71f077bd1a31a43f698da2",
+      "bytes": 20454,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "594ca607ed3f23887058cddfbdb506f1ed98b6498d5a63238fc49a0ce6c4d40e",
+      "bytes": 17517,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SE-V007/F02/BODY-registered512.png",
+      "sha256": "f3285f285e816e977f8406110f5b8e7ea48c94588766a6b3e26d90ac4c41c897",
+      "bytes": 33505,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SE-V007/F02/RIGHT-edge-rejoined512.png",
+      "sha256": "0d41157180af7e9571b9632d5b2d3532cf4d868229d6d83c956ffaa64ee006c3",
+      "bytes": 12034,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F02/BODY-old-plate-erased-mask512.png",
+      "sha256": "47d9bf548957c3fadfcd61b4ecb6f43f1b5baff2ffef7d48b73cb6cc2b286276",
+      "bytes": 462,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F02/BODY-cloth-copy-mask512.png",
+      "sha256": "47d9bf548957c3fadfcd61b4ecb6f43f1b5baff2ffef7d48b73cb6cc2b286276",
+      "bytes": 462,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F02/cap-visible-scope-mask512.png",
+      "sha256": "143ace0ba5375d916e6e15d45c63fabd4624e54554e65a2788107e6ba7340bc9",
+      "bytes": 498,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F03.json",
+      "sha256": "e4435e3f60366760c415c70005cad35db54d15ea7bbd31b916524d58d414f1c5",
+      "bytes": 13838,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F03.png",
+      "sha256": "77f61d9022cbae5bba7fe725ae80fcd96ceb867eceab254fd5f2fa121e332b55",
+      "bytes": 200437,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F03/ORIGINAL-outside-repair1254.png",
+      "sha256": "a2b6fce32f0414d10009d7f1ef6776513f72e3bcd543e0451b3d335165ae9f16",
+      "bytes": 182571,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F03/RIGHT-back-SCOPED1254.png",
+      "sha256": "9f27dc78a4f21aa991779117027c6f2180964d92bed19db5249a1b3501513033",
+      "bytes": 11748,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F03/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "3713ee29b9bce9f5145a14f463fc62c62365fba8b6a54474e6fbdacc189fad56",
+      "bytes": 17052,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F03/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "9bbaa2aed132b8b548f3d128c3fa367a1c65a54b76a1e04cf66910f10ef95225",
+      "bytes": 12591,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F03/RIGHT-front-SCOPED1254.png",
+      "sha256": "c04cd6db033866d3243d7baab5469adfb8e05d6571636c8bfe31d13759c61ca2",
+      "bytes": 14714,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F03/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "a28f8007c439c75d7c0e9dd925b3bf4fe05b29a2c021416e7ab81c0584a7a5f7",
+      "bytes": 16975,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SE-V007/F03/BODY-registered512.png",
+      "sha256": "83b613dbf59d871efee515795e3b63e3966150bf0a917561b1a9758f62b5ed83",
+      "bytes": 33294,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SE-V007/F03/RIGHT-edge-rejoined512.png",
+      "sha256": "24f2caeaf1c6e9466765276979409d44e3482c21c0c3adc704ee5b2d78e8324c",
+      "bytes": 15104,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F03/BODY-old-plate-erased-mask512.png",
+      "sha256": "c390a900e272c07d27818a9f08d3314f1d03a728df82add19e405f5a00fe5b9f",
+      "bytes": 453,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F03/BODY-cloth-copy-mask512.png",
+      "sha256": "7747625a2231fcd7ba91298bb806aa9aa92dd12d0c58e42ef0bc3fb2fbb520ef",
+      "bytes": 453,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F03/cap-visible-scope-mask512.png",
+      "sha256": "d0ff1292203704962f319e10d6a0a4864963343e859afb3926dfdd303ebd8a57",
+      "bytes": 496,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F04.json",
+      "sha256": "6684d6f0061c0b62c8cdc1fe14f385e5a7a3accd455c84be8e336f4e689cafa7",
+      "bytes": 13832,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F04.png",
+      "sha256": "88bc7d0d9b0560889009523d1fb90a08d67b12229e0676bfa9b6ed53e77b759f",
+      "bytes": 167745,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F04/ORIGINAL-outside-repair1254.png",
+      "sha256": "2c305466bc281fe844de1dd4923104a89173d8de99968a9bddefd57cbc995849",
+      "bytes": 147498,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F04/RIGHT-back-SCOPED1254.png",
+      "sha256": "f548fc4a37e1b4aa7e74ea34a2f79c661bdea2fc674368d2f72621577413cf6a",
+      "bytes": 13689,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F04/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "3ed416b8109e2acc8121818a73290004136c9d50baaccaded26820c9b234d08b",
+      "bytes": 23386,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F04/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "5ac663ebda7f753c8ee31346e7588c789aa411411644dba86efca8d6a035905b",
+      "bytes": 11779,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F04/RIGHT-front-SCOPED1254.png",
+      "sha256": "b02d43991ed14b84a2d63ed595e27e679940ce89e246fa2c1e60853e7d3f67d7",
+      "bytes": 13708,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F04/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "f3d1347f27f0c075c8cc08c8b7605ac1fd61b9873fcb43052c339fe0f14d6ba9",
+      "bytes": 16285,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SE-V007/F04/BODY-registered512.png",
+      "sha256": "171ee8d14a108830c2155cb82f8010e21bd4e1715a04d62553d08ce3f09f7fce",
+      "bytes": 31841,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SE-V007/F04/RIGHT-edge-rejoined512.png",
+      "sha256": "4e799108df04ee1d18a34472c17f615ccbbb2646cd0138e932f874a8cd29b128",
+      "bytes": 11965,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F04/BODY-old-plate-erased-mask512.png",
+      "sha256": "c04f34870dcf6b73bf4facbe4b2958c626055a10138a0be411a7786782761e21",
+      "bytes": 483,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F04/BODY-cloth-copy-mask512.png",
+      "sha256": "c04f34870dcf6b73bf4facbe4b2958c626055a10138a0be411a7786782761e21",
+      "bytes": 483,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F04/cap-visible-scope-mask512.png",
+      "sha256": "8fc7057ec867965c0217b40c275b6c9c786a0366f50d25f75db4a5c7587045bb",
+      "bytes": 500,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F05.json",
+      "sha256": "8e7e3f218f430355142ba4b2fcf0772c8f69d2b2b26ee62a1d2998327762fff8",
+      "bytes": 13829,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F05.png",
+      "sha256": "be31189accdff94b38c216ae0db004c935c4f11efc0684c0db4c940fd171c3b9",
+      "bytes": 166054,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F05/ORIGINAL-outside-repair1254.png",
+      "sha256": "223673b32e87c1531016a816c78f937afaa45528c4f907e0f834e86af40d6bd6",
+      "bytes": 146572,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F05/RIGHT-back-SCOPED1254.png",
+      "sha256": "7ead840a11e08482d4771be9cea888067d6f528d2d805435dcc4695d77d8eac9",
+      "bytes": 14041,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F05/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "a62e20fa0340828ecfea288994ec967372d17c9bcabf41d16e5846883c910b84",
+      "bytes": 24829,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F05/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "6d30f584992e80bc21e5382c8301ec036d6c49e3bb0eda95a021dccde3a48d0a",
+      "bytes": 11929,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F05/RIGHT-front-SCOPED1254.png",
+      "sha256": "fffe790ce99af3f69c244c1aefa48721897e390ed6147ec3feaf7790b3388735",
+      "bytes": 16812,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F05/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "4f0ffeffde3950e075cd6fa21892f4bf2f898d5dd02c4bd86018969de3c167a2",
+      "bytes": 16801,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SE-V007/F05/BODY-registered512.png",
+      "sha256": "b831ec1ad30ddd8d4116d6a908ef771dd6bc2e606a0969c52c415c1a855d96d8",
+      "bytes": 31890,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SE-V007/F05/RIGHT-edge-rejoined512.png",
+      "sha256": "02cbee26988a497008fdba10249c0ea55ff96032621bf5c121271fe0e022197f",
+      "bytes": 10122,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F05/BODY-old-plate-erased-mask512.png",
+      "sha256": "47583ed182716f732fa99dbbaf8ffd964512de63332401219006a517ee8eb3b3",
+      "bytes": 467,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F05/BODY-cloth-copy-mask512.png",
+      "sha256": "47583ed182716f732fa99dbbaf8ffd964512de63332401219006a517ee8eb3b3",
+      "bytes": 467,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F05/cap-visible-scope-mask512.png",
+      "sha256": "fb637e012f5c58aab8f58f3f0ead76ced7c0254a20f7047ae5e48744b2ee51be",
+      "bytes": 512,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F06.json",
+      "sha256": "b9c701142c4fe31d78b51334cffe2f5f84c6a4d5d282636eb9d5fbd0196df510",
+      "bytes": 13489,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F06.png",
+      "sha256": "6b767bcbeb258d29f0ad72d10513dab9e412eaad4c1cc7db80231703fe843ea3",
+      "bytes": 158962,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F06/ORIGINAL-outside-repair1254.png",
+      "sha256": "66d5c7ea15589ee5f465cdb271bc0a7ad3c2f00bd6a8575f3fd1eb9d80952c67",
+      "bytes": 140007,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F06/RIGHT-back-SCOPED1254.png",
+      "sha256": "bba4547d80edb1b76fdbc22582d916852a49ef922b907f5470ed48c53573859b",
+      "bytes": 10712,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F06/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "a62e20fa0340828ecfea288994ec967372d17c9bcabf41d16e5846883c910b84",
+      "bytes": 24829,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F06/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "e81a5dd331dbe0a8ccf10c6441af62188339d52270d19a9054d76b64e9a807ac",
+      "bytes": 11810,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F06/RIGHT-front-SCOPED1254.png",
+      "sha256": "67808ba8e40f99e6ee79aee9f800dfc42f36ab7ccda1bb056abd48ba1f973076",
+      "bytes": 10824,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F06/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "884920c41ac13485cafc4ce7beffffcafb4aa2d3be28a98f5da39ee10987b071",
+      "bytes": 17565,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SE-V007/F06/RIGHT-edge-rejoined512.png",
+      "sha256": "c24e9cdcd584f48b77de66509e09ae59509249e56df3b4dbda66c41e9acf6c0f",
+      "bytes": 10913,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F06/BODY-old-plate-erased-mask512.png",
+      "sha256": "47583ed182716f732fa99dbbaf8ffd964512de63332401219006a517ee8eb3b3",
+      "bytes": 467,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F06/BODY-cloth-copy-mask512.png",
+      "sha256": "47583ed182716f732fa99dbbaf8ffd964512de63332401219006a517ee8eb3b3",
+      "bytes": 467,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F06/cap-visible-scope-mask512.png",
+      "sha256": "fb637e012f5c58aab8f58f3f0ead76ced7c0254a20f7047ae5e48744b2ee51be",
+      "bytes": 512,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F07.json",
+      "sha256": "e473a2f5ccae0a0b6084fddcf79b4bc7f3357e4f8e8143910e8c9b4d98583786",
+      "bytes": 13840,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F07.png",
+      "sha256": "725e284d6a1752e7e777af76914a9ef9d718a8cc3c51e4e8e983bda327981786",
+      "bytes": 168902,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F07/ORIGINAL-outside-repair1254.png",
+      "sha256": "be61bd8c573b86728bb82f6b709c3c80989a18911cb56d52dc2238f71e161ab0",
+      "bytes": 145057,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F07/RIGHT-back-SCOPED1254.png",
+      "sha256": "7b00e86e30d501bff455f332947247c5c14aff1d7ee43d3d2b025d7dc66090c0",
+      "bytes": 14487,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F07/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "cd28e3371dc69275b3b7f0cc454ef711f2b334df9d0daaa558c371ac5b63d6fd",
+      "bytes": 27619,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F07/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "7c90e051a7a3e08ba0054feb86875642c3aa6e2a6bf79cea624ee020e6a9ed95",
+      "bytes": 11842,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F07/RIGHT-front-SCOPED1254.png",
+      "sha256": "73dfe9b91fb90a77e084bb34d894feec239a2722393730b639882f23f498e7b6",
+      "bytes": 12513,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F07/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "5160b1e41e8786a5386cac354273f84161e55e4d2a82b166883cbb96a5f53fea",
+      "bytes": 17325,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SE-V007/F07/BODY-registered512.png",
+      "sha256": "e1382e00086a23f975734b3abf25b4c724b24788084e860d4d9f6838271936dd",
+      "bytes": 32720,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SE-V007/F07/RIGHT-edge-rejoined512.png",
+      "sha256": "07de74ab51c08a3568c2324e4b83d421975ed1840e6ed2cf85e9dc84417453fb",
+      "bytes": 11822,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F07/BODY-old-plate-erased-mask512.png",
+      "sha256": "2fdcc7b0e5dc321dfd0709791e3faa0aaa3fdd56b785cf53ad8b9de22c4176e1",
+      "bytes": 470,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F07/BODY-cloth-copy-mask512.png",
+      "sha256": "88dfa08071a9f16000092c6a615d2f0296d0b71334c375b5b98cea06ce3f43c5",
+      "bytes": 461,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-SE-V003/F07/cap-visible-scope-mask512.png",
+      "sha256": "f0cb2404632adf80ca1751aa3849a8bd6d8c39b41483338cf21bb5f4edbd1da5",
+      "bytes": 530,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F08.json",
+      "sha256": "756de45a27fe349decfb632fa6b63ab5cc0865e06ba6b19a6c73a256de2b6f7d",
+      "bytes": 13506,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SE-F08.png",
+      "sha256": "effe05453dbda60c11d49069bd58720f9cda197c2c317259aeea683c4295dd38",
+      "bytes": 175002,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F01.json",
+      "sha256": "99531d482161f8669ab4c9b7a94c821e562288e8bd7798241cec7df430d140e0",
+      "bytes": 13374,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F01.png",
+      "sha256": "c412994ab4f32125c69b579ef5ec7da8e445b5f3974430242ca86a9ad840078a",
+      "bytes": 171101,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F01/ORIGINAL-outside-repair1254.png",
+      "sha256": "99cb23f2d5b541501b996eb17f697400a2a6b0b40dd0ea5127c8a4765f1ceaa1",
+      "bytes": 156809,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F01/RIGHT-back-SCOPED1254.png",
+      "sha256": "9613171a3bccc8b7fa91ba1323ab878d31589ac3b126bb7cdbb213b3183c0af0",
+      "bytes": 13631,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F01/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "888a7aa2303acf8772ba981ab7e79f9f52861305f520fd269e12e8cb8be6be23",
+      "bytes": 16139,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F01/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "aa74ea708f56fc2db23394265ee744b8882902396ee2c1a228785898524251d3",
+      "bytes": 11426,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F01/RIGHT-front-SCOPED1254.png",
+      "sha256": "712dafa2b40279f2aea555cd7c787cb61fd2277505c16a516fd314f805f6decb",
+      "bytes": 6337,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F01/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "3268e9d5f6651db41b89f16f4a6fdc75ebc3a13c98d9372405fe69fc8f43abfb",
+      "bytes": 14928,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-S-V006/F01/BODY-registered512.png",
+      "sha256": "bb732e41ba8a1fbf116fa35e0bc3047f42894a6422cf2876b8a04b2a6ded9942",
+      "bytes": 31546,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-S-BODY-A01/raw.png",
+      "sha256": "cf777c927f260be980afdd188b0f5982f8217350565546111b009c7df3eecf7a",
+      "bytes": 1359604,
+      "role": "Complete parent BODY raw"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-S-V006/F01/RIGHT-edge-rejoined512.png",
+      "sha256": "c33df205580902c700258e1988445e6e47a21535b54c4ad6bae8b8c3d66bf0bd",
+      "bytes": 9941,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-S-RIGHT-A01/raw.png",
+      "sha256": "9743b829f750e0e77a37e1a5c9a261b2a518d5fbe6c60b805f4e5dbd7359c075",
+      "bytes": 1271819,
+      "role": "Complete parent RIGHT raw"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F01/BODY-old-plate-erased-mask512.png",
+      "sha256": "30aac0b958389a1b21c62b996f5c458d1ca4c371d05974c99ba7ea336fa5aa0e",
+      "bytes": 442,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F01/BODY-cloth-copy-mask512.png",
+      "sha256": "54f143e57e6ec1c3968e53bc5fa6563268c08e1673a63d9584cf6df59c03edc7",
+      "bytes": 430,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F01/cap-visible-scope-mask512.png",
+      "sha256": "e562d17b536a54ee336f30dbd1aa845de148521397989189e135a5fa6e9ec3f2",
+      "bytes": 506,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F02.json",
+      "sha256": "1bb88a87330de22ea93b1acc9faa9fb56efc53c9cb96d4664ac5a2a2ea22c8a3",
+      "bytes": 13378,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F02.png",
+      "sha256": "0735bf398cbaaabba8bc6bde21d73de9e54f865a63dc50228503a3279209ebb3",
+      "bytes": 178150,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F02/ORIGINAL-outside-repair1254.png",
+      "sha256": "1a44af6452984b4564c014bfdd69914ac61d7cfdc2efb44217db959a67cfc21c",
+      "bytes": 162086,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F02/RIGHT-back-SCOPED1254.png",
+      "sha256": "30405a8b2de1e10c890b877d749feda60dd03840ae0b77987515b29307005ee4",
+      "bytes": 12008,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "55ce2a2ea09a8975febf3697543886a52b418780208d9ef2a094e1e513ae07c7",
+      "bytes": 17484,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "fe2ebf25b739fddadf6191cc896eb1a43bb12ecdfae62e48c5c0352823a54512",
+      "bytes": 12233,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F02/RIGHT-front-SCOPED1254.png",
+      "sha256": "75b0fad3a5e103ccfba0d162b0ee0d6cea5401289c06b93aae2b3280539d3b49",
+      "bytes": 12008,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "88b225d78f0cfa0a3c7201e45c4c563f2fe700c76556149b7bc3041033da92af",
+      "bytes": 13710,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-S-V006/F02/BODY-registered512.png",
+      "sha256": "868d99a9d6ef21b9813dfbcb6b6f0c1b69cf6b970de8e9a1985677991b06ff45",
+      "bytes": 31584,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-S-V006/F02/RIGHT-edge-rejoined512.png",
+      "sha256": "ce9a3da43daff7da677fcce3a08ebb6d141ed84280ed140215ac3ab9cf80c47e",
+      "bytes": 11166,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F02/BODY-old-plate-erased-mask512.png",
+      "sha256": "e3aae9cd80c9ef3e447863e3d26d6fef56fb7f9e69543000b6c0887f5d9a6b60",
+      "bytes": 449,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F02/BODY-cloth-copy-mask512.png",
+      "sha256": "9677ce2d8451966dc6b5159cf8649418dcf3a8e74b74d6c3e6c0878b74d75d92",
+      "bytes": 440,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F02/cap-visible-scope-mask512.png",
+      "sha256": "193a40753dacf349d4856aef06ef5203c3d0353f7ce4de0be58aafa594459e5a",
+      "bytes": 574,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F03.json",
+      "sha256": "0f44e61d4f2deae73edde9ee0bae3b5059be96bbfa2768512f8dbfed65dc1247",
+      "bytes": 14408,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F03.png",
+      "sha256": "d7954f85c8ffdd3776f1e84294205931a3dab2e517e66042372107020e13ddd1",
+      "bytes": 180402,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F03/ORIGINAL-outside-repair1254.png",
+      "sha256": "523a9b7452cb8509f3cdf2c3f6adfd828897e3543c50b30f5efa0c8bbd090c15",
+      "bytes": 168178,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F03/RIGHT-back-SCOPED1254.png",
+      "sha256": "437a2fd867ebaa858ee51087bee5fbf9280590f8b4e7ce2c536e0727ad98d9c2",
+      "bytes": 13786,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F03/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "344a69629447236bd7143bc5d859c250545dd78ee057f3c426c3cabb6a39d80e",
+      "bytes": 17243,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F03/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "d4db856e67b22fdbe772a9156eb0ab76a39f0da976bfbbd338358f957444fb4d",
+      "bytes": 10753,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F03/RIGHT-front-SCOPED1254.png",
+      "sha256": "c6a03111c931d2f4a394b1dffd13d281ae7e24416e1abacc1ae2f5c2d99873b9",
+      "bytes": 14465,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F03/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "ee9b977681e9c5eb272777b9aae8b9b437ad0af80ea9cf73c05c0c9e3c701e2a",
+      "bytes": 14124,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/derived/S-F03-shoulder-join-fill/BODY-patched512.png",
+      "sha256": "d8f711de94fa28442217f2346d5d9d3704def9e5d314285b8c237248db85cd34",
+      "bytes": 31886,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-S-F03-SHOULDER-REPAIR-A02/raw.png",
+      "sha256": "d0f5450e7d3a9c9891799d04f32f8df5cdcf4c26d66491e0a3020ea1d7f9fcef",
+      "bytes": 906087,
+      "role": "Complete parent BODY raw"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-S-V006/F03/RIGHT-edge-rejoined512.png",
+      "sha256": "4298a447065bafefe834b0fa62a3246a94e6e4034a0a35899685b7769a3da47b",
+      "bytes": 12666,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F03/BODY-old-plate-erased-mask512.png",
+      "sha256": "069d74210e633551f00ec7708c0d1bf5060933b7e78ff181076e4aa57efe8dfc",
+      "bytes": 442,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F03/BODY-cloth-copy-mask512.png",
+      "sha256": "58ae4a43242a7cb8894deda08e24628da21a09b5bd72097c0354745841a08d85",
+      "bytes": 426,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F03/cap-visible-scope-mask512.png",
+      "sha256": "84cee713521e08bcfd4306df801803bc66d9ab44d0390e39f434bc1129a9f49e",
+      "bytes": 554,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F04.json",
+      "sha256": "58abd01880af6fae75fbdf10aac14f57e356dde22d1a93d526803231bd6e234b",
+      "bytes": 13386,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F04.png",
+      "sha256": "2e7ffa0c96e76992e8f51eb870f14d313346f3a1161c3947cb0457556f9f5250",
+      "bytes": 163704,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F04/ORIGINAL-outside-repair1254.png",
+      "sha256": "fa7c2076cae62059a7e8ff74b7ccba78ff8c0945ef22b83c0dbc5250fba3cf69",
+      "bytes": 149094,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F04/RIGHT-back-SCOPED1254.png",
+      "sha256": "25446a1517366c8ad90ac05c6d512269b430a4b271fc9ca32d366868b86610db",
+      "bytes": 11464,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F04/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "77d9c1c93aa2b032d0edde1cb653a22ec09c38d9cc23f88b8c30d94f121338d5",
+      "bytes": 16503,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F04/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "184b3d034cbe4628e56d5282f1655458a6c64f3429d592f6b15d3f151121ea12",
+      "bytes": 10965,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F04/RIGHT-front-SCOPED1254.png",
+      "sha256": "ff76839090e59442c30732814bcb0cd69a88165e0336c1447fe624362859281c",
+      "bytes": 12683,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F04/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "ce954e07ebe3c725235374941418f378b9ec106a7e53a433901e1ba8a70deca9",
+      "bytes": 15020,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-S-V006/F04/BODY-registered512.png",
+      "sha256": "fcda939f25d15fe9af9fd42e82a4b85dcd5c6ac975a47ba2b60508d19b2562b0",
+      "bytes": 30779,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-S-V006/F04/RIGHT-edge-rejoined512.png",
+      "sha256": "4c32616333c42952e55c62a1c38c6c883c3197b42ecccf796d7adc527fad20d7",
+      "bytes": 10192,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F04/BODY-old-plate-erased-mask512.png",
+      "sha256": "eb4ea7871135619e03cd3ade9d1d44e6820dddc64b475633389e614fff606f4d",
+      "bytes": 447,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F04/BODY-cloth-copy-mask512.png",
+      "sha256": "1792f11ecb474f7b348d7930592300043ef50f95df3c460aeb1f4aa699bdd947",
+      "bytes": 445,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F04/cap-visible-scope-mask512.png",
+      "sha256": "595e82ac8efb1038760e2e014f65fdfe660a3d957abba576b5f576e2b251d0af",
+      "bytes": 497,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F05.json",
+      "sha256": "940dbd62c5852c9c334571aa6fe849378d50267b5834b7f70cd7cc93eaad4f68",
+      "bytes": 13388,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F05.png",
+      "sha256": "bced81d822c93bbe7c5e7919c2f170235d470ce96f535952950dc60a2df5e6ea",
+      "bytes": 149709,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F05/ORIGINAL-outside-repair1254.png",
+      "sha256": "8d3c3bc8939e2054c0b35097254cb0f6171afaf315a0403dcd02d4a386ec9d70",
+      "bytes": 132133,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F05/RIGHT-back-SCOPED1254.png",
+      "sha256": "81b0f220f52b36868b11477726c92a01fc656b3f546a348128e2586c6c7cac13",
+      "bytes": 9553,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F05/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "8e667a2f1ab479f0a55bc03a8ea921198ad38eac8129f712f7c4ab1fb3a200f6",
+      "bytes": 17348,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F05/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "3b5c4b9ffdaaec22bf71cd96d26b61a30a9d020368166cd8e78ee0ad8d720151",
+      "bytes": 10971,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F05/RIGHT-front-SCOPED1254.png",
+      "sha256": "cbc7a6e574e6ab02f924e07241ba1b8862b7f6aefc879904ccd6eccb9a941fc8",
+      "bytes": 21492,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F05/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "c1422455de1c18dc5843d462d09fd1b1c99de732416ac6ac9e1cf63cd63f99c3",
+      "bytes": 14577,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-S-V006/F05/BODY-registered512.png",
+      "sha256": "85406e8580428516fcaa6aebbb3f2b3fdf996b1ae913b22b3cbad9c76d453178",
+      "bytes": 29971,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-S-V006/F05/RIGHT-edge-rejoined512.png",
+      "sha256": "59f2c5a4de2e2bd2528de06092bf7eedf7442b6b0c0f7f71c720146ab1509f75",
+      "bytes": 7184,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F05/BODY-old-plate-erased-mask512.png",
+      "sha256": "233f96c22ae35dc462c513108e5f8ff662ccf307804758063f2d6aca21145753",
+      "bytes": 465,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F05/BODY-cloth-copy-mask512.png",
+      "sha256": "b85668dfaa7d42c6ef72639ae58ddb698bb11e6bc04aa072d5002cc370239e50",
+      "bytes": 468,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F05/cap-visible-scope-mask512.png",
+      "sha256": "466da35c0e09ccb80de76fb600714535038ec63846100bc15253f656dd4e699c",
+      "bytes": 534,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F06.json",
+      "sha256": "56c1f8aadce02092d7e624d38007b2317f4ccbdd6ad33edf097fb6e24b3df888",
+      "bytes": 13393,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F06.png",
+      "sha256": "af2fede3f4f26e25975fef74b3739c12d6f2ca0c824fb4ba5acb94e4b284e16a",
+      "bytes": 165530,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F06/ORIGINAL-outside-repair1254.png",
+      "sha256": "d93fd82a13d6925419e24c28c5e12f003793abd50b16f71a80a51d7019339142",
+      "bytes": 149059,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F06/RIGHT-back-SCOPED1254.png",
+      "sha256": "9f832a4c468871f7de630ce053069763ea9aed3240dc444c07188c83dce38a57",
+      "bytes": 12100,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F06/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "8e667a2f1ab479f0a55bc03a8ea921198ad38eac8129f712f7c4ab1fb3a200f6",
+      "bytes": 17348,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F06/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "654310598834e2280e6fe53613dd6fa2193b2989cd135f0dffabbb10875d5cfe",
+      "bytes": 12011,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F06/RIGHT-front-SCOPED1254.png",
+      "sha256": "bd06e9173b8cdf00a6aee8bbd30934f1e36ec3d9e7dd30d7f1da1b73e5e522ee",
+      "bytes": 10541,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F06/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "445592ff4649e336669f06ca461aafbd7ce69ad2b4e2a701b6d6f815a9c820b7",
+      "bytes": 16523,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-S-V006/F06/RIGHT-edge-rejoined512.png",
+      "sha256": "ec18d080fc41e65cebe42519c6545fa1a9c5189f69e09e8d298c317b61e2bff3",
+      "bytes": 12135,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F06/BODY-old-plate-erased-mask512.png",
+      "sha256": "233f96c22ae35dc462c513108e5f8ff662ccf307804758063f2d6aca21145753",
+      "bytes": 465,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F06/BODY-cloth-copy-mask512.png",
+      "sha256": "b85668dfaa7d42c6ef72639ae58ddb698bb11e6bc04aa072d5002cc370239e50",
+      "bytes": 468,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F06/cap-visible-scope-mask512.png",
+      "sha256": "466da35c0e09ccb80de76fb600714535038ec63846100bc15253f656dd4e699c",
+      "bytes": 534,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F07.json",
+      "sha256": "24b0c6bc6f0bf82c3ad6639775ace2c0ddebe59390bfd3e01f3eeea552974094",
+      "bytes": 13391,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F07.png",
+      "sha256": "efc154b216a60da103f4aed2bbd5976c79fedd1da375469ae1ce6f4b9286de66",
+      "bytes": 173600,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F07/ORIGINAL-outside-repair1254.png",
+      "sha256": "0444c9a74422a65cf1cca51938b0ba0db43afa8bc20267ed68464ca71e757ec5",
+      "bytes": 158336,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F07/RIGHT-back-SCOPED1254.png",
+      "sha256": "f248975b415be252f1b7af0e9094d7be8d45c54e4a03a780c959bdc55fdb0b1d",
+      "bytes": 14340,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F07/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "712a387953fa9befa209b2ebe5241554d3c25263e8623fa56d73b5e65bb232fc",
+      "bytes": 16985,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F07/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "5b236e58199ead2e82530b7c12627f3a3ac755219a997d5d3415329b5f8a56a9",
+      "bytes": 10677,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F07/RIGHT-front-SCOPED1254.png",
+      "sha256": "53d6488dbd5d165c379166e2184728081b9965d13c06505b266f7250cd6e6fd7",
+      "bytes": 6175,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F07/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "5abab5d3853edb3c9c5c99bc02f844cfb4c317c429cf013782324ae9bcbbb831",
+      "bytes": 15107,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-S-V006/F07/BODY-registered512.png",
+      "sha256": "54539b24f6021fc8652f74fffa69cc71ea862ffc76c42e3ffb6a5e4e5a1da266",
+      "bytes": 32562,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-S-V006/F07/RIGHT-edge-rejoined512.png",
+      "sha256": "9542ad739f15f6c056384c1da83074d78eb6846a99824ea5f2d8504ae8c330e2",
+      "bytes": 9524,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F07/BODY-old-plate-erased-mask512.png",
+      "sha256": "d246e108f31d21b4b8180a92f5d39dae986b64f7cb76792f8fb340fc33a339b6",
+      "bytes": 445,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F07/BODY-cloth-copy-mask512.png",
+      "sha256": "d71a25cd5f6e565e9242a9905cd12005b6c3a77e9b6f11c5894ecd02a956d5a6",
+      "bytes": 421,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-S-V004/F07/cap-visible-scope-mask512.png",
+      "sha256": "5239c0c8dbbf343b7e82ac11229c9fd1631355e57e8bd9a77676c902cb397302",
+      "bytes": 502,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F08.json",
+      "sha256": "25c1e9cc5bc7a67767c85db2ebbac2465fc5980600c4c5837e07328c8f8c0a47",
+      "bytes": 13403,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/S-F08.png",
+      "sha256": "c412994ab4f32125c69b579ef5ec7da8e445b5f3974430242ca86a9ad840078a",
+      "bytes": 171101,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F01.json",
+      "sha256": "111b4284663e641c6a642d924bd8cc12255c37a9fe509530dacd4e1eaa56003d",
+      "bytes": 7388,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F01.png",
+      "sha256": "1f182ad27d10a694b4ee46e23a90a3af71bcf0b381340bbdf6b11b3ffebb35c6",
+      "bytes": 166478,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F01/RIGHT-back-export1254.png",
+      "sha256": "eb8a2d7c047acfa10603a41b962d1b7ad80869a40d541189aaa2ab7e2b92c7c0",
+      "bytes": 47015,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F01/BODY-export1254.png",
+      "sha256": "b6730c50b5897b2a3aacb683e9403194ba6ce6c37a81e2177558a40e85765b45",
+      "bytes": 143480,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F01/RIGHT-front-export1254.png",
+      "sha256": "ea8776641329f12746c2b46ce90599c65dc2960247de06be35a773db539a28ba",
+      "bytes": 12645,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F01/BODY-registered512.png",
+      "sha256": "24f573e064d090c92a6b470576870e0179b585e63f8235adc25aa4c5ffb6db6e",
+      "bytes": 31022,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-SW-BODY-A01/raw.png",
+      "sha256": "5677ad24ec56b3069f47b39e43007299e4cac192d05a7c62474ce4da6c8e2a7e",
+      "bytes": 1293821,
+      "role": "Complete parent BODY raw"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F01/RIGHT-edge-rejoined512.png",
+      "sha256": "561a9c5554b76bc746c28cb437dc02762b6b95284e0b3eb233584470bb235d5e",
+      "bytes": 11153,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-SW-RIGHT-A01/raw.png",
+      "sha256": "63250811ae0328f54d681cb87cd3e9b288129ddd370c676ab8ff61e99f78f6de",
+      "bytes": 1273231,
+      "role": "Complete parent RIGHT raw"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F02.json",
+      "sha256": "b8dcdc9b6c6f3c2679313f6548c9502b94c232da1a8d79125c6be4ed8a5fa465",
+      "bytes": 7394,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F02.png",
+      "sha256": "34f33ebc07488171ddc6e89ec0f10868b2052eb820509e066f48f893d6ef76fa",
+      "bytes": 170514,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F02/RIGHT-back-export1254.png",
+      "sha256": "46efdd65954e255827681dbe8c95d5fef4cfb96028ecb358800f98180f650542",
+      "bytes": 42973,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F02/BODY-export1254.png",
+      "sha256": "28974c802e9c0891604054c40758824856b833a44a4792bc1e82b21286b9354b",
+      "bytes": 140721,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F02/RIGHT-front-export1254.png",
+      "sha256": "6381fc092227ddfcc50ed92c6cac06a73c9c859734775666fce1fa74893edf03",
+      "bytes": 17837,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F02/BODY-registered512.png",
+      "sha256": "210503bf4707938e3bbaf3b65ac5df2e52b5ac1877c6cf400b8519f0702b6f56",
+      "bytes": 30424,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F02/RIGHT-edge-rejoined512.png",
+      "sha256": "e2285727b3c92ddf39feccbd491174133b0bc7ae4723ecab8e2fc62efa7d80e4",
+      "bytes": 11360,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F03.json",
+      "sha256": "242cb7f25063035404deeb0af9ed3f127bfc21fed885b253f673049397593570",
+      "bytes": 7397,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F03.png",
+      "sha256": "cf3ed65e96ed762278827dd9fc0f18cebe6638a5e4ec5a22d62759367dad5701",
+      "bytes": 185937,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F03/RIGHT-back-export1254.png",
+      "sha256": "84659d16e0fe26e14a6147fee6d8b3da2f9814aa8e04c52e566fb984beb8f1f4",
+      "bytes": 34829,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F03/BODY-export1254.png",
+      "sha256": "35246cb60946a98a88406e4de5abc056ca1a18b7f8cb91a469e215ed4106adc8",
+      "bytes": 137053,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F03/RIGHT-front-export1254.png",
+      "sha256": "f3074234db2d126a882a83f5c46db56bf817331407585cd6ca8c16eb6e5b59a3",
+      "bytes": 52432,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F03/BODY-registered512.png",
+      "sha256": "167ef22fc4a9f7c4330167c0bed1636e0405923356eef076aeb952ab13fdefb2",
+      "bytes": 29826,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F03/RIGHT-edge-rejoined512.png",
+      "sha256": "06dcf17e2a433962d9ca458a4740a54d00696bd8abacee3a23fd730f59d010d3",
+      "bytes": 15536,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F04.json",
+      "sha256": "229a9aaf9765696634116855fdd5c57b0d018ef0d5e3640559cbfaa7e6b8ef0a",
+      "bytes": 7397,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F04.png",
+      "sha256": "f1ce00ecce8ce62148582fa898a51a98103c57d09ea9b2557a3519fad7f7f225",
+      "bytes": 185165,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F04/RIGHT-back-export1254.png",
+      "sha256": "54382db781a5df5abb265d2b06c8324ca00c242f1cb87b288144e5bb7d865429",
+      "bytes": 32376,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F04/BODY-export1254.png",
+      "sha256": "2ac373d2f53aabf0ef8b52356d8db7234265ce288e92aa113bdf10ee21ad7fce",
+      "bytes": 140972,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F04/RIGHT-front-export1254.png",
+      "sha256": "277a74550e8e1161bcd3b81cf85e69f8bbd4121371d7b5d53bd22d0c0fb1c972",
+      "bytes": 43108,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F04/BODY-registered512.png",
+      "sha256": "267691714fe32563b6eef4849d71c1c8fdc808087e6aeb8c5e6b2e424c3911be",
+      "bytes": 30510,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F04/RIGHT-edge-rejoined512.png",
+      "sha256": "9d176f45c7fd66a4836b0b75a52cac987a1a516c20992bd29f0a77a4f33bb5cf",
+      "bytes": 12759,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F05.json",
+      "sha256": "4e52e479d7fce8dd1ce8f04a9d1c876ad00303b42a1154bff5bd02ec012b8dd4",
+      "bytes": 7400,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F05.png",
+      "sha256": "8061e174cc7d4c401485bb4f5e6956a4742fe4fbb9ae5b511f7f9fbc0852b9cf",
+      "bytes": 176461,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F05/RIGHT-back-export1254.png",
+      "sha256": "cd461ddc8f534d0111a92005ccf454aa52e56360f482e29a2fe990ce645e9eff",
+      "bytes": 12046,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F05/BODY-export1254.png",
+      "sha256": "becd4b31ad35de77c196034e50a62bf47ca5f691bf140a3f8ba0c65bb3afa408",
+      "bytes": 148479,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F05/RIGHT-front-export1254.png",
+      "sha256": "b7fb078d2d5f475deba9e8bb4396a69609b9d5beb1b8fd8aa19be6545346335a",
+      "bytes": 44239,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F05/BODY-registered512.png",
+      "sha256": "4148be9ea6bf0bdb45b03b9edbfc4da4ac339330cb40f8a3066a1292df5577f1",
+      "bytes": 31852,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F05/RIGHT-edge-rejoined512.png",
+      "sha256": "a36d31924ad3db43546614cc317648f5e606b18947514d794ace040759d23e92",
+      "bytes": 9885,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F06.json",
+      "sha256": "0cba382f2b0399a4bba41078bb3d6f9e44ae093ba275bf28043192fe7f01a7ad",
+      "bytes": 7401,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F06.png",
+      "sha256": "8d0cc704facfb2ed2139827beaf9c3021a12d856672190c9275324ed34cf6841",
+      "bytes": 206085,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F06/RIGHT-back-export1254.png",
+      "sha256": "b75b42986d8fbeb0e57851d97ac9c300da67fc06b2a13851ba0a054326fc62fb",
+      "bytes": 30622,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F06/BODY-export1254.png",
+      "sha256": "becd4b31ad35de77c196034e50a62bf47ca5f691bf140a3f8ba0c65bb3afa408",
+      "bytes": 148479,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F06/RIGHT-front-export1254.png",
+      "sha256": "de332cd20afc57144b86feffb2e404d5ce80686dd72168196e5e2f10aa0bffee",
+      "bytes": 57613,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F06/RIGHT-edge-rejoined512.png",
+      "sha256": "f2a591e00454e69c367ec4c35b9aea49fab0c335af26c03b28ebe12e7b2e302f",
+      "bytes": 16830,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F07.json",
+      "sha256": "a28a26fd57208e20e89475b1e0943920d2b3d136797771d86fbef51cef556a6e",
+      "bytes": 7835,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F07.png",
+      "sha256": "faad6fdf5105811277be8defdc948f952d030b400e5b61ef56e8a4ce72d780ae",
+      "bytes": 167550,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F07/RIGHT-back-export1254.png",
+      "sha256": "58e5b932258e687936bd8820d63e3f26316610d6806acc1d0f6025d11d8b97a7",
+      "bytes": 38183,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F07/BODY-export1254.png",
+      "sha256": "ab4ec447fe40f9b4d1d49be11e9b140882a2a783349756be304cd7c7b7bcf265",
+      "bytes": 145666,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-SW-V004/F07/BODY-registered512.png",
+      "sha256": "f2abce6b03fd96edd9c00c77ea6dac8a830e921abcb53581f94fd6f072175009",
+      "bytes": 31331,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/derived/SW-F07-RIGHT-repair/RIGHT-complete512.png",
+      "sha256": "8fbc2f19513d35da53f4d5cf66994961d581d05b6332564c7476e5a4b946f65e",
+      "bytes": 8363,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-SW-F07-RIGHT-REPAIR-A02/raw.png",
+      "sha256": "95b5d822e7ab9aa2415cfd43a9728d01e65a2983c3dea937c3f3381a69c0a6e7",
+      "bytes": 196260,
+      "role": "Complete parent RIGHT raw"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F08.json",
+      "sha256": "4bef9d289fe680707d6b677aafc8aec9830e082ee38201052d3795aa3fd511bb",
+      "bytes": 7595,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/SW-F08.png",
+      "sha256": "1f182ad27d10a694b4ee46e23a90a3af71bcf0b381340bbdf6b11b3ffebb35c6",
+      "bytes": 166478,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F01.json",
+      "sha256": "edea8094bcb5a4d135ba3fef76b4826c50258f9e67223b6b95c0d51e95e7d4e6",
+      "bytes": 6993,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F01.png",
+      "sha256": "6a9ecb6929f3ace676606346f8669a269a4b3aaf7e62ad167d59ad8aa7e94803",
+      "bytes": 146772,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F01/RIGHT-back-export1254.png",
+      "sha256": "e736ce93e772768cea42cba762dcdaa6a31d9f4178cc1918b2dad17a261c4036",
+      "bytes": 50526,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F01/BODY-export1254.png",
+      "sha256": "838586de91c20eadaf028898241baabe3cb4f149f74c1624b5116729f3d3f98a",
+      "bytes": 143056,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F01/BODY-registered512.png",
+      "sha256": "0a5371ad99a00867795a8c139afdcbf0693d5cc0db22fe38f7983f8800d926ec",
+      "bytes": 30431,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-W-BODY-A01/raw.png",
+      "sha256": "9ce356f09f3ec97da5f07552823eb61b6bc95765777a58d0c9a5d38ec15344a2",
+      "bytes": 1447149,
+      "role": "Complete parent BODY raw"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F01/RIGHT-edge-rejoined512.png",
+      "sha256": "1bb4dd566598f4f948b0773407cf3f1a879fbf65931cc92a1ef86adbb012523f",
+      "bytes": 9545,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R015/attempts/R015-W-RIGHT-A01/raw.png",
+      "sha256": "99d70b668ab7e97a8f62daa5ff70f439362c1a7e07b53478d187890050d7bf96",
+      "bytes": 1286468,
+      "role": "Complete parent RIGHT raw"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F02.json",
+      "sha256": "7073987e5907998731b8bf37aa540df119cc1bd1aefadeccf942cd495b2a0664",
+      "bytes": 7312,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F02.png",
+      "sha256": "007b21c0c34172d6b9ea9d306f2cd8ab09970b4f6bff7c2abd4ae129268d7030",
+      "bytes": 179935,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F02/RIGHT-back-export1254.png",
+      "sha256": "e33c62a99069745080a4b7c6da685a62eb3154f0a3a5aad5e52d0a99bbda361a",
+      "bytes": 51298,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F02/BODY-export1254.png",
+      "sha256": "13b08625a4abe2a1338578afddb2b1f7b1449b896ecceca862b1d50002328b64",
+      "bytes": 144794,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F02/RIGHT-front-export1254.png",
+      "sha256": "a44aa768b7e574cc3697097df2b1fd2be2af8ad39ccd083b9d804cb875af962f",
+      "bytes": 11632,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F02/BODY-registered512.png",
+      "sha256": "3f1e01ed025d0729275fdebc743934015cd8955756f857f8a56df58b52c9d5d5",
+      "bytes": 31025,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F02/RIGHT-edge-rejoined512.png",
+      "sha256": "0147a2e5535a608196048d748c94307272cf6e62e36daa42eb7daa311abf471d",
+      "bytes": 11819,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F03.json",
+      "sha256": "c6c9a3567ee91bb073b71a2dfd259c6a0999bf4ab9c40d76fb47dbfb43d99421",
+      "bytes": 7318,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F03.png",
+      "sha256": "4632d9dc0bd564aa652f095b6b8f070bb52895b78aa226d1ad45d28d9c557464",
+      "bytes": 186687,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F03/RIGHT-back-export1254.png",
+      "sha256": "333f8b8523f2776b011a29f76f1ff74ae613b96346c3f472430d7ab688c88667",
+      "bytes": 40412,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F03/BODY-export1254.png",
+      "sha256": "3ea941d9d1ae32b22087fa90776754fdae8c869ea7508f49fbd98ef2529113bc",
+      "bytes": 147538,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F03/RIGHT-front-export1254.png",
+      "sha256": "9e6b70282b1961d1b64266374c4751042617384d19a6e307a6dbd7ae4609ca90",
+      "bytes": 46722,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F03/BODY-registered512.png",
+      "sha256": "5b1f03c46ecbb4fff59c90be86884df18477960543acb2836c6a98eb61ea96c6",
+      "bytes": 31646,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F03/RIGHT-edge-rejoined512.png",
+      "sha256": "0dbf2f89c12f93fce66af66fb149869c1d645b205020e32dd6e413625b20213e",
+      "bytes": 14408,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F04.json",
+      "sha256": "13f781b66978f2e5dc7fcce9e727d3cf8aa7786f9ada3dee23c188dc12e34567",
+      "bytes": 7311,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F04.png",
+      "sha256": "69a08c6666348f7c3d3ee8f4e6eaecc7712bc37b4558df2bd630c8e8a0a23ba3",
+      "bytes": 191834,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F04/RIGHT-back-export1254.png",
+      "sha256": "07ba8b47dd51f27bb8ce756ca08d1ca725b5aadcdce270bbdd370296671545a2",
+      "bytes": 34660,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F04/BODY-export1254.png",
+      "sha256": "8c43ba3ae1acd2f8661028191f811ef2a530dc2cfe05cb7f460e31410bba0ea6",
+      "bytes": 152668,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F04/RIGHT-front-export1254.png",
+      "sha256": "a25f44f8dc5c8f1f27684a5704ee76edef2e29ff0f836cde4f06b42554913980",
+      "bytes": 38885,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F04/BODY-registered512.png",
+      "sha256": "1f3e39375cd27d1fdc622eaad72b651b13ca018ad8f3531d913121aa8719005a",
+      "bytes": 32954,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F04/RIGHT-edge-rejoined512.png",
+      "sha256": "f9039a809eb156ce43bed9c44fb358c602612cc23a49ed1dba89ed50f8114674",
+      "bytes": 12948,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F05.json",
+      "sha256": "65cd27f82e069d6f428f7a0b41ccb1391f093620d0a1630007688417b1de6fce",
+      "bytes": 7315,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F05.png",
+      "sha256": "50679cd6270246d98291017b28a5871b9d42d56fb54b97a0bb39fdb24bf38d72",
+      "bytes": 202532,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F05/RIGHT-back-export1254.png",
+      "sha256": "c6560fce5caa766a358376fd5059b2099002351b4b156330b046c835ac64c081",
+      "bytes": 58941,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F05/BODY-export1254.png",
+      "sha256": "f32ec69644e029a5739b37e2b47366014159587f0195daf1978ade21c9dce69f",
+      "bytes": 163386,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F05/RIGHT-front-export1254.png",
+      "sha256": "14a138f1b50f597f31131f28ce11ff04c91b0c50d661cc98c3e64966607fd5d9",
+      "bytes": 14280,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F05/BODY-registered512.png",
+      "sha256": "cfb5320346d3d8f26e2d8b1eb77c70328833970a09bd8bbd7596547d756300b7",
+      "bytes": 34835,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F05/RIGHT-edge-rejoined512.png",
+      "sha256": "f7bd65fef291cd2eddc3e16279ed6f236da235539228df83537bcfe15aee18ac",
+      "bytes": 13121,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F06.json",
+      "sha256": "bd5f64c54b24fc0c6f1012a8a5d047ab31b9aff2553a4ff259afedc48aae5493",
+      "bytes": 7002,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F06.png",
+      "sha256": "f956a6b715a495e778a936adc12d071bc43683ca13ac3c388ee0e29f1d2bcdd3",
+      "bytes": 196353,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F06/RIGHT-back-export1254.png",
+      "sha256": "ee4d14bbcb3d37529ad146e91d0deb75b92b6d703fd55036af1f501814f4be3e",
+      "bytes": 58096,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F06/BODY-export1254.png",
+      "sha256": "f32ec69644e029a5739b37e2b47366014159587f0195daf1978ade21c9dce69f",
+      "bytes": 163386,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F06/RIGHT-edge-rejoined512.png",
+      "sha256": "c0df4f892b7ead8fc00cd7313fd6eaca12c86c50e0c80a28bfea571f1af0a98d",
+      "bytes": 12198,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F07.json",
+      "sha256": "0b2bb634556774a14bfd98e06634834e28c36ee5167850c968c8d798eef6fd4c",
+      "bytes": 7004,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F07.png",
+      "sha256": "5d3789c81cad9d15dc9a61e7c92e2ee1ae2b5d7d2524c30c95d9fbc707275c23",
+      "bytes": 163517,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F07/RIGHT-back-export1254.png",
+      "sha256": "46308b44c8fce383f6ad0fbd7f1ec3629bd3eb264e5933eb906936f4b165249b",
+      "bytes": 49110,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F07/BODY-export1254.png",
+      "sha256": "632d197abe4de84fba1d0b24c936ec43caa1f055ad3c982ec6c0f93388123199",
+      "bytes": 152053,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F07/BODY-registered512.png",
+      "sha256": "9c2b5948499afe815d24c564ac9b8281a2e1ca57fd0e0a977dedaac93a06d80c",
+      "bytes": 32214,
+      "role": "Complete parent BODY path"
+    },
+    {
+      "path": "evidence/experiments/R015/formal-layers/R015-W-V003/F07/RIGHT-edge-rejoined512.png",
+      "sha256": "8573d43a8118733849a06a459e9539285544b9c9ed0091be00969f7861fa4bff",
+      "bytes": 9392,
+      "role": "Complete parent RIGHT path"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F08.json",
+      "sha256": "e52340bc4fc37627de93d08fee36803bb89c04f7a835b0b050573330b6041c1a",
+      "bytes": 7198,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/W-F08.png",
+      "sha256": "6a9ecb6929f3ace676606346f8669a269a4b3aaf7e62ad167d59ad8aa7e94803",
+      "bytes": 146772,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F01.json",
+      "sha256": "f32f1bb4744c88c23324934f49706380f59a738d97529183c06facba794d20d5",
+      "bytes": 14425,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F01.png",
+      "sha256": "43876b6a10cd0160fd67a4e286a811ab4170f0a0d00bd2d3488297cf9b86d22a",
+      "bytes": 196965,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F01/ORIGINAL-outside-repair1254.png",
+      "sha256": "7f4ef4168787660e0a272e0e9102bc4da901541b1d05ac35a5939222793a8a31",
+      "bytes": 193485,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F01/RIGHT-back-SCOPED1254.png",
+      "sha256": "e5734fa11c48cf51df964a30ecf3707e2ae12bcfc3198832944baefc9d7718c7",
+      "bytes": 9215,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F01/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "38887e7b9922c2a61b6460e32c7915e76661c9e0224f3f39b152c0f938be5c56",
+      "bytes": 12108,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F01/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "6892782a97ece2fd06daab09c6a02a04ed953c65610acc9c2d2bef0b2afb21dc",
+      "bytes": 6993,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F01/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "676293d3d676bf83ae4b6266cd4bd224f70ac92e050223f020f797e1bb8f5599",
+      "bytes": 11997,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F01/BODY-old-plate-erased-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F01/BODY-cloth-copy-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F01/cap-visible-scope-mask512.png",
+      "sha256": "724f13fa9e9822fc69d93dfec141d1a29fe77c25c3ddcd6fa783fc0242929b1a",
+      "bytes": 424,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F01/actual-far-cap-visible-aperture512.png",
+      "sha256": "724f13fa9e9822fc69d93dfec141d1a29fe77c25c3ddcd6fa783fc0242929b1a",
+      "bytes": 424,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F01/actual-far-shoulder-registration.json",
+      "sha256": "10a66661d331656a8679034a9c070fa41ac7dcae6934da097749808c28277fd6",
+      "bytes": 829,
+      "role": "Historical registration metadata only"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F02.json",
+      "sha256": "3334f4fed426bb925ddb62e42f4f5f0a81f6162feda7c20143e0d9745beeca1c",
+      "bytes": 14507,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F02.png",
+      "sha256": "83318ee8c5c3efb8bde6f7c8abd5c2d7307c7de9d2028a0d980e69d399b2988e",
+      "bytes": 234289,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F02/ORIGINAL-outside-repair1254.png",
+      "sha256": "b88b3e62acd8f87887d5045e9567c752af9f0a34a56681561d4a2e7d01550363",
+      "bytes": 231600,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F02/RIGHT-back-SCOPED1254.png",
+      "sha256": "d99868c5028a771d46a637bffd6f7157c5bf991395646ea1104119dda6c425c2",
+      "bytes": 9939,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "36280e9666faade5f959a7a7691a404e0204cac67b4fab8e0d4e1b925488d195",
+      "bytes": 12155,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "ca2ac8ac08f542798ec6781469f9e069ecafc10f43bbf90dfcd46f4310b5973a",
+      "bytes": 7375,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F02/RIGHT-front-SCOPED1254.png",
+      "sha256": "53d6488dbd5d165c379166e2184728081b9965d13c06505b266f7250cd6e6fd7",
+      "bytes": 6175,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "dec4be27872da921057d58356b238c1f2387b06adffe201132ccee4c73935d62",
+      "bytes": 12056,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F02/BODY-old-plate-erased-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F02/BODY-cloth-copy-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F02/cap-visible-scope-mask512.png",
+      "sha256": "75d7deec6ea6a91dbcd7ad13c708c65e9008141eb8dc2fc3fb1afb0873fe3f3b",
+      "bytes": 419,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F02/actual-far-cap-visible-aperture512.png",
+      "sha256": "75d7deec6ea6a91dbcd7ad13c708c65e9008141eb8dc2fc3fb1afb0873fe3f3b",
+      "bytes": 419,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F02/actual-far-shoulder-registration.json",
+      "sha256": "cdbfb77d122f8037f7100338e652baaec354957bbfc910b7052081173f9f310a",
+      "bytes": 840,
+      "role": "Historical registration metadata only"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F03.json",
+      "sha256": "b6c32db57e2808130d888efeed823c8dd76720e4319291108c6a9e9840bb9270",
+      "bytes": 14513,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F03.png",
+      "sha256": "d41e25c1858a9c5401e8fcfc448b5679171684cca4a587368a07ce6ecbdffc3d",
+      "bytes": 233178,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F03/ORIGINAL-outside-repair1254.png",
+      "sha256": "8cfe9d03039c0c2a8afe0eade59b0fc5b8ec8fc602ca21432635b8e100242036",
+      "bytes": 228585,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F03/RIGHT-back-SCOPED1254.png",
+      "sha256": "61764ed588f33362aba27201253dde34a44b5eac38cfe4f74abf2c9165cec0bc",
+      "bytes": 9722,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F03/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "f2faef841ac923a754cf78e3475c8da06b9b0b57bbea0b8d5270d837604fb0c8",
+      "bytes": 12171,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F03/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "045c2c1f71efa89c5ce61ef52b0631cda93b731b803c5607327875cd54f35aee",
+      "bytes": 7343,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F03/RIGHT-front-SCOPED1254.png",
+      "sha256": "53d6488dbd5d165c379166e2184728081b9965d13c06505b266f7250cd6e6fd7",
+      "bytes": 6175,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F03/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "2556ce24decad3351a221cbb442c7a3bb6c16fbd96bbe7e6e7046cc257681878",
+      "bytes": 12148,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F03/BODY-old-plate-erased-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F03/BODY-cloth-copy-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F03/cap-visible-scope-mask512.png",
+      "sha256": "8b81c74af3d29ca62a604531004c701643057fc9c4863fa97585976cd2ba3761",
+      "bytes": 426,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F03/actual-far-cap-visible-aperture512.png",
+      "sha256": "8b81c74af3d29ca62a604531004c701643057fc9c4863fa97585976cd2ba3761",
+      "bytes": 426,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F03/actual-far-shoulder-registration.json",
+      "sha256": "47f29e32b2e775ed2047b82af256c139c22cff3e8ca990a3d51d1d30338d30f6",
+      "bytes": 824,
+      "role": "Historical registration metadata only"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F04.json",
+      "sha256": "f1fd5044c22849cfa71fc5d18e96530e8c8c4261fe26b2f3c1557a5dd04a782d",
+      "bytes": 14514,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F04.png",
+      "sha256": "d19e07829041d4c356109ff20f49cb9c5e527b5f08e578ac6752c7d9aceb6fef",
+      "bytes": 248731,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F04/ORIGINAL-outside-repair1254.png",
+      "sha256": "3ce55d3551c7251e9c53db99c8ec3ed8d95f60e9850292fa99a32155d61f70f4",
+      "bytes": 244716,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F04/RIGHT-back-SCOPED1254.png",
+      "sha256": "3af71458f8fd6141ec009397d76b123e71a21c9c42e750e228912f1a48e20ba1",
+      "bytes": 9786,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F04/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "1dcabd97350333710415f4bb9c8ff2b8c78e92fe88b36b0824eb41a421aebb15",
+      "bytes": 12090,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F04/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "d4c985da2be3b9009e452eb4c4be9441a59312b999e0e028fc6065306e13b7b2",
+      "bytes": 6901,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F04/RIGHT-front-SCOPED1254.png",
+      "sha256": "53d6488dbd5d165c379166e2184728081b9965d13c06505b266f7250cd6e6fd7",
+      "bytes": 6175,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F04/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "36fe0a124967eee24a92751fd185fdbb4bd850069eeddcb3510f6fa7b5c8a546",
+      "bytes": 11853,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F04/BODY-old-plate-erased-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F04/BODY-cloth-copy-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F04/cap-visible-scope-mask512.png",
+      "sha256": "63809dd84836184bfe282ccf114ff24f3ad0513d70556dbaab0333019c4fb27f",
+      "bytes": 433,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F04/actual-far-cap-visible-aperture512.png",
+      "sha256": "63809dd84836184bfe282ccf114ff24f3ad0513d70556dbaab0333019c4fb27f",
+      "bytes": 433,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F04/actual-far-shoulder-registration.json",
+      "sha256": "9875f5a10941dea55e1a6cadde36bb6c0a52d181a4324002d7ed3fb077fe9211",
+      "bytes": 843,
+      "role": "Historical registration metadata only"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F05.json",
+      "sha256": "fe4826583f4de4ebf6165652f29009f7260875170c7bb3d55011ffcf844c4d2b",
+      "bytes": 14185,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F05.png",
+      "sha256": "0f0f83cbf8ba931f891229e93fe1373f20e8e42dce6a5c0c275f063456b9a281",
+      "bytes": 195614,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F05/ORIGINAL-outside-repair1254.png",
+      "sha256": "9eed5c21c24c41c40e3d480c17415fbb698bcee35c3873300210c5c34463c29e",
+      "bytes": 192529,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F05/RIGHT-ARM-SCOPED1254.png",
+      "sha256": "f0bbafc120992ea996b5fcc0b8cf3bd351c72171b3cfe4dcfaa6d0ba723d0f1e",
+      "bytes": 8021,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F05/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "936068df1dea812d44463be4572f941edab7d70fbdd988b570e0c95e7af17d74",
+      "bytes": 11142,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V004/F05/SHOULDER-SOCKET-below-sleeve-strays-cleared-SCOPED1254.png",
+      "sha256": "53d6488dbd5d165c379166e2184728081b9965d13c06505b266f7250cd6e6fd7",
+      "bytes": 6175,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V004/F05/NEW-PAULDRON-above-sleeve-strays-cleared-SCOPED1254.png",
+      "sha256": "4be4b160fcb3fba9913122d59323bcbffebe25c89437429dae372f0023bf1b02",
+      "bytes": 10979,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V004/F05/BODY-old-plate-erased-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V004/F05/BODY-cloth-copy-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V004/F05/cap-visible-scope-mask512.png",
+      "sha256": "5010fe5ef8d60513f0caea7ab33545196cd41f51d239276e3c970f3784f6ae58",
+      "bytes": 426,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V004/F05/actual-far-cap-visible-aperture512.png",
+      "sha256": "5010fe5ef8d60513f0caea7ab33545196cd41f51d239276e3c970f3784f6ae58",
+      "bytes": 426,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V004/F05/actual-far-shoulder-registration.json",
+      "sha256": "69eddb4b40965afc17290bd22aad42b7c6619d56a65147f2e2bb075fb5710a7e",
+      "bytes": 843,
+      "role": "Historical registration metadata only"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F06.json",
+      "sha256": "2a58a0d559a75959f92abeffef1a8835502f3322381b5b50de430b3f7d458b02",
+      "bytes": 13935,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F06.png",
+      "sha256": "ecdde6a099dc4e52d65ef73f6467bef172ba6a22ab8c2ed0bfd616b110926e55",
+      "bytes": 193028,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F06/ORIGINAL-outside-repair1254.png",
+      "sha256": "a59052735ff344a5d97efb4e91daabbaa9c056229c4f9dddd7e7687e75167f4c",
+      "bytes": 189095,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F06/RIGHT-back-SCOPED1254.png",
+      "sha256": "53d6488dbd5d165c379166e2184728081b9965d13c06505b266f7250cd6e6fd7",
+      "bytes": 6175,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F06/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "936068df1dea812d44463be4572f941edab7d70fbdd988b570e0c95e7af17d74",
+      "bytes": 11142,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V004/F06/SHOULDER-SOCKET-below-sleeve-strays-cleared-SCOPED1254.png",
+      "sha256": "53d6488dbd5d165c379166e2184728081b9965d13c06505b266f7250cd6e6fd7",
+      "bytes": 6175,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V004/F06/NEW-PAULDRON-above-sleeve-strays-cleared-SCOPED1254.png",
+      "sha256": "a2e7551d6fa02523f31da7dcc946ead3e1e05e792026209e159ccd5d235bff87",
+      "bytes": 10915,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V004/F06/BODY-old-plate-erased-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V004/F06/BODY-cloth-copy-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V004/F06/cap-visible-scope-mask512.png",
+      "sha256": "5010fe5ef8d60513f0caea7ab33545196cd41f51d239276e3c970f3784f6ae58",
+      "bytes": 426,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V004/F06/actual-far-cap-visible-aperture512.png",
+      "sha256": "5010fe5ef8d60513f0caea7ab33545196cd41f51d239276e3c970f3784f6ae58",
+      "bytes": 426,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V004/F06/actual-far-shoulder-registration.json",
+      "sha256": "94157f449ed39ffcd5192d1a6432fd2876cb853596776de1309ef63b59823988",
+      "bytes": 842,
+      "role": "Historical registration metadata only"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F07.json",
+      "sha256": "a40eec74d72fe96f2affac582c5ba4f2bf1ea39882a0853a658f80137869b4ff",
+      "bytes": 14512,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F07.png",
+      "sha256": "452ab3cbf67f26cf24809ce5d19232eecf883aa3ad6110a03065adc3f7151e3d",
+      "bytes": 207441,
+      "role": "Original final raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/ORIGINAL-outside-repair1254.png",
+      "sha256": "63bfe6bf429f1c464e604e0455302f4ed2f1b2ec46dfff2e6d8827eaa920b9bb",
+      "bytes": 202789,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/RIGHT-back-SCOPED1254.png",
+      "sha256": "e4a40a3042650a49144a21cb95ca3d13e085a36b3b1335b806b9eba873153a40",
+      "bytes": 9623,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/BODY-old-pauldron-cleared-SCOPED1254.png",
+      "sha256": "a2560d60cb784dd71efc54b9206f66523e508a6a608b0c6bbd9851dbb87a51b8",
+      "bytes": 12219,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+      "sha256": "2a867db0fa469f20a814198da3fe1cd6b7b44fbe66aa8598fd2725d1d5c71885",
+      "bytes": 6743,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/RIGHT-front-SCOPED1254.png",
+      "sha256": "31962a68da4fb6b95d1e1a2164b7587d3b20be5cdbd8f5e979560016f6d6431e",
+      "bytes": 6356,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+      "sha256": "ede994b93f66bdbb52730b24e3f152fa031d170a8bff8f6c28438fce2c69133e",
+      "bytes": 12212,
+      "role": "Unedited source raster"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/BODY-old-plate-erased-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/BODY-cloth-copy-mask512.png",
+      "sha256": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+      "bytes": 334,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/cap-visible-scope-mask512.png",
+      "sha256": "60baae80b75bce4e3746d00466438e75b6d4a6948199be16f5e3f9f4d6a84cba",
+      "bytes": 438,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/actual-far-cap-visible-aperture512.png",
+      "sha256": "60baae80b75bce4e3746d00466438e75b6d4a6948199be16f5e3f9f4d6a84cba",
+      "bytes": 438,
+      "role": "Historical cleanup or visible aperture, not source identity proof"
+    },
+    {
+      "path": "evidence/experiments/R016/formal-layers/R016-NW-V003/F07/actual-far-shoulder-registration.json",
+      "sha256": "dfbf88478beb8383da1b7862f314893d477e7e62ccb9302c2cdd4fe12611971f",
+      "bytes": 843,
+      "role": "Historical registration metadata only"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F08.json",
+      "sha256": "26ff754120981e9f431d6958aee275a74929512da517ebb214e4d6f44c5f0884",
+      "bytes": 14454,
+      "role": "Original recipe"
+    },
+    {
+      "path": "evidence/experiments/R016/composites/R016-V002/NW-F08.png",
+      "sha256": "43876b6a10cd0160fd67a4e286a811ab4170f0a0d00bd2d3488297cf9b86d22a",
+      "bytes": 196965,
+      "role": "Original final raster"
+    },
+    {
+      "path": "METHOD.md",
+      "sha256": "43550171523c53294cda5762994cb336e2c9276e82cb29ac4621c909cb22f918",
+      "bytes": 64946,
+      "role": "Current context snapshot",
+      "copy": "inputs/METHOD-used.md"
+    },
+    {
+      "path": "runtime/generation-hold.json",
+      "sha256": "99aae1619e001495ff7d6d204f25042dda88fa82d7124b4a6d4f84f093211ef0",
+      "bytes": 4221,
+      "role": "Current context snapshot",
+      "copy": "inputs/hold-before.json"
+    },
+    {
+      "path": "action-timeline.json",
+      "sha256": "7d99b9f04024b0f5c41982559949e2b5a7d85e30cf2520eacb696d355e2c78c7",
+      "bytes": 3030,
+      "role": "Prior source/timing/role authority"
+    },
+    {
+      "path": "actors.json",
+      "sha256": "ec1856b7f4604b5734ea74a10ec94e4eeff1a6c29a0a1ea9409596e66547f320",
+      "bytes": 651,
+      "role": "Prior source/timing/role authority"
+    },
+    {
+      "path": "evidence/experiments/R016/compose_caps.py",
+      "sha256": "07db3f9576eb28cb42025ddf603e895cabd62a598c7ceb72a2c0920d35183e32",
+      "bytes": 18683,
+      "role": "Prior source/timing/role authority"
+    },
+    {
+      "path": "evidence/experiments/R047/checkpoints/C001/inventory.json",
+      "sha256": "79fdeaa104028880889e9a6bb9cd324f56e4a974254532083137278eb62fbf45",
+      "bytes": 22393,
+      "role": "Prior source/timing/role authority"
+    }
+  ],
+  "fixed": "SourceRGBA, all placements, surviving relative order, canvas1254,pivot, complete parent arm/hand/weapon, phase timing. No image generation or pixel edits.",
+  "factors": "Only presence/absence of exact named NEW-PAULDRON-above-sleeve source, separately per case; no arbitrary last-layer removal.",
+  "stage_A": {
+    "controls": 16,
+    "applicable_ablations": 12,
+    "not_applicable": 4,
+    "frames": [
+      "F03",
+      "F05"
+    ],
+    "directions": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+    ],
+    "outputs": "Diagnostic only, not accepted repair or12independent art candidates"
+  },
+  "stage_B_conditional": {
+    "direction": "NW",
+    "policy_candidates_max": 1,
+    "logical_exposures": 8,
+    "expected_unique_contents": 7,
+    "gate": "Existing Astra examines every distinct NW BODYcap/occlusion before export. If any phase cannot supply recognizable cap and join, retain representative diagnostics, do not force full direction.",
+    "treatment": "Omit eachphase own named redundant topcap; no source edit/maskcloning; keep all remaining sources and sequence timing",
+    "not_a_test": "No N/F05 repair or perphase exceptions exported in this trial; N remains source-dependency evidence only"
+  },
+  "budgets": {
+    "image_calls": 0,
+    "new_raster_source_layers": 0,
+    "new_direction_policy_candidates_max": 1,
+    "retries": 0
+  },
+  "program_criteria": [
+    "All16control RGBA equal original",
+    "Only exact named source removed; absent ->NA unchanged; duplicate ID rejected",
+    "Differences contained in actual pasted source alpha support",
+    "Existing64 finals/catalog untouched",
+    "All source bytes and hold unchanged",
+    "Forconditional NW:8exposures745ms,F08byte reuseF01,exactAPNGdecode"
+  ],
+  "art_criteria": [
+    "Retained source is recognizable armor and meets sleeve/body, not merely opaque cloth",
+    "NW hair/collar continue to occlude farshoulder plausibly",
+    "No new floatingcap, clothcut or backgroundhole in three backgrounds and512 wholebody",
+    "Ordered allphase cap design family if fullNW candidate exported"
+  ],
+  "stop": [
+    "Any hash/replay/support violation",
+    "Ambiguous source ID",
+    "Unverified NW phase or newly observed join/occlusion defect: keep failure and stop fullNW expansion",
+    "No selective retuning after outcome"
+  ],
+  "statistics": "64 topology records are not64 anatomy passes;16 controls,12 ablationdiagnostics and4NA separate;NW directioncandidate conditional andnot8imagecalls. AI vsowner separate.",
+  "owner_review": {
+    "status": "NOT_REVIEWED"
+  },
+  "live1x_subjective_motion": "UNKNOWN",
+  "generation_hold": "Preserve active existing hold; R043 moderation failure not retried, prompt not altered, no alternate route."
+}

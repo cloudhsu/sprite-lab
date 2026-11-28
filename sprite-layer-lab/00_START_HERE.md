@@ -1,6 +1,8 @@
 # 八方向劍士分層精靈圖實驗
 
-文件ID：DOC-ENTRY｜版本0.39｜2026-11-28｜維護root｜狀態R039材質候選退回／研究持續／正式接受0｜美術接受使用者。
+文件ID：DOC-ENTRY｜版本0.40｜2026-11-28｜維護root｜狀態R048來源門檻改善／NW擴向停止／正式接受0｜美術接受使用者。
+
+2026-11-28 R048完成16代表格來源對照（12撤甲／4NA）及64格拓撲。NW/F07完整疊序露出手臂切甲，按契約停止NW8候選，方法0.34增加存留層遮擋門檻；作者尚未驗收。[失敗證據](evidence/experiments/R048/WORKFLOW.md)。
 
 2026-11-28 R047零生成NE完整八格：逐相位保留原BODY甲，只撤冗餘新甲；甲緣一致與可見接合有AI支持，原紫邊等缺陷保留。8曝光／7不同影像，原745ms與F08重用F01不變。[完整方向對照](http://127.0.0.1:8765/viewer/#version=R047-SINGLE-SOURCE&direction=NE&frame=0&inspection=final) · [流程](evidence/experiments/R047/amendments/AM001-WORKFLOW-current.md)。
 
