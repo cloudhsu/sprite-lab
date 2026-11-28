@@ -1,0 +1,9 @@
+{
+  "status": "DIAGNOSTICS_COMPLETED_RECORDER_ENUM_REJECTED",
+  "script": "analyze.py",
+  "terminal_exception": "ValueError: Invalid execution/verdict",
+  "cause": "Root used NOT_APPLICABLE as execution instead of as verdict. workflow-stages.json allows DONE execution with NOT_APPLICABLE verdict.",
+  "completed_before_error": "18PNG plus recipes, six preview boards, source-attribution report and design event exist. No image generation or source edits.",
+  "recovery": "resume_events.py records only the missing generate/compose events and explicitly rebuilds stage board. No diagnostic rerun or overwrite.",
+  "failed_image_calls": 0
+}

@@ -144596,6 +144596,1674 @@
       }
     },
     {
+      "id": "R052-BASE",
+      "label": "R052 · 原S/F02／來源歸因基準",
+      "artifact_kind": "SINGLE_CELL_SOURCE_ATTRIBUTION_DIAGNOSTIC",
+      "status": "SOURCE_INTEGRATION_NOT_OWNER_ACCEPTED",
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R051/WORKFLOW.md",
+      "scene_camera": "../evidence/experiments/R015/model/camera.json",
+      "models": {
+        "orchestrator": "root deterministic source attribution; existing Astra review",
+        "tool": "historical image_gen__imagegen art; zero new calls",
+        "image_model": null,
+        "note": "歷史工具回傳未提供底層影像模型；本輪沒有產圖呼叫。省略圖只供診斷，非修正版。"
+      },
+      "directions": {
+        "S": {
+          "status": "原版保留／原限制仍待查；作者尚未驗收",
+          "playback_allowed": true,
+          "playback_mode": "once",
+          "sequence_label": "8曝光／745ms／播一次停F08",
+          "note": "主atk01依動作契約不循環；診斷循環首尾同姿勢180ms。世界位移由引擎管理。作者尚未驗收。",
+          "contact_sheet": "../evidence/experiments/R051/atlases/S-native-4x2.png",
+          "frames": [
+            {
+              "id": "F02",
+              "phase": "抬肘／蓄力",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R052/diagnostics/prefix/06.png",
+              "composition_record": "../evidence/experiments/R052/diagnostics/prefix/06.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F02-mesh.json",
+              "verdict": "SOURCE_REPLAY_PASS_ART_REVIEW_REQUIRED",
+              "note": "原S/F02／來源歸因基準；同一F02，不能播放，作者尚未驗收。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/ORIGINAL-outside-repair1254.png",
+                  "sha256": "1a44af6452984b4564c014bfdd69914ac61d7cfdc2efb44217db959a67cfc21c"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/RIGHT-back-SCOPED1254.png",
+                  "sha256": "30405a8b2de1e10c890b877d749feda60dd03840ae0b77987515b29307005ee4"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "55ce2a2ea09a8975febf3697543886a52b418780208d9ef2a094e1e513ae07c7"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "fe2ebf25b739fddadf6191cc896eb1a43bb12ecdfae62e48c5c0352823a54512"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/RIGHT-front-SCOPED1254.png",
+                  "sha256": "75b0fad3a5e103ccfba0d162b0ee0d6cea5401289c06b93aae2b3280539d3b49"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "88b225d78f0cfa0a3c7201e45c4c563f2fe700c76556149b7bc3041033da92af"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "r051-whole",
+                  "label": "本輪原版／整合有序全身與地面線",
+                  "image": "../evidence/experiments/R051/previews/S-wholebody512-F01-F04.png"
+                },
+                {
+                  "id": "r051-shoulder",
+                  "label": "本輪原版／整合肩部三底之一",
+                  "image": "../evidence/experiments/R051/previews/S-shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "r051-cross",
+                  "label": "同一相位的八方向／來源狀態分列",
+                  "image": "../evidence/experiments/R051/previews/eight-directions-F02.png"
+                },
+                {
+                  "id": "r051-diff",
+                  "label": "對原版RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R051/checks/S-F02-difference.png"
+                },
+                {
+                  "id": "history-guide",
+                  "label": "原版導引／本格3D色塊／僅導引",
+                  "image": "../evidence/experiments/R015/guides/S/F02/color-shading.png"
+                },
+                {
+                  "id": "history-lineart",
+                  "label": "原版導引／本格線稿",
+                  "image": "../evidence/experiments/R015/guides/S/F02/lineart.png"
+                },
+                {
+                  "id": "history-right-guide",
+                  "label": "原版導引／未遮擋完整右臂與劍／導引",
+                  "image": "../evidence/experiments/R015/guides/S/F02/RIGHT-complete.png"
+                },
+                {
+                  "id": "history-body-source",
+                  "label": "歷史完整來源／BODY完整2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/BODY-export1254.png"
+                },
+                {
+                  "id": "history-right-source",
+                  "label": "歷史完整來源／完整RIGHT的2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/RIGHT-complete1254.png"
+                },
+                {
+                  "id": "history-right-front-mask",
+                  "label": "歷史完整來源／實際前後分類遮罩",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/RIGHT-front-mask512.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "三底原位來源歸因／light",
+                  "path": "../evidence/experiments/R052/previews/attribution4x-light.png"
+                },
+                {
+                  "label": "三底原位來源歸因／navy",
+                  "path": "../evidence/experiments/R052/previews/attribution4x-navy.png"
+                },
+                {
+                  "label": "三底原位來源歸因／teal",
+                  "path": "../evidence/experiments/R052/previews/attribution4x-teal.png"
+                },
+                {
+                  "label": "6單層／6累加／6逐層省略／single",
+                  "path": "../evidence/experiments/R052/previews/single-six-sources4x.png"
+                },
+                {
+                  "label": "6單層／6累加／6逐層省略／prefix",
+                  "path": "../evidence/experiments/R052/previews/prefix-six-sources4x.png"
+                },
+                {
+                  "label": "6單層／6累加／6逐層省略／omit",
+                  "path": "../evidence/experiments/R052/previews/omit-six-sources4x.png"
+                },
+                {
+                  "label": "逐點來源與運算差值",
+                  "path": "../evidence/experiments/R052/checks/source-attribution.json"
+                },
+                {
+                  "label": "完整流程與限制",
+                  "path": "../evidence/experiments/R052/WORKFLOW.md"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "S 原版保留／作者尚未驗收"
+            }
+          ],
+          "animation": false,
+          "total_duration_ms": 90
+        }
+      },
+      "summary": "0生成／0美術候選；尖角與斜線兩因分開，省略圖有頸肩缺口，不可採用；作者尚未驗收。"
+    },
+    {
+      "id": "R052-OMIT-SOCKET",
+      "label": "R052 · 只省略整袖座／會開新洞，非修正版",
+      "artifact_kind": "SINGLE_CELL_SOURCE_ATTRIBUTION_DIAGNOSTIC",
+      "status": "SOURCE_INTEGRATION_NOT_OWNER_ACCEPTED",
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R051/WORKFLOW.md",
+      "scene_camera": "../evidence/experiments/R015/model/camera.json",
+      "models": {
+        "orchestrator": "root deterministic source attribution; existing Astra review",
+        "tool": "historical image_gen__imagegen art; zero new calls",
+        "image_model": null,
+        "note": "歷史工具回傳未提供底層影像模型；本輪沒有產圖呼叫。省略圖只供診斷，非修正版。"
+      },
+      "directions": {
+        "S": {
+          "status": "原版保留／原限制仍待查；作者尚未驗收",
+          "playback_allowed": true,
+          "playback_mode": "once",
+          "sequence_label": "8曝光／745ms／播一次停F08",
+          "note": "主atk01依動作契約不循環；診斷循環首尾同姿勢180ms。世界位移由引擎管理。作者尚未驗收。",
+          "contact_sheet": "../evidence/experiments/R051/atlases/S-native-4x2.png",
+          "frames": [
+            {
+              "id": "F02",
+              "phase": "抬肘／蓄力",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R052/diagnostics/omit/04.png",
+              "composition_record": "../evidence/experiments/R052/diagnostics/omit/04.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F02-mesh.json",
+              "verdict": "SOURCE_REPLAY_PASS_ART_REVIEW_REQUIRED",
+              "note": "只省略整袖座／會開新洞，非修正版；同一F02，不能播放，作者尚未驗收。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/ORIGINAL-outside-repair1254.png",
+                  "sha256": "1a44af6452984b4564c014bfdd69914ac61d7cfdc2efb44217db959a67cfc21c"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/RIGHT-back-SCOPED1254.png",
+                  "sha256": "30405a8b2de1e10c890b877d749feda60dd03840ae0b77987515b29307005ee4"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "55ce2a2ea09a8975febf3697543886a52b418780208d9ef2a094e1e513ae07c7"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/RIGHT-front-SCOPED1254.png",
+                  "sha256": "75b0fad3a5e103ccfba0d162b0ee0d6cea5401289c06b93aae2b3280539d3b49"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "88b225d78f0cfa0a3c7201e45c4c563f2fe700c76556149b7bc3041033da92af"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "r051-whole",
+                  "label": "本輪原版／整合有序全身與地面線",
+                  "image": "../evidence/experiments/R051/previews/S-wholebody512-F01-F04.png"
+                },
+                {
+                  "id": "r051-shoulder",
+                  "label": "本輪原版／整合肩部三底之一",
+                  "image": "../evidence/experiments/R051/previews/S-shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "r051-cross",
+                  "label": "同一相位的八方向／來源狀態分列",
+                  "image": "../evidence/experiments/R051/previews/eight-directions-F02.png"
+                },
+                {
+                  "id": "r051-diff",
+                  "label": "對原版RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R051/checks/S-F02-difference.png"
+                },
+                {
+                  "id": "history-guide",
+                  "label": "原版導引／本格3D色塊／僅導引",
+                  "image": "../evidence/experiments/R015/guides/S/F02/color-shading.png"
+                },
+                {
+                  "id": "history-lineart",
+                  "label": "原版導引／本格線稿",
+                  "image": "../evidence/experiments/R015/guides/S/F02/lineart.png"
+                },
+                {
+                  "id": "history-right-guide",
+                  "label": "原版導引／未遮擋完整右臂與劍／導引",
+                  "image": "../evidence/experiments/R015/guides/S/F02/RIGHT-complete.png"
+                },
+                {
+                  "id": "history-body-source",
+                  "label": "歷史完整來源／BODY完整2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/BODY-export1254.png"
+                },
+                {
+                  "id": "history-right-source",
+                  "label": "歷史完整來源／完整RIGHT的2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/RIGHT-complete1254.png"
+                },
+                {
+                  "id": "history-right-front-mask",
+                  "label": "歷史完整來源／實際前後分類遮罩",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/RIGHT-front-mask512.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "三底原位來源歸因／light",
+                  "path": "../evidence/experiments/R052/previews/attribution4x-light.png"
+                },
+                {
+                  "label": "三底原位來源歸因／navy",
+                  "path": "../evidence/experiments/R052/previews/attribution4x-navy.png"
+                },
+                {
+                  "label": "三底原位來源歸因／teal",
+                  "path": "../evidence/experiments/R052/previews/attribution4x-teal.png"
+                },
+                {
+                  "label": "6單層／6累加／6逐層省略／single",
+                  "path": "../evidence/experiments/R052/previews/single-six-sources4x.png"
+                },
+                {
+                  "label": "6單層／6累加／6逐層省略／prefix",
+                  "path": "../evidence/experiments/R052/previews/prefix-six-sources4x.png"
+                },
+                {
+                  "label": "6單層／6累加／6逐層省略／omit",
+                  "path": "../evidence/experiments/R052/previews/omit-six-sources4x.png"
+                },
+                {
+                  "label": "逐點來源與運算差值",
+                  "path": "../evidence/experiments/R052/checks/source-attribution.json"
+                },
+                {
+                  "label": "完整流程與限制",
+                  "path": "../evidence/experiments/R052/WORKFLOW.md"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "S 原版保留／作者尚未驗收"
+            }
+          ],
+          "animation": false,
+          "total_duration_ms": 90
+        }
+      },
+      "summary": "0生成／0美術候選；尖角與斜線兩因分開，省略圖有頸肩缺口，不可採用；作者尚未驗收。"
+    },
+    {
+      "id": "R053-CONTROL",
+      "label": "R053 · 原S/F02控制／單格",
+      "artifact_kind": "LOCAL_SLEEVE_BAND_DIAGNOSTIC",
+      "status": "EXPERIMENTAL_REVIEW",
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R053/WORKFLOW.md",
+      "scene_camera": "../evidence/experiments/R015/model/camera.json",
+      "models": {
+        "orchestrator": "root deterministic existing-source band composition; existing Astra review",
+        "tool": "historical image_gen__imagegen art; zero new calls",
+        "image_model": null,
+        "note": "來源工具回傳未提供底層影像模型；本輪沒有產圖呼叫。"
+      },
+      "directions": {
+        "S": {
+          "frames": [
+            {
+              "id": "F02",
+              "phase": "抬肘／蓄力",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R053/composites/CONTROL.png",
+              "composition_record": "../evidence/experiments/R053/composites/CONTROL.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F02-mesh.json",
+              "verdict": "SOURCE_REPLAY_PASS_ART_REVIEW_REQUIRED",
+              "note": "原圖控制",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/ORIGINAL-outside-repair1254.png",
+                  "sha256": "1a44af6452984b4564c014bfdd69914ac61d7cfdc2efb44217db959a67cfc21c"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/RIGHT-back-SCOPED1254.png",
+                  "sha256": "30405a8b2de1e10c890b877d749feda60dd03840ae0b77987515b29307005ee4"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "55ce2a2ea09a8975febf3697543886a52b418780208d9ef2a094e1e513ae07c7"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "fe2ebf25b739fddadf6191cc896eb1a43bb12ecdfae62e48c5c0352823a54512"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/RIGHT-front-SCOPED1254.png",
+                  "sha256": "75b0fad3a5e103ccfba0d162b0ee0d6cea5401289c06b93aae2b3280539d3b49"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "88b225d78f0cfa0a3c7201e45c4c563f2fe700c76556149b7bc3041033da92af"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "r051-whole",
+                  "label": "本輪原版／整合有序全身與地面線",
+                  "image": "../evidence/experiments/R051/previews/S-wholebody512-F01-F04.png"
+                },
+                {
+                  "id": "r051-shoulder",
+                  "label": "本輪原版／整合肩部三底之一",
+                  "image": "../evidence/experiments/R051/previews/S-shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "r051-cross",
+                  "label": "同一相位的八方向／來源狀態分列",
+                  "image": "../evidence/experiments/R051/previews/eight-directions-F02.png"
+                },
+                {
+                  "id": "r051-diff",
+                  "label": "對原版RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R051/checks/S-F02-difference.png"
+                },
+                {
+                  "id": "history-guide",
+                  "label": "原版導引／本格3D色塊／僅導引",
+                  "image": "../evidence/experiments/R015/guides/S/F02/color-shading.png"
+                },
+                {
+                  "id": "history-lineart",
+                  "label": "原版導引／本格線稿",
+                  "image": "../evidence/experiments/R015/guides/S/F02/lineart.png"
+                },
+                {
+                  "id": "history-right-guide",
+                  "label": "原版導引／未遮擋完整右臂與劍／導引",
+                  "image": "../evidence/experiments/R015/guides/S/F02/RIGHT-complete.png"
+                },
+                {
+                  "id": "history-body-source",
+                  "label": "歷史完整來源／BODY完整2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/BODY-export1254.png"
+                },
+                {
+                  "id": "history-right-source",
+                  "label": "歷史完整來源／完整RIGHT的2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/RIGHT-complete1254.png"
+                },
+                {
+                  "id": "history-right-front-mask",
+                  "label": "歷史完整來源／實際前後分類遮罩",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/RIGHT-front-mask512.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "三底65點對照／light",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-light.png"
+                },
+                {
+                  "label": "三底65點對照／navy",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-navy.png"
+                },
+                {
+                  "label": "三底65點對照／teal",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-teal.png"
+                },
+                {
+                  "label": "512全身對照",
+                  "path": "../evidence/experiments/R053/previews/wholebody512.png"
+                },
+                {
+                  "label": "相同鄰格有序對照",
+                  "path": "../evidence/experiments/R053/previews/three-phases512.png"
+                },
+                {
+                  "label": "預鎖65點mask",
+                  "path": "../evidence/experiments/R053/masks/sleeve-interior-band1254.png"
+                },
+                {
+                  "label": "三格一次APNG／非完整攻擊",
+                  "path": "../evidence/experiments/R053/previews/CONTROL-3phase-once.apng"
+                },
+                {
+                  "label": "三格循環APNG／僅診斷跳接",
+                  "path": "../evidence/experiments/R053/previews/CONTROL-3phase-diagnostic-loop.apng"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "S 原版保留／作者尚未驗收"
+            }
+          ],
+          "status": "EXPERIMENTAL_REVIEW",
+          "note": "中央斜線局部減弱；兩端殘線與尖角保留，作者尚未驗收。三格僅前三相位，未替換主八向。",
+          "playback_allowed": false,
+          "playback_mode": "once",
+          "sequence_label": "單格候選／禁止連播",
+          "contact_sheet": "../evidence/experiments/R053/previews/wholebody512.png"
+        }
+      },
+      "note": "中央斜線局部減弱；兩端殘線與尖角保留，作者尚未驗收。三格僅前三相位，未替換主八向。"
+    },
+    {
+      "id": "R053-CONTROL-3PHASE",
+      "label": "R053 · 原S/F02控制／前三格一次診斷",
+      "artifact_kind": "LOCAL_SLEEVE_BAND_DIAGNOSTIC",
+      "status": "EXPERIMENTAL_REVIEW",
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R053/WORKFLOW.md",
+      "scene_camera": "../evidence/experiments/R015/model/camera.json",
+      "models": {
+        "orchestrator": "root deterministic existing-source band composition; existing Astra review",
+        "tool": "historical image_gen__imagegen art; zero new calls",
+        "image_model": null,
+        "note": "來源工具回傳未提供底層影像模型；本輪沒有產圖呼叫。"
+      },
+      "directions": {
+        "S": {
+          "frames": [
+            {
+              "id": "F01",
+              "phase": "平常持劍",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R051/composites/INTEGRATED/S/F01.png",
+              "composition_record": "../evidence/experiments/R051/composites/INTEGRATED/S/F01.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F01-mesh.json",
+              "verdict": "SOURCE_REPLAY_PASS_ART_REVIEW_REQUIRED",
+              "note": "依atk01契約播一次；人物與原R016逐byte相同，不當新方向改善。固定地面與世界位移責任分開，不能當承重或人體通過。一倍速品質未知，作者尚未驗收。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F01/ORIGINAL-outside-repair1254.png",
+                  "sha256": "99cb23f2d5b541501b996eb17f697400a2a6b0b40dd0ea5127c8a4765f1ceaa1"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F01/RIGHT-back-SCOPED1254.png",
+                  "sha256": "9613171a3bccc8b7fa91ba1323ab878d31589ac3b126bb7cdbb213b3183c0af0"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F01/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "888a7aa2303acf8772ba981ab7e79f9f52861305f520fd269e12e8cb8be6be23"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F01/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "aa74ea708f56fc2db23394265ee744b8882902396ee2c1a228785898524251d3"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F01/RIGHT-front-SCOPED1254.png",
+                  "sha256": "712dafa2b40279f2aea555cd7c787cb61fd2277505c16a516fd314f805f6decb"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F01/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "3268e9d5f6651db41b89f16f4a6fdc75ebc3a13c98d9372405fe69fc8f43abfb"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "r051-whole",
+                  "label": "本輪原版／整合有序全身與地面線",
+                  "image": "../evidence/experiments/R051/previews/S-wholebody512-F01-F04.png"
+                },
+                {
+                  "id": "r051-shoulder",
+                  "label": "本輪原版／整合肩部三底之一",
+                  "image": "../evidence/experiments/R051/previews/S-shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "r051-cross",
+                  "label": "同一相位的八方向／來源狀態分列",
+                  "image": "../evidence/experiments/R051/previews/eight-directions-F01.png"
+                },
+                {
+                  "id": "r051-diff",
+                  "label": "對原版RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R051/checks/S-F01-difference.png"
+                },
+                {
+                  "id": "history-guide",
+                  "label": "原版導引／本格3D色塊／僅導引",
+                  "image": "../evidence/experiments/R015/guides/S/F01/color-shading.png"
+                },
+                {
+                  "id": "history-lineart",
+                  "label": "原版導引／本格線稿",
+                  "image": "../evidence/experiments/R015/guides/S/F01/lineart.png"
+                },
+                {
+                  "id": "history-right-guide",
+                  "label": "原版導引／未遮擋完整右臂與劍／導引",
+                  "image": "../evidence/experiments/R015/guides/S/F01/RIGHT-complete.png"
+                },
+                {
+                  "id": "history-body-source",
+                  "label": "歷史完整來源／BODY完整2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F01/BODY-export1254.png"
+                },
+                {
+                  "id": "history-right-source",
+                  "label": "歷史完整來源／完整RIGHT的2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F01/RIGHT-complete1254.png"
+                },
+                {
+                  "id": "history-right-front-mask",
+                  "label": "歷史完整來源／實際前後分類遮罩",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F01/RIGHT-front-mask512.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "三底65點對照／light",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-light.png"
+                },
+                {
+                  "label": "三底65點對照／navy",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-navy.png"
+                },
+                {
+                  "label": "三底65點對照／teal",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-teal.png"
+                },
+                {
+                  "label": "512全身對照",
+                  "path": "../evidence/experiments/R053/previews/wholebody512.png"
+                },
+                {
+                  "label": "相同鄰格有序對照",
+                  "path": "../evidence/experiments/R053/previews/three-phases512.png"
+                },
+                {
+                  "label": "預鎖65點mask",
+                  "path": "../evidence/experiments/R053/masks/sleeve-interior-band1254.png"
+                },
+                {
+                  "label": "三格一次APNG／非完整攻擊",
+                  "path": "../evidence/experiments/R053/previews/CONTROL-3phase-once.apng"
+                },
+                {
+                  "label": "三格循環APNG／僅診斷跳接",
+                  "path": "../evidence/experiments/R053/previews/CONTROL-3phase-diagnostic-loop.apng"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "S 原版保留／作者尚未驗收"
+            },
+            {
+              "id": "F02",
+              "phase": "抬肘／蓄力",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R053/composites/CONTROL.png",
+              "composition_record": "../evidence/experiments/R053/composites/CONTROL.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F02-mesh.json",
+              "verdict": "SOURCE_REPLAY_PASS_ART_REVIEW_REQUIRED",
+              "note": "原圖控制",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/ORIGINAL-outside-repair1254.png",
+                  "sha256": "1a44af6452984b4564c014bfdd69914ac61d7cfdc2efb44217db959a67cfc21c"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/RIGHT-back-SCOPED1254.png",
+                  "sha256": "30405a8b2de1e10c890b877d749feda60dd03840ae0b77987515b29307005ee4"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "55ce2a2ea09a8975febf3697543886a52b418780208d9ef2a094e1e513ae07c7"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "fe2ebf25b739fddadf6191cc896eb1a43bb12ecdfae62e48c5c0352823a54512"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/RIGHT-front-SCOPED1254.png",
+                  "sha256": "75b0fad3a5e103ccfba0d162b0ee0d6cea5401289c06b93aae2b3280539d3b49"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "88b225d78f0cfa0a3c7201e45c4c563f2fe700c76556149b7bc3041033da92af"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "r051-whole",
+                  "label": "本輪原版／整合有序全身與地面線",
+                  "image": "../evidence/experiments/R051/previews/S-wholebody512-F01-F04.png"
+                },
+                {
+                  "id": "r051-shoulder",
+                  "label": "本輪原版／整合肩部三底之一",
+                  "image": "../evidence/experiments/R051/previews/S-shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "r051-cross",
+                  "label": "同一相位的八方向／來源狀態分列",
+                  "image": "../evidence/experiments/R051/previews/eight-directions-F02.png"
+                },
+                {
+                  "id": "r051-diff",
+                  "label": "對原版RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R051/checks/S-F02-difference.png"
+                },
+                {
+                  "id": "history-guide",
+                  "label": "原版導引／本格3D色塊／僅導引",
+                  "image": "../evidence/experiments/R015/guides/S/F02/color-shading.png"
+                },
+                {
+                  "id": "history-lineart",
+                  "label": "原版導引／本格線稿",
+                  "image": "../evidence/experiments/R015/guides/S/F02/lineart.png"
+                },
+                {
+                  "id": "history-right-guide",
+                  "label": "原版導引／未遮擋完整右臂與劍／導引",
+                  "image": "../evidence/experiments/R015/guides/S/F02/RIGHT-complete.png"
+                },
+                {
+                  "id": "history-body-source",
+                  "label": "歷史完整來源／BODY完整2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/BODY-export1254.png"
+                },
+                {
+                  "id": "history-right-source",
+                  "label": "歷史完整來源／完整RIGHT的2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/RIGHT-complete1254.png"
+                },
+                {
+                  "id": "history-right-front-mask",
+                  "label": "歷史完整來源／實際前後分類遮罩",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/RIGHT-front-mask512.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "三底65點對照／light",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-light.png"
+                },
+                {
+                  "label": "三底65點對照／navy",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-navy.png"
+                },
+                {
+                  "label": "三底65點對照／teal",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-teal.png"
+                },
+                {
+                  "label": "512全身對照",
+                  "path": "../evidence/experiments/R053/previews/wholebody512.png"
+                },
+                {
+                  "label": "相同鄰格有序對照",
+                  "path": "../evidence/experiments/R053/previews/three-phases512.png"
+                },
+                {
+                  "label": "預鎖65點mask",
+                  "path": "../evidence/experiments/R053/masks/sleeve-interior-band1254.png"
+                },
+                {
+                  "label": "三格一次APNG／非完整攻擊",
+                  "path": "../evidence/experiments/R053/previews/CONTROL-3phase-once.apng"
+                },
+                {
+                  "label": "三格循環APNG／僅診斷跳接",
+                  "path": "../evidence/experiments/R053/previews/CONTROL-3phase-diagnostic-loop.apng"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "S 原版保留／作者尚未驗收"
+            },
+            {
+              "id": "F03",
+              "phase": "舉劍過頭",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R051/composites/INTEGRATED/S/F03.png",
+              "composition_record": "../evidence/experiments/R051/composites/INTEGRATED/S/F03.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "verdict": "SOURCE_REPLAY_PASS_ART_REVIEW_REQUIRED",
+              "note": "依atk01契約播一次；人物與原R016逐byte相同，不當新方向改善。固定地面與世界位移責任分開，不能當承重或人體通過。一倍速品質未知，作者尚未驗收。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F03/ORIGINAL-outside-repair1254.png",
+                  "sha256": "523a9b7452cb8509f3cdf2c3f6adfd828897e3543c50b30f5efa0c8bbd090c15"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F03/RIGHT-back-SCOPED1254.png",
+                  "sha256": "437a2fd867ebaa858ee51087bee5fbf9280590f8b4e7ce2c536e0727ad98d9c2"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F03/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "344a69629447236bd7143bc5d859c250545dd78ee057f3c426c3cabb6a39d80e"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F03/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "d4db856e67b22fdbe772a9156eb0ab76a39f0da976bfbbd338358f957444fb4d"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F03/RIGHT-front-SCOPED1254.png",
+                  "sha256": "c6a03111c931d2f4a394b1dffd13d281ae7e24416e1abacc1ae2f5c2d99873b9"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F03/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "ee9b977681e9c5eb272777b9aae8b9b437ad0af80ea9cf73c05c0c9e3c701e2a"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "r051-whole",
+                  "label": "本輪原版／整合有序全身與地面線",
+                  "image": "../evidence/experiments/R051/previews/S-wholebody512-F01-F04.png"
+                },
+                {
+                  "id": "r051-shoulder",
+                  "label": "本輪原版／整合肩部三底之一",
+                  "image": "../evidence/experiments/R051/previews/S-shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "r051-cross",
+                  "label": "同一相位的八方向／來源狀態分列",
+                  "image": "../evidence/experiments/R051/previews/eight-directions-F03.png"
+                },
+                {
+                  "id": "r051-diff",
+                  "label": "對原版RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R051/checks/S-F03-difference.png"
+                },
+                {
+                  "id": "history-guide",
+                  "label": "原版導引／本格3D色塊／僅導引",
+                  "image": "../evidence/experiments/R015/guides/S/F03/color-shading.png"
+                },
+                {
+                  "id": "history-lineart",
+                  "label": "原版導引／本格線稿",
+                  "image": "../evidence/experiments/R015/guides/S/F03/lineart.png"
+                },
+                {
+                  "id": "history-right-guide",
+                  "label": "原版導引／未遮擋完整右臂與劍／導引",
+                  "image": "../evidence/experiments/R015/guides/S/F03/RIGHT-complete.png"
+                },
+                {
+                  "id": "history-body-source",
+                  "label": "歷史完整來源／BODY完整2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F03/BODY-export1254.png"
+                },
+                {
+                  "id": "history-right-source",
+                  "label": "歷史完整來源／完整RIGHT的2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F03/RIGHT-complete1254.png"
+                },
+                {
+                  "id": "history-right-front-mask",
+                  "label": "歷史完整來源／實際前後分類遮罩",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F03/RIGHT-front-mask512.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "三底65點對照／light",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-light.png"
+                },
+                {
+                  "label": "三底65點對照／navy",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-navy.png"
+                },
+                {
+                  "label": "三底65點對照／teal",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-teal.png"
+                },
+                {
+                  "label": "512全身對照",
+                  "path": "../evidence/experiments/R053/previews/wholebody512.png"
+                },
+                {
+                  "label": "相同鄰格有序對照",
+                  "path": "../evidence/experiments/R053/previews/three-phases512.png"
+                },
+                {
+                  "label": "預鎖65點mask",
+                  "path": "../evidence/experiments/R053/masks/sleeve-interior-band1254.png"
+                },
+                {
+                  "label": "三格一次APNG／非完整攻擊",
+                  "path": "../evidence/experiments/R053/previews/CONTROL-3phase-once.apng"
+                },
+                {
+                  "label": "三格循環APNG／僅診斷跳接",
+                  "path": "../evidence/experiments/R053/previews/CONTROL-3phase-diagnostic-loop.apng"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "S 原版保留／作者尚未驗收"
+            }
+          ],
+          "status": "EXPERIMENTAL_REVIEW",
+          "note": "中央斜線局部減弱；兩端殘線與尖角保留，作者尚未驗收。三格僅前三相位，未替換主八向。",
+          "playback_allowed": true,
+          "playback_mode": "once",
+          "sequence_label": "前三格90/90/140ms一次診斷／非完整攻擊",
+          "contact_sheet": "../evidence/experiments/R053/previews/three-phases512.png"
+        }
+      },
+      "note": "中央斜線局部減弱；兩端殘線與尖角保留，作者尚未驗收。三格僅前三相位，未替換主八向。"
+    },
+    {
+      "id": "R053-CANDIDATE",
+      "label": "R053 · 65點袖內帶候選／單格",
+      "artifact_kind": "LOCAL_SLEEVE_BAND_DIAGNOSTIC",
+      "status": "EXPERIMENTAL_REVIEW",
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R053/WORKFLOW.md",
+      "scene_camera": "../evidence/experiments/R015/model/camera.json",
+      "models": {
+        "orchestrator": "root deterministic existing-source band composition; existing Astra review",
+        "tool": "historical image_gen__imagegen art; zero new calls",
+        "image_model": null,
+        "note": "來源工具回傳未提供底層影像模型；本輪沒有產圖呼叫。"
+      },
+      "directions": {
+        "S": {
+          "frames": [
+            {
+              "id": "F02",
+              "phase": "抬肘／蓄力",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R053/composites/CANDIDATE.png",
+              "composition_record": "../evidence/experiments/R053/composites/CANDIDATE.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F02-mesh.json",
+              "verdict": "SOURCE_REPLAY_PASS_ART_REVIEW_REQUIRED",
+              "note": "65點完整袖面候選；殘線／尖角保留，作者尚未驗收。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R053/layers/ORIGINAL-outside-repair-band-cleared1254.png",
+                  "sha256": "cea03a4b45497633c4e6bba4fdf506ce39240f2610f967a0068a5d95eaabb32f"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R053/layers/RIGHT-back-band-cleared1254.png",
+                  "sha256": "77a9a0e10370f99db59d91a2812b6097741ca1cf5cf4ccd834440ac41627fae3"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "55ce2a2ea09a8975febf3697543886a52b418780208d9ef2a094e1e513ae07c7"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "fe2ebf25b739fddadf6191cc896eb1a43bb12ecdfae62e48c5c0352823a54512"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R053/layers/RIGHT-front-band-cleared1254.png",
+                  "sha256": "2a68bd13b21bbf59bd86494185bc329dce50ac0e647a5b6725fa8c37ea161485"
+                },
+                {
+                  "id": "RIGHT-native-continuous-sleeve-band",
+                  "label": "RIGHT-native-continuous-sleeve-band",
+                  "image": "../evidence/experiments/R053/layers/RIGHT-complete-sleeve-band1254.png",
+                  "sha256": "7c31c150fd4d3910cd8c5730f656bf76b3d393d70678b14f54b5f1a019bf8a6e"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "88b225d78f0cfa0a3c7201e45c4c563f2fe700c76556149b7bc3041033da92af"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "r051-whole",
+                  "label": "本輪原版／整合有序全身與地面線",
+                  "image": "../evidence/experiments/R051/previews/S-wholebody512-F01-F04.png"
+                },
+                {
+                  "id": "r051-shoulder",
+                  "label": "本輪原版／整合肩部三底之一",
+                  "image": "../evidence/experiments/R051/previews/S-shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "r051-cross",
+                  "label": "同一相位的八方向／來源狀態分列",
+                  "image": "../evidence/experiments/R051/previews/eight-directions-F02.png"
+                },
+                {
+                  "id": "r051-diff",
+                  "label": "對原版RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R051/checks/S-F02-difference.png"
+                },
+                {
+                  "id": "history-guide",
+                  "label": "原版導引／本格3D色塊／僅導引",
+                  "image": "../evidence/experiments/R015/guides/S/F02/color-shading.png"
+                },
+                {
+                  "id": "history-lineart",
+                  "label": "原版導引／本格線稿",
+                  "image": "../evidence/experiments/R015/guides/S/F02/lineart.png"
+                },
+                {
+                  "id": "history-right-guide",
+                  "label": "原版導引／未遮擋完整右臂與劍／導引",
+                  "image": "../evidence/experiments/R015/guides/S/F02/RIGHT-complete.png"
+                },
+                {
+                  "id": "history-body-source",
+                  "label": "歷史完整來源／BODY完整2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/BODY-export1254.png"
+                },
+                {
+                  "id": "history-right-source",
+                  "label": "歷史完整來源／完整RIGHT的2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/RIGHT-complete1254.png"
+                },
+                {
+                  "id": "history-right-front-mask",
+                  "label": "歷史完整來源／實際前後分類遮罩",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/RIGHT-front-mask512.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "三底65點對照／light",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-light.png"
+                },
+                {
+                  "label": "三底65點對照／navy",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-navy.png"
+                },
+                {
+                  "label": "三底65點對照／teal",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-teal.png"
+                },
+                {
+                  "label": "512全身對照",
+                  "path": "../evidence/experiments/R053/previews/wholebody512.png"
+                },
+                {
+                  "label": "相同鄰格有序對照",
+                  "path": "../evidence/experiments/R053/previews/three-phases512.png"
+                },
+                {
+                  "label": "預鎖65點mask",
+                  "path": "../evidence/experiments/R053/masks/sleeve-interior-band1254.png"
+                },
+                {
+                  "label": "三格一次APNG／非完整攻擊",
+                  "path": "../evidence/experiments/R053/previews/CANDIDATE-3phase-once.apng"
+                },
+                {
+                  "label": "三格循環APNG／僅診斷跳接",
+                  "path": "../evidence/experiments/R053/previews/CANDIDATE-3phase-diagnostic-loop.apng"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "S 原版保留／作者尚未驗收"
+            }
+          ],
+          "status": "EXPERIMENTAL_REVIEW",
+          "note": "中央斜線局部減弱；兩端殘線與尖角保留，作者尚未驗收。三格僅前三相位，未替換主八向。",
+          "playback_allowed": false,
+          "playback_mode": "once",
+          "sequence_label": "單格候選／禁止連播",
+          "contact_sheet": "../evidence/experiments/R053/previews/wholebody512.png"
+        }
+      },
+      "note": "中央斜線局部減弱；兩端殘線與尖角保留，作者尚未驗收。三格僅前三相位，未替換主八向。"
+    },
+    {
+      "id": "R053-CANDIDATE-3PHASE",
+      "label": "R053 · 65點袖內帶候選／前三格一次診斷",
+      "artifact_kind": "LOCAL_SLEEVE_BAND_DIAGNOSTIC",
+      "status": "EXPERIMENTAL_REVIEW",
+      "owner_acceptance": "NOT_REVIEWED",
+      "record": "../evidence/experiments/R053/WORKFLOW.md",
+      "scene_camera": "../evidence/experiments/R015/model/camera.json",
+      "models": {
+        "orchestrator": "root deterministic existing-source band composition; existing Astra review",
+        "tool": "historical image_gen__imagegen art; zero new calls",
+        "image_model": null,
+        "note": "來源工具回傳未提供底層影像模型；本輪沒有產圖呼叫。"
+      },
+      "directions": {
+        "S": {
+          "frames": [
+            {
+              "id": "F01",
+              "phase": "平常持劍",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R051/composites/INTEGRATED/S/F01.png",
+              "composition_record": "../evidence/experiments/R051/composites/INTEGRATED/S/F01.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F01-mesh.json",
+              "verdict": "SOURCE_REPLAY_PASS_ART_REVIEW_REQUIRED",
+              "note": "依atk01契約播一次；人物與原R016逐byte相同，不當新方向改善。固定地面與世界位移責任分開，不能當承重或人體通過。一倍速品質未知，作者尚未驗收。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F01/ORIGINAL-outside-repair1254.png",
+                  "sha256": "99cb23f2d5b541501b996eb17f697400a2a6b0b40dd0ea5127c8a4765f1ceaa1"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F01/RIGHT-back-SCOPED1254.png",
+                  "sha256": "9613171a3bccc8b7fa91ba1323ab878d31589ac3b126bb7cdbb213b3183c0af0"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F01/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "888a7aa2303acf8772ba981ab7e79f9f52861305f520fd269e12e8cb8be6be23"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F01/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "aa74ea708f56fc2db23394265ee744b8882902396ee2c1a228785898524251d3"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F01/RIGHT-front-SCOPED1254.png",
+                  "sha256": "712dafa2b40279f2aea555cd7c787cb61fd2277505c16a516fd314f805f6decb"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F01/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "3268e9d5f6651db41b89f16f4a6fdc75ebc3a13c98d9372405fe69fc8f43abfb"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "r051-whole",
+                  "label": "本輪原版／整合有序全身與地面線",
+                  "image": "../evidence/experiments/R051/previews/S-wholebody512-F01-F04.png"
+                },
+                {
+                  "id": "r051-shoulder",
+                  "label": "本輪原版／整合肩部三底之一",
+                  "image": "../evidence/experiments/R051/previews/S-shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "r051-cross",
+                  "label": "同一相位的八方向／來源狀態分列",
+                  "image": "../evidence/experiments/R051/previews/eight-directions-F01.png"
+                },
+                {
+                  "id": "r051-diff",
+                  "label": "對原版RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R051/checks/S-F01-difference.png"
+                },
+                {
+                  "id": "history-guide",
+                  "label": "原版導引／本格3D色塊／僅導引",
+                  "image": "../evidence/experiments/R015/guides/S/F01/color-shading.png"
+                },
+                {
+                  "id": "history-lineart",
+                  "label": "原版導引／本格線稿",
+                  "image": "../evidence/experiments/R015/guides/S/F01/lineart.png"
+                },
+                {
+                  "id": "history-right-guide",
+                  "label": "原版導引／未遮擋完整右臂與劍／導引",
+                  "image": "../evidence/experiments/R015/guides/S/F01/RIGHT-complete.png"
+                },
+                {
+                  "id": "history-body-source",
+                  "label": "歷史完整來源／BODY完整2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F01/BODY-export1254.png"
+                },
+                {
+                  "id": "history-right-source",
+                  "label": "歷史完整來源／完整RIGHT的2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F01/RIGHT-complete1254.png"
+                },
+                {
+                  "id": "history-right-front-mask",
+                  "label": "歷史完整來源／實際前後分類遮罩",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F01/RIGHT-front-mask512.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "三底65點對照／light",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-light.png"
+                },
+                {
+                  "label": "三底65點對照／navy",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-navy.png"
+                },
+                {
+                  "label": "三底65點對照／teal",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-teal.png"
+                },
+                {
+                  "label": "512全身對照",
+                  "path": "../evidence/experiments/R053/previews/wholebody512.png"
+                },
+                {
+                  "label": "相同鄰格有序對照",
+                  "path": "../evidence/experiments/R053/previews/three-phases512.png"
+                },
+                {
+                  "label": "預鎖65點mask",
+                  "path": "../evidence/experiments/R053/masks/sleeve-interior-band1254.png"
+                },
+                {
+                  "label": "三格一次APNG／非完整攻擊",
+                  "path": "../evidence/experiments/R053/previews/CANDIDATE-3phase-once.apng"
+                },
+                {
+                  "label": "三格循環APNG／僅診斷跳接",
+                  "path": "../evidence/experiments/R053/previews/CANDIDATE-3phase-diagnostic-loop.apng"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "S 原版保留／作者尚未驗收"
+            },
+            {
+              "id": "F02",
+              "phase": "抬肘／蓄力",
+              "duration_ms": 90,
+              "image": "../evidence/experiments/R053/composites/CANDIDATE.png",
+              "composition_record": "../evidence/experiments/R053/composites/CANDIDATE.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F02-mesh.json",
+              "verdict": "SOURCE_REPLAY_PASS_ART_REVIEW_REQUIRED",
+              "note": "65點完整袖面候選；殘線／尖角保留，作者尚未驗收。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R053/layers/ORIGINAL-outside-repair-band-cleared1254.png",
+                  "sha256": "cea03a4b45497633c4e6bba4fdf506ce39240f2610f967a0068a5d95eaabb32f"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R053/layers/RIGHT-back-band-cleared1254.png",
+                  "sha256": "77a9a0e10370f99db59d91a2812b6097741ca1cf5cf4ccd834440ac41627fae3"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "55ce2a2ea09a8975febf3697543886a52b418780208d9ef2a094e1e513ae07c7"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "fe2ebf25b739fddadf6191cc896eb1a43bb12ecdfae62e48c5c0352823a54512"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R053/layers/RIGHT-front-band-cleared1254.png",
+                  "sha256": "2a68bd13b21bbf59bd86494185bc329dce50ac0e647a5b6725fa8c37ea161485"
+                },
+                {
+                  "id": "RIGHT-native-continuous-sleeve-band",
+                  "label": "RIGHT-native-continuous-sleeve-band",
+                  "image": "../evidence/experiments/R053/layers/RIGHT-complete-sleeve-band1254.png",
+                  "sha256": "7c31c150fd4d3910cd8c5730f656bf76b3d393d70678b14f54b5f1a019bf8a6e"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F02/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "88b225d78f0cfa0a3c7201e45c4c563f2fe700c76556149b7bc3041033da92af"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "r051-whole",
+                  "label": "本輪原版／整合有序全身與地面線",
+                  "image": "../evidence/experiments/R051/previews/S-wholebody512-F01-F04.png"
+                },
+                {
+                  "id": "r051-shoulder",
+                  "label": "本輪原版／整合肩部三底之一",
+                  "image": "../evidence/experiments/R051/previews/S-shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "r051-cross",
+                  "label": "同一相位的八方向／來源狀態分列",
+                  "image": "../evidence/experiments/R051/previews/eight-directions-F02.png"
+                },
+                {
+                  "id": "r051-diff",
+                  "label": "對原版RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R051/checks/S-F02-difference.png"
+                },
+                {
+                  "id": "history-guide",
+                  "label": "原版導引／本格3D色塊／僅導引",
+                  "image": "../evidence/experiments/R015/guides/S/F02/color-shading.png"
+                },
+                {
+                  "id": "history-lineart",
+                  "label": "原版導引／本格線稿",
+                  "image": "../evidence/experiments/R015/guides/S/F02/lineart.png"
+                },
+                {
+                  "id": "history-right-guide",
+                  "label": "原版導引／未遮擋完整右臂與劍／導引",
+                  "image": "../evidence/experiments/R015/guides/S/F02/RIGHT-complete.png"
+                },
+                {
+                  "id": "history-body-source",
+                  "label": "歷史完整來源／BODY完整2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/BODY-export1254.png"
+                },
+                {
+                  "id": "history-right-source",
+                  "label": "歷史完整來源／完整RIGHT的2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/RIGHT-complete1254.png"
+                },
+                {
+                  "id": "history-right-front-mask",
+                  "label": "歷史完整來源／實際前後分類遮罩",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F02/RIGHT-front-mask512.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "三底65點對照／light",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-light.png"
+                },
+                {
+                  "label": "三底65點對照／navy",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-navy.png"
+                },
+                {
+                  "label": "三底65點對照／teal",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-teal.png"
+                },
+                {
+                  "label": "512全身對照",
+                  "path": "../evidence/experiments/R053/previews/wholebody512.png"
+                },
+                {
+                  "label": "相同鄰格有序對照",
+                  "path": "../evidence/experiments/R053/previews/three-phases512.png"
+                },
+                {
+                  "label": "預鎖65點mask",
+                  "path": "../evidence/experiments/R053/masks/sleeve-interior-band1254.png"
+                },
+                {
+                  "label": "三格一次APNG／非完整攻擊",
+                  "path": "../evidence/experiments/R053/previews/CANDIDATE-3phase-once.apng"
+                },
+                {
+                  "label": "三格循環APNG／僅診斷跳接",
+                  "path": "../evidence/experiments/R053/previews/CANDIDATE-3phase-diagnostic-loop.apng"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "S 原版保留／作者尚未驗收"
+            },
+            {
+              "id": "F03",
+              "phase": "舉劍過頭",
+              "duration_ms": 140,
+              "image": "../evidence/experiments/R051/composites/INTEGRATED/S/F03.png",
+              "composition_record": "../evidence/experiments/R051/composites/INTEGRATED/S/F03.json",
+              "scene_mesh": "../evidence/experiments/R015/model/shared/F03-mesh.json",
+              "verdict": "SOURCE_REPLAY_PASS_ART_REVIEW_REQUIRED",
+              "note": "依atk01契約播一次；人物與原R016逐byte相同，不當新方向改善。固定地面與世界位移責任分開，不能當承重或人體通過。一倍速品質未知，作者尚未驗收。",
+              "layers": [
+                {
+                  "id": "ORIGINAL-outside-repair",
+                  "label": "ORIGINAL-outside-repair",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F03/ORIGINAL-outside-repair1254.png",
+                  "sha256": "523a9b7452cb8509f3cdf2c3f6adfd828897e3543c50b30f5efa0c8bbd090c15"
+                },
+                {
+                  "id": "RIGHT-back",
+                  "label": "RIGHT-back",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F03/RIGHT-back-SCOPED1254.png",
+                  "sha256": "437a2fd867ebaa858ee51087bee5fbf9280590f8b4e7ce2c536e0727ad98d9c2"
+                },
+                {
+                  "id": "BODY-old-pauldron-cleared",
+                  "label": "BODY-old-pauldron-cleared",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F03/BODY-old-pauldron-cleared-SCOPED1254.png",
+                  "sha256": "344a69629447236bd7143bc5d859c250545dd78ee057f3c426c3cabb6a39d80e"
+                },
+                {
+                  "id": "SHOULDER-SOCKET-below-sleeve",
+                  "label": "SHOULDER-SOCKET-below-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F03/SHOULDER-SOCKET-below-sleeve-SCOPED1254.png",
+                  "sha256": "d4db856e67b22fdbe772a9156eb0ab76a39f0da976bfbbd338358f957444fb4d"
+                },
+                {
+                  "id": "RIGHT-front",
+                  "label": "RIGHT-front",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F03/RIGHT-front-SCOPED1254.png",
+                  "sha256": "c6a03111c931d2f4a394b1dffd13d281ae7e24416e1abacc1ae2f5c2d99873b9"
+                },
+                {
+                  "id": "NEW-PAULDRON-above-sleeve",
+                  "label": "NEW-PAULDRON-above-sleeve",
+                  "image": "../evidence/experiments/R016/formal-layers/R016-S-V004/F03/NEW-PAULDRON-above-sleeve-SCOPED1254.png",
+                  "sha256": "ee9b977681e9c5eb272777b9aae8b9b437ad0af80ea9cf73c05c0c9e3c701e2a"
+                }
+              ],
+              "diagnostics": [
+                {
+                  "id": "r051-whole",
+                  "label": "本輪原版／整合有序全身與地面線",
+                  "image": "../evidence/experiments/R051/previews/S-wholebody512-F01-F04.png"
+                },
+                {
+                  "id": "r051-shoulder",
+                  "label": "本輪原版／整合肩部三底之一",
+                  "image": "../evidence/experiments/R051/previews/S-shoulders-teal-F01-F04.png"
+                },
+                {
+                  "id": "r051-cross",
+                  "label": "同一相位的八方向／來源狀態分列",
+                  "image": "../evidence/experiments/R051/previews/eight-directions-F03.png"
+                },
+                {
+                  "id": "r051-diff",
+                  "label": "對原版RGBA差分／非人眼缺陷數",
+                  "image": "../evidence/experiments/R051/checks/S-F03-difference.png"
+                },
+                {
+                  "id": "history-guide",
+                  "label": "原版導引／本格3D色塊／僅導引",
+                  "image": "../evidence/experiments/R015/guides/S/F03/color-shading.png"
+                },
+                {
+                  "id": "history-lineart",
+                  "label": "原版導引／本格線稿",
+                  "image": "../evidence/experiments/R015/guides/S/F03/lineart.png"
+                },
+                {
+                  "id": "history-right-guide",
+                  "label": "原版導引／未遮擋完整右臂與劍／導引",
+                  "image": "../evidence/experiments/R015/guides/S/F03/RIGHT-complete.png"
+                },
+                {
+                  "id": "history-body-source",
+                  "label": "歷史完整來源／BODY完整2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F03/BODY-export1254.png"
+                },
+                {
+                  "id": "history-right-source",
+                  "label": "歷史完整來源／完整RIGHT的2D來源",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F03/RIGHT-complete1254.png"
+                },
+                {
+                  "id": "history-right-front-mask",
+                  "label": "歷史完整來源／實際前後分類遮罩",
+                  "image": "../evidence/experiments/R015/formal-layers/R015-S-V006/F03/RIGHT-front-mask512.png"
+                }
+              ],
+              "sources": [
+                {
+                  "label": "三底65點對照／light",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-light.png"
+                },
+                {
+                  "label": "三底65點對照／navy",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-navy.png"
+                },
+                {
+                  "label": "三底65點對照／teal",
+                  "path": "../evidence/experiments/R053/previews/sleeve-band4x-teal.png"
+                },
+                {
+                  "label": "512全身對照",
+                  "path": "../evidence/experiments/R053/previews/wholebody512.png"
+                },
+                {
+                  "label": "相同鄰格有序對照",
+                  "path": "../evidence/experiments/R053/previews/three-phases512.png"
+                },
+                {
+                  "label": "預鎖65點mask",
+                  "path": "../evidence/experiments/R053/masks/sleeve-interior-band1254.png"
+                },
+                {
+                  "label": "三格一次APNG／非完整攻擊",
+                  "path": "../evidence/experiments/R053/previews/CANDIDATE-3phase-once.apng"
+                },
+                {
+                  "label": "三格循環APNG／僅診斷跳接",
+                  "path": "../evidence/experiments/R053/previews/CANDIDATE-3phase-diagnostic-loop.apng"
+                }
+              ],
+              "motion_reference": {
+                "canvas": [
+                  1254,
+                  1254
+                ],
+                "pivot": [
+                  627.0,
+                  959.7679596858778
+                ],
+                "root_motion_owner": "RUNTIME",
+                "ground_y": 959.7679596858778
+              },
+              "diagnostic_only": true,
+              "source_only": false,
+              "primary_label": "S 原版保留／作者尚未驗收"
+            }
+          ],
+          "status": "EXPERIMENTAL_REVIEW",
+          "note": "中央斜線局部減弱；兩端殘線與尖角保留，作者尚未驗收。三格僅前三相位，未替換主八向。",
+          "playback_allowed": true,
+          "playback_mode": "once",
+          "sequence_label": "前三格90/90/140ms一次診斷／非完整攻擊",
+          "contact_sheet": "../evidence/experiments/R053/previews/three-phases512.png"
+        }
+      },
+      "note": "中央斜線局部減弱；兩端殘線與尖角保留，作者尚未驗收。三格僅前三相位，未替換主八向。"
+    },
+    {
       "id": "R051-INTEGRATED",
       "label": "R051 · 八方向條件整合／播一次停末格",
       "artifact_kind": "EIGHT_DIRECTION_SOURCE_INTEGRATION_DIAGNOSTIC",

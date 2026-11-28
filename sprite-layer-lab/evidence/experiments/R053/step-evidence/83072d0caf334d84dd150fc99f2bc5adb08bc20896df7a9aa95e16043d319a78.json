@@ -1,0 +1,88 @@
+{
+  "status": "PASS_FOUR_VIEWS_TWO3PHASE_ONCE_MAIN_UNCHANGED",
+  "rows": [
+    {
+      "id": "R053-CONTROL",
+      "frame_count": 1,
+      "actual_layer_counts": [
+        6
+      ],
+      "playback": false
+    },
+    {
+      "id": "R053-CONTROL-3PHASE",
+      "frame_count": 3,
+      "actual_layer_counts": [
+        6,
+        6,
+        6
+      ],
+      "playback": true
+    },
+    {
+      "id": "R053-CANDIDATE",
+      "frame_count": 1,
+      "actual_layer_counts": [
+        7
+      ],
+      "playback": false
+    },
+    {
+      "id": "R053-CANDIDATE-3PHASE",
+      "frame_count": 3,
+      "actual_layer_counts": [
+        6,
+        7,
+        6
+      ],
+      "playback": true
+    }
+  ],
+  "final_native_decodes": 8,
+  "source_links": 10,
+  "ground_checks": 8,
+  "threeD_phase_checks": 8,
+  "playback": [
+    {
+      "id": "R053-CONTROL-3PHASE",
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "terminal_frame": 2,
+      "terminal_playing": false,
+      "elapsed_ms": 322.7999999821186,
+      "last_exposure_ms": 141.5,
+      "intervals_ms": [
+        104.2999999821186,
+        77
+      ]
+    },
+    {
+      "id": "R053-CANDIDATE-3PHASE",
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "terminal_frame": 2,
+      "terminal_playing": false,
+      "elapsed_ms": 332.7000000178814,
+      "last_exposure_ms": 137.40000000596046,
+      "intervals_ms": [
+        100.2000000178814,
+        95.09999999403954
+      ]
+    }
+  ],
+  "configured_duration_ms": 320,
+  "timing_tolerance_ms": 150,
+  "main_default": "R051-INTEGRATED",
+  "complete_attack_validation": false,
+  "live1x": "UNKNOWN",
+  "owner_review": "NOT_REVIEWED",
+  "workflow_cards": 189,
+  "mobile_width": 390,
+  "no_horizontal_overflow": true
+}

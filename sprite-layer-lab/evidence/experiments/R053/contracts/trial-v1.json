@@ -1,0 +1,57 @@
+{
+  "id": "R053-S-F02-CONTINUOUS-SLEEVE-INTERIOR",
+  "status": "FROZEN_TRIAL",
+  "method_used": "0.38",
+  "hypothesis": "Samecoordinate fullRIGHT pixels in a preverified sleeve-interior alpha-deficit band reduce the diagonal line without changing real clothing, socket-point orneighboringart.",
+  "input_index_sha256": "47f7e53c83ebbd26fee080d14f9ace76f7ca0e477c442a76a7665513314d19cd",
+  "mask_rule_sha256": "c439d44e237cdfdd0b6d2525aca2652236307876d685139c865fb426843aa1fe",
+  "mask_sha256": "43fb743256757dd63f239974eab7ae706b8c8333469cfc9d13cd202311ccc363",
+  "mask_coordinate_sha256": "7426add04741066bf9ee51b52783931ece8010ab0e8eb4b9738e8bf2078e2696",
+  "mask_pixels": 65,
+  "mask_bbox": [
+    516,
+    582,
+    542,
+    596
+  ],
+  "fixed": "1254canvas/pivot/xy/original6layerorder; fullRIGHT preserved; BODY/SOCKET/cap unchanged. Only3carriers cleared inmask; new fullRIGHT samecoordinate band layer insertedbeforecap. No new alpha255 filling, rotation, rescale, recolor or feather.",
+  "factor": "One prelocked internalcontinuoussleeveRGBA source replacement; pointshape and otherseams unchanged",
+  "groups": {
+    "CONTROL": "OriginalR051S/F02",
+    "CANDIDATE": "Maskcore fromcompleteRIGHT, exactlyonecandidate"
+  },
+  "budgets": {
+    "image_calls": 0,
+    "raws": 0,
+    "art_frame_candidates": 1,
+    "fullbody_PNGs": 2,
+    "derived_carrier_layers": 3,
+    "patch_layers": 1,
+    "retunes": 0
+  },
+  "program_criteria": [
+    "ControlPNG byteequal frozenbaseline",
+    "CandidateRGBA withinmask equalscompleteRIGHT; outside equalsbaseline",
+    "3clearedcarriers andpatch reproduce originalcanvaswithformalreader, no postexport fixes",
+    "OriginalBODY/SOCKET/cap allvaluesunchanged; tip3/gap1/protect5 and excluded540582 unchanged",
+    "All original sources/hold unchanged; completeparents retained",
+    "Two3frame diagnostic sequences use same F01/F03; onlymiddleF02replaced,90/90/140ms=320ms; fullattackstillunvalidated"
+  ],
+  "AI_criteria": [
+    "Threebackgroundsnative4x plus512wholebody andordered3stills: central line reduced?",
+    "Check both bandends for new seam or patchshape; anynewvisibleseam rejects candidate",
+    "Original point andretainedouterline/colorissues explicit; cannotclaimfullrepair",
+    "Nohandedness/boot/weightbearing certification from thispatch"
+  ],
+  "stop": [
+    "Input/mask drift",
+    "Anyprogramprotectionfailure",
+    "Onlyonecandidate thenretainorstop; no maskretune",
+    "Ifnewbandendseams visible, do not apply to master"
+  ],
+  "owner_review": {
+    "status": "NOT_REVIEWED"
+  },
+  "generation": "0calls; holdactiveunchanged, originalLuna notinvoked andR043notretried",
+  "journal": "EvaluateR052diagnosis+thisresult asone newstory after actualreview"
+}

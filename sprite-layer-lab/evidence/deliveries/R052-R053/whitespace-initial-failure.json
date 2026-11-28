@@ -1,0 +1,11 @@
+{
+  "status":"STAGE_BYTES_MATCHED_DEFAULT_WHITESPACE_CHECK_REJECTED_FROZEN_EOF",
+  "command":"git -c core.whitespace=cr-at-eol diff --cached --check",
+  "exit_code":2,
+  "message":"new blank line at EOF",
+  "files":9,
+  "source":"Frozen recorder steps from initial empty checks arrays; actual bytes remain pinned by R052/R053 C001.",
+  "recovery":"Do not normalize frozen files. check-staged-whitespace.py verifies exact9frozenhashes, runs default rules on allotherpaths and allother whitespace rules on these9. resume-stage.py adds onlyphaseowned recovery receipts.",
+  "source_pixel_edits":0,
+  "image_calls":0
+}

@@ -1,0 +1,9 @@
+"""Narrow attribution language after actual independent review; retain A01 bytes."""
+import shutil,json
+from prepare import BASE,APP,ROOT,read,save,sha
+mp=APP/'evidence/publications/LAYER-SERIES/posts/L055/post.json';s=read(mp);folder=APP/s['folder'];txt=folder/'發文內容.txt';assert sha(txt)=='f3c060a58874cf2d8782d7eb03cab5878499eb62e36fec5e01e32fe0b0f86eeb';history=BASE/'history/A01-before-scope-revision';history.mkdir(parents=True)
+for p in [mp,BASE/'stories.json',txt]:shutil.copyfile(p,history/p.name)
+save(BASE/'reviews/astra-A01.json',{'source':'Actual existing /root/astra_art_review response, root transcription','status':'NARROW_ATTRIBUTION_WORDING_BEFORE_REGISTRATION','scope':'ReadfullFB+3Threads/6nativecards and23sources/6assetreceipts; not final revised publichash approval','required_change':'FB sourcecompletelydifferent tooabsolute: socketalpha1 at540582 stillcontributes green1; qualify maincauses andretainotherendsunknown','suggested_card3':'Explicitly label source-attribution pair, distinctfrom65pointbeforeafter','original_TXT_sha256':sha(txt),'owner_review':'NOT_REVIEWED'})
+s['facebook']=s['facebook'].replace('兩個地方靠得很近，查完才發現來源完全不同。','兩個地方靠得很近，查完才發現主要成因不同。');s['facebook']=s['facebook'].replace('斜線不是被身體遮出來的。','斜線不是被身體遮出來的。靠肩甲的一個保留點仍有袖座的微小貢獻，其餘殘端待查。');s['problem']='尖布角與斜線靠很近，主要成因卻不同。';s['steps'][0][1]='尖角取樣由袖座供色；袖內中央斜線追到前後片交界。';s['comparison_caption']='來源歸因對照：前後片各自放大再疊／完整右臂，並非65點修補前後。同點alpha100與153疊後193；完整來源252，只是本局部實測。'
+def write(p,v):p.write_bytes((json.dumps(v,ensure_ascii=False,indent=2)+'\n').encode())
+write(mp,s);write(BASE/'stories.json',{'id':BASE.name,'series_theme':s['series_theme'],'stories':[s]});txt.write_bytes(b'\xef\xbb\xbf'+(s['facebook']+'\n\n'+'═'*22+'\nThreads：主文與依序回覆\n'+'═'*22+'\n\n'+'\n\n'.join(s['threads'])+'\n').encode());print('L055_A01_PRESERVED_SCOPE_NARROWED')
