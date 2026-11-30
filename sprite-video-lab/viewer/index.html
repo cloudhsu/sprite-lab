@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Lab｜關鍵幀影片轉精靈圖</title>
+<style>
+:root{color-scheme:light;font-family:"Microsoft JhengHei",system-ui,sans-serif;color:#203c42;background:#f4f5ef}*{box-sizing:border-box}body{max-width:1120px;margin:auto;padding:32px 24px 64px;line-height:1.8}h1{font-size:clamp(26px,4vw,42px);line-height:1.35;margin:12px 0}h2{font-size:24px;margin-top:36px}a{color:#14665e}nav{display:flex;flex-wrap:wrap;gap:18px}.badge{display:inline-block;background:#fff1cb;color:#5e4808;padding:5px 14px;border-radius:20px;font-size:14px}.note{border-left:4px solid #cf9a28;padding:14px 20px;background:#fffaf0}.stats,.flow,.arms{display:grid;gap:14px}.stats{grid-template-columns:repeat(4,1fr);margin:24px 0}.stats div,.step,.arm{padding:18px;background:white;border:1px solid #d7e1db;border-radius:12px}.stats strong{display:block;font-size:30px}.flow{grid-template-columns:repeat(3,1fr)}.step small{color:#697b78}.step h3{margin:6px 0}.step p{margin:0}.arms{grid-template-columns:1fr 1fr}.muted{color:#647675}table{width:100%;border-collapse:collapse}th,td{padding:12px;text-align:left;border-bottom:1px solid #d7e1db;vertical-align:top}.scroll{overflow:auto}footer{margin-top:40px;font-size:14px;color:#647675}@media(max-width:680px){body{padding:22px 16px}.flow,.arms{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+</style></head>
+<body>
+<p class="muted">SPRITE VIDEO LAB · V 系列 · 方法 0.1</p>
+<h1>2D 精靈圖研究｜關鍵幀影片轉精靈圖</h1>
+<p><span class="badge">已初始化・影片實驗尚未執行</span></p>
+<p>用關鍵幀控制連續動作，再從影片選出可用 sprite。影片流暢、單格正確、遊戲播放可用，各自檢查。</p>
+<nav><a href="../00_START_HERE.md">Lab 入口</a><a href="../METHOD.md">方法全文</a><a href="../EXPERIMENT_PLAN.md">實驗計畫</a><a href="../devlogs/index.html">V 系列日誌</a><a href="../evidence/initialization/VIDEO-INIT-20261130/WORKFLOW.md">初始化紀錄</a></nav>
+<div class="stats"><div><strong>0</strong>影片呼叫</div><div><strong>0</strong>原始影片</div><div><strong>0</strong>輸出 sprite</div><div><strong>0</strong>研究日誌</div></div>
+<p class="note">目前沒有可播放的影片或成果格。模型與影片執行角色待確認，R001 契約尚未凍結。方法尚未驗證，作者尚未驗收。這份網頁展示研究流程及階段，之後沿用同一入口加入原片、抽幀與結果。</p>
+<h2>流程圖</h2>
+<p class="muted">01 → 02 → 03 → 04 → 05 → 06；以下均為待執行研究步驟。</p>
+<div class="flow">
+<article class="step"><small>01 · 輸入</small><h3>關鍵幀與動作規格</h3><p>固定角色、相機、方向、相位、地面與 pivot；保留來源 hash、缺陷及接受狀態。</p></article>
+<article class="step"><small>02 · 預檢</small><h3>模型能力與凍結契約</h3><p>確認首尾／中間幀能力、合法導入渠道、模型、角色、保護、預算與停止條件。</p></article>
+<article class="step"><small>03 · 原始結果</small><h3>生成並保留原片</h3><p>每個候選含失敗都保存。先檢查原片肢體、持劍側、腳滑、鏡頭與模糊。</p></article>
+<article class="step"><small>04 · 可追溯抽幀</small><h3>依 PTS 原生解碼</h3><p>每格連到原片與原始時間戳；先不補幀、不轉固定 fps。保存 mask 與定位配方。</p></article>
+<article class="step"><small>05 · 精靈圖輸出</small><h3>選格、去背與動畫</h3><p>按相位選格，另定遊戲曝光時間；固定透明畫布和 pivot，不逐格置中掩蓋滑步。</p></article>
+<article class="step"><small>06 · 驗證與演化</small><h3>逐格、連播與覆核</h3><p>明暗底邊緣、左右肢體、錨點、地面、接縫逐項查；程式、AI 與作者接受分欄。</p></article>
+</div>
+<h2>第一輪 R001：SE，atk01 的 F03 → F05</h2>
+<p>只先測「舉劍蓄力 → 前斬踩步」短片段，觀察加入結束關鍵幀能否改善落點。每組 1 次是提案，目前執行預算 0；沒有成功率。</p>
+<div class="arms"><article class="arm"><h3>A：起始關鍵幀</h3><p>起始圖＋動作文字。其他條件相同。</p></article><article class="arm"><h3>B：起始＋結束關鍵幀</h3><p>同一起始圖、同文字，增加結束影像條件。</p></article></div>
+<p class="muted">兩組必須使用同一後端與模式，且真實工具允許省略結束幀。若必須換模式，先改案，不宣稱單因素比較。每組一次只能探查問題。</p>
+<p><a href="../evidence/experiments/R001/contract.json">查看 R001 草案契約</a> · <a href="../templates/keyframes-manifest.json">關鍵幀紀錄格式</a> · <a href="../templates/frame-manifest.json">逐格與 PTS 格式</a></p>
+<h2>階段與擴展</h2>
+<div class="scroll"><table><thead><tr><th>階段</th><th>狀態</th><th>接下來要證明什麼</th></tr></thead><tbody>
+<tr><td>S0 環境與記錄</td><td>已建立</td><td>初始化只證明資料與入口存在。</td></tr>
+<tr><td>S1 能力與契約</td><td>未開始</td><td>實際模型、角色、輸入與判準可執行。</td></tr>
+<tr><td>S2 短片 A／B</td><td>未開始</td><td>原片、抽幀與修補成本有對照證據。</td></tr>
+<tr><td>S3 單方向完整動作</td><td>未開始</td><td>八個曝光單次播至 F08；非等速逐格、回收及另測站姿銜接。</td></tr>
+<tr><td>S4 八方向 atk01</td><td>未開始</td><td>同相位，逐方向查手別、透視與遮擋。</td></tr>
+<tr><td>S5 其他動作與連招</td><td>未開始</td><td>idle／move／dash／atk02／03／cast／hurt 另測。</td></tr>
+</tbody></table></div>
+<footer>此頁是方法草案的閱讀入口。方法權威：METHOD-V 0.1；實際執行以每輪凍結契約為準。未知品質不算通過；作者尚未驗收。更新日期：2026-11-30。</footer>
+</body></html>

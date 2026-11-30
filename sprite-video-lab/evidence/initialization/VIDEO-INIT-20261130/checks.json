@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "scope": "Lab initialization, not video-method validation",
+  "recorded_at_utc": "2026-11-30T01:55:09.818504+00:00",
+  "base_commit": "50c1f9f9d8739df4aee2704314eaf29a2a9353dd",
+  "commands": [
+    {
+      "command": [
+        "python",
+        "tools/validate_labs.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"issues\": []}",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/devlog_series.py",
+        "--lab",
+        "video",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"topics\": 0, \"images\": 0, \"published\": 0, \"drafts\": 0, \"article_or_image_writes\": 0, \"check\": true, \"changed_projections\": 0}",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/devlog_series.py",
+        "--lab",
+        "layer",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"topics\": 55, \"images\": 330, \"published\": 6, \"drafts\": 49, \"article_or_image_writes\": 0, \"check\": true, \"changed_projections\": 0}",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "tools/qa_multilab.mjs"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\":\"PASS\",\"scope\":\"Independent series headings\",\"results\":[{\"lab\":\"layer\",\"heading\":\"2D 精靈圖研究｜分圖層生成實驗\",\"title\":\"2D 精靈圖研究｜分圖層生成實驗\"},{\"lab\":\"pose\",\"heading\":\"2D 精靈圖研究｜骨架引導整圖實驗\",\"title\":\"2D 精靈圖研究｜骨架引導整圖實驗\"},{\"lab\":\"anatomy\",\"heading\":\"2D 精靈圖研究｜解剖結構與姿勢實驗\",\"title\":\"2D 精靈圖研究｜解剖結構與姿勢實驗\"},{\"lab\":\"video\",\"heading\":\"2D 精靈圖研究｜關鍵幀影片轉精靈圖\",\"title\":\"2D 精靈圖研究｜關鍵幀影片轉精靈圖\"},{\"lab\":\"comparison\",\"heading\":\"2D 精靈圖研究｜方法比較實驗\",\"title\":\"2D 精靈圖研究｜方法比較實驗\"}]}",
+      "stderr": ""
+    }
+  ],
+  "json_parsed": 8,
+  "previous_lab_tracked_changes": [],
+  "initializer_fixture": {
+    "path": "sprite-video-lab/runtime/REPLAY-INIT-1563d8399c794d278b18a894d0738405",
+    "second_run_changed_files": 0,
+    "existing_video_files_preserved": 33
+  },
+  "generation": {
+    "image_calls": 0,
+    "video_calls": 0,
+    "clips": 0,
+    "sprites": 0
+  },
+  "method_validation": "NOT_RUN",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "display": "作者尚未驗收"
+  },
+  "unrun": [
+    "video provider capability preflight",
+    "R001 binding and execution",
+    "decoding and PTS extraction",
+    "background removal",
+    "sprite crop/edge/anatomy/animation checks",
+    "art acceptance"
+  ]
+}

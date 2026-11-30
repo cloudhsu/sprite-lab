@@ -13,6 +13,7 @@ LABS = [
     ('layer', 'sprite-layer-lab', 'L', '分圖層生成實驗', 'EXISTING_EXPERIMENTAL', '分層生成、定位、遮擋與合成'),
     ('pose', 'sprite-pose-lab', 'P', '骨架引導整圖實驗', 'INITIALIZED_NOT_RUN', '骨架／姿勢引導完整人物及動作圖集'),
     ('anatomy', 'sprite-anatomy-lab', 'A', '解剖結構與姿勢實驗', 'INITIALIZED_NOT_RUN', '解剖參考、掌向、左右腳及檢查方法'),
+    ('video', 'sprite-video-lab', 'V', '關鍵幀影片轉精靈圖', 'INITIALIZED_NOT_RUN', '關鍵幀控制影片、依原始時間戳抽幀、去背及精靈圖動畫驗證'),
     ('comparison', 'comparisons', 'C', '方法比較實驗', 'INITIALIZED_NOT_RUN', '固定案例、跨方法比較與統計'),
 ]
 TOPICS = [
@@ -46,6 +47,13 @@ def initialize():
             row['post_metadata_root'] = folder + '/evidence/publications/LAYER-SERIES/posts'
             row['article_layout'] = 'flat-post-files-v1'
             row['publication_register'] = folder + '/evidence/publications/DEVLOG-20261126/publication-status.json'
+        elif lab_id == 'video':
+            row['post_metadata_root'] = folder + '/evidence/publications/VIDEO-SERIES/posts'
+            row['article_layout'] = 'flat-post-files-v1'
+            row['publication_register'] = folder + '/evidence/publications/VIDEO-SERIES/publication-status.json'
+            new_json(row['publication_register'], {'id': 'VIDEO-SERIES-PUBLICATION-REGISTER',
+                     'version': 1, 'authority': 'User-reported publication only; no publication dates or URLs tracked.', 'events': []})
+            new(row['post_metadata_root'] + '/README.md', '# V 系列文章 metadata\n\n目前沒有文章；各篇來源與審查另放此處。\n')
         rows.append(row)
         for leaf, description in {
             'evidence/experiments': '實際實驗：contract、inputs、attempts、raw、checks、reviews、outcome。',
@@ -63,9 +71,9 @@ def initialize():
                      'recorded_at_utc': datetime.now(timezone.utc).isoformat(), 'new_image_calls': 0,
                      'method_validation': 'NOT_RUN', 'authority': '../LAB_GOVERNANCE.md'}, ensure_ascii=False) + '\n')
         new_json(f'{folder}/devlogs/series.json', {'schema_version': 2, 'lab_id': lab_id,
-                 'layout': 'flat-post-files-v1' if lab_id == 'layer' else 'empty-series-v1', 'theme': theme, 'prefix': prefix, 'publication_dates_tracked': False,
+                 'layout': 'flat-post-files-v1' if lab_id in ('layer', 'video') else 'empty-series-v1', 'theme': theme, 'prefix': prefix, 'publication_dates_tracked': False,
                  'post_urls_tracked': False, 'entries': [],
-                 'publication_authority': '../evidence/publications/DEVLOG-20261126/publication-status.json' if lab_id == 'layer' else None,
+                 'publication_authority': '../' + row['publication_register'].removeprefix(folder + '/') if lab_id in ('layer', 'video') else None,
                  'new_entries': []})
         if lab_id == 'layer':
             items = '<p>統一日誌由 tools/devlog_series.py 產生；每篇 TXT 與六張 PNG 同層。</p>'

@@ -141,10 +141,12 @@ def projections(root, lab_id='layer'):
         platforms = '、'.join({'facebook': 'Facebook', 'threads': 'Threads'}.get(p, p) for p in s['published_platforms'])
         published_lines.append(f"| {s['post_id']} | {s['title']} | {'已發布' if s['status'] == 'published' else '草稿'} | {platforms or '—'} |")
     output[logs / '發布紀錄.md'] = '\n'.join(published_lines) + '\n'
-    output[logs / '使用方式.txt'] = ('每篇 Lnnn_主題 資料夾只有發文內容.txt 與六張 PNG，可直接一起選取發文。\n'
+    metadata_path = Path(lab['post_metadata_root']).relative_to(lab['path']).as_posix()
+    refresh_command = 'python tools/devlog_series.py' + ('' if lab_id == 'layer' else ' --lab ' + lab_id)
+    output[logs / '使用方式.txt'] = (f"每篇 {lab['series_prefix']}nnn_主題 資料夾只有發文內容.txt 與六張 PNG，可直接一起選取發文。\n"
         '本系列只用 index.html 瀏覽、搜尋及複製 FB／Threads 文稿。\n'
-        'TXT 是目前文稿來源；來源、審查及製作資料在 evidence/publications/LAYER-SERIES/posts。\n'
-        '更新投影：於倉庫根目錄執行 python tools/devlog_series.py；檢查加 --check。\n'
+        f'TXT 是目前文稿來源；來源、審查及製作資料在 {metadata_path}。\n'
+        f'更新投影：於倉庫根目錄執行 {refresh_command}；檢查加 --check。\n'
         '文圖未修改；已發布的本機格式不表示線上貼文已同步。\n')
     for file, meta in metadata.items():
         output[file] = json.dumps(meta, ensure_ascii=False, indent=2) + '\n'

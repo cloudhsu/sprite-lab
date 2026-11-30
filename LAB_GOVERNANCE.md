@@ -1,6 +1,6 @@
 # Sprite Lab 多系列實驗與日誌規範
 
-文件 ID：SPRITE-LAB-GOV-001｜版本 1.1｜2026-11-27｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
+文件 ID：SPRITE-LAB-GOV-001｜版本 1.2｜2026-11-30｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
 
 本文件管理跨 Lab 分工、命名、來源、日誌與檢視政策。各 Lab 的 METHOD、實驗契約及凍結證據繼續管各自方法；建立目錄不代表方法已驗證。實際目錄與大主題唯一索引為 [lab-registry.json](lab-registry.json)。
 
@@ -10,7 +10,8 @@
 | --- | --- | --- |
 | layer／sprite-layer-lab | 分層生成、定位、遮擋與合成 | L |
 | pose／sprite-pose-lab | 骨架／姿勢導引的完整人物及圖集 | P |
-| anatomy／sprite-anatomy-lab | 解剖參考、掌向、左右腳與檢查方法，服務兩路生成 | A |
+| anatomy／sprite-anatomy-lab | 解剖參考、掌向、左右腳與檢查方法，供各生成方法引用 | A |
+| video／sprite-video-lab | 關鍵幀控制影片、原始時間戳抽幀、去背及 sprite 動畫驗證 | V |
 | comparison／comparisons | 固定案例、跨方法比較與統計 | C |
 
 實驗與文章分別以 `(lab_id, experiment_id)`、`(lab_id, post_id)` 識別。每項資料有一個主要歸屬，跨 Lab 用路徑、版本及 hash 引用；shared 管共用來源和格式，不抄出另一份可漂移的當前規格。
@@ -20,6 +21,8 @@
 每輪在呼叫前凍結 contract、固定與改動因素、角色／姿勢／相機輸入、判準、呼叫預算、重試及停止條件。每步完成、失敗或改案即記 workflow event，連到實際 prompt、原圖、圖層、mask、座標、合成、檢查和回饋。
 
 方法提案、執行、機械檢查、AI 判讀、使用者接受、封存及 Skill 採用分欄。未知或正確遮住不冒充已觀測解剖通過；骨架底圖正確不等於生成的人物正確。固定案例、候選格、產圖呼叫、圖層、獨立 PNG、方向動畫和接受次數分開計。
+
+video 另存實際影片呼叫／原片／失敗、模型可取得資訊、關鍵幀來源與 hash、原始 PTS、解碼幀、mask、選格、定位及遊戲曝光時間。影片順暢不等於 sprite 可用，多個抽幀不當成多次獨立生成成功；修補前後分欄。影片角色與模型未確認時只建立草案，不藉新 Lab 繞過既有保護。詳見 [ADR-003](docs/decisions/ADR-003-video-lab.md)。
 
 凍結 experiments、checkpoints、raw 及歷史 receipt 不覆寫、不因目錄更名批次換字；更正以 amendment 追加。新 Lab 不自動取得產圖執行能力，也不繞過 generation-hold、既有角色會話及輸出目的地保護。
 
@@ -33,9 +36,11 @@
 
 發布狀態只依使用者確認；不追蹤發布時間及貼文連結。01～06 已確認 Facebook、Threads 均已發布。本機統一格式不代表線上貼文已同步，修訂前素材由 Git 及遷移收據可追溯。
 
-layer 的 L001～L033 統一放在 sprite-layer-lab/devlogs，各篇採 Lnnn_主題資料夾。每篇資料夾只放發文內容.txt 與六張 PNG，圖片與文章同層，不設 images 子資料夾。系列只保留 devlogs/index.html 一份閱讀網頁。其他 Lab 日誌仍各自獨立、從 001 起。
+layer 日誌統一放在 sprite-layer-lab/devlogs，各篇採 Lnnn_主題資料夾。其他 Lab 依 registry 前綴各自從 001 起，video 使用 Vnnn。每篇資料夾只放發文內容.txt 與六張 PNG，圖片與文章同層，不設 images 子資料夾。每系列只保留 devlogs/index.html 一份閱讀網頁；篇數由 series.json 與實際素材取得，不在治理文件複製可漂移總數。
 
 series.json 管篇號及路徑；來源、審查與製作 metadata 放 evidence/publications/LAYER-SERIES/posts/Lnnn，不混入發文資料夾。現行刷新工具為根目錄 tools/devlog_series.py，只讀 TXT、PNG 與既有發布 ledger，生成網頁、目錄及狀態投影；不改文圖。舊 20261126-fb-threads 已整合移除，原批次輔助檔以 .snapshot 封存於 evidence，見 [ADR-002](docs/decisions/ADR-002-flat-layer-devlogs.md) 及 [MLAB-002](docs/migrations/MLAB-002/WORKFLOW.md)。歷史證據繼續描述當時路徑。
+
+上述 metadata 路徑為 layer；其他系列依 registry 的 post_metadata_root／publication_register。刷新 video 使用 `python tools/devlog_series.py --lab video`。新系列在有實測發現前維持零文章，不將初始化當成果日誌。
 
 人手 TXT 是目前可複製文案來源。狀態同步不回寫 TXT，不重設作者基準；舊產生器尚未採納的手改須被重建保護攔住。固定 hashtag 沿用使用者稿件，不因套系列主題而改寫正文、作者改字或 hashtags。
 

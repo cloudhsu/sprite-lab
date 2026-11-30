@@ -1,6 +1,6 @@
 # 實際目錄、來源與改名銜接
 
-文件 ID：SPRITE-LAB-MAP-001｜版本 1.4｜2026-11-27｜狀態 CURRENT STRUCTURE｜分類：內部工程｜維護 root。
+文件 ID：SPRITE-LAB-MAP-001｜版本 1.5｜2026-11-30｜狀態 CURRENT STRUCTURE｜分類：內部工程｜維護 root。
 
 ## 主入口與權威
 
@@ -13,20 +13,26 @@
 | 發布確認 | evidence/publications/DEVLOG-20261126/publication-status.json | 發布紀錄.md、manifest、HTML、private metadata；只依使用者確認 |
 | 原始研究 | evidence/experiments/R000～R016、各自 frozen inventory | 不隨日誌搬動或更改；歷史路徑與 hash 保留原意 |
 
-上述 layer 路徑均相對 sprite-layer-lab。每篇只有一份 TXT 和六張 PNG，沒有 images/ 或其他附檔；L001～L033 同層。layer 日誌唯一網頁為 devlogs/index.html。其他 Lab 日誌各自獨立，未執行的系列維持零產圖狀態。
+上述 layer 路徑均相對 sprite-layer-lab。每篇只有一份 TXT 和六張 PNG，沒有 images/ 或其他附檔；各篇同層，實際篇數依 series.json。layer 日誌唯一網頁為 devlogs/index.html。其他 Lab 日誌各自獨立，未執行的系列維持零生成狀態。
 
 ## 工具責任與路徑消費者
 
 - `python tools/devlog_series.py`：先檢查完整輸入，再更新單一閱讀頁、metadata、manifest、CSV、發布表、使用方式及校驗和。`--check` 唯讀檢查是否過期。TXT、PNG 不寫入。
-- `python tools/validate_labs.py`：檢查四系列、共同對照草案及 layer 完整投影；缺圖、重複身分、外部路徑、額外文章目錄會失敗。
+- `python tools/validate_labs.py`：依 registry 檢查全部系列、共同對照草案及已採 flat 格式的完整投影；缺圖、重複身分、外部路徑、額外文章目錄會失敗。
 - `python tools/initialize_labs.py`：只補缺少的初始結構；不再為完成文章補 README、post.json 或 images/。
 - `python tools/devlog_format.py`：檢查當前文章的系列標題；須明確 --apply 才寫文，正文及 hashtags 保留。此次搬移未改任何 TXT。
 - 兩個 publication job 的 `package.py` 與舊 `sync_publication.py`：相容入口，轉呼叫統一刷新，不回寫歷史製作收據，也不重建日期批次或 ZIP。
 - DEVLOG-20261126 的 build/compile/prepare/finalize：歷史一次性初始化器保留程式，但明確拒絕執行；改用統一刷新。舊作者基準與來源仍由 Git 及原收據追溯。
 - DEVLOG-20261127-LAYER/build.py：保留唯讀重查與作者保護函式；--write 已退役，避免逐篇覆寫與更動歷史收據。
 - 兩個 `render-cards.mjs`：產出到同層文章資料夾，覆寫前先備份原 PNG 和 SHA；本次未執行重繪。Node renderer 從 layer 根目錄執行。
-- `node tools/qa_layer_series.mjs <新收據目錄>`：實際瀏覽器檢查全部圖片、複製、搜尋及手機寬度；`qa_multilab.mjs` 檢查四系列標題。舊 qa-package 轉呼叫前者。
+- `node tools/qa_layer_series.mjs <新收據目錄>`：實際瀏覽器檢查全部圖片、複製、搜尋及手機寬度；`qa_multilab.mjs` 依 registry 檢查全部系列標題。舊 qa-package 轉呼叫前者。
 - `tools/repository_audit.py`：由 registry／series 動態取篇數，核對實驗凍結檔、日誌 hash 與納管位元組；不是美術驗收。
+
+## Video Lab（2026-11-30 新增）
+
+`sprite-video-lab` 管關鍵幀控制影片與原始 PTS 抽幀，入口為 00_START_HERE.md、METHOD.md、EXPERIMENT_PLAN.md。R001 只是未凍結首幀／首尾幀對照，沒有生成；templates 保存關鍵幀與逐格契約。初始化過程、檢查及 Astra 意見在 evidence/initialization/VIDEO-INIT-20261130。組織決策見 [ADR-003](decisions/ADR-003-video-lab.md)。
+
+研究閱讀頁是 viewer/index.html，服務 127.0.0.1:8766 且僅暴露本 Lab；不影響 layer 8765。獨立日誌 devlogs/index.html 沿用 `tools/devlog_series.py --lab video` 產生，V 系列從 001 起、目前零篇。metadata 與發布 ledger 在 evidence/publications/VIDEO-SERIES，路徑權威為 registry。共用產生器依系列產生使用說明，layer 文圖及原投影不變。下面各 R 輪段落仍是當時歷史紀錄，非目前總數。
 
 ## 遷移與恢復
 
