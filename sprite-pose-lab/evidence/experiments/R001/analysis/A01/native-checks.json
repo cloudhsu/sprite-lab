@@ -1,0 +1,147 @@
+{
+  "scope": "Native whole-image mechanical checks; no anatomy or art acceptance inferred",
+  "recorded_at_utc": "2026-11-30T06:39:18.393288+00:00",
+  "checker": {
+    "path": "D:\\Cloud\\cloudbox-skills\\.agents\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+    "sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8"
+  },
+  "operator_sha256": "95e352ed9664f102a60006406f1f61660139b2f864e00d63c692f6adef684990",
+  "arms": [
+    {
+      "arm": "A",
+      "state": "RAW_RETURNED",
+      "raw": "attempts/POSE-R001-SE-F05-A-A01/raw.png",
+      "raw_sha256": "34334e40bbb9129a82a86dd3aa95268cd3db70641c7ecc463b3b1a7fe2cb0a4f",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "native_mode": "RGBA",
+      "requested_canvas_check": "MATCH",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixel_count": 1504464,
+      "semi_alpha_pixel_count": 67362,
+      "bbox_alpha_gt16": [
+        493,
+        531,
+        1049,
+        1031
+      ],
+      "previews": {
+        "light": {
+          "path": "analysis/A01/A-light.png",
+          "sha256": "acdf30e3182537add6f7706bb8823bf413d65d35311a1188f2b61ec7babd065a"
+        },
+        "dark": {
+          "path": "analysis/A01/A-dark.png",
+          "sha256": "d60936eb6a197fbf52d0a617c4ea16954fc0376acdbe276a00122e152b57773a"
+        }
+      },
+      "shared_checks": [
+        {
+          "mode": "edge-clip",
+          "exit_code": 0,
+          "classification": "NO_FLAG_IN_THIS_CHECK",
+          "stdout": "analysis/A01/A-edge-clip.stdout.log",
+          "stderr": "analysis/A01/A-edge-clip.stderr.log"
+        },
+        {
+          "mode": "stray-fragment",
+          "exit_code": 0,
+          "classification": "NO_FLAG_IN_THIS_CHECK",
+          "stdout": "analysis/A01/A-stray-fragment.stdout.log",
+          "stderr": "analysis/A01/A-stray-fragment.stderr.log"
+        },
+        {
+          "mode": "matte-residue",
+          "exit_code": 0,
+          "classification": "NO_FLAG_IN_THIS_CHECK",
+          "stdout": "analysis/A01/A-matte-residue.stdout.log",
+          "stderr": "analysis/A01/A-matte-residue.stderr.log"
+        },
+        {
+          "mode": "edge-fringe",
+          "exit_code": 1,
+          "classification": "FLAG_OR_TOOL_ERROR_REQUIRES_REVIEW",
+          "stdout": "analysis/A01/A-edge-fringe.stdout.log",
+          "stderr": "analysis/A01/A-edge-fringe.stderr.log"
+        }
+      ],
+      "raw_bytes_unchanged": true,
+      "anatomy": "PENDING_INDEPENDENT_AI_REVIEW",
+      "owner_review": "NOT_REVIEWED"
+    },
+    {
+      "arm": "B",
+      "state": "RAW_RETURNED",
+      "raw": "attempts/POSE-R001-SE-F05-B-A01/raw.png",
+      "raw_sha256": "1afdf5c00215779646785b6b93628236ccd71018c417eb838c42a70e7b283c71",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "native_mode": "RGBA",
+      "requested_canvas_check": "MATCH",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixel_count": 1507446,
+      "semi_alpha_pixel_count": 64955,
+      "bbox_alpha_gt16": [
+        515,
+        545,
+        1029,
+        1033
+      ],
+      "previews": {
+        "light": {
+          "path": "analysis/A01/B-light.png",
+          "sha256": "de9252ec9264b7b3b865e8f0b7f4e8f4d8fe18f7db4cde5ad07c6cd323b62328"
+        },
+        "dark": {
+          "path": "analysis/A01/B-dark.png",
+          "sha256": "ae31260902a7272a0bb800424b3e36ba9f1e17b4be258316285be03de2d6f635"
+        }
+      },
+      "shared_checks": [
+        {
+          "mode": "edge-clip",
+          "exit_code": 0,
+          "classification": "NO_FLAG_IN_THIS_CHECK",
+          "stdout": "analysis/A01/B-edge-clip.stdout.log",
+          "stderr": "analysis/A01/B-edge-clip.stderr.log"
+        },
+        {
+          "mode": "stray-fragment",
+          "exit_code": 0,
+          "classification": "NO_FLAG_IN_THIS_CHECK",
+          "stdout": "analysis/A01/B-stray-fragment.stdout.log",
+          "stderr": "analysis/A01/B-stray-fragment.stderr.log"
+        },
+        {
+          "mode": "matte-residue",
+          "exit_code": 0,
+          "classification": "NO_FLAG_IN_THIS_CHECK",
+          "stdout": "analysis/A01/B-matte-residue.stdout.log",
+          "stderr": "analysis/A01/B-matte-residue.stderr.log"
+        },
+        {
+          "mode": "edge-fringe",
+          "exit_code": 1,
+          "classification": "FLAG_OR_TOOL_ERROR_REQUIRES_REVIEW",
+          "stdout": "analysis/A01/B-edge-fringe.stdout.log",
+          "stderr": "analysis/A01/B-edge-fringe.stderr.log"
+        }
+      ],
+      "raw_bytes_unchanged": true,
+      "anatomy": "PENDING_INDEPENDENT_AI_REVIEW",
+      "owner_review": "NOT_REVIEWED"
+    }
+  ],
+  "image_calls_in_this_script": 0,
+  "note": "Background composites are display-only. No generated sprite translation, scale, repaint, alpha change or cropping was applied."
+}

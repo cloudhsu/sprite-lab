@@ -1,6 +1,6 @@
 # 實際目錄、來源與改名銜接
 
-文件 ID：SPRITE-LAB-MAP-001｜版本 1.5｜2026-11-30｜狀態 CURRENT STRUCTURE｜分類：內部工程｜維護 root。
+文件 ID：SPRITE-LAB-MAP-001｜版本 1.6｜2026-11-30｜狀態 CURRENT STRUCTURE｜分類：內部工程｜維護 root。
 
 ## 主入口與權威
 
@@ -27,6 +27,12 @@
 - 兩個 `render-cards.mjs`：產出到同層文章資料夾，覆寫前先備份原 PNG 和 SHA；本次未執行重繪。Node renderer 從 layer 根目錄執行。
 - `node tools/qa_layer_series.mjs <新收據目錄>`：實際瀏覽器檢查全部圖片、複製、搜尋及手機寬度；`qa_multilab.mjs` 依 registry 檢查全部系列標題。舊 qa-package 轉呼叫前者。
 - `tools/repository_audit.py`：由 registry／series 動態取篇數，核對實驗凍結檔、日誌 hash 與納管位元組；不是美術驗收。
+
+## Pose Lab（2026-11-30 開始研究）
+
+`sprite-pose-lab` 的 R001 在同一 SE/F05 比較骨架與骨架加體積圖，兩組均生成完整人物；不是跨 Lab 的 CMP001。現行方法／計畫為 METHOD-P／PLAN-P，實際原圖、prompt、參考 hash、preflight、失敗與覆核保存在 evidence/experiments/R001。原 Luna／Astra 繼續沿用；兩個 pose-only allowance 使用後關閉並逐位元恢復父 hold，layer 研究仍暫緩。
+
+viewer/index.html 配同一 catalog.json，8767 只服務 pose Lab。日誌採 flat-post-files-v1，由 `tools/devlog_series.py --lab pose` 刷新單一 reader；P001 起編，發布 ledger／metadata 在 evidence/publications/POSE-SERIES。舊空系列的 series.json 與 index.html 位元組留在該處 initialization-before，不回寫為曾有研究成果。P001 的文章／六圖生成器是 evidence/publications/POSE-R001-P001/build.py，真實原圖與固定展示裁窗另列，不用產圖模型假造證據。
 
 ## Video Lab（2026-11-30 新增）
 

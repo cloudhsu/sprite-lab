@@ -1,0 +1,49 @@
+{
+  "lab_id": "pose",
+  "status": "R001：兩組均完成原始回圖，但空手臂皆偏離目標相位，保留對照、未採用。作者尚未驗收。",
+  "overlay": "../evidence/experiments/R001/guides/common-overlay.png",
+  "arms": [
+    {
+      "arm": "A",
+      "guide": "../evidence/experiments/R001/guides/A-skeleton.png",
+      "raw": "../evidence/experiments/R001/attempts/POSE-R001-SE-F05-A-A01/raw.png",
+      "note": "原生1254x1254 RGBA。空手臂下垂，與導引的屈肘前伸不同；未達本格姿勢採用條件。手別／掌向／左右鞋／承重未知；殘邊旗標已逐張覆核，細色點待查。"
+    },
+    {
+      "arm": "B",
+      "guide": "../evidence/experiments/R001/guides/B-skeleton-volume.png",
+      "raw": "../evidence/experiments/R001/attempts/POSE-R001-SE-F05-B-A01/raw.png",
+      "note": "原生1254x1254 RGBA。空手臂下垂，與導引的屈肘前伸不同；未達本格姿勢採用條件。手別／掌向／左右鞋／承重未知；殘邊旗標已逐張覆核，細色點待查。"
+    }
+  ],
+  "summary": [
+    [
+      "實際生成",
+      "2次呼叫／2張完整人物／0重試"
+    ],
+    [
+      "程式問題影像",
+      "2／2張有edge-fringe旗標（非解剖判定）"
+    ],
+    [
+      "AI姿勢缺陷影像",
+      "2／2張：空手臂皆偏離F05目標"
+    ],
+    [
+      "可見刀尖代理距離",
+      "A約34.65px；B約14.00px，估點半徑各±2px；只限這一對"
+    ],
+    [
+      "本輪處置",
+      "兩張保留研究對照，均未採用；原圖不修補"
+    ],
+    [
+      "人物美術",
+      "作者尚未驗收；0次使用者審閱"
+    ],
+    [
+      "下一步",
+      "另凍結空手臂上下文小對照，不先擴完整動畫"
+    ]
+  ]
+}

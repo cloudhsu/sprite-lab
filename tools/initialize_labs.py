@@ -47,13 +47,14 @@ def initialize():
             row['post_metadata_root'] = folder + '/evidence/publications/LAYER-SERIES/posts'
             row['article_layout'] = 'flat-post-files-v1'
             row['publication_register'] = folder + '/evidence/publications/DEVLOG-20261126/publication-status.json'
-        elif lab_id == 'video':
-            row['post_metadata_root'] = folder + '/evidence/publications/VIDEO-SERIES/posts'
+        elif lab_id in ('video', 'pose'):
+            series_id = lab_id.upper() + '-SERIES'
+            row['post_metadata_root'] = folder + '/evidence/publications/' + series_id + '/posts'
             row['article_layout'] = 'flat-post-files-v1'
-            row['publication_register'] = folder + '/evidence/publications/VIDEO-SERIES/publication-status.json'
-            new_json(row['publication_register'], {'id': 'VIDEO-SERIES-PUBLICATION-REGISTER',
+            row['publication_register'] = folder + '/evidence/publications/' + series_id + '/publication-status.json'
+            new_json(row['publication_register'], {'id': series_id + '-PUBLICATION-REGISTER',
                      'version': 1, 'authority': 'User-reported publication only; no publication dates or URLs tracked.', 'events': []})
-            new(row['post_metadata_root'] + '/README.md', '# V 系列文章 metadata\n\n目前沒有文章；各篇來源與審查另放此處。\n')
+            new(row['post_metadata_root'] + '/README.md', f'# {prefix} 系列文章 metadata\n\n各篇來源與審查另放此處，實際文章依 series.json。\n')
         rows.append(row)
         for leaf, description in {
             'evidence/experiments': '實際實驗：contract、inputs、attempts、raw、checks、reviews、outcome。',
@@ -71,9 +72,9 @@ def initialize():
                      'recorded_at_utc': datetime.now(timezone.utc).isoformat(), 'new_image_calls': 0,
                      'method_validation': 'NOT_RUN', 'authority': '../LAB_GOVERNANCE.md'}, ensure_ascii=False) + '\n')
         new_json(f'{folder}/devlogs/series.json', {'schema_version': 2, 'lab_id': lab_id,
-                 'layout': 'flat-post-files-v1' if lab_id in ('layer', 'video') else 'empty-series-v1', 'theme': theme, 'prefix': prefix, 'publication_dates_tracked': False,
+                 'layout': 'flat-post-files-v1' if lab_id in ('layer', 'video', 'pose') else 'empty-series-v1', 'theme': theme, 'prefix': prefix, 'publication_dates_tracked': False,
                  'post_urls_tracked': False, 'entries': [],
-                 'publication_authority': '../' + row['publication_register'].removeprefix(folder + '/') if lab_id in ('layer', 'video') else None,
+                 'publication_authority': '../' + row['publication_register'].removeprefix(folder + '/') if lab_id in ('layer', 'video', 'pose') else None,
                  'new_entries': []})
         if lab_id == 'layer':
             items = '<p>統一日誌由 tools/devlog_series.py 產生；每篇 TXT 與六張 PNG 同層。</p>'

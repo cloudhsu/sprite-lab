@@ -1,0 +1,54 @@
+{
+  "job_id": "POSE-R001-SE-F05-B-A01",
+  "actual_tool_packet": {
+    "prompt": "Anatomical RIGHT holds the single sword; anatomical LEFT is empty. Generate ONE complete white-haired adult swordsman sprite, not separate components or a sheet.\nReference 1 supplies identity, clothing, materials and 2D line/cel-shading style ONLY. Its standing pose is NOT the target. Reference 2 supplies the entire target pose, orthographic camera, proportions and fixed-canvas placement. Red marks anatomical RIGHT, blue LEFT, gold sword. These are technical annotations, never output content. The skeleton is X-ray: naturally hidden parts must remain hidden in the finished character.\nSame silver-white short layered hair, navy short coat with pale-gray trim, gray shoulder armor and forearm bracers, brown belt, dark trousers and rounded dark leather boots. Finished 2D clean dark line art and two-step cel shading; no 3D block surfaces.\nSE front three-quarter view, facing screen-right and viewer, orthographic camera pitched down 30 degrees. F05 of an overhead sword practice movement: LEFT leg leads a planted forward lunge, RIGHT leg supports behind; torso leans/turns with the RIGHT arm following the target shoulder/elbow chain and grip point. The R grip proxy marks the centre of the grasp, NOT the wrist cuff or wrist bone. Keep target sword foreshortening and one straight blade-hilt axis; no lengthening to compensate projection. LEFT arm follows its target chain with a relaxed empty LEFT hand, natural thumb opposition, neutral wrist and no extra forearm twist. Do not mirror a right palm onto it or expose a hidden palm by twisting the wrist. Preserve distinct left/right boots and continuous shoulder/sleeve joins.\nExactly one square transparent RGBA character image. Match the full reference-2 coordinate frame; do not crop, recenter, enlarge, flip or independently rescale the figure to fill the canvas. Requested canvas 1254x1254; returned dimensions will be measured. Full silhouette and sword stay in view. The green pivot is a coordinate reference, not a command to force both shoes onto a horizontal line. No text, colored bones, guide pixels, grid, ground line, shadow, motion trail, special effect, extra weapon, duplicate hand, reference panel or background in the output. Only one candidate; no alternate or cleaned copy.",
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R001\\inputs\\identity.png",
+      "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R001\\guides\\B-skeleton-volume.png"
+    ]
+  },
+  "actual_submitted_prompt": "Anatomical RIGHT holds the single sword; anatomical LEFT is empty. Generate ONE complete white-haired adult swordsman sprite, not separate components or a sheet.\nReference 1 supplies identity, clothing, materials and 2D line/cel-shading style ONLY. Its standing pose is NOT the target. Reference 2 supplies the entire target pose, orthographic camera, proportions and fixed-canvas placement. Red marks anatomical RIGHT, blue LEFT, gold sword. These are technical annotations, never output content. The skeleton is X-ray: naturally hidden parts must remain hidden in the finished character.\nSame silver-white short layered hair, navy short coat with pale-gray trim, gray shoulder armor and forearm bracers, brown belt, dark trousers and rounded dark leather boots. Finished 2D clean dark line art and two-step cel shading; no 3D block surfaces.\nSE front three-quarter view, facing screen-right and viewer, orthographic camera pitched down 30 degrees. F05 of an overhead sword practice movement: LEFT leg leads a planted forward lunge, RIGHT leg supports behind; torso leans/turns with the RIGHT arm following the target shoulder/elbow chain and grip point. The R grip proxy marks the centre of the grasp, NOT the wrist cuff or wrist bone. Keep target sword foreshortening and one straight blade-hilt axis; no lengthening to compensate projection. LEFT arm follows its target chain with a relaxed empty LEFT hand, natural thumb opposition, neutral wrist and no extra forearm twist. Do not mirror a right palm onto it or expose a hidden palm by twisting the wrist. Preserve distinct left/right boots and continuous shoulder/sleeve joins.\nExactly one square transparent RGBA character image. Match the full reference-2 coordinate frame; do not crop, recenter, enlarge, flip or independently rescale the figure to fill the canvas. Requested canvas 1254x1254; returned dimensions will be measured. Full silhouette and sword stay in view. The green pivot is a coordinate reference, not a command to force both shoes onto a horizontal line. No text, colored bones, guide pixels, grid, ground line, shadow, motion trail, special effect, extra weapon, duplicate hand, reference panel or background in the output. Only one candidate; no alternate or cleaned copy.",
+  "ordered_reference_paths": [
+    "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R001\\inputs\\identity.png",
+    "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R001\\guides\\B-skeleton-volume.png"
+  ],
+  "transparent_background_requested": true,
+  "tool_call_identity": {
+    "tool": "image_gen.imagegen",
+    "wrapper": "evidence/experiments/R001/attempts/POSE-R001-SE-F05-B-A01/function-call.js",
+    "call_specific_output_hint": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-42467155-f55e-46c1-909b-81d953014f6d.png",
+    "result_keys": [
+      "image_url",
+      "output_hint"
+    ],
+    "actual_image_call_count": 1
+  },
+  "raw_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-42467155-f55e-46c1-909b-81d953014f6d.png",
+  "raw_destination": "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R001\\attempts\\POSE-R001-SE-F05-B-A01\\raw.png",
+  "source_sha256": "1afdf5c00215779646785b6b93628236ccd71018c417eb838c42a70e7b283c71",
+  "raw_sha256": "1afdf5c00215779646785b6b93628236ccd71018c417eb838c42a70e7b283c71",
+  "byte_copy_identical": true,
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alpha": {
+    "present": true,
+    "extrema": [
+      0,
+      255
+    ],
+    "transparent_pixels_exist": true
+  },
+  "model": {
+    "requested_model": "gpt-6-luna",
+    "provider_returned_model": "UNKNOWN",
+    "backing_image_model": "UNKNOWN"
+  },
+  "limits": [
+    "No provider-returned or exact backing image model was exposed in the tool result.",
+    "Dimensions and alpha extrema were read from the exact copied artifact."
+  ]
+}

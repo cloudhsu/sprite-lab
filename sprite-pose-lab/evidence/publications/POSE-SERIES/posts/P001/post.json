@@ -1,0 +1,135 @@
+{
+  "post_id": "P001",
+  "number": 1,
+  "title": "骨架給了姿勢，空手卻自己垂下來",
+  "folder": "devlogs/P001_骨架給了姿勢_空手卻自己垂下來",
+  "status": "draft",
+  "series_theme": "2D 精靈圖研究｜骨架引導整圖實驗",
+  "source_record": "evidence/publications/POSE-R001-P001/story.json",
+  "sources": [
+    {
+      "path": "evidence/experiments/R001/outcome.json",
+      "sha256": "02d7bac86d02945b4c4a08da64c90a27b14508c92ff4d2779143d8e406b8063c"
+    },
+    {
+      "path": "evidence/experiments/R001/reviews/astra-results.md",
+      "sha256": "9d0b4ec7cdb1ba18b4b3dd453386667c3eb66559051ecb89c78b11b9b9cd511d"
+    },
+    {
+      "path": "evidence/experiments/R001/reviews/astra-design-review.md",
+      "sha256": "312b5daae43c7bb5cfbe8cee71c4c96e697fb8f10a1999ebb96942cb3408dfb3"
+    },
+    {
+      "path": "evidence/experiments/R001/analysis/A01/native-checks.json",
+      "sha256": "59a0daa0cde141073d0ac0749ecccc5528feb1d340156fd1653ca6c0153285f3"
+    },
+    {
+      "path": "evidence/experiments/R001/analysis/A01/proxy-residuals.json",
+      "sha256": "f5b4760c53e106d8afae96e32b17ae107715a6e89552c743fb7211131d7ff19b"
+    },
+    {
+      "path": "evidence/experiments/R001/checks/allowance-close.json",
+      "sha256": "32c1281a631879df4a3e82dbca82777ddf0fbbffb3e4c8447d88845a8a1d6b84"
+    },
+    {
+      "path": "evidence/experiments/R001/checks/guide-build.json",
+      "sha256": "702d32539df838906d36311daf69daec5e86cea1a496dc8ad7a19ad272412a9c"
+    },
+    {
+      "path": "evidence/experiments/R001/contract.json",
+      "sha256": "2fe88dbd104edcdf8bb20fc44906ab31a0bb2313c05e55db1c7f5dae77430d97"
+    },
+    {
+      "path": "evidence/experiments/R001/attempts/POSE-R001-SE-F05-A-A01/raw.png",
+      "sha256": "34334e40bbb9129a82a86dd3aa95268cd3db70641c7ecc463b3b1a7fe2cb0a4f"
+    },
+    {
+      "path": "evidence/experiments/R001/attempts/POSE-R001-SE-F05-B-A01/raw.png",
+      "sha256": "1afdf5c00215779646785b6b93628236ccd71018c417eb838c42a70e7b283c71"
+    },
+    {
+      "path": "evidence/experiments/R001/guides/A-skeleton.png",
+      "sha256": "efbf36d7276e555f811993484c4209bf9e165dc6488c9f767203f692b39b5375"
+    },
+    {
+      "path": "evidence/experiments/R001/guides/B-skeleton-volume.png",
+      "sha256": "936a7cdb3cae8430c8680740c5836baf6b64422f35421d26834672d4ac9b3e32"
+    },
+    {
+      "path": "evidence/experiments/R001/guides/common-overlay.png",
+      "sha256": "2bf636bf384e5fb1d6afb1927e12129d832e1141741b6b4d838eccea1688f96c"
+    },
+    {
+      "path": "evidence/experiments/R001/analysis/FLAG-REVIEW-A01/hands-fixed-window.png",
+      "sha256": "30efeab705e87ef8b86ba42306902983d4d68b8bbb8e79fb583f2babc73d7842"
+    },
+    {
+      "path": "evidence/experiments/R001/analysis/A01/A-light.png",
+      "sha256": "acdf30e3182537add6f7706bb8823bf413d65d35311a1188f2b61ec7babd065a"
+    },
+    {
+      "path": "evidence/experiments/R001/analysis/A01/A-dark.png",
+      "sha256": "d60936eb6a197fbf52d0a617c4ea16954fc0376acdbe276a00122e152b57773a"
+    },
+    {
+      "path": "evidence/experiments/R001/analysis/A01/B-light.png",
+      "sha256": "de9252ec9264b7b3b865e8f0b7f4e8f4d8fe18f7db4cde5ad07c6cd323b62328"
+    },
+    {
+      "path": "evidence/experiments/R001/analysis/A01/B-dark.png",
+      "sha256": "ae31260902a7272a0bb800424b3e36ba9f1e17b4be258316285be03de2d6f635"
+    }
+  ],
+  "review_state": "ASTRA_REVIEWED_LOCAL_DRAFT",
+  "published_platforms": [],
+  "facebook": "【2D 精靈圖研究｜骨架引導整圖實驗】\n\n骨架給了姿勢，空手卻自己垂下來\n\n分圖層研究先休息，這次換個做法：不分開產手臂和身體，直接讓模型照著骨架，畫出一整個人物。\n\n先選一格主斬弓步，把角色外觀、相機和位置固定。A組給骨架，B組給同一骨架，再加上原姿勢的三維體積圖。兩組文字相同，各產一張；這輪由Codex整理來源與程式，Astra預審和看結果，Luna沿原會話產圖。\n\n還沒開始生成，Astra先抓到一個量測問題。來源裡有個叫Rwrist的點，看名字像手腕，實際上卻是劍柄上的握點代理。如果拿回圖的護腕口去比，就會把兩種不同位置當成同一點。\n\n所以先把握點和腕口分開，兩組同步整理重疊的標字。回圖看不到的握點、踝骨，或被拳頭遮住的柄軸，都先留著不判定，不拿骨架上的答案填回去。\n\n兩次都收到1254×1254的透明完整人物。白髮、短衣、銀灰甲和前跨弓步都能辨認，肩袖也沒有看見斷開。這讓整人生成有了能直接看的起點，但最關鍵的偏差出現在空手臂。\n\n導引要的是屈肘、前臂往前，手靠近持劍手後方。兩張人物卻都把空手往下放，露在接近腰的位置。B加了體積圖，仍沒有保住這條手臂的原姿勢。人物看起來合理，和照著目標動作畫對，是兩件要分開檢查的事。\n\nB的刀尖在這一對裡較接近目標；但每組只有一張，不能說加體積就一定比較準。兩張都有殘邊程式旗標，Astra逐張看明、暗和飽和底色，沒有辨出連續灰白暈，原生預覽仍有細色點待查。手別、掌向、左右鞋和實際承重，也沒有足夠證據認證。\n\n這輪沒有把圖平移、縮放或重畫來湊骨架。兩張原圖都保留，因為空手臂偏離相位，先不採用，也還沒有進入八格動畫，我還沒驗收人物美術。\n\n下一輪先縮小問題：固定同一個全身目標，只增加同相機、同姿勢的完整空手臂局部參考，看看它是否仍會被改成下垂。先弄清楚模型漏掉哪一條動作要求，再決定要不要擴整段。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜骨架引導整圖實驗】\n\n骨架給了姿勢，空手卻自己垂下來\n\n分圖層先休息，改試照骨架直接產完整人物。A給骨架，B加同姿勢體積，其他文字與外觀參考相同。Codex整理來源和程式，Astra預審與覆核，Luna各產一張。兩次都有透明回圖，但這只是單格小對照。",
+    "2/3 預審先發現：資料裡叫Rwrist的點，實際是握點代理，不能拿護腕口去比。兩組同步修正標註後才產圖。\n\n結果兩張都保住可讀的前跨弓步，卻把本應屈肘前伸的空手放到接近腰高。B加了體積圖，仍沒消除這個共同姿勢偏差。",
+    "3/3 B的刀尖在這一對較接近目標，但每組一張，不能推成一般成功率。兩張都有殘邊旗標，細色點來源仍待查；手別、掌向和左右鞋也未認證。\n\n兩張原圖未修補、先不採用，還沒進八格動畫，我還沒驗收。下一輪固定全身目標，只增加同相機空手臂局部參考再試。 #精靈圖"
+  ],
+  "publication_evidence": null,
+  "counts": {
+    "facebook_characters": 832,
+    "threads_characters": [
+      139,
+      108,
+      126
+    ]
+  },
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "44001b51d3bbb0688f124b086bfc2e0be85b18cacb815263528f293adbc86ca5"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "d6373078d40d5a58d6f203796a702595da0f4871b4075f9b53554c8a9f54c22b"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "288eba09124e35207aee36c8cbdf3f9339832d6d3c35df7ead1c5c82bf1133ff"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "46cce395aff8f58e1a11292e9ce2c640ccdeca0bfe3febb9f52ec30ef4e65927"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "b25814df55b92c3c237248dbd11aeccb0b13d6212ee511bd05a460346601d810"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "1a5ca4789f3ee32c820e32561d3b3c80f33346cc0801bc0ea0418fc6556b2035"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab pose",
+  "review_record": "evidence/publications/POSE-R001-P001/review-A02.md",
+  "owner_art_review": "NOT_REVIEWED"
+}

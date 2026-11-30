@@ -1,0 +1,91 @@
+{
+  "lab_id": "pose",
+  "experiment_id": "R001",
+  "status": "COMPLETED_DIAGNOSTIC_NOT_ADOPTED",
+  "recorded_at_utc": "2026-11-30T06:46:10.602830+00:00",
+  "counts": {
+    "image_calls": 2,
+    "tool_calls_with_raw": 2,
+    "tool_failures_or_no_image": 0,
+    "raw_images": 2,
+    "complete_character_candidates": 2,
+    "automatic_retries": 0,
+    "art_repair_operations": 0,
+    "exported_diagnostic_sprites": 2,
+    "exported_animations": 0,
+    "program_flagged_images": 2,
+    "shared_checker_invocations": 8,
+    "ai_reviewed_images": 2,
+    "ai_pose_defect_images": 2,
+    "ai_same_name_proxy_warning_images": 1,
+    "owner_reviewed_images": 0,
+    "owner_accepted_images": 0,
+    "new_devlog_posts_at_outcome": 0
+  },
+  "count_definitions": {
+    "program_flagged_images": "Unique raw images with any shared-checker flag, 2/2; not an anatomy diagnosis",
+    "ai_pose_defect_images": "Each raw has visible empty-arm phase deviation, 2/2; not a user rejection",
+    "ai_same_name_proxy_warning_images": "Computed from AI observed points, not an independent automatic detector; A tip only",
+    "owner_accepted_images": "No owner review occurred; zero is not two owner rejections",
+    "raw_images": "One original whole-character return per one call; previews and exports do not add candidates"
+  },
+  "arms": [
+    {
+      "arm": "A",
+      "raw": "attempts/POSE-R001-SE-F05-A-A01/raw.png",
+      "raw_sha256": "34334e40bbb9129a82a86dd3aa95268cd3db70641c7ecc463b3b1a7fe2cb0a4f",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "pose_disposition": "NOT_ADOPTED_EMPTY_ARM_PHASE_DEVIATION",
+      "edge_disposition": "SHARED_FLAG_VISUALLY_REVIEWED_RESIDUAL_COLORED_POINTS_UNRESOLVED",
+      "weapon_hand_identity": "UNKNOWN",
+      "empty_hand_identity_and_palm": "UNKNOWN",
+      "left_right_boot_identity": "UNKNOWN",
+      "weight_bearing": "UNKNOWN",
+      "sword_axis": "UNKNOWN_INSUFFICIENT_OBSERVABLE_HANDLE_LENGTH"
+    },
+    {
+      "arm": "B",
+      "raw": "attempts/POSE-R001-SE-F05-B-A01/raw.png",
+      "raw_sha256": "1afdf5c00215779646785b6b93628236ccd71018c417eb838c42a70e7b283c71",
+      "native_size": [
+        1254,
+        1254
+      ],
+      "pose_disposition": "NOT_ADOPTED_EMPTY_ARM_PHASE_DEVIATION",
+      "edge_disposition": "SHARED_FLAG_VISUALLY_REVIEWED_RESIDUAL_COLORED_POINTS_UNRESOLVED",
+      "weapon_hand_identity": "UNKNOWN",
+      "empty_hand_identity_and_palm": "UNKNOWN",
+      "left_right_boot_identity": "UNKNOWN",
+      "weight_bearing": "UNKNOWN",
+      "sword_axis": "UNKNOWN_INSUFFICIENT_OBSERVABLE_HANDLE_LENGTH"
+    }
+  ],
+  "observed_findings": [
+    "Both images retain recognizable forward lunge and provisional identity, with continuous visible shoulder/sleeve connections.",
+    "Both replace the intended bent/forward empty forearm with a lowered visible hand; neither meets this F05 pose criterion.",
+    "B tip is closer to target in this pair: 14.0005px versus A 34.6494px, based on independently AI-estimated visible tip with +/-2px observation radius.",
+    "Both have edge-fringe flags; no continuous matte halo was identified in reviewed backgrounds, but colored residual pixels remain unresolved."
+  ],
+  "limits": [
+    "n=1 per arm; no general success-rate or causal depth-only claim",
+    "Skeleton/volume guides are experimental geometry, not accepted anatomy",
+    "Both same persistent Luna session; no technically proven blindness",
+    "No complete sequence or eight-direction animation in this round",
+    "No matched generated layer arm; no layer-versus-pose efficiency result",
+    "Repair/checking labor and cost not fully timed; do not invent savings"
+  ],
+  "success_rate_inference": null,
+  "method_improvement": "Separate same-name grip proxy from visible wrist-cuff observation; preserve UNKNOWN before measuring. Keep native whole-character raw instead of repairing to fit guide.",
+  "next_experiment_proposal": "Isolate same-camera empty-arm detail context while keeping full-body target unchanged; freeze a new contract and budget. Do not expand eight frames while common phase deviation remains.",
+  "control_close": "checks/allowance-close.json",
+  "ai_review": "reviews/astra-results.md",
+  "mechanical_checks": "analysis/A01/native-checks.json",
+  "proxy_measurements": "analysis/A01/proxy-residuals.json",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "display": "作者尚未驗收"
+  }
+}

@@ -1,7 +1,17 @@
 # 2D 精靈圖研究｜骨架引導整圖實驗
 
-狀態：INITIALIZED_NOT_RUN。用途：骨架／姿勢引導完整人物及動作圖集。
+文件 ID：POSE-ENTRY-001｜版本 0.3｜2026-11-30｜狀態 R001_COMPLETED_NOT_ADOPTED｜分類：內部研究｜維護 root｜美術接受：使用者。
+
+用途：骨架／姿勢引導完整人物及動作圖集。R001 已完成同一 SE/F05 的骨架／骨架加體積完整人物對照：原Luna各1次，共2張透明原圖；原Astra指出兩張都把空手臂改成下垂，均未採用。B刀尖只在這一對較接近目標。原圖、兩張殘邊旗標、未知手別／鞋別與實際收據都保留。
 
 [方法](METHOD.md) · [實驗計畫](EXPERIMENT_PLAN.md) · [本系列日誌](devlogs/index.html) · [共用規範](../LAB_GOVERNANCE.md)
 
-目前只有初始結構，尚無新產圖、正式檢查或方法成功率。
+[同一研究檢視頁](http://127.0.0.1:8767/viewer/) · [R001契約](evidence/experiments/R001/contract.json) · [每步紀錄](evidence/experiments/R001/WORKFLOW.md)
+
+[統計](evidence/experiments/R001/STATISTICS.md) · [結果與下一步](evidence/experiments/R001/ASSESSMENT.md) · [可讀流程網頁](viewer/workflows.html) · [P001草稿](devlogs/index.html)
+
+[首輪交付與新目錄重播](evidence/deliveries/POSE-R001-20261130/README.md)：R001已凍結111檔，保留兩張原圖、失敗、檢查與版本演化；兩張診斷候選逐位元重播相符。
+
+本輪只有兩個單格，不宣稱一般成功率或八方向動畫。未知／被遮部位不算通過；作者尚未驗收。P001已有一份FB／Threads文稿與六張同層證據圖，尚未發布。兩個pose額度已關閉，父hold逐位元恢復；layer研究仍為使用者暫緩。
+
+本機頁未開時在此目錄執行 `python serve_viewer.py`，只服務本 Lab 的 127.0.0.1:8767；原 layer／video 服務保留。

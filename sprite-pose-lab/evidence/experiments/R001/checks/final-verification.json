@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "scope": "R001 and P001 delivery; no art acceptance",
+  "recorded_at_utc": "2026-11-30T07:05:58.957757+00:00",
+  "base_commit": "118fde475f1333c6915c798da5fd3c9432a382d9",
+  "commands": [
+    {
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-X",
+        "utf8",
+        "tools/validate_labs.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"issues\": []}"
+    },
+    {
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-X",
+        "utf8",
+        "tools/devlog_series.py",
+        "--lab",
+        "pose",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"topics\": 1, \"images\": 6, \"published\": 0, \"drafts\": 1, \"article_or_image_writes\": 0, \"check\": true, \"changed_projections\": 0}"
+    },
+    {
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-X",
+        "utf8",
+        "tools/devlog_series.py",
+        "--lab",
+        "layer",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"topics\": 55, \"images\": 330, \"published\": 10, \"drafts\": 45, \"article_or_image_writes\": 0, \"check\": true, \"changed_projections\": 0}"
+    },
+    {
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-X",
+        "utf8",
+        "tools/devlog_series.py",
+        "--lab",
+        "video",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"topics\": 0, \"images\": 0, \"published\": 0, \"drafts\": 0, \"article_or_image_writes\": 0, \"check\": true, \"changed_projections\": 0}"
+    }
+  ],
+  "preflight_bound_files_verified": 31,
+  "raw_and_export_exact_pairs": 2,
+  "post_close_guard_blocks": [
+    "A",
+    "B"
+  ],
+  "parent_hold_restored_byte_exact": true,
+  "protected_lab_paths_changed": [],
+  "P001_A02_article_and_other_five_cards_match_A01": true,
+  "P001_current_sources_hash_verified": 19,
+  "workflow_sources_verified": 6,
+  "standard_regression": {
+    "command": "python -X utf8 -m unittest discover -s tests -v",
+    "tests": 158,
+    "exit_code": 0,
+    "duration_seconds": 6.215,
+    "evidence": "Authoritative root exec session 86282 completed with Ran 158 tests / OK; full text retained in tool transcript, compact receipt here"
+  },
+  "new_guard_tests": {
+    "exit_code": 0,
+    "standard_framework": "unittest",
+    "tests": 8,
+    "image_calls": 0
+  },
+  "browser": "checks/BROWSER-A02/receipt.json",
+  "workflow_browser": "../../workflows/browser-check.json",
+  "owner_review": "NOT_REVIEWED",
+  "unrun": [
+    "complete animation and eight directions",
+    "hard pose-control backend",
+    "labor/cost comparison against layer",
+    "owner art acceptance"
+  ]
+}

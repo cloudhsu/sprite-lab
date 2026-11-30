@@ -1,0 +1,48 @@
+{
+  "schema_version": "pose-trial-1",
+  "lab_id": "pose",
+  "experiment_id": "R001",
+  "status": "PREPARED_AWAITING_EXISTING_ASTRA_REVIEW",
+  "hypothesis": "Adding the same pose's 3D volume to a fixed annotated skeleton improves full-character placement/occlusion without copying proxy geometry.",
+  "case": {"direction": "SE", "action": "atk01", "frame": "F05", "output": "WHOLE_CHARACTER"},
+  "groups": [
+    {"id": "A", "guide": "ANNOTATED_XRAY_SKELETON", "job_id": "POSE-R001-SE-F05-A-A01"},
+    {"id": "B", "guide": "IDENTICAL_SKELETON_OVER_SAME_3D_VOLUME", "job_id": "POSE-R001-SE-F05-B-A01"}
+  ],
+  "changed_factor": "3D volume raster in reference 2; common bones, annotations, identity reference and prompt are identical",
+  "fixed_conditions": ["same provisional identity image bytes", "same target 3D pose and camera", "identical annotation overlay", "identical literal prompt", "same original Luna session", "one native whole-character image per arm", "same output checks and thresholds"],
+  "canvas": [1254, 1254],
+  "pivot": [627.0, 959.7679596858778],
+  "input_note": "Guide joints were supplied in 512 coordinates; uniformly mapped to 1254. Volume guide is 512 native and uniformly LANCZOS resized for reference only.",
+  "root_motion_owner": "RUNTIME; target internal lunge remains; no per-image recenter or scale correction",
+  "anatomy_contract": {
+    "weapon_hand": "ANATOMICAL_RIGHT",
+    "free_hand": "ANATOMICAL_LEFT_EMPTY",
+    "left_fk_source": "inputs/world-joints.json",
+    "left_shoulder_extension_degrees": 20,
+    "left_shoulder_abduction_degrees": 20,
+    "left_elbow_flex_degrees": 110,
+    "left_extra_forearm_roll_degrees": 0,
+    "left_wrist_flex_deviation_degrees": 0,
+    "left_palm_normal": [0.29111339045621976, 0.9010876850259639, -0.3213938048432696],
+    "left_thumb_radial_axis": [0.11826045471250965, 0.2994730718660684, 0.9467472440299424],
+    "scope": "Existing experimental rig, not biomechanical truth. Handedness and palm morphology require visible image evidence; hidden or too small is UNKNOWN. Do not rotate a hidden palm to show fingers."
+  },
+  "predeclared_checks": {
+    "requested_canvas_match": "Native output dimensions must be measured; mismatch is FAIL without repair",
+    "alpha": "RGBA with transparent exterior; opaque backdrop, baked matte and guide/text leakage reviewed on dark and light backgrounds",
+    "crop": "Run shared edge-clip and stray-fragment checks on each native raw; inspect every flag; a clean exit is not anatomy acceptance",
+    "placement_proxy": "Normalize coordinates only for measurement. Head centre, ankles, RIGHT grip-centre proxy, guard and tip use independently observed same-name proxy intervals. Source Rwrist is a guide grip-centre proxy, not an anatomical wrist observation; visible cuff/wrist connection is reviewed separately with no invented target. Same-name displacement above 24 canonical pixels flags concern only when its full uncertainty interval is above threshold; below threshold is diagnostic WITHIN_TOLERANCE, crossing is UNKNOWN. No correction from these proxies.",
+    "sword_axis": "Observed pommel, guard and blade centreline: inspect collinearity only when both handle and blade segments have at least 20 canonical pixels of observable axis. More than 10 degrees divergence flags concern; uncertainty crossing threshold, foreshortened or occluded measurements remain UNKNOWN.",
+    "full_pose": ["right-hand weapon ownership", "empty left palm orientation", "shoulder-elbow-wrist continuity", "left lead lunge and right support", "distinct left/right boots", "torso orientation", "natural view-specific occlusion", "identity/style and no blocky 3D final surfaces"],
+    "acceptance": "No known critical pose/ownership/connection/clipping defect and all required observable items independently reviewed; UNKNOWN never becomes accepted. Owner review remains NOT_REVIEWED until explicit owner decision."
+  },
+  "budget": {"total_image_calls": 2, "per_job": 1, "automatic_retries": 0, "repair_calls": 0},
+  "stop_conditions": ["missing/hash-changed reference or packet", "preflight/hold/destination mismatch", "original Luna unavailable", "any moderation rejection: no automatic retry or prompt alteration", "each job called once or total two calls reached"],
+  "comparison_limits": ["n=1 per arm, exploratory only", "Volume image adds silhouette, shading and visible occlusion together; findings apply to that raster-context bundle, not depth alone", "same persistent executor session: procedural no-cross-read request, not technically proven blinding or statistical independence", "reference adherence through image_gen, not a hard ControlNet pose-control interface", "guide itself is not accepted anatomy", "historical layer images are not a matched generated comparison arm", "no animation or eight-direction claim from one frame"],
+  "generation_session": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "requested_orchestrator": "gpt-6-luna",
+  "provider_returned_orchestrator": "UNKNOWN",
+  "backing_image_model": "UNKNOWN",
+  "owner_review": {"status": "NOT_REVIEWED", "display": "作者尚未驗收"}
+}

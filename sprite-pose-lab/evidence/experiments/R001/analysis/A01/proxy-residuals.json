@@ -1,0 +1,94 @@
+{
+  "scope": "Same-name projected proxies only; no mutation, bone-length inference or art acceptance",
+  "observation_source": "reviews/astra-results.md",
+  "observation_source_sha256": "9d0b4ec7cdb1ba18b4b3dd453386667c3eb66559051ecb89c78b11b9b9cd511d",
+  "rows": [
+    {
+      "arm": "A",
+      "proxy": "guard",
+      "observed_xy": [
+        840,
+        706
+      ],
+      "observation_radius_px": 4,
+      "target_xy": [
+        854.6737422328666,
+        712.7234632921729
+      ],
+      "distance_px": 16.140745638222874,
+      "distance_interval_px": [
+        12.140745638222874,
+        20.140745638222874
+      ],
+      "threshold_px": 24,
+      "classification": "WITHIN_DIAGNOSTIC_TOLERANCE"
+    },
+    {
+      "arm": "A",
+      "proxy": "tip",
+      "observed_xy": [
+        1047,
+        721
+      ],
+      "observation_radius_px": 2,
+      "target_xy": [
+        1013.201333633756,
+        728.631138036709
+      ],
+      "distance_px": 34.64944611205177,
+      "distance_interval_px": [
+        32.64944611205177,
+        36.64944611205177
+      ],
+      "threshold_px": 24,
+      "classification": "ABOVE_THRESHOLD_WARNING"
+    },
+    {
+      "arm": "B",
+      "proxy": "guard",
+      "observed_xy": [
+        838,
+        720
+      ],
+      "observation_radius_px": 4,
+      "target_xy": [
+        854.6737422328666,
+        712.7234632921729
+      ],
+      "distance_px": 18.192351868530768,
+      "distance_interval_px": [
+        14.192351868530768,
+        22.192351868530768
+      ],
+      "threshold_px": 24,
+      "classification": "WITHIN_DIAGNOSTIC_TOLERANCE"
+    },
+    {
+      "arm": "B",
+      "proxy": "tip",
+      "observed_xy": [
+        1027,
+        731
+      ],
+      "observation_radius_px": 2,
+      "target_xy": [
+        1013.201333633756,
+        728.631138036709
+      ],
+      "distance_px": 14.00052500758597,
+      "distance_interval_px": [
+        12.00052500758597,
+        16.00052500758597
+      ],
+      "threshold_px": 24,
+      "classification": "WITHIN_DIAGNOSTIC_TOLERANCE"
+    }
+  ],
+  "excluded": {
+    "head": "Hair silhouette centre is not directly comparable to internal head joint",
+    "grip": "UNKNOWN: do not replace by visible fist or cuff centre",
+    "ankles": "UNKNOWN: internal ankle joints not observed",
+    "sword_axis": "UNKNOWN: no >=20px independent handle axis in either image"
+  },
+  "image_calls": 0
+}
