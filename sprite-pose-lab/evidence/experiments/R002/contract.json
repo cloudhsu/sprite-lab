@@ -1,0 +1,89 @@
+{
+  "id": "POSE-R002-CONTRACT-v1",
+  "lab_id": "pose",
+  "action": "atk01",
+  "direction": "SE",
+  "research_type": "SEQUENTIAL_PRODUCTION_FEASIBILITY_NOT_MATCHED_CAUSAL_AB",
+  "hypothesis": "Owner-selected B appearance and per-phase skeleton+volume context can form a readable full action without repainting accepted F05.",
+  "owner_source": "inputs/owner-binding.json",
+  "owner_scope": "A and B art/natural pose/palms accepted; B preferred for bent weapon arm. Only original F05 accepted, no animation acceptance yet.",
+  "full_scope": "atk01 eight directions: SE first, then N NE E S SW W NW; other directions need separate reviewed budgets.",
+  "fixed": [
+    "exact B F05 pixels",
+    "whole-canvas 1254 square",
+    "orthographic SE camera",
+    "runtime owns world displacement",
+    "same identity",
+    "right-hand sword",
+    "left empty"
+  ],
+  "varied": [
+    "six action phases and phase-specific guide/prompt; exploratory sequence, not isolated causal test"
+  ],
+  "budget": {
+    "total_image_calls": 6,
+    "per_job": 1,
+    "automatic_retry": 0,
+    "repair_calls": 0
+  },
+  "batch_limit": 2,
+  "dispatch_batches": [
+    [
+      "F04",
+      "F06"
+    ],
+    [
+      "F01",
+      "F03"
+    ],
+    [
+      "F02",
+      "F07"
+    ]
+  ],
+  "exposures": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08"
+  ],
+  "duration_ms": [
+    90,
+    90,
+    140,
+    65,
+    65,
+    95,
+    110,
+    90
+  ],
+  "total_ms": 745,
+  "F05": "Exact byte copy of inputs/anchor-B-F05.png; no redraw/recenter/scale",
+  "F08": "Exact byte copy of newly generated F01; 8 exposures / 7 unique contents / 6 new calls",
+  "playback": "one-shot stops F08; diagnostic loop explicitly separate",
+  "checks": {
+    "native": "Measure canvas/mode/alpha; run native edge-clip,stray-fragment,matte-residue,edge-fringe and review every flag on light/dark backgrounds.",
+    "visual": "For each new image independently review right sword/left empty, palm evidence or UNKNOWN, shoulder-elbow-wrist, grip, blade-hilt axis, left/right boots, style and no guide leakage.",
+    "placement": "Fixed-canvas raw comparisons only; projected Rwrist is grip proxy, not anatomical wrist. Hidden bones and foreshortened axes UNKNOWN; no proxy backfill.",
+    "sequence": "Read F04-F05-F06 first; action phase, right elbow flexion, natural left-hand flow, torso, stepping/contact, scale/root drift and recovery; no recentering or rescaling to pass.",
+    "acceptance": "Mechanical status, AI visual findings and owner acceptance recorded separately; new images and animation remain NOT_REVIEWED by owner."
+  },
+  "stops": [
+    "moderation stops all not-started jobs, no retry or prompt alteration",
+    "hash/role/destination mismatch",
+    "ambiguous artifact mapping",
+    "critical adjacent-phase failure pauses expansion for recorded redesign",
+    "six calls exhausted"
+  ],
+  "roles": {
+    "luna_session": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+    "requested_model": "gpt-6-luna",
+    "backing_image_model": "UNKNOWN",
+    "reviewer": "existing /root/astra_art_review"
+  },
+  "hold": "Layer paused and shared hold stays active; only six pose allowances, restore exact parent bytes after completion/failure."
+}

@@ -1,11 +1,11 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>方法流程與實驗紀錄</title><link rel="stylesheet" href="workflows.css"></head><body><div class="workflow-report"><header class="report-head"><p class="eyebrow">METHODS / EXPERIMENT LOG</p><h1>方法流程與實驗紀錄</h1><p>Markdown 為來源，HTML 為本機閱讀版。各輪當時的流程、產物、改善與不足均保留。更新：2026-11-30 07:52 UTC</p><nav><a href="#method-POSE-METHOD">POSE-METHOD</a><a href="#method-POSE-PLAN">POSE-PLAN</a><a href="#method-POSE-OWNER-FEEDBACK">POSE-OWNER-FEEDBACK</a><a href="#method-POSE-R002-PLAN">POSE-R002-PLAN</a><a href="#method-POSE-R001">POSE-R001</a><a href="#method-POSE-R001-STATS">POSE-R001-STATS</a><a href="#method-POSE-R001-RESULTS">POSE-R001-RESULTS</a><a href="#method-POSE-P001">POSE-P001</a></nav></header><section class="method-card" id="method-POSE-METHOD"><div class="method-kicker">POSE-METHOD <a href="../METHOD.md" target="_blank" rel="noopener">來源 Markdown ↗</a></div><h1>骨架引導整圖實驗方法</h1>
-<p>文件 ID：METHOD-P｜版本 0.4｜2026-11-30｜狀態 EXPERIMENTAL／作者回饋已收到、圖檔範圍待綁定｜分類：內部研究｜維護 root｜接受 使用者。</p>
-<p>當前作者已肯定所指成圖的美術、自然姿勢、手指與手掌，並要求以多格判斷動作；A／B範圍正在確認。<a href="../evidence/amendments/OWNER-R001-20261130/REQUEST.md">追加回饋</a>優先於舊AI判斷作美術接受依據，但不回寫凍結R001的原判準或數值。</p>
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>方法流程與實驗紀錄</title><link rel="stylesheet" href="workflows.css"></head><body><div class="workflow-report"><header class="report-head"><p class="eyebrow">METHODS / EXPERIMENT LOG</p><h1>方法流程與實驗紀錄</h1><p>Markdown 為來源，HTML 為本機閱讀版。各輪當時的流程、產物、改善與不足均保留。更新：2026-11-30 09:41 UTC</p><nav><a href="#method-POSE-METHOD">POSE-METHOD</a><a href="#method-POSE-PLAN">POSE-PLAN</a><a href="#method-POSE-OWNER-FEEDBACK">POSE-OWNER-FEEDBACK</a><a href="#method-POSE-R002-PLAN">POSE-R002-PLAN</a><a href="#method-POSE-R001">POSE-R001</a><a href="#method-POSE-R001-STATS">POSE-R001-STATS</a><a href="#method-POSE-R001-RESULTS">POSE-R001-RESULTS</a><a href="#method-POSE-P001">POSE-P001</a><a href="#method-POSE-OWNER-CURRENT">POSE-OWNER-CURRENT</a><a href="#method-POSE-R002-STEPS">POSE-R002-STEPS</a><a href="#method-POSE-R003-STEPS">POSE-R003-STEPS</a><a href="#method-POSE-R004-STEPS">POSE-R004-STEPS</a><a href="#method-POSE-R005-STEPS">POSE-R005-STEPS</a><a href="#method-POSE-P002">POSE-P002</a></nav></header><section class="method-card" id="method-POSE-METHOD"><div class="method-kicker">POSE-METHOD <a href="../METHOD.md" target="_blank" rel="noopener">來源 Markdown ↗</a></div><h1>骨架引導整圖實驗方法</h1>
+<p>文件 ID：METHOD-P｜版本 0.6｜2026-11-30｜狀態 EXPERIMENTAL／A、B單格美術已接受，B為動畫基準｜分類：內部研究｜維護 root｜接受 使用者。</p>
+<p>作者已肯定A、B兩張的美術、自然姿勢、手指與手掌，並偏好B：B的持劍臂彎曲較符合骨架，A較直。<a href="../evidence/amendments/OWNER-R001-20261130/binding.json">具名綁定</a>優先於舊AI判斷作美術接受依據；不回寫凍結R001的原判準或數值。B原圖作SE/F05，接續完整atk01及八方向；新格和動畫作者尚未驗收。</p>
 <p>骨架／姿勢引導每格完整人物，再逐格組成動畫；本 Lab 不預設拆成臂、身體等生成圖層。首輪 <a href="../evidence/experiments/R001/contract.json">R001</a> 只測一個 SE/F05，方法效果尚未驗證。跨 Lab 效益另歸 comparisons，原 CMP001 維持未執行草案。</p>
 <p>生成前須凍結本輪 contract、輸入角色／pose／相機／參考 hash；檢查、人工判讀及使用者接受分欄。未知／遮住的證據不當作通過。</p>
 <h2>現行工作流程</h2>
 <ol>
-<li>讀實際風格權威、角色及原始使用者回饋；引用來源的接受狀態。當前 ART_BRIEF 是試驗用暫定畫風，人物尚未驗收；身份圖只供外觀，不替它的手掌／鞋別背書。</li>
+<li>讀實際風格權威、角色及原始使用者回饋；引用來源的接受狀態。ART_BRIEF仍是試驗用畫風；作者已接受R001 A、B具名原圖美術與掌指，B作後續外觀基準，不能推成其他新圖的接受。</li>
 <li>從同一套 3D 動作、相機與投影建立姿勢參考；保存原 3D／2D 關節、mesh、深度或可見性來源與 hash。骨架的關節位置不能唯一決定掌向、遮擋或隱藏骨長。</li>
 <li>將來源點分成骨點、握點代理、掌心代理及影像可見輪廓。R001 的 Rwrist 實為握點代理，不能拿回圖護腕口量到它；看不清的握點是 UNKNOWN。投影縮短不是人體真的變短。</li>
 <li>固定畫布、pivot、地面／位移責任與方向。只對導引做已宣告的共用座標轉換；不靠逐張置中、縮放、鏡像、縮劍或扭腕修正生成結果。</li>
@@ -23,10 +23,15 @@
 <h2>0.4：骨架貼合與成圖可用性分開</h2>
 <p>上述0.3的「未採用」是當時嚴格骨架一致性契約的處置，不能讀成使用者否決人物或手掌。作者指出下垂空手的成圖姿勢可用，後續不再只因這個差異攔住動作研究。</p>
 <p>後續每格分四欄：導引貼合度、姿勢自然／動作意圖、作者美術與掌指接受、整段連續性。像素／角度偏差仍記錄，但只是覆核提示；可由作者接受具名的姿勢差異，不等同於骨架量測變成通過。作者確認所指圖的掌指正確後，該圖的作者欄應記正向確認，AI原本無法認證的紀錄仍保留，不拿AI未知覆蓋作者判斷。</p>
-<p>單格接受只作用於實際綁定圖與hash，不推到另一候選或所有新格。確認圖檔後優先組同方向連續動作，保留已接受F05原圖，查相鄰手臂、軀幹、踩步、尺度與節奏；不為追原骨架重畫它。當前尚未綁定A／B，不記任何具名圖已完成驗收，也不啟動依賴該選擇的呼叫。</p>
+<p>單格接受只作用於實際綁定圖與hash，不推到所有新格。0.4當時待綁定的狀態已由0.5與binding.json補足：A、B均接受，B選為SE/F05。保留B像素，查相鄰手臂、軀幹、踩步、尺度與節奏；不為追原骨架重畫它。R002先SE八曝光，之後逐向擴至N、NE、E、S、SW、W、NW，保留各向獨立檢查與實際預算。</p>
+<h2>0.6：完整動作圖集診斷</h2>
+<p>0.5的R002逐張路線只執行F04/F06兩張，F04尺度／後靴漂移導致後四格停止。R003加原座標後靴上下文，單次新F04仍不足，原B/F05始終未動。原Astra建議結束單F04重試，改R004同一次上下文包含完整8相位。</p>
+<p>圖集為1254²／3×3固定格，每原生格418²；保留完整raw、8原生格及第9空格。只按固定格窗抽，不依bbox移動縮放。播放8曝光用原生F01～F07，F08逐位元重用F01、745ms once；原生第8格另展示，避免把人工重用當模型自然回站。圖集重畫的F05為未接受候選，與原B分列，不宣稱沿用B像素。</p>
+<p>R004 SE整段可辨、相鄰尺度較連續，但原F08上移約16px，空格9有alpha1殘留，掌指仍未知。R005 N背向維持，F05劍朝上是該視角投影，F06卻把應遮住的刃畫成側掃。已進入其餘六向的診斷試產，並非量產接受。共同上下文、有效解析度和生成粒度一起改，不能從單次圖集推因果或一般成功率。</p>
+<p>原生格與播放選格分開計，模型call、整張圖集、候選格、8曝光、7選用內容、動畫、程式旗標、AI覆核與作者接受各有分母。三底檢視所有旗標；零裁切旗標不等於手別／動作通過。若後續做整段共同座標校準，須另定一個全段共享變換，不能逐格補縮放或置中。</p>
 </section><section class="method-card" id="method-POSE-PLAN"><div class="method-kicker">POSE-PLAN <a href="../EXPERIMENT_PLAN.md" target="_blank" rel="noopener">來源 Markdown ↗</a></div><h1>骨架引導整圖實驗初始計畫</h1>
-<p>文件 ID：PLAN-P｜版本 0.4｜2026-11-30｜狀態 R001完成／作者回饋待圖檔綁定／連續動作規劃｜分類：內部研究｜維護 root。</p>
-<p>最新排程依<a href="../evidence/amendments/OWNER-R001-20261130/REQUEST.md">作者回饋</a>：使用者肯定成圖美術、自然姿勢與掌指，單格無法看連續動作。所指A／B仍待確認；確認後以該圖為基準，優先<a href="../evidence/experiments/R002/PLAN.md">R002同方向八曝光規劃</a>，不先重畫已接受的空手，也不擴八方向。</p>
+<p>文件 ID：PLAN-P｜版本 0.6｜2026-11-30｜狀態 R001兩張單格接受／B基準／完整動作與八方向研究｜分類：內部研究｜維護 root。</p>
+<p>最新排程依<a href="../evidence/amendments/OWNER-R001-20261130/binding.json">作者具名綁定</a>：A、B美術、自然姿勢與掌指均接受，偏好B持劍臂彎曲。以B原圖為SE/F05，<a href="../evidence/experiments/R002/PLAN.md">R002先完成SE八曝光，再逐向擴atk01八方向</a>。F08重用F01、745ms非等速，一次播放停F08。新格與動畫作者尚未驗收。</p>
 <p>先審共同輸入與方法假設，再以小樣本驗證。跨 Lab 的 L0/P0/P1/P2 由 comparisons/CMP001/contract.json 管理；尚未凍結為可執行呼叫。</p>
 <p>2026-11-27 初始化生成為 0；這是當時紀錄。2026-11-30 使用者要求規劃後啟動，先執行下列 R001；實際狀態與計數依每輪 outcome，不把提案預算當已發生呼叫。</p>
 <table>
@@ -71,10 +76,16 @@
 </tbody>
 </table>
 <p>首輪 <a href="../evidence/experiments/R001/contract.json">R001契約</a> 已預先定義診斷旗標與可見證據限制；<a href="../evidence/experiments/R001/WORKFLOW.md">逐步紀錄</a> 保存本機準備失敗、Astra 修正與後續結果。3D 導引數學正確只支持投影一致，不認證生成的人物或人體工學。</p>
-<p>本 Lab 的生成角色仍為原 Luna，Astra 原會話覆核，root 寫程式／紀錄／合併及提交。layer 維持 PAUSED_BY_OWNER；只可更動共用 hold 的兩個 pose-only 有界控制紀錄，不改 layer 圖、實驗、日誌或方法。拒絕、無圖與完成都關閉額度。</p>
+<p>本 Lab 的生成角色仍為原 Luna，Astra 原會話覆核，root 寫程式／紀錄／合併及提交。layer 維持 PAUSED_BY_OWNER；共用hold只可加入本階段精確預審的pose-only有界控制紀錄，不改 layer 圖、實驗、日誌或方法。拒絕、無圖與完成都關閉額度。</p>
 <p>日誌從 P001 起。每輪實際新發現或失敗教訓整理一份 FB＋三段 Threads、六張真實相關 PNG 同層；來源、製作與審查另放 evidence，沿同一個 reader。新文維持草稿，未知模型資訊不猜測。</p>
 <p>R001後的優先提案：保留相同整人目標及B體積導引，單獨增加同相機／同姿勢的完整空手臂局部參考，明定局部只供結構、全身圖決定位置；觀察是否仍改成下垂。這不是已允許的額外呼叫，須重新固定對照、預算、來源hash與原Astra審查。共同姿勢缺陷未處置前，不進P2/P3批量方向或動畫。</p>
 <p>前段為0.3時的排序，現由作者回饋調整：空手局部上下文修正降為備案，不能僅因偏離骨架就攔住已由作者認可的成圖姿勢。下一步先確認具名圖，另凍結連續動作契約；原R001統計與契約不改。手腳與相鄰格仍逐格檢查，接受一格不等於整段通過。</p>
+<h2>0.5 生效排程</h2>
+<p>前述P1/P2與局部空手修正是當時提案，現由作者回饋調整。先R002：F04/F06查已接受F05兩側，再F01/F03、F02/F07，6次新圖、7種內容、8次曝光。Astra精確封包預審已核准；root每批只開當批2格額度，回圖核清後再開下一批。</p>
+<p>SE完成基本相位／連續性檢查後，依序N、NE、E、S、SW、W、NW；每向保留完整逐格、原圖、導引、時間、動畫與缺陷，不以鏡像替代。其他向另凍結預算並審查。idle、move、dash、atk02／03、cast、hurt仍待各自階段門檻。這是實際研究範圍，並未宣稱八方向已完成。</p>
+<h2>0.6 當前分支：整段圖集</h2>
+<p>R002第一批尺度跳動，R003單次後靴參照仍不足，後4格已關閉。R004 SE一張3×3圖集含8相位，R005 N背面一張；R006為NE/E、S/SW、W/NW三批各兩張方向圖集。總預算另按各輪契約，未把R002未用額度挪作新呼叫。每向一張模型圖集含8候選格，不是8次獨立試驗；有效cell418²。</p>
+<p>先交完整八向診斷及逐格缺陷，之後才判定哪些需要方向／相位導引改善或一個全段共享的座標校準。原B保留，新F05與美術接受分列。idle、move、dash、atk02／03、cast、hurt仍維持後續門檻，不因有圖集就批量展其他動作。</p>
 </section><section class="method-card" id="method-POSE-OWNER-FEEDBACK"><div class="method-kicker">POSE-OWNER-FEEDBACK <a href="../evidence/amendments/OWNER-R001-20261130/REQUEST.md" target="_blank" rel="noopener">來源 Markdown ↗</a></div><h1>R001 作者回饋：美術、姿勢與掌指</h1>
 <p>文件 ID：POSE-OWNER-R001-20261130｜版本 0.1｜2026-11-30｜狀態 OWNER_FEEDBACK_RECEIVED_ARTIFACT_BINDING_PENDING｜分類：內部研究｜維護 root。</p>
 <h2>使用者原話</h2>
@@ -114,13 +125,16 @@
 <p>後續分開檢查「是否貼合原骨架」「成圖姿勢是否可用」「人物美術／掌指是否由作者接受」「連續動作是否連貫」。偏離導引可觸發覆核，不能直接推成不合理人體或不適用姿勢。作者確認的具體成圖可成為連續動作候選基準，仍須逐格查新圖、相鄰位移、手腳連接與動作節奏；不將單格接受延伸成整段已驗收。</p>
 <p>確認實際圖後，再綁定其 hash、更新當前檢視頁與日誌的過期狀態，保留原文圖和演化。此紀錄本身沒有新產圖呼叫，也不解除既有 hold；layer 研究仍暫緩。</p>
 </section><section class="method-card" id="method-POSE-R002-PLAN"><div class="method-kicker">POSE-R002-PLAN <a href="../evidence/experiments/R002/PLAN.md" target="_blank" rel="noopener">來源 Markdown ↗</a></div><h1>R002：以作者接受的單格接成 SE 攻擊動作</h1>
-<p>文件 ID：POSE-R002-PLAN｜版本 0.1｜2026-11-30｜狀態 DRAFT_NOT_EXECUTABLE／待回饋圖檔綁定｜分類：內部研究｜維護 root。</p>
+<p>文件 ID：POSE-R002-PLAN｜版本 0.2｜2026-11-30｜狀態 PREPARING_EXACT_PREFLIGHT／作者已選B｜分類：內部研究｜維護 root。</p>
 <p>目的：單格人物美術和自然姿勢可接受後，下一步驗證同方向的動作連貫性。不是再把空手硬修回原骨架；也不先擴八方向。</p>
 <h2>先固定接受範圍</h2>
-<p>作者肯定所指單格的美術、自然姿勢與掌指；A／B 實際範圍仍待確認，見 <a href="../evidence/amendments/OWNER-R001-20261130/REQUEST.md">追加回饋</a>。錨定圖路徑／hash、是否重用 A 或 B 均為 PENDING，不可派送生成。</p>
+<p>作者已確認A、B兩張的美術、自然姿勢與掌指均可接受，並偏好B，因其持劍臂彎曲較符合骨架；A持劍臂較直。生效來源為<a href="../evidence/amendments/OWNER-R001-20261130/binding.json">具名綁定</a>。SE/F05精確沿用B原圖，SHA-256 <code>1afdf5c00215779646785b6b93628236ccd71018c417eb838c42a70e7b283c71</code>；不重畫或重新對位。單格接受不等於整段接受。</p>
 <h2>擬定最小完整動作</h2>
 <p>先做 SE、atk01 的八次曝光：F01平常持劍 → F02抬肘 → F03舉劍過頭 → F04前踏啟斬 → F05主斬 → F06隨揮 → F07回收 → F08回站姿。F05保留選定原圖的像素；F08明定逐位元重用F01，明列8曝光／7種內容，不當新增生成。先實看F04如何接入F05、F05如何接出F06，再看整段節奏。</p>
 <p>沿用既有 action-timeline 的90/90/140/65/65/95/110/90ms，總745ms，主動作只播一次停F08；診斷循環與接回待機另列。其他六個新相位擬各一次，提案最多6次新圖、0自動重試；實際可執行預算仍為0，須凍結輸入／判準並由原Astra精確預審才安裝有界額度。</p>
+<p>派送順序先F04／F06查F05兩側，再F01／F03、F02／F07。每批最多兩個獨立具名請求；每格必有自己的原樣封包、工具產物對應、原圖與hash。回執無法區分就採串行，不用最新檔名猜來源。任一審核拒絕即停後續；已開始的另一格允許收回。</p>
+<h2>完整研究範圍</h2>
+<p>SE完成基本相位／連貫檢查後，接續N、NE、E、S、SW、W、NW的atk01完整八曝光；每向逐格檢查手臂屈伸、遮擋、透視與落腳，不鏡像換手。SE六張新圖與其餘七向的生成、候選、動畫及接受分開計，各擴展階段另凍結預算與來源；不能把這六次額度當作其他方向已放行。idle、move、dash、atk02／03、cast、hurt保留既有action catalog，達對應門檻再展開。</p>
 <h2>改變的研究判準</h2>
 <ul>
 <li>骨架用於表達主動作、面向、持劍側、踩步與投影，不要求每個像素／每條空手角度完全照抄。</li>
@@ -282,4 +296,163 @@
 <li>共用reader更新P001草稿；實際瀏覽器核六張原圖、搜尋、四種複製與390寬。初版內容掃描、重建0文圖差保留；修卡後追加核對，不改舊收據。</li>
 <li>稿件資料夾只有一TXT＋六PNG；來源、程式、審查、失敗與製作資料都在evidence。沒有外部發文，發布ledger仍空。</li>
 </ol>
-<div class="flow-scroll"><svg class="flowchart" viewBox="0 0 960 325" role="img" aria-label="工作流程圖"><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#4b8174"/></marker></defs><path class="flow-edge" data-edge-from="A" data-edge-to="B" d="M220,68.0 L260,68.0" stroke="#4b8174" stroke-width="2.2" fill="none" marker-end="url(#arrow)" /><path class="flow-edge" data-edge-from="B" data-edge-to="C" d="M460,68.0 L500,68.0" stroke="#4b8174" stroke-width="2.2" fill="none" marker-end="url(#arrow)" /><path class="flow-edge" data-edge-from="C" data-edge-to="D" d="M700,68.0 L740,68.0" stroke="#4b8174" stroke-width="2.2" fill="none" marker-end="url(#arrow)" /><path class="flow-edge" data-edge-from="D" data-edge-to="E" d="M840,111 L840,175" stroke="#4b8174" stroke-width="2.2" fill="none" marker-end="url(#arrow)" /><path class="flow-edge" data-edge-from="E" data-edge-to="F" d="M740,218.0 L700,218.0" stroke="#4b8174" stroke-width="2.2" fill="none" marker-end="url(#arrow)" /><path class="flow-edge" data-edge-from="F" data-edge-to="G" d="M500,218.0 L460,218.0" stroke="#4b8174" stroke-width="2.2" fill="none" marker-end="url(#arrow)" /><rect data-node-id="A" x="20" y="25" width="200" height="86" rx="13" fill="#f0f7f4" stroke="#83aaa0"/><text x="120" y="51" text-anchor="middle" font-size="17" fill="#234f48"><tspan x="120" dy="0">R001兩原圖／共同空</tspan><tspan x="120" dy="23">手偏差</tspan></text><rect data-node-id="B" x="260" y="25" width="200" height="86" rx="13" fill="#f0f7f4" stroke="#83aaa0"/><text x="360" y="51" text-anchor="middle" font-size="17" fill="#234f48"><tspan x="360" dy="0">事實／來源hash／單</tspan><tspan x="360" dy="23">格限制</tspan></text><rect data-node-id="C" x="500" y="25" width="200" height="86" rx="13" fill="#f0f7f4" stroke="#83aaa0"/><text x="600" y="51" text-anchor="middle" font-size="17" fill="#234f48"><tspan x="600" dy="0">FB＋三Threads／六</tspan><tspan x="600" dy="23">證據卡</tspan></text><rect data-node-id="D" x="740" y="25" width="200" height="86" rx="13" fill="#f0f7f4" stroke="#83aaa0"/><text x="840" y="51" text-anchor="middle" font-size="17" fill="#234f48"><tspan x="840" dy="0">原Astra A01實看／</tspan><tspan x="840" dy="23">第四卡截字</tspan></text><rect data-node-id="E" x="740" y="175" width="200" height="86" rx="13" fill="#f0f7f4" stroke="#83aaa0"/><text x="840" y="201" text-anchor="middle" font-size="17" fill="#234f48"><tspan x="840" dy="0">保留舊卡／中文投影</tspan><tspan x="840" dy="23">示意</tspan></text><rect data-node-id="F" x="500" y="175" width="200" height="86" rx="13" fill="#f0f7f4" stroke="#83aaa0"/><text x="600" y="201" text-anchor="middle" font-size="17" fill="#234f48"><tspan x="600" dy="0">原Astra A02／本機</tspan><tspan x="600" dy="23">草稿</tspan></text><rect data-node-id="G" x="260" y="175" width="200" height="86" rx="13" fill="#f0f7f4" stroke="#83aaa0"/><text x="360" y="201" text-anchor="middle" font-size="17" fill="#234f48"><tspan x="360" dy="0">同一reader搜尋複製</tspan><tspan x="360" dy="23">／作者未驗收</tspan></text></svg></div></section></div></body></html>
+<div class="flow-scroll"><svg class="flowchart" viewBox="0 0 960 325" role="img" aria-label="工作流程圖"><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#4b8174"/></marker></defs><path class="flow-edge" data-edge-from="A" data-edge-to="B" d="M220,68.0 L260,68.0" stroke="#4b8174" stroke-width="2.2" fill="none" marker-end="url(#arrow)" /><path class="flow-edge" data-edge-from="B" data-edge-to="C" d="M460,68.0 L500,68.0" stroke="#4b8174" stroke-width="2.2" fill="none" marker-end="url(#arrow)" /><path class="flow-edge" data-edge-from="C" data-edge-to="D" d="M700,68.0 L740,68.0" stroke="#4b8174" stroke-width="2.2" fill="none" marker-end="url(#arrow)" /><path class="flow-edge" data-edge-from="D" data-edge-to="E" d="M840,111 L840,175" stroke="#4b8174" stroke-width="2.2" fill="none" marker-end="url(#arrow)" /><path class="flow-edge" data-edge-from="E" data-edge-to="F" d="M740,218.0 L700,218.0" stroke="#4b8174" stroke-width="2.2" fill="none" marker-end="url(#arrow)" /><path class="flow-edge" data-edge-from="F" data-edge-to="G" d="M500,218.0 L460,218.0" stroke="#4b8174" stroke-width="2.2" fill="none" marker-end="url(#arrow)" /><rect data-node-id="A" x="20" y="25" width="200" height="86" rx="13" fill="#f0f7f4" stroke="#83aaa0"/><text x="120" y="51" text-anchor="middle" font-size="17" fill="#234f48"><tspan x="120" dy="0">R001兩原圖／共同空</tspan><tspan x="120" dy="23">手偏差</tspan></text><rect data-node-id="B" x="260" y="25" width="200" height="86" rx="13" fill="#f0f7f4" stroke="#83aaa0"/><text x="360" y="51" text-anchor="middle" font-size="17" fill="#234f48"><tspan x="360" dy="0">事實／來源hash／單</tspan><tspan x="360" dy="23">格限制</tspan></text><rect data-node-id="C" x="500" y="25" width="200" height="86" rx="13" fill="#f0f7f4" stroke="#83aaa0"/><text x="600" y="51" text-anchor="middle" font-size="17" fill="#234f48"><tspan x="600" dy="0">FB＋三Threads／六</tspan><tspan x="600" dy="23">證據卡</tspan></text><rect data-node-id="D" x="740" y="25" width="200" height="86" rx="13" fill="#f0f7f4" stroke="#83aaa0"/><text x="840" y="51" text-anchor="middle" font-size="17" fill="#234f48"><tspan x="840" dy="0">原Astra A01實看／</tspan><tspan x="840" dy="23">第四卡截字</tspan></text><rect data-node-id="E" x="740" y="175" width="200" height="86" rx="13" fill="#f0f7f4" stroke="#83aaa0"/><text x="840" y="201" text-anchor="middle" font-size="17" fill="#234f48"><tspan x="840" dy="0">保留舊卡／中文投影</tspan><tspan x="840" dy="23">示意</tspan></text><rect data-node-id="F" x="500" y="175" width="200" height="86" rx="13" fill="#f0f7f4" stroke="#83aaa0"/><text x="600" y="201" text-anchor="middle" font-size="17" fill="#234f48"><tspan x="600" dy="0">原Astra A02／本機</tspan><tspan x="600" dy="23">草稿</tspan></text><rect data-node-id="G" x="260" y="175" width="200" height="86" rx="13" fill="#f0f7f4" stroke="#83aaa0"/><text x="360" y="201" text-anchor="middle" font-size="17" fill="#234f48"><tspan x="360" dy="0">同一reader搜尋複製</tspan><tspan x="360" dy="23">／作者未驗收</tspan></text></svg></div></section><section class="method-card" id="method-POSE-OWNER-CURRENT"><div class="method-kicker">POSE-OWNER-CURRENT <a href="../evidence/amendments/OWNER-R001-20261130/CURRENT.md" target="_blank" rel="noopener">來源 Markdown ↗</a></div><h1>R001 作者接受與完整動作範圍</h1>
+<p>文件 ID：POSE-OWNER-CURRENT-001｜版本1.0｜2026-11-30｜狀態 ACTIVE／作者回饋追加｜維護root。</p>
+<p>第一批REQUEST.md與feedback.json是在尚未綁定A／B時的歷史紀錄；當前以<a href="../evidence/amendments/OWNER-R001-20261130/binding.json">binding.json</a>綁定兩張原圖與hash。A、B的美術、自然姿勢和掌指均獲作者肯定。作者偏好B，理由是持劍臂彎曲較對應骨架，A看起來伸直。這是作者目視比較，沒有虛構角度數值。</p>
+<p>續接原話：「繼續吧」「還有完整動作跟8個方向等」。範圍為完整atk01：SE先做八曝光，再逐向N、NE、E、S、SW、W、NW；idle、move、dash、atk02／03、cast、hurt仍保留既有分階段安排。六次SE額度不授權其他方向預算。</p>
+<p>SE/F05逐位元沿用B，F08重用F01。單格接受不代表新格、完整動作或八方向已驗收。原R001機械量測、AI依舊契約的處置及全部原圖不改寫。下垂空手可自然銜接，不能因追舊骨架而重畫已接受的B。</p>
+</section><section class="method-card" id="method-POSE-R002-STEPS"><div class="method-kicker">POSE-R002-STEPS <a href="../evidence/experiments/R002/WORKFLOW.md" target="_blank" rel="noopener">來源 Markdown ↗</a></div><h1>R002 逐步工作紀錄：由已接受單格接完整動作</h1>
+<p>文件 ID：POSE-R002-WORKFLOW｜版本1.0｜2026-11-30｜狀態 IN_PROGRESS｜維護root；接受使用者。</p>
+<p>流程：作者綁定A/B與偏好B → 固定SE八曝光與F05原圖 → 同源3D投影建立六相位導引 → 各格prompt／refs與hash → 原Astra精確預審 → 原Luna分批各一次 → 原生檢查／相鄰動作覆核 → 原圖直接組動畫 → 網頁逐格／連播 → 日誌與後續方向。</p>
+<table>
+<thead>
+<tr>
+<th>步驟</th>
+<th>已做事項／證據</th>
+<th>改善</th>
+<th>不足／下一步理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>讀作者回饋並綁定兩張hash，選B作F05；inputs/owner-binding.json</td>
+<td>不再拿舊AI未知覆蓋作者確認</td>
+<td>接受只有單格，須看完整動作</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="../evidence/experiments/R002/PLAN.md">PLAN</a>、<a href="../evidence/experiments/R002/contract.json">contract</a>：F01～F08，F05原圖、F08重用F01、745ms；6新圖／0重試</td>
+<td>明定起劍、舉劍、前踏、主斬、隨揮、回收與回站姿</td>
+<td>其餘七向另審預算，並未完成</td>
+</tr>
+<tr>
+<td>3</td>
+<td>prepare.py；inputs/source-index.json、checks/guide-build.json；512導引共同轉1254，未變換人物原圖</td>
+<td>相機、根點、右肩肘握點同源可查</td>
+<td>參考遵循是軟限制；左空手可自然平衡，不強迫舊骨架角度</td>
+</tr>
+<tr>
+<td>4</td>
+<td>六份prompt、tool-packet、inputs與單格wrapper；3份雙請求batch</td>
+<td>每格原樣文字、有序refs、獨立呼叫及產物映射</td>
+<td>並行不代表統計獨立，姿勢相位本來就不同</td>
+</tr>
+<tr>
+<td>5</td>
+<td>8項標準unittest；<a href="../evidence/experiments/R002/reviews/astra-preflight.md">原Astra預審</a>，61候選bound檔相符；最終62檔</td>
+<td>限制目的地、hash、hold、一次性claim；root只開當批2格</td>
+<td>跨批先後由root控制，不冒稱guard自動查先後</td>
+</tr>
+<tr>
+<td>6</td>
+<td>F04/F06交原Luna；checks/hold-batch-01.json保存active額度</td>
+<td>先查已接受F05兩側，避免直接展七向</td>
+<td>產圖收據未到前不宣稱成功；每張需原生及目視檢查</td>
+</tr>
+</tbody>
+</table>
+<p>研究型態是小批連續動作可行性試產，並非新的單一因素A/B。原R001凍結資料不改；骨架偏差、可用性、作者接受與整段連續性分列。模型未暴露資訊UNKNOWN。Layer保持暫緩。</p>
+<p>每批回傳、檢查、改善與不足繼續追加於本文件及checks；失敗不移除，精確prompt不回寫。</p>
+<h2>第一批結果與改案</h2>
+<p>兩次呼叫、兩原圖，皆1254² RGBA且exact artifact hash相符；0重試。原生edge-clip、stray-fragment、matte-residue無旗標，edge-fringe三格（含沿用F05）均有旗標，明暗預覽與原log保留checks/NATIVE-A01。這些不是解剖或美術接受。</p>
+<p>原Astra發現F04→F05尺度／後靴位置跳動，後兩批4次未執行；hold已逐位元恢復。改善：F06能保留主斬弓步作隨揮候選。仍不足：F04較大，不能靠縮放／置中補救。下一輪R003僅增加原座標後靴尺度參照，先驗相鄰3格，再決定是否恢復其餘相位。失敗F04完整保留。</p>
+</section><section class="method-card" id="method-POSE-R003-STEPS"><div class="method-kicker">POSE-R003-STEPS <a href="../evidence/experiments/R003/WORKFLOW.md" target="_blank" rel="noopener">來源 Markdown ↗</a></div><h1>R003 逐步紀錄：用已接受後靴校準舉劍格</h1>
+<p>文件 ID：POSE-R003-WORKFLOW｜版本1.0｜2026-11-30｜狀態 SINGLE_TRIAL_IN_PROGRESS｜維護root。</p>
+<p>流程：保留R002尺度跳動 → 原Astra最小改案 → 原座標B後靴／踝褲腳摘錄 → 導引預審發現雙鞋尖 → 摘錄先合白底 → 精確重審 → 原Luna單次試產 → 後靴／頭身／相鄰格比較。</p>
+<table>
+<thead>
+<tr>
+<th>步驟</th>
+<th>實際做法與證據</th>
+<th>改善</th>
+<th>仍不足／下一步</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>R002第一批2原圖，原Astra相鄰判讀停後4格</td>
+<td>及早暴露跨格尺度，保留可用隨揮F06</td>
+<td>F04→F05突然縮小；不靠縮放原圖修補</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="../evidence/experiments/R003/contract.json">contract</a>：1次新F04，歷史R002 F04對照，B/F05和F06不動</td>
+<td>只針對定位／尺度上下文，避免整組重畫</td>
+<td>模型隨機未控制；1對歷史候選不能作因果成功率</td>
+</tr>
+<tr>
+<td>3</td>
+<td>prepare.py、inputs/source-index.json；摘錄窗(505,915,590,990)原座標85×75</td>
+<td>B後靴輪廓可供尺度／位置對照</td>
+<td>摘錄含踝部褲腳，不是語義mask、踝骨或人體比例真值</td>
+</tr>
+<tr>
+<td>4</td>
+<td>準備A01讀JSON換行正規化觸發hash不符；history/PREPARE-A01完整保留</td>
+<td>斷在產圖前，改為bytes copy後來源全部相符</td>
+<td>不把工具準備失敗當產圖失敗；當時0call</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="../evidence/experiments/R003/reviews/astra-preflight-A01.md">預審A01</a>：BLOCKED_GUIDE_DOUBLE_TOE</td>
+<td>在生成前抓到透明摘錄透出3D鞋尖</td>
+<td>v1導引不放行；完整保留，避免拿錯版本</td>
+</tr>
+<tr>
+<td>6</td>
+<td>摘錄先合白底，再放原座標並重畫框；guides/F04-calibrated-v2.png</td>
+<td>框內單一B圓靴尖，褲腳接回F04脛部</td>
+<td>框外仍是3D動作參照，不是最終貼圖</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="../evidence/experiments/R003/reviews/astra-preflight-A02.md">預審A02</a>：31bound檔相符、8guard測試通過</td>
+<td>明確綁v2實際refs、1call／0retry，只開新job</td>
+<td>核准只准試產，未認證結果；hold保持active</td>
+</tr>
+<tr>
+<td>8</td>
+<td>原Luna沿原會話執行精確wrapper</td>
+<td>保存單次output_hint與原圖映射，不猜最新檔</td>
+<td>待回圖檢查尺度及F04→F05→F06；未宣稱改善</td>
+</tr>
+</tbody>
+</table>
+<p>F05原圖的作者美術／掌指接受保持有效；新F04及完整動畫作者尚未驗收。每次回圖再追加原生檢查、AI覆核、決策與不足。</p>
+<h2>回圖、檢查與決策</h2>
+<p>1call／1raw／0retry；1254² RGBA alpha0..255，exact artifact映射與hash相符。父hold已byte-restored。原生四項檢查中edge-fringe有旗標，其餘無旗標。AI同座標後靴檢查見reviews/astra-results.md，新F04部分靠近但仍尺度／位置跳動；R002後四格繼續停用。</p>
+<p>結束此單格路線；改R004一次完整SE圖集診斷，原B不覆蓋，F05新候選分列。完整動作與八方向仍未完成；不把AI判斷當作者驗收。</p>
+</section><section class="method-card" id="method-POSE-R004-STEPS"><div class="method-kicker">POSE-R004-STEPS <a href="../evidence/experiments/R004/WORKFLOW.md" target="_blank" rel="noopener">來源 Markdown ↗</a></div><h1>R004 逐步紀錄：整段共同上下文</h1>
+<p>文件ID：POSE-R004-WORKFLOW｜版本1.0｜2026-11-30｜狀態 COMPLETED_DIAGNOSTIC_ONLY。</p>
+<ol>
+<li>依R003停止單F04重試，另固定1次3×3圖集：SE F01–F08＋第9空格；B僅外觀，圖集F05是新候選。解析度／共同上下文／粒度同時變，非匹配對照。</li>
+<li>原同源512導引共同縮至418，排1254方圖。初版RGBA→RGB黑底由root實看抓到，先合白底，history/GUIDE-A01保留；當時0calls。</li>
+<li>37檔候選hash、8guard測試、原Astra實看精確批准；原Luna1call，raw1254²RGBA，exact artifact copy和metadata。父hold逐位元恢復。</li>
+<li>固定418格裁出8raw＋空9，未逐格置中／縮放；raw8保留。播放F08 copyF01，745ms once；APNG逐幀解碼像素／時間與選格相符。</li>
+<li>8播放格原生QC（7種內容）＋另查raw8；8個原生候選皆edge-fringe有旗標，其餘3模式無旗標。淺／深／青底逐張預覽保留。空9 alpha1殘留獨立記；F03 top35不是剪傷。</li>
+<li>原Astra有序靜格判讀：整段可讀、尺度較連續，原F08位置漂移約16px，掌指仍未知。root瀏覽器ATLAS-A02實播八相位、停F08，修正rAF第一時間偶為負的技術問題；保留A01收據。</li>
+<li>同一viewer增加原生切格／完整圖集模式，能比較raw8漂移和播放copyF01；原B另開不覆蓋。新格與動畫作者尚未驗收。下一輪N背面。</li>
+</ol>
+</section><section class="method-card" id="method-POSE-R005-STEPS"><div class="method-kicker">POSE-R005-STEPS <a href="../evidence/experiments/R005/WORKFLOW.md" target="_blank" rel="noopener">來源 Markdown ↗</a></div><h1>R005 逐步紀錄：N背向完整動作</h1>
+<p>文件ID：POSE-R005-WORKFLOW｜版本1.0｜2026-11-30｜狀態 COMPLETED_DIAGNOSTIC_WITH_F06_DEFECT。</p>
+<ol>
+<li>沿R004圖集方法，改N相機yaw90與明確背面文字；B只身份，N 3D導引管方向與遮擋。保留相同grid／418cell／745ms和F08copyF01。</li>
+<li>prepare_atlas_round.py bytecopy來源，32bound hash、8guard測試；原Astra實看預審。其指出舊停止條件SE殘字，實際只放N；判斷依N面向與相位，原文留存。</li>
+<li>原Luna1call，1254²RGBA alpha0..255 exact artifact；額度關閉、父hold byte-restored。</li>
+<li>固定格裁切8raw格、空9、保留原8；APNG解碼與8曝光相符，無逐格修正。</li>
+<li>8原生候選共32次共享模式檢查，8格有edge-fringe旗標，淺深青底原始預覽保留；程式不驗手別／遮擋。</li>
+<li>原Astra確認正背面與F05投影可讀，但F06多露側向刃，記可見缺陷；新掌指仍未知。下一階段其餘六向僅診斷，逐批覆核，並非N或八向藝術接受。</li>
+</ol>
+</section><section class="method-card" id="method-POSE-P002"><div class="method-kicker">POSE-P002 <a href="../evidence/publications/POSE-R003-P002/WORKFLOW.md" target="_blank" rel="noopener">來源 Markdown ↗</a></div><h1>P002 製作與審查</h1>
+<p>文件ID：POSE-P002-WORKFLOW｜版本1.0｜2026-11-30｜狀態 ASTRA_REVIEWED_LOCAL_DRAFT。</p>
+<ol>
+<li>先讀R002/R003原圖、共用座標視窗、Astra相鄰判讀與原始計數；3新calls/3raw，另1沿用B，完整動畫當時未完成。</li>
+<li>create_story.py固定文章、6卡來源與hash；展示裁窗所有對照一致，原圖不改。</li>
+<li>build.py沿用P001字體／圖卡工具，來源hash包含確切renderer；輸出一TXT(FB+3Threads)+六PNG同層。圖卡0次產圖呼叫，僅真實對照和技術導引。</li>
+<li>同一reader刷新；root瀏覽器搜尋、圖片、八個複製按鈕已檢查，12張1080×1350、2篇草稿、0發布。</li>
+<li>原Astra逐看6卡、文稿與17來源確認，無截字或提前完成宣稱；review-A01.md保留。作者仍未審新格／動畫，文章保持draft。</li>
+</ol>
+<p>新增主題依據是跨格尺度漂移與技術導引透明鞋尖失敗的真實新發現，不重複P001骨架語義故事。本篇歷史範圍止於R003，R004後整段圖集另記。</p>
+</section></div></body></html>

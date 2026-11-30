@@ -1,0 +1,958 @@
+{
+  "id": "POSE-R006-PREFLIGHT-v1",
+  "status": "AWAITING_EXACT_ASTRA_REVIEW",
+  "budget": {
+    "total_image_calls": 6,
+    "per_job": 1,
+    "automatic_retry": 0,
+    "repair_calls": 0
+  },
+  "job_ids": [
+    "POSE-R006-NE-ATLAS-A01",
+    "POSE-R006-E-ATLAS-A01",
+    "POSE-R006-S-ATLAS-A01",
+    "POSE-R006-SW-ATLAS-A01",
+    "POSE-R006-W-ATLAS-A01",
+    "POSE-R006-NW-ATLAS-A01"
+  ],
+  "max_concurrent_calls": 2,
+  "bound_files": [
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-E-ATLAS-A01/function-call.js",
+      "sha256": "d19e1e972eb2d9230a9dace74ebed129a1d40e361526ee4a3f2fe01c8c83984d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-E-ATLAS-A01/inputs.json",
+      "sha256": "db1ccdfb96e82bf2b86296126e25a695d9f2dcdf170d5a75b2af13d31f3c0d60"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-E-ATLAS-A01/prompt.txt",
+      "sha256": "981b1a313f0210a2f5226f49ee3ebddbcc0d0349cd72ac57baceda9b1ffd4b7f"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-E-ATLAS-A01/tool-packet.json",
+      "sha256": "826def88d961c89712160da1ce561177b07babfbcd8cb3c43d7b7227e80445e6"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-NE-ATLAS-A01/function-call.js",
+      "sha256": "151ee0c37f8fc22828f52e42f7a8efc420255011d6ce745c41ea7b76d7b687fa"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-NE-ATLAS-A01/inputs.json",
+      "sha256": "c6785af316384f9dc8d254d6c5ab0fb69b57518acfe41daafd1cd8d9566aab6b"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-NE-ATLAS-A01/prompt.txt",
+      "sha256": "0df15172609c8196934ec327bd620d27b73b91e398a2a20151c3004efecc32ec"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-NE-ATLAS-A01/tool-packet.json",
+      "sha256": "31c8c061bd797b1468838bbb3e59f2a3e2699ca49a7f0a62ecee5beebcb586b3"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-NW-ATLAS-A01/function-call.js",
+      "sha256": "2b676fd5a521073eec2d0b3bce0e9ebf704d46f2cc294e16873698713c5c52d7"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-NW-ATLAS-A01/inputs.json",
+      "sha256": "63d7c67895a9a6b037141d7f99e3170fa5fa5e64c8c2c6fb3d36db7edff42b08"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-NW-ATLAS-A01/prompt.txt",
+      "sha256": "f3506ed3edf998e6a662be059724345050afef221ad44e0f459af7e3a889a980"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-NW-ATLAS-A01/tool-packet.json",
+      "sha256": "6ff07900d68aee6fe75b6d3baf54cb9fb6d70920b306b0d9f30f63f889fdf454"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-S-ATLAS-A01/function-call.js",
+      "sha256": "55571a24634b3bb6635846bd205f3a5c4ef613b25febfd7657f94549a19cdf92"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-S-ATLAS-A01/inputs.json",
+      "sha256": "a57107da0f7d1313e7a79bb90eed9634b379dba61f0fb40a69a9c716497e2fa4"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-S-ATLAS-A01/prompt.txt",
+      "sha256": "da094bbeec4458e357ce3980b1e29fcd2b481f811d85f44505fcd2c8a72b3115"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-S-ATLAS-A01/tool-packet.json",
+      "sha256": "034ab82a157ac70af02886ff274416b160cb33250590d5ce31c3e6ffcd82626d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-SW-ATLAS-A01/function-call.js",
+      "sha256": "d23b433614c82ab55b6e74682a72941b2f7fdb4561db7ca196f2203483c1e88c"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-SW-ATLAS-A01/inputs.json",
+      "sha256": "1688492b7a27b828d989a0932c6b87a1ecdc5fbc59a789eca9840f8db8f0880e"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-SW-ATLAS-A01/prompt.txt",
+      "sha256": "e259c0bf60a5d8bc190d8701a507ece8e571e239e52d951dca0fbbf229a8f161"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-SW-ATLAS-A01/tool-packet.json",
+      "sha256": "fc260dd61a0cd0c326c5a743d05d5e4877a520827bdcab28c1a65e5c147584a3"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-W-ATLAS-A01/function-call.js",
+      "sha256": "7a1cf8a15eb7d705b02b2e9d639f9a56040cf264e3d7c85fefc472a0f0e98211"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-W-ATLAS-A01/inputs.json",
+      "sha256": "63c1613859e0345a183735847255d5a4cf9419d8527e34a2bad2cd3dd72eb545"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-W-ATLAS-A01/prompt.txt",
+      "sha256": "1e74418b2de296bfa906489c3d4c958996dce2a1ce7f2db1b68ae91d2de2deac"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-W-ATLAS-A01/tool-packet.json",
+      "sha256": "7bea1274e5b69283c5520765bd6aaaa55351e1131ddb74f76c74137cb49e1445"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/checks/guard-unittest.json",
+      "sha256": "9eb3b1226413e5bc6b3860ea911ecfbd180d0bca7e08f1afac9a7092bb5b78a2"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/checks/preparation.json",
+      "sha256": "b8e84b5cc1f9eac3a00d0b11a23d92e3e41fa5ce8282817dc38b14cdb6040b5a"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/contract.json",
+      "sha256": "b67e4bc5e1a574bc57509c744664b7608a3f1896c11e4a8c2ad73aa8764343ff"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/contracts/batch-01.js",
+      "sha256": "d59801d47ae4e9f2d0465be6c3f69445b2baf5dcac64e008f761efabec0e47bf"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/contracts/batch-02.js",
+      "sha256": "c69e273b13b61b8b8444132407706f6eaabd98b581183ed00a5d94b9640b1573"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/contracts/batch-03.js",
+      "sha256": "b6354e302942b76398dc275f55cc3f4cb31cd015eab7ec681ecf1ff558dd1e70"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/dispatch.py",
+      "sha256": "f599e5e06999eac09cdb63fb1dd435c45d54cc47988e42fa3eca1e1aefa32a70"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/guides/E-action-atlas.png",
+      "sha256": "b8692ed0d80e085a886e1a9ef8c8861e648374b69813d10a252d8bb615759648"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/guides/NE-action-atlas.png",
+      "sha256": "0d61030b4ea8aa9e03ebcdabf80f2a1b37dacfefab7b85820551afa7ccf76f2b"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/guides/NW-action-atlas.png",
+      "sha256": "1742c6fe42bfda47788355239c3a0f9e6e77005a0dabeeec2d1ebc08a2e24b3a"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/guides/S-action-atlas.png",
+      "sha256": "92f1d02a332551acb23c7212f7fb348e371fbaf7663ad89471b16921841b9f6c"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/guides/SW-action-atlas.png",
+      "sha256": "7325b587420d62443bd1d907f239131cf2ea04e7111fff8b986ae5181eeae824"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/guides/W-action-atlas.png",
+      "sha256": "48178949d5cbde52536ab383c91201c6ba663f9bad1b659f5f6ff53debc476cc"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/failure.json",
+      "sha256": "c86812e7971fa82a9411270d2a9019d1504fd14996e068a281226ba9b1ca5292"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/actors.json",
+      "sha256": "ec1856b7f4604b5734ea74a10ec94e4eeff1a6c29a0a1ea9409596e66547f320"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/anchor-B-F05.png",
+      "sha256": "1afdf5c00215779646785b6b93628236ccd71018c417eb838c42a70e7b283c71"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F01-joints.json",
+      "sha256": "d732182f0953cce86992c8304ced2cec83c13e2d5f6ef5338cbe04a2a5fe0390"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F01-volume.png",
+      "sha256": "2486938a6d9d8d4a436309cf8eddd05b6d216392fe818d74412cda224b10e055"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F02-joints.json",
+      "sha256": "b5a72fd9488ba3bfa473449490f9b1647a456e7dfbb2dddfd9475d985418c6f6"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F02-volume.png",
+      "sha256": "48b659b9ed87f881631794370d860c380e66a31ba2e3477fa19079d92e1dec9c"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F03-joints.json",
+      "sha256": "1fa391bd29f7c26fba46ea0e4dcf60bbf190faa606215d4776c04f5dfd963b83"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F03-volume.png",
+      "sha256": "eb58f145d9a32e131cc4ab7911363bb2f59c6f1e298fe8f8a7df45f5de76b03d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F04-joints.json",
+      "sha256": "2170b185989bb75602750bae1d2b0c0d0109c1e3c99e04a055406b6e5f951cf4"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F04-volume.png",
+      "sha256": "d6b51d64036448371febc6b02005d2639a400f9ea46ceb571edb303a56c1bc00"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F05-joints.json",
+      "sha256": "0a60129811c22b1445baf54761d981631871cfa9f3ac75ece0edaf1f252cf363"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F05-volume.png",
+      "sha256": "c5feea79264d39a75598660037bac85e048d6bb60809a4e3a9f7d6157b82a623"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F06-joints.json",
+      "sha256": "22538238e1136b7b0d44d64454372f24f7804ce3cd0a63fb1db1f369d082d5b3"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F06-volume.png",
+      "sha256": "8ea9d95ce9353ba029fa8483c4e2cba49707b8cd70863c914affa1ffff559c4a"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F07-joints.json",
+      "sha256": "40905ba7bd1dda1e41e67eb810574234612d34cf604883bef93441e094713937"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F07-volume.png",
+      "sha256": "eddbb7143e295895f81c1da534043be52a2d6495236b9001a693f752fc065e6b"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F08-joints.json",
+      "sha256": "d732182f0953cce86992c8304ced2cec83c13e2d5f6ef5338cbe04a2a5fe0390"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/E/F08-volume.png",
+      "sha256": "2486938a6d9d8d4a436309cf8eddd05b6d216392fe818d74412cda224b10e055"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/generator.py.snapshot",
+      "sha256": "709bd51cdb679e1f103826d82db08b1a42c50de89cccb8d03150051d43932372"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F01-joints.json",
+      "sha256": "d02e48388eb179066cf950285180b4b8d5b89b26c82a0e2345842c44a4ecaeff"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F01-volume.png",
+      "sha256": "24061d49ccdf46be55aac9c0a0c257d16084420540f81b7b1a5f03948f2a6453"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F02-joints.json",
+      "sha256": "82991a3ffac53e46751f3466e124e2718ed27a984aae8d5b980cae2238d3f8f6"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F02-volume.png",
+      "sha256": "15941894710b69279f30b510d4a31abf6b6baae803a78486697ab548e345469b"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F03-joints.json",
+      "sha256": "7ce2c8d071ac68fe7f15bbc5f65d5c323ab9f159c42b4fead0067dbbc8968092"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F03-volume.png",
+      "sha256": "c1b58de0cc41552ab76710b669fda004f0ca93391bbc50bcc4773c4e5002e37b"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F04-joints.json",
+      "sha256": "30b84ee642b7b147850d902488c4249dc70c06f883446a334d84578156bffd2a"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F04-volume.png",
+      "sha256": "36f6d9c5b3b9d370cfeb8d57b17ff9e94e2b89af6677b76508bbcc5ac2ded3b6"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F05-joints.json",
+      "sha256": "25562281d274d8354b3887005018e50434b25c628d86dbdc62847e90c7996e72"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F05-volume.png",
+      "sha256": "4484d67bdf1c5678844e4f754a1a4067620425d4e933a5cb37f9cbd1158b4fde"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F06-joints.json",
+      "sha256": "476d68ca53a7de88db282ec734916f871515eb6f4f3ba05d86841738351c32cb"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F06-volume.png",
+      "sha256": "2b59e04b3a3f6807879b5c365dc4d1d4a2ce7bdcf6ed1721dd790e268b9e338d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F07-joints.json",
+      "sha256": "48aca508f4def4956d3e81bc62adc2d05b5a5730e8316f45a24cc4f6297e7819"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F07-volume.png",
+      "sha256": "6e051a9592f46c4e74392251b7d806172bd348ed49169e120cde86adc931ea0b"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F08-joints.json",
+      "sha256": "d02e48388eb179066cf950285180b4b8d5b89b26c82a0e2345842c44a4ecaeff"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NE/F08-volume.png",
+      "sha256": "24061d49ccdf46be55aac9c0a0c257d16084420540f81b7b1a5f03948f2a6453"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/NW/F01-volume.png",
+      "sha256": "a2c006dca8876a0be4453905660201a96b2daa456f155bf125afbffa480e5d8d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/parent-hold-before.json",
+      "sha256": "99aae1619e001495ff7d6d204f25042dda88fa82d7124b4a6d4f84f093211ef0"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F01-joints.json",
+      "sha256": "81c76d4e4c5e5c118267388cd882d5b2bde0517accfb0b1baf85c5a6bb55608d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F01-volume.png",
+      "sha256": "141a9699cfa0fedced666a51d5765dc8b97f3cfecc022f948d19042345aa8966"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F02-joints.json",
+      "sha256": "a47c67cee368cdd2f967311c01cb2c4b9cebd3a7687fc490f6c56c55c465b6aa"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F02-volume.png",
+      "sha256": "b0ac1e7f879816f9ef1f316416e417dba905981c7c6478fb6089c8c8ac231bc9"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F03-joints.json",
+      "sha256": "4965ec436efb0c8846645db057d92904fffd3c10750c4bcfe831de99359550e9"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F03-volume.png",
+      "sha256": "e5fa97f02e5e9c796162868371c2a8ffbe360dc64d5f3400c197e45e554f0230"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F04-joints.json",
+      "sha256": "a6f64f6698071b85ecb2937186353d25642c387c0cd87894b77cc290afd78ce5"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F04-volume.png",
+      "sha256": "e151395bce99529f20e7f82dccade93630350d1d705e747a6d91e94de2de6aba"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F05-joints.json",
+      "sha256": "8e4ebb0fb1e9f8984da426daa1e8972b98ad813aea8c39b903e51b3c389fcd1d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F05-volume.png",
+      "sha256": "6975b71edc070528d85d4e4babbbeb76081082495c34ca17caecfdb87ab6e307"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F06-joints.json",
+      "sha256": "7d16bccae055f3f70978221bebe4b002560f3c371b861a2c12fb47cbc0082c31"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F06-volume.png",
+      "sha256": "17789eb2c59e9d56efe5984b2331bb35954e82c7babca9711a8ad233c87c18d8"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F07-joints.json",
+      "sha256": "1c530b793c23bb502a2733d94e6881f01b36d9774f71836af9b2e7d264cbc1f5"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F07-volume.png",
+      "sha256": "00bb378b7c6908199dbb0d995a8a556f8ee60d9c85859892a85eb5358ad4d5b7"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F08-joints.json",
+      "sha256": "81c76d4e4c5e5c118267388cd882d5b2bde0517accfb0b1baf85c5a6bb55608d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/S/F08-volume.png",
+      "sha256": "141a9699cfa0fedced666a51d5765dc8b97f3cfecc022f948d19042345aa8966"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F01-joints.json",
+      "sha256": "110f5a094be2770da1051ec233ef0960c66db2418a249dc91b38a8444f65de51"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F01-volume.png",
+      "sha256": "35db05070a3f8af935cadd38fcd4834a34878995f0d8b3d250e16b96b4d3901d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F02-joints.json",
+      "sha256": "ed56c5dd9b57b97f0b47d569c8c34ad39c508c2a010ef5d22d0748a881c66d1d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F02-volume.png",
+      "sha256": "2bc4c451ce20c78495cd3afb9853b1ab970458542d307fdd6dc041a55d45933a"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F03-joints.json",
+      "sha256": "d2fca8de5faa8886e7aa5e8474398519cca2af97dc149a2b50a5be6330096620"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F03-volume.png",
+      "sha256": "d4db9e8203f4608e85dd06f71eb3427b8c80ee1a86589586c2645c799ba91ecd"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F04-joints.json",
+      "sha256": "f2a13f1d5a391e3f0c7328cfff709692c980a20d9aa86224e666db6b1d8edc57"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F04-volume.png",
+      "sha256": "343a11e232c1fac6cd91e957aa7c7513d4df5986b5fbabf1a2d6ecaf336253c5"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F05-joints.json",
+      "sha256": "2ffa869d669b823e298306cca76bfeb59a57ad1dc1c338f36a51bb76f9412a35"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F05-volume.png",
+      "sha256": "0bf10bf1aed519afa54712e010521f25016fefa59779bae893afd110ca801ec1"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F06-joints.json",
+      "sha256": "531ebfda3c698a65adeaf970a0980bc53392202885041ada8d32c0619e5af2d0"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F06-volume.png",
+      "sha256": "b44793a32aac88e9c0466e88370cab5a488d8bc593a14c0d33d78fa2352686d4"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F07-joints.json",
+      "sha256": "b83bc630443c87d09856e551ac051ebadfd6672b47081248413a991c73333a7c"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F07-volume.png",
+      "sha256": "871247272f56c2542d3aa83e6881fea85b9836100a8b6efad3b3abf3f74de9c2"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F08-joints.json",
+      "sha256": "110f5a094be2770da1051ec233ef0960c66db2418a249dc91b38a8444f65de51"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/SW/F08-volume.png",
+      "sha256": "35db05070a3f8af935cadd38fcd4834a34878995f0d8b3d250e16b96b4d3901d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F01-joints.json",
+      "sha256": "8cfabb7d2be40614dc4c7a04e88ccf1fad1ab2f40a5fdf754ff4c92699bcd9eb"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F01-volume.png",
+      "sha256": "d8e739849a506853a12fb5ec6fdacfebe8f5c4ecab32bef7dc0bb251c44149eb"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F02-joints.json",
+      "sha256": "749ecffbef4befab156aeecf0feac693c12e6a3a8b206f872bd698885dc34329"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F02-volume.png",
+      "sha256": "6e0d969548070d44e31877efb319d2c8fcf39b8b7e89556f045a8e52183e0f26"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F03-joints.json",
+      "sha256": "2baecd5f56a21dffbafd5a8ca914c70234cc335a70b53114e3a30049a231ccec"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F03-volume.png",
+      "sha256": "0f604cb8354404f6e7135c341404f9f87dd38ee29cbce268ec50df80fa9af763"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F04-joints.json",
+      "sha256": "0edc59fe3cdc8663bf6cf88ab573216c053421775fbc40611630bd23d49bda57"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F04-volume.png",
+      "sha256": "75449f85ecc6f2dcc16977f68d4a04c924abf59d6ea5d551912662c7b30c21e2"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F05-joints.json",
+      "sha256": "b6e04974c7de06d3926bec5e5516b773c20a5f1608626c8d3bb64322b24ed986"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F05-volume.png",
+      "sha256": "56f4208e4f06d7c19dbf0fa2debd4f8416a84a144fb27e72ae261f8b5c351fcd"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F06-joints.json",
+      "sha256": "8a343dc399129da7d35a337d27110dfd07089c1345d8495d74612d8cfc43a5ce"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F06-volume.png",
+      "sha256": "93a6cc1a107f0407de70ce90e1221b5f5a6eb72c620c700e6698869a542879c9"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F07-joints.json",
+      "sha256": "2ab76e35509b3077e01a98901117322a5e8161b24627c0a0664aabb917a9f195"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F07-volume.png",
+      "sha256": "6d339a8f982c35ee0bbff1ee7f9d6a126a3b2e1e9281d80d632ffc5e5622c14c"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F08-joints.json",
+      "sha256": "8cfabb7d2be40614dc4c7a04e88ccf1fad1ab2f40a5fdf754ff4c92699bcd9eb"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/history/PREPARE-A01/inputs/W/F08-volume.png",
+      "sha256": "d8e739849a506853a12fb5ec6fdacfebe8f5c4ecab32bef7dc0bb251c44149eb"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/actors.json",
+      "sha256": "ec1856b7f4604b5734ea74a10ec94e4eeff1a6c29a0a1ea9409596e66547f320"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/anchor-B-F05.png",
+      "sha256": "1afdf5c00215779646785b6b93628236ccd71018c417eb838c42a70e7b283c71"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F01-joints.json",
+      "sha256": "d732182f0953cce86992c8304ced2cec83c13e2d5f6ef5338cbe04a2a5fe0390"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F01-volume.png",
+      "sha256": "2486938a6d9d8d4a436309cf8eddd05b6d216392fe818d74412cda224b10e055"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F02-joints.json",
+      "sha256": "b5a72fd9488ba3bfa473449490f9b1647a456e7dfbb2dddfd9475d985418c6f6"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F02-volume.png",
+      "sha256": "48b659b9ed87f881631794370d860c380e66a31ba2e3477fa19079d92e1dec9c"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F03-joints.json",
+      "sha256": "1fa391bd29f7c26fba46ea0e4dcf60bbf190faa606215d4776c04f5dfd963b83"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F03-volume.png",
+      "sha256": "eb58f145d9a32e131cc4ab7911363bb2f59c6f1e298fe8f8a7df45f5de76b03d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F04-joints.json",
+      "sha256": "2170b185989bb75602750bae1d2b0c0d0109c1e3c99e04a055406b6e5f951cf4"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F04-volume.png",
+      "sha256": "d6b51d64036448371febc6b02005d2639a400f9ea46ceb571edb303a56c1bc00"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F05-joints.json",
+      "sha256": "0a60129811c22b1445baf54761d981631871cfa9f3ac75ece0edaf1f252cf363"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F05-volume.png",
+      "sha256": "c5feea79264d39a75598660037bac85e048d6bb60809a4e3a9f7d6157b82a623"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F06-joints.json",
+      "sha256": "22538238e1136b7b0d44d64454372f24f7804ce3cd0a63fb1db1f369d082d5b3"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F06-volume.png",
+      "sha256": "8ea9d95ce9353ba029fa8483c4e2cba49707b8cd70863c914affa1ffff559c4a"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F07-joints.json",
+      "sha256": "40905ba7bd1dda1e41e67eb810574234612d34cf604883bef93441e094713937"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F07-volume.png",
+      "sha256": "eddbb7143e295895f81c1da534043be52a2d6495236b9001a693f752fc065e6b"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F08-joints.json",
+      "sha256": "d732182f0953cce86992c8304ced2cec83c13e2d5f6ef5338cbe04a2a5fe0390"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/E/F08-volume.png",
+      "sha256": "2486938a6d9d8d4a436309cf8eddd05b6d216392fe818d74412cda224b10e055"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/generator.py.snapshot",
+      "sha256": "5df82c7f94073adc367b31ae965ec07220e59b2c8cfed66eac4273bcc9450a8f"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F01-joints.json",
+      "sha256": "d02e48388eb179066cf950285180b4b8d5b89b26c82a0e2345842c44a4ecaeff"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F01-volume.png",
+      "sha256": "24061d49ccdf46be55aac9c0a0c257d16084420540f81b7b1a5f03948f2a6453"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F02-joints.json",
+      "sha256": "82991a3ffac53e46751f3466e124e2718ed27a984aae8d5b980cae2238d3f8f6"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F02-volume.png",
+      "sha256": "15941894710b69279f30b510d4a31abf6b6baae803a78486697ab548e345469b"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F03-joints.json",
+      "sha256": "7ce2c8d071ac68fe7f15bbc5f65d5c323ab9f159c42b4fead0067dbbc8968092"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F03-volume.png",
+      "sha256": "c1b58de0cc41552ab76710b669fda004f0ca93391bbc50bcc4773c4e5002e37b"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F04-joints.json",
+      "sha256": "30b84ee642b7b147850d902488c4249dc70c06f883446a334d84578156bffd2a"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F04-volume.png",
+      "sha256": "36f6d9c5b3b9d370cfeb8d57b17ff9e94e2b89af6677b76508bbcc5ac2ded3b6"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F05-joints.json",
+      "sha256": "25562281d274d8354b3887005018e50434b25c628d86dbdc62847e90c7996e72"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F05-volume.png",
+      "sha256": "4484d67bdf1c5678844e4f754a1a4067620425d4e933a5cb37f9cbd1158b4fde"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F06-joints.json",
+      "sha256": "476d68ca53a7de88db282ec734916f871515eb6f4f3ba05d86841738351c32cb"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F06-volume.png",
+      "sha256": "2b59e04b3a3f6807879b5c365dc4d1d4a2ce7bdcf6ed1721dd790e268b9e338d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F07-joints.json",
+      "sha256": "48aca508f4def4956d3e81bc62adc2d05b5a5730e8316f45a24cc4f6297e7819"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F07-volume.png",
+      "sha256": "6e051a9592f46c4e74392251b7d806172bd348ed49169e120cde86adc931ea0b"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F08-joints.json",
+      "sha256": "d02e48388eb179066cf950285180b4b8d5b89b26c82a0e2345842c44a4ecaeff"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NE/F08-volume.png",
+      "sha256": "24061d49ccdf46be55aac9c0a0c257d16084420540f81b7b1a5f03948f2a6453"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F01-joints.json",
+      "sha256": "076d1296cc9908ca9cd6299f9a51097435ab9a70d7ba59e4c3c8a829957c8c3a"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F01-volume.png",
+      "sha256": "a2c006dca8876a0be4453905660201a96b2daa456f155bf125afbffa480e5d8d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F01-world-joints.json",
+      "sha256": "daf6a91db11f45c44383c1c846142c900f68089aa07cad0dde14f27b98c6ab88"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F02-joints.json",
+      "sha256": "fea94ffa8711152d7da0cd9ee7c4b1b9998fe9840507c76d9bc28eff881d0e38"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F02-volume.png",
+      "sha256": "293cb0b10d6bd9302f9530f7c9bef6eaf42487003b06601d07355678ba6c1b7f"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F02-world-joints.json",
+      "sha256": "c2a431ad9fead268b5d69d5465bb6f3df7aa17590d42eab7984cc423b11c1cb0"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F03-joints.json",
+      "sha256": "30d84c49c52c538fad40f181bb1b1f6489724eb5177f81f6e376d3b7a92f3c19"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F03-volume.png",
+      "sha256": "13b18ab4d00acefd2af4c69d229bf85c72fdb1cbc887a8e8a8eb28822a8e6ca6"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F03-world-joints.json",
+      "sha256": "74773064d0fbdd4e460cfc61de138efe58761ffc458777243060fee2212bd8d9"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F04-joints.json",
+      "sha256": "d625029b37db12808fa5d41ddf5f0bcfc326b55bb63645ee155db4774f9d2d8c"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F04-volume.png",
+      "sha256": "efbbe9ddb9d02d42661d92b53522acbc1390f382e8ae6d38b376d3790603fd48"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F04-world-joints.json",
+      "sha256": "6d596e15d6cc052ff51dbe6efc877a8a000532adcb7ab24b12c64187d15d49e6"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F05-joints.json",
+      "sha256": "962293cbb135fc92eeae0029be9e2e104f8aab4187f0e49ec336b529b633d5df"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F05-volume.png",
+      "sha256": "bcc127ca61b2f04adfcb81bf198c2a5628d1f6f135fbb8536166614752a9a41a"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F05-world-joints.json",
+      "sha256": "f92b5a8b7ce8ee46080f5de6afcad88667cc7d6c4172c5f9db7f9125745e375d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F06-joints.json",
+      "sha256": "7380b5626fce9b4a6f60adabf9bea316fa692d524e9bf3fd157d48013f837d33"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F06-volume.png",
+      "sha256": "9ac659877e414c9607d11e810fbcce57a9d2be5a448cd91e915d53e741e91993"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F06-world-joints.json",
+      "sha256": "accacdeb81d22c00cccdee15d29cbfe6def49527bd9e11b306e04b63e2dde4e8"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F07-joints.json",
+      "sha256": "10e93342a65f2aedf09a15e3c5cfbe4731662f3979e462a24ea4bc5f8b98ea34"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F07-volume.png",
+      "sha256": "a0d3d515771a8c4d47601263f048660187afe70e4c485812d4f5378a235c18b8"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F07-world-joints.json",
+      "sha256": "9b2b3ead516247b63c7b3b9723d4a8d53243e8807d0168ce7875a2aa9081db99"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F08-joints.json",
+      "sha256": "2c4a16e883c14f518ced08ed0c705908e3610586ca65abeb1691c83640630983"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F08-volume.png",
+      "sha256": "a2c006dca8876a0be4453905660201a96b2daa456f155bf125afbffa480e5d8d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/NW/F08-world-joints.json",
+      "sha256": "daf6a91db11f45c44383c1c846142c900f68089aa07cad0dde14f27b98c6ab88"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/parent-hold-before.json",
+      "sha256": "e562591c572ff48fa0939fa2fe0b2c7bd2cfb90d847d6b6e8fefc3e9414113c3"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/projector.py.snapshot",
+      "sha256": "8e2766e661d3e28130e74b56fbcb6a4ae7d532a01f294bfbfb7836ea753daf3b"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F01-joints.json",
+      "sha256": "81c76d4e4c5e5c118267388cd882d5b2bde0517accfb0b1baf85c5a6bb55608d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F01-volume.png",
+      "sha256": "141a9699cfa0fedced666a51d5765dc8b97f3cfecc022f948d19042345aa8966"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F02-joints.json",
+      "sha256": "a47c67cee368cdd2f967311c01cb2c4b9cebd3a7687fc490f6c56c55c465b6aa"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F02-volume.png",
+      "sha256": "b0ac1e7f879816f9ef1f316416e417dba905981c7c6478fb6089c8c8ac231bc9"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F03-joints.json",
+      "sha256": "4965ec436efb0c8846645db057d92904fffd3c10750c4bcfe831de99359550e9"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F03-volume.png",
+      "sha256": "e5fa97f02e5e9c796162868371c2a8ffbe360dc64d5f3400c197e45e554f0230"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F04-joints.json",
+      "sha256": "a6f64f6698071b85ecb2937186353d25642c387c0cd87894b77cc290afd78ce5"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F04-volume.png",
+      "sha256": "e151395bce99529f20e7f82dccade93630350d1d705e747a6d91e94de2de6aba"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F05-joints.json",
+      "sha256": "8e4ebb0fb1e9f8984da426daa1e8972b98ad813aea8c39b903e51b3c389fcd1d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F05-volume.png",
+      "sha256": "6975b71edc070528d85d4e4babbbeb76081082495c34ca17caecfdb87ab6e307"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F06-joints.json",
+      "sha256": "7d16bccae055f3f70978221bebe4b002560f3c371b861a2c12fb47cbc0082c31"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F06-volume.png",
+      "sha256": "17789eb2c59e9d56efe5984b2331bb35954e82c7babca9711a8ad233c87c18d8"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F07-joints.json",
+      "sha256": "1c530b793c23bb502a2733d94e6881f01b36d9774f71836af9b2e7d264cbc1f5"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F07-volume.png",
+      "sha256": "00bb378b7c6908199dbb0d995a8a556f8ee60d9c85859892a85eb5358ad4d5b7"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F08-joints.json",
+      "sha256": "81c76d4e4c5e5c118267388cd882d5b2bde0517accfb0b1baf85c5a6bb55608d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/S/F08-volume.png",
+      "sha256": "141a9699cfa0fedced666a51d5765dc8b97f3cfecc022f948d19042345aa8966"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/source-index.json",
+      "sha256": "6ad03434dc33cf58295b23a81a62c53c81cc3b5ea4ffffbc392a2a3873dcbb50"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F01-joints.json",
+      "sha256": "110f5a094be2770da1051ec233ef0960c66db2418a249dc91b38a8444f65de51"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F01-volume.png",
+      "sha256": "35db05070a3f8af935cadd38fcd4834a34878995f0d8b3d250e16b96b4d3901d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F02-joints.json",
+      "sha256": "ed56c5dd9b57b97f0b47d569c8c34ad39c508c2a010ef5d22d0748a881c66d1d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F02-volume.png",
+      "sha256": "2bc4c451ce20c78495cd3afb9853b1ab970458542d307fdd6dc041a55d45933a"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F03-joints.json",
+      "sha256": "d2fca8de5faa8886e7aa5e8474398519cca2af97dc149a2b50a5be6330096620"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F03-volume.png",
+      "sha256": "d4db9e8203f4608e85dd06f71eb3427b8c80ee1a86589586c2645c799ba91ecd"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F04-joints.json",
+      "sha256": "f2a13f1d5a391e3f0c7328cfff709692c980a20d9aa86224e666db6b1d8edc57"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F04-volume.png",
+      "sha256": "343a11e232c1fac6cd91e957aa7c7513d4df5986b5fbabf1a2d6ecaf336253c5"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F05-joints.json",
+      "sha256": "2ffa869d669b823e298306cca76bfeb59a57ad1dc1c338f36a51bb76f9412a35"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F05-volume.png",
+      "sha256": "0bf10bf1aed519afa54712e010521f25016fefa59779bae893afd110ca801ec1"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F06-joints.json",
+      "sha256": "531ebfda3c698a65adeaf970a0980bc53392202885041ada8d32c0619e5af2d0"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F06-volume.png",
+      "sha256": "b44793a32aac88e9c0466e88370cab5a488d8bc593a14c0d33d78fa2352686d4"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F07-joints.json",
+      "sha256": "b83bc630443c87d09856e551ac051ebadfd6672b47081248413a991c73333a7c"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F07-volume.png",
+      "sha256": "871247272f56c2542d3aa83e6881fea85b9836100a8b6efad3b3abf3f74de9c2"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F08-joints.json",
+      "sha256": "110f5a094be2770da1051ec233ef0960c66db2418a249dc91b38a8444f65de51"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/SW/F08-volume.png",
+      "sha256": "35db05070a3f8af935cadd38fcd4834a34878995f0d8b3d250e16b96b4d3901d"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F01-joints.json",
+      "sha256": "8cfabb7d2be40614dc4c7a04e88ccf1fad1ab2f40a5fdf754ff4c92699bcd9eb"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F01-volume.png",
+      "sha256": "d8e739849a506853a12fb5ec6fdacfebe8f5c4ecab32bef7dc0bb251c44149eb"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F02-joints.json",
+      "sha256": "749ecffbef4befab156aeecf0feac693c12e6a3a8b206f872bd698885dc34329"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F02-volume.png",
+      "sha256": "6e0d969548070d44e31877efb319d2c8fcf39b8b7e89556f045a8e52183e0f26"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F03-joints.json",
+      "sha256": "2baecd5f56a21dffbafd5a8ca914c70234cc335a70b53114e3a30049a231ccec"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F03-volume.png",
+      "sha256": "0f604cb8354404f6e7135c341404f9f87dd38ee29cbce268ec50df80fa9af763"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F04-joints.json",
+      "sha256": "0edc59fe3cdc8663bf6cf88ab573216c053421775fbc40611630bd23d49bda57"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F04-volume.png",
+      "sha256": "75449f85ecc6f2dcc16977f68d4a04c924abf59d6ea5d551912662c7b30c21e2"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F05-joints.json",
+      "sha256": "b6e04974c7de06d3926bec5e5516b773c20a5f1608626c8d3bb64322b24ed986"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F05-volume.png",
+      "sha256": "56f4208e4f06d7c19dbf0fa2debd4f8416a84a144fb27e72ae261f8b5c351fcd"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F06-joints.json",
+      "sha256": "8a343dc399129da7d35a337d27110dfd07089c1345d8495d74612d8cfc43a5ce"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F06-volume.png",
+      "sha256": "93a6cc1a107f0407de70ce90e1221b5f5a6eb72c620c700e6698869a542879c9"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F07-joints.json",
+      "sha256": "2ab76e35509b3077e01a98901117322a5e8161b24627c0a0664aabb917a9f195"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F07-volume.png",
+      "sha256": "6d339a8f982c35ee0bbff1ee7f9d6a126a3b2e1e9281d80d632ffc5e5622c14c"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F08-joints.json",
+      "sha256": "8cfabb7d2be40614dc4c7a04e88ccf1fad1ab2f40a5fdf754ff4c92699bcd9eb"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/inputs/W/F08-volume.png",
+      "sha256": "d8e739849a506853a12fb5ec6fdacfebe8f5c4ecab32bef7dc0bb251c44149eb"
+    },
+    {
+      "path": "sprite-pose-lab/evidence/experiments/R006/test_dispatch.py",
+      "sha256": "e8b302d7ef30844fe0a298469c50e720c3fc016eb36069d62f295dd03145e9ba"
+    }
+  ],
+  "parent_hold_before_sha256": "e562591c572ff48fa0939fa2fe0b2c7bd2cfb90d847d6b6e8fefc3e9414113c3"
+}

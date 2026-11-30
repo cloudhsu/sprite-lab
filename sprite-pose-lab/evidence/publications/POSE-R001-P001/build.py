@@ -76,6 +76,8 @@ def main():
     assert facts['owner_review']['status']=='NOT_REVIEWED'
     for row in story['sources']:
         assert sha(APP/row['path'])==row['sha256'],row['path']
+    binding=json.loads((APP/'evidence/amendments/OWNER-R001-20261130/binding.json').read_text(encoding='utf-8'))
+    assert len(binding['accepted_artifacts'])==2 and binding['preferred_artifact']=='B'
     registry=json.loads((ROOT/'lab-registry.json').read_text(encoding='utf-8'))
     lab=next(x for x in registry['labs'] if x['id']=='pose')
     theme=lab['theme']
@@ -99,7 +101,7 @@ def main():
             end=wrapped(draw,block['text'],tuple(block['xy']),block.get('width',960),size=block.get('size',30),gap=block.get('gap',13))
             assert end<1270,('Text overflow',index,end)
         draw.line((58,1260,1022,1260),fill='#b9ccc0',width=2)
-        draw.text((58,1280),'AI 生成研究圖｜單格探索｜作者尚未驗收',font=font(24),fill='#58736a')
+        draw.text((58,1280),story.get('footer','AI 生成研究圖｜單格探索｜作者尚未驗收'),font=font(24),fill='#58736a')
         buffer=io.BytesIO()
         canvas.convert('RGB').save(buffer,format='PNG')
         path=out/f'{index+1:02}_{LABELS[index]}.png'

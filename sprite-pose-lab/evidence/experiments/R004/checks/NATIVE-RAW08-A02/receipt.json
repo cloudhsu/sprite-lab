@@ -1,0 +1,44 @@
+{
+  "checker": "D:\\Cloud\\cloudbox-skills\\.agents\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+  "checker_sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8",
+  "rows": [
+    {
+      "frame": "F08",
+      "raw": "exports/SE/raw-cells/F08.png",
+      "sha256": "c872f4a7716d9431aed84f541cbf60f732d7d26c7509bb4c13929fc84d477d1e",
+      "size": [
+        418,
+        418
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "checks": [
+        {
+          "mode": "edge-clip",
+          "exit_code": 0,
+          "meaning": "NO_FLAG_IN_THIS_CHECK"
+        },
+        {
+          "mode": "stray-fragment",
+          "exit_code": 0,
+          "meaning": "NO_FLAG_IN_THIS_CHECK"
+        },
+        {
+          "mode": "matte-residue",
+          "exit_code": 0,
+          "meaning": "NO_FLAG_IN_THIS_CHECK"
+        },
+        {
+          "mode": "edge-fringe",
+          "exit_code": 1,
+          "meaning": "FLAG_OR_ERROR_REQUIRES_VISUAL_REVIEW"
+        }
+      ],
+      "owner_review": "NOT_REVIEWED"
+    }
+  ],
+  "raw_changes": 0,
+  "scope": "Mechanical flags only; not anatomy or owner animation acceptance"
+}

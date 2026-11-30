@@ -1,0 +1,56 @@
+{
+  "id": "POSE-OWNER-R001-BINDING-20261130",
+  "recorded_at_utc": "2026-11-30T08:14:54.424856+00:00",
+  "source_kind": "DIRECT_OWNER_CLARIFICATION",
+  "verbatim": [
+    "兩張,不過目前這圖看起來是B的效果較好,起碼持劍手是對應到的",
+    "B的持劍手彎曲度有對應到骨架,但是A卻是持劍手伸直的狀態"
+  ],
+  "supersedes_binding_state": "feedback.json:PENDING_USER_SPECIFICATION",
+  "accepted_artifacts": [
+    {
+      "arm": "A",
+      "path": "evidence/experiments/R001/attempts/POSE-R001-SE-F05-A-A01/raw.png",
+      "sha256": "34334e40bbb9129a82a86dd3aa95268cd3db70641c7ecc463b3b1a7fe2cb0a4f",
+      "owner_acceptance": {
+        "character_art": "ACCEPTED",
+        "natural_pose": "ACCEPTED",
+        "fingers_and_palms": "CONFIRMED_CORRECT"
+      },
+      "animation": "NOT_REVIEWED_SINGLE_FRAME"
+    },
+    {
+      "arm": "B",
+      "path": "evidence/experiments/R001/attempts/POSE-R001-SE-F05-B-A01/raw.png",
+      "sha256": "1afdf5c00215779646785b6b93628236ccd71018c417eb838c42a70e7b283c71",
+      "owner_acceptance": {
+        "character_art": "ACCEPTED",
+        "natural_pose": "ACCEPTED",
+        "fingers_and_palms": "CONFIRMED_CORRECT"
+      },
+      "animation": "NOT_REVIEWED_SINGLE_FRAME"
+    }
+  ],
+  "preferred_artifact": "B",
+  "selected_animation_F05": {
+    "arm": "B",
+    "path": "evidence/experiments/R001/attempts/POSE-R001-SE-F05-B-A01/raw.png",
+    "sha256": "1afdf5c00215779646785b6b93628236ccd71018c417eb838c42a70e7b283c71",
+    "owner_acceptance": {
+      "character_art": "ACCEPTED",
+      "natural_pose": "ACCEPTED",
+      "fingers_and_palms": "CONFIRMED_CORRECT"
+    },
+    "animation": "NOT_REVIEWED_SINGLE_FRAME"
+  },
+  "owner_comparison": {
+    "B": "Weapon-arm bend corresponds to skeleton",
+    "A": "Weapon arm appears straight"
+  },
+  "comparison_basis": "Owner visual judgment; no invented joint-angle measurement or general method success rate",
+  "still_unreviewed": [
+    "animation continuity",
+    "new frames"
+  ],
+  "new_image_calls": 0
+}

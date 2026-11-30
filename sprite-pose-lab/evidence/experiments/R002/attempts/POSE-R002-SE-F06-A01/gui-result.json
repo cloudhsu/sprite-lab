@@ -1,0 +1,54 @@
+{
+  "job_id": "POSE-R002-SE-F06-A01",
+  "actual_tool_packet": {
+    "prompt": "Anatomical RIGHT hand holds ONE sword; anatomical LEFT hand is EMPTY. Create ONE complete finished 2D sprite of exactly the same accepted white-haired swordsman as Reference 1. Reference 1 is the owner-accepted SE/F05 appearance/proportion/hand-style anchor; its action pose is only the anchor for continuity, NOT the requested pose for every image. Reference 2 specifies this frame's whole-body action, camera and fixed placement.\nKeep identical face/hair design, navy SHORT coat and pale-gray trim, gray shoulder armor and forearm bracers, brown belt, dark trousers, rounded dark boots, clean dark line art and two-step cel shading. No 3D block surfaces. Fixed orthographic SE front-three-quarter view facing screen-right/viewer, camera pitched down30 degrees. Do not mirror the character or swap the hands.\nRIGHT shoulder/elbow/grip relationship and visible elbow flexion must follow the target action: do not turn a bent preparation arm into a straight thrust. R-grip in the guide is a grip-centre proxy, NOT the wrist cuff. Maintain a continuous natural shoulder-elbow-wrist-hand chain and plausible thumb/finger wrap. Sword blade/hilt are one straight axis, foreshortened by the camera, not shortened as a source object.\nThe non-weapon LEFT arm may balance naturally; its exact guide bend is advisory. Its lowered pose in the accepted F05 is valid. Keep natural flow into/out of that pose rather than forcing the hand up to copy an old skeleton or twisting the wrist to expose fingers. Retain distinct left/right feet and anatomically plausible limbs.\nOne square1254x1254 transparent RGBA image, one person, entire head/feet/sword visible. Preserve Reference2's whole-canvas scale, camera/root-ground origin and intended internal pose motion; no per-image zoom, recenter or foot-to-bottom alignment. The ground cross is a root reference, not both sole heights. No labels, bones, colored guide pixels, ground line, shadow, trails, effects, background, extra limbs or panels in the output. Exactly one raw candidate; no cleaned variant or retries.\n\nTHIS FRAME F06: Downward follow-through immediately after accepted F05. Keep its forward lunge and foot placement, lower the RIGHT forearm and sword along the target. Do not reset the feet or raise the free hand abruptly.",
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R002\\inputs\\anchor-B-F05.png",
+      "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R002\\guides\\SE-F06.png"
+    ]
+  },
+  "actual_submitted_prompt": "Anatomical RIGHT hand holds ONE sword; anatomical LEFT hand is EMPTY. Create ONE complete finished 2D sprite of exactly the same accepted white-haired swordsman as Reference 1. Reference 1 is the owner-accepted SE/F05 appearance/proportion/hand-style anchor; its action pose is only the anchor for continuity, NOT the requested pose for every image. Reference 2 specifies this frame's whole-body action, camera and fixed placement.\nKeep identical face/hair design, navy SHORT coat and pale-gray trim, gray shoulder armor and forearm bracers, brown belt, dark trousers, rounded dark boots, clean dark line art and two-step cel shading. No 3D block surfaces. Fixed orthographic SE front-three-quarter view facing screen-right/viewer, camera pitched down30 degrees. Do not mirror the character or swap the hands.\nRIGHT shoulder/elbow/grip relationship and visible elbow flexion must follow the target action: do not turn a bent preparation arm into a straight thrust. R-grip in the guide is a grip-centre proxy, NOT the wrist cuff. Maintain a continuous natural shoulder-elbow-wrist-hand chain and plausible thumb/finger wrap. Sword blade/hilt are one straight axis, foreshortened by the camera, not shortened as a source object.\nThe non-weapon LEFT arm may balance naturally; its exact guide bend is advisory. Its lowered pose in the accepted F05 is valid. Keep natural flow into/out of that pose rather than forcing the hand up to copy an old skeleton or twisting the wrist to expose fingers. Retain distinct left/right feet and anatomically plausible limbs.\nOne square1254x1254 transparent RGBA image, one person, entire head/feet/sword visible. Preserve Reference2's whole-canvas scale, camera/root-ground origin and intended internal pose motion; no per-image zoom, recenter or foot-to-bottom alignment. The ground cross is a root reference, not both sole heights. No labels, bones, colored guide pixels, ground line, shadow, trails, effects, background, extra limbs or panels in the output. Exactly one raw candidate; no cleaned variant or retries.\n\nTHIS FRAME F06: Downward follow-through immediately after accepted F05. Keep its forward lunge and foot placement, lower the RIGHT forearm and sword along the target. Do not reset the feet or raise the free hand abruptly.",
+  "ordered_reference_paths": [
+    "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R002\\inputs\\anchor-B-F05.png",
+    "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R002\\guides\\SE-F06.png"
+  ],
+  "transparent_background_requested": true,
+  "tool_call_identity": {
+    "tool": "image_gen.imagegen",
+    "wrapper": "evidence/experiments/R002/contracts/batch-01.js",
+    "call_specific_output_hint": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-4f55da4c-ab2a-4d47-9ae2-b2852f6c2cfe.png",
+    "result_keys": [
+      "image_url",
+      "output_hint"
+    ],
+    "actual_image_call_count": 1
+  },
+  "raw_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-4f55da4c-ab2a-4d47-9ae2-b2852f6c2cfe.png",
+  "raw_destination": "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R002\\attempts\\POSE-R002-SE-F06-A01\\raw.png",
+  "source_sha256": "d4231dccc7a51d85a1b0783606d031ce437e2f24e825f871f9199c7fb1f2f46c",
+  "raw_sha256": "d4231dccc7a51d85a1b0783606d031ce437e2f24e825f871f9199c7fb1f2f46c",
+  "byte_copy_identical": true,
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alpha": {
+    "present": true,
+    "extrema": [
+      0,
+      255
+    ],
+    "transparent_pixels_exist": true
+  },
+  "model": {
+    "requested_model": "gpt-6-luna",
+    "provider_returned_model": "UNKNOWN",
+    "backing_image_model": "UNKNOWN"
+  },
+  "limits": [
+    "No provider-returned or exact backing image model was exposed in the tool result.",
+    "Dimensions and alpha extrema were read from the exact copied artifact."
+  ]
+}

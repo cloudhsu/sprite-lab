@@ -1,0 +1,196 @@
+{
+  "id": "POSE-R004-CONTRACT-v1",
+  "purpose": "SE FULL ACTION DIAGNOSTIC ATLAS, NOT PRODUCTION ADOPTION",
+  "hypothesis": "Joint eight-phase context may make phase order and scale consistency easier to retain than independent whole-character calls.",
+  "comparison_limits": [
+    "joint context, effective per-frame resolution and generation granularity all change",
+    "one sheet, no causal success-rate claim",
+    "all eight cells are from one call, not eight independent trials",
+    "new atlas F05 is NOT owner-accepted B; original B stays separate and untouched"
+  ],
+  "budget": {
+    "total_image_calls": 1,
+    "per_job": 1,
+    "automatic_retry": 0,
+    "repair_calls": 0
+  },
+  "case": {
+    "direction": "SE",
+    "action": "atk01",
+    "cells": 9,
+    "occupied_cells": 8,
+    "grid": [
+      3,
+      3
+    ],
+    "expected_native": [
+      1254,
+      1254
+    ],
+    "expected_cell": [
+      418,
+      418
+    ]
+  },
+  "dimension_policy": "1254 square required for normal export. If other square native size divisible by3: fixed equal native cells only, requested-canvas FAIL, retain diagnostic. If non-square or indivisible: no guessed extraction, retain whole raw and record grid-destination failure.",
+  "grid": [
+    {
+      "frame": "F01",
+      "row": 0,
+      "column": 0,
+      "rect": [
+        0,
+        0,
+        418,
+        418
+      ],
+      "guide_uniform_scale": 0.81640625,
+      "pivot_in_cell": [
+        209,
+        319.92265322862596
+      ]
+    },
+    {
+      "frame": "F02",
+      "row": 0,
+      "column": 1,
+      "rect": [
+        418,
+        0,
+        836,
+        418
+      ],
+      "guide_uniform_scale": 0.81640625,
+      "pivot_in_cell": [
+        209,
+        319.92265322862596
+      ]
+    },
+    {
+      "frame": "F03",
+      "row": 0,
+      "column": 2,
+      "rect": [
+        836,
+        0,
+        1254,
+        418
+      ],
+      "guide_uniform_scale": 0.81640625,
+      "pivot_in_cell": [
+        209,
+        319.92265322862596
+      ]
+    },
+    {
+      "frame": "F04",
+      "row": 1,
+      "column": 0,
+      "rect": [
+        0,
+        418,
+        418,
+        836
+      ],
+      "guide_uniform_scale": 0.81640625,
+      "pivot_in_cell": [
+        209,
+        319.92265322862596
+      ]
+    },
+    {
+      "frame": "F05",
+      "row": 1,
+      "column": 1,
+      "rect": [
+        418,
+        418,
+        836,
+        836
+      ],
+      "guide_uniform_scale": 0.81640625,
+      "pivot_in_cell": [
+        209,
+        319.92265322862596
+      ]
+    },
+    {
+      "frame": "F06",
+      "row": 1,
+      "column": 2,
+      "rect": [
+        836,
+        418,
+        1254,
+        836
+      ],
+      "guide_uniform_scale": 0.81640625,
+      "pivot_in_cell": [
+        209,
+        319.92265322862596
+      ]
+    },
+    {
+      "frame": "F07",
+      "row": 2,
+      "column": 0,
+      "rect": [
+        0,
+        836,
+        418,
+        1254
+      ],
+      "guide_uniform_scale": 0.81640625,
+      "pivot_in_cell": [
+        209,
+        319.92265322862596
+      ]
+    },
+    {
+      "frame": "F08",
+      "row": 2,
+      "column": 1,
+      "rect": [
+        418,
+        836,
+        836,
+        1254
+      ],
+      "guide_uniform_scale": 0.81640625,
+      "pivot_in_cell": [
+        209,
+        319.92265322862596
+      ]
+    }
+  ],
+  "output_crop": "Fixed whole cells only. No bbox crop, per-frame move/scale/flip/cleanup. Guide reduction is uniform reference preparation, not final-art repair.",
+  "timing_ms": [
+    90,
+    90,
+    140,
+    65,
+    65,
+    95,
+    110,
+    90
+  ],
+  "animation_F08": "Preserve raw cell8 for inspection; diagnostic playback F08 byte-copies extracted F01. Eight exposures, seven selected contents, 745ms once ending F08.",
+  "F05": "New raw cell5 is unaccepted candidate; compare separately to original B, never label it original B or overwrite B.",
+  "checks": [
+    "native dimensions/alpha/grid blank9/leak/clipping",
+    "all raw cells/guide/whole atlas shown",
+    "phase order and right weapon, empty left, visible shoulder/elbow/grip or UNKNOWN",
+    "same-cell head/torso/boots sizes and contact drift without sword-total-bbox inference",
+    "full one-shot/ground/pivot/declared root motion"
+  ],
+  "stops": [
+    "moderation/hash/role/destination failure",
+    "one call exhausted",
+    "unclear grid correspondence: no guessed extraction",
+    "SE not readable: no other-direction calls under this contract"
+  ],
+  "next": "If SE phase sequence readable, separately review N back-facing whole atlas, then other directions; no extra allowance here.",
+  "owner_review": "NOT_REVIEWED",
+  "luna_session": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "backing_image_model": "UNKNOWN"
+}
