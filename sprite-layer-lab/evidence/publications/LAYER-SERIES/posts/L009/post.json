@@ -2,7 +2,7 @@
   "number": 9,
   "title": "看過持劍手，還得看另一隻手",
   "folder": "devlogs/L009_看過持劍手_還得看另一隻手",
-  "status": "draft",
+  "status": "published",
   "release_state": "NOT_PUBLISHED",
   "facebook": "【2D 精靈圖研究｜分圖層生成實驗】\n\n看過持劍手，還得看另一隻手\n\n這次和 AI 做劍士精靈圖，手部檢查不能只看拿劍的那一隻。\n\n其中一版，我指出持劍手的方向已經對了，但空著的手反而像另一隻右手。角色需要的是一左一右，不能因為畫面上的接點合理，就把這個問題放過。\n\n而且，空手沒有劍柄可以當參照，掌面、手背和手指排列反而更需要看清楚。前面有些 AI 審查沒有把問題擋下來，最後仍然要由我在預覽裡指出。\n\n後來的修正把左手掌指和整條左臂的多視角導引也留下來，讓產圖與檢查能對照同一個結構。這比只在文字裡重複強調左手，多了一個實際可看的依據。\n\n局部修正後有左手的像素支持，但我沒有把它擴大成整個角色都驗證完。這次最直接的提醒，就是每一隻手都要有自己的檢查，不能把注意力全放在武器上。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #角色設計 #Claude #Codex #AI協作 #AIAgent",
   "threads": [
@@ -171,6 +171,9 @@
     }
   ],
   "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
-  "published_platforms": [],
-  "publication_evidence": null
+  "published_platforms": [
+    "facebook",
+    "threads"
+  ],
+  "publication_evidence": "PUB-005"
 }
