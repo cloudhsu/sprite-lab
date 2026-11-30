@@ -1,0 +1,408 @@
+{
+  "post_id": "P003",
+  "number": 3,
+  "theme": "2D 精靈圖研究｜骨架引導整圖實驗",
+  "title": "八方向連播後，揪出跨格與轉臉",
+  "folder": "P003_八方向連播後_揪出跨格與轉臉",
+  "status": "draft",
+  "counts": {
+    "model_image_calls": 8,
+    "raw_atlases": 8,
+    "returned_native_pngs": 8,
+    "image_service_errors": 0,
+    "automatic_retries": 0,
+    "candidate_raw_cells": 64,
+    "distinct_raw_cell_hashes": 64,
+    "selected_exposures": 64,
+    "selected_unique_source_hashes": 56,
+    "diagnostic_animations": 8,
+    "valid_shared_checker_invocations": 260,
+    "flagged_checker_invocations": 67,
+    "unique_raw_cells_checked": 64,
+    "unique_raw_cells_with_flags": 64,
+    "invalid_source_check_invocations_preserved_excluded": 32,
+    "corrected_postprocess_source_mismatch_runs": 1,
+    "ai_reviewed_atlases": 8,
+    "ai_reviewed_raw_cells": 64,
+    "owner_accepted_new_cells": 0,
+    "owner_confirmed_defect_artifacts": 1,
+    "owner_reviewed_cells": "UNSPECIFIED_SCOPE_NOT_COUNTED_AS_64"
+  },
+  "footer": "AI 生成研究圖｜V001診斷｜新圖與動畫尚未驗收",
+  "facebook": "【2D 精靈圖研究｜骨架引導整圖實驗】\n\n八方向連播後，揪出跨格與轉臉\n\n這次先把atk01做成八方向、每向八次曝光，放到同一份網頁，能選方向、逐格看，也能連續播放。這篇記錄的是最初V001診斷版，包含失敗，還不是八向都正確的遊戲素材。\n\n前一輪逐張生成時，舉劍格接回主斬會忽然縮小。這回改成每個方向一次產一張3×3圖集，把整段姿勢放進共同上下文。Codex準備來源與程式，Astra逐批預審、看原圖和切片，Luna沿原會話產圖。\n\n這批八次呼叫得到八張1254×1254原圖，固定切出64個418×418原生候選格。播放有八向各八次曝光，但F08明定重用F01，所以選用的是56種來源格。原生第八格仍保存，可以切換來看。64格不是64次獨立生成，也不能當成64次成功。\n\n至少現在能一起看出起劍、過頭、前踏、主斬、隨揮和回收。Astra看有序靜格，認為SE比先前同方向逐張產生的F04–F06容易讀出連續動作；NE這次也能讀出主斬與隨揮。但有效單格解析度、共同上下文和生成方式一起變了，只能說這次結果，不能直接歸因哪一項有效。\n\n不同視角也讓檢查變得具體。S正面的主斬，護手下只露一小段寬刃；E側面的刀看起來長得多。這和導引的透視縮短相符，不能看到正面的劍短，就把它補成側向長刃。\n\n但N的第六格出現另一種問題：導引裡，前臂和刀身應受軀幹遮擋，回圖卻讓握手和一段銀刃往右伸，變成側掃。SW則是劍與跨步朝左，臉卻一直偏右。我看了也補了一句：「SW的臉是往SE方向。」這是方向層的缺陷確認，沒有把其他格或整段都當成驗收。\n\nW的問題更直接。第五格刀尖跨進第四格，固定切開後，第四格右邊多一枚銀片，第五格卻變成斷刃。程式也對應抓到碎片和邊界旗標。不能挪動裁窗或擦掉銀片，就說整段修好了，原始圖集必須留著查。\n\n回站也沒有自動解決。NW原生第八格比第一格高約26px；播放重用第一格後，第七格接到第八格仍有約28px的垂直跳動。重用第一格是播放配方，不代表模型自然回到了同一個地面位置。\n\n中途還出過一次程式錯誤：NE原圖正確，切圖入口卻取了E原圖，九個裁窗全用錯來源。Astra對照原圖逐像素攔下，後一批先停。我們保留錯版，不重新產圖，改成具名工作、來源hash、每格像素與播放來源一起核對，測試也補上兩個不同來源的案例。\n\n八向瀏覽器連播已驗過各相位與745ms單次停格，那是軟體行為檢查。64個原生格都有殘邊程式旗標，仍保留明暗與青底覆核；掌指細部、靴別或實際承重看不清的地方也不硬算通過。新圖集的F05是重新畫的候選，原B還在，接受狀態不轉移。\n\n接下來先處理我指出的SW面向，試一張明確左前視角的頭部參照，再看能否帶動整段完整人物生成。W跨格、N遮擋、NW收尾和E視角漂移也各自留下後續項目。這一輪的價值，是把整段、視角和切圖流程的問題一起攤出來，逐步留證據修正。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜骨架引導整圖實驗】\n\n八方向連播後，揪出跨格與轉臉\n\natk01初版八向都能逐格看、連播了。每向一次3×3圖集，八次呼叫抽64個原生候選格；播放F08重用F01，共56種選用來源。這是含失敗的診斷版，不把64格當64次成功。",
+    "2/3 S正面短露刃符合透視，不能補成側向長劍。但N隨揮把應遮住的刀畫成側掃，SW向左出劍卻朝SE轉臉；W刀尖更跨到前一格，切出銀片和斷刃。\n\nNW也不是重用第一格就接好了：F07接播放F08仍跳約28px。原圖、原生第八格和播放選格分開保留。",
+    "3/3 NE還曾切錯成E，Astra逐像素攔下。修正來源入口、保留錯版，不重產原圖，新增不同來源的回歸測試。\n\n瀏覽器已驗八向745ms一次停格；這是軟體檢查。殘邊旗標、未知掌指與實際動作接受仍分列。下一步先修SW臉朝SE，再處理W跨格等問題。原B和新F05不混為一談。 #精靈圖"
+  ],
+  "cards": [
+    {
+      "title": "八方向連播後，問題一起看見",
+      "images": [
+        {
+          "path": "evidence/publications/POSE-R006-P003/eight-direction-F05.png",
+          "box": [
+            58,
+            330,
+            964,
+            640
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "同相位F05：八方向的原生候選格",
+          "xy": [
+            58,
+            280
+          ],
+          "size": 27,
+          "width": 960
+        },
+        {
+          "text": "8次圖集呼叫／64原生格／8段診斷動畫。\nW含跨格缺陷，其他已知問題也不隱藏。",
+          "xy": [
+            58,
+            1020
+          ],
+          "size": 30,
+          "width": 960
+        },
+        {
+          "text": "同一完整格窗、相同展示比例；未移動人物修正。",
+          "xy": [
+            58,
+            1190
+          ],
+          "size": 23,
+          "width": 960
+        }
+      ]
+    },
+    {
+      "title": "同一次上下文，看完八個相位",
+      "images": [
+        {
+          "path": "evidence/experiments/R004/attempts/POSE-R004-SE-ATLAS-A01/raw.png",
+          "box": [
+            58,
+            315,
+            964,
+            780
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "SE原始圖集：八姿勢＋第九空格",
+          "xy": [
+            58,
+            270
+          ],
+          "size": 26,
+          "width": 960
+        },
+        {
+          "text": "原生第8格保留；播放F08另重用F01。\n每格418²，較獨立1254²回圖的有效解析度低。",
+          "xy": [
+            58,
+            1130
+          ],
+          "size": 27,
+          "width": 960
+        }
+      ]
+    },
+    {
+      "title": "正面露刃短，不一定是劍畫短",
+      "images": [
+        {
+          "path": "evidence/experiments/R006/exports/S/raw-cells/F05.png",
+          "box": [
+            58,
+            330,
+            460,
+            630
+          ]
+        },
+        {
+          "path": "evidence/experiments/R006/exports/E/raw-cells/F05.png",
+          "box": [
+            562,
+            330,
+            460,
+            630
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "左：S正面　右：E側向",
+          "xy": [
+            58,
+            280
+          ],
+          "size": 28,
+          "width": 960
+        },
+        {
+          "text": "S的刀朝鏡頭，只露小段寬刃；E側向較長。\n投影縮短與被身體遮擋，要和真實長度分開看。",
+          "xy": [
+            58,
+            1010
+          ],
+          "size": 29,
+          "width": 960
+        }
+      ]
+    },
+    {
+      "title": "第五格的刀尖，跑進第四格",
+      "images": [
+        {
+          "path": "evidence/publications/POSE-R006-P003/W-grid-boundary-detail.png",
+          "box": [
+            58,
+            345,
+            964,
+            630
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "W原始圖集局部，橘線為固定x418格界",
+          "xy": [
+            58,
+            285
+          ],
+          "size": 26,
+          "width": 960
+        },
+        {
+          "text": "刀刃跨線：F04多銀片，F05切成斷刃。\n保留原圖與失敗切片，不挪裁窗掩蓋。",
+          "xy": [
+            58,
+            1030
+          ],
+          "size": 30,
+          "width": 960
+        },
+        {
+          "text": "同一原圖視窗4倍展示；橘線是技術標註。",
+          "xy": [
+            58,
+            1190
+          ],
+          "size": 23,
+          "width": 960
+        }
+      ]
+    },
+    {
+      "title": "身體和劍向左，臉卻往SE",
+      "images": [
+        {
+          "path": "evidence/experiments/R006/exports/SW/raw-cells/F05.png",
+          "box": [
+            58,
+            330,
+            460,
+            620
+          ]
+        },
+        {
+          "path": "evidence/experiments/R006/exports/SW/raw-cells/F05-guide.png",
+          "box": [
+            562,
+            330,
+            460,
+            620
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "左：SW回圖　右：當時同相位導引",
+          "xy": [
+            58,
+            280
+          ],
+          "size": 27,
+          "width": 960
+        },
+        {
+          "text": "作者確認：「SW的臉是往SE方向」。\nV001的SW面向有誤，原圖保留作對照。\n新方向參照另輪試驗，成品仍由模型重畫。",
+          "xy": [
+            58,
+            1010
+          ],
+          "size": 29,
+          "width": 960
+        }
+      ]
+    },
+    {
+      "title": "重用第一格，也還有過渡跳動",
+      "images": [
+        {
+          "path": "evidence/experiments/R006/exports/NW/raw-cells/F07.png",
+          "box": [
+            58,
+            330,
+            460,
+            590
+          ]
+        },
+        {
+          "path": "evidence/experiments/R006/exports/NW/frames/F08.png",
+          "box": [
+            562,
+            330,
+            460,
+            590
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "NW：左F07　右播放F08（重用F01）",
+          "xy": [
+            58,
+            280
+          ],
+          "size": 27,
+          "width": 960
+        },
+        {
+          "text": "最下實像素y363 → y391，約28px位差。\n重用是配方，不是自然回站已經通過。",
+          "xy": [
+            58,
+            970
+          ],
+          "size": 30,
+          "width": 960
+        },
+        {
+          "text": "原生第8格另存；新圖集與整段動作尚未驗收。",
+          "xy": [
+            58,
+            1160
+          ],
+          "size": 25,
+          "width": 960
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "evidence/amendments/ATLAS-REVIEW-20261130/assessments.json",
+      "sha256": "c75e2285e51986c9a76bb8cd67a0aa0bc6a6ed3f9957ac584194a717440c3732"
+    },
+    {
+      "path": "evidence/amendments/OWNER-SW-FACING-20261130/feedback.json",
+      "sha256": "abd03d2273109ab86d338fbe98a071665f6e1650cf2d00542c4fb0ae2c769043"
+    },
+    {
+      "path": "evidence/deliveries/POSE-ANIMATION-20261130/INITIAL_STATISTICS.md",
+      "sha256": "5f38c1ec12bcd12318754ff73bca3205b837b23441e2a096662daba642a875e6"
+    },
+    {
+      "path": "evidence/deliveries/POSE-ANIMATION-20261130/checks/ATLAS-A04/receipt.json",
+      "sha256": "573ec2eefbc3b95db2ac31f515b27b131e122a16f026c7870f8f168098f17c33"
+    },
+    {
+      "path": "evidence/deliveries/POSE-ANIMATION-20261130/initial-eight-summary.json",
+      "sha256": "cfef99b6d267bdfdd232dd1c99c786e0ef90be9aac22f8053d3ad2cc4fe50f9c"
+    },
+    {
+      "path": "evidence/experiments/R004/attempts/POSE-R004-SE-ATLAS-A01/raw.png",
+      "sha256": "2e3dc2d4e15eaea35ba3871b5a0b9fd21ab71a5241429c1c25b5109739a807b5"
+    },
+    {
+      "path": "evidence/experiments/R004/exports/SE/raw-cells/F05.png",
+      "sha256": "f04f76028710eea42ffc5603a66fec64c6f5cd4fd469340c0c62b5a059603f29"
+    },
+    {
+      "path": "evidence/experiments/R005/exports/N/raw-cells/F05.png",
+      "sha256": "f7d9cc65da66d4526207777b782e009542f2b5354874a41a38fb4db8d9b85536"
+    },
+    {
+      "path": "evidence/experiments/R006/attempts/POSE-R006-W-ATLAS-A01/raw.png",
+      "sha256": "60cbd930c0a31cd0296bf20ca24e6cd4d8871e95e07a155415d581487f0ed25f"
+    },
+    {
+      "path": "evidence/experiments/R006/exports/E/raw-cells/F05.png",
+      "sha256": "17496fc9c3288cfb75c86ff8f7009b1541800d67ed0f913fb627e4fbf468f321"
+    },
+    {
+      "path": "evidence/experiments/R006/exports/NE/raw-cells/F05.png",
+      "sha256": "cf41b4802dddfee0d7bf25ecada565ec8d13e0ceea766d5bbdeb975548a37a9e"
+    },
+    {
+      "path": "evidence/experiments/R006/exports/NW/frames/F08.png",
+      "sha256": "c95c27e63f3d0f58f741f73258dfbb55f74513016e57bc41315aca2b62262891"
+    },
+    {
+      "path": "evidence/experiments/R006/exports/NW/raw-cells/F05.png",
+      "sha256": "09bdadb3be53d0dc0860f36fcb8cde88f509aa5c14dfb40c8201d297797c4838"
+    },
+    {
+      "path": "evidence/experiments/R006/exports/NW/raw-cells/F07.png",
+      "sha256": "1dd61eca6f5f3f6d4b6ef2d599d3ea04094e5a23bbd57d3561a5468fe7501ae2"
+    },
+    {
+      "path": "evidence/experiments/R006/exports/S/raw-cells/F05.png",
+      "sha256": "389cd2f8a696685d0962cca3eb2c7f3edd91646eb1fbf1c550367c69c53d7361"
+    },
+    {
+      "path": "evidence/experiments/R006/exports/SW/raw-cells/F05-guide.png",
+      "sha256": "97b678b20b1eb71daf5cdab521819f792add196e0c1cd0d70ccced9833bd0f44"
+    },
+    {
+      "path": "evidence/experiments/R006/exports/SW/raw-cells/F05.png",
+      "sha256": "a38a658ffe2d929b7e7dc65844432c965e9fd177b10068cb2bca5dd3457f21bf"
+    },
+    {
+      "path": "evidence/experiments/R006/exports/W/raw-cells/F05.png",
+      "sha256": "1e7d3150194e2222032654a61138b72b18c3edc79a2e4a1fb9474561770d653c"
+    },
+    {
+      "path": "evidence/experiments/R006/reviews/astra-batch-01.md",
+      "sha256": "9b8417a001e9c4dbd5bbe58ccd6093c559f055bb72cd1a70403111ad2fd2aa0b"
+    },
+    {
+      "path": "evidence/experiments/R006/reviews/astra-batch-02.md",
+      "sha256": "3e4c728ac6fb8741d974bbdd357f6af5d26001959fe795edb070c3e6ff484f88"
+    },
+    {
+      "path": "evidence/experiments/R006/reviews/astra-batch-03.md",
+      "sha256": "1375fc34dbe168b9e17ef0244298fcad43ab36db8f6eb9f93c3a3dee60ddbae3"
+    },
+    {
+      "path": "evidence/publications/POSE-R001-P001/build.py",
+      "sha256": "3ffec0c5d6f02dd2371b758854c92dc27ef5733320bc2ba6b573056239e5f5b1"
+    },
+    {
+      "path": "evidence/publications/POSE-R003-P002/build.py",
+      "sha256": "0e68ccdfe701598fe9b15ba9226618835741321c4c9381acc57b519a5259aa92"
+    },
+    {
+      "path": "evidence/publications/POSE-R006-P003/W-grid-boundary-detail.png",
+      "sha256": "cfde6f13c41c721e16a61b14ebd880fa76d3143621f7a2bbe05b0bbaadb320fb"
+    },
+    {
+      "path": "evidence/publications/POSE-R006-P003/build.py",
+      "sha256": "bc47795f7d10a32623ce654e6a511864a347e9a8e9e4b152aedb20c4a41db7b9"
+    },
+    {
+      "path": "evidence/publications/POSE-R006-P003/diagram-recipe.json",
+      "sha256": "623e9a7d5190fb402aaf0a52d782a969254b64914653abb9a42940ae3b771916"
+    },
+    {
+      "path": "evidence/publications/POSE-R006-P003/eight-direction-F05.png",
+      "sha256": "7a359131c5bc98671b81ed11f96978e23fcbb9ad997bfc6acb66cabccf17f427"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "POSE-R007-CONTRACT-v1",
+  "purpose": "SW HEAD ORIENTATION REFERENCE, NOT A SPRITE FRAME OR LAYER COMPOSITE",
+  "trigger": "Owner confirms R006-SW face points SE; per-cell owner scope unspecified",
+  "hypothesis": "An explicit camera-specific head cue can yield a usable SW directional identity reference for a later whole-atlas generation; no causal claim from one head.",
+  "fixed": [
+    "accepted B identity pixels in declared head crop",
+    "same SW orthographic yaw/pitch and world face-forward vector",
+    "original Luna session",
+    "transparent raw retained"
+  ],
+  "budget": {
+    "total_image_calls": 1,
+    "per_job": 1,
+    "automatic_retry": 0,
+    "repair_calls": 0
+  },
+  "checks": [
+    "head itself has left-pointing nose/midline with front-three-quarter cheek/eye visibility",
+    "ear/jaw/neck support same turn, not only pupils looking left",
+    "recognizable accepted B identity",
+    "full head/short neck only, native alpha and no guide leakage",
+    "hidden direction or identity UNKNOWN, not pass"
+  ],
+  "gate": "Only if existing Astra independently confirms both SW direction and identity: prepare a separate R008 full SW atlas packet including this exact head raw/hash. This contract does not permit R008 calls.",
+  "stops": [
+    "hash/hold/role/destination mismatch",
+    "any moderation: stop, no prompt alteration/retry",
+    "one call exhausted",
+    "direction or identity insufficient: stop at head reference, do not dispatch R008"
+  ],
+  "comparison": "historical SW atlas vs later extra-head-context atlas will also have uncontrolled model variation; not a general success rate",
+  "owner_review": "NOT_REVIEWED",
+  "backing_image_model": "UNKNOWN",
+  "layer_research": "PAUSED_BY_OWNER"
+}

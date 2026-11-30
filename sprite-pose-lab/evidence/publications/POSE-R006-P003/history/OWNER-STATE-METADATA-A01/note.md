@@ -1,0 +1,1 @@
+只更新owner review狀態分類的來源索引；公開TXT及6PNG均經既有receipt逐位元一致檢查，沒有改文圖或作者接受。

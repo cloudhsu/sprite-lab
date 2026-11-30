@@ -1,0 +1,453 @@
+{
+  "id": "POSE-INITIAL-EIGHT-ATLAS-SUMMARY",
+  "scope": "R004-R006 initial ATLAS-V001 only; excludes R001-R003 single frames and later R007/R008 SW head correction",
+  "counts": {
+    "model_image_calls": 8,
+    "raw_atlases": 8,
+    "returned_native_pngs": 8,
+    "image_service_errors": 0,
+    "automatic_retries": 0,
+    "candidate_raw_cells": 64,
+    "distinct_raw_cell_hashes": 64,
+    "selected_exposures": 64,
+    "selected_unique_source_hashes": 56,
+    "diagnostic_animations": 8,
+    "valid_shared_checker_invocations": 260,
+    "flagged_checker_invocations": 67,
+    "unique_raw_cells_checked": 64,
+    "unique_raw_cells_with_flags": 64,
+    "invalid_source_check_invocations_preserved_excluded": 32,
+    "corrected_postprocess_source_mismatch_runs": 1,
+    "ai_reviewed_atlases": 8,
+    "ai_reviewed_raw_cells": 64,
+    "owner_accepted_new_cells": 0,
+    "owner_confirmed_defect_artifacts": 1,
+    "owner_reviewed_cells": "UNSPECIFIED_SCOPE_NOT_COUNTED_AS_64"
+  },
+  "criteria": {
+    "returned_native_pngs": "Exact per-job artifact hash, packet, named destination and native1254 RGBA verified; not anatomy/art success",
+    "program_flags": "Nonzero shared mode result per raw cell; fringe flag is not automatic art rejection. Duplicate selectedF08 check counted in invocations, raw candidate denominator deduplicated.",
+    "ai": "Ordered static review; known issues/UNKNOWN retained, not owner acceptance",
+    "owner": "SW direction-level face-SE defect confirmed; no per-cell coverage or acceptance inferred"
+  },
+  "program_unique_cell_flags_by_mode": {
+    "edge-fringe": 64,
+    "stray-fragment": 1,
+    "edge-clip": 1
+  },
+  "directions": [
+    {
+      "direction": "N",
+      "round": "R005",
+      "job_id": "POSE-R005-N-ATLAS-A01",
+      "model_calls": 1,
+      "raw_atlas_sha256": "aee4a8bab584ce9a2c994d1fcd6523377a47d259589ec7b70adbdbbef9c7fac8",
+      "native_canvas": [
+        1254,
+        1254
+      ],
+      "raw_candidate_cells": 8,
+      "selected_exposures": 8,
+      "selected_source_cells": 7,
+      "duration_ms": 745,
+      "requested_role_model": "gpt-6-luna",
+      "provider_returned_model": "UNKNOWN",
+      "exact_backing_image_model": "UNKNOWN",
+      "raw_cells_with_program_flags": 8,
+      "flags": {
+        "F01": [
+          "edge-fringe"
+        ],
+        "F02": [
+          "edge-fringe"
+        ],
+        "F03": [
+          "edge-fringe"
+        ],
+        "F04": [
+          "edge-fringe"
+        ],
+        "F05": [
+          "edge-fringe"
+        ],
+        "F06": [
+          "edge-fringe"
+        ],
+        "F07": [
+          "edge-fringe"
+        ],
+        "F08": [
+          "edge-fringe"
+        ]
+      },
+      "empty9_alpha_max": 2,
+      "extraction_sha256": "ee1f4ffeb65e2ef9d8e4c82ddd9e695914e292b1fad34c4e33d91542c6f33fd1"
+    },
+    {
+      "direction": "NE",
+      "round": "R006",
+      "job_id": "POSE-R006-NE-ATLAS-A01",
+      "model_calls": 1,
+      "raw_atlas_sha256": "3ec7164ea3a81aafde3103241272e1b62765d39a505a709accd514763e32c3a0",
+      "native_canvas": [
+        1254,
+        1254
+      ],
+      "raw_candidate_cells": 8,
+      "selected_exposures": 8,
+      "selected_source_cells": 7,
+      "duration_ms": 745,
+      "requested_role_model": "gpt-6-luna",
+      "provider_returned_model": "UNKNOWN",
+      "exact_backing_image_model": "UNKNOWN",
+      "raw_cells_with_program_flags": 8,
+      "flags": {
+        "F01": [
+          "edge-fringe"
+        ],
+        "F02": [
+          "edge-fringe"
+        ],
+        "F03": [
+          "edge-fringe"
+        ],
+        "F04": [
+          "edge-fringe"
+        ],
+        "F05": [
+          "edge-fringe"
+        ],
+        "F06": [
+          "edge-fringe"
+        ],
+        "F07": [
+          "edge-fringe"
+        ],
+        "F08": [
+          "edge-fringe"
+        ]
+      },
+      "empty9_alpha_max": 1,
+      "extraction_sha256": "94ffe6dfe0288a1767ff1aceaaa7f8d8cce9df3c2241f34d4decb3eef5be5dc2"
+    },
+    {
+      "direction": "E",
+      "round": "R006",
+      "job_id": "POSE-R006-E-ATLAS-A01",
+      "model_calls": 1,
+      "raw_atlas_sha256": "e02d00a968d30f98244fa28d4cf2067407dfc658a9315625c25abe0e639e5aa5",
+      "native_canvas": [
+        1254,
+        1254
+      ],
+      "raw_candidate_cells": 8,
+      "selected_exposures": 8,
+      "selected_source_cells": 7,
+      "duration_ms": 745,
+      "requested_role_model": "gpt-6-luna",
+      "provider_returned_model": "UNKNOWN",
+      "exact_backing_image_model": "UNKNOWN",
+      "raw_cells_with_program_flags": 8,
+      "flags": {
+        "F01": [
+          "edge-fringe"
+        ],
+        "F02": [
+          "edge-fringe"
+        ],
+        "F03": [
+          "edge-fringe"
+        ],
+        "F04": [
+          "edge-fringe"
+        ],
+        "F05": [
+          "edge-fringe"
+        ],
+        "F06": [
+          "edge-fringe"
+        ],
+        "F07": [
+          "edge-fringe"
+        ],
+        "F08": [
+          "edge-fringe"
+        ]
+      },
+      "empty9_alpha_max": 1,
+      "extraction_sha256": "c5e4a6e8c91161c01bf074658809f9b9c108b2e8ea0f08b80ab5e64866357e85"
+    },
+    {
+      "direction": "SE",
+      "round": "R004",
+      "job_id": "POSE-R004-SE-ATLAS-A01",
+      "model_calls": 1,
+      "raw_atlas_sha256": "2e3dc2d4e15eaea35ba3871b5a0b9fd21ab71a5241429c1c25b5109739a807b5",
+      "native_canvas": [
+        1254,
+        1254
+      ],
+      "raw_candidate_cells": 8,
+      "selected_exposures": 8,
+      "selected_source_cells": 7,
+      "duration_ms": 745,
+      "requested_role_model": "gpt-6-luna",
+      "provider_returned_model": "UNKNOWN",
+      "exact_backing_image_model": "UNKNOWN",
+      "raw_cells_with_program_flags": 8,
+      "flags": {
+        "F01": [
+          "edge-fringe"
+        ],
+        "F02": [
+          "edge-fringe"
+        ],
+        "F03": [
+          "edge-fringe"
+        ],
+        "F04": [
+          "edge-fringe"
+        ],
+        "F05": [
+          "edge-fringe"
+        ],
+        "F06": [
+          "edge-fringe"
+        ],
+        "F07": [
+          "edge-fringe"
+        ],
+        "F08": [
+          "edge-fringe"
+        ]
+      },
+      "empty9_alpha_max": 1,
+      "extraction_sha256": "99e4df026537a7c344eed82ca0791ee4dd68ef8b9db3e7d4173b0dedc9b575c1"
+    },
+    {
+      "direction": "S",
+      "round": "R006",
+      "job_id": "POSE-R006-S-ATLAS-A01",
+      "model_calls": 1,
+      "raw_atlas_sha256": "d70b4ec2466d76bd25df85c7d274c34037f50e0118bcc35acf894753ee6e7361",
+      "native_canvas": [
+        1254,
+        1254
+      ],
+      "raw_candidate_cells": 8,
+      "selected_exposures": 8,
+      "selected_source_cells": 7,
+      "duration_ms": 745,
+      "requested_role_model": "gpt-6-luna",
+      "provider_returned_model": "UNKNOWN",
+      "exact_backing_image_model": "UNKNOWN",
+      "raw_cells_with_program_flags": 8,
+      "flags": {
+        "F01": [
+          "edge-fringe"
+        ],
+        "F02": [
+          "edge-fringe"
+        ],
+        "F03": [
+          "edge-fringe"
+        ],
+        "F04": [
+          "edge-fringe"
+        ],
+        "F05": [
+          "edge-fringe"
+        ],
+        "F06": [
+          "edge-fringe"
+        ],
+        "F07": [
+          "edge-fringe"
+        ],
+        "F08": [
+          "edge-fringe"
+        ]
+      },
+      "empty9_alpha_max": 1,
+      "extraction_sha256": "e14e9f32c70c41bf789e782da6d1b7fd6e458baf231cd92fef0e76afeeb77522"
+    },
+    {
+      "direction": "SW",
+      "round": "R006",
+      "job_id": "POSE-R006-SW-ATLAS-A01",
+      "model_calls": 1,
+      "raw_atlas_sha256": "823e8fcc7a51675467eeec7dae2d1b76a919a2f0a2bad9f142388f4f8d03a330",
+      "native_canvas": [
+        1254,
+        1254
+      ],
+      "raw_candidate_cells": 8,
+      "selected_exposures": 8,
+      "selected_source_cells": 7,
+      "duration_ms": 745,
+      "requested_role_model": "gpt-6-luna",
+      "provider_returned_model": "UNKNOWN",
+      "exact_backing_image_model": "UNKNOWN",
+      "raw_cells_with_program_flags": 8,
+      "flags": {
+        "F01": [
+          "edge-fringe"
+        ],
+        "F02": [
+          "edge-fringe"
+        ],
+        "F03": [
+          "edge-fringe"
+        ],
+        "F04": [
+          "edge-fringe"
+        ],
+        "F05": [
+          "edge-fringe"
+        ],
+        "F06": [
+          "edge-fringe"
+        ],
+        "F07": [
+          "edge-fringe"
+        ],
+        "F08": [
+          "edge-fringe"
+        ]
+      },
+      "empty9_alpha_max": 1,
+      "extraction_sha256": "d5833e4a0d370ff4e6b91efb1bffac5f010ae1b849c96eef10677b5847bf44b7"
+    },
+    {
+      "direction": "W",
+      "round": "R006",
+      "job_id": "POSE-R006-W-ATLAS-A01",
+      "model_calls": 1,
+      "raw_atlas_sha256": "60cbd930c0a31cd0296bf20ca24e6cd4d8871e95e07a155415d581487f0ed25f",
+      "native_canvas": [
+        1254,
+        1254
+      ],
+      "raw_candidate_cells": 8,
+      "selected_exposures": 8,
+      "selected_source_cells": 7,
+      "duration_ms": 745,
+      "requested_role_model": "gpt-6-luna",
+      "provider_returned_model": "UNKNOWN",
+      "exact_backing_image_model": "UNKNOWN",
+      "raw_cells_with_program_flags": 8,
+      "flags": {
+        "F01": [
+          "edge-fringe"
+        ],
+        "F02": [
+          "edge-fringe"
+        ],
+        "F03": [
+          "edge-fringe"
+        ],
+        "F04": [
+          "stray-fragment",
+          "edge-fringe"
+        ],
+        "F05": [
+          "edge-clip",
+          "edge-fringe"
+        ],
+        "F06": [
+          "edge-fringe"
+        ],
+        "F07": [
+          "edge-fringe"
+        ],
+        "F08": [
+          "edge-fringe"
+        ]
+      },
+      "empty9_alpha_max": 1,
+      "extraction_sha256": "a97b53355acfe2be801a2c99ba2d7ab56fd60b4e7d36cbde1509c147c6397291"
+    },
+    {
+      "direction": "NW",
+      "round": "R006",
+      "job_id": "POSE-R006-NW-ATLAS-A01",
+      "model_calls": 1,
+      "raw_atlas_sha256": "d7f8a8bf1ddc304ebc6bc793d8049fc228a22a47333077525d8afaf12b507010",
+      "native_canvas": [
+        1254,
+        1254
+      ],
+      "raw_candidate_cells": 8,
+      "selected_exposures": 8,
+      "selected_source_cells": 7,
+      "duration_ms": 745,
+      "requested_role_model": "gpt-6-luna",
+      "provider_returned_model": "UNKNOWN",
+      "exact_backing_image_model": "UNKNOWN",
+      "raw_cells_with_program_flags": 8,
+      "flags": {
+        "F01": [
+          "edge-fringe"
+        ],
+        "F02": [
+          "edge-fringe"
+        ],
+        "F03": [
+          "edge-fringe"
+        ],
+        "F04": [
+          "edge-fringe"
+        ],
+        "F05": [
+          "edge-fringe"
+        ],
+        "F06": [
+          "edge-fringe"
+        ],
+        "F07": [
+          "edge-fringe"
+        ],
+        "F08": [
+          "edge-fringe"
+        ]
+      },
+      "empty9_alpha_max": 1,
+      "extraction_sha256": "fac2cb4a3c1c1f460d8d7e73188c2203918c11318dc5f8fd1b07f76541a38416"
+    }
+  ],
+  "known_findings": {
+    "hard_grid_ownership": [
+      "W/F04 contains F05 tip",
+      "W/F05 blade cut at fixed cell boundary"
+    ],
+    "view_or_occlusion": [
+      "N/F06 exposed blade unlike guide occlusion",
+      "E/F02-F04 front-oblique drift",
+      "SW head facesSE while actionSW"
+    ],
+    "arm_ownership": [
+      "W/F01,F07,rawF08 vs F05 attribution inconsistency"
+    ],
+    "raw_recovery_drift": [
+      "SE rawF08 about16px up",
+      "NW rawF08 about26px up; selectedF07->F08 about28px jump"
+    ],
+    "pose_adherence": [
+      "NE F06 arm straighter, stride wider than guide"
+    ],
+    "unknown": [
+      "palm/thumb laterality where insufficient pixels",
+      "actual weight-bearing",
+      "owner acceptance of new motion"
+    ]
+  },
+  "browser": {
+    "receipt": "checks/ATLAS-A04/receipt.json",
+    "observed_directions": 8,
+    "all_eight_phases_observed_each": true,
+    "all_once_end_F08": true,
+    "scope": "Software timing/control behavior only, no art acceptance"
+  },
+  "F08_policy": "All raw cell8 preserved; playback8 byte-copies cell1. Reuse does not prove natural recovery.",
+  "backing_image_model": "UNKNOWN"
+}

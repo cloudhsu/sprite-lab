@@ -1,0 +1,225 @@
+{
+  "baseline_assessment_sha256": "c75e2285e51986c9a76bb8cd67a0aa0bc6a6ed3f9957ac584194a717440c3732",
+  "version_id": "ATLAS-V002",
+  "changed_direction": "SW",
+  "directions": {
+    "SE": {
+      "status": "DIAGNOSTIC_REVIEWED_WITH_POSITION_DRIFT",
+      "common": [
+        "八相位可辨，圖集中的F05為新候選，並非原B。",
+        "原第9格有alpha1殘留；殘邊旗標保留，未當成美術通過。"
+      ],
+      "frames": {
+        "F08": [
+          {
+            "message": "原生回站格較F01約高16px；播放選格則逐位元重用F01。",
+            "native_only": true
+          }
+        ]
+      },
+      "unknowns": [
+        "拇指／掌背的解剖手別",
+        "左右靴別與實際承重"
+      ],
+      "source": "evidence/experiments/R004/reviews/astra-results.md",
+      "owner_review": "NOT_REVIEWED"
+    },
+    "N": {
+      "status": "DIAGNOSTIC_WITH_OCCLUSION_DEFECT",
+      "common": [
+        "八格維持正背面；掌指被遮擋處不強行認證。"
+      ],
+      "frames": {
+        "F05": [
+          {
+            "message": "刀尖朝上符合N投影；護手已降至頭側，不能只憑劍朝上判斷仍在舉劍。"
+          }
+        ],
+        "F06": [
+          {
+            "message": "已知缺陷：原導引前臂／刀身受軀幹遮擋，成圖卻把拳、護手和水平刃伸到右側，隨揮讀成側掃。"
+          }
+        ]
+      },
+      "unknowns": [
+        "手掌細部",
+        "實際承重"
+      ],
+      "source": "evidence/experiments/R005/reviews/astra-results.md",
+      "owner_review": "NOT_REVIEWED"
+    },
+    "NE": {
+      "status": "DIAGNOSTIC_WITH_POSE_DEVIATION",
+      "common": [
+        "後斜面向維持；人物與跨步比格內導引大。",
+        "切格來源錯配已更正，原圖未重產；目前九格均核對NE原圖。"
+      ],
+      "frames": {
+        "F06": [
+          {
+            "message": "已知偏差：持劍臂比導引向外伸得更直；劍由F05右上轉為右下，兩靴跨距延續。"
+          }
+        ]
+      },
+      "unknowns": [
+        "掌指解剖手別",
+        "實際承重"
+      ],
+      "source": "evidence/experiments/R006/reviews/astra-batch-01.md",
+      "owner_review": "NOT_REVIEWED"
+    },
+    "E": {
+      "status": "DIAGNOSTIC_WITH_LOCAL_VIEW_DRIFT",
+      "common": [
+        "整體朝右可讀，人物比格內導引大。"
+      ],
+      "frames": {
+        "F02": [
+          {
+            "message": "已知視角漂移：胸前衣襟、腰帶與遠側空手露出較多，偏前斜而非嚴格側視。"
+          }
+        ],
+        "F03": [
+          {
+            "message": "已知視角漂移：上身較導引前斜。"
+          }
+        ],
+        "F04": [
+          {
+            "message": "已知視角漂移：上身較導引前斜；F05–F06又較接近側視。"
+          }
+        ]
+      },
+      "unknowns": [
+        "掌背／拇指解剖手別",
+        "實際承重"
+      ],
+      "source": "evidence/experiments/R006/reviews/astra-batch-01.md",
+      "owner_review": "NOT_REVIEWED"
+    },
+    "S": {
+      "status": "DIAGNOSTIC_REVIEWED_FORESHORTENING_READABLE",
+      "common": [
+        "正面主斬及隨揮可讀；人物比格內導引大。"
+      ],
+      "frames": {
+        "F05": [
+          {
+            "message": "護手下只露小段寬刃，刀尖在兩腿間，符合正面透視縮短，不要求補成側向長刃。"
+          }
+        ],
+        "F06": [
+          {
+            "message": "握拳降低後向下露刃變長，與F05靴位大致延續。"
+          }
+        ]
+      },
+      "unknowns": [
+        "掌背／拇指根／四指解剖順序",
+        "實際承重"
+      ],
+      "source": "evidence/experiments/R006/reviews/astra-batch-02.md",
+      "owner_review": "NOT_REVIEWED"
+    },
+    "SW": {
+      "status": "DIRECTION_IMPROVED_WITH_REMAINING_POSE_DEVIATION",
+      "common": [
+        "與V001同格比較，鼻線／下顎已轉向左前，未再重現SE面向；僅此一次圖集觀察。",
+        "新頭參照只作生成上下文；完整人物由模型重畫。人物仍比guide大。"
+      ],
+      "frames": {
+        "F04": [
+          {
+            "message": "仍未解：導引刀尖在握手左上，新舊版均畫成右上。"
+          }
+        ],
+        "F05": [
+          {
+            "message": "新版鼻線、前踏與出劍同向左側；面向有改善，尚未取得作者接受。"
+          }
+        ],
+        "F06": [
+          {
+            "message": "臉較近正面但鼻偏左；持劍臂仍比導引直，握點較外伸。"
+          }
+        ],
+        "F08": [
+          {
+            "message": "原生F08與F01主要輪廓上下界接近，但像素不同；播放仍按配方重用F01。",
+            "native_only": true
+          }
+        ]
+      },
+      "unknowns": [
+        "拇指／掌背解剖側別",
+        "實際承重",
+        "作者對新動作的接受"
+      ],
+      "source": "evidence/experiments/R008/reviews/astra-results.md",
+      "owner_review": "NOT_REVIEWED"
+    },
+    "W": {
+      "status": "DIAGNOSTIC_GRID_OWNERSHIP_AND_ARM_DEFECT",
+      "common": [
+        "朝左主斬／隨揮可讀，但W跨格，未通過格界與持劍臂一致性。"
+      ],
+      "frames": {
+        "F01": [
+          {
+            "message": "持劍手可從近側大肩甲垂臂追到握柄，與F05近側空手讀法衝突。"
+          }
+        ],
+        "F04": [
+          {
+            "message": "已知硬缺陷：右邊銀片來自F05跨格刀尖，不是此格動作；不能刪片就聲稱整段正確。"
+          }
+        ],
+        "F05": [
+          {
+            "message": "已知硬缺陷：刀尖跨入F04固定格，切片左側斷刃；原圖170個alpha≥128像素越界。"
+          }
+        ],
+        "F07": [
+          {
+            "message": "持劍臂歸屬與F05不一致。"
+          }
+        ],
+        "F08": [
+          {
+            "message": "原生第8格持劍臂歸屬有同樣不一致；播放重用F01亦未解決此問題。"
+          }
+        ]
+      },
+      "unknowns": [
+        "拇指／掌背細部",
+        "實際承重"
+      ],
+      "source": "evidence/experiments/R006/reviews/astra-batch-03.md",
+      "owner_review": "NOT_REVIEWED"
+    },
+    "NW": {
+      "status": "DIAGNOSTIC_WITH_RECOVERY_JUMP",
+      "common": [
+        "後斜面向及主斬／隨揮可辨，主要輪廓在格內。"
+      ],
+      "frames": {
+        "F07": [
+          {
+            "message": "到播放F08（重用F01）的最下實像素由y363到391，約28px垂直跳動。"
+          }
+        ],
+        "F08": [
+          {
+            "message": "原生F08約比F01高26px；重用F01沒有修掉F07→F08過渡位移。"
+          }
+        ]
+      },
+      "unknowns": [
+        "掌指解剖側別",
+        "實際承重"
+      ],
+      "source": "evidence/experiments/R006/reviews/astra-batch-03.md",
+      "owner_review": "NOT_REVIEWED"
+    }
+  }
+}
