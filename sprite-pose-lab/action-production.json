@@ -1,0 +1,737 @@
+{
+  "id": "POSE-ACTION-EXPANSION-001",
+  "version": 1,
+  "status": "STAGED_RESEARCH_PLAN_NOT_GENERATION_ALLOWANCE",
+  "date": "2026-12-02",
+  "source_action_ids": {
+    "path": "../sprite-layer-lab/action-catalog.json",
+    "sha256": "506893bcccaf83d12f179c9ce6a700589de325cfbdd921237e8f2fa2105dd3cf",
+    "authority": "既有全專案動作ID與順序；本表只管pose試案與來源選擇，不修改layer狀態"
+  },
+  "owner_feedback": {
+    "path": "evidence/amendments/OWNER-R011-EXPAND-20261202/feedback.json",
+    "sha256": "3038da0d7641aaa37bb1c90c12fd8c92f4c80df1413cf64e0df1785d92afd8ac"
+  },
+  "directions": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "actions": [
+    {
+      "id": "idle",
+      "label": "待機",
+      "trial_source_frames": 3,
+      "frame_count_status": "PROPOSED_NOT_FROZEN",
+      "trial_loop": true,
+      "phase_theme": "吐氣末→過渡→吸氣峰→過渡，能看出胸廓／肩背與衣服呼吸變化",
+      "limits": "雙腳與root固定；整人平移或只有晃頭不算完成。先三來源，辨讀不足增格。",
+      "trial_breathing": {
+        "source_states": [
+          "A吐氣末",
+          "B過渡",
+          "C吸氣峰"
+        ],
+        "exposures": [
+          "A",
+          "B",
+          "C",
+          "B"
+        ],
+        "durations_ms": [
+          700,
+          400,
+          500,
+          400
+        ],
+        "total_ms": 2000,
+        "status": "ARTISTIC_TRIAL_NOT_FROZEN",
+        "loop": true
+      },
+      "owner_requirement_source": "evidence/amendments/OWNER-R011-EXPAND-20261202/idle-breathing.json"
+    },
+    {
+      "id": "atk01",
+      "label": "第一段攻擊",
+      "trial_source_frames": 8,
+      "frame_count_status": "EXISTING_ATK01_TIMELINE",
+      "trial_loop": false,
+      "phase_theme": "既定8曝光／745ms；播放F08顯式重用F01",
+      "limits": "八向已有診斷版，W用R011，其他缺陷保留"
+    },
+    {
+      "id": "atk02",
+      "label": "第二段攻擊",
+      "trial_source_frames": 6,
+      "frame_count_status": "PROPOSED_NOT_FROZEN",
+      "trial_loop": false,
+      "phase_theme": "承接→轉勢→蓄勢→出劍→隨揮→回收",
+      "limits": "NW先驗接atk01；單段回站與接atk03分支另列"
+    },
+    {
+      "id": "atk03",
+      "label": "第三段攻擊",
+      "trial_source_frames": 7,
+      "frame_count_status": "PROPOSED_NOT_FROZEN",
+      "trial_loop": false,
+      "phase_theme": "承接→蓄勢→啟斬→主斬→隨揮→回收→待機",
+      "limits": "蓄勢／主斬／收尾非等速；新增補格另計"
+    },
+    {
+      "id": "move",
+      "label": "一般移動",
+      "trial_source_frames": 8,
+      "frame_count_status": "PROPOSED_NOT_FROZEN",
+      "trial_loop": true,
+      "phase_theme": "每腿落腳／承接／經過／提腿，左右交替",
+      "limits": "先採跑步設計草案；未定引擎移速"
+    },
+    {
+      "id": "dash",
+      "label": "短距衝刺",
+      "trial_source_frames": 5,
+      "frame_count_status": "PROPOSED_NOT_FROZEN",
+      "trial_loop": false,
+      "phase_theme": "壓低→蹬出→伸展→煞停→恢復",
+      "limits": "短衝為試案；若改持續衝刺須拆起步／循環／停止"
+    },
+    {
+      "id": "cast",
+      "label": "左手施法",
+      "trial_source_frames": 6,
+      "frame_count_status": "PROPOSED_NOT_FROZEN",
+      "trial_loop": false,
+      "phase_theme": "準備→抬左手→聚勢→施放→收手→回站",
+      "limits": "右手持劍；人物與魔法VFX分開"
+    },
+    {
+      "id": "hurt",
+      "label": "受擊恢復",
+      "trial_source_frames": 4,
+      "frame_count_status": "PROPOSED_NOT_FROZEN",
+      "trial_loop": false,
+      "phase_theme": "受擊→最大回縮→回彈→恢復",
+      "limits": "先固定一種受擊向量，再變人物視角；不是8×8受擊組合"
+    }
+  ],
+  "clips": [
+    {
+      "action": "idle",
+      "direction": "N",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "idle",
+      "direction": "NE",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "idle",
+      "direction": "E",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "idle",
+      "direction": "SE",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "idle",
+      "direction": "S",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "idle",
+      "direction": "SW",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "idle",
+      "direction": "W",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "idle",
+      "direction": "NW",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk01",
+      "direction": "N",
+      "production_status": "PLAYABLE_DIAGNOSTIC_WITH_LIMITATIONS",
+      "selected_version": "ATLAS-V002",
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": "#action=atk01&version=ATLAS-V002&direction=N&frame=F01&inspection=selected"
+    },
+    {
+      "action": "atk01",
+      "direction": "NE",
+      "production_status": "PLAYABLE_DIAGNOSTIC_WITH_LIMITATIONS",
+      "selected_version": "ATLAS-V002",
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": "#action=atk01&version=ATLAS-V002&direction=NE&frame=F01&inspection=selected"
+    },
+    {
+      "action": "atk01",
+      "direction": "E",
+      "production_status": "PLAYABLE_DIAGNOSTIC_WITH_LIMITATIONS",
+      "selected_version": "ATLAS-V002",
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": "#action=atk01&version=ATLAS-V002&direction=E&frame=F01&inspection=selected"
+    },
+    {
+      "action": "atk01",
+      "direction": "SE",
+      "production_status": "PLAYABLE_DIAGNOSTIC_WITH_LIMITATIONS",
+      "selected_version": "ATLAS-V002",
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": "#action=atk01&version=ATLAS-V002&direction=SE&frame=F01&inspection=selected"
+    },
+    {
+      "action": "atk01",
+      "direction": "S",
+      "production_status": "PLAYABLE_DIAGNOSTIC_WITH_LIMITATIONS",
+      "selected_version": "ATLAS-V002",
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": "#action=atk01&version=ATLAS-V002&direction=S&frame=F01&inspection=selected"
+    },
+    {
+      "action": "atk01",
+      "direction": "SW",
+      "production_status": "PLAYABLE_DIAGNOSTIC_WITH_LIMITATIONS",
+      "selected_version": "ATLAS-V002",
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": "#action=atk01&version=ATLAS-V002&direction=SW&frame=F01&inspection=selected"
+    },
+    {
+      "action": "atk01",
+      "direction": "W",
+      "production_status": "PLAYABLE_DIAGNOSTIC_WITH_LIMITATIONS",
+      "selected_version": "ATLAS-W-P011",
+      "owner_review": "POSITIVE_QUALIFIED_OVERALL_FEEDBACK",
+      "owner_note": "作者對R011展示整體大致肯定，未逐格接受",
+      "viewer_url": "#action=atk01&version=ATLAS-W-P011&direction=W&frame=F01&inspection=selected"
+    },
+    {
+      "action": "atk01",
+      "direction": "NW",
+      "production_status": "PLAYABLE_DIAGNOSTIC_WITH_LIMITATIONS",
+      "selected_version": "ATLAS-V002",
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": "#action=atk01&version=ATLAS-V002&direction=NW&frame=F01&inspection=selected"
+    },
+    {
+      "action": "atk02",
+      "direction": "N",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk02",
+      "direction": "NE",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk02",
+      "direction": "E",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk02",
+      "direction": "SE",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk02",
+      "direction": "S",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk02",
+      "direction": "SW",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk02",
+      "direction": "W",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk02",
+      "direction": "NW",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk03",
+      "direction": "N",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk03",
+      "direction": "NE",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk03",
+      "direction": "E",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk03",
+      "direction": "SE",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk03",
+      "direction": "S",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk03",
+      "direction": "SW",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk03",
+      "direction": "W",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "atk03",
+      "direction": "NW",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "move",
+      "direction": "N",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "move",
+      "direction": "NE",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "move",
+      "direction": "E",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "move",
+      "direction": "SE",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "move",
+      "direction": "S",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "move",
+      "direction": "SW",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "move",
+      "direction": "W",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "move",
+      "direction": "NW",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "dash",
+      "direction": "N",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "dash",
+      "direction": "NE",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "dash",
+      "direction": "E",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "dash",
+      "direction": "SE",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "dash",
+      "direction": "S",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "dash",
+      "direction": "SW",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "dash",
+      "direction": "W",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "dash",
+      "direction": "NW",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "cast",
+      "direction": "N",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "cast",
+      "direction": "NE",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "cast",
+      "direction": "E",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "cast",
+      "direction": "SE",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "cast",
+      "direction": "S",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "cast",
+      "direction": "SW",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "cast",
+      "direction": "W",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "cast",
+      "direction": "NW",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "hurt",
+      "direction": "N",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "hurt",
+      "direction": "NE",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "hurt",
+      "direction": "E",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "hurt",
+      "direction": "SE",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "hurt",
+      "direction": "S",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "hurt",
+      "direction": "SW",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "hurt",
+      "direction": "W",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    },
+    {
+      "action": "hurt",
+      "direction": "NW",
+      "production_status": "NOT_PRODUCED",
+      "selected_version": null,
+      "owner_review": "NOT_REVIEWED",
+      "owner_note": "作者尚未驗收",
+      "viewer_url": null
+    }
+  ],
+  "counts": {
+    "planned_actions": 8,
+    "directions": 8,
+    "directional_clips": 64,
+    "existing_playable_diagnostic_clips": 8,
+    "not_produced_clips": 56,
+    "tentative_native_cells_if_all_trials_kept": 376,
+    "all_action_frame_count": "NOT_FROZEN",
+    "owner_explicitly_accepted_directional_clips": null
+  },
+  "delivery_order": [
+    "atk01",
+    "atk02",
+    "atk03",
+    "idle",
+    "move",
+    "dash",
+    "cast",
+    "hurt"
+  ],
+  "next_pilot": {
+    "actions": [
+      "atk02",
+      "atk03"
+    ],
+    "direction": "NW",
+    "parallel_preparation_only": "idle 3-pose anchors",
+    "later_views": [
+      "SE",
+      "W"
+    ],
+    "new_call_budget": "NOT_YET_PREFLIGHTED",
+    "actual_new_image_calls": 0
+  },
+  "expansion_policy": "每動作先代表方向；精確契約／Astra預審後1–2calls/批，換手／面向／可辨串格／接段瞬移則停該批。隱藏掌指UNKNOWN。",
+  "first_pass_call_estimate": "假設每缺項方向一張圖集，缺56段至少56次首次呼叫；修正及接段補格另計，非放行預算或成功率。",
+  "canvas_policy": "先核每動作全相位與八向3D包絡，不能從idle推全套418格夠用；需要時另立共同畫布遷移。"
+}

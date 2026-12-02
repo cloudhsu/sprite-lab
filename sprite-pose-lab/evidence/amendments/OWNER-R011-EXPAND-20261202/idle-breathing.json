@@ -1,0 +1,38 @@
+{
+  "id": "POSE-OWNER-IDLE-BREATH-20261202",
+  "source": "DIRECT_OWNER_MESSAGE",
+  "verbatim": "idel要感覺得出站著呼吸,而不是只有站著",
+  "canonical_action": "idle",
+  "scope": "新idle動作的必要動作意圖，未有新idle圖可驗收",
+  "requirements": [
+    "胸廓或肩背／衣服需呈現可讀的吸氣吐氣變化",
+    "雙腳固定落地、root不隨呼吸漂移；不以整人平移或只有頭部上下晃動冒充",
+    "持劍為解剖右手，劍與手臂自然跟隨，避免甩劍或換手",
+    "先三來源試片；辨讀不足增加來源格，不為固定三格犧牲動作意圖",
+    "正面看胸廓、背面看肩背／衣褶、側面看軀幹輪廓；被遮的胸廓不當成量測通過"
+  ],
+  "trial_playback": {
+    "source_states": [
+      "A吐氣末",
+      "B過渡",
+      "C吸氣峰"
+    ],
+    "exposures": [
+      "A",
+      "B",
+      "C",
+      "B"
+    ],
+    "durations_ms": [
+      700,
+      400,
+      500,
+      400
+    ],
+    "total_ms": 2000,
+    "status": "ARTISTIC_TRIAL_NOT_FROZEN",
+    "loop": true
+  },
+  "acceptance": "在同一viewer固定畫布連播，能辨認吸氣／吐氣與支撐穩定；再看最終顯示尺寸。沒有新圖，不填已通過。",
+  "new_image_calls": 0
+}
