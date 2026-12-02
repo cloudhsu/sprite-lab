@@ -1,0 +1,8 @@
+{
+  "status": "COLLECTOR_PARSE_ERROR_NOT_IMAGE_FAILURE",
+  "cause": "Worker wrote valid JavaScript object literal with unquoted property keys; JSON-only parser rejected before any raw copy",
+  "image_calls_already_returned": 1,
+  "extra_image_calls": 0,
+  "old_bound_collector_preserved": true,
+  "correction": "A02 quotes only the three known property keys, safely JSON-decodes data without executing worker code, then requires entire packet equality"
+}

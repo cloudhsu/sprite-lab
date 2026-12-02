@@ -1,0 +1,17 @@
+{
+  "id": "POSE-R010-W-IDENTITY-CONTEXT-v1",
+  "status": "PREPARATION_NOT_IMAGE_ALLOWANCE",
+  "owner_trigger": "F1/F8換手處理好了? — unresolved R009, continue targeted repair",
+  "hypothesis": "Removing full-body SE posture from the identity reference may reduce wrong near-arm sword attachment in W F01 and native F08",
+  "fixed": ["R009 B W BODY-visible-line guide, byte-identical for both arms", "same literal common prompt in A and B", "same 1254 square reference canvas and original head coordinates", "same W camera and eight phases", "original Luna and Astra sessions, built-in image tool", "same fixed export, timings, acceptance and overflow criteria"],
+  "changed_factor": "Complete SE character reference versus same-canvas head-only reference. This removes pose, garment and body-proportion evidence together; not a weapon-only ablation",
+  "arms": {"A": "New full atlas from original accepted B full image", "B": "New full atlas from original B head pixels only, no rescale/recenter/mirror/repainting"},
+  "reference_roles": ["Reference1 supplies visible identity features; outfit target stated identically in prompt", "Reference2 supplies W camera, phase, occlusion and placement"],
+  "budget": {"total_image_calls": 2, "per_job": 1, "automatic_retry": 0, "repair_calls": 0},
+  "primary_cases": ["F01 and native F08: trace near shoulder/coat sleeve/bracer/hand to determine whether near LEFT still holds sword", "If near hand is empty but far grip hidden: near-side wrong attachment absent, far grip UNKNOWN, not full right-grip PASS"],
+  "controls": ["F07 ownership", "F02 far-arm visibility", "F03/F05 appropriate raised/extended visible weapon", "F04 upper-left blade target", "F05-to-F04 strict grid boundary", "W head-facing, head/body proportions, navy short coat/armor/bracers/boots"],
+  "reference_admission": ["Mask retains head/hair/chin, excludes old shoulder armor and sleeves", "Preserved RGBA exactly equals original pixels; outside mask transparent black", "Native checker plus light/dark/teal review before image use", "Original Astra reviews exact images, masks, packets and hashes before allowance"],
+  "stop": ["Any source/hash/destination mismatch", "One call per job including failure, no retries", "No model or role replacement", "No promotion from unobservable anatomy or one positive frame"],
+  "limits": ["n1 per arm, seed/backing image model UNKNOWN", "Both first references retain original SE face direction", "New common wording versus R009 means R009 is historical, not new A", "F08 playback copyF01 separate from native F08", "owner acceptance separate"],
+  "owner_review": {"status": "NOT_REVIEWED"}
+}

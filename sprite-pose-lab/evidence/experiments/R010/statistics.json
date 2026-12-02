@@ -1,0 +1,70 @@
+{
+  "id": "POSE-R010-STATS-v1",
+  "image_calls": 2,
+  "returned_atlases": 2,
+  "tool_return_failures": 0,
+  "automatic_retries": 0,
+  "raw_candidate_cells": 16,
+  "selected_exposures": 16,
+  "selected_source_cells": 14,
+  "program_mode_invocations": 64,
+  "flagged_mode_invocations": 16,
+  "flagged_unique_cells": 15,
+  "primary_F01_nativeF08_wrong_attachment_absent": 0,
+  "primary_cases_examined": 4,
+  "strict_full_artifact_passes": 0,
+  "owner_new_acceptance": 0,
+  "reference_native_checks": {
+    "count": 4,
+    "fringe_flag": true,
+    "not_sprite_candidates": true
+  },
+  "arms": [
+    {
+      "arm": "A",
+      "model_calls": 1,
+      "native_candidate_cells": 8,
+      "selected_exposures": 8,
+      "selected_source_cells": 7,
+      "checker_mode_invocations": 32,
+      "flagged_mode_invocations": 8,
+      "flagged_cells": 8,
+      "tip_roi_half_open": [
+        390,
+        556,
+        418,
+        598
+      ],
+      "tip_roi_alpha_nonzero": 1,
+      "tip_roi_alpha_ge40": 0,
+      "tip_roi_max_alpha": 1,
+      "ninth_alpha_nonzero": 3107,
+      "ninth_max_alpha": 1,
+      "grid_interpretation": "A: isolated alpha1 point is not evidence of a crossing blade"
+    },
+    {
+      "arm": "B",
+      "model_calls": 1,
+      "native_candidate_cells": 8,
+      "selected_exposures": 8,
+      "selected_source_cells": 7,
+      "checker_mode_invocations": 32,
+      "flagged_mode_invocations": 8,
+      "flagged_cells": 7,
+      "tip_roi_half_open": [
+        390,
+        556,
+        418,
+        598
+      ],
+      "tip_roi_alpha_nonzero": 59,
+      "tip_roi_alpha_ge40": 2,
+      "tip_roi_max_alpha": 85,
+      "ninth_alpha_nonzero": 572,
+      "ninth_max_alpha": 1,
+      "grid_interpretation": "B: connected blade edge crosses into F04 (417,568) alpha85; (418,568) alpha205"
+    }
+  ],
+  "denominator": "Two independent calls, not sixteen. Eight cells within one sheet correlated. Native F08 distinct, playback F08 reuseF01. Four targeted frame cases are not four independent model samples. Isolated alpha residue and connected blade crossing are distinct.",
+  "total_checker_invocations_including_reference": 68
+}

@@ -1,8 +1,10 @@
 # 2D 精靈圖研究｜骨架引導整圖實驗
 
-文件 ID：POSE-ENTRY-001｜版本 0.8｜2026-12-02｜狀態 R009 W對照完成／未採納新配方｜分類：內部研究｜維護 root｜美術接受：使用者。
+文件 ID：POSE-ENTRY-001｜版本 0.9｜2026-12-02｜狀態 R011 W/F01及原生F08可見修正候選｜分類：內部研究｜維護 root｜美術接受：使用者。
 
-目前最新是 [R009 W全線／去隱藏線對照](evidence/experiments/R009/00_README.md)：原Luna兩次新內建產圖，原Astra覆核；B F07近側空手較清楚，但F01/F08仍錯接、F02遮擋未改善、F04新增刀角偏差。兩組未採用，原八向V002保留。檢視器另選ATLAS-W-A009／ATLAS-W-B009，同格A/B及原生格／播放可直接看。
+目前最新是 [R011可見狀態修正候選](evidence/experiments/R011/00_README.md)：原Astra分別三底確認原生W/F01與原生F08近側手空著、低刃分離，舊近手接柄錯誤消失；遠握仍未知，作者尚未驗收。檢視器選ATLAS-W-P011，可對歷史ATLAS-W-A010同格左右看，原生F08／播放copyF01分列。21px靴底影像變化與alpha殘留另記，不宣稱整段美術已過。
+
+前輪 [R010身份參照對照](evidence/experiments/R010/00_README.md)兩圖仍換手且頭版改了服裝／劍；[R009去隱藏線對照](evidence/experiments/R009/00_README.md)也未修好。所有原圖保留，原八向ATLAS-V002不覆寫，P006將兩個R010 call與一個R011修復共3call／24相關格分開計。
 
 R001[作者具名回饋](evidence/amendments/OWNER-R001-20261130/binding.json)：A、B兩張美術、姿勢、手指與手掌可接受；B持劍臂彎曲較符合骨架，A較直。選B原圖為SE/F05，先接[SE完整八曝光，再擴八方向atk01](evidence/experiments/R002/PLAN.md)。空手下垂可用；舊AI未採用是原骨架契約判斷，R001凍結資料保留。新格和完整動畫作者尚未驗收。
 

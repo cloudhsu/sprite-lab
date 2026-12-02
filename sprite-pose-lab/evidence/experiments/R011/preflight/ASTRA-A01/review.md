@@ -1,0 +1,1 @@
+EXACT_PACKETS_AND_GUARDS_APPROVED。原Astra核可原Luna對POSE-R011-W-ATLAS-A-A01執行1次、零重試；candidate6107bbaa3e008bfa4e7e02201c52b56f4b9244f34d6ca2171cc00afff6343350，13bound檔size/hash相符，wrapper與prompt同1次builtin。相對R010A僅W解釋與F01/07/08文字改，兩ref SHA相同。近手空/遠握被遮可記近側錯接消失、遠握未知，F08播放重用不重計。R010A僅歷史，其他控制不變。預審hold99aae。

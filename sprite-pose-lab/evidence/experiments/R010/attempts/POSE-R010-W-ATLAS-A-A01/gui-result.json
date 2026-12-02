@@ -1,0 +1,50 @@
+{
+  "job_id": "POSE-R010-W-ATLAS-A-A01",
+  "actual_tool_packet": {
+    "prompt": "Create a SINGLE transparent 1254x1254 RGBA sprite sheet with an EXACT 3-column by 3-row grid, each cell exactly418x418 pixels. ONE character per occupied cell, cells1 through8 in reading order; bottom-right cell9 stays completely transparent. No labels, borders, panels, ground, shadows or effects in the result.\nReference1 supplies only the visible character identity features. Outfit target in BOTH cases is white hair, navy SHORT coat, gray shoulder armor and bracers, brown belt, dark trousers and rounded dark boots, clean dark linework and two-step 2D cel shading. Reference2 supplies the COMPLETE eight-phase action, fixed cell layout, W orthographic camera and placement. Follow reference2 for body proportions, limb pose and visibility; do not copy reference1's facing, pose or framing. No blocky 3D surfaces in finished art.\nAcross ALL cells keep the SAME apparent head/torso/boot sizes, character proportions, camera yaw180/pitch30, visual detail and whole-cell root placement. Movement must come from the given body pose, not zoom or recenter. Keep the full sword within its own cell; no body/weapon pixels crossing into a neighboring cell or cell9.\nAnatomical RIGHT holds one sword; anatomical LEFT is empty and balances naturally with a neutral wrist. Do not mirror hands. The marked right-chain grip is a grasp-centre proxy, not a wrist cuff. Continuous shoulder/elbow/wrist/hand and natural finger wrap; no duplicated limbs, bent blade axis or left-hand weapon. Hidden palm details stay hidden rather than twisting to show them.\nW is a strict SIDE profile facing screen-left. Preserve anatomical right sword even if the torso occludes the far arm. Do not mirror E or pull the far shoulder/hand to the near side. ONE continuous non-combat practice movement:\nCELL1 F01 relaxed standing, right hand low, sword points mostly down close beside the body, not a sideways thrust.\nCELL2 F02 start lifting right elbow and grip toward head, knees prepare.\nCELL3 F03 right arm bent, grip above head, clear overhead windup, torso prepares.\nCELL4 F04 left lead foot steps into stance, torso rotates forward, right arm still raised/bent at the start of the downward movement.\nCELL5 F05 main downward-to-forward movement into left-lead lunge; bent weapon elbow transitions toward forward reach, free left hand may lower naturally.\nCELL6 F06 follow through lower forward, same lunge/support locations as cell5, sword lowered, no sudden foot reset.\nCELL7 F07 recover from lunge, bring grip back beside body, return toward neutral stance.\nCELL8 F08 return to the SAME neutral pose and down-held sword as cell1.\nCELL9 EMPTY. Preserve reference2's grid. Exactly one sheet, one raw candidate; no alternates or cleaned copy. Technical guide marks must not appear in the sprite sheet.",
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R010\\inputs\\A-full-identity.png",
+      "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R010\\guides\\W-action-atlas.png"
+    ]
+  },
+  "actual_submitted_prompt": "Create a SINGLE transparent 1254x1254 RGBA sprite sheet with an EXACT 3-column by 3-row grid, each cell exactly418x418 pixels. ONE character per occupied cell, cells1 through8 in reading order; bottom-right cell9 stays completely transparent. No labels, borders, panels, ground, shadows or effects in the result.\nReference1 supplies only the visible character identity features. Outfit target in BOTH cases is white hair, navy SHORT coat, gray shoulder armor and bracers, brown belt, dark trousers and rounded dark boots, clean dark linework and two-step 2D cel shading. Reference2 supplies the COMPLETE eight-phase action, fixed cell layout, W orthographic camera and placement. Follow reference2 for body proportions, limb pose and visibility; do not copy reference1's facing, pose or framing. No blocky 3D surfaces in finished art.\nAcross ALL cells keep the SAME apparent head/torso/boot sizes, character proportions, camera yaw180/pitch30, visual detail and whole-cell root placement. Movement must come from the given body pose, not zoom or recenter. Keep the full sword within its own cell; no body/weapon pixels crossing into a neighboring cell or cell9.\nAnatomical RIGHT holds one sword; anatomical LEFT is empty and balances naturally with a neutral wrist. Do not mirror hands. The marked right-chain grip is a grasp-centre proxy, not a wrist cuff. Continuous shoulder/elbow/wrist/hand and natural finger wrap; no duplicated limbs, bent blade axis or left-hand weapon. Hidden palm details stay hidden rather than twisting to show them.\nW is a strict SIDE profile facing screen-left. Preserve anatomical right sword even if the torso occludes the far arm. Do not mirror E or pull the far shoulder/hand to the near side. ONE continuous non-combat practice movement:\nCELL1 F01 relaxed standing, right hand low, sword points mostly down close beside the body, not a sideways thrust.\nCELL2 F02 start lifting right elbow and grip toward head, knees prepare.\nCELL3 F03 right arm bent, grip above head, clear overhead windup, torso prepares.\nCELL4 F04 left lead foot steps into stance, torso rotates forward, right arm still raised/bent at the start of the downward movement.\nCELL5 F05 main downward-to-forward movement into left-lead lunge; bent weapon elbow transitions toward forward reach, free left hand may lower naturally.\nCELL6 F06 follow through lower forward, same lunge/support locations as cell5, sword lowered, no sudden foot reset.\nCELL7 F07 recover from lunge, bring grip back beside body, return toward neutral stance.\nCELL8 F08 return to the SAME neutral pose and down-held sword as cell1.\nCELL9 EMPTY. Preserve reference2's grid. Exactly one sheet, one raw candidate; no alternates or cleaned copy. Technical guide marks must not appear in the sprite sheet.",
+  "ordered_reference_paths": [
+    "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R010\\inputs\\A-full-identity.png",
+    "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R010\\guides\\W-action-atlas.png"
+  ],
+  "tool_call_identity": {
+    "original_session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+    "wrapper_call_id": "call_73e3c5c21aa64fd6897dae79f449487b",
+    "wrapper_tool": "exec",
+    "image_tool": "tools.image_gen__imagegen",
+    "separate_provider_image_call_id": null,
+    "per_job_call_count": 1,
+    "actual_packet_verified_against_recorded_function_call": true,
+    "artifact_path_present_in_matching_tool_output": true
+  },
+  "output_hint": "Generated images are saved to C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669 as C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-9a92f58b-7333-40f1-bba2-5dee17592333.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "raw_source": "C:\\Users\\cloud_hsu\\.codex\\generated_images\\01a1ec7e-b958-7c41-a61c-63f19eba1669\\exec-9a92f58b-7333-40f1-bba2-5dee17592333.png",
+  "raw_destination": "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R010\\attempts\\POSE-R010-W-ATLAS-A-A01\\raw.png",
+  "source_sha256": "8075ea5d62d99d6f9ee3d486ce5ad3161c8e45a7fdb977e21181a1fab9c24fc3",
+  "raw_sha256": "8075ea5d62d99d6f9ee3d486ce5ad3161c8e45a7fdb977e21181a1fab9c24fc3",
+  "byte_identical_copy": true,
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "png_mode": "RGBA",
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ]
+  },
+  "requested_role_model": "gpt-6-luna",
+  "exact_backing_image_model_if_exposed": null,
+  "transport": "same-UUID codex exec resume, built-in tool; root guarded claim/custody",
+  "actual_function_call_sha256": "48a9e8769c5cd5066f76ebaec5c57f7d5559bafe2497e504c7e66a1241a80c79",
+  "worker_request_sha256": "62ec97edc33d3afe0cc121178ead32378ed6ecda91bafb8dfdb1bbc59bc2f07f",
+  "collector_sha256": "b3c4cefc683c9867c6b903b165bbb2d384a22c9cc26175c2e3b24872efe37d1b",
+  "limits": "Wrapper call ID is not the unexposed provider image call ID. Role model is not backing image model."
+}

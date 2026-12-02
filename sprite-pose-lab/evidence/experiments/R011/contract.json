@@ -1,0 +1,47 @@
+{
+  "id": "POSE-R011-W-VISIBLE-STATE-REPAIR-v1",
+  "status": "PREPARING_NOT_ALLOWANCE",
+  "type": "SINGLE_REPAIR_CANDIDATE_WITH_HISTORICAL_BASELINE_NOT_AB",
+  "owner_trigger": "F01/nativeF08 swapped-hand defect remains",
+  "historical_baseline": {
+    "job_id": "POSE-R010-W-ATLAS-A-A01",
+    "raw_sha256": "8075ea5d62d99d6f9ee3d486ce5ad3161c8e45a7fdb977e21181a1fab9c24fc3",
+    "new_control_call": false
+  },
+  "fixed": [
+    "exact full B identity pixels as R010 A",
+    "exact R009 B W guide",
+    "same original Luna/Astra roles and built-in executor",
+    "fixed native grid, pivot, timing and checks"
+  ],
+  "changed_factor": "Explicit screen-near LEFT empty hand and FAR RIGHT grip occlusion, confined to shared W interpretation plus F01/F07/F08 text; no guide or image edit",
+  "budget": {
+    "total_image_calls": 1,
+    "per_job": 1,
+    "automatic_retry": 0,
+    "repair_calls": 0
+  },
+  "primary": "F01 and native F08 must no longer connect near shoulder/sleeve/bracer to sword handle. Near-empty plus hidden far grip is appearance support, hidden grip anatomy UNKNOWN.",
+  "controls": [
+    "F07 near empty hand",
+    "F02 occlusion",
+    "F03/F05 raised/extended visibility",
+    "F04 blade angle",
+    "F05/F04 cell boundary",
+    "identity, head/body proportions, outfit, continuity"
+  ],
+  "limits": [
+    "one new candidate, historical comparison only, no causal prompt gain or general success rate",
+    "whole 3D sword preserved in guide, hidden 2D length not observable",
+    "native F08 and selected F08copyF01 separate",
+    "owner acceptance not inferred"
+  ],
+  "stop": [
+    "original Astra exact preflight before call",
+    "one call including failure; no retries",
+    "no crop-window shifts, per-frame recenter/scale, weapon shortening or raw cleanup"
+  ],
+  "owner_review": {
+    "status": "NOT_REVIEWED"
+  }
+}

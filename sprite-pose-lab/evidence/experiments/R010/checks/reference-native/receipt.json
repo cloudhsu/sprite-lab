@@ -1,0 +1,25 @@
+{
+  "status": "AWAITING_ORIGINAL_ASTRA_ADMISSION",
+  "checker": "D:\\Cloud\\cloudbox-skills\\.agents\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+  "checker_sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8",
+  "checks": [
+    {
+      "mode": "edge-clip",
+      "exit_code": 0
+    },
+    {
+      "mode": "stray-fragment",
+      "exit_code": 0
+    },
+    {
+      "mode": "matte-residue",
+      "exit_code": 0
+    },
+    {
+      "mode": "edge-fringe",
+      "exit_code": 1
+    }
+  ],
+  "head_reference_not_sprite_candidate": true,
+  "image_calls": 0
+}

@@ -1,0 +1,507 @@
+{
+  "post_id": "P006",
+  "number": 6,
+  "theme": "2D 精靈圖研究｜骨架引導整圖實驗",
+  "title": "F1／F8：近側手這次空出來了",
+  "folder": "P006_近側手空出來了_遠側握持仍未知",
+  "status": "draft",
+  "footer": "AI生成研究圖｜W可見修正候選｜作者尚未驗收",
+  "counts": {
+    "new_image_calls": 3,
+    "identity_comparison_calls": 2,
+    "single_repair_calls": 1,
+    "new_atlases": 3,
+    "raw_candidate_cells": 24,
+    "selected_exposures": 24,
+    "selected_source_cells": 21,
+    "sprite_checker_invocations": 96,
+    "sprite_flagged_invocations": 24,
+    "reference_checker_invocations": 4,
+    "custody_parser_errors": 1,
+    "additional_image_calls_for_custody_recovery": 0,
+    "automatic_retries": 0,
+    "new_owner_accepted_cells": 0
+  },
+  "facebook": "【2D 精靈圖研究｜骨架引導整圖實驗】\n\nF1／F8：近側手這次空出來了\n\n我追問「F1/F8換手處理好了?」時，答案還沒有。前一輪只是確認：拿掉被身體遮住的骨架線，仍不足以讓W方向的第一格站姿、第八格回站，穩定用對持劍側。\n\n接著Codex和Astra先查人物參照。完整參照本身是SE方向，會不會連持劍姿勢一起帶進W？這次用相同W導引和相同提示詞，各產一張新圖：A用完整人物，B只保留原圖同座標的頭部像素，其餘透明。沒有重畫頭，也沒有鏡像角色。\n\n兩張仍然拿錯。F1和模型自己畫的F8，都能從近側銀肩甲沿袖子、護腕，追到握柄。頭部版還把外套改成金扣窄身款，銀刃、簡單灰護手變成紅刃和金色圓飾。這次不是只移除武器，也一起減少了服裝、姿勢和比例資訊，所以不能單獨歸因某一樣東西。\n\n下一步回到完整人物參照，保留同一W骨架導引，只做一次更明確的文字修復。提示詞直接描述這個相機下能看到的關係：近側銀肩甲下的左袖連到空手；遠側右手的握柄依身體遮擋留在後面，只畫從人物輪廓外露出的低位刀段。第七格保留自己的回收姿勢，沒有強套站姿。\n\n還補清楚一個容易混淆的要求：「完整武器留在自己的格子」是在限制空間範圍，不是要求整把劍都必須露出來。否則為了展示劍和握柄，又可能把遠側的手移到近側。\n\n這次的新候選，F1的近側袖口終於接到空手，低刃另從腿間露出。Astra也另外看了模型原生F8，在淺、深、青三種底色下都支持同樣判讀。這不是靠播放時複製F1，假裝第八格已經修好；原生兩格確實分開檢視。\n\n不過遠側的實際握持仍被身體遮住，手掌細節和握柄連線留作未知。這裡能說的是「原先可見的近手接柄錯誤消失」，沒有把看不見的部位想成已經通過。\n\n其他項目繼續分開記。F2臉前沒有橫過的持劍前臂，F3高舉、F4刀尖轉左上、F5前伸、F6下收可辨；但F3到F4的靴底影像位置上移約21像素，連播自然度還要看。刀尖主體在格內，另一格仍有兩點極淡alpha1，第九格也有14點，原圖都保留，沒有逐格置中或清邊湊通過。\n\n這段研究合計三次呼叫：兩張身份參照對照，加一張文字修復候選，共24個相關原生格。最後這張只有一次生成，和歷史前版比較，不是新的A/B，也不能把改善全歸因文字或推成一般成功率。\n\n新W候選已放在同一網頁，能切原生F1、原生F8、底稿和連播。可見換手問題在這一版有了改善，整段動畫還沒有完成美術驗收。其他方向也不能直接套用「近側就是左手」，仍要回到各自相機與動作相位判斷。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜骨架引導整圖實驗】\n\nF1／F8：近側手這次空出來了\n\n先用完整人物／只留頭部，讓AI各產一張W圖集。兩張仍接到近側持劍手，頭部版還改了衣服與劍。只剩身份頭像，在這一對並沒解決換手。",
+    "2/3 再回完整人物參照，做一次文字修復候選：明寫W近側左袖連空手，遠側握柄按身體遮擋；劍留在格內，不代表整把劍要露出。\n\n這張AI回圖的原生F1、F8，近手接柄錯誤都消失了，低刃與空手分開。遠側握持被遮，仍記未知。",
+    "3/3 兩次參照對照＋一次修復，共3次呼叫、24個相關原生格。修復只有一張，對照歷史前版，不是新A/B，不推一般成功率，新圖尚未驗收。\n\n播放F8另重用F1；原生F8保留檢查。21像素足底位置變化和極淡殘邊仍記錄，其他方向也得各自判相機與遮擋。 #精靈圖"
+  ],
+  "cards": [
+    {
+      "title": "F1／F8：近側手這次空出來了",
+      "images": [
+        {
+          "path": "evidence/experiments/R010/exports/A/W/raw-cells/F01.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R011/exports/W/raw-cells/F01.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "R010 A｜歷史前版",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 28,
+          "width": 460
+        },
+        {
+          "text": "R011｜單次修復候選",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 28,
+          "width": 460
+        },
+        {
+          "text": "原Astra支持：新候選F1近袖連空手，低刃在腿間，與近手分離。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 32
+        },
+        {
+          "text": "遠側實際握持仍未知；這是本候選的可見修正，作者尚未驗收。",
+          "xy": [
+            58,
+            1030
+          ],
+          "size": 29
+        }
+      ]
+    },
+    {
+      "title": "完整人物／只留頭部，先比參照",
+      "images": [
+        {
+          "path": "evidence/experiments/R010/inputs/A-full-identity.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ],
+          "display_crop": [
+            500,
+            500,
+            1040,
+            1050
+          ]
+        },
+        {
+          "path": "evidence/experiments/R010/inputs/B-head-identity.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ],
+          "display_crop": [
+            500,
+            500,
+            1040,
+            1050
+          ]
+        }
+      ],
+      "footer": "生成參照｜原B像素遮罩｜非本輪模型回圖",
+      "text": [
+        {
+          "text": "A｜完整SE人物參照",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 28,
+          "width": 460
+        },
+        {
+          "text": "B｜同座標只保留頭部",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 28,
+          "width": 460
+        },
+        {
+          "text": "兩組模型收到的都是1254²畫布；此卡用相同窗口放大顯示。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 30
+        },
+        {
+          "text": "頭部8998個非零像素保留原RGBA；衣服、姿勢、比例資訊一併減少，不是只刪武器。",
+          "xy": [
+            58,
+            1010
+          ],
+          "size": 29
+        }
+      ]
+    },
+    {
+      "title": "只給頭部，換手仍在，造型也變了",
+      "images": [
+        {
+          "path": "evidence/experiments/R010/exports/A/W/raw-cells/F01.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R010/exports/B/W/raw-cells/F01.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "R010 A｜完整人物",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 28,
+          "width": 460
+        },
+        {
+          "text": "R010 B｜頭部參照",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 28,
+          "width": 460
+        },
+        {
+          "text": "兩張F1仍由近側護腕接握柄；B另變成金扣外套、紅刃與金色護手。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "這一對不支持頭部參照能修換手，服裝資訊減少的代價也需記錄。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ],
+      "footer": "AI生成研究圖｜R010兩組F1仍錯接｜作者尚未驗收"
+    },
+    {
+      "title": "原生第八格，也要另外檢查",
+      "images": [
+        {
+          "path": "evidence/experiments/R010/exports/A/W/raw-cells/F08.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R011/exports/W/raw-cells/F08.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "R010 A｜原生F08",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 28,
+          "width": 460
+        },
+        {
+          "text": "R011｜原生F08",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 28,
+          "width": 460
+        },
+        {
+          "text": "新原生F8同樣近側空手、低刃分離；兩個原生觀察來自一次圖集呼叫。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "播放另按配方重用F1，不把那次複製算成第二次生成或自然回站通過。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "F2與F7：各自檢查遮擋相位",
+      "images": [
+        {
+          "path": "evidence/experiments/R011/exports/W/raw-cells/F02.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R011/exports/W/raw-cells/F07.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "R011 F02｜抬肘",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 28,
+          "width": 460
+        },
+        {
+          "text": "R011 F07｜回收",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 28,
+          "width": 460
+        },
+        {
+          "text": "F2刃由頭後上露，臉前無橫過前臂；F7近側空手，低刃在腿間。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "隱藏握柄維持未知；回收格不套站姿的位置，其他方向也需重判相機。",
+          "xy": [
+            58,
+            1030
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "動作與透明邊，還要接著檢查",
+      "images": [
+        {
+          "path": "evidence/experiments/R011/exports/W/raw-cells/F03.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R011/exports/W/raw-cells/F04.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "R011 F03｜高舉",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 28,
+          "width": 460
+        },
+        {
+          "text": "R011 F04｜啟斬",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 28,
+          "width": 460
+        },
+        {
+          "text": "最低實色影像由y400到y379，上移21px；不是踝骨或承重真值，仍要看連播。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 30
+        },
+        {
+          "text": "刀尖窗口2點alpha1、第9格14點都保留；沒有逐格置中或清圖湊通過。",
+          "xy": [
+            58,
+            1030
+          ],
+          "size": 28
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "evidence/experiments/R010/checks/reference-delta.json",
+      "sha256": "4ea26d79941ba55274949e2db183d915766fee1628c8002cdc846077c7e0e06c"
+    },
+    {
+      "path": "evidence/experiments/R010/contract.json",
+      "sha256": "165e1072bd1ad7ff07572fdd74ae24310de6b3ba5ee262b7427b1f352d9f34ee"
+    },
+    {
+      "path": "evidence/experiments/R010/exports/A/W/raw-cells/F01.png",
+      "sha256": "ba64b513466f6867861bba83ee6f9342e9f430488c5be2b1b508f97050acaddb"
+    },
+    {
+      "path": "evidence/experiments/R010/exports/A/W/raw-cells/F08.png",
+      "sha256": "039bb4a7b3fd78e67bfb2d967f6e167fce509cd65f945f699734a57022eb94fb"
+    },
+    {
+      "path": "evidence/experiments/R010/exports/B/W/raw-cells/F01.png",
+      "sha256": "c4cac52dce8a7812eabe34261b4a18a0d5f8b8e4cadb361db5460977a9f2a0c1"
+    },
+    {
+      "path": "evidence/experiments/R010/inputs/A-full-identity.png",
+      "sha256": "1afdf5c00215779646785b6b93628236ccd71018c417eb838c42a70e7b283c71"
+    },
+    {
+      "path": "evidence/experiments/R010/inputs/B-head-identity.png",
+      "sha256": "8af39e087ecf891f1e93843772db869acea5d9bb53207a6ecc60fd33193463c3"
+    },
+    {
+      "path": "evidence/experiments/R010/outcome.json",
+      "sha256": "54fded19f7b319f1d4b43d569fd7720b4021e9b5fa5186e7b210f22efdda96f7"
+    },
+    {
+      "path": "evidence/experiments/R010/reviews/astra-qc.md",
+      "sha256": "7520bbfbfb18e5fa979d63138f45aa3a54a95f6655c0d98ea6e204b087acc4b4"
+    },
+    {
+      "path": "evidence/experiments/R010/reviews/astra-results.md",
+      "sha256": "ad7a214c66113f54aa49236122a88198b490110ad4f071a5a1aa4285cd27cf1b"
+    },
+    {
+      "path": "evidence/experiments/R010/statistics.json",
+      "sha256": "cef7fc1ae2c2343c18a523f5727076d0386043af4f7ada19a96231d6355004fa"
+    },
+    {
+      "path": "evidence/experiments/R011/attempts/POSE-R011-W-ATLAS-A-A01/prompt.txt",
+      "sha256": "a10b81ef8a1eb641595b482eeee8fd80fe75f5f03552454b321587a329ccabf9"
+    },
+    {
+      "path": "evidence/experiments/R011/contract.json",
+      "sha256": "bfce90f0ad190d6fe659f65220f467a20638a6bd7242687e74e4ce3f1cdca3d3"
+    },
+    {
+      "path": "evidence/experiments/R011/exports/W/raw-cells/F01.png",
+      "sha256": "22d452ba286491aaca0047e8608aa793f9cd257de31458cbbe2e901013587e9a"
+    },
+    {
+      "path": "evidence/experiments/R011/exports/W/raw-cells/F02.png",
+      "sha256": "7f5b2fd17e75d28854051e90da931fd3b3ed8ae9095683c0d16c6abef027fe2a"
+    },
+    {
+      "path": "evidence/experiments/R011/exports/W/raw-cells/F03.png",
+      "sha256": "17c1440c42a20574d5cc106a4ef4655f13b605f73359bce8ca08361d1ff5a665"
+    },
+    {
+      "path": "evidence/experiments/R011/exports/W/raw-cells/F04.png",
+      "sha256": "2c677811289ebaef1b3c9d56884c179cc1ae9ea5593e81fdb42e9af7f3be19c4"
+    },
+    {
+      "path": "evidence/experiments/R011/exports/W/raw-cells/F07.png",
+      "sha256": "ea7e310eea5541703763a92145e64fdee8e2a4676f6b7d0d5615cad9b52eeeb9"
+    },
+    {
+      "path": "evidence/experiments/R011/exports/W/raw-cells/F08.png",
+      "sha256": "781ffa48f4cde9c98b223f928905caeeea7bf03f07d74ddd968abb37e848fa66"
+    },
+    {
+      "path": "evidence/experiments/R011/outcome.json",
+      "sha256": "1deaf6b1172afdf31ded09be43dba164497040b84114f1e37a17fe9caf61a686"
+    },
+    {
+      "path": "evidence/experiments/R011/reviews/astra-results.md",
+      "sha256": "1a85e051447761aa127527f6b23dc985e411a24b47ab9e22a65b667518b74cf9"
+    },
+    {
+      "path": "evidence/experiments/R011/statistics.json",
+      "sha256": "3fe841a0ca3a9e111eb2125aeeaf4a737fe4445f35bd58a4b7d100e556fbef94"
+    },
+    {
+      "path": "evidence/publications/POSE-R001-P001/build.py",
+      "sha256": "3ffec0c5d6f02dd2371b758854c92dc27ef5733320bc2ba6b573056239e5f5b1"
+    },
+    {
+      "path": "evidence/publications/POSE-R003-P002/build_v2.py",
+      "sha256": "a9d441643fd1c6c8f49454b7a050c65013de734eb70f2a257858533ca0dda24a"
+    },
+    {
+      "path": "evidence/publications/POSE-R011-P006/build.py",
+      "sha256": "9c297a70e6cefcd34cfe041830a43c51243d2e626cdbed5117ac73eebfc94463"
+    },
+    {
+      "path": "evidence/publications/POSE-R011-P006/create_story.py",
+      "sha256": "b3e2b69e26677286b121254d4596aeca35ab6b8a72d36612314796adab09ba51"
+    }
+  ]
+}
