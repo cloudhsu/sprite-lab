@@ -1,0 +1,906 @@
+{
+  "id": "POSE-W-VISIBILITY-DIAGNOSIS-20261202-A01",
+  "recorded_at_utc": "2026-12-02T02:56:39.603675+00:00",
+  "status": "SOURCE_AND_GEOMETRY_REPLAY_VERIFIED_NOT_ART_PASS",
+  "camera": {
+    "type": "ORTHOGRAPHIC",
+    "yaw": 180,
+    "pitch": 30,
+    "depth_convention": "Larger camera-z wins, from retained renderer"
+  },
+  "raw_sha256": "60cbd930c0a31cd0296bf20ca24e6cd4d8871e95e07a155415d581487f0ed25f",
+  "actual_image_calls": 0,
+  "denominator": "512x512 isolated right-group visible-surface raster, before BODY occlusion; not final sprite pixels, length or surface area",
+  "guide_conflict": "Producer overlays complete right chain and blade lines after color volume, with no depth mask for these lines",
+  "causal_attribution": "UNTESTED_HYPOTHESIS",
+  "owner_acceptance": "NO_NEW_ACCEPTANCE",
+  "frames": [
+    {
+      "frame": "F01",
+      "source_phase": "F01",
+      "replayed_depth_ids_and_front_exact": true,
+      "isolated_pixels": 1066,
+      "hidden_pixels": 991,
+      "visible_pixels": 75,
+      "hidden_fraction": 0.9296435272045028,
+      "parts": [
+        {
+          "id": 11,
+          "name": "R_UPPER_ARM",
+          "isolated_pixels": 503,
+          "hidden_pixels": 495,
+          "visible_pixels": 8,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 244
+            },
+            {
+              "id": 3,
+              "name": "HEAD",
+              "pixels": 82
+            },
+            {
+              "id": 5,
+              "name": "R_SHOULDER_ARMOR",
+              "pixels": 17
+            },
+            {
+              "id": 6,
+              "name": "L_SHOULDER_ARMOR",
+              "pixels": 61
+            },
+            {
+              "id": 7,
+              "name": "NECK",
+              "pixels": 91
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "R_FOREARM",
+          "isolated_pixels": 278,
+          "hidden_pixels": 278,
+          "visible_pixels": 0,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 116
+            },
+            {
+              "id": 6,
+              "name": "L_SHOULDER_ARMOR",
+              "pixels": 91
+            },
+            {
+              "id": 21,
+              "name": "L_UPPER_ARM",
+              "pixels": 71
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "name": "R_HAND_PROXY",
+          "isolated_pixels": 80,
+          "hidden_pixels": 64,
+          "visible_pixels": 16,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 64
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "name": "RIGHT_GRIP",
+          "isolated_pixels": 29,
+          "hidden_pixels": 29,
+          "visible_pixels": 0,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 29
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "name": "BLADE",
+          "isolated_pixels": 142,
+          "hidden_pixels": 91,
+          "visible_pixels": 51,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 2
+            },
+            {
+              "id": 2,
+              "name": "PELVIS",
+              "pixels": 17
+            },
+            {
+              "id": 22,
+              "name": "L_FOREARM_TO_CARPAL",
+              "pixels": 12
+            },
+            {
+              "id": 23,
+              "name": "L_PALM",
+              "pixels": 5
+            },
+            {
+              "id": 24,
+              "name": "L_WRIST_CUFF",
+              "pixels": 6
+            },
+            {
+              "id": 31,
+              "name": "R_THIGH",
+              "pixels": 12
+            },
+            {
+              "id": 41,
+              "name": "L_THIGH",
+              "pixels": 37
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "name": "GUARD",
+          "isolated_pixels": 34,
+          "hidden_pixels": 34,
+          "visible_pixels": 0,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": "F02",
+      "source_phase": "F02",
+      "replayed_depth_ids_and_front_exact": true,
+      "isolated_pixels": 805,
+      "hidden_pixels": 590,
+      "visible_pixels": 215,
+      "hidden_fraction": 0.7329192546583851,
+      "parts": [
+        {
+          "id": 11,
+          "name": "R_UPPER_ARM",
+          "isolated_pixels": 364,
+          "hidden_pixels": 364,
+          "visible_pixels": 0,
+          "occluders": [
+            {
+              "id": 3,
+              "name": "HEAD",
+              "pixels": 317
+            },
+            {
+              "id": 5,
+              "name": "R_SHOULDER_ARMOR",
+              "pixels": 47
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "R_FOREARM",
+          "isolated_pixels": 104,
+          "hidden_pixels": 104,
+          "visible_pixels": 0,
+          "occluders": [
+            {
+              "id": 3,
+              "name": "HEAD",
+              "pixels": 104
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "name": "R_HAND_PROXY",
+          "isolated_pixels": 108,
+          "hidden_pixels": 91,
+          "visible_pixels": 17,
+          "occluders": [
+            {
+              "id": 3,
+              "name": "HEAD",
+              "pixels": 91
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "name": "RIGHT_GRIP",
+          "isolated_pixels": 22,
+          "hidden_pixels": 21,
+          "visible_pixels": 1,
+          "occluders": [
+            {
+              "id": 3,
+              "name": "HEAD",
+              "pixels": 21
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "name": "BLADE",
+          "isolated_pixels": 146,
+          "hidden_pixels": 0,
+          "visible_pixels": 146,
+          "occluders": []
+        },
+        {
+          "id": 16,
+          "name": "GUARD",
+          "isolated_pixels": 61,
+          "hidden_pixels": 10,
+          "visible_pixels": 51,
+          "occluders": [
+            {
+              "id": 3,
+              "name": "HEAD",
+              "pixels": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": "F03",
+      "source_phase": "F03",
+      "replayed_depth_ids_and_front_exact": true,
+      "isolated_pixels": 1068,
+      "hidden_pixels": 397,
+      "visible_pixels": 671,
+      "hidden_fraction": 0.3717228464419476,
+      "parts": [
+        {
+          "id": 11,
+          "name": "R_UPPER_ARM",
+          "isolated_pixels": 519,
+          "hidden_pixels": 397,
+          "visible_pixels": 122,
+          "occluders": [
+            {
+              "id": 3,
+              "name": "HEAD",
+              "pixels": 371
+            },
+            {
+              "id": 5,
+              "name": "R_SHOULDER_ARMOR",
+              "pixels": 26
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "R_FOREARM",
+          "isolated_pixels": 131,
+          "hidden_pixels": 0,
+          "visible_pixels": 131,
+          "occluders": []
+        },
+        {
+          "id": 13,
+          "name": "R_HAND_PROXY",
+          "isolated_pixels": 110,
+          "hidden_pixels": 0,
+          "visible_pixels": 110,
+          "occluders": []
+        },
+        {
+          "id": 14,
+          "name": "RIGHT_GRIP",
+          "isolated_pixels": 26,
+          "hidden_pixels": 0,
+          "visible_pixels": 26,
+          "occluders": []
+        },
+        {
+          "id": 15,
+          "name": "BLADE",
+          "isolated_pixels": 213,
+          "hidden_pixels": 0,
+          "visible_pixels": 213,
+          "occluders": []
+        },
+        {
+          "id": 16,
+          "name": "GUARD",
+          "isolated_pixels": 69,
+          "hidden_pixels": 0,
+          "visible_pixels": 69,
+          "occluders": []
+        }
+      ]
+    },
+    {
+      "frame": "F05",
+      "source_phase": "F05",
+      "replayed_depth_ids_and_front_exact": true,
+      "isolated_pixels": 1337,
+      "hidden_pixels": 147,
+      "visible_pixels": 1190,
+      "hidden_fraction": 0.1099476439790576,
+      "parts": [
+        {
+          "id": 11,
+          "name": "R_UPPER_ARM",
+          "isolated_pixels": 532,
+          "hidden_pixels": 147,
+          "visible_pixels": 385,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 19
+            },
+            {
+              "id": 3,
+              "name": "HEAD",
+              "pixels": 53
+            },
+            {
+              "id": 4,
+              "name": "FACE_NOSE",
+              "pixels": 34
+            },
+            {
+              "id": 5,
+              "name": "R_SHOULDER_ARMOR",
+              "pixels": 41
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "R_FOREARM",
+          "isolated_pixels": 188,
+          "hidden_pixels": 0,
+          "visible_pixels": 188,
+          "occluders": []
+        },
+        {
+          "id": 13,
+          "name": "R_HAND_PROXY",
+          "isolated_pixels": 134,
+          "hidden_pixels": 0,
+          "visible_pixels": 134,
+          "occluders": []
+        },
+        {
+          "id": 14,
+          "name": "RIGHT_GRIP",
+          "isolated_pixels": 38,
+          "hidden_pixels": 0,
+          "visible_pixels": 38,
+          "occluders": []
+        },
+        {
+          "id": 15,
+          "name": "BLADE",
+          "isolated_pixels": 376,
+          "hidden_pixels": 0,
+          "visible_pixels": 376,
+          "occluders": []
+        },
+        {
+          "id": 16,
+          "name": "GUARD",
+          "isolated_pixels": 69,
+          "hidden_pixels": 0,
+          "visible_pixels": 69,
+          "occluders": []
+        }
+      ]
+    },
+    {
+      "frame": "F07",
+      "source_phase": "F07",
+      "replayed_depth_ids_and_front_exact": true,
+      "isolated_pixels": 1115,
+      "hidden_pixels": 806,
+      "visible_pixels": 309,
+      "hidden_fraction": 0.7228699551569506,
+      "parts": [
+        {
+          "id": 11,
+          "name": "R_UPPER_ARM",
+          "isolated_pixels": 549,
+          "hidden_pixels": 301,
+          "visible_pixels": 248,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 111
+            },
+            {
+              "id": 3,
+              "name": "HEAD",
+              "pixels": 115
+            },
+            {
+              "id": 5,
+              "name": "R_SHOULDER_ARMOR",
+              "pixels": 4
+            },
+            {
+              "id": 7,
+              "name": "NECK",
+              "pixels": 71
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "R_FOREARM",
+          "isolated_pixels": 261,
+          "hidden_pixels": 218,
+          "visible_pixels": 43,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 75
+            },
+            {
+              "id": 6,
+              "name": "L_SHOULDER_ARMOR",
+              "pixels": 143
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "name": "R_HAND_PROXY",
+          "isolated_pixels": 88,
+          "hidden_pixels": 88,
+          "visible_pixels": 0,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 36
+            },
+            {
+              "id": 6,
+              "name": "L_SHOULDER_ARMOR",
+              "pixels": 47
+            },
+            {
+              "id": 21,
+              "name": "L_UPPER_ARM",
+              "pixels": 5
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "name": "RIGHT_GRIP",
+          "isolated_pixels": 41,
+          "hidden_pixels": 41,
+          "visible_pixels": 0,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 6
+            },
+            {
+              "id": 6,
+              "name": "L_SHOULDER_ARMOR",
+              "pixels": 34
+            },
+            {
+              "id": 21,
+              "name": "L_UPPER_ARM",
+              "pixels": 1
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "name": "BLADE",
+          "isolated_pixels": 142,
+          "hidden_pixels": 124,
+          "visible_pixels": 18,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 36
+            },
+            {
+              "id": 2,
+              "name": "PELVIS",
+              "pixels": 2
+            },
+            {
+              "id": 22,
+              "name": "L_FOREARM_TO_CARPAL",
+              "pixels": 21
+            },
+            {
+              "id": 31,
+              "name": "R_THIGH",
+              "pixels": 35
+            },
+            {
+              "id": 41,
+              "name": "L_THIGH",
+              "pixels": 30
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "name": "GUARD",
+          "isolated_pixels": 34,
+          "hidden_pixels": 34,
+          "visible_pixels": 0,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": "F08",
+      "source_phase": "F01",
+      "replayed_depth_ids_and_front_exact": true,
+      "isolated_pixels": 1066,
+      "hidden_pixels": 991,
+      "visible_pixels": 75,
+      "hidden_fraction": 0.9296435272045028,
+      "parts": [
+        {
+          "id": 11,
+          "name": "R_UPPER_ARM",
+          "isolated_pixels": 503,
+          "hidden_pixels": 495,
+          "visible_pixels": 8,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 244
+            },
+            {
+              "id": 3,
+              "name": "HEAD",
+              "pixels": 82
+            },
+            {
+              "id": 5,
+              "name": "R_SHOULDER_ARMOR",
+              "pixels": 17
+            },
+            {
+              "id": 6,
+              "name": "L_SHOULDER_ARMOR",
+              "pixels": 61
+            },
+            {
+              "id": 7,
+              "name": "NECK",
+              "pixels": 91
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "R_FOREARM",
+          "isolated_pixels": 278,
+          "hidden_pixels": 278,
+          "visible_pixels": 0,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 116
+            },
+            {
+              "id": 6,
+              "name": "L_SHOULDER_ARMOR",
+              "pixels": 91
+            },
+            {
+              "id": 21,
+              "name": "L_UPPER_ARM",
+              "pixels": 71
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "name": "R_HAND_PROXY",
+          "isolated_pixels": 80,
+          "hidden_pixels": 64,
+          "visible_pixels": 16,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 64
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "name": "RIGHT_GRIP",
+          "isolated_pixels": 29,
+          "hidden_pixels": 29,
+          "visible_pixels": 0,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 29
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "name": "BLADE",
+          "isolated_pixels": 142,
+          "hidden_pixels": 91,
+          "visible_pixels": 51,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 2
+            },
+            {
+              "id": 2,
+              "name": "PELVIS",
+              "pixels": 17
+            },
+            {
+              "id": 22,
+              "name": "L_FOREARM_TO_CARPAL",
+              "pixels": 12
+            },
+            {
+              "id": 23,
+              "name": "L_PALM",
+              "pixels": 5
+            },
+            {
+              "id": 24,
+              "name": "L_WRIST_CUFF",
+              "pixels": 6
+            },
+            {
+              "id": 31,
+              "name": "R_THIGH",
+              "pixels": 12
+            },
+            {
+              "id": 41,
+              "name": "L_THIGH",
+              "pixels": 37
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "name": "GUARD",
+          "isolated_pixels": 34,
+          "hidden_pixels": 34,
+          "visible_pixels": 0,
+          "occluders": [
+            {
+              "id": 1,
+              "name": "TORSO",
+              "pixels": 34
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "sprite-pose-lab/evidence/amendments/OWNER-W-OCCLUSION-20261202/contract.json": {
+      "sha256": "68190c0a5af4cef808bf575b80eadf9ab478e35ae08287781ee746f014243363",
+      "bytes": 1573
+    },
+    "sprite-pose-lab/evidence/amendments/OWNER-W-OCCLUSION-20261202/analyze_visibility.py": {
+      "sha256": "c6e3263807045d634a8e247a320a60453a49aef3d9ea131c258e49bb69572306",
+      "bytes": 6276
+    },
+    "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-W-ATLAS-A01/raw.png": {
+      "sha256": "60cbd930c0a31cd0296bf20ca24e6cd4d8871e95e07a155415d581487f0ed25f",
+      "bytes": 617567
+    },
+    "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-W-ATLAS-A01/gui-result.json": {
+      "sha256": "759157b940030659c31596fab42f2b7cb090a7923a455b7dec3d86a2f205f8ff",
+      "bytes": 7686
+    },
+    "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-W-ATLAS-A01/prompt.txt": {
+      "sha256": "1e74418b2de296bfa906489c3d4c958996dce2a1ce7f2db1b68ae91d2de2deac",
+      "bytes": 2682
+    },
+    "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-W-ATLAS-A01/tool-packet.json": {
+      "sha256": "7bea1274e5b69283c5520765bd6aaaa55351e1131ddb74f76c74137cb49e1445",
+      "bytes": 2985
+    },
+    "sprite-pose-lab/evidence/experiments/R006/attempts/POSE-R006-W-ATLAS-A01/inputs.json": {
+      "sha256": "63c1613859e0345a183735847255d5a4cf9419d8527e34a2bad2cd3dd72eb545",
+      "bytes": 743
+    },
+    "sprite-pose-lab/evidence/experiments/R006/guides/W-action-atlas.png": {
+      "sha256": "48178949d5cbde52536ab383c91201c6ba663f9bad1b659f5f6ff53debc476cc",
+      "bytes": 111785
+    },
+    "sprite-pose-lab/evidence/experiments/R006/inputs/generator.py.snapshot": {
+      "sha256": "5df82c7f94073adc367b31ae965ec07220e59b2c8cfed66eac4273bcc9450a8f",
+      "bytes": 12079
+    },
+    "sprite-pose-lab/viewer/catalog.json": {
+      "sha256": "ab6268348448f572b27a8cbd264ba24ebba4e693f2a4ae897f58930336cebaac",
+      "bytes": 128826
+    },
+    "sprite-layer-lab/evidence/experiments/R015/model/camera.json": {
+      "sha256": "4e7753d391c55caa61612e7efc553389812a116206d755b54fdb3e2af3cc342c",
+      "bytes": 989
+    },
+    "sprite-layer-lab/evidence/experiments/R004/pose3d_renderer.py": {
+      "sha256": "8e2766e661d3e28130e74b56fbcb6a4ae7d532a01f294bfbfb7836ea753daf3b",
+      "bytes": 2018
+    },
+    "sprite-pose-lab/evidence/experiments/R006/inputs/W/F01-volume.png": {
+      "sha256": "d8e739849a506853a12fb5ec6fdacfebe8f5c4ecab32bef7dc0bb251c44149eb",
+      "bytes": 6016
+    },
+    "sprite-layer-lab/evidence/experiments/R015/guides/W/F01/color-shading.png": {
+      "sha256": "d8e739849a506853a12fb5ec6fdacfebe8f5c4ecab32bef7dc0bb251c44149eb",
+      "bytes": 6016
+    },
+    "sprite-pose-lab/evidence/experiments/R006/inputs/W/F01-joints.json": {
+      "sha256": "8cfabb7d2be40614dc4c7a04e88ccf1fad1ab2f40a5fdf754ff4c92699bcd9eb",
+      "bytes": 1765
+    },
+    "sprite-layer-lab/evidence/experiments/R015/guides/W/F01/landmarks.json": {
+      "sha256": "8cfabb7d2be40614dc4c7a04e88ccf1fad1ab2f40a5fdf754ff4c92699bcd9eb",
+      "bytes": 1765
+    },
+    "sprite-layer-lab/evidence/experiments/R015/model/shared/F01-mesh.json": {
+      "sha256": "bec858f1bfd32dbecf1323344f74d7fd5c04e226eec61106399137b101c92050",
+      "bytes": 888182
+    },
+    "sprite-layer-lab/evidence/experiments/R015/guides/W/F01/depth-ids.npz": {
+      "sha256": "947e8be46bf2408c5db5dac5b722b3030594047183836abe9d7efb7f332b1ea9",
+      "bytes": 32828
+    },
+    "sprite-pose-lab/evidence/experiments/R006/inputs/W/F02-volume.png": {
+      "sha256": "6e0d969548070d44e31877efb319d2c8fcf39b8b7e89556f045a8e52183e0f26",
+      "bytes": 6566
+    },
+    "sprite-layer-lab/evidence/experiments/R015/guides/W/F02/color-shading.png": {
+      "sha256": "6e0d969548070d44e31877efb319d2c8fcf39b8b7e89556f045a8e52183e0f26",
+      "bytes": 6566
+    },
+    "sprite-pose-lab/evidence/experiments/R006/inputs/W/F02-joints.json": {
+      "sha256": "749ecffbef4befab156aeecf0feac693c12e6a3a8b206f872bd698885dc34329",
+      "bytes": 1840
+    },
+    "sprite-layer-lab/evidence/experiments/R015/guides/W/F02/landmarks.json": {
+      "sha256": "749ecffbef4befab156aeecf0feac693c12e6a3a8b206f872bd698885dc34329",
+      "bytes": 1840
+    },
+    "sprite-layer-lab/evidence/experiments/R015/model/shared/F02-mesh.json": {
+      "sha256": "49c3c99d23f7e4c2cd7bb17b0109d5f05577199a359f6082c8a789e86f888985",
+      "bytes": 891175
+    },
+    "sprite-layer-lab/evidence/experiments/R015/guides/W/F02/depth-ids.npz": {
+      "sha256": "9f23552d1f904106e7e38db40080e6d6b033240eeb44d2f4cc5cdb5be1ab43b9",
+      "bytes": 35369
+    },
+    "sprite-pose-lab/evidence/experiments/R006/inputs/W/F03-volume.png": {
+      "sha256": "0f604cb8354404f6e7135c341404f9f87dd38ee29cbce268ec50df80fa9af763",
+      "bytes": 7319
+    },
+    "sprite-layer-lab/evidence/experiments/R015/guides/W/F03/color-shading.png": {
+      "sha256": "0f604cb8354404f6e7135c341404f9f87dd38ee29cbce268ec50df80fa9af763",
+      "bytes": 7319
+    },
+    "sprite-pose-lab/evidence/experiments/R006/inputs/W/F03-joints.json": {
+      "sha256": "2baecd5f56a21dffbafd5a8ca914c70234cc335a70b53114e3a30049a231ccec",
+      "bytes": 1844
+    },
+    "sprite-layer-lab/evidence/experiments/R015/guides/W/F03/landmarks.json": {
+      "sha256": "2baecd5f56a21dffbafd5a8ca914c70234cc335a70b53114e3a30049a231ccec",
+      "bytes": 1844
+    },
+    "sprite-layer-lab/evidence/experiments/R015/model/shared/F03-mesh.json": {
+      "sha256": "1934c59498763b9b4a5657604813d10c50073b1631dc511af06a7be3c5210a84",
+      "bytes": 890116
+    },
+    "sprite-layer-lab/evidence/experiments/R015/guides/W/F03/depth-ids.npz": {
+      "sha256": "d07c294929f0ccd656701e3cb69fe2d27343f0d3677a17f506c552971e1ba39e",
+      "bytes": 36841
+    },
+    "sprite-pose-lab/evidence/experiments/R006/inputs/W/F05-volume.png": {
+      "sha256": "56f4208e4f06d7c19dbf0fa2debd4f8416a84a144fb27e72ae261f8b5c351fcd",
+      "bytes": 7333
+    },
+    "sprite-layer-lab/evidence/experiments/R015/guides/W/F05/color-shading.png": {
+      "sha256": "56f4208e4f06d7c19dbf0fa2debd4f8416a84a144fb27e72ae261f8b5c351fcd",
+      "bytes": 7333
+    },
+    "sprite-pose-lab/evidence/experiments/R006/inputs/W/F05-joints.json": {
+      "sha256": "b6e04974c7de06d3926bec5e5516b773c20a5f1608626c8d3bb64322b24ed986",
+      "bytes": 1837
+    },
+    "sprite-layer-lab/evidence/experiments/R015/guides/W/F05/landmarks.json": {
+      "sha256": "b6e04974c7de06d3926bec5e5516b773c20a5f1608626c8d3bb64322b24ed986",
+      "bytes": 1837
+    },
+    "sprite-layer-lab/evidence/experiments/R015/model/shared/F05-mesh.json": {
+      "sha256": "73b58c1efc98720254b79d7f5d8eed3a4d024c9ebb8091fd8359cebc83debda2",
+      "bytes": 886320
+    },
+    "sprite-layer-lab/evidence/experiments/R015/guides/W/F05/depth-ids.npz": {
+      "sha256": "4a25641b5695ffd315335d2fbfcf71a3ca55f41720f99f01d1d1c025973b7e23",
+      "bytes": 38177
+    },
+    "sprite-pose-lab/evidence/experiments/R006/inputs/W/F07-volume.png": {
+      "sha256": "6d339a8f982c35ee0bbff1ee7f9d6a126a3b2e1e9281d80d632ffc5e5622c14c",
+      "bytes": 6431
+    },
+    "sprite-layer-lab/evidence/experiments/R015/guides/W/F07/color-shading.png": {
+      "sha256": "6d339a8f982c35ee0bbff1ee7f9d6a126a3b2e1e9281d80d632ffc5e5622c14c",
+      "bytes": 6431
+    },
+    "sprite-pose-lab/evidence/experiments/R006/inputs/W/F07-joints.json": {
+      "sha256": "2ab76e35509b3077e01a98901117322a5e8161b24627c0a0664aabb917a9f195",
+      "bytes": 1849
+    },
+    "sprite-layer-lab/evidence/experiments/R015/guides/W/F07/landmarks.json": {
+      "sha256": "2ab76e35509b3077e01a98901117322a5e8161b24627c0a0664aabb917a9f195",
+      "bytes": 1849
+    },
+    "sprite-layer-lab/evidence/experiments/R015/model/shared/F07-mesh.json": {
+      "sha256": "3928848805c2a91b3f213908e31c6c1d91c02f7de1ef80edaf5b3da4b39d81ac",
+      "bytes": 890079
+    },
+    "sprite-layer-lab/evidence/experiments/R015/guides/W/F07/depth-ids.npz": {
+      "sha256": "a022046c5520d8ce401922a83b4b536abf40d38b739e073b2cdd7e95fc904a25",
+      "bytes": 36327
+    },
+    "sprite-pose-lab/evidence/experiments/R006/inputs/W/F08-volume.png": {
+      "sha256": "d8e739849a506853a12fb5ec6fdacfebe8f5c4ecab32bef7dc0bb251c44149eb",
+      "bytes": 6016
+    },
+    "sprite-pose-lab/evidence/experiments/R006/inputs/W/F08-joints.json": {
+      "sha256": "8cfabb7d2be40614dc4c7a04e88ccf1fad1ab2f40a5fdf754ff4c92699bcd9eb",
+      "bytes": 1765
+    }
+  }
+}

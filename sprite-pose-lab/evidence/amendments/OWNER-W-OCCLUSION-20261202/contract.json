@@ -1,0 +1,18 @@
+{
+  "id": "POSE-W-VISIBILITY-DIAGNOSIS-20261202-v1",
+  "status": "DIAGNOSIS_ONLY_NO_GENERATION",
+  "owner_feedback": "REQUEST.md",
+  "question": "Does the retained W 3D guide already hide the far right limb, while the atlas producer draws its entire right-chain on top?",
+  "fixed": ["R006 W raw and prompt", "R015 same-phase W meshes, camera, depth and part IDs", "R004 retained renderer", "all frozen experiments and owner-accepted B unchanged"],
+  "frames": ["F01", "F02", "F03", "F05", "F07", "F08"],
+  "affected_frames": ["F01", "F02", "F07", "F08"],
+  "adjacent_controls": ["F03", "F05"],
+  "checks": ["raw equals exact GUI receipt SHA", "both catalog versions use the same W raw SHA", "input volumes and landmarks equal their actual R015 source, with F08 mapped to F01", "replay isolated BODY and RIGHT_ARM_SWORD depth/IDs and front mask through the original renderer", "count hidden versus visible projected right-group pixels per part"],
+  "denominator": "Isolated right-group frontmost raster pixels at native 512x512 before BODY occlusion; not bone length, surface area, final 2D art or generation success rate",
+  "image_call_budget": 0,
+  "retry_budget": 0,
+  "stop": "Source or replay mismatch stops publication of geometric numbers; no raw modification or image call",
+  "inference_boundary": "A visibility conflict supports a reference ambiguity hypothesis; it does not prove the generator's causal reason or that removing hidden lines will fix it",
+  "owner_acceptance": "NO_NEW_ACCEPTANCE",
+  "astra_review": "UNAVAILABLE_AFTER_RECOVERY_NO_REPLACEMENT"
+}
