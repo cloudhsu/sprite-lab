@@ -1,0 +1,22 @@
+{
+  "id": "POSE-R009-W-BODY-OCCLUSION-v1",
+  "status": "PREPARING_GUIDES_NOT_GENERATION_ALLOWANCE",
+  "method": "METHOD-P-0.8",
+  "owner_trigger": "Continue W ownership, F02 occlusion and F05-to-F04 overflow work; see OWNER-W-OCCLUSION-20261202",
+  "hypothesis": "Removing only non-weapon-body-occluded right-chain guide strokes may reduce wrong-side ownership and impossible exposure in a complete W action atlas",
+  "fixed": ["exact owner-accepted B identity reference", "same literal prompt in A and B", "same W yaw180/pitch30 and eight 3D phases", "same white-backed volume, labels, 3x3 grid and 418 cells", "same line color and initial stroke footprints", "same built-in tool and original Luna session", "same export and assessment criteria"],
+  "changed_factor": "Only visibility of existing right-chain ink where non-weapon BODY geometry occludes it; no new pose, identity, labels, margin or resizing",
+  "arms": {"A": "New call with exact retained full-line W guide", "B": "New call with same guide except BODY-hidden ink restored to exact underlying volume pixels"},
+  "budget": {"total_image_calls": 2, "per_job": 1, "automatic_retry": 0, "repair_calls": 0},
+  "criteria": {
+    "affected": ["F01,F07,native F08: sword must not connect to near left sleeve", "F02: far upper arm/forearm obscured; above-head blade may remain visible"],
+    "controls": ["F03 raised arm and blade remain appropriately visible", "F05 forward right-chain and full blade remain appropriately visible"],
+    "independent_hard_failures": ["F05 blade crosses into F04 or any other cell", "unexpected mirror, swapped hands or invented/duplicated limb", "raw ownership/source mismatch"],
+    "unknown": ["Hidden palm detail and unobservable bone length", "Untraceable arm ownership remains UNKNOWN rather than inferred from the guide"],
+    "sequence": ["fixed grid/pivot/ground, original phase durations", "native F08 separate from playback F08=F01", "no per-frame scaling/recentering or shortening weapons"]
+  },
+  "stop": ["No image call before actual guide and exact packet preflight by original Astra", "Any source or hash discrepancy", "One call per job including failures, no undeclared retries", "No replacement of original role without owner agreement"],
+  "limits": ["n=1 per arm, stochastic seed and image backend not exposed", "R006 is historical evidence, not the new A", "BODY here includes head, torso, left arm and legs; internal right-group illustrative lines are otherwise unchanged", "program checks, AI review and owner acceptance separate"],
+  "owner_review": {"status": "NOT_REVIEWED"},
+  "generation_status": "NOT_STARTED"
+}

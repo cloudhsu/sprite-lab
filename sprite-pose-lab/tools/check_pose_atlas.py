@@ -12,9 +12,10 @@ CHECKER=Path('D:/Cloud/cloudbox-skills/.agents/skills/game-art-pipeline/scripts/
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 
 
-def check(round_id,direction,run):
+def check(round_id,direction,run,export_subdir=None):
     assert round_id.startswith('R') and round_id[1:].isdigit() and direction in ['N','NE','E','SE','S','SW','W','NW'] and run.isalnum()
-    base=APP/'evidence/experiments'/round_id;export=base/'exports'/direction
+    base=APP/'evidence/experiments'/round_id;export=(base/'exports'/(export_subdir or direction)).resolve()
+    if not export.is_relative_to((base/'exports').resolve()):raise ValueError('Export escaped this round')
     recipe=json.loads((export/'extraction.json').read_text(encoding='utf-8'))
     out=base/'checks'/f'ATLAS-NATIVE-{direction}-{run}';assert not out.exists(),'Retain previous check run';out.mkdir(parents=True)
     rows=[]
@@ -34,4 +35,4 @@ def check(round_id,direction,run):
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--round',required=True);p.add_argument('--direction',required=True);p.add_argument('--run',default='A01');a=p.parse_args();check(a.round,a.direction,a.run)
+    p=argparse.ArgumentParser();p.add_argument('--round',required=True);p.add_argument('--direction',required=True);p.add_argument('--run',default='A01');p.add_argument('--export-subdir');a=p.parse_args();check(a.round,a.direction,a.run,a.export_subdir)

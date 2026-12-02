@@ -1,0 +1,22 @@
+{
+  "recorded_at_utc": "2026-12-02T03:11:18.802831+00:00",
+  "existing_session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "command": [
+    "codex.cmd",
+    "exec",
+    "-C",
+    "D:\\Cloud\\sprite-lab\\sprite-pose-lab",
+    "-s",
+    "read-only",
+    "-m",
+    "gpt-6-luna",
+    "resume",
+    "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+    "--json",
+    "-o",
+    "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\runtime\\role-recovery-20261202\\luna-health-A01.txt",
+    "-"
+  ],
+  "prompt": "Resume ONLY the original Luna raw-image role in this exact existing session. This is a READ-ONLY HEALTH CHECK: no image call, no file write, no hold change, no new session/subagent. Current cwd D:\\Cloud\\sprite-lab\\sprite-pose-lab replaces the obsolete image_test path. Report whether built-in image_gen is available for a later reviewed POSE-R009 bounded job, requested model gpt-6-luna, and any actual exposed model info. Do not switch model or executor. Acknowledge and stop.",
+  "scope": "read-only role recovery; zero image calls"
+}

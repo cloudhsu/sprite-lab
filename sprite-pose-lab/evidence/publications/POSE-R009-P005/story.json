@@ -1,0 +1,505 @@
+{
+  "post_id": "P005",
+  "number": 5,
+  "theme": "2D 精靈圖研究｜骨架引導整圖實驗",
+  "title": "拿掉隱藏線，劍為什麼還是換手？",
+  "folder": "P005_拿掉隱藏線_劍為何還是換手",
+  "status": "draft",
+  "footer": "AI生成研究圖｜W單向對照｜作者尚未驗收",
+  "counts": {
+    "new_image_calls": 2,
+    "new_atlases": 2,
+    "raw_candidate_cells": 16,
+    "selected_exposures": 16,
+    "selected_source_cells": 14,
+    "checker_mode_invocations": 64,
+    "flagged_mode_invocations": 17,
+    "new_owner_accepted_cells": 0,
+    "automatic_retries": 0
+  },
+  "facebook": "【2D 精靈圖研究｜骨架引導整圖實驗】\n\n拿掉隱藏線，劍為什麼還是換手？\n\nW方向又遇到同一個問題：角色應該用遠側的右手持劍，成圖卻能從近側肩甲一路沿著袖子、護腕，追到握劍的手。我也指出，F5的刀尖跑進F4的格子。這回先把持劍側、遮擋和格界分開查。\n\n原本的3D色塊其實有算遮擋。但Codex檢查導引程式後，發現色塊畫完，又把完整右臂和劍的骨架線疊到最上面。原本藏在身體後的部位，在參考圖上又被線條畫出來。這可能讓產圖模型收到互相矛盾的訊息，所以先做一個小對照。\n\nA保留原導引，B只拿掉被身體遮住的線。人物外觀參照、提示詞、相機、八格動作和格位都相同，兩組都請原Luna會話重新產一張，再由原Astra逐格覆核。舊圖只留作歷史對照，沒有拿來充當這次的A。\n\n要拿掉多少，依原3D深度決定。B共還原了1,051個線稿像素，露回同座標的色塊底。F2尤其適合檢查這件事：遠側上臂和前臂應該被遮住，但刀刃已伸到頭頂外，仍然看得見。F3高舉、F5前伸的劍線也都保留，避免把遠側整條手臂和劍一律藏掉。\n\n結果沒有照預期修好。兩組F1和原生F8，仍由近側袖口接到握柄。F2也沒改善，B甚至多畫出一段原底稿遮住的前臂。原來把導引中的隱藏線拿掉，還不足以讓這一對AI回圖穩定理解持劍側。\n\nB的F7有一個局部變化：近側護腕接到可辨的空手，低垂刀刃只從腿間露出。但遠側握柄和手都被遮住，不能因此說已經證明右手握劍正確。另一個問題出現在F4，A的刀尖在握柄左上，B卻轉到右上，和導引不同。\n\n格界也繼續獨立檢查。這次兩組可辨的刀尖主體都留在F5，但F4一側還有極淡像素：A指定窗口5點，最高alpha14；B有7點，值都是1。依原本不得越界的判準，兩組都還沒通過。我們保留原圖，沒有清掉透明邊、縮劍或移動裁切窗。\n\n這輪是2次呼叫、2張圖集、16個原生候選格，不是16次獨立試驗。播放的第8格沿既有配方重用第1格，模型自己畫的第8格也另外保留。各組只有一張，不能把局部差異推成一般成功率，新圖與動畫也還沒有驗收。\n\n接下來要查的是外觀參照本身。完整人物參照是SE方向，它會不會連持劍姿勢一起被帶進W？下一輪會固定這次的W導引，再比較完整人物與排除持劍姿勢資訊的身份參照。這仍是待做的假設，先把這輪的失敗和局部改善留下來，才知道下一步到底改了什麼。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜骨架引導整圖實驗】\n\n拿掉隱藏線，劍為什麼還是換手？\n\nW的3D色塊有遮擋，後來疊上的完整骨架卻又把隱藏段畫出來。這回固定相機、動作和提示詞，請AI用全線／去隱藏線各產一張。F2頭頂的劍仍要保留，不能把遠側手劍全部藏掉。",
+    "2/3 這一對AI回圖仍在F1、原生F8接到近側持劍手，B的F2還露出更多前臂。只刪隱藏線，在本例並不足夠。\n\nB的F7近側空手較清楚，但遠手握柄被遮住，仍只能記未知；F4又多了刀角偏差。局部改善沒有讓整段通過。",
+    "3/3 共2次呼叫、2張圖集、16候選格，各組只有一張，不推一般成功率，新圖尚未驗收。\n\n可辨刀尖在F5，F4側仍有極淡像素，零越界判準未過，原圖未清邊。下一輪才會試完整SE人物與排除持劍姿勢資訊的身份參照，看外觀圖是否連姿勢一起影響了W。 #精靈圖"
+  ],
+  "cards": [
+    {
+      "title": "拿掉隱藏線，劍仍接到近側手",
+      "images": [
+        {
+          "path": "evidence/experiments/R009/exports/A/W/raw-cells/F01.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R009/exports/B/W/raw-cells/F01.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "A｜完整線",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 29,
+          "width": 460
+        },
+        {
+          "text": "B｜去BODY隱藏線",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 29,
+          "width": 460
+        },
+        {
+          "text": "兩組F1仍能沿近側肩甲、袖口與護腕追到握柄。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 33
+        },
+        {
+          "text": "這是兩次新AI回圖，不以歷史舊圖充當A。新圖尚未驗收。",
+          "xy": [
+            58,
+            1010
+          ],
+          "size": 29
+        }
+      ]
+    },
+    {
+      "title": "完整骨架，與最後可見外觀分開",
+      "images": [
+        {
+          "path": "evidence/experiments/R009/exports/A/W/raw-cells/F02-guide.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R009/exports/B/W/raw-cells/F02-guide.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "A｜完整線",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 29,
+          "width": 460
+        },
+        {
+          "text": "B｜去BODY隱藏線",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 29,
+          "width": 460
+        },
+        {
+          "text": "整張八格導引共還原1,051個被BODY遮住的線像素，其他參照不改。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 32
+        },
+        {
+          "text": "F2頭頂、F3高舉與F5前伸的劍線完整保留；導引不是成圖正確的保證。",
+          "xy": [
+            58,
+            1020
+          ],
+          "size": 29
+        }
+      ],
+      "footer": "程式繪製的姿勢導引｜W 單向對照"
+    },
+    {
+      "title": "F2：頭頂刀刃可見，遠臂卻被露出",
+      "images": [
+        {
+          "path": "evidence/experiments/R009/exports/A/W/raw-cells/F02.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R009/exports/B/W/raw-cells/F02.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "A｜完整線",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 29,
+          "width": 460
+        },
+        {
+          "text": "B｜去BODY隱藏線",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 29,
+          "width": 460
+        },
+        {
+          "text": "A的拳柄蓋臉髮；B又露出一段本來應被遮住的前臂。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 32
+        },
+        {
+          "text": "本例遮擋沒有改善。不能為了展示完整手與劍，把遠側部件拉到近側。",
+          "xy": [
+            58,
+            1020
+          ],
+          "size": 29
+        }
+      ]
+    },
+    {
+      "title": "F7：空手更清楚，遠側握柄仍未知",
+      "images": [
+        {
+          "path": "evidence/experiments/R009/exports/A/W/raw-cells/F07.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R009/exports/B/W/raw-cells/F07.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "A｜完整線",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 29,
+          "width": 460
+        },
+        {
+          "text": "B｜去BODY隱藏線",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 29,
+          "width": 460
+        },
+        {
+          "text": "B的近側手可辨為空手，低刃位於腿間；近側錯接消失有支持。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 32
+        },
+        {
+          "text": "遠側手與握柄被遮住，不能把看不見的部分補成「右手已通過」。",
+          "xy": [
+            58,
+            1035
+          ],
+          "size": 29
+        }
+      ]
+    },
+    {
+      "title": "F4：B又多了刀尖角度偏差",
+      "images": [
+        {
+          "path": "evidence/experiments/R009/exports/A/W/raw-cells/F04.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R009/exports/B/W/raw-cells/F04.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "A｜尖端在握柄左上",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 29,
+          "width": 460
+        },
+        {
+          "text": "B｜尖端在握柄右上",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 29,
+          "width": 460
+        },
+        {
+          "text": "導引要求左上，A保留這個方向，B改成右上。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 33
+        },
+        {
+          "text": "持劍側、遮擋、刀角與格界各自記結果；一項較好不等於整段可用。",
+          "xy": [
+            58,
+            1020
+          ],
+          "size": 29
+        }
+      ]
+    },
+    {
+      "title": "刀尖在格內，仍要查透明邊越界",
+      "images": [
+        {
+          "path": "evidence/experiments/R009/attempts/POSE-R009-W-ATLAS-A-A01/raw.png",
+          "box": [
+            58,
+            345,
+            460,
+            350
+          ],
+          "display_crop": [
+            390,
+            548,
+            500,
+            620
+          ]
+        },
+        {
+          "path": "evidence/experiments/R009/attempts/POSE-R009-W-ATLAS-B-A01/raw.png",
+          "box": [
+            562,
+            345,
+            460,
+            350
+          ],
+          "display_crop": [
+            390,
+            548,
+            500,
+            620
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "A｜原圖刀尖窗口放大",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 29,
+          "width": 460
+        },
+        {
+          "text": "B｜相同窗口放大",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 29,
+          "width": 460
+        },
+        {
+          "text": "F04側指定窗口：A有5點非零、最高alpha14；B有7點alpha1。",
+          "xy": [
+            58,
+            740
+          ],
+          "size": 31
+        },
+        {
+          "text": "可辨銀刃在F5，仍未通過原本的零越界判準；原圖未清邊或移裁窗。",
+          "xy": [
+            58,
+            905
+          ],
+          "size": 30
+        },
+        {
+          "text": "2calls → 2圖集 → 16候選格；各組n=1，新圖與動畫尚未驗收。",
+          "xy": [
+            58,
+            1105
+          ],
+          "size": 27
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "evidence/amendments/OWNER-W-OCCLUSION-20261202/feedback.json",
+      "sha256": "7d6f511eab4395cc9bd922337ed693c25748a3d2d5581912b3edb4a029129f4e"
+    },
+    {
+      "path": "evidence/amendments/OWNER-W-OCCLUSION-20261202/grid-feedback.json",
+      "sha256": "f8d658c9fde9d347427c226710d91107b8ebc6a8f8dadacfaa7f7fe54c82d675"
+    },
+    {
+      "path": "evidence/experiments/R009/attempts/POSE-R009-W-ATLAS-A-A01/raw.png",
+      "sha256": "6a4a58ddfb3d82dee2540098cdf588e413e94b07e3ce6e5a998127716455bf6a"
+    },
+    {
+      "path": "evidence/experiments/R009/attempts/POSE-R009-W-ATLAS-B-A01/raw.png",
+      "sha256": "977b5173927b17a2febcf18a44cfe947162dcd9837d39289597874479d99695c"
+    },
+    {
+      "path": "evidence/experiments/R009/checks/guide-delta.json",
+      "sha256": "836cac6d84de874d2d8d527eb98ef79ffb045d635353545212379c3c95a74da9"
+    },
+    {
+      "path": "evidence/experiments/R009/contract.json",
+      "sha256": "d8eaf9612ebef50e833c1e2d1a24a74a71754700a203b3518c13c14295fde3ef"
+    },
+    {
+      "path": "evidence/experiments/R009/exports/A/W/raw-cells/F01.png",
+      "sha256": "e6c17d740edeca66136120bbbd15258e38c31ca6e6d169f1c8540e1fde7595cf"
+    },
+    {
+      "path": "evidence/experiments/R009/exports/A/W/raw-cells/F02-guide.png",
+      "sha256": "e377a44a9ad2d3c4dfd5724b6210386dbca4c9723748779d41d92e85e38808ae"
+    },
+    {
+      "path": "evidence/experiments/R009/exports/A/W/raw-cells/F02.png",
+      "sha256": "bec6a56ab292caab6fdaeff6e1ce9bc3981e0304407950d00aba95a3a7b9b9a9"
+    },
+    {
+      "path": "evidence/experiments/R009/exports/A/W/raw-cells/F04.png",
+      "sha256": "5c544d1a3014eb2c16dbc897d1763c0e7b694ed811dbf3b78f40838180003afb"
+    },
+    {
+      "path": "evidence/experiments/R009/exports/A/W/raw-cells/F07.png",
+      "sha256": "91c005b63080e51beac13fe77945faafdf46596857428fe29c12fb379883e5fb"
+    },
+    {
+      "path": "evidence/experiments/R009/exports/B/W/raw-cells/F01.png",
+      "sha256": "8d4c3686d893baeb4e4366a0bd887b8f2dad0289158c30d8988273afebb2df35"
+    },
+    {
+      "path": "evidence/experiments/R009/exports/B/W/raw-cells/F02-guide.png",
+      "sha256": "75bc1a7c58b8203177ebeb2898d1e42b91e7e61f61643439d72e5dc112d12635"
+    },
+    {
+      "path": "evidence/experiments/R009/exports/B/W/raw-cells/F02.png",
+      "sha256": "979120d1f649eae297d33b40f1026282d074adea674ab1639bbb8902e070ce0f"
+    },
+    {
+      "path": "evidence/experiments/R009/exports/B/W/raw-cells/F04.png",
+      "sha256": "9f4b502e51e03af2f57f2c38b5240710dd3f083a61a371e1699bfec19f9c75ff"
+    },
+    {
+      "path": "evidence/experiments/R009/exports/B/W/raw-cells/F07.png",
+      "sha256": "b05b50dc1e04aa0a22bed9c02a5a26485f6e28c9e18cf47026fa97a1c22f9406"
+    },
+    {
+      "path": "evidence/experiments/R009/outcome.json",
+      "sha256": "955ee4d9d275dfbb3b4c15f90cc10d15b098cb9c6fa9666275b2587b8059d364"
+    },
+    {
+      "path": "evidence/experiments/R009/reviews/astra-qc.md",
+      "sha256": "60dc24ad96e6e96d408522de9b61928a532a6b058c832a8d36a75c6c528135ae"
+    },
+    {
+      "path": "evidence/experiments/R009/reviews/astra-results.md",
+      "sha256": "56f841689e43d8a59b6bab66ffd1fddbd2e7e1e07b1e946f5eb5aabe89795b48"
+    },
+    {
+      "path": "evidence/experiments/R009/statistics.json",
+      "sha256": "43f1d5562451a75a006641afb30da03309e99541ef34fd30ddf5418e4ab4878f"
+    },
+    {
+      "path": "evidence/publications/POSE-R001-P001/build.py",
+      "sha256": "3ffec0c5d6f02dd2371b758854c92dc27ef5733320bc2ba6b573056239e5f5b1"
+    },
+    {
+      "path": "evidence/publications/POSE-R003-P002/build.py",
+      "sha256": "0e68ccdfe701598fe9b15ba9226618835741321c4c9381acc57b519a5259aa92"
+    },
+    {
+      "path": "evidence/publications/POSE-R009-P005/build.py",
+      "sha256": "7a97f148405ab9a8d4331f5bf790852fdbe664915c7af0a5eccf0895d6358d56"
+    },
+    {
+      "path": "evidence/publications/POSE-R009-P005/create_story.py",
+      "sha256": "0339c8d0b36c213819f9584be7f9857a663a95704db4efa90fafcf9bdfb20c4b"
+    },
+    {
+      "path": "evidence/publications/POSE-R003-P002/build_v2.py",
+      "sha256": "a9d441643fd1c6c8f49454b7a050c65013de734eb70f2a257858533ca0dda24a"
+    }
+  ]
+}

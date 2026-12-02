@@ -57,9 +57,12 @@ def extract(raw,out,guide=None):
     return receipt
 
 
-def raw_for_direction(round_path,direction):
+def raw_for_direction(round_path,direction,job_id=None):
     base=Path(round_path).resolve()
-    job=base/'attempts'/f'POSE-{base.name}-{direction}-ATLAS-A01'
+    name=job_id or f'POSE-{base.name}-{direction}-ATLAS-A01'
+    if not name.isascii() or not name.replace('-','').isalnum() or not name.startswith(f'POSE-{base.name}-{direction}-ATLAS-'):
+        raise ValueError('Explicit job must belong to this round and direction')
+    job=base/'attempts'/name
     raw=job/'raw.png'
     meta=json.loads((job/'gui-result.json').read_text(encoding='utf-8'))
     inputs=json.loads((job/'inputs.json').read_text(encoding='utf-8'))
@@ -68,9 +71,11 @@ def raw_for_direction(round_path,direction):
     return raw
 
 
-def project(round_path,direction,receipt,out,version_id):
+def project(round_path,direction,receipt,out,version_id,job_id=None,guide_path=None):
     round_path=Path(round_path).resolve();out=Path(out).resolve();app=APP.resolve()
-    atlas_path=raw_for_direction(round_path,direction)
+    atlas_path=raw_for_direction(round_path,direction,job_id)
+    guide_path=Path(guide_path).resolve() if guide_path else round_path/'guides'/f'{direction}-action-atlas.png'
+    if not guide_path.is_relative_to((round_path/'guides').resolve()):raise ValueError('Guide escaped round guides')
     # Independently prove every cut cell belongs to this exact raw, before projection.
     with Image.open(atlas_path)as native:
         assert list(native.size)==receipt['native_canvas']
@@ -92,18 +97,21 @@ def project(round_path,direction,receipt,out,version_id):
           'native_raw':'../'+(out/'raw-cells'/(f['id']+'.png')).relative_to(app).as_posix(),'native_sha256':receipt['rows'][int(f['id'][1:])-1]['sha256'],
           'note':('新圖集F05候選，並非作者接受的原B。' if f['id']=='F05' else '圖集候選；作者尚未驗收。')+('F08逐位元重用F01；原生第8格另存。' if f['id']=='F08' else ''),
           'canvas':receipt['cell']})
-    seq['directions'][direction]={'scope':f'{round_path.name}：1次圖集呼叫／8個原生候選格／8次播放曝光。固定{receipt["cell"][0]}²格窗；F08 copy F01，745ms once。此序列F05是新候選；原B請選R001。','frames':entries,'source_round':round_path.name,'extraction':'../'+(out/'extraction.json').relative_to(app).as_posix(),'raw_atlas':'../'+atlas_path.relative_to(app).as_posix(),'atlas_sha256':sha(atlas_path),'guide_atlas':'../'+(round_path/'guides'/f'{direction}-action-atlas.png').relative_to(app).as_posix()}
+    seq['directions'][direction]={'scope':f'{round_path.name}：1次圖集呼叫／8個原生候選格／8次播放曝光。固定{receipt["cell"][0]}²格窗；F08 copy F01，745ms once。此序列F05是新候選；原B請選R001。','frames':entries,'source_round':round_path.name,'extraction':'../'+(out/'extraction.json').relative_to(app).as_posix(),'raw_atlas':'../'+atlas_path.relative_to(app).as_posix(),'atlas_sha256':sha(atlas_path),'guide_atlas':'../'+guide_path.relative_to(app).as_posix()}
     count=len(seq['directions']);seq['status']=f'atk01整段圖集診斷：已抽出{count}/8方向；新格與動畫作者尚未驗收。各方向缺陷與AI判讀另列，抽幀成功不等於動作通過。'
     seq['summary']=[['目標','完整atk01八方向；其餘動作按階段規劃'],['來源粒度',f'{count}張方向圖集，不是{count*8}次獨立生成'],['解析度',f'本方向固定{receipt["cell"][0]}×{receipt["cell"][1]}；較獨立1254²單格低'],['F05來源','此序列重新生成；已接受B保留在R001/R002/R003'],['動畫','745ms非等速，一次停F08；原生第8格保留但播放重用F01'],['接受','新圖與完整動畫作者尚未驗收']]
     catalog.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 
 
-def export_direction(base,direction,version_id='ATLAS-V001'):
-    base=Path(base).resolve();raw=raw_for_direction(base,direction)
-    out=base/'exports'/direction;guide=base/'guides'/f'{direction}-action-atlas.png'
+def export_direction(base,direction,version_id='ATLAS-V001',job_id=None,guide_path=None,output_subdir=None):
+    base=Path(base).resolve();raw=raw_for_direction(base,direction,job_id)
+    out=(base/'exports'/(output_subdir or direction)).resolve()
+    guide=Path(guide_path).resolve() if guide_path else base/'guides'/f'{direction}-action-atlas.png'
+    if not out.is_relative_to((base/'exports').resolve()) or out==base/'exports':raise ValueError('Export escaped round exports')
+    if not guide.is_relative_to((base/'guides').resolve()):raise ValueError('Guide escaped round guides')
     receipt=extract(raw,out,guide)
-    save(out/'source-binding.json',{'job_id':raw.parent.name,'raw_sha256':sha(raw),'metadata_sha256':sha(raw.parent/'gui-result.json'),'inputs_sha256':sha(raw.parent/'inputs.json'),'exporter_sha256':sha(Path(__file__)),'mapping':'Exact named job only; nine raw cells verified pixel-equal before viewer projection'})
-    project(base,direction,receipt,out,version_id)
+    save(out/'source-binding.json',{'job_id':raw.parent.name,'raw_sha256':sha(raw),'metadata_sha256':sha(raw.parent/'gui-result.json'),'inputs_sha256':sha(raw.parent/'inputs.json'),'exporter_sha256':sha(Path(__file__)),'guide_sha256':sha(guide),'mapping':'Exact named job only; nine raw cells verified pixel-equal before viewer projection'})
+    project(base,direction,receipt,out,version_id,job_id,guide)
     return receipt
 
 

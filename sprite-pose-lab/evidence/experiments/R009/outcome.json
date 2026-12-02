@@ -1,0 +1,21 @@
+{
+  "id": "POSE-R009-OUTCOME-v1",
+  "status": "COMPLETED_DIAGNOSTIC_NOT_ADOPTED",
+  "decision": "Keep experimental; removing BODY-hidden ink alone did not resolve W ownership or F02 occlusion",
+  "observed_improvement": "B F07 no longer visibly connects near left wrist to sword; far right grip/shoulder ownership remains UNKNOWN",
+  "persisting_defects": [
+    "A/B F01 and native F08 near sleeve attaches to sword",
+    "A/B F02 extra visible grip; B adds exposed forearm",
+    "A/B strict zero-crossing fails on low-alpha tip pixels"
+  ],
+  "new_or_differing_deviation": "B F04 blade points upper-right rather than guide upper-left; A upper-left",
+  "controls": "F03 above-head and F05 forward phase remain readable; not a full anatomy PASS",
+  "causal_limit": "One call per arm, same prompt/identity/grid. Supports only this observed pair; line removal is not established as sufficient or causal general improvement.",
+  "next": "Separate reviewed identity-reference context comparison, hold remains active, no extra calls allocated",
+  "statistics": "statistics.json",
+  "review": "reviews/astra-results.md",
+  "contract_status_note": "contract.json preserves preparation-time state; exact authorization is contracts/preflight-v1.json; this outcome is closeout",
+  "owner_review": {
+    "status": "NOT_REVIEWED"
+  }
+}

@@ -73,5 +73,31 @@ class AtlasExport(unittest.TestCase):
             with self.assertRaises(ValueError):module.raw_for_direction(round_path,'NE')
         finally:module.APP=original_app
 
+    def test_same_direction_two_jobs_keep_their_raw_and_guide_pair(self):
+        import json
+        original_app=module.APP
+        try:
+            module.APP=self.base/'sprite-pose-lab';(module.APP/'viewer').mkdir(parents=True)
+            (module.APP/'viewer/catalog.json').write_text('{"sequences":[]}',encoding='utf-8')
+            base=module.APP/'evidence/experiments/R901'
+            for arm,color in [('A',(240,30,90,255)),('B',(10,220,180,255))]:
+                job=f'POSE-R901-W-ATLAS-{arm}-A01';raw=base/'attempts'/job/'raw.png';raw.parent.mkdir(parents=True)
+                im=Image.open(self.raw).copy();im.putpixel((3,3),color);im.save(raw)
+                (raw.parent/'inputs.json').write_text(json.dumps({'output_path':str(raw)}),encoding='utf-8')
+                (raw.parent/'gui-result.json').write_text(json.dumps({'job_id':job,'raw_sha256':module.sha(raw),'raw_destination':str(raw)}),encoding='utf-8')
+                guide=base/'guides'/f'{arm}.png';guide.parent.mkdir(exist_ok=True)
+                Image.new('RGB',(30,30),'white'if arm=='A'else'gray').save(guide)
+                module.export_direction(base,'W','TEST-'+arm,job_id=job,guide_path=guide,output_subdir=arm+'/W')
+                with Image.open(base/'exports'/arm/'W/raw-cells/F01.png')as cell:self.assertEqual(cell.getpixel((3,3)),color)
+            seq=json.loads((module.APP/'viewer/catalog.json').read_text(encoding='utf-8'))['sequences']
+            self.assertIn('ATLAS-A-A01',seq[0]['directions']['W']['raw_atlas'])
+            self.assertIn('/guides/A.png',seq[0]['directions']['W']['guide_atlas'])
+            self.assertIn('ATLAS-B-A01',seq[1]['directions']['W']['raw_atlas'])
+            self.assertIn('/guides/B.png',seq[1]['directions']['W']['guide_atlas'])
+            with self.assertRaises(ValueError):module.raw_for_direction(base,'W','../outside')
+            with self.assertRaises(ValueError):module.raw_for_direction(base,'W','POSE-R901-E-ATLAS-A-A01')
+            with self.assertRaises(ValueError):module.export_direction(base,'W',job_id='POSE-R901-W-ATLAS-A-A01',guide_path=base/'guides/A.png',output_subdir='../../outside')
+        finally:module.APP=original_app
+
 
 if __name__=='__main__':unittest.main()

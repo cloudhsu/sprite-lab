@@ -1,0 +1,75 @@
+{
+  "id": "POSE-R009-STATISTICS-v1",
+  "image_calls": 2,
+  "returned_raw_atlases": 2,
+  "tool_return_failures": 0,
+  "automatic_retries": 0,
+  "raw_candidate_cells": 16,
+  "selected_exposures": 16,
+  "selected_distinct_source_cells": 14,
+  "checker_mode_invocations": 64,
+  "flagged_mode_invocations": 17,
+  "flagged_unique_native_cells": 16,
+  "strict_all_criteria_satisfied_atlases": 0,
+  "strict_all_criteria_failed_atlases": 2,
+  "ai_review": "Original Astra reviewed two atlases and named affected/control cases; no full per-pixel or hidden-anatomy certification",
+  "owner_new_accepted_cells": 0,
+  "owner_new_accepted_animations": 0,
+  "denominators": "Each atlas is one call; eight cells are correlated candidates. Flagged cells are not an art failure rate. Zero all-criteria passes is this pair only, not generalized success. Native F08 is a candidate; selected F08 is reuse F01.",
+  "arms": [
+    {
+      "arm": "A",
+      "job_id": "POSE-R009-W-ATLAS-A-A01",
+      "raw_sha256": "6a4a58ddfb3d82dee2540098cdf588e413e94b07e3ce6e5a998127716455bf6a",
+      "actual_image_calls": 1,
+      "raw_candidate_cells": 8,
+      "selected_exposures": 8,
+      "selected_source_cells": 7,
+      "checker_mode_invocations": 32,
+      "flagged_mode_invocations": 9,
+      "flagged_native_cells": 8,
+      "ninth_alpha_nonzero": 984,
+      "ninth_max_alpha": 1,
+      "tip_spot_check_roi_half_open": [
+        390,
+        556,
+        418,
+        598
+      ],
+      "tip_F04_side_alpha_nonzero": 5,
+      "tip_F04_side_alpha_ge128": 0,
+      "tip_F04_side_max_alpha": 14,
+      "strict_grid": "FAIL_LOW_ALPHA_CROSSING",
+      "owner_review": {
+        "status": "NOT_REVIEWED"
+      }
+    },
+    {
+      "arm": "B",
+      "job_id": "POSE-R009-W-ATLAS-B-A01",
+      "raw_sha256": "977b5173927b17a2febcf18a44cfe947162dcd9837d39289597874479d99695c",
+      "actual_image_calls": 1,
+      "raw_candidate_cells": 8,
+      "selected_exposures": 8,
+      "selected_source_cells": 7,
+      "checker_mode_invocations": 32,
+      "flagged_mode_invocations": 8,
+      "flagged_native_cells": 8,
+      "ninth_alpha_nonzero": 2118,
+      "ninth_max_alpha": 1,
+      "tip_spot_check_roi_half_open": [
+        390,
+        556,
+        418,
+        598
+      ],
+      "tip_F04_side_alpha_nonzero": 7,
+      "tip_F04_side_alpha_ge128": 0,
+      "tip_F04_side_max_alpha": 1,
+      "strict_grid": "FAIL_LOW_ALPHA_CROSSING",
+      "owner_review": {
+        "status": "NOT_REVIEWED"
+      }
+    }
+  ]
+}
