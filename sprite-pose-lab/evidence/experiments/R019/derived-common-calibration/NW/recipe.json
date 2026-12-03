@@ -1,0 +1,213 @@
+{
+  "status": "COMMON_CLIP_TRANSFORM_NOT_RAW_GENERATION_PASS",
+  "method": "Single isotropic scale/translation fitted ONLY from same-pose first-frame rendered proxies; exactly same matrix onALL6frames.",
+  "same_pose": "R006 NW atk01/F06 vs R019 atk02/F01; world source identical, artist contours/proxies differ",
+  "source_reference": {
+    "path": "evidence/experiments/R006/exports/NW/raw-cells/F06.png",
+    "sha256": "f1f14329c6a79ab3fae28b70421b742b92dc91185d557d2a2964099a5c1c3b81"
+  },
+  "raw_candidate": {
+    "path": "evidence/experiments/R019/exports/atk02/NW/native-cells/F01.png",
+    "sha256": "6953f7190226508d4a8af8098619d28b793d9e3a65d65ea988fd794526bcf646"
+  },
+  "proxy_names": [
+    "head",
+    "belt",
+    "Lsole",
+    "Rsole"
+  ],
+  "proxy_kind": "Rendered hair-color center, brown belt-color center, visible sole bottoms. Not bones/joints.",
+  "target_rois": {
+    "head": [
+      130,
+      125,
+      205,
+      185
+    ],
+    "belt": [
+      175,
+      225,
+      245,
+      275
+    ],
+    "Lsole": [
+      100,
+      320,
+      180,
+      375
+    ],
+    "Rsole": [
+      250,
+      340,
+      330,
+      410
+    ]
+  },
+  "source_rois": {
+    "head": [
+      130,
+      70,
+      240,
+      150
+    ],
+    "belt": [
+      175,
+      200,
+      260,
+      260
+    ],
+    "Lsole": [
+      80,
+      320,
+      185,
+      390
+    ],
+    "Rsole": [
+      270,
+      335,
+      390,
+      415
+    ]
+  },
+  "proxy_uncertainty_px": {
+    "head": 6,
+    "belt": 5,
+    "Lsole": 4,
+    "Rsole": 4
+  },
+  "source_points": [
+    [
+      180.0,
+      112.0
+    ],
+    [
+      230.0,
+      227.0
+    ],
+    [
+      145.0,
+      369.0
+    ],
+    [
+      341.0,
+      395.0
+    ]
+  ],
+  "target_points": [
+    [
+      176.0,
+      156.0
+    ],
+    [
+      213.0,
+      247.0
+    ],
+    [
+      145.0,
+      360.0
+    ],
+    [
+      296.5,
+      381.0
+    ]
+  ],
+  "s": 0.7862246018207306,
+  "translation": [
+    31.51068919215636,
+    69.19856604793353
+  ],
+  "before_residual_xy": [
+    [
+      4.0,
+      -44.0
+    ],
+    [
+      17.0,
+      -20.0
+    ],
+    [
+      0.0,
+      9.0
+    ],
+    [
+      44.5,
+      14.0
+    ]
+  ],
+  "after_residual_xy": [
+    [
+      -2.9688824801121427,
+      1.2557214518553508
+    ],
+    [
+      -0.6576523890756221,
+      0.6715506612393654
+    ],
+    [
+      0.5132564561622814,
+      -0.6845558802168625
+    ],
+    [
+      3.113278413025512,
+      -1.2427162328778536
+    ]
+  ],
+  "held_out_blade_tip": {
+    "source_estimate": [
+      73,
+      296
+    ],
+    "target_estimate": [
+      93,
+      300
+    ],
+    "estimated_uncertainty_px": 4,
+    "transformed": [
+      88.90508512506969,
+      301.9210481868698
+    ],
+    "used_in_fit": false
+  },
+  "held_out_guard": {
+    "status": "UNKNOWN_UNTIL_VISIBLE_MARKER_REVIEW",
+    "used_in_fit": false
+  },
+  "frames": [
+    {
+      "source": "evidence/experiments/R019/exports/atk02/NW/native-cells/F01.png",
+      "source_sha256": "6953f7190226508d4a8af8098619d28b793d9e3a65d65ea988fd794526bcf646",
+      "derived_sha256": "fffad4a2d08d22750f9d49022e4ce29fae0cfd25b18847de5b12fa87a23ca558"
+    },
+    {
+      "source": "evidence/experiments/R019/exports/atk02/NW/native-cells/F02.png",
+      "source_sha256": "c4034d4c1b62acb79320c5bc7851477dd7868f78e1c2108ca1bba17e73663279",
+      "derived_sha256": "dd5dff78e1e85e6c4934a9214d49c2c92c28362f4b8816e3e25dcd698f6da895"
+    },
+    {
+      "source": "evidence/experiments/R019/exports/atk02/NW/native-cells/F03.png",
+      "source_sha256": "131182a69d47a27af5b462be5b0409cbef9a903ba3eb73b03f5555f5ae6b1a3e",
+      "derived_sha256": "f17ecb8690200d98d1e6024006deae3c051945b2374e2ea48fee6955612095cd"
+    },
+    {
+      "source": "evidence/experiments/R019/exports/atk02/NW/native-cells/F04.png",
+      "source_sha256": "27039a8a1546e6100b3307f1ea654dc6de2c454764b69911e81db6b6aa909224",
+      "derived_sha256": "3fbfd7dce02fe718d112f29f0a482988caa1058f433c7dfe80771fc0f67a620e"
+    },
+    {
+      "source": "evidence/experiments/R019/exports/atk02/NW/native-cells/F05.png",
+      "source_sha256": "d82307f07da2067c03050bd3c80f8b5e7ce7a2b67e680b7cdff6684c7ee8038b",
+      "derived_sha256": "32400f13a9be307347ecc92851d3b4b4e6ffa2be1b64fe55e02a9fd00a91e0fb"
+    },
+    {
+      "source": "evidence/experiments/R019/exports/atk02/NW/native-cells/F06.png",
+      "source_sha256": "3a4ed8e502a3497c957f6db0adffae9233f5b04266f488a5d0b0dcb94e5a0139",
+      "derived_sha256": "3afe1f5435819ec0372fd12a8171b8dd11319d8b72f7505c62e14f2a688733f1"
+    }
+  ],
+  "duration_ms": 605,
+  "per_frame_fitting": false,
+  "final_raw_edited": false,
+  "model_calls": 0,
+  "owner_review": "NOT_REVIEWED",
+  "limits": "No anatomy certification, no per-frame foot correction, no claim that generation retained original scale. Derived edges, motion and remaining residuals need review."
+}

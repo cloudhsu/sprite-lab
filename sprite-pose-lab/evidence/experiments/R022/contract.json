@@ -1,0 +1,51 @@
+{
+  "id": "POSE-R022-MOTION-CONTRACT",
+  "status": "BOUNDED_PRODUCTION_TRIAL",
+  "actions": [
+    "idle"
+  ],
+  "directions": [
+    "SE",
+    "N",
+    "NE",
+    "E",
+    "S",
+    "SW"
+  ],
+  "jobs": [
+    "POSE-R022-IDLE-SE-A01",
+    "POSE-R022-IDLE-N-A01",
+    "POSE-R022-IDLE-NE-A01",
+    "POSE-R022-IDLE-E-A01",
+    "POSE-R022-IDLE-S-A01",
+    "POSE-R022-IDLE-SW-A01"
+  ],
+  "budget": {
+    "total_image_calls": 6,
+    "per_job": 1,
+    "automatic_retry": 0,
+    "repair_calls": 0
+  },
+  "checks": [
+    "RGBA/native grid correspondence and blank cells",
+    "fixed canvas/pivot and all3D envelopes",
+    "light/dark/teal visible-background/baked-matte/separator-line/edge-halo per native cell",
+    "right sword/empty left and phase/facing",
+    "full action and chain contacts without per-frame registration"
+  ],
+  "stops": [
+    "moderation or tool failure: stop job with no retry",
+    "confirmed hand transfer/facing flip/connected grid overflow or broken joint: stop expansion of that action batch and diagnose",
+    "natural hidden details UNKNOWN, never expose by moving arm",
+    "no source artifact or mismatched hashes: no export"
+  ],
+  "method_limit": "One sheet per direction is one model sample, not independent frame trials. New art author not yet reviewed. Prior R012 backup was never created; this is a new named motion production scope.",
+  "source_production": "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\production\\MOTION-002-20261203",
+  "requested_role_model": "gpt-6-luna",
+  "original_session": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "backing_image_model": "UNKNOWN",
+  "generation_context": "Rendered full-cell character placement/identity template in ref2; actual3D motion atlas in ref3. Final sprites remain new model outputs, no hidden final compositing.",
+  "hypothesis": "Rendered scale/margin context may reduce the body enlargement/crop failure observed in3D-only R012/R014.",
+  "trial_limit": "Not a fresh single-factor AB; context role and prompt specificity both change. Each raw remains one model sample; foot stability, motion and visible anatomy still reviewed.",
+  "context_builder_sha256": "8a5b449370b0922cd3398bb1ab602acf2afefe6249b66fdae46b25cae8f8f91c"
+}

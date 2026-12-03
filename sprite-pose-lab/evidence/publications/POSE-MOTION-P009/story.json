@@ -1,0 +1,431 @@
+{
+  "post_id": "P009",
+  "number": 9,
+  "theme": "2D 精靈圖研究｜骨架引導整圖實驗",
+  "title": "一次回圖，不等於八次成功",
+  "folder": "P009_一次回圖_不等於八次成功",
+  "status": "draft",
+  "footer": "AI生成研究圖／實測資料｜作者尚未驗收",
+  "facebook": "【2D 精靈圖研究｜骨架引導整圖實驗】\n\n一次回圖，不等於八次成功\n\n做精靈圖時，一次產出八個姿勢，很容易順手記成八次成功。但那其實只有一次模型呼叫，而且八格可能一起帶著同一個錯誤。\n\n這次請Codex把產圖數量和時間補進同一個檢視器。原Luna仍用同一個角色會話產圖，Astra核對量測邊界；不靠印象估秒數。\n\n工具本身有開始與回傳事件。Codex用同一個呼叫ID接起兩個時間，再核對收回的原圖hash。另列從派工到工具回傳、從派工到原圖收存的時間，因為會話恢復、讀參照和收圖，也會花時間。\n\n這篇固定取19次已回圖的快照。內建產圖工具平均44.84秒、中位數44.43秒，19次累計851.96秒。這包含工具等待和執行開銷；這次工具沒有提供純底層推論時間與費用，仍不知道，不能拿角色名稱猜圖片模型或價格。\n\n數量也拆開看。這19張回圖宣告89個來源窗，當時已有82個固定窗匯出；差的七個來自一張要求8比1、實際只回3比1的圖。那次有回圖也花了時間，卻不符合事前的正方格切圖契約，所以停下來，不猜格子、不少算失敗呼叫。\n\n後續若用保留原圖的零生成衍生方法研究，它也不會再多算一次模型成功。原始回圖、抽格、播放曝光、程式旗標、AI覆核和作者接受，繼續用各自的分母。\n\n這份快照只是製作中的一個截點，後續新呼叫會追加新紀錄。進行中的工作沒有最終耗時；工具已返回卻還沒收存圖，也另外列出。\n\n原本說多產幾張沒關係，現在也能看清楚：多花的呼叫究竟換來可用動作，還是換來需要診斷的失敗。回圖速度已經能量，人物和動畫的美術接受仍要另看。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜骨架引導整圖實驗】\n\n一次回圖，不等於八次成功。\n\nCodex補上工具開始／返回的同ID量測，原Luna照原會話產圖，Astra核對分母。固定取19張回圖快照，工具平均44.84秒、中位數44.43秒。",
+    "2/3 工具耗時、派工到結果、派工到收存分開。前者也包含工具等待／開銷，這次工具沒有提供純推論秒數、底層模型和費用。\n\n這19張宣告89個來源窗，當時匯出82格；另一張版型不符，七格沒有猜切，仍計那一次呼叫與時間。",
+    "3/3 進行中不填最終秒數；回圖、抽格、播放曝光、程式旗標、AI覆核和作者接受各自計數。\n\n零生成衍生也不多算模型成功。這是製作中的固定快照，後續持續追加，回圖快不代表美術已驗收。 #精靈圖"
+  ],
+  "cards": [
+    {
+      "title": "一次回圖，不等於八次成功",
+      "images": [
+        {
+          "path": "evidence/experiments/R020/attempts/POSE-R020-IDLE-W-A01/raw.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R020/exports/idle/W/native-cells/F03.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "一次工具回圖／三個來源",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "其中一個吸氣來源",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "一張圖集是一個模型樣本；來源窗、曝光和接受另計。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "本卡來自真實回圖，沒有為說明而新增產圖。",
+          "xy": [
+            58,
+            1030
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "工具秒數，從同ID事件算",
+      "images": [],
+      "text": [
+        {
+          "text": "已回圖快照：19次",
+          "xy": [
+            58,
+            340
+          ],
+          "size": 48
+        },
+        {
+          "text": "工具平均：44.84秒\n工具中位：44.43秒\n工具累計：851.96秒",
+          "xy": [
+            58,
+            490
+          ],
+          "size": 44
+        },
+        {
+          "text": "工具開始→同ID回傳；含工具等待與開銷。",
+          "xy": [
+            58,
+            900
+          ],
+          "size": 32
+        },
+        {
+          "text": "這次工具沒有提供純推論秒數與實際費用；不猜價格。",
+          "xy": [
+            58,
+            1070
+          ],
+          "size": 29
+        }
+      ],
+      "footer": "實際事件資料排版｜固定19筆快照｜非完整專案總數"
+    },
+    {
+      "title": "從派工到收圖，時間怎麼算",
+      "images": [
+        {
+          "path": "evidence/experiments/R019/exports/atk02/NW/native-cells/F01.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R019/derived-common-calibration/NW/F01.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "模型回圖固定窗",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "0生成的校準衍生",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "派工→工具返回，另含角色恢復與讀參考；派工→收存再含收圖。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "後續衍生不多算模型呼叫，整段工作時間也不等於逐次加總。",
+          "xy": [
+            58,
+            1030
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "版型錯了，也有一次真實耗時",
+      "images": [
+        {
+          "path": "evidence/experiments/R029/attempts/POSE-R029-ATK03-NW-A01/raw.png",
+          "box": [
+            58,
+            340,
+            964,
+            400
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "要求3344×418，實得2172×724",
+          "xy": [
+            58,
+            810
+          ],
+          "size": 35
+        },
+        {
+          "text": "8:1要求回成3:1；依契約保留raw、停止原生正方格抽取。",
+          "xy": [
+            58,
+            930
+          ],
+          "size": 31
+        },
+        {
+          "text": "這次呼叫與秒數保留，不以無法抽格為由從分母消失。",
+          "xy": [
+            58,
+            1100
+          ],
+          "size": 28
+        }
+      ],
+      "footer": "實際版型失敗回圖｜原圖未改｜作者尚未驗收"
+    },
+    {
+      "title": "呼叫數與可用格數，要分開",
+      "images": [
+        {
+          "path": "evidence/experiments/R022/exports/idle/S/native-cells/F03.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R023/exports/move/E/native-cells/F01.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "透明人物候選",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "帶半透明殘底的失敗",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "19張回圖宣告89窗，當時82個固定窗已匯出；匯出仍不等於品質通過。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "未驗收、未知品質、程式旗標和失敗原因分開保存。",
+          "xy": [
+            58,
+            1030
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "能量測，才能比較改善成本",
+      "images": [
+        {
+          "path": "evidence/experiments/R019/derived-common-calibration/NW/F06.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R030/derived/NW/F01.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "前段校準末姿",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "下一段零生成衍生首姿",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "回圖、處理、修補、覆核各自留紀錄，不把曝光重用算新產圖。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "本篇固定快照，製作仍繼續；平均值旁另顯示已返回樣本數。",
+          "xy": [
+            58,
+            1030
+          ],
+          "size": 28
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "facebook_characters": 623,
+    "threads_characters": [
+      115,
+      107,
+      95
+    ],
+    "new_image_calls_for_cards": 0
+  },
+  "assertions": [
+    {
+      "path": "evidence/measurements/GENERATION-TIMING-20261203/M-20261203T031606201067Z.json",
+      "keys": [
+        "counts",
+        "raw_atlases"
+      ],
+      "value": 19
+    },
+    {
+      "path": "evidence/measurements/GENERATION-TIMING-20261203/M-20261203T031606201067Z.json",
+      "keys": [
+        "counts",
+        "exported_native_cells"
+      ],
+      "value": 82
+    },
+    {
+      "path": "evidence/measurements/GENERATION-TIMING-20261203/M-20261203T031606201067Z.json",
+      "keys": [
+        "timing_seconds",
+        "builtin_wrapper",
+        "mean_s"
+      ],
+      "value": 44.84005263157895
+    }
+  ],
+  "sources": [
+    {
+      "path": "evidence/experiments/R019/derived-common-calibration/NW/F01.png",
+      "sha256": "fffad4a2d08d22750f9d49022e4ce29fae0cfd25b18847de5b12fa87a23ca558"
+    },
+    {
+      "path": "evidence/experiments/R019/derived-common-calibration/NW/F06.png",
+      "sha256": "3afe1f5435819ec0372fd12a8171b8dd11319d8b72f7505c62e14f2a688733f1"
+    },
+    {
+      "path": "evidence/experiments/R019/exports/atk02/NW/native-cells/F01.png",
+      "sha256": "6953f7190226508d4a8af8098619d28b793d9e3a65d65ea988fd794526bcf646"
+    },
+    {
+      "path": "evidence/experiments/R020/attempts/POSE-R020-IDLE-W-A01/raw.png",
+      "sha256": "d4218c2ff880110aa365bff489b07cc41a22736b07d3487d769d09adc8aa5b8c"
+    },
+    {
+      "path": "evidence/experiments/R020/exports/idle/W/native-cells/F03.png",
+      "sha256": "2c46f9a31fe73ff7985c24c7dbadc8f67c3256212c0434cf00649b3cb2827e57"
+    },
+    {
+      "path": "evidence/experiments/R022/exports/idle/S/native-cells/F03.png",
+      "sha256": "5edef0d7a7bdee1faeed6e64709ef612accf17448c792f81752e5110fe0e53ac"
+    },
+    {
+      "path": "evidence/experiments/R023/exports/move/E/native-cells/F01.png",
+      "sha256": "3997c9f8a412f4c0e429c78f250d9c5636b24af38aff36e1691c87b2ca31d87c"
+    },
+    {
+      "path": "evidence/experiments/R029/attempts/POSE-R029-ATK03-NW-A01/raw.png",
+      "sha256": "790eb98b064cb2f20a693701402b8275b25fe5cc839352e72abb16f9df34b8e0"
+    },
+    {
+      "path": "evidence/experiments/R029/outcome.json",
+      "sha256": "fa950a291ebe2e912ce95387d418b90e1aa5b93f0e44fcddfe3c23fff425b4fb"
+    },
+    {
+      "path": "evidence/experiments/R030/derived/NW/F01.png",
+      "sha256": "6ef942d5288c1314bb381773d17a1c5a74ee7712ac823534c4e13769a71ec06c"
+    },
+    {
+      "path": "evidence/measurements/GENERATION-TIMING-20261203/M-20261203T031606201067Z.json",
+      "sha256": "869857dd3f0616a36eea5a5f6108c621b3fb7c2334e205b75be984cc6b9bf520"
+    },
+    {
+      "path": "evidence/publications/POSE-MOTION-P009/build.py",
+      "sha256": "4c09abc32230112fcc597dc9c14b8022e82a6e1f3aab127e5fef3c1dfa59eb19"
+    },
+    {
+      "path": "evidence/publications/POSE-R001-P001/build.py",
+      "sha256": "3ffec0c5d6f02dd2371b758854c92dc27ef5733320bc2ba6b573056239e5f5b1"
+    },
+    {
+      "path": "evidence/publications/POSE-R003-P002/build_v2.py",
+      "sha256": "a9d441643fd1c6c8f49454b7a050c65013de734eb70f2a257858533ca0dda24a"
+    },
+    {
+      "path": "tools/measure_generation_timing.py",
+      "sha256": "7aa921957c13efb6f6836bb00351e09d39d686c1118c152161e3d881e00d5b51"
+    }
+  ]
+}

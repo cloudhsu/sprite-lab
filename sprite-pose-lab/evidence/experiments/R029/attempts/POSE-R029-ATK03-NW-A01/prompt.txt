@@ -1,0 +1,13 @@
+Create ONE transparent horizontal sprite STRIP, requested canvas3344x418 RGBA. EXACTLY ONE ROW of EIGHT equal418x418 cells. Only first7cells occupied; remaining cells empty. No second/third row. Every character keeps exactly the same per-cell size/root; do not repack the strip into a square sheet or normalize row heights.
+IDENTITY: same silver-white layered short hair, navy SHORT coat with pale-gray edging, gray shoulder armor and bracers, brown belt, dark trousers and rounded boots. Clean dark outlines, complete flat fills and two-step cel shading. Anatomical RIGHT retains a straight silver sword, LEFT stays empty. Natural wrist/finger grip, no mirrored hands, no deformed joints. Camera NW, fixed orthographic pitch30, as target.
+Ref1 supplies character identity only. Ref2 is the full rendered2D EDIT TARGET in ALL occupied cells, fixing head/torso/boot size, margins, camera and root. Ref3 supplies the full DIFFERENT ACTION POSES in matching cell order. CHANGE limbs/torso to these phases while retaining the target's scale and absolute cell layout. Do not leave six static copies and do not move/resize the whole character independently per cell. A crouch or lunge changes limb/body posture, not anatomical length.
+ACTION atk03: Complete overhead finishing swing continuing prior reverse sweep, then recover to original neutral.
+CELL1: 承接第二段收勢.
+CELL2: 轉腰蓄力.
+CELL3: 舉劍過頭.
+CELL4: 踏穩啟斬.
+CELL5: 收尾下劈.
+CELL6: 低位隨揮.
+CELL7: 回共同待機.
+For atk03 the rendered first cell is the actual preceding swing endpoint and the last occupied cell is the canonical rest. Preserve these endpoints and connect through the middle poses. Correct body occlusion may hide a far grip; never move the weapon to the empty near hand to make it visible.
+All parts stay inside each fixed cell with transparent margins. Outside characters alpha must be0, including every unused cell: no white paper, matte, shadows, panel backgrounds, borders, ground, text, guide marks, glow or trails. Exactly one candidate PNG. Native dimensions will be measured; no alternate images or cleaned copy.

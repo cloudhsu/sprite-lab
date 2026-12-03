@@ -1,0 +1,50 @@
+{
+  "id": "POSE-R029-MOTION-CONTRACT",
+  "status": "BOUNDED_PRODUCTION_TRIAL",
+  "actions": [
+    "atk03"
+  ],
+  "directions": [
+    "NW"
+  ],
+  "jobs": [
+    "POSE-R029-ATK03-NW-A01"
+  ],
+  "budget": {
+    "total_image_calls": 1,
+    "per_job": 1,
+    "automatic_retry": 0,
+    "repair_calls": 0
+  },
+  "checks": [
+    "RGBA/native grid correspondence and blank cells",
+    "fixed canvas/pivot and all3D envelopes",
+    "light/dark/teal visible-background/baked-matte/separator-line/edge-halo per native cell",
+    "right sword/empty left and phase/facing",
+    "full action and chain contacts without per-frame registration"
+  ],
+  "stops": [
+    "moderation or tool failure: stop job with no retry",
+    "confirmed hand transfer/facing flip/connected grid overflow or broken joint: stop expansion of that action batch and diagnose",
+    "natural hidden details UNKNOWN, never expose by moving arm",
+    "no source artifact or mismatched hashes: no export"
+  ],
+  "method_limit": "One sheet per direction is one model sample, not independent frame trials. New art author not yet reviewed. Prior R012 backup was never created; this is a new named motion production scope.",
+  "source_production": "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\production\\MOTION-002-20261203",
+  "requested_role_model": "gpt-6-luna",
+  "original_session": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "backing_image_model": "UNKNOWN",
+  "hypothesis": "A single-row rendered target may avoid inter-row placement jumps observed in3x3 action sheets.",
+  "comparison_limit": "Layout, aspect and rendered context change together; not a pure single-factor AB. Backend support/effective resolution unknown.",
+  "dimension_policy": "Measure actual dimensions; require width divisible by8 AND native cellwidth==fullheight for the declared square-cell strip. If unsupported retain whole raw/layout failure, no guessed extraction or moved windows.",
+  "grid": [
+    8,
+    1
+  ],
+  "requested_canvas": [
+    3344,
+    418
+  ],
+  "final_policy": "Whole sheet model output; no per-frame registration, crop guessing, anatomy shortening or copying final endpoint pixels.",
+  "context_builder_sha256": "b6a682530f69bbaaa328a1d029c7e1785ac987fc8699954eb4204ad2a2a4ec7a"
+}

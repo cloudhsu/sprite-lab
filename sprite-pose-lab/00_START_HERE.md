@@ -1,8 +1,10 @@
 # 2D 精靈圖研究｜骨架引導整圖實驗
 
-文件 ID：POSE-ENTRY-001｜版本 0.10｜2026-12-02｜狀態 R011 W/F01及原生F08可見修正候選｜分類：內部研究｜維護 root｜美術接受：使用者。
+文件 ID：POSE-ENTRY-001｜版本 0.11｜2026-12-03｜狀態 全動作製作中／八向idle與NW連段｜分類：內部研究｜維護 root｜美術接受：使用者。
 
-目前最新是 [R011可見狀態修正候選](evidence/experiments/R011/00_README.md)：原Astra分別三底確認原生W/F01與原生F08近側手空著、低刃分離，舊近手接柄錯誤消失；遠握仍未知；作者後續對此展示候選回饋「大致上看起來沒問題」，未逐格列接受項目，見[追加回饋](evidence/amendments/OWNER-R011-EXPAND-20261202/feedback.json)。檢視器選ATLAS-W-P011，可對歷史ATLAS-W-A010同格左右看，原生F08／播放copyF01分列。21px靴底影像變化與alpha殘留另記，不宣稱整段美術已過。
+
+最新：[八向呼吸待機](http://127.0.0.1:8767/viewer/#action=idle&version=ATLAS-IDLE-D001&direction=NW&frame=F01) · [NW三段連續診斷](http://127.0.0.1:8767/viewer/#action=atk03&version=COMBO-ATK123-C030&direction=NW&frame=F01) · [產圖數量與耗時](http://127.0.0.1:8767/viewer/?timing=1) · [逐步流程](evidence/production/MOTION-002-20261203/WORKFLOW.md)。P007–009各六圖／一TXT、本機草稿。64段尚未完成，缺陷及作者尚未驗收分列。下文保留各階段歷史。
+前一階段的 [R011可見狀態修正候選](evidence/experiments/R011/00_README.md)：原Astra分別三底確認原生W/F01與原生F08近側手空著、低刃分離，舊近手接柄錯誤消失；遠握仍未知；作者後續對此展示候選回饋「大致上看起來沒問題」，未逐格列接受項目，見[追加回饋](evidence/amendments/OWNER-R011-EXPAND-20261202/feedback.json)。檢視器選ATLAS-W-P011，可對歷史ATLAS-W-A010同格左右看，原生F08／播放copyF01分列。21px靴底影像變化與alpha殘留另記，不宣稱整段美術已過。
 
 前輪 [R010身份參照對照](evidence/experiments/R010/00_README.md)兩圖仍換手且頭版改了服裝／劍；[R009去隱藏線對照](evidence/experiments/R009/00_README.md)也未修好。所有原圖保留，原八向ATLAS-V002不覆寫，P006將兩個R010 call與一個R011修復共3call／24相關格分開計。
 
@@ -34,6 +36,6 @@ ATLAS-V001已有8向逐格／745ms連播，含已標示失敗；ATLAS-V002只將
 
 [直接看SW新舊同格](http://127.0.0.1:8767/viewer/?r=R008#version=ATLAS-V002&direction=SW&frame=F05&inspection=selected&reference=baseline) · [初版8向統計](evidence/deliveries/POSE-ANIMATION-20261130/INITIAL_STATISTICS.md) · [後續研究](FOLLOWUP_RESEARCH.md)。P001～P004均為本機草稿，未自動發布。原B繼續保留，新F05及動畫接受不轉移；底層image model未暴露，記UNKNOWN。
 
-## 全動作八向入口
+## 全動作八向入口（2026-12-02規劃時快照）
 
-[八動作八方向擴展計畫](ACTION_EXPANSION_PLAN.md)已列64段覆蓋表：atk01八向已有可播診斷，其餘56段未製作。同一viewer可選動作，未製作不放佔位圖。作者對R011整體大致肯定；具體逐格接受未指定。先準備NW atk02／03接段、並行idle錨點，新動作尚未產圖。
+[八動作八方向擴展計畫](ACTION_EXPANSION_PLAN.md)當時列64段覆蓋表：atk01八向已有可播診斷，其餘56段未製作。同一viewer可選動作，未製作不放佔位圖。作者對R011整體大致肯定；具體逐格接受未指定。先準備NW atk02／03接段、並行idle錨點，此段描述當時尚未產圖的狀態；目前以本文上方最新入口及action-production.json為準。

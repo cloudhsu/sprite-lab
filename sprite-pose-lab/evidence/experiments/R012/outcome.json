@@ -1,0 +1,52 @@
+{
+  "id": "POSE-R012-OUTCOME",
+  "status": "CHAIN_ART_REGISTRATION_FAIL",
+  "actual_image_calls": 2,
+  "raw_atlases": 2,
+  "automatic_retries": 0,
+  "jobs": [
+    {
+      "job_id": "POSE-R012-ATK02-NW-A01",
+      "raw_path": "evidence/experiments/R012/attempts/POSE-R012-ATK02-NW-A01/raw.png",
+      "raw_sha256": "b853684c1e50fb03f3b2c2b17b77526852f903a9fd4e26e4ac3f538164ef47f9",
+      "actual_image_calls": 1,
+      "declared_source_slots": 6,
+      "source_slots_are_not_accepted_frames": true
+    },
+    {
+      "job_id": "POSE-R012-ATK03-NW-A01",
+      "raw_path": "evidence/experiments/R012/attempts/POSE-R012-ATK03-NW-A01/raw.png",
+      "raw_sha256": "bba4f3f74adfc899ace4199ea265682dec0d67a0973d68b6587be04673c2108f",
+      "actual_image_calls": 1,
+      "declared_source_slots": 7,
+      "source_slots_are_not_accepted_frames": true
+    }
+  ],
+  "mechanical_checks": [
+    {
+      "path": "evidence/experiments/R012/checks/atk02/NW/receipt.json",
+      "sha256": "f182971ac23a3b331862590bc4faab2ac6e1e4d36e55845be950a8fc174605a5",
+      "invocations": 24,
+      "flags": 6
+    },
+    {
+      "path": "evidence/experiments/R012/checks/atk03/NW/receipt.json",
+      "sha256": "3cac19b3b99f395708b29d4a61e10a12ecc866ed09a71fbcdf1d190b27570254",
+      "invocations": 28,
+      "flags": 7
+    }
+  ],
+  "ai_visible_findings": {
+    "atk02/NW": "原Astra：新F1的劍側修正前仍錯，身形比前段大；橫掃尾段不夠可讀。",
+    "atk03/NW": "原Astra：高舉下斬可辨，但接前段／回站尺度與位置跳。"
+  },
+  "decision": "精確世界網格接點是必要參考；不能保證新2D像素接點一致。改R019完整姿勢參照及全段共享校準。",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收",
+    "accepted_new_cells": 0
+  },
+  "backing_image_model": "UNKNOWN",
+  "workflow": "WORKFLOW.md",
+  "review_record": "reviews/root-recorded-astra-results-A01.md"
+}

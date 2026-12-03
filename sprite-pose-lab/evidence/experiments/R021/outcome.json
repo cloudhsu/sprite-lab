@@ -1,0 +1,37 @@
+{
+  "id": "POSE-R021-OUTCOME",
+  "status": "INTERNAL_ROW_REGISTRATION_FAIL",
+  "actual_image_calls": 1,
+  "raw_atlases": 1,
+  "automatic_retries": 0,
+  "jobs": [
+    {
+      "job_id": "POSE-R021-ATK03-NW-A01",
+      "raw_path": "evidence/experiments/R021/attempts/POSE-R021-ATK03-NW-A01/raw.png",
+      "raw_sha256": "81ec7fa5fbe561103a193f1bef1543e3b9d553b03b97038ca0d3c81d77148cad",
+      "actual_image_calls": 1,
+      "declared_source_slots": 7,
+      "source_slots_are_not_accepted_frames": true
+    }
+  ],
+  "mechanical_checks": [
+    {
+      "path": "evidence/experiments/R021/checks/atk03/NW/receipt.json",
+      "sha256": "a39401d1f08004b373b07070e9408fb6c1a7078eba4fd9626760e0c0825c18ca",
+      "invocations": 28,
+      "flags": 7
+    }
+  ],
+  "ai_visible_findings": {
+    "atk03/NW": "原Astra：首格靴底由前段359/379變370/391，F03→F04由371/392變345/366，兩端與內部都有跳。"
+  },
+  "decision": "一個全段矩陣無法消除相反方向的內部行跳，禁止逐格補位。改R029單排試驗，未宣稱修好。",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收",
+    "accepted_new_cells": 0
+  },
+  "backing_image_model": "UNKNOWN",
+  "workflow": "WORKFLOW.md",
+  "review_record": "reviews/root-recorded-astra-results-A01.md"
+}

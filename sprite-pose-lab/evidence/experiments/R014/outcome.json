@@ -1,0 +1,52 @@
+{
+  "id": "POSE-R014-OUTCOME",
+  "status": "NATIVE_GRID_FAIL",
+  "actual_image_calls": 2,
+  "raw_atlases": 2,
+  "automatic_retries": 0,
+  "jobs": [
+    {
+      "job_id": "POSE-R014-IDLE-NW-A01",
+      "raw_path": "evidence/experiments/R014/attempts/POSE-R014-IDLE-NW-A01/raw.png",
+      "raw_sha256": "fd80f3e7bab6bf540f3a841634664471993fcedd32f5cdd224869553c8760825",
+      "actual_image_calls": 1,
+      "declared_source_slots": 3,
+      "source_slots_are_not_accepted_frames": true
+    },
+    {
+      "job_id": "POSE-R014-IDLE-W-A01",
+      "raw_path": "evidence/experiments/R014/attempts/POSE-R014-IDLE-W-A01/raw.png",
+      "raw_sha256": "2c8ef45460fbf9e4183700ce2965b29aec3f44cd90b22ab01d6084ced2020831",
+      "actual_image_calls": 1,
+      "declared_source_slots": 3,
+      "source_slots_are_not_accepted_frames": true
+    }
+  ],
+  "mechanical_checks": [
+    {
+      "path": "evidence/experiments/R014/checks/idle/NW/receipt.json",
+      "sha256": "8cbc0fd35a5ffa9738ffbe540e07df79a622af0b5195f220de1e967571b125c5",
+      "invocations": 12,
+      "flags": 9
+    },
+    {
+      "path": "evidence/experiments/R014/checks/idle/W/receipt.json",
+      "sha256": "b28f5607ef7e2739ee747db35151e37d3f66bdb9cf09a54a1458078cd8d9bacc",
+      "invocations": 12,
+      "flags": 9
+    }
+  ],
+  "ai_visible_findings": {
+    "idle/W": "原Astra：靴底跨到空的第二列；身體向左漂。",
+    "idle/NW": "原Astra：靴底跨列，整身上移，不能算胸背呼吸。"
+  },
+  "decision": "停止其餘六個舊job；R020改完整人物同座標重複模板＋獨立3D呼吸導引。",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收",
+    "accepted_new_cells": 0
+  },
+  "backing_image_model": "UNKNOWN",
+  "workflow": "WORKFLOW.md",
+  "review_record": "reviews/root-recorded-astra-results-A01.md"
+}

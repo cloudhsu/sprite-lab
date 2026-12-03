@@ -1,0 +1,52 @@
+{
+  "id": "POSE-R020-OUTCOME",
+  "status": "IDLE_PILOT_DIAGNOSTIC_SUPPORTED",
+  "actual_image_calls": 2,
+  "raw_atlases": 2,
+  "automatic_retries": 0,
+  "jobs": [
+    {
+      "job_id": "POSE-R020-IDLE-NW-A01",
+      "raw_path": "evidence/experiments/R020/attempts/POSE-R020-IDLE-NW-A01/raw.png",
+      "raw_sha256": "900519e2b5426526aa2ff38fc4751866bf4119ebe7127f59924ac07b89069786",
+      "actual_image_calls": 1,
+      "declared_source_slots": 3,
+      "source_slots_are_not_accepted_frames": true
+    },
+    {
+      "job_id": "POSE-R020-IDLE-W-A01",
+      "raw_path": "evidence/experiments/R020/attempts/POSE-R020-IDLE-W-A01/raw.png",
+      "raw_sha256": "d4218c2ff880110aa365bff489b07cc41a22736b07d3487d769d09adc8aa5b8c",
+      "actual_image_calls": 1,
+      "declared_source_slots": 3,
+      "source_slots_are_not_accepted_frames": true
+    }
+  ],
+  "mechanical_checks": [
+    {
+      "path": "evidence/experiments/R020/checks/idle/NW/receipt.json",
+      "sha256": "3f2fd9d91462298e000bec8510a501493bdc36ac5196c33db37b6c4323028b9f",
+      "invocations": 12,
+      "flags": 3
+    },
+    {
+      "path": "evidence/experiments/R020/checks/idle/W/receipt.json",
+      "sha256": "b44fb9fc26d2b57e79404cac9dc2f897f8b0def063d18fa35938df065f3ed196",
+      "invocations": 12,
+      "flags": 3
+    }
+  ],
+  "ai_visible_findings": {
+    "idle/W": "原Astra：y210胸左緣177→173→171；靴底三姿y400，頭136→135→134，呼吸可辨。",
+    "idle/NW": "原Astra：靴底y393穩定，背部y196約192–244→186–247；中間格變化較弱。"
+  },
+  "decision": "原Astra准許其他六向按pair擴展；三底無實色靴底裁切，fringe保留。遊戲尺寸觀感及作者接受仍待。",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收",
+    "accepted_new_cells": 0
+  },
+  "backing_image_model": "UNKNOWN",
+  "workflow": "WORKFLOW.md",
+  "review_record": "reviews/root-recorded-astra-results-A01.md"
+}

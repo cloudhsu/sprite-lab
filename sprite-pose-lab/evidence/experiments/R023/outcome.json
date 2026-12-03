@@ -1,0 +1,52 @@
+{
+  "id": "POSE-R023-OUTCOME",
+  "status": "MOVE_PILOT_EXPANSION_STOPPED",
+  "actual_image_calls": 2,
+  "raw_atlases": 2,
+  "automatic_retries": 0,
+  "jobs": [
+    {
+      "job_id": "POSE-R023-MOVE-E-A01",
+      "raw_path": "evidence/experiments/R023/attempts/POSE-R023-MOVE-E-A01/raw.png",
+      "raw_sha256": "a9341eb2bde34be2f06850af28862400c8928276df7f68660d62048a1fabbc2f",
+      "actual_image_calls": 1,
+      "declared_source_slots": 8,
+      "source_slots_are_not_accepted_frames": true
+    },
+    {
+      "job_id": "POSE-R023-MOVE-W-A01",
+      "raw_path": "evidence/experiments/R023/attempts/POSE-R023-MOVE-W-A01/raw.png",
+      "raw_sha256": "a6c4db1a7a6b4379c6cd7066d6c8b47f1e123b08cc909b14e9a8238866be345a",
+      "actual_image_calls": 1,
+      "declared_source_slots": 8,
+      "source_slots_are_not_accepted_frames": true
+    }
+  ],
+  "mechanical_checks": [
+    {
+      "path": "evidence/experiments/R023/checks/move/E/receipt.json",
+      "sha256": "2965d9861831bc89a04b8b981e87fafb0a7b9495338b59864aa850e26bb6a1dd",
+      "invocations": 32,
+      "flags": 24
+    },
+    {
+      "path": "evidence/experiments/R023/checks/move/W/receipt.json",
+      "sha256": "13d60c50e15c51f9aa60ab8bbf328e2951e45ab4c976456514aa8c35e0badcb1",
+      "invocations": 32,
+      "flags": 8
+    }
+  ],
+  "ai_visible_findings": {
+    "move/E": "原Astra：半透明白底／紙影，raw alpha127–252；第9空格仍127–204，不是透明畫布。",
+    "move/W": "原Astra：跑步相位可辨，鞋底398,398,398,365,371,371,345,344，跨列／循環定位跳。"
+  },
+  "decision": "兩個不同失敗分欄；其餘六向未派發不是失敗。保留全部raw和24/8程式旗標，不靠清底或逐格置中通過。",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收",
+    "accepted_new_cells": 0
+  },
+  "backing_image_model": "UNKNOWN",
+  "workflow": "WORKFLOW.md",
+  "review_record": "reviews/root-recorded-astra-results-A01.md"
+}

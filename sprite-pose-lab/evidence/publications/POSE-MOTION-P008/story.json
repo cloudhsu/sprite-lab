@@ -1,0 +1,533 @@
+{
+  "post_id": "P008",
+  "number": 8,
+  "theme": "2D 精靈圖研究｜骨架引導整圖實驗",
+  "title": "待機要呼吸，先讓鞋底站穩",
+  "folder": "P008_待機要呼吸_先讓鞋底站穩",
+  "status": "draft",
+  "footer": "AI生成研究圖／實測資料｜作者尚未驗收",
+  "facebook": "【2D 精靈圖研究｜骨架引導整圖實驗】\n\n待機要呼吸，先讓鞋底站穩\n\n我希望待機看得出站著呼吸，只有站著或整個人上下移動，還不夠。\n\nCodex先做三個來源姿勢：吐氣末、過渡、吸氣峰，再用過渡格回到吐氣。播放是A、B、C、B，分別停700、400、500、400毫秒，一輪兩秒。這樣能把呼吸節奏和真正產出的圖數分開記。\n\n最先讓原Luna產的兩個方向，人物都被放大到鞋底伸進下一排。西北向還像整個身體往上移，不能只因三張不同就說有呼吸。\n\n下一輪改給完整的人物站姿，在固定格子裡重複出現，另外一張3D圖才負責胸廓、肩背和衣服的呼吸變化。目的很直接：讓模型同時看到人物應該有多大，以及這幾格到底要改哪裡。它仍然重新產完整人物，沒有把胸口貼圖貼上去。\n\n西、西北先有了可辨的胸背變化，鞋底也穩定，再請Astra逐批看其餘六向。這次八方向都有診斷動畫；正面肩甲微抬，側面胸前輪廓展開，背面看肩背，不能用同一個畫面位置檢查全部方向。\n\n北向仍有一個需要留下的失敗：鞋底跨出原九宮格。因為三個人物各自留在獨立直欄，Codex先把整條原始欄完整保留、拼回核對，再另外做一個全段共用的等比和平移衍生版。沒有每格各自搬腳，原九宮格的越格失敗也沒改成通過。\n\n這段待機合計10次回圖，包含最早兩張失敗；後來八向每向三個來源，組成32次播放曝光。北向衍生處理沒有新增產圖呼叫。\n\nAstra確認目前八向有可見呼吸和足位穩定的診斷依據，幾個過渡格仍偏弱，透明邊旗標也保留。Codex已在同一網頁跑過八向循環，遊戲尺寸下的呼吸感仍待我實際驗收。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜骨架引導整圖實驗】\n\n待機要呼吸，先讓鞋底站穩。\n\n我希望看到胸背與衣服的呼吸變化。原Luna最初兩張卻把人物放大到鞋底跨格，西北還像整身上移。Codex保留失敗，Astra逐批覆核。",
+    "2/3 改給固定格裡的完整人物站姿，另用3D圖指定胸廓、肩背的變化。\n\n三個來源按A–B–C–B播放，700／400／500／400毫秒，一輪兩秒。八向都有診斷動畫，不把32次曝光算成32次產圖。",
+    "3/3 合計10次回圖，含最早兩次失敗。北向另保留完整直欄，用同一矩陣處理三姿；原九宮格越格仍是失敗，衍生處理0次新產圖。\n\nAstra支持目前可見呼吸／足位的診斷使用；過渡偏弱、透明邊和遊戲觀感仍要看，作者尚未驗收。 #精靈圖"
+  ],
+  "cards": [
+    {
+      "title": "待機要呼吸，先讓鞋底站穩",
+      "images": [
+        {
+          "path": "evidence/experiments/R020/exports/idle/W/native-cells/F01.png",
+          "box": [
+            58,
+            345,
+            306,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R020/exports/idle/W/native-cells/F02.png",
+          "box": [
+            386,
+            345,
+            306,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R020/exports/idle/W/native-cells/F03.png",
+          "box": [
+            714,
+            345,
+            306,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "吐氣末　→　過渡　→　吸氣峰",
+          "xy": [
+            58,
+            290
+          ],
+          "size": 29
+        },
+        {
+          "text": "完整人物生成的三姿，側面胸前外套逐步展開。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "A–B–C–B；700／400／500／400ms，一輪2秒。",
+          "xy": [
+            58,
+            1030
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "最初兩張：鞋底跑進下一排",
+      "images": [
+        {
+          "path": "evidence/experiments/R014/checks/idle/W/teal-atlas.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R014/checks/idle/NW/teal-atlas.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "西向原始整張",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "西北原始整張",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "兩張都有實色靴底跨列；西北還出現整身上移。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "保留完整raw與原窗，沒有把越格像素清掉。",
+          "xy": [
+            58,
+            1030
+          ],
+          "size": 28
+        }
+      ],
+      "boundary_marks": [
+        {
+          "source_index": 0,
+          "native_y": 418
+        },
+        {
+          "source_index": 1,
+          "native_y": 418
+        }
+      ]
+    },
+    {
+      "title": "人物管大小，3D管呼吸變化",
+      "images": [
+        {
+          "path": "evidence/experiments/R020/guides/idle/W/volume-atlas.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R020/guides/idle/W/breath-volume-atlas.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "完整人物定位模板",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "獨立3D動作參照",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "原Luna看到兩種用途：固定比例與邊界、指定胸背呼吸。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "最後仍生成整個人物，沒有在最終圖貼換胸部。",
+          "xy": [
+            58,
+            1030
+          ],
+          "size": 28
+        }
+      ],
+      "footer": "生成參照排版｜人物模板與3D導引｜非最終回圖"
+    },
+    {
+      "title": "正面也要有胸肩變化",
+      "images": [
+        {
+          "path": "evidence/experiments/R022/exports/idle/S/native-cells/F01.png",
+          "box": [
+            58,
+            345,
+            306,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R022/exports/idle/S/native-cells/F02.png",
+          "box": [
+            386,
+            345,
+            306,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R022/exports/idle/S/native-cells/F03.png",
+          "box": [
+            714,
+            345,
+            306,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "吐氣末　→　過渡　→　吸氣峰",
+          "xy": [
+            58,
+            290
+          ],
+          "size": 29
+        },
+        {
+          "text": "吸氣峰肩甲微抬，上胸輪廓展寬；靴底三格均y406。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "這是影像位置與可見變化，不代表掌指或承重已認證。",
+          "xy": [
+            58,
+            1030
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "北向：原越格與衍生版分開",
+      "images": [
+        {
+          "path": "evidence/experiments/R022/checks/idle/N/teal-atlas.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R022/derived-column-recovery/N/teal-three-phases.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "原九宮格／越格失敗",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "保留整欄後的衍生",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "完整直欄能逐RGBA拼回原圖，再用一個矩陣處理三姿。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "沒有逐格搬腳；原版仍FAIL，衍生0新增產圖。",
+          "xy": [
+            58,
+            1030
+          ],
+          "size": 28
+        }
+      ],
+      "boundary_marks": [
+        {
+          "source_index": 0,
+          "native_y": 418
+        }
+      ]
+    },
+    {
+      "title": "八方向完成診斷，觀感仍要看",
+      "images": [
+        {
+          "path": "evidence/experiments/R022/exports/idle/SW/native-cells/F01.png",
+          "box": [
+            58,
+            345,
+            306,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R022/exports/idle/SW/native-cells/F02.png",
+          "box": [
+            386,
+            345,
+            306,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R022/exports/idle/SW/native-cells/F03.png",
+          "box": [
+            714,
+            345,
+            306,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "吐氣末　→　過渡　→　吸氣峰",
+          "xy": [
+            58,
+            290
+          ],
+          "size": 29
+        },
+        {
+          "text": "西南臉維持左前，近側手空著，肩胸呼吸變化較小。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "10次回圖含2次最初失敗；後8向24來源／32曝光。",
+          "xy": [
+            58,
+            1030
+          ],
+          "size": 28
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "facebook_characters": 625,
+    "threads_characters": [
+      106,
+      98,
+      114
+    ],
+    "new_image_calls_for_cards": 0
+  },
+  "assertions": [
+    {
+      "path": "evidence/experiments/R022/statistics.json",
+      "keys": [
+        "image_calls"
+      ],
+      "value": 6
+    },
+    {
+      "path": "evidence/experiments/R020/outcome.json",
+      "keys": [
+        "actual_image_calls"
+      ],
+      "value": 2
+    },
+    {
+      "path": "evidence/experiments/R014/outcome.json",
+      "keys": [
+        "actual_image_calls"
+      ],
+      "value": 2
+    },
+    {
+      "path": "evidence/production/MOTION-002-20261203/checks/browser-stage-A02/receipt.json",
+      "keys": [
+        "idle_directions"
+      ],
+      "value": 8
+    },
+    {
+      "path": "evidence/experiments/R022/derived-column-recovery/N/recipe.json",
+      "keys": [
+        "model_calls"
+      ],
+      "value": 0
+    }
+  ],
+  "sources": [
+    {
+      "path": "evidence/experiments/R014/checks/idle/NW/teal-atlas.png",
+      "sha256": "2e389233aae8035df3e71c356d88ad34bf77ded1b77c540fd2e4c1e5811edfca"
+    },
+    {
+      "path": "evidence/experiments/R014/checks/idle/W/teal-atlas.png",
+      "sha256": "52eae88fbc51a9c45fdc1770e59c36d9f7abaf34c3630fd1581dd5ef580fd2bf"
+    },
+    {
+      "path": "evidence/experiments/R014/outcome.json",
+      "sha256": "6c8c6689adb34b8de8247215dc4fd2ba00d9986955c9b3965b59d6e0a9c55b0e"
+    },
+    {
+      "path": "evidence/experiments/R020/exports/idle/W/native-cells/F01.png",
+      "sha256": "34382635b57e331253be35432a1fb806ece6eb18caabd645fe343ad41e644dc0"
+    },
+    {
+      "path": "evidence/experiments/R020/exports/idle/W/native-cells/F02.png",
+      "sha256": "55570f6f824fe78fd58b161f356325498caf090e7c8c657aa95657149714a954"
+    },
+    {
+      "path": "evidence/experiments/R020/exports/idle/W/native-cells/F03.png",
+      "sha256": "2c46f9a31fe73ff7985c24c7dbadc8f67c3256212c0434cf00649b3cb2827e57"
+    },
+    {
+      "path": "evidence/experiments/R020/guides/idle/W/breath-volume-atlas.png",
+      "sha256": "bba586813a4b697c6b5463f5f1efe637aeffa2171bcd9274fc6228f3811408b4"
+    },
+    {
+      "path": "evidence/experiments/R020/guides/idle/W/volume-atlas.png",
+      "sha256": "977314eecca93936f8b468001e2005bde9aac7b60d11283693867936280a31eb"
+    },
+    {
+      "path": "evidence/experiments/R020/outcome.json",
+      "sha256": "d3af1e27ec6e64ec2d01d5a1cebe61d0016a5f04f666c108843ee729f0ead6ce"
+    },
+    {
+      "path": "evidence/experiments/R022/checks/idle/N/teal-atlas.png",
+      "sha256": "d40c704de4748a762a4a1baa0c0f5ec841c2a2ed9b965d34a80a66b7f7043aef"
+    },
+    {
+      "path": "evidence/experiments/R022/derived-column-recovery/N/recipe.json",
+      "sha256": "04e4279dd7212ab8c285262bb4e1158f698c77f27764fae3614bd6b73b6cc2ef"
+    },
+    {
+      "path": "evidence/experiments/R022/derived-column-recovery/N/teal-three-phases.png",
+      "sha256": "78c1cb1ecb89a624c0bd5d31af2b879b76592ea3019258b2de10a50a0457be8c"
+    },
+    {
+      "path": "evidence/experiments/R022/exports/idle/S/native-cells/F01.png",
+      "sha256": "0a0ca25b813d5eec176035e86b09003e2f002c11fac9c3b5c687f37aeded9e3f"
+    },
+    {
+      "path": "evidence/experiments/R022/exports/idle/S/native-cells/F02.png",
+      "sha256": "9ba1daf035abfdc38e324a6cae3d10a713b702faa8f546a7ee00ce758de38f49"
+    },
+    {
+      "path": "evidence/experiments/R022/exports/idle/S/native-cells/F03.png",
+      "sha256": "5edef0d7a7bdee1faeed6e64709ef612accf17448c792f81752e5110fe0e53ac"
+    },
+    {
+      "path": "evidence/experiments/R022/exports/idle/SW/native-cells/F01.png",
+      "sha256": "70ef489a5dbfa1faaa8f3477d4b09bc6f30794ea717f91ed274510fde7a86b34"
+    },
+    {
+      "path": "evidence/experiments/R022/exports/idle/SW/native-cells/F02.png",
+      "sha256": "7f5b4af7d015d29d7b2cfffc11e8d715b63828cc642199cdb52f79fb83e32b70"
+    },
+    {
+      "path": "evidence/experiments/R022/exports/idle/SW/native-cells/F03.png",
+      "sha256": "50b0cc3f4201d2796519c792eba3a5c9903e88d663a40b153dd9f8a45f526c02"
+    },
+    {
+      "path": "evidence/experiments/R022/reviews/astra-idle-NE-E-A01.md",
+      "sha256": "59ec37a50e858bacaf692708404c3dfa8c9e35f6f3321e87c01a3b0d2d3997c6"
+    },
+    {
+      "path": "evidence/experiments/R022/statistics.json",
+      "sha256": "d847077f058793586a4c973b1883c3d6b7b35f0f4ae689a4bcaa550c1ba9a48e"
+    },
+    {
+      "path": "evidence/production/MOTION-002-20261203/checks/browser-stage-A02/receipt.json",
+      "sha256": "7563e2155951f8a1ca4c0e4b030edab5ba08ed5ba5c434d2f8d0bf7639978fae"
+    },
+    {
+      "path": "evidence/publications/POSE-MOTION-P008/build.py",
+      "sha256": "f9621d658cf3ae68956478a5575ad9e2545e1ad8b362d4ea84900dfd817e7262"
+    },
+    {
+      "path": "evidence/publications/POSE-R001-P001/build.py",
+      "sha256": "3ffec0c5d6f02dd2371b758854c92dc27ef5733320bc2ba6b573056239e5f5b1"
+    },
+    {
+      "path": "evidence/publications/POSE-R003-P002/build_v2.py",
+      "sha256": "a9d441643fd1c6c8f49454b7a050c65013de734eb70f2a257858533ca0dda24a"
+    },
+    {
+      "path": "evidence/publications/POSE-MOTION-P008/build_v3.py",
+      "sha256": "9fe58fb4ef7bdd473bb2d933258fb56873a4d75a8c31abf552e4d4677e42a758"
+    }
+  ]
+}

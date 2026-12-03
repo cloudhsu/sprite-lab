@@ -29,3 +29,8 @@
 ## 八動作八方向擴展：目前安排
 
 作者對R011展示整體大致肯定，提出各動作全部角度。當前[擴展計畫](ACTION_EXPANSION_PLAN.md)與[action-production.json](action-production.json)列8動作×8向，已有8段診斷、56段未製作。下一人物試驗先NW atk02／atk03連段；idle錨點可並行準備，再SE、W驗反向可見性後擴其他向。格數／時長未定部分明列試案；新call需各輪精確契約與原Astra預審，本表不是allowance。既有缺陷不因擴展消失，其他動作也不等所有診斷小項清零才開始。
+
+
+## 2026-12-03 實作更新
+
+上節56段未製作是初始快照；目前依action-production.json。idle八向診斷、NW atk02共享校準與atk03固定欄衍生及19曝光連段可看，末端仍REVIEW。move兩向殘底／跨列失敗先改法，dash/cast/hurt先代表向後擴。實際工具ID計時與新P007–009草稿已加入；新圖／動畫作者尚未驗收，layer持續休息。

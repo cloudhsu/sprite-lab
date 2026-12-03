@@ -1,0 +1,50 @@
+{
+  "id": "POSE-R030-FIXED-STRIP-DERIVED",
+  "status": "ZERO_GENERATION_TRIAL_ALLOWED",
+  "source_raw": "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R029\\attempts\\POSE-R029-ATK03-NW-A01\\raw.png",
+  "source_sha256": "790eb98b064cb2f20a693701402b8275b25fe5cc839352e72abb16f9df34b8e0",
+  "original_round_status": "R029 STILL_LAYOUT_FAIL_NO_NATIVE_EXPORT",
+  "expected_source_dimensions": [
+    2172,
+    724
+  ],
+  "grid": [
+    8,
+    1
+  ],
+  "fixed_x_boundaries": [
+    0,
+    271,
+    543,
+    814,
+    1086,
+    1357,
+    1629,
+    1900,
+    2172
+  ],
+  "source_windows": "Exact floored equal8columns, full native724height. Preserve raw columns separately. Pad only right transparent1px to common272width if needed. No art displacement.",
+  "fit_reference": "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R019\\derived-common-calibration\\NW\\F06.png",
+  "fit_reference_sha256": "3afe1f5435819ec0372fd12a8171b8dd11319d8b72f7505c62e14f2a688733f1",
+  "fit_policy": "Visible hair/belt/leftsole/rightsole proxies of F01 only to same-pose C019 F06. Same isotropic scale and translation on all7. No per-frame fitting, resize or recenter.",
+  "independent_checks": [
+    "all8columns reconstruct complete raw RGBA",
+    "unused8 alpha accounting",
+    "F07 to old NW rest held-out endpoint",
+    "full sword tips F03/F04/F05",
+    "alloutofcanvasalpha counts per source, no solid pixels discarded",
+    "actual once755ms APNG readback",
+    "original Astra review and actual continuous chain playback"
+  ],
+  "budget_model_calls": 0,
+  "automatic_retry": 0,
+  "reviewer": "Original Astra existing role admitted fixed-column recovery after raw pixel inspection; final output not yet reviewed",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  },
+  "stops": [
+    "Any common fit crops solid sword/body: retain diagnostics, no adoption",
+    "Endpoint/internal registration still fails: no per-frame patch"
+  ]
+}

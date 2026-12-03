@@ -1,0 +1,129 @@
+{
+  "post_id": "P007",
+  "number": 7,
+  "title": "骨架接對了，人物為何還會跳",
+  "folder": "devlogs/P007_骨架接對了_人物為何還會跳",
+  "status": "draft",
+  "series_theme": "2D 精靈圖研究｜骨架引導整圖實驗",
+  "source_record": "evidence/publications/POSE-MOTION-P007/story.json",
+  "sources": [
+    {
+      "path": "evidence/experiments/R006/exports/NW/raw-cells/F06.png",
+      "sha256": "f1f14329c6a79ab3fae28b70421b742b92dc91185d557d2a2964099a5c1c3b81"
+    },
+    {
+      "path": "evidence/experiments/R012/exports/atk02/NW/native-cells/F01-guide.png",
+      "sha256": "9a448584e5c92989e0cda238663cf69d162fe6bd32ea5646f6dd019a1e9b4600"
+    },
+    {
+      "path": "evidence/experiments/R012/exports/atk02/NW/native-cells/F01.png",
+      "sha256": "998ef6f47a1f190484abda9ca0928576c923409bf412b5c5bb6d484703b14ad5"
+    },
+    {
+      "path": "evidence/experiments/R012/outcome.json",
+      "sha256": "beb2c64b17ea025a3d7ce06d3b06a8a7cec5151bafc090ed80fe21884de466eb"
+    },
+    {
+      "path": "evidence/experiments/R019/derived-common-calibration/NW/F01.png",
+      "sha256": "fffad4a2d08d22750f9d49022e4ce29fae0cfd25b18847de5b12fa87a23ca558"
+    },
+    {
+      "path": "evidence/experiments/R019/derived-common-calibration/NW/F04.png",
+      "sha256": "3fbfd7dce02fe718d112f29f0a482988caa1058f433c7dfe80771fc0f67a620e"
+    },
+    {
+      "path": "evidence/experiments/R019/derived-common-calibration/NW/F06.png",
+      "sha256": "3afe1f5435819ec0372fd12a8171b8dd11319d8b72f7505c62e14f2a688733f1"
+    },
+    {
+      "path": "evidence/experiments/R019/derived-common-calibration/NW/recipe.json",
+      "sha256": "3c2a18b35056bb4614171ab35de4d5e6febe3247ba05afa19fa290ad8b5b606d"
+    },
+    {
+      "path": "evidence/experiments/R019/exports/atk02/NW/native-cells/F01.png",
+      "sha256": "6953f7190226508d4a8af8098619d28b793d9e3a65d65ea988fd794526bcf646"
+    },
+    {
+      "path": "evidence/experiments/R019/outcome.json",
+      "sha256": "a0c91274a777245c7d006728533f033f5fc76d5fc3e3d6db32133a77c9007516"
+    },
+    {
+      "path": "evidence/experiments/R021/exports/atk03/NW/native-cells/F03.png",
+      "sha256": "8ddf96b1306cbf2f228b6399257bd135a39aba4a52f5ce479d9f9f21bdc97382"
+    },
+    {
+      "path": "evidence/experiments/R021/exports/atk03/NW/native-cells/F04.png",
+      "sha256": "3a93ac26800811a5f62a64b4106c4f33e5354d0e9ef29edb6d259324d938fd58"
+    },
+    {
+      "path": "evidence/experiments/R021/outcome.json",
+      "sha256": "76cd8099011aa54638aaa8f66f8763920fc16f40a15693d059200dafe1c9f7fb"
+    },
+    {
+      "path": "evidence/publications/POSE-MOTION-P007/build.py",
+      "sha256": "4c09abc32230112fcc597dc9c14b8022e82a6e1f3aab127e5fef3c1dfa59eb19"
+    },
+    {
+      "path": "evidence/publications/POSE-R001-P001/build.py",
+      "sha256": "3ffec0c5d6f02dd2371b758854c92dc27ef5733320bc2ba6b573056239e5f5b1"
+    },
+    {
+      "path": "evidence/publications/POSE-R003-P002/build_v2.py",
+      "sha256": "a9d441643fd1c6c8f49454b7a050c65013de734eb70f2a257858533ca0dda24a"
+    }
+  ],
+  "review_state": "ASTRA_REVIEWED_LOCAL_DRAFT",
+  "published_platforms": [],
+  "facebook": "【2D 精靈圖研究｜骨架引導整圖實驗】\n\n骨架接對了，人物為何還會跳\n\n原本想把第一段揮劍接到第二段，再接第三段。每段單看都像一個動作，切換時人物卻忽然變大，腳也換了位置。\n\nCodex先查3D底稿。最早只是沿用姿勢參數，重新算手肘後，關節位置仍有差；後來改成直接保留前段末姿的完整網格與關節，讓下一段第一姿真的相同。但原Luna重新畫出的2D人物，還是沒有自動沿用相同尺度。底稿接得上，不代表成圖接得上。\n\n這次的修法分成兩件事。生成時加入同視角、同姿勢的完整人物作參考，讓起手的劍側和服裝有更明確的上下文；回圖後，另外保留一份衍生動畫，只從第一格估一組等比縮放和平移，整段六格都用同一組數值。\n\n校準選的是可見髮色、腰帶和兩隻鞋底的影像位置，不是假裝量到了骨頭。這組可見代理的最大殘差約3.35像素；沒有參與擬合的護手，再請Astra獨立比對，位置也接近前段。反向橫掃的收尾這次比較能讀出來，原圖和變換配方都保留。\n\n關鍵是沒有每格各自找中心、拉長手臂或縮短劍。若同一個變換仍接不起來，就留下缺陷。\n\n第三段正好暴露這個限制：同一張九宮格裡，第三格到第四格的靴底突然上移約26像素。前後又往不同方向跳，一個全段變換沒辦法同時解決，所以沒有拿逐格補位把它藏起來。\n\n這是Codex整理導引與校準、原Luna產圖、Astra覆核的一個實際案例。單一矩陣改善了這段候選的接點，沒有因此證明所有方向都適用。後續會把排列問題另立試驗，這版也還沒完成作者美術驗收。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜骨架引導整圖實驗】\n\n骨架接對了，人物為何還會跳？\n\n3D直接沿用前段末姿的完整網格與關節，2D回圖還是會忽然變大。Codex先核底稿，再請原Luna產人物、Astra看接點。",
+    "2/3 這次只從第一格的髮色、腰帶和兩隻鞋底，估一組等比縮放與平移，整段六格共用。可見代理最大殘差約3.35像素；護手另作未參與擬合的核對。\n\n它是影像校準，不是骨長驗證，原圖也沒有被覆寫。",
+    "3/3 第三段另有跨列時靴底上移約26像素的問題。一個全段矩陣解不了內部往不同方向跳，就留下失敗，繼續查排列；沒有逐格補位。\n\n本候選接點有改善，不推一般成功率，作者尚未驗收。 #精靈圖"
+  ],
+  "publication_evidence": null,
+  "counts": {
+    "facebook_characters": 682,
+    "threads_characters": [
+      102,
+      95,
+      93
+    ]
+  },
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "d5f0bca3c4f5e80de6458ef6c14d586ac113d1a30e9003c04be6a03ae01aebba"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "47d228735ae2fc0e80caba0f3af450987a63e3ac6b18cb70f492fabd80162c51"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "2eece2d7b74c7f919687fe8a1c262c42284e465f1079fd0d764ca9697e407396"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "2a5681dc11a09c69ee504de3f336a9a0c7a57b017a91a26ddb771e9ef5a5a483"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "9c78685c9fb891f8ecf0a1adc8790379972e385faa822ad9f2c4310752339cdf"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "d92ad3743877e6964f40bf67b22a1514ec6ed9ffb9403ed45ad8c35223226416"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab pose",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "id": "POSE-R030-FIXED-STRIP-DERIVED",
+  "status": "DERIVED_EXPORTED_DIAGNOSTIC_REVIEW_PENDING",
+  "source_raw": "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R029\\attempts\\POSE-R029-ATK03-NW-A01\\raw.png",
+  "source_sha256": "790eb98b064cb2f20a693701402b8275b25fe5cc839352e72abb16f9df34b8e0",
+  "original_round_status": "R029 STILL_LAYOUT_FAIL_NO_NATIVE_EXPORT",
+  "expected_source_dimensions": [
+    2172,
+    724
+  ],
+  "grid": [
+    8,
+    1
+  ],
+  "fixed_x_boundaries": [
+    0,
+    271,
+    543,
+    814,
+    1086,
+    1357,
+    1629,
+    1900,
+    2172
+  ],
+  "source_windows": "Exact floored equal8columns, full native724height. Preserve raw columns separately. Pad only right transparent1px to common272width if needed. No art displacement.",
+  "fit_reference": "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\evidence\\experiments\\R019\\derived-common-calibration\\NW\\F06.png",
+  "fit_reference_sha256": "3afe1f5435819ec0372fd12a8171b8dd11319d8b72f7505c62e14f2a688733f1",
+  "fit_policy": "Visible hair/belt/leftsole/rightsole proxies of F01 only to same-pose C019 F06. Same isotropic scale and translation on all7. No per-frame fitting, resize or recenter.",
+  "independent_checks": [
+    "all8columns reconstruct complete raw RGBA",
+    "unused8 alpha accounting",
+    "F07 to old NW rest held-out endpoint",
+    "full sword tips F03/F04/F05",
+    "alloutofcanvasalpha counts per source, no solid pixels discarded",
+    "actual once755ms APNG readback",
+    "original Astra review and actual continuous chain playback"
+  ],
+  "budget_model_calls": 0,
+  "automatic_retry": 0,
+  "reviewer": "Original Astra existing role admitted fixed-column recovery after raw pixel inspection; final output not yet reviewed",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  },
+  "stops": [
+    "Any common fit crops solid sword/body: retain diagnostics, no adoption",
+    "Endpoint/internal registration still fails: no per-frame patch"
+  ],
+  "s": 1.2649121477519993,
+  "translation": [
+    28.26909744400323,
+    -256.33108334866955
+  ],
+  "source_rois": {
+    "head": [
+      80,
+      300,
+      150,
+      350
+    ],
+    "belt": [
+      110,
+      390,
+      165,
+      414
+    ],
+    "Lsole": [
+      55,
+      455,
+      110,
+      500
+    ],
+    "Rsole": [
+      178,
+      475,
+      238,
+      515
+    ]
+  },
+  "target_rois": {
+    "head": [
+      130,
+      125,
+      205,
+      185
+    ],
+    "belt": [
+      160,
+      235,
+      230,
+      270
+    ],
+    "Lsole": [
+      105,
+      325,
+      175,
+      370
+    ],
+    "Rsole": [
+      260,
+      350,
+      320,
+      400
+    ]
+  },
+  "source_points": [
+    [
+      112.0,
+      324.0
+    ],
+    [
+      142.0,
+      402.0
+    ],
+    [
+      90.5,
+      487.0
+    ],
+    [
+      212.0,
+      502.0
+    ]
+  ],
+  "target_points": [
+    [
+      168.0,
+      155.0
+    ],
+    [
+      203.0,
+      251.0
+    ],
+    [
+      146.0,
+      359.0
+    ],
+    [
+      300.0,
+      379.0
+    ]
+  ],
+  "residual_xy": [
+    [
+      1.939257992227141,
+      -1.4995474770217925
+    ],
+    [
+      4.886622424787134,
+      1.1636000476341906
+    ],
+    [
+      -3.256353184440826,
+      0.6811326065541721
+    ],
+    [
+      -3.5695272325729093,
+      -0.34518517716588804
+    ]
+  ],
+  "max_proxy_residual_px": 5.023250321583306,
+  "proxy_kind": "Visible rendered hair/belt color centers and sole bottoms, NOT bones",
+  "proxy_uncertainty_px": 5,
+  "same_matrix_all7": true,
+  "native_R029_still_layout_FAIL": true,
+  "frames": [
+    {
+      "source": "evidence/experiments/R030/source-columns/COLUMN01.png",
+      "source_sha256": "03555ddca5c96a84b3b3aeef19d8bcfa5de27f335c9d3e2dd52c2bf35c2cd6f2",
+      "derived_sha256": "6ef942d5288c1314bb381773d17a1c5a74ee7712ac823534c4e13769a71ec06c",
+      "right_padding_px": 1,
+      "outside_pixels": 53,
+      "outside_max_alpha": 1,
+      "outside_solid_alpha_ge128": 0
+    },
+    {
+      "source": "evidence/experiments/R030/source-columns/COLUMN02.png",
+      "source_sha256": "b568515de0afd374a98f647b067c7aac0b5177332481714fd76dab7a8dbf0e06",
+      "derived_sha256": "0201bcbd37af480b3af496f3fb6f0bfd2434f38d8230b85efa9b317afc3cb5d6",
+      "right_padding_px": 0,
+      "outside_pixels": 286,
+      "outside_max_alpha": 1,
+      "outside_solid_alpha_ge128": 0
+    },
+    {
+      "source": "evidence/experiments/R030/source-columns/COLUMN03.png",
+      "source_sha256": "98de430c7f4bb208ed3664b6e306f705b5c0eb5cd5d9068c1ef95f57b2d2e30d",
+      "derived_sha256": "e9290e2638cbcb4760fe0b28b00a32b903496b31dbdcde759e17274036dfdbc0",
+      "right_padding_px": 1,
+      "outside_pixels": 248,
+      "outside_max_alpha": 1,
+      "outside_solid_alpha_ge128": 0
+    },
+    {
+      "source": "evidence/experiments/R030/source-columns/COLUMN04.png",
+      "source_sha256": "f0e0c9020de0a0ceb774bab2570939e981f69002814d3d9038673bd62d010619",
+      "derived_sha256": "d21da64447dc818fd2b31dd60d3741b66368e3c4ef53de7a3068a1b49b7e5d81",
+      "right_padding_px": 0,
+      "outside_pixels": 314,
+      "outside_max_alpha": 1,
+      "outside_solid_alpha_ge128": 0
+    },
+    {
+      "source": "evidence/experiments/R030/source-columns/COLUMN05.png",
+      "source_sha256": "61de0cb64fb3dc6d60c855cb204bc9f0e423c83f6b561101c976514595cf77fb",
+      "derived_sha256": "6da6bbfef9e2760a37057314fecec50814ed2f581696225a7e1a7f0b5c5a87e0",
+      "right_padding_px": 1,
+      "outside_pixels": 483,
+      "outside_max_alpha": 1,
+      "outside_solid_alpha_ge128": 0
+    },
+    {
+      "source": "evidence/experiments/R030/source-columns/COLUMN06.png",
+      "source_sha256": "d0167ca959dfb27826f03e6888bfeb789e661a33e03b31e60ef0d58206bd5e0f",
+      "derived_sha256": "0afe552e08ebdaa1d25c275f8f4f5586ec4fe9c9267eee1514a56a7c153ffd04",
+      "right_padding_px": 0,
+      "outside_pixels": 163,
+      "outside_max_alpha": 1,
+      "outside_solid_alpha_ge128": 0
+    },
+    {
+      "source": "evidence/experiments/R030/source-columns/COLUMN07.png",
+      "source_sha256": "311b4a6e16325f570cdd6a64d62de358569dcef9e7544265bac7db7f0032692a",
+      "derived_sha256": "57db956268720bd2f87ef5d4086f0dfab041f43f66d278e5849a1738d29f0a46",
+      "right_padding_px": 1,
+      "outside_pixels": 22,
+      "outside_max_alpha": 1,
+      "outside_solid_alpha_ge128": 0
+    }
+  ],
+  "duration_ms": 755,
+  "loop": false,
+  "helper_sha256": "c4e2b1440c6e1d068de08a6b0cb32d3bf5fe793d21a7ad0301af18f908b073e6",
+  "model_calls": 0,
+  "solid_crop_count": 0,
+  "not_adopted_yet": true
+}
