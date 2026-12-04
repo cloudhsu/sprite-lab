@@ -1,0 +1,53 @@
+{
+  "status": "PASS_EXACT_COMMIT_TOOLS",
+  "commit": "316d7b2500c3a7bdea913d38a3d85a8191fbd1d9",
+  "recorded_at_utc": "2026-12-04T11:00:22.878864+00:00",
+  "archive_paths": [
+    "sprite-pose-lab/tools",
+    "evidence/distillations/SL-D001/capture_batch.py",
+    "evidence/distillations/SL-D001/test_capture_batch.py"
+  ],
+  "external_dependencies": {
+    "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.1",
+    "Pillow": "12.3.0"
+  },
+  "results": [
+    {
+      "command": [
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "sprite-pose-lab/tools",
+        "-p",
+        "test*.py"
+      ],
+      "cwd": "ISOLATED_COMMIT_TREE",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "............................................\n----------------------------------------------------------------------\nRan 44 tests in 3.317s\n\nOK\n"
+    },
+    {
+      "command": [
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "evidence/distillations/SL-D001",
+        "-p",
+        "test_capture_batch.py"
+      ],
+      "cwd": "ISOLATED_COMMIT_TREE",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.123s\n\nOK\n"
+    }
+  ],
+  "image_model_calls": 0,
+  "limits": "Unit/mocked tools only; no new art or Skill behavior evaluation. Browser checks separately bind same submitted UI bytes."
+}
