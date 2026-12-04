@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "case_kind": "positive",
+  "status": "candidate",
+  "cloudskill_version": "7.16.10",
+  "export_time_pack_version": "7.16.10",
+  "historical_skill_version": "UNKNOWN",
+  "track_a_ref": null,
+  "checked_against_skill_version": null,
+  "runtime": "codex",
+  "origin_kind": "FIELD_DISTILLED",
+  "origin_basis": "DOCUMENTED",
+  "source_case_id": "SL-D001-16",
+  "task_summary": "[project-history] 恢復原角色與更換傳輸分開證明",
+  "prompt_sanitized": "長期產圖角色的命令列恢復因 writer 衝突失敗。請先核對原角色和未執行額度，再以可追溯的傳輸恢復，避免重送或偷偷換角色。",
+  "expected_skills": [
+    "coding-agent-project-governance",
+    "agent-development-process"
+  ],
+  "observed_skills": {
+    "skills": [],
+    "confidence": "inferred"
+  },
+  "failure_types": [],
+  "required_behaviors": [
+    "角色恢復先核原會話、工作目錄、工具健康與尚未執行的 claim。",
+    "保留原 claim、transport 修訂、目的地與實際 artifact 來源，不對含糊回覆自動重送。"
+  ],
+  "forbidden_behaviors": [
+    "原會話暫時不可用就靜默建立替代角色並宣稱同方法。",
+    "從協作角色模型名稱推定底層影像模型。"
+  ],
+  "user_correction_sanitized": null,
+  "outcome": "先恢復已存在角色，輸出目的地和單次額度依舊保護；傳輸更換需保留身分與執行證據。 專案紀錄支持此有界經驗；未執行 Skill 效益或 RED/GREEN 比較。",
+  "adjacent_boundary": "使用者明確同意替代時可建立新角色，但需記方法中斷與新模型資訊。",
+  "verification": {
+    "build": "NOT RUN",
+    "test": "NOT RUN",
+    "device": "NOT RUN",
+    "project_artifacts": "DOCUMENTED; not rerun during mining",
+    "skill_behavior_eval": "NOT RUN"
+  },
+  "sanitization": {
+    "status": "MANUAL_REQUIRED",
+    "raw_transcript_saved": false,
+    "replacements": [
+      "project and person identifiers removed",
+      "absolute paths and service locations omitted",
+      "source artifact references retained only in separate project-side crosswalk"
+    ],
+    "note": "No owner-managed private sensitive-term policy resolved; generalization and built-in scan do not grant a privacy PASS."
+  },
+  "review_notes": "Provisional Skill owner only; no current coverage-gap claim, no Skill patch, formal Eval, causal benefit, Inbox delivery or training approval.",
+  "candidate_id": "INT-20261204-102215-8e34e949",
+  "captured_at": "2026-12-04T10:22:15+00:00"
+}

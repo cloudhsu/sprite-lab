@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "case_kind": "negative",
+  "status": "candidate",
+  "cloudskill_version": "7.16.10",
+  "export_time_pack_version": "7.16.10",
+  "historical_skill_version": "UNKNOWN",
+  "track_a_ref": null,
+  "checked_against_skill_version": null,
+  "runtime": "codex",
+  "origin_kind": "FIELD_DISTILLED",
+  "origin_basis": "DOCUMENTED",
+  "source_case_id": "SL-D001-05",
+  "task_summary": "[project-history] 可解碼的切格仍可能取錯原圖",
+  "prompt_sanitized": "兩個方向同時有圖集，匯出後都能解碼卻內容相同。請追查來源選擇，保留失敗並零生成修復匯出。",
+  "expected_skills": [
+    "game-2d-art-pipeline"
+  ],
+  "observed_skills": {
+    "skills": [],
+    "confidence": "inferred"
+  },
+  "failure_types": [
+    "validation_or_authority_boundary"
+  ],
+  "required_behaviors": [
+    "抽格綁具名工作與預期原圖 hash。",
+    "保留錯誤匯出並檢查每個原生窗及選用曝光的像素來源。"
+  ],
+  "forbidden_behaviors": [
+    "以目錄中第一個匹配原圖代表指定工作。",
+    "把錯源檢查結果計入目標方向的品質統計。"
+  ],
+  "user_correction_sanitized": null,
+  "outcome": "來源身分要貫穿匯出入口、收據及 viewer，不能只驗 PNG 能讀。 專案紀錄支持此有界經驗；未執行 Skill 效益或 RED/GREEN 比較。",
+  "adjacent_boundary": "明確單一輸入的純裁切工具不必發明多工作 registry，但仍需記輸入 hash。",
+  "verification": {
+    "build": "NOT RUN",
+    "test": "NOT RUN",
+    "device": "NOT RUN",
+    "project_artifacts": "DOCUMENTED; not rerun during mining",
+    "skill_behavior_eval": "NOT RUN"
+  },
+  "sanitization": {
+    "status": "MANUAL_REQUIRED",
+    "raw_transcript_saved": false,
+    "replacements": [
+      "project and person identifiers removed",
+      "absolute paths and service locations omitted",
+      "source artifact references retained only in separate project-side crosswalk"
+    ],
+    "note": "No owner-managed private sensitive-term policy resolved; generalization and built-in scan do not grant a privacy PASS."
+  },
+  "review_notes": "Provisional Skill owner only; no current coverage-gap claim, no Skill patch, formal Eval, causal benefit, Inbox delivery or training approval.",
+  "candidate_id": "INT-20261204-102211-0ddb1e79",
+  "captured_at": "2026-12-04T10:22:11+00:00"
+}

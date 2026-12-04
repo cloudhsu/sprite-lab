@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "case_kind": "positive",
+  "status": "candidate",
+  "cloudskill_version": "7.16.10",
+  "export_time_pack_version": "7.16.10",
+  "historical_skill_version": "UNKNOWN",
+  "track_a_ref": null,
+  "checked_against_skill_version": null,
+  "runtime": "codex",
+  "origin_kind": "FIELD_DISTILLED",
+  "origin_basis": "DOCUMENTED",
+  "source_case_id": "SL-D001-10",
+  "task_summary": "[project-history] 前置 wrapper 失敗與真正產圖分開計數",
+  "prompt_sanitized": "產圖 wrapper 內含讀檔與影像工具。一次讀檔失敗、另一次有回圖，請根據執行分支和原始收據分列數量與耗時。",
+  "expected_skills": [
+    "runtime-evaluation-engineering",
+    "agent-development-process"
+  ],
+  "observed_skills": {
+    "skills": [],
+    "confidence": "inferred"
+  },
+  "failure_types": [],
+  "required_behaviors": [
+    "用實際 call ID、輸入及結構化回覆 hash 核對前置失敗。",
+    "將工具耗時、派送到返回及收存代理時間分開，模型未暴露資訊記未知。"
+  ],
+  "forbidden_behaviors": [
+    "單憑 wrapper 含產圖函式字樣或沒有 raw 就斷言產圖次數。",
+    "未審查就把未知 wrapper 排除以湊統計。"
+  ],
+  "user_correction_sanitized": null,
+  "outcome": "逐事件確認實際到達哪個分支，分列派送、前置失敗、影像呼叫、raw 與匯出。 專案紀錄支持此有界經驗；未執行 Skill 效益或 RED/GREEN 比較。",
+  "adjacent_boundary": "已進入影像工具後沒有 raw 的錯誤仍算實際呼叫，不能歸前置失敗。",
+  "verification": {
+    "build": "NOT RUN",
+    "test": "NOT RUN",
+    "device": "NOT RUN",
+    "project_artifacts": "DOCUMENTED; not rerun during mining",
+    "skill_behavior_eval": "NOT RUN"
+  },
+  "sanitization": {
+    "status": "MANUAL_REQUIRED",
+    "raw_transcript_saved": false,
+    "replacements": [
+      "project and person identifiers removed",
+      "absolute paths and service locations omitted",
+      "source artifact references retained only in separate project-side crosswalk"
+    ],
+    "note": "No owner-managed private sensitive-term policy resolved; generalization and built-in scan do not grant a privacy PASS."
+  },
+  "review_notes": "Provisional Skill owner only; no current coverage-gap claim, no Skill patch, formal Eval, causal benefit, Inbox delivery or training approval.",
+  "candidate_id": "INT-20261204-102213-7c815a60",
+  "captured_at": "2026-12-04T10:22:13+00:00"
+}

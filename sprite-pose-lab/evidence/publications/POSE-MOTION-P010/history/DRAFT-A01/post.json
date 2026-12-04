@@ -1,0 +1,129 @@
+{
+  "post_id": "P010",
+  "number": 10,
+  "title": "八方向能播，轉向還是會變大",
+  "folder": "devlogs/P010_八方向能播_轉向還是會變大",
+  "status": "draft",
+  "series_theme": "2D 精靈圖研究｜骨架引導整圖實驗",
+  "source_record": "evidence/publications/POSE-MOTION-P010/story.json",
+  "sources": [
+    {
+      "path": "evidence/experiments/R024/exports/dash/NW/native-cells/F03.png",
+      "sha256": "a3969c039363dc31563a949ae410dc0964dfcec010d76f50d597e0c75d1c89fd"
+    },
+    {
+      "path": "evidence/experiments/R024/exports/dash/NW/native-cells/F04.png",
+      "sha256": "faa25a2d458350ba84c7ba1dcdfcf604c9fab52de4a68d3528d1e7a920b7a229"
+    },
+    {
+      "path": "evidence/experiments/R024/outcome.json",
+      "sha256": "0732fc3f1d8528d73b9e2f11a831048f3095189d309e9b5dca060bd657c54d46"
+    },
+    {
+      "path": "evidence/experiments/R025/exports/cast/N/native-cells/F04.png",
+      "sha256": "c6dae7e41f87051aff606f64d60ad92d193b7344cbbde153ec99e4611a38796e"
+    },
+    {
+      "path": "evidence/experiments/R025/exports/cast/S/native-cells/F04.png",
+      "sha256": "66fdad3b59274b2c79db5b4a6d5563f6ae8a5f6192bec012834848192acc4425"
+    },
+    {
+      "path": "evidence/experiments/R025/exports/cast/SE/native-cells/F01.png",
+      "sha256": "3d851435e37b85a01cf6ababe47e018e4f3c89c337f7abba1f33e8ffb18334c1"
+    },
+    {
+      "path": "evidence/experiments/R025/exports/cast/SE/native-cells/F03.png",
+      "sha256": "69c9c34716e055fadce47b41f01bf89d9214f2882bb0dee111481762c34f5bb6"
+    },
+    {
+      "path": "evidence/experiments/R025/exports/cast/SE/native-cells/F04.png",
+      "sha256": "7e898cf07f2d91185b28968e074127f07c553b2ee1fd0964d8629c3940a26291"
+    },
+    {
+      "path": "evidence/experiments/R025/exports/cast/SW/native-cells/F01.png",
+      "sha256": "027b06b714f4f76bd7f8c2a77fe42f92c4f8aa5ac4e362347baeaf223408f31c"
+    },
+    {
+      "path": "evidence/experiments/R025/exports/cast/SW/native-cells/F03.png",
+      "sha256": "74e5c28a3d345bd7ef644193501e7bce336fe941974f8c273ca7ff29920375c8"
+    },
+    {
+      "path": "evidence/experiments/R025/exports/cast/SW/native-cells/F04.png",
+      "sha256": "37b35a1ef46fa4c02917800f05e9851ddf9ae582c4d4f3a3c53a845d0d58bff8"
+    },
+    {
+      "path": "evidence/experiments/R025/outcome.json",
+      "sha256": "b21d39327473fbb4e079d3b81e138a027267ae955063e34a5e06e43f2396c4c1"
+    },
+    {
+      "path": "evidence/experiments/R025/reviews/astra-eight-views-A01.md",
+      "sha256": "494f111f0fc7ade7177466fa26aed35b61976faa4c06194a6371b2cba1e734a5"
+    },
+    {
+      "path": "evidence/publications/POSE-MOTION-P010/build.py",
+      "sha256": "4c09abc32230112fcc597dc9c14b8022e82a6e1f3aab127e5fef3c1dfa59eb19"
+    },
+    {
+      "path": "evidence/publications/POSE-MOTION-P010/create_story.py",
+      "sha256": "d1ccc5df265b0bddc1fe6881048ceebd762faf478cc78a8165bb745e769c012d"
+    },
+    {
+      "path": "evidence/publications/POSE-R001-P001/build.py",
+      "sha256": "3ffec0c5d6f02dd2371b758854c92dc27ef5733320bc2ba6b573056239e5f5b1"
+    },
+    {
+      "path": "evidence/publications/POSE-R003-P002/build_v2.py",
+      "sha256": "a9d441643fd1c6c8f49454b7a050c65013de734eb70f2a257858533ca0dda24a"
+    }
+  ],
+  "review_state": "DRAFT_AWAITING_ASTRA",
+  "published_platforms": [],
+  "facebook": "【2D 精靈圖研究｜骨架引導整圖實驗】\n\n八方向能播，轉向還是會變大\n\n施法的八個方向都有連續動作了。原本以為接著只要看手有沒有拿對、臉有沒有朝對，並排一看，還有一個很直接的問題：東南切到西南，人物明顯變大。\n\nCodex這次把每個完整418格用同一倍率放在一起，沒有依人物外框重新縮放。兩邊雖然都穿同一套衣服、做同一套六相位施法，頭、胸口和靴位所占的畫面還是不一樣。\n\n方向各自播放時，有些地方其實有改善。原Astra看了東南與西南原圖、淺深底和動畫解碼，兩向都能讀到抬掌、聚勢、伸手施放、收回、放下。西南臉胸朝左前，近側左空臂從胸前伸出，遠側右臂保留低劍，沒有再沿用舊東南臉。東南第三格換到第四格，頭與雙靴也沒有明顯換列跳高。\n\n但這些只支持各自的六相位，不能直接說整套轉向一致。這輪八次回圖，保存48個來源格、八段各760毫秒的診斷動畫。模型呼叫、來源格、播放曝光和作者接受，繼續分開記。\n\n衝刺也有另一種待辦。西北向第三格到第四格，可見靴底從y400到379，上提21像素。這可能要連動作與定位一起看，不能只把人物每格重新置中，讓差異在檢視器裡消失。\n\n所以接下來會分兩層檢查：先看每個方向內部的動作，再橫看相同相位的方向差異。3D導引留著作比較，原始回圖、固定裁窗、三底、播放時間和失敗也都留著。\n\n這是Codex組織製作、原Luna產圖、Astra覆核的一個實際截點。施法八向能看了，跨向尺度仍待改善；掌指細序、握力、承重與一倍速主觀觀感沒有因此自動通過，作者也還沒驗收這批動畫。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜骨架引導整圖實驗】\n\n八方向能播，轉向還是會變大。\n\n這輪施法已保存8次回圖、48來源格、8段各760ms的診斷動畫。同一418畫布並排，東南切西南仍有明顯尺度差，沒有依外框偷偷縮成一樣大。",
+    "2/3 各方向內部仍有進展：抬掌、聚勢、伸手、收回可辨。西南臉胸朝左前，近側左空臂施法，遠側右臂低位持劍；原Astra覆核未見舊東南臉或中途換手。\n\n這只支持本例可見關係，不認證逐指、握力或承重。",
+    "3/3 下一步每向看完整動作，再橫看同相位的頭身、腰帶和靴位。西北衝刺還有21px靴底變化，保留待查，沒有逐格置中藏掉。\n\nCodex整理、原Luna產圖、Astra覆核；模型呼叫、來源格、曝光及作者接受分開。作者尚未驗收。 #精靈圖"
+  ],
+  "publication_evidence": null,
+  "counts": {
+    "facebook_characters": 700,
+    "threads_characters": [
+      109,
+      98,
+      117
+    ]
+  },
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "953ba139ef7ccfa09c43193a61a39771620d96af518ff8244b9aebcaf1bbc684"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "ba04e1e795bd9cfd7884c2bc7ed72e72de467d29bb5573dde2fc6c9237790801"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "cf3aba9cf1f57d21e1e3e7e875ea1811169a2eebabb6e17d295b6efc04f7d642"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "100c5806acb187ed22c694e9937d36d7a07ab3c8382ab189f00a6d0f2e004aa0"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "96f162ff0cc835b012179a8868b7ed3717241f6b8f70badaea14b582980a3592"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "f4bc20c4ffff8693eea7a5099ffdcf18b577be209ceb0c988e6f96327111a196"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab pose"
+}

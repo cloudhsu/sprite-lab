@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "case_kind": "negative",
+  "status": "candidate",
+  "cloudskill_version": "7.16.10",
+  "export_time_pack_version": "7.16.10",
+  "historical_skill_version": "UNKNOWN",
+  "track_a_ref": null,
+  "checked_against_skill_version": null,
+  "runtime": "codex",
+  "origin_kind": "FIELD_DISTILLED",
+  "origin_basis": "DOCUMENTED",
+  "source_case_id": "SL-D001-02",
+  "task_summary": "[project-history] 同名量點未必是相同特徵",
+  "prompt_sanitized": "要量測生成手臂是否過短，但參考使用關節中心、成圖只能看到袖口輪廓。請處理量點不等價與透視遮擋。",
+  "expected_skills": [
+    "game-2d-art-pipeline",
+    "runtime-evaluation-engineering"
+  ],
+  "observed_skills": {
+    "skills": [],
+    "confidence": "inferred"
+  },
+  "failure_types": [
+    "validation_or_authority_boundary"
+  ],
+  "required_behaviors": [
+    "比較前核對兩邊量點是否為同一解剖或可見影像特徵。",
+    "不可見的端點記未知，將已知幾何控制與人物觀測分開。"
+  ],
+  "forbidden_behaviors": [
+    "用輪廓端點代替被遮住的關節中心後套骨長門檻。",
+    "把校準控制通過當成生成解剖正確。"
+  ],
+  "user_correction_sanitized": null,
+  "outcome": "先固定端點語意、座標慣例、可見性和不確定度，再作數值比較。 專案紀錄支持此有界經驗；未執行 Skill 效益或 RED/GREEN 比較。",
+  "adjacent_boundary": "同姿、同語意且獨立可見的代理點可以有界比較，但結果仍只支持該代理。",
+  "verification": {
+    "build": "NOT RUN",
+    "test": "NOT RUN",
+    "device": "NOT RUN",
+    "project_artifacts": "DOCUMENTED; not rerun during mining",
+    "skill_behavior_eval": "NOT RUN"
+  },
+  "sanitization": {
+    "status": "MANUAL_REQUIRED",
+    "raw_transcript_saved": false,
+    "replacements": [
+      "project and person identifiers removed",
+      "absolute paths and service locations omitted",
+      "source artifact references retained only in separate project-side crosswalk"
+    ],
+    "note": "No owner-managed private sensitive-term policy resolved; generalization and built-in scan do not grant a privacy PASS."
+  },
+  "review_notes": "Provisional Skill owner only; no current coverage-gap claim, no Skill patch, formal Eval, causal benefit, Inbox delivery or training approval.",
+  "candidate_id": "INT-20261204-102210-490519ee",
+  "captured_at": "2026-12-04T10:22:10+00:00"
+}

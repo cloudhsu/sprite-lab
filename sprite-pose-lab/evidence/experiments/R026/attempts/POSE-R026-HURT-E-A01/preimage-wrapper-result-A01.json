@@ -1,0 +1,19 @@
+{
+  "type": "custom_tool_call_output",
+  "id": "ctco_01a24088-595c-7870-9121-9fe4df572d50",
+  "call_id": "call_1f99b776323b4284b3f6fb475805953b",
+  "output": [
+    {
+      "type": "input_text",
+      "text": "Script failed\nWall time 5.8 seconds\nOutput:\n"
+    },
+    {
+      "type": "input_text",
+      "text": "Script error:\nexec_command failed: CreateProcess { message: \"Rejected(\\\"Failed to create unified exec process: CreateProcessAsUserW failed: 5 (存取被拒。) | cwd=D:\\\\\\\\Cloud\\\\\\\\sprite-lab\\\\\\\\sprite-pose-lab | cmd=C:\\\\\\\\Users\\\\\\\\cloud_hsu\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Microsoft\\\\\\\\WindowsApps\\\\\\\\pwsh.exe -Command \\\\\\\"try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}\\\\npython -X utf8 -c 'import pathlib,hashlib,json,sys;b=pathlib.Path(sys.argv[1]).read_bytes();print(json.dumps([hashlib.sha256(b).hexdigest(),json.loads(b.decode(\\\\\\\\\\\\\\\"utf-8\\\\\\\\\\\\\\\"))],ensure_ascii=False))' 'D:\\\\\\\\Cloud\\\\\\\\sprite-lab\\\\\\\\sprite-pose-lab\\\\\\\\evidence\\\\\\\\experiments\\\\\\\\R026\\\\\\\\attempts\\\\\\\\POSE-R026-HURT-E-A01\\\\\\\\tool-packet.json'\\\\\\\" | env_u16_len=4348 | si_flags=256 | creation_flags=134743040\\\")\" }"
+    }
+  ],
+  "internal_chat_message_metadata_passthrough": {
+    "turn_id": "01a24087-f255-7f01-98a6-588b5c2a4469",
+    "create_time": 1796379007.3249176
+  }
+}

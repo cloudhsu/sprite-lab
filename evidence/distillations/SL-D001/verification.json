@@ -1,0 +1,23 @@
+{
+  "id":"SL-D001-VERIFY-A02","date":"2026-12-04",
+  "status":"PASS_LOCAL_INTEGRITY_NOT_PRIVACY_OR_SKILL_BENEFIT",
+  "source_cases":16,"positive":9,"negative":7,
+  "primary_source_files":40,"supplemental_source_files":1,"candidate_files":16,
+  "source_sha256_checks":"PASS","candidate_sha256_checks":"PASS",
+  "one_to_one_crosswalk":"PASS_ROW_COUNT_AND_ID_PATH_UNIQUENESS",
+  "case_source_union":"PASS_EXACT_UNION",
+  "commands":[
+    {"command":"python -X utf8 evidence/distillations/SL-D001/capture_batch.py --verify","status":"PASS"},
+    {"command":"python -X utf8 -m unittest discover -s evidence/distillations/SL-D001 -p test_capture_batch.py","status":"PASS","tests":4},
+    {"command":"python -X utf8 -m unittest discover -s sprite-pose-lab/tools -p test*.py","status":"PASS","tests":44},
+    {"command":"python -X utf8 tools/validate_labs.py","status":"PASS"},
+    {"command":"node sprite-pose-lab/evidence/production/MOTION-003-20261204/verify_browser_A02.mjs","status":"PASS","scope":"8cast onceplayback andactualUI, not art acceptance"}
+  ],
+  "original_experiment_checks":"READ_EXISTING_RECEIPTS_NOT_RERUN_AS_NEW_EXPERIMENT",
+  "privacy":"MANUAL_REQUIRED_NO_PRIVATE_TERM_POLICY_RESOLVED",
+  "formal_evals":0,"skill_changes":0,"skill_red_green":"NOT_RUN",
+  "inbox_delivery":"NOT_RUN","training_approval":"NOT_GRANTED",
+  "review":"Original Astra readback, review-A02.md",
+  "owner_review":{"status":"NOT_REVIEWED","label":"作者尚未驗收"},
+  "git_verification":"Separate staged/commit/remote readback required before reporting push; captured uncommitted source state retained in SOURCES.json"
+}

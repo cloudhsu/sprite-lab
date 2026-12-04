@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "case_kind": "negative",
+  "status": "candidate",
+  "cloudskill_version": "7.16.10",
+  "export_time_pack_version": "7.16.10",
+  "historical_skill_version": "UNKNOWN",
+  "track_a_ref": null,
+  "checked_against_skill_version": null,
+  "runtime": "codex",
+  "origin_kind": "FIELD_DISTILLED",
+  "origin_basis": "DOCUMENTED",
+  "source_case_id": "SL-D001-08",
+  "task_summary": "[project-history] 有刻線的介面也可能讀錯格",
+  "prompt_sanitized": "動畫 viewer 顯示地面基準，但每格可能有不同宣告或缺值。請核對實際顯示來源，避免刻線與人物被偷偷重置。",
+  "expected_skills": [
+    "application-client-server-architecture",
+    "game-2d-art-pipeline"
+  ],
+  "observed_skills": {
+    "skills": [],
+    "confidence": "inferred"
+  },
+  "failure_types": [
+    "validation_or_authority_boundary"
+  ],
+  "required_behaviors": [
+    "每格疊圖依該格有效配方與宣告，缺值明示。",
+    "用當格與首格不同、當格缺值及不同畫布測試實際瀏覽器，確認沒有改動人物。"
+  ],
+  "forbidden_behaviors": [
+    "以首格宣告補作缺失的當格地面真值。",
+    "把顯示基準線當成承重檢驗。"
+  ],
+  "user_correction_sanitized": null,
+  "outcome": "用刻意不同與缺值案例驗 read-side 來源；比較基準不能冒充當格事實。 專案紀錄支持此有界經驗；未執行 Skill 效益或 RED/GREEN 比較。",
+  "adjacent_boundary": "首格仍可作明示的對照；沒有規則允許它代替當格權威。",
+  "verification": {
+    "build": "NOT RUN",
+    "test": "NOT RUN",
+    "device": "NOT RUN",
+    "project_artifacts": "DOCUMENTED; not rerun during mining",
+    "skill_behavior_eval": "NOT RUN"
+  },
+  "sanitization": {
+    "status": "MANUAL_REQUIRED",
+    "raw_transcript_saved": false,
+    "replacements": [
+      "project and person identifiers removed",
+      "absolute paths and service locations omitted",
+      "source artifact references retained only in separate project-side crosswalk"
+    ],
+    "note": "No owner-managed private sensitive-term policy resolved; generalization and built-in scan do not grant a privacy PASS."
+  },
+  "review_notes": "Provisional Skill owner only; no current coverage-gap claim, no Skill patch, formal Eval, causal benefit, Inbox delivery or training approval.",
+  "candidate_id": "INT-20261204-102212-1c7ceb3d",
+  "captured_at": "2026-12-04T10:22:12+00:00"
+}

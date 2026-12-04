@@ -1,0 +1,15 @@
+Anatomical RIGHT retains ONE straight silver sword throughout; anatomical LEFT stays EMPTY. Create ONE transparent RGBA sprite sheet, requested 3344x1115, approximately3:1. EXACTLY EIGHT equal-width FULL-HEIGHT COLUMNS, a SINGLE horizontal row. First8columns contain ONE complete character each; other columns EMPTY. Do not pack poses into multiple rows.
+IDENTITY: Same silver-white short layered hair, navy fitted SHORT coat with pale-gray edging, silver-gray shoulder plates/bracers, brown belt, dark trousers and rounded leather boots. Straight silver blade and simple gray guard. Clean dark outlines, full flat color, two-step cel shading. No gold buttons, red blade,3D blocks or effects.
+CAMERA: W, orthographic pitch30. SIDE profile facing screen-left; near LEFT sleeve connects EMPTY hand; far RIGHT grip can be hidden. Keep this camera for the whole strip; torso twist follows phases. Occlusion is real: a hidden far grip is UNKNOWN, never move sword to the near empty hand to reveal it.
+REFERENCE1 identity/style only. REFERENCE2 is the full rendered CHARACTER EDIT TARGET repeated in the occupied columns. It owns character SIZE, clothing, fixed root/camera, transparent margins. REFERENCE3 gives DIFFERENT3D ACTION poses in the SAME column order. Change limbs/torso to3D phases while retaining the target's scale; do not keep static copies. The3D figure is a pose reference, not permission to match its blocky rendering or resize final anatomy.
+Layout reference: each logical column418wide, fullheight1115. The original418square target/pose canvas is placed at x=column_index*418,y348; top padding348,bottom349. Keep each character at its original target-canvas position/size. No per-column zoom, recentering or aligning head/boot tops. Shared camera/root; actual crouch/lunge changes posture, not body length. Complete arm/hand/sword lengths; draw only depth-visible parts.
+ACTION move: An in-place RUN cycle, alternate anatomical LEFT and RIGHT foot support at cells1and5. Opposite-arm rhythm, clear push-off, flight and landing. Not eight standing variants. No world travel baked into images.
+COLUMN1: 左落腳右提膝. RIGHT sword, LEFT empty, natural shoulder/elbow/wrist and grip.
+COLUMN2: 左承接右回收. RIGHT sword, LEFT empty, natural shoulder/elbow/wrist and grip.
+COLUMN3: 左經過右前擺. RIGHT sword, LEFT empty, natural shoulder/elbow/wrist and grip.
+COLUMN4: 右前伸左蹬離. RIGHT sword, LEFT empty, natural shoulder/elbow/wrist and grip.
+COLUMN5: 右落腳左提膝. RIGHT sword, LEFT empty, natural shoulder/elbow/wrist and grip.
+COLUMN6: 右承接左回收. RIGHT sword, LEFT empty, natural shoulder/elbow/wrist and grip.
+COLUMN7: 右經過左前擺. RIGHT sword, LEFT empty, natural shoulder/elbow/wrist and grip.
+COLUMN8: 左前伸右蹬離. RIGHT sword, LEFT empty, natural shoulder/elbow/wrist and grip.
+Every limb and blade belongs entirely to its own column. Keep complete boots, hair and blade tips inside the original target canvas with transparent margin, even during the largest pose. Outside character alpha0: no white paper, cast shadows, matte, panels, borders, grid, ground, text, particles, aura or slash trail. Exactly one candidate PNG; no cleaned copy or alternate. Preserve orientation; no mirroring.

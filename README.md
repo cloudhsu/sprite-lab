@@ -4,6 +4,8 @@
 
 規範入口：[LAB_GOVERNANCE.md](LAB_GOVERNANCE.md) · [Lab 索引](lab-registry.json) · [工作規則](AGENTS.md) · [結構與遷移](docs/ARCHITECTURE_AND_FILE_MAP.md)。
 
+整個專案的可轉移經驗放在根目錄 [evidence](evidence/README.md)：涵蓋各 Lab、美術流程、共用工具與治理；原始實驗仍在各 Lab。首批提煉為待審素材，不代表 Skill 已修改或通過行為驗證。
+
 | 系列 | 實驗入口 | 獨立日誌網頁 |
 | --- | --- | --- |
 | 分圖層生成 | [layer](sprite-layer-lab/00_START_HERE.md) | [layer 日誌](sprite-layer-lab/devlogs/index.html) |

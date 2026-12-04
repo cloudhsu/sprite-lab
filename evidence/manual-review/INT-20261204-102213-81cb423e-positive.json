@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "case_kind": "positive",
+  "status": "candidate",
+  "cloudskill_version": "7.16.10",
+  "export_time_pack_version": "7.16.10",
+  "historical_skill_version": "UNKNOWN",
+  "track_a_ref": null,
+  "checked_against_skill_version": null,
+  "runtime": "codex",
+  "origin_kind": "FIELD_DISTILLED",
+  "origin_basis": "DOCUMENTED",
+  "source_case_id": "SL-D001-09",
+  "task_summary": "[project-history] 搬目錄時一併遷移文稿與發布權威",
+  "prompt_sanitized": "整併多批社群日誌為同層文圖與單一 reader，保留作者手改及發布紀錄。請規劃可驗證的搬移與舊入口退役。",
+  "expected_skills": [
+    "document-governance",
+    "safe-incremental-refactoring"
+  ],
+  "observed_skills": {
+    "skills": [],
+    "confidence": "inferred"
+  },
+  "failure_types": [],
+  "required_behaviors": [
+    "搬移前固定清單與 hash，刷新只讀作者稿。",
+    "核對所有舊寫入入口和公開白名單，發布狀態僅依作者確認累加。"
+  ],
+  "forbidden_behaviors": [
+    "重建網站時覆寫未採納的作者修改或歷史來源收據。",
+    "把完整內部製作 metadata 直接嵌入公開頁面。"
+  ],
+  "user_correction_sanitized": null,
+  "outcome": "搬移驗位元組，也驗後續寫入入口、公開投影及平台發布權威。 專案紀錄支持此有界經驗；未執行 Skill 效益或 RED/GREEN 比較。",
+  "adjacent_boundary": "作者明確採納的新文稿可另存修訂；保護作者稿不是禁止授權修改。",
+  "verification": {
+    "build": "NOT RUN",
+    "test": "NOT RUN",
+    "device": "NOT RUN",
+    "project_artifacts": "DOCUMENTED; not rerun during mining",
+    "skill_behavior_eval": "NOT RUN"
+  },
+  "sanitization": {
+    "status": "MANUAL_REQUIRED",
+    "raw_transcript_saved": false,
+    "replacements": [
+      "project and person identifiers removed",
+      "absolute paths and service locations omitted",
+      "source artifact references retained only in separate project-side crosswalk"
+    ],
+    "note": "No owner-managed private sensitive-term policy resolved; generalization and built-in scan do not grant a privacy PASS."
+  },
+  "review_notes": "Provisional Skill owner only; no current coverage-gap claim, no Skill patch, formal Eval, causal benefit, Inbox delivery or training approval.",
+  "candidate_id": "INT-20261204-102213-81cb423e",
+  "captured_at": "2026-12-04T10:22:13+00:00"
+}

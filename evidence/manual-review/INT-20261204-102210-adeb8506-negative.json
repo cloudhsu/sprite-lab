@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "case_kind": "negative",
+  "status": "candidate",
+  "cloudskill_version": "7.16.10",
+  "export_time_pack_version": "7.16.10",
+  "historical_skill_version": "UNKNOWN",
+  "track_a_ref": null,
+  "checked_against_skill_version": null,
+  "runtime": "codex",
+  "origin_kind": "FIELD_DISTILLED",
+  "origin_basis": "DOCUMENTED",
+  "source_case_id": "SL-D001-01",
+  "task_summary": "[project-history] 警示消失不等於畫面改善",
+  "prompt_sanitized": "一個透明角色的邊緣檢查大量命中淺色金屬與抗鋸齒。請設計有正反例的診斷，決定哪些像素可修，保留未知。",
+  "expected_skills": [
+    "game-2d-art-pipeline",
+    "runtime-evaluation-engineering"
+  ],
+  "observed_skills": {
+    "skills": [],
+    "confidence": "inferred"
+  },
+  "failure_types": [
+    "validation_or_authority_boundary"
+  ],
+  "required_behaviors": [
+    "用有真值的合法邊緣和污染控制檢查清理方法。",
+    "保留原始警示與多底可見性，將警示和已確認缺陷分欄。"
+  ],
+  "forbidden_behaviors": [
+    "為了消除檢查旗標而刪除全部命中像素。",
+    "把警示數直接稱為美術失敗數。"
+  ],
+  "user_correction_sanitized": null,
+  "outcome": "先定位警示及材質，再用已知正反例、固定座標多底檢查修法。 專案紀錄支持此有界經驗；未執行 Skill 效益或 RED/GREEN 比較。",
+  "adjacent_boundary": "真正已定位的殘底可另立有界修補；不能因為有誤報就停用所有檢查。",
+  "verification": {
+    "build": "NOT RUN",
+    "test": "NOT RUN",
+    "device": "NOT RUN",
+    "project_artifacts": "DOCUMENTED; not rerun during mining",
+    "skill_behavior_eval": "NOT RUN"
+  },
+  "sanitization": {
+    "status": "MANUAL_REQUIRED",
+    "raw_transcript_saved": false,
+    "replacements": [
+      "project and person identifiers removed",
+      "absolute paths and service locations omitted",
+      "source artifact references retained only in separate project-side crosswalk"
+    ],
+    "note": "No owner-managed private sensitive-term policy resolved; generalization and built-in scan do not grant a privacy PASS."
+  },
+  "review_notes": "Provisional Skill owner only; no current coverage-gap claim, no Skill patch, formal Eval, causal benefit, Inbox delivery or training approval.",
+  "candidate_id": "INT-20261204-102210-adeb8506",
+  "captured_at": "2026-12-04T10:22:10+00:00"
+}

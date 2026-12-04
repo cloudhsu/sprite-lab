@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "case_kind": "positive",
+  "status": "candidate",
+  "cloudskill_version": "7.16.10",
+  "export_time_pack_version": "7.16.10",
+  "historical_skill_version": "UNKNOWN",
+  "track_a_ref": null,
+  "checked_against_skill_version": null,
+  "runtime": "codex",
+  "origin_kind": "FIELD_DISTILLED",
+  "origin_basis": "DOCUMENTED",
+  "source_case_id": "SL-D001-15",
+  "task_summary": "[project-history] 初始化、實驗執行與方法效果分欄",
+  "prompt_sanitized": "專案新增解剖與關鍵幀影片研究目錄，但尚無生成產物。請整理已完成的工程工作和不能宣稱的方法結果。",
+  "expected_skills": [
+    "document-governance",
+    "runtime-evaluation-engineering"
+  ],
+  "observed_skills": {
+    "skills": [],
+    "confidence": "inferred"
+  },
+  "failure_types": [],
+  "required_behaviors": [
+    "分列方法草案、執行額度、實際產物、品質及作者接受。",
+    "跨方法比較先固定共同案例與判準，不把各自試作直接排名。"
+  ],
+  "forbidden_behaviors": [
+    "把建好 Lab 或方法草案當成功案例。",
+    "借新 Lab 繞過原有生成保護或角色限制。"
+  ],
+  "user_correction_sanitized": null,
+  "outcome": "依方法責任分 Lab，跨方法結論另歸 comparisons；初始化不冒充實驗成果。 專案紀錄支持此有界經驗；未執行 Skill 效益或 RED/GREEN 比較。",
+  "adjacent_boundary": "初始化與治理本身可有工程驗證，僅不能據此宣稱生成方法有效。",
+  "verification": {
+    "build": "NOT RUN",
+    "test": "NOT RUN",
+    "device": "NOT RUN",
+    "project_artifacts": "DOCUMENTED; not rerun during mining",
+    "skill_behavior_eval": "NOT RUN"
+  },
+  "sanitization": {
+    "status": "MANUAL_REQUIRED",
+    "raw_transcript_saved": false,
+    "replacements": [
+      "project and person identifiers removed",
+      "absolute paths and service locations omitted",
+      "source artifact references retained only in separate project-side crosswalk"
+    ],
+    "note": "No owner-managed private sensitive-term policy resolved; generalization and built-in scan do not grant a privacy PASS."
+  },
+  "review_notes": "Provisional Skill owner only; no current coverage-gap claim, no Skill patch, formal Eval, causal benefit, Inbox delivery or training approval.",
+  "candidate_id": "INT-20261204-102215-a1ecf872",
+  "captured_at": "2026-12-04T10:22:15+00:00"
+}

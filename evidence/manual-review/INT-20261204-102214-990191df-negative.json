@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "case_kind": "negative",
+  "status": "candidate",
+  "cloudskill_version": "7.16.10",
+  "export_time_pack_version": "7.16.10",
+  "historical_skill_version": "UNKNOWN",
+  "track_a_ref": null,
+  "checked_against_skill_version": null,
+  "runtime": "codex",
+  "origin_kind": "FIELD_DISTILLED",
+  "origin_basis": "DOCUMENTED",
+  "source_case_id": "SL-D001-12",
+  "task_summary": "[project-history] 肩甲保留不能只看 alpha，也不能全方向同層序",
+  "prompt_sanitized": "手臂蓋住肩甲，撤去頂甲後某些格正常、某些格變暗布。請依方向及相位定位層序責任，保留所有配方。",
+  "expected_skills": [
+    "game-2d-art-pipeline"
+  ],
+  "observed_skills": {
+    "skills": [],
+    "confidence": "inferred"
+  },
+  "failure_types": [
+    "validation_or_authority_boundary"
+  ],
+  "required_behaviors": [
+    "逐格檢查肩甲、袖根及臂的相位依賴與完整層序。",
+    "同看材質與輪廓，不能只用 alpha 退縮判斷盔甲是否保留。"
+  ],
+  "forbidden_behaviors": [
+    "所有方向套同一固定前後順序或層數。",
+    "把不透明暗布當成仍保留金屬肩甲。"
+  ],
+  "user_correction_sanitized": null,
+  "outcome": "依方向與相位看完整存留層序和材質，層數是配方結果而非門檻。 專案紀錄支持此有界經驗；未執行 Skill 效益或 RED/GREEN 比較。",
+  "adjacent_boundary": "經證據核對可共用來源的相位可以重用；不需要為每格虛構新圖層。",
+  "verification": {
+    "build": "NOT RUN",
+    "test": "NOT RUN",
+    "device": "NOT RUN",
+    "project_artifacts": "DOCUMENTED; not rerun during mining",
+    "skill_behavior_eval": "NOT RUN"
+  },
+  "sanitization": {
+    "status": "MANUAL_REQUIRED",
+    "raw_transcript_saved": false,
+    "replacements": [
+      "project and person identifiers removed",
+      "absolute paths and service locations omitted",
+      "source artifact references retained only in separate project-side crosswalk"
+    ],
+    "note": "No owner-managed private sensitive-term policy resolved; generalization and built-in scan do not grant a privacy PASS."
+  },
+  "review_notes": "Provisional Skill owner only; no current coverage-gap claim, no Skill patch, formal Eval, causal benefit, Inbox delivery or training approval.",
+  "candidate_id": "INT-20261204-102214-990191df",
+  "captured_at": "2026-12-04T10:22:14+00:00"
+}

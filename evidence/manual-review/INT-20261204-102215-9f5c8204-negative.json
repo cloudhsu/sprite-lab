@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "case_kind": "negative",
+  "status": "candidate",
+  "cloudskill_version": "7.16.10",
+  "export_time_pack_version": "7.16.10",
+  "historical_skill_version": "UNKNOWN",
+  "track_a_ref": null,
+  "checked_against_skill_version": null,
+  "runtime": "codex",
+  "origin_kind": "FIELD_DISTILLED",
+  "origin_basis": "DOCUMENTED",
+  "source_case_id": "SL-D001-14",
+  "task_summary": "[project-history] 3D 接點相等不保證 2D 接招一致",
+  "prompt_sanitized": "三段攻擊的 3D 交接姿勢完全相同，生成角色卻在接招時變大。請分開驗證幾何接點與實際影像連續性。",
+  "expected_skills": [
+    "game-2d-art-pipeline",
+    "game-art-pipeline"
+  ],
+  "observed_skills": {
+    "skills": [],
+    "confidence": "inferred"
+  },
+  "failure_types": [
+    "validation_or_authority_boundary"
+  ],
+  "required_behaviors": [
+    "保留完整世界姿勢接點證明，再獨立比較實際 2D 頭身、腰帶、靴底及相位方向。",
+    "檢查跨動作交接與末格回站，不以單張可用替代連續動作。"
+  ],
+  "forbidden_behaviors": [
+    "因 3D 關節相等就宣告 2D 動畫可無縫接上。",
+    "逐格縮放置中以通過連續性檢查。"
+  ],
+  "user_correction_sanitized": null,
+  "outcome": "導引幾何、實際人物比例與跨動畫接點各驗一次，不能由骨架通過推導成圖通過。 專案紀錄支持此有界經驗；未執行 Skill 效益或 RED/GREEN 比較。",
+  "adjacent_boundary": "同姿可見代理可支持全段共用校準，但內部非一致漂移不能以一矩陣修好。",
+  "verification": {
+    "build": "NOT RUN",
+    "test": "NOT RUN",
+    "device": "NOT RUN",
+    "project_artifacts": "DOCUMENTED; not rerun during mining",
+    "skill_behavior_eval": "NOT RUN"
+  },
+  "sanitization": {
+    "status": "MANUAL_REQUIRED",
+    "raw_transcript_saved": false,
+    "replacements": [
+      "project and person identifiers removed",
+      "absolute paths and service locations omitted",
+      "source artifact references retained only in separate project-side crosswalk"
+    ],
+    "note": "No owner-managed private sensitive-term policy resolved; generalization and built-in scan do not grant a privacy PASS."
+  },
+  "review_notes": "Provisional Skill owner only; no current coverage-gap claim, no Skill patch, formal Eval, causal benefit, Inbox delivery or training approval.",
+  "candidate_id": "INT-20261204-102215-9f5c8204",
+  "captured_at": "2026-12-04T10:22:15+00:00"
+}

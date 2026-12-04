@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "case_kind": "positive",
+  "status": "candidate",
+  "cloudskill_version": "7.16.10",
+  "export_time_pack_version": "7.16.10",
+  "historical_skill_version": "UNKNOWN",
+  "track_a_ref": null,
+  "checked_against_skill_version": null,
+  "runtime": "codex",
+  "origin_kind": "FIELD_DISTILLED",
+  "origin_basis": "DOCUMENTED",
+  "source_case_id": "SL-D001-13",
+  "task_summary": "[project-history] 疑似 3D 漏底要查來源，不從外觀定因",
+  "prompt_sanitized": "最終人物鞋子像 3D 方塊，懷疑合成漏底。請核實合成讀取來源，保留造型問題與污染判決的區別。",
+  "expected_skills": [
+    "game-2d-art-pipeline"
+  ],
+  "observed_skills": {
+    "skills": [],
+    "confidence": "inferred"
+  },
+  "failure_types": [],
+  "required_behaviors": [
+    "正式合成在乾淨透明畫布只讀已聲明人物圖層。",
+    "以輸入 lineage、像素重播及拒絕帶底預覽的控制查污染。"
+  ],
+  "forbidden_behaviors": [
+    "看到方形鞋就斷言它是 3D 底露出。",
+    "把定位預覽當最終人物來源而不留來源驗證。"
+  ],
+  "user_correction_sanitized": null,
+  "outcome": "底稿只作定位，最終透明輸出依正式來源白名單重建，並有污染反例控制。 專案紀錄支持此有界經驗；未執行 Skill 效益或 RED/GREEN 比較。",
+  "adjacent_boundary": "已明確要求底稿檢視的預覽可以顯示 3D；它與透明人物輸出有不同用途。",
+  "verification": {
+    "build": "NOT RUN",
+    "test": "NOT RUN",
+    "device": "NOT RUN",
+    "project_artifacts": "DOCUMENTED; not rerun during mining",
+    "skill_behavior_eval": "NOT RUN"
+  },
+  "sanitization": {
+    "status": "MANUAL_REQUIRED",
+    "raw_transcript_saved": false,
+    "replacements": [
+      "project and person identifiers removed",
+      "absolute paths and service locations omitted",
+      "source artifact references retained only in separate project-side crosswalk"
+    ],
+    "note": "No owner-managed private sensitive-term policy resolved; generalization and built-in scan do not grant a privacy PASS."
+  },
+  "review_notes": "Provisional Skill owner only; no current coverage-gap claim, no Skill patch, formal Eval, causal benefit, Inbox delivery or training approval.",
+  "candidate_id": "INT-20261204-102214-3466f00a",
+  "captured_at": "2026-12-04T10:22:14+00:00"
+}

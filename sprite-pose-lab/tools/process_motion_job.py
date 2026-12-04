@@ -26,6 +26,9 @@ def save(path,value,replace=False):
 def process(round_id,job_id):
     base=APP/'evidence/experiments'/round_id;job=base/'attempts'/job_id
     inputs=read(job/'inputs.json');meta=read(job/'gui-result.json');action=inputs['action'];direction=inputs['direction'];n=inputs['source_cells']
+    if inputs.get('layout')=='PADDED_EQUAL_COLUMNS':
+        from process_padded_strip import process as padded_process
+        return padded_process(base,job,inputs,meta,publish,CHECKER)
     raw=job/'raw.png'
     if sha(raw)!=meta['raw_sha256']:raise ValueError('Changed raw')
     cols,grid_rows=inputs.get('grid',[3,3])
@@ -67,7 +70,7 @@ def process(round_id,job_id):
     publish(base,job,out,inputs,meta,findings)
     with (base/'WORKFLOW.md').open('a',encoding='utf-8')as stream:
         stream.write(f'\nS04-{action}-{direction}：原Luna1次內建回圖，raw SHA `{meta["raw_sha256"]}`、{meta["dimensions"]}，精確call_id output_hint完整來源/SHA核對；保留原圖與所有9窗。{n}原生來源／{len(recipe["exposures"])}曝光、{sum(inputs["timing_ms"])}ms，無逐格變換。{len(qc)}mode檢查／{findings["flagged_invocations"]}旗標，三底已輸出，原Astra與作者覆核尚待。\n')
-    import measure_generation_timing
+    import measure_generation_timing_v2 as measure_generation_timing
     measure_generation_timing.measure('M-'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ'))
     print(json.dumps({'processed':job_id,'native_cells':n,'exposures':len(recipe['exposures']),'qc_flags':findings['flagged_invocations'],'version':f'ATLAS-{action.upper()}-P{base.name[1:]}'}))
 
@@ -118,6 +121,6 @@ if __name__=='__main__':
         if(job/'gui-result.json').exists():
             stamp=datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
             save(job/('processing-error-'+stamp+'.json'),{'stage':'Native layout/export/QC/publication','error':str(exc),'raw_retained':True,'extra_image_calls':0})
-            import measure_generation_timing
+            import measure_generation_timing_v2 as measure_generation_timing
             measure_generation_timing.measure('M-'+stamp)
         raise

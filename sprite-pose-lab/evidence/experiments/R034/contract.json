@@ -1,0 +1,67 @@
+{
+  "id": "POSE-R034-N-SURFACE-REPAIR",
+  "status": "BOUNDED_PRODUCTION_TRIAL",
+  "actions": [
+    "atk01"
+  ],
+  "directions": [
+    "N"
+  ],
+  "jobs": [
+    "POSE-R034-ATK01-N-A01"
+  ],
+  "budget": {
+    "total_image_calls": 1,
+    "per_job": 1,
+    "automatic_retry": 0,
+    "repair_calls": 0
+  },
+  "stops": [
+    "Tool failure/moderation no retry",
+    "Known switchhand/facingflip/disjointbody/solidcrosscolumn stop",
+    "No artifact or mismatchedhash no export"
+  ],
+  "prior_defect": "R005 N/F06 blade displayed as side sweep instead of forward hidden finish",
+  "source_production": "Original R014 fullmeshes + retained depthrenderer; fixed commoncamera",
+  "requested_role_model": "gpt-6-luna",
+  "original_session": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "backing_image_model": "UNKNOWN",
+  "hypothesis": "One horizontal row in an aspect already returned by the builtin may avoid inter-row registration jumps while preserving full rendered size context.",
+  "changed_factors": "Aspect/padding/layout/prompt together; diagnostictrial, no singlefactorcausality claim.",
+  "grid": [
+    8,
+    1
+  ],
+  "requested_canvas": [
+    3344,
+    1115
+  ],
+  "native_source_policy": "floor(i*W/8)fullheight columns; preserve8nativecolumns and exact reconstruction; righttransparentpadding only to commonceil(W/8). No bbox-based windows.",
+  "return_gate": {
+    "aspect": 2.999103139013453,
+    "absolute_tolerance": 0.02,
+    "minimum_column_width": 128,
+    "repack_or_connected_character_across_column": "STOP"
+  },
+  "common_mapping": {
+    "s": "418/ceil(actual_width/8)",
+    "translation": [
+      0,
+      -348
+    ],
+    "coordinates": "Pixel centers u+0.5=s*(x+0.5)+tx; same matrix onALLsources; floor-boundary quantization at most1sourcepixel retained/declared.",
+    "purpose": "Predeclared inverse reference-canvas mapping, not per-frame pose fitting",
+    "solid_pixels_cropped_limit": 0,
+    "record_all_discarded_alpha": true,
+    "solid_alpha_min_inclusive": 128
+  },
+  "temporal_gate": "Inspect full phasecycle/alternatelegs or connected swings, loop/endpoints and absolute head/foot/root profile; camera projection shortening allowed, hidden anatomy UNKNOWN.",
+  "builder_sha256": "9399e430d900e972a34385287a36948992c4e17b74686de019684837523df2b2",
+  "N_F06_visibility": {
+    "BLADE_id15_visible_pixels": 0,
+    "GUARD_id16_visible_pixels": 0,
+    "depth_source": "sprite-pose-lab\\evidence\\experiments\\R034\\guides\\atk01\\N\\F06\\depth-ids.npz",
+    "depth_sha256": "8b13e0cbb792f7fa68a6a3ddbad207b689080d3716600d34668a706a1a059d10",
+    "not_observed_final_anatomy": true
+  }
+}

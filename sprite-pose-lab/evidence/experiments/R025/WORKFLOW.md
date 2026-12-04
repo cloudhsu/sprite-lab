@@ -15,3 +15,13 @@ S04-cast-W：原Luna1次內建回圖，raw SHA `5ec73a279beb21a86ea7683f6e48376c
 S04-cast-NE：原Luna1次內建回圖，raw SHA `4c84146a4cc515f16d605f965939c67222c969decdeae366e01a0880f10e7af8`、[1254, 1254]，精確call_id output_hint完整來源/SHA核對；保留原圖與所有9窗。6原生來源／6曝光、760ms，無逐格變換。24mode檢查／6旗標，三底已輸出，原Astra與作者覆核尚待。
 
 S04-cast-E：原Luna1次內建回圖，raw SHA `190ed8116792ebc73db76f5784604940c18e479fec1a70f8ae2f5c912c85b2a5`、[1254, 1254]，精確call_id output_hint完整來源/SHA核對；保留原圖與所有9窗。6原生來源／6曝光、760ms，無逐格變換。24mode檢查／6旗標，三底已輸出，原Astra與作者覆核尚待。
+
+S04-cast-N：原Luna1次內建回圖，raw SHA `57cac50e576f7c3224fbab424b6969a306c1fb5999099754a2720e71400524d1`、[1254, 1254]，精確call_id output_hint完整來源/SHA核對；保留原圖與所有9窗。6原生來源／6曝光、760ms，無逐格變換。24mode檢查／6旗標，三底已輸出，原Astra與作者覆核尚待。
+
+S04-cast-NW：原Luna1次內建回圖，raw SHA `7d733b08f47dd01e4ba12f8c11631c82c5593d8fb161bac727665c4ce3934717`、[1254, 1254]，精確call_id output_hint完整來源/SHA核對；保留原圖與所有9窗。6原生來源／6曝光、760ms，無逐格變換。24mode檢查／6旗標，三底已輸出，原Astra與作者覆核尚待。
+
+S04-cast-SE：原Luna1次內建回圖，raw SHA `74f4237b4d3dba89c37a380b98298be19f013386c9429bb39f26d376034c54d8`、[1254, 1254]，精確call_id output_hint完整來源/SHA核對；保留原圖與所有9窗。6原生來源／6曝光、760ms，無逐格變換。24mode檢查／0旗標，三底已輸出，原Astra與作者覆核尚待。
+
+S04-cast-SW：原Luna1次內建回圖，raw SHA `08c7504bfe7521e61ee83f48c4b79dc0847dba448ed732c4278e249d70b6d1da`、[1254, 1254]，精確call_id output_hint完整來源/SHA核對；保留原圖與所有9窗。6原生來源／6曝光、760ms，無逐格變換。24mode檢查／7旗標，三底已輸出，原Astra與作者覆核尚待。
+
+S05：2026-12-04八方向皆有6格／760ms診斷，原Astra最後SE/SW原圖、三底、APNG讀回。動作與可見手劍分工支持；SE/SW尺度差保留REVIEW，未用第三列仍有低alpha點，原警示保留。見outcome及reviews/astra-eight-views-A01.md。作者尚未驗收。

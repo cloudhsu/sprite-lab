@@ -23,3 +23,5 @@ M001/M002是首次補量測的10個已回圖呼叫；後續使用唯一時間戳
 追加（量測1.1）：工具已回傳但尚未取得原圖，仍計呼叫與已結束的工具時間，另列TOOL_RETURNED_NO_RAW_COLLECTED，不當成完成回圖。宣告來源窗、已產生固定窗匯出收據的原生格及預定曝光分列；即使版型不符不能抽格，仍保留該次呼叫、raw與時間。六項標準測試另覆蓋此兩個分母邊界。
 
 追加（量測1.2，原Astra覆核後）：只要有raw收據，便要求收據wrapper_call_id對應唯一開始與同ID返回事件，禁止回退別的唯一call；不符即拒絕刷新並保留前快照。仍在途與已返回無raw分開計數，平均旁顯示已返回samples。兩項新增標準反例：錯ID、缺匹配返回。舊17筆現場實際ID匹配未受此缺口影響；舊快照原樣保留。
+
+追加（2026-12-04，計時v2）：tools/measure_generation_timing_v2.py沿同一原UUID事件計時。某JS wrapper字面含imagegen，但前置PowerShell失敗並exit，尚未呼叫影像工具。只按原Astra核對之特定CID及input/output完整hash分類為0image，另列preimage_wrapper_failures；其他未知wrapper不自動排除。原實際call仍保留同ID起訖、派工/收存延遲包含恢復成本。v1程式原bytes保留供P009的19筆固定快照來源；新process入口使用v2，同一viewer最新投影不分頁。

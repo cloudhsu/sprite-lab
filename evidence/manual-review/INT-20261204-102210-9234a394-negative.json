@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "case_kind": "negative",
+  "status": "candidate",
+  "cloudskill_version": "7.16.10",
+  "export_time_pack_version": "7.16.10",
+  "historical_skill_version": "UNKNOWN",
+  "track_a_ref": null,
+  "checked_against_skill_version": null,
+  "runtime": "codex",
+  "origin_kind": "FIELD_DISTILLED",
+  "origin_basis": "DOCUMENTED",
+  "source_case_id": "SL-D001-03",
+  "task_summary": "[project-history] source-over 正確不保證遮擋分區正確",
+  "prompt_sanitized": "把握劍手分成劍前指腹與劍後手掌，數值重組完全一致，但畫面出現切口。請分辨公式驗證與分區真值。",
+  "expected_skills": [
+    "game-2d-art-pipeline",
+    "game-art-pipeline"
+  ],
+  "observed_skills": {
+    "skills": [],
+    "confidence": "inferred"
+  },
+  "failure_types": [
+    "validation_or_authority_boundary"
+  ],
+  "required_behaviors": [
+    "用真正重疊的控制驗證疊色公式，再獨立檢查實圖前後關係。",
+    "將前景、背景及未知區分開；不能確認的完整接觸區保留基準或共同生成。"
+  ],
+  "forbidden_behaviors": [
+    "將可見指腹核心的補集全當後掌。",
+    "因為能精確重組原件就宣告切層符合人體。"
+  ],
+  "user_correction_sanitized": null,
+  "outcome": "可見核心以外仍可能未知；前景與背景都需各自的可見或深度依據。 專案紀錄支持此有界經驗；未執行 Skill 效益或 RED/GREEN 比較。",
+  "adjacent_boundary": "已觀測完整交界時可細分；不是永遠禁止拆手與劍。",
+  "verification": {
+    "build": "NOT RUN",
+    "test": "NOT RUN",
+    "device": "NOT RUN",
+    "project_artifacts": "DOCUMENTED; not rerun during mining",
+    "skill_behavior_eval": "NOT RUN"
+  },
+  "sanitization": {
+    "status": "MANUAL_REQUIRED",
+    "raw_transcript_saved": false,
+    "replacements": [
+      "project and person identifiers removed",
+      "absolute paths and service locations omitted",
+      "source artifact references retained only in separate project-side crosswalk"
+    ],
+    "note": "No owner-managed private sensitive-term policy resolved; generalization and built-in scan do not grant a privacy PASS."
+  },
+  "review_notes": "Provisional Skill owner only; no current coverage-gap claim, no Skill patch, formal Eval, causal benefit, Inbox delivery or training approval.",
+  "candidate_id": "INT-20261204-102210-9234a394",
+  "captured_at": "2026-12-04T10:22:10+00:00"
+}

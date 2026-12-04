@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "case_kind": "positive",
+  "status": "candidate",
+  "cloudskill_version": "7.16.10",
+  "export_time_pack_version": "7.16.10",
+  "historical_skill_version": "UNKNOWN",
+  "track_a_ref": null,
+  "checked_against_skill_version": null,
+  "runtime": "codex",
+  "origin_kind": "FIELD_DISTILLED",
+  "origin_basis": "DOCUMENTED",
+  "source_case_id": "SL-D001-07",
+  "task_summary": "[project-history] 作者接受綁定檔案、項目及時間先後",
+  "prompt_sanitized": "作者認為兩張人物都可用，偏好其中一張的持劍臂，但還沒看動畫。請記錄接受並選錨點，保留原審查與未審項目。",
+  "expected_skills": [
+    "game-art-pipeline",
+    "document-governance"
+  ],
+  "observed_skills": {
+    "skills": [],
+    "confidence": "inferred"
+  },
+  "failure_types": [],
+  "required_behaviors": [
+    "將使用者回饋綁到實際檔案 hash 和明確品質項目。",
+    "以追加紀錄保留原 AI 判讀及尚未驗收範圍。"
+  ],
+  "forbidden_behaviors": [
+    "把單格人物接受當作整段動畫或八方向通過。",
+    "因後續回饋而覆寫凍結的原始審查。"
+  ],
+  "user_correction_sanitized": null,
+  "outcome": "保留歷史判讀，另記使用者接受範圍，不把局部偏好擴成方法勝出。 專案紀錄支持此有界經驗；未執行 Skill 效益或 RED/GREEN 比較。",
+  "adjacent_boundary": "明確接受整段且綁定版本的回饋可更新整段狀態；不能自行縮小使用者已明示的接受。",
+  "verification": {
+    "build": "NOT RUN",
+    "test": "NOT RUN",
+    "device": "NOT RUN",
+    "project_artifacts": "DOCUMENTED; not rerun during mining",
+    "skill_behavior_eval": "NOT RUN"
+  },
+  "sanitization": {
+    "status": "MANUAL_REQUIRED",
+    "raw_transcript_saved": false,
+    "replacements": [
+      "project and person identifiers removed",
+      "absolute paths and service locations omitted",
+      "source artifact references retained only in separate project-side crosswalk"
+    ],
+    "note": "No owner-managed private sensitive-term policy resolved; generalization and built-in scan do not grant a privacy PASS."
+  },
+  "review_notes": "Provisional Skill owner only; no current coverage-gap claim, no Skill patch, formal Eval, causal benefit, Inbox delivery or training approval.",
+  "candidate_id": "INT-20261204-102212-f023a948",
+  "captured_at": "2026-12-04T10:22:12+00:00"
+}

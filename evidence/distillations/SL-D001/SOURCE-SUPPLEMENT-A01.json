@@ -1,0 +1,24 @@
+{
+  "case_id": "SL-D001-10",
+  "source_path": "sprite-pose-lab/evidence/measurements/WRAPPER-CALL-EXCLUSIONS.json",
+  "source_sha256": "d7ae795aee4f1bfbf1116a3a4e788a1817ba81aea2164a0d2990b1b3651ba329",
+  "origin_kind": "PROJECT_SOURCE",
+  "origin_basis": "DOCUMENTED",
+  "selected_key": "call_424efd32ee6049ada0b15a5d08cb6110",
+  "selected_record": {
+    "status": "ASTRA_REVIEWED_PREIMAGE_ONLY",
+    "call_id": "call_424efd32ee6049ada0b15a5d08cb6110",
+    "job_id": "POSE-R024-DASH-SW-A01",
+    "image_calls": 0,
+    "input_sha256": "f5d67c1c014515bb21548eafaa6703c53a89c1ca9d7a123668dd8e4f923c9c64",
+    "output_sha256": "a1375e2d5cf844176f5bc87f591b92ad47d3384a69706ab2c8be4d134c5aba27",
+    "input_source": "evidence\\experiments\\R024\\attempts\\POSE-R024-DASH-SW-A01\\preimage-wrapper-A01.js",
+    "output_source": "evidence\\experiments\\R024\\attempts\\POSE-R024-DASH-SW-A01\\preimage-wrapper-result-A01.json",
+    "basis": "Wrapper loader invoked exec_command; PowerShell constrained-language .NET rejected; if nonzero branch text(image_calls:0) then exit() before image_gen line. No artifact/hint. Subsequent canonical literalwrapper is actual sole imagecall.",
+    "actual_image_wrapper_call_id": "call_a4749c07a02641faa3141c290f8b7efa",
+    "reported_image_calls": 1,
+    "reviewer": "Original Astra session read actual0preimage+1canonical imagecall; agreed SW collect/close"
+  },
+  "source_state": "WORKTREE_UNCOMMITTED",
+  "annotation": "Adds exact reviewed registry basis to40originalsourceinventory; original proposal remains AWAITING, not rewritten."
+}

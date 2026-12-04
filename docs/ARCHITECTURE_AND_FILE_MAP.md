@@ -4,6 +4,8 @@
 
 ## 主入口與權威
 
+整個 Sprite Lab 的經驗提煉統一保留於 repo 根目錄 `evidence/`，入口為 `evidence/README.md`。此處放跨 Lab 案例、去識別候選、來源 hash 與演化對照；各 Lab 原始 experiments、圖層和日誌不搬移。去識別候選、人工隱私審查、正式 Eval 與 Skill 採用分開記錄。
+
 | 資料 | 當前權威與位置 | 相依投影／更新觸發 |
 | --- | --- | --- |
 | Lab、大主題、入口 | lab-registry.json；root 維護 | LAB_GOVERNANCE.md、各 Lab 入口；組織變更時核對 |
