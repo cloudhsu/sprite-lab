@@ -1,0 +1,499 @@
+{
+  "post_id": "P012",
+  "number": 12,
+  "theme": "2D 精靈圖研究｜骨架引導整圖實驗",
+  "title": "每張能切，不代表接得起來",
+  "folder": "P012_每張能切_不代表接得起來",
+  "status": "draft",
+  "footer": "真實AI回圖／完整固定格對照｜作者尚未驗收",
+  "facebook": "【2D 精靈圖研究｜骨架引導整圖實驗】\n\n每張能切，不代表接得起來\n\n跑步動畫這輪先處理東向。前一版把八格排成一長列，靴子會跨進隔壁欄，照預定座標映射又會裁掉實色部分。Codex改成兩張、每張四格，原Luna各產一次，先把完整人物保住。\n\n這一步有改善。兩張的實際尺寸相同，八格也共用一個事先定好的映射，實色裁失和欄邊實色都為0。較低透明度的像素損失與邊緣警示照樣保留，沒有為了讓檢查過關而逐格移動人物。\n\n但Astra把八格接起來看，另一個問題出現了：第四格接第五格，頭肩和身體一起變大；第八格接回第一格，人物又縮回去。前半和後半各自有跑步姿態，放在同一圈仍接不起來。\n\n接著只重做後半。前四格原樣保留，把第一格的完整人物交給後半當尺寸與畫法參照，另補一句第五格要換腳。這次同時改了參照上下文和相位文字，只有一次新呼叫，不能拿來證明是哪一項單獨有效。\n\n新結果的兩個接點都有改善：在同一個418畫布上，髮頂落差分別由26、25像素降到12、11像素，劍也維持較一致的前下斜角。不過頭肩仍略大，回圈還看得到縮小。髮頂只是影像位置的代理，這些數字不是人體比例改善率。\n\n還有一件不能略過：第一格和第五格都像是同一側提膝，空手也同樣前擺。褲腿互相遮住，Astra無法可靠確認第五格已換成對側腳承重。八格都有跑步動勢，不代表完整左右換腳已經做到。\n\n所以這兩版都留在同一檢視頁作對照，暫不替換目前選用的移動版本。新試驗是沿用前半四格、後半新增一次回圖，再組成八曝光、680毫秒循環；不是八次生成，也不是八格都驗收了。\n\n這輪留下的方法是：切格完整、跨張尺度、步態交替，要各自檢查。下一輪得同時保住全段尺度與相位，不能靠把半張圖縮小來掩蓋問題。原圖、失敗、提示詞、參照、映射與覆核都有留存，作者尚未驗收這批動作。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜骨架引導整圖實驗】\n\n每張能切，不代表接得起來\n\nCodex把跑步八格改成兩張、原Luna每張產四格，完整靴刃保住了。Astra接起來卻發現4→5人物變大、8→1又縮回。這批仍待作者驗收。",
+    "2/3 保留前半，只新產一次後半：用第一格實際人物作比例參照，另明示第五格換腳。兩接點髮頂落差由26、25降到12、11像素，劍姿也較一致；後半仍略大。\n\n參照與一句文字一起改、只試一次，不能推單項因果或一般成功率。",
+    "3/3 第一格與第五格提膝仍太相似；褲腿重疊，無法可靠確認對側腳承重。切格完整、尺度接續、步態交替要分開檢查。\n\n沿用4格＋新回圖1次，組成8曝光／680ms循環；保留失敗對照，尚未選用或驗收。 #精靈圖"
+  ],
+  "cards": [
+    {
+      "title": "每張能切，不代表接得起來",
+      "images": [
+        {
+          "path": "evidence/experiments/R037/exports/move/E/frames/F04.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R037/exports/move/E/frames/F05.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "原兩張法／第四格",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "原兩張法／第五格",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "八格拆成兩張，各畫四格，靴子和劍終於完整；換到第五格，人物卻變大。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "真實東向跑步試驗，同一418畫布；保留缺陷，作者尚未驗收。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "先確認留下了完整人物",
+      "images": [
+        {
+          "path": "evidence/experiments/R037/exports/move/E/frames/F03.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R037/exports/move/E/frames/F04.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "前半／提膝",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "前半／跨步",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "舊八欄版固定映射會裁掉實色靴部；改四欄後，兩張的實色裁失與欄邊均為0。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "alpha至少128算此處實色。較低alpha損失與邊緣警示仍保留，0不等於動畫合格。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "回到第一格，也會突然縮回",
+      "images": [
+        {
+          "path": "evidence/experiments/R037/exports/move/E/frames/F08.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R037/exports/move/E/frames/F01.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "原兩張法／第八格",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "沿用前半／第一格",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "同一畫布髮頂由約35回到60，落差25像素。頭肩與身體也一起變小。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "沒有把後半張另縮小，也沒有逐格重新置中；這版只供失敗診斷。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "把前半實圖，交給後半作參照",
+      "images": [
+        {
+          "path": "evidence/experiments/R039/exports/move/E/frames/F04.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R039/exports/move/E/frames/F05.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "新上下文／沿用第四格",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "新上下文／新第五格",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "以第一格完整人物替換重複參照，再明示第五格換腳。4→5髮頂落差由26降到12像素。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "劍維持前下斜，頭肩仍略大。上下文與一句相位文字一起改，只試一次，不作純因果。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "另一個接點，也要獨立確認",
+      "images": [
+        {
+          "path": "evidence/experiments/R039/exports/move/E/frames/F08.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R039/exports/move/E/frames/F01.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "新上下文／第八格",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "原樣沿用／第一格",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "8→1髮頂落差由25降到11像素，劍斜向較一致；回圈時仍看得出人物縮小。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "髮頂是影像位置代理，不能拿這組數字當人體比例改善率或一般成功率。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "像在跑，還要確認有沒有換腳",
+      "images": [
+        {
+          "path": "evidence/experiments/R039/exports/move/E/frames/F01.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R039/exports/move/E/frames/F05.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "第一格／前半原圖",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "第五格／後半新圖",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "兩格提膝與空手前擺仍太相似。褲腿互相遮住，無法可靠確認已換成對側腳承重。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "新試驗只多1次回圖，沿用前半4格；8曝光、680ms診斷循環，尚未選用或驗收。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "facebook_characters": 806,
+    "threads_characters": [
+      108,
+      108,
+      102
+    ],
+    "new_image_calls_for_cards": 0
+  },
+  "assertions": [
+    {
+      "path": "evidence/experiments/R037/outcome.json",
+      "keys": [
+        "actual_model_image_calls"
+      ],
+      "value": 2
+    },
+    {
+      "path": "evidence/experiments/R039/outcome.json",
+      "keys": [
+        "actual_model_image_calls"
+      ],
+      "value": 1
+    },
+    {
+      "path": "evidence/experiments/R039/outcome.json",
+      "keys": [
+        "duration_ms"
+      ],
+      "value": 680
+    },
+    {
+      "path": "evidence/experiments/R039/outcome.json",
+      "keys": [
+        "solid_mapping_loss"
+      ],
+      "value": 0
+    },
+    {
+      "path": "evidence/experiments/R039/outcome.json",
+      "keys": [
+        "selected_for_production"
+      ],
+      "value": false
+    }
+  ],
+  "sources": [
+    {
+      "path": "evidence/experiments/R031/outcome.json",
+      "sha256": "68bd85285ea89db4a49264495255aadff136d7fc02f6f101a4836da045f0779b"
+    },
+    {
+      "path": "evidence/experiments/R037/exports/move/E/frames/F01.png",
+      "sha256": "0db22ed71393b81a94dba29dec7fe87d5f46965e59dca9acfb739875ce96b90a"
+    },
+    {
+      "path": "evidence/experiments/R037/exports/move/E/frames/F03.png",
+      "sha256": "1dc935f03dbd3bebd95bd11b309bb52bf4b46dcdc2305409a12b48641ae80457"
+    },
+    {
+      "path": "evidence/experiments/R037/exports/move/E/frames/F04.png",
+      "sha256": "b9068ec4d0cb35927864277011a831a710aabf164b32e5651773b8ac5ea42fff"
+    },
+    {
+      "path": "evidence/experiments/R037/exports/move/E/frames/F05.png",
+      "sha256": "2ad4ed66a98f996397eb0c31876832a12be3c5b245274db5f578ce97c8ff59ca"
+    },
+    {
+      "path": "evidence/experiments/R037/exports/move/E/frames/F08.png",
+      "sha256": "0e1061186e6b62a4b8d81ccac9d89bffcedcd2e647af2df6d3de3bb408d71378"
+    },
+    {
+      "path": "evidence/experiments/R037/outcome.json",
+      "sha256": "ced5e67bb969682c49419414acd000a68c450b7310ec9fdf7499b177902f5671"
+    },
+    {
+      "path": "evidence/experiments/R037/reviews/join-astra-A01.md",
+      "sha256": "8213669cf51632f98762484f20686e44d45d6d1355ea28830c1edd1e3c8a66c1"
+    },
+    {
+      "path": "evidence/experiments/R039/exports/move/E/frames/F01.png",
+      "sha256": "0db22ed71393b81a94dba29dec7fe87d5f46965e59dca9acfb739875ce96b90a"
+    },
+    {
+      "path": "evidence/experiments/R039/exports/move/E/frames/F04.png",
+      "sha256": "b9068ec4d0cb35927864277011a831a710aabf164b32e5651773b8ac5ea42fff"
+    },
+    {
+      "path": "evidence/experiments/R039/exports/move/E/frames/F05.png",
+      "sha256": "3c01c86ceebde0dc237133373a9c28153c053ca909c946015248de912bbb3e7a"
+    },
+    {
+      "path": "evidence/experiments/R039/exports/move/E/frames/F08.png",
+      "sha256": "4d9d438e4fb3ffe8d9ec46d79b8b5461264f401b095e55e1af74a382488b0ad4"
+    },
+    {
+      "path": "evidence/experiments/R039/exports/move/E/receipt.json",
+      "sha256": "ed6a40449c98b6977fe68baa3424e93753f291d0acadc4c856649be327cdcef1"
+    },
+    {
+      "path": "evidence/experiments/R039/inputs/context-delta.json",
+      "sha256": "baa5e4a3557c81e96df55343a0b22adc69f8a22c5543f9fa118101cdf50a1b21"
+    },
+    {
+      "path": "evidence/experiments/R039/outcome.json",
+      "sha256": "877904845cdbf4977d2792fe1d7d8f0bb2c5e6e9d593f04fc848b27d68c3e75a"
+    },
+    {
+      "path": "evidence/experiments/R039/reviews/join-astra-A01.md",
+      "sha256": "afac0713e5b3034f7a02e3d18765d2e65dd04b5b3b439573a4e76e0e02d78f54"
+    },
+    {
+      "path": "evidence/publications/POSE-MOTION-P012/build.py",
+      "sha256": "4c09abc32230112fcc597dc9c14b8022e82a6e1f3aab127e5fef3c1dfa59eb19"
+    },
+    {
+      "path": "evidence/publications/POSE-MOTION-P012/create_story.py",
+      "sha256": "c5fa3bd51948d582bfa50ffb6b32c0df42ed4bdb0601dcdd98080c10009daf59"
+    },
+    {
+      "path": "evidence/publications/POSE-R001-P001/build.py",
+      "sha256": "3ffec0c5d6f02dd2371b758854c92dc27ef5733320bc2ba6b573056239e5f5b1"
+    },
+    {
+      "path": "evidence/publications/POSE-R003-P002/build_v2.py",
+      "sha256": "a9d441643fd1c6c8f49454b7a050c65013de734eb70f2a257858533ca0dda24a"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "POSE-R038-RELOCATED-RECOVERY",
+  "status": "BOUNDED_PRODUCTION_TRIAL",
+  "actions": [
+    "hurt"
+  ],
+  "directions": [
+    "E"
+  ],
+  "jobs": [
+    "POSE-R038-HURT-E-A01"
+  ],
+  "budget": {
+    "total_image_calls": 1,
+    "per_job": 1,
+    "automatic_retry": 0,
+    "repair_calls": 0
+  },
+  "source_job": "POSE-R026-HURT-E-A01",
+  "quota_transfer": "One unused image call from proven preimage failure; old and new jobs never simultaneously allowed.",
+  "fixed": [
+    "Authored prompt bytes",
+    "Ordered reference image bytes",
+    "Image tool and original Luna session",
+    "Native grid, timing and QC"
+  ],
+  "changed": [
+    "Round/job/destination",
+    "Reference filesystem locators only"
+  ],
+  "stops": [
+    "Any loader/tool failure: record and stop without retry",
+    "Unclear actual image count or artifact identity: stop",
+    "Confirmed hand transfer, facing flip, broken joint or connected cell crossing: no expansion"
+  ],
+  "backing_image_model": "UNKNOWN",
+  "requested_role_model": "gpt-6-luna",
+  "original_session": "01a1ec7e-b958-7c41-a61c-63f19eba1669"
+}

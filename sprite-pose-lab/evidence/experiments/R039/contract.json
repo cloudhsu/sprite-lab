@@ -1,0 +1,55 @@
+{
+  "id": "POSE-R039-FOUR-COLUMN-TRIAL",
+  "status": "BOUNDED_PRODUCTION_TRIAL",
+  "actions": [
+    "move"
+  ],
+  "directions": [
+    "E"
+  ],
+  "jobs": [
+    "POSE-R039-MOVE-E-PART2-A01"
+  ],
+  "budget": {
+    "total_image_calls": 1,
+    "per_job": 1,
+    "automatic_retry": 0,
+    "repair_calls": 0
+  },
+  "fixed": [
+    "MOTION002 full3D world phases and common418camera/root",
+    "R031identity and retainedPART1raw/transform unchanged",
+    "Same original Luna tool/session"
+  ],
+  "changed": [
+    "Rendered target from retained PART1F01 plus explicitpose-role sentence; oneinput-contextcandidate, not purecausalAB"
+  ],
+  "return_gate": {
+    "aspect": 2.996415770609319,
+    "absolute_tolerance": 0.02,
+    "minimum_column_width": 256
+  },
+  "native_source_policy": "floor(i*W/4) fullheight columns, exactRGBA reconstruction, transparent right padding toceil(W/4) only",
+  "mapping": {
+    "scale": "418/ceil(actual_width/4)",
+    "translation": [
+      0,
+      -70
+    ],
+    "pixel_center_rule": "u+0.5=s*(x+0.5); v+0.5=s*(y+0.5)-70",
+    "same_matrix_all8": true
+  },
+  "stops": [
+    "PART1 any confirmed solid crosscolumn, solid mapping loss, facingflip, hand transfer or broken joint: STOP before PART2",
+    "Tool/loader failure: record and stop,0retry",
+    "PART2 actual dimensions/matrix differ: retain sources, no assembledclip",
+    "PART1/2 joinF04→F05 and loopF08→F01 must be visually reviewed; no independent chunk/frame fitting"
+  ],
+  "part_gate": "Zero alpha>=128 mapping loss and columnedge pixels; record every lower-alpha loss; AI review required beforePART2",
+  "assembly_policy": "Keep both originalraws and8nativecolumns. Only after pairgate combine8derived418frames,85ms each680msloop; joinedrawpreview labeled derived, never called one original image.",
+  "processor_snapshot_sha256": "f0fbae37c6a8991aca7d67adb9e518c540f9f8f3fe88cb19fc8870c99b6c89e6",
+  "core_snapshot_sha256": "2d24babd2a90e81b5c50bd1c962813201ca099473d890a3ba5d3a84a2f013842",
+  "requested_role_model": "gpt-6-luna",
+  "backing_image_model": "UNKNOWN",
+  "original_session": "01a1ec7e-b958-7c41-a61c-63f19eba1669"
+}

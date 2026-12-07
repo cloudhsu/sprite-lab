@@ -1,0 +1,59 @@
+{
+  "native_sources": 8,
+  "exposure_count": 8,
+  "duration_ms": 680,
+  "playback": "loop",
+  "shared_matrix": {
+    "scale": 0.7697974217311234,
+    "translation": [
+      0,
+      -70
+    ]
+  },
+  "solid_mapping_loss": 0,
+  "all_nonzero_mapping_loss": 3179,
+  "mapping_loss_max_alpha": 1,
+  "checker_invocations": 32,
+  "flagged_invocations": 8,
+  "animation_sha256": "aade5c45d6581982c466ab392e0ed4108e5e0849262714a9368662bd8b0d36e4",
+  "actual_model_image_calls": 1,
+  "source_model_image_calls": 2,
+  "id": "POSE-R039-OUTCOME",
+  "status": "IMPROVED_JOIN_BUT_SCALE_AND_SUPPORT_UNRESOLVED",
+  "new_raw_atlases": 1,
+  "borrowed_raw_atlases": 1,
+  "new_candidate_cells": 4,
+  "borrowed_native_sources": 4,
+  "extracted_native_frames": 8,
+  "automatic_retries": 0,
+  "source_hashes": [
+    "06362a932161760b8ad2d28c62273e86730ec396b09eef81a2625ce05c50385a",
+    "91c4c67082c22321845d3fe15cf3aca000b389f4a18a2f4aff51e07b0d0b1088"
+  ],
+  "selected_for_production": false,
+  "comparison": {
+    "F04_to_F05": {
+      "old_hair_top_delta_px": 26,
+      "new_hair_top_delta_px": 12
+    },
+    "F08_to_F01": {
+      "old_hair_top_delta_px": 25,
+      "new_hair_top_delta_px": 11
+    },
+    "metric_limit": "Visible alpha>=128 hair-top proxy on same418canvas, not biological scale or success percentage."
+  },
+  "known_defects": [
+    "F04toF05 hairtop60to48 (old60to34); headshoulders stilllarger,bootslower; newblade remains obliqueforwarddown",
+    "F08toF01 hairtop49to60 (old35to60); reverse shrinkstillvisible, blade slantnowconsistent",
+    "F01andF05 similar raisedleg/forwardemptyarm; oppositeanatomicalsupport UNKNOWN",
+    "Both joins improved relativeR037 but not accepted orgeneralcausalproof",
+    "First4RGBA equalR037;8exactAPNG exposures85mseach680loop;zero solidclipping/edges;8totalfringe flags"
+  ],
+  "causal_limit": "One compound rendered-context plus phase-text trial; firsthalf shared with control, not independentreplicate.",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  },
+  "backing_image_model": "UNKNOWN",
+  "next": "Stop same split-half recipe expansion. Separate remaining cross-sheet scale from copied leg-support context; new whole-cycle layout/phase-specific context requires own preflight."
+}

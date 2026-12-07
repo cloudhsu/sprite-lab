@@ -1,0 +1,11 @@
+{
+  "status": "FAILED_TEST_REVISION_RENAMED_INPUT_ID",
+  "exit_code": 1,
+  "reason": "A02/A03 creation used an overbroad revision-name string replace and changed source job IDs from A01 to A02/A03. Original jobs never changed. A04 renames only three output filenames and preserves all source IDs.",
+  "amends": [
+    "browser-check-A01-failure.json",
+    "browser-check-A02-failure.json"
+  ],
+  "previous_diagnoses_limit": "ExactID and asynchronous readiness guards remain useful, but prior single-cause assumptions were unproven. A02/A03 sourceID drift is now directly observed.",
+  "image_calls": 0
+}

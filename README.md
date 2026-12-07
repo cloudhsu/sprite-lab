@@ -14,12 +14,12 @@
 | 關鍵幀影片轉精靈圖 | [video](sprite-video-lab/00_START_HERE.md) | [video 日誌](sprite-video-lab/devlogs/index.html) |
 | 方法比較 | [comparisons](comparisons/00_START_HERE.md) | [比較日誌](comparisons/devlogs/index.html) |
 
-各系列日誌網頁可直接用瀏覽器開啟，篇數與草稿／發布狀態由各系列閱讀頁及 series.json 取得。pose 已開始 R001：同一 SE/F05 的骨架／骨架加體積參考，各生成一張完整人物；結果與限制見該 Lab，不等於人物驗收或動畫完成。anatomy、video 和 CMP001 目前只有初始結構，尚未執行新生成或方法驗證；video 沒有影片或 sprite 產物。共用輸入見 [shared](shared/README.md)。
+各系列日誌網頁可直接用瀏覽器開啟，篇數與草稿／發布狀態由各系列閱讀頁及 series.json 取得。pose 正在製作八動作八方向；2026-12-07補齊受擊東向，受擊已有八向診斷動畫。跑步四欄兩圖試驗保住完整靴刃，但跨來源接點仍須核人物尺度及步態，見 [MOTION-004](sprite-pose-lab/evidence/production/MOTION-004-20261207/WORKFLOW.md)。可選診斷槽包含已知失敗，不能當作合格動畫數；64段尚未完成，作者尚未驗收新批次。anatomy、video 和 CMP001 尚未執行獨立方法驗證；video 沒有影片或 sprite 產物。共用輸入見 [shared](shared/README.md)。
 
 - [專案入口與目前狀態](sprite-layer-lab/00_START_HERE.md)
 - [實驗方法](sprite-layer-lab/METHOD.md)、[文件與證據治理](sprite-layer-lab/GOVERNANCE.md)
 - [實驗歷史](sprite-layer-lab/evidence/experiments/)、[後續補充與更正](sprite-layer-lab/evidence/amendments/)
-- [Facebook／Threads 日誌預覽](sprite-layer-lab/devlogs/index.html)：每個主題一份 TXT、六張 PNG。[發布紀錄](sprite-layer-lab/devlogs/發布紀錄.md)：01～06 的 Facebook、Threads 均已發布；其餘狀態依現行投影，不記錄發布時間與貼文連結。全部本機素材採統一系列主題，與線上貼文修訂分開。
+- [Facebook／Threads 日誌預覽](sprite-layer-lab/devlogs/index.html)：每個主題一份 TXT、六張 PNG。[發布紀錄](sprite-layer-lab/devlogs/發布紀錄.md)依使用者確認投影，不記錄發布時間與貼文連結。全部本機素材採統一系列主題，與線上貼文修訂分開。
 - [後續研究與日誌規劃](docs/後續研究與日誌規劃.md)：分層效益、檢查漏報、遊戲尺寸、動作擴充，以及現有素材可寫的題目。
 - [Git 納管與目錄更名紀錄](docs/repository-management.md)
 
@@ -27,6 +27,6 @@
 
 在 `sprite-video-lab` 內執行 `python serve_viewer.py`，開啟 <http://127.0.0.1:8766/viewer/> 查看關鍵幀、影片與抽幀研究流程；目前顯示初始化與未開始階段，尚無可播放成果。兩個服務各自只暴露自己的 Lab。
 
-在 `sprite-pose-lab` 內執行 `python serve_viewer.py`，開啟 <http://127.0.0.1:8767/viewer/> 切換 R001 兩組的姿勢參考、原生完整人物、底色與骨架畫布對照。P 系列日誌使用自己的同一份閱讀頁。layer 研究目前依使用者要求暫緩，入口的後續規劃保留。
+在 `sprite-pose-lab` 內執行 `python serve_viewer.py`，開啟 <http://127.0.0.1:8767/viewer/> 切換動作、版本、八方向、原生格、來源圖集、底稿與動畫，亦可查看實際產圖次數與工具耗時。P 系列日誌使用自己的同一份閱讀頁。layer 研究目前依使用者要求暫緩，入口的後續規劃保留。
 
 本倉庫保存正式實驗資料與日誌；瀏覽器快取、執行中的 PID／連線狀態與 Python 快取不納管。歷史記錄內的舊絕對路徑保留為當時的事實，未批次取代。封存與技術檢查通過不代表角色美術或整段動畫已獲使用者驗收。

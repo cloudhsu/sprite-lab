@@ -1,9 +1,11 @@
 # 2D 精靈圖研究｜骨架引導整圖實驗
 
-文件 ID：POSE-ENTRY-001｜版本 0.11｜2026-12-03｜狀態 全動作製作中／八向idle與NW連段｜分類：內部研究｜維護 root｜美術接受：使用者。
+文件 ID：POSE-ENTRY-001｜版本 0.12｜2026-12-07｜狀態 全動作製作中／受擊八向與跑步接續試驗｜分類：內部研究｜維護 root｜美術接受：使用者。
 
 
-最新：[八向呼吸待機](http://127.0.0.1:8767/viewer/#action=idle&version=ATLAS-IDLE-D001&direction=NW&frame=F01) · [NW三段連續診斷](http://127.0.0.1:8767/viewer/#action=atk03&version=COMBO-ATK123-C030&direction=NW&frame=F01) · [產圖數量與耗時](http://127.0.0.1:8767/viewer/?timing=1) · [逐步流程](evidence/production/MOTION-002-20261203/WORKFLOW.md)。P007–009各六圖／一TXT、本機草稿。64段尚未完成，缺陷及作者尚未驗收分列。下文保留各階段歷史。
+最新：[受擊八向／新增東向](http://127.0.0.1:8767/viewer/#action=hurt&version=ATLAS-HURT-P038&direction=E&frame=F01) · [跑步兩來源接續失敗對照](http://127.0.0.1:8767/viewer/#action=move&version=ATLAS-MOVE-P037&direction=E&frame=F05) · [八向呼吸待機](http://127.0.0.1:8767/viewer/#action=idle&version=ATLAS-IDLE-D001&direction=NW&frame=F01) · [NW三段連續診斷](http://127.0.0.1:8767/viewer/#action=atk03&version=COMBO-ATK123-C030&direction=NW&frame=F01) · [產圖數量與耗時](http://127.0.0.1:8767/viewer/?timing=1) · [本輪逐步流程](evidence/production/MOTION-004-20261207/WORKFLOW.md)。
+
+目前44/64槽有選用診斷來源，其中包含舊move/E、W失敗預覽，不是44段合格動畫。idle、atk01、dash、cast、hurt各八向，atk02/03各NW，move兩向歷史預覽；剩餘move六向與atk02/03各七向尚待製作，atk01/N遮擋、接段及定位亦待改善。R037完整八格只供失敗診斷，沒有替換move/E；[R039新上下文對照](http://127.0.0.1:8767/viewer/#action=move&version=ATLAS-MOVE-P039&direction=E&frame=F05)兩接點髮頂落差26/25降到12/11px，但後半仍略大、換腳UNKNOWN，未選用。P011受擊、P012跑步日誌各具一TXT＋六PNG，草稿未發布；64段尚未完成，新圖與動畫作者尚未驗收。下文保留各階段歷史。
 前一階段的 [R011可見狀態修正候選](evidence/experiments/R011/00_README.md)：原Astra分別三底確認原生W/F01與原生F08近側手空著、低刃分離，舊近手接柄錯誤消失；遠握仍未知；作者後續對此展示候選回饋「大致上看起來沒問題」，未逐格列接受項目，見[追加回饋](evidence/amendments/OWNER-R011-EXPAND-20261202/feedback.json)。檢視器選ATLAS-W-P011，可對歷史ATLAS-W-A010同格左右看，原生F08／播放copyF01分列。21px靴底影像變化與alpha殘留另記，不宣稱整段美術已過。
 
 前輪 [R010身份參照對照](evidence/experiments/R010/00_README.md)兩圖仍換手且頭版改了服裝／劍；[R009去隱藏線對照](evidence/experiments/R009/00_README.md)也未修好。所有原圖保留，原八向ATLAS-V002不覆寫，P006將兩個R010 call與一個R011修復共3call／24相關格分開計。

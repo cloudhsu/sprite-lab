@@ -1,0 +1,70 @@
+"""R037: four equal columns per image, retained global phase IDs and shared inverse."""
+from pathlib import Path
+import argparse,json,shutil
+from PIL import Image
+import motion_production as p
+from prepare_padded_strip import IDENTITY,VIEWS
+
+def prepare(round_id,direction):
+    base=p.APP/'evidence/experiments'/round_id
+    if base.exists():raise ValueError('Retain existing experiment')
+    base.mkdir(parents=True);inp=base/'inputs';inp.mkdir()
+    source=p.APP/'evidence/experiments/R031';catalog=p.read(source/'inputs/motion-catalog.json');motion=catalog['actions']['move']
+    for name in ['identity.png','motion-catalog.json','exporter.py','envelope.json','producer.py']:
+        shutil.copyfile(source/'inputs'/name,inp/name)
+    anchor_source=source/'inputs'/f'{direction}-first-anchor.png';anchor=inp/f'{direction}-first-anchor.png';shutil.copyfile(anchor_source,anchor)
+    for name,src in [('padded-core.py',p.APP/'tools/process_padded_strip.py'),('processor.py',p.APP/'tools/process_chunked_strip.py'),('builder.py',Path(__file__))]:shutil.copyfile(src,inp/name)
+    rows=[{'source':str(anchor_source),'destination':str(anchor),'sha256':p.sha(anchor)}]
+    for i in range(8):
+        src=p.PRODUCTION/f'guides/move/{direction}/F{i+1:02}';dest=base/f'guides/move/{direction}/F{i+1:02}';shutil.copytree(src,dest)
+        world=p.PRODUCTION/f'world/move/F{i+1:02}.json';target=inp/f'world/move/F{i+1:02}.json';target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(world,target)
+        rows.append({'source':str(world),'destination':str(target),'sha256':p.sha(target)})
+    width,height,cell,top=1672,558,418,70;jobs=[]
+    for part,indices in [('PART1',list(range(4))),('PART2',list(range(4,8)))]:
+        folder=base/f'guides/move/{direction}/{part}';folder.mkdir();target=Image.new('RGBA',(width,height));guide=Image.new('RGBA',(width,height))
+        with Image.open(anchor)as image:
+            if image.size!=(418,418):raise ValueError('Full418anchor required')
+            for local,global_i in enumerate(indices):
+                target.paste(image,(local*cell,top))
+                with Image.open(base/f'guides/move/{direction}/F{global_i+1:02}/volume.png')as pose:guide.paste(pose,(local*cell,top))
+        target.save(folder/'target.png');guide.save(folder/'motion.png')
+        job_id=f'POSE-{round_id}-MOVE-{direction}-{part}-A01';job=base/'attempts'/job_id;job.mkdir(parents=True)
+        prompt=f'''Anatomical RIGHT keeps ONE straight silver sword; anatomical LEFT is EMPTY. {IDENTITY}
+Create ONE transparent RGBA character sheet requested1672x558, approximately3:1. EXACTLY FOUR equal-width FULL-HEIGHT COLUMNS in one horizontal row. One complete character per column, no other figures or rows. No text or grid.
+CAMERA: {direction}, orthographic pitch30. {VIEWS[direction]}. Retain direction, character proportions and handedness; no mirroring.
+REFERENCE1 identity/rendering only. REFERENCE2 full418canvas rendered character repeated in4columns: absolute SIZE/root, costume and transparent margins. REFERENCE3 the retained3D movement phases in the SAME columns. Change limbs/torso to the3D action; do not copy4standing poses. Full arm/hand/sword lengths exist, but draw only visible depth-tested surfaces. A hidden far grip stays hidden; never transfer the sword to the near empty hand.
+Layout: logical column width418, fullheight558. The original418x418 pose/target canvas is at x=local_column_index*418,y70, with70transparent pixels above/below. Preserve its absolute scale and placement. No per-column zoom, bounding-box fitting, recentering, head-top or boot-bottom alignment.
+ACTION: in-place RUN, world travel owned by runtime. This image is {part} of ONE8phase cycle, GLOBAL frames {indices[0]+1} through {indices[-1]+1}; do not restart the cycle. Left/right foot support alternate, with opposite-arm rhythm, push-off, swing and landing. Frame1 LEFT contact, frame5 RIGHT contact. Follow each actual3D phase.
+'''+ '\n'.join(f'LOCAL COLUMN{k+1} = GLOBAL F{i+1:02}: {motion["phases"][i]}. RIGHT sword, LEFT empty.'for k,i in enumerate(indices))+'''
+Every complete boot, arm, head and visible blade tip must remain INSIDE its own column and original418pose canvas with clear transparent margins. No crossing into adjacent figures. Outside character alpha0: no paper, checkerboard, ground, shadow, matte, panels, separators, particles, trails, effects or3D rendering. One raw PNG, no cleaned version or alternates.'''
+        refs=[inp/'identity.png',folder/'target.png',folder/'motion.png'];packet={'prompt':prompt,'transparent_background':True,'referenced_image_paths':[str(r)for r in refs]}
+        inputs={'job_id':job_id,'round':round_id,'action':'move','direction':direction,'part':part,'layout':'CHUNKED_EQUAL_COLUMNS',
+            'grid':[4,1],'requested_canvas':[width,height],'padding':{'top':top,'bottom':top},'source_frame_indices':indices,
+            'source_cells':4,'selected_sources':list(range(4)),'timing_ms':[motion['times'][i]for i in indices],'loop':False,
+            'full_source_cells':8,'full_timings_ms':motion['times'],'full_selected_sources':motion['selected_sources'],
+            'references':[{'path':str(r),'sha256':p.sha(r)}for r in refs],'output_path':str(job/'raw.png')}
+        p.put(job/'inputs.json',inputs);p.put(job/'prompt.txt',prompt+'\n');p.put(job/'tool-packet.json',packet)
+        p.put(job/'function-call.js','// @exec: {"yield_time_ms":120000,"max_output_tokens":1000}\nconst packet='+json.dumps(packet,ensure_ascii=False)+';\nconst result=await tools.image_gen__imagegen(packet);\ntext({job_id:'+json.dumps(job_id)+',output_hint:result.output_hint,image_calls:1});\ngeneratedImage(result);\n');jobs.append(job_id)
+    p.put(inp/'source-index.json',{'sources':rows,'prior_failures':'R031 E 8columns clipped6429solidpixels and crossed boots; not used as image reference'})
+    p.put(base/'contract.json',{'id':f'POSE-{round_id}-FOUR-COLUMN-TRIAL','status':'BOUNDED_PRODUCTION_TRIAL','actions':['move'],'directions':[direction],
+        'jobs':jobs,'budget':{'total_image_calls':2,'per_job':1,'automatic_retry':0,'repair_calls':0},
+        'fixed':['MOTION002 full3D world phases and common418camera/root','R031 same identity and full rendered anchor','Same original Luna tool/session'],
+        'changed':['8columns→4columns per image','Padding348/349→70/70','Two image contexts with explicit global phases; no singlefactor causal claim'],
+        'return_gate':{'aspect':width/height,'absolute_tolerance':0.02,'minimum_column_width':256},
+        'native_source_policy':'floor(i*W/4) fullheight columns, exactRGBA reconstruction, transparent right padding toceil(W/4) only',
+        'mapping':{'scale':'418/ceil(actual_width/4)','translation':[0,-70],'pixel_center_rule':'u+0.5=s*(x+0.5); v+0.5=s*(y+0.5)-70','same_matrix_all8':True},
+        'stops':['PART1 any confirmed solid crosscolumn, solid mapping loss, facingflip, hand transfer or broken joint: STOP before PART2',
+                 'Tool/loader failure: record and stop,0retry','PART2 actual dimensions/matrix differ: retain sources, no assembledclip',
+                 'PART1/2 joinF04→F05 and loopF08→F01 must be visually reviewed; no independent chunk/frame fitting'],
+        'part_gate':'Zero alpha>=128 mapping loss and columnedge pixels; record every lower-alpha loss; AI review required beforePART2',
+        'assembly_policy':'Keep both originalraws and8nativecolumns. Only after pairgate combine8derived418frames,85ms each680msloop; joinedrawpreview labeled derived, never called one original image.',
+        'processor_snapshot_sha256':p.sha(inp/'processor.py'),'core_snapshot_sha256':p.sha(inp/'padded-core.py'),
+        'requested_role_model':'gpt-6-luna','backing_image_model':'UNKNOWN','original_session':p.SESSION})
+    p.put(base/'WORKFLOW.md',f'# {round_id}：四欄兩張跑步小試\n\n2026-12-07｜root整合、原Luna產圖、原Astra唯讀覆核；作者尚未驗收。\n\nS01：R031 E的8全高欄會裁腳且後靴跨欄，停止擴向。本輪保留原3D／相機與人物參照，改每張4欄、兩張明列global F01–04與F05–08。版型／留白／上下文同時改，不當單因素因果。\n\nS02：兩張共用原418座標與同一事前映射，保留完整原圖與欄；首張不合格不產第二張。預先鎖定零實色排出／跨欄、兩張尺寸相同、接點及循環審查。\n\nS03：新prompt／有序refs／hash、欄窗、來源世界姿勢與processor/core快照已保存。精確預審前0call；先只准PART1，PART2另需首張結果覆核。\n')
+    files=sorted(f for f in base.rglob('*')if f.is_file()and f.name!='WORKFLOW.md')
+    p.put(base/'contracts/candidate-v1.json',{'status':'AWAITING_ORIGINAL_ASTRA','jobs':jobs,'budget':p.read(base/'contract.json')['budget'],
+        'bound_files':[{'path':f.relative_to(p.ROOT).as_posix(),'sha256':p.sha(f)}for f in files]})
+    print(json.dumps({'round':round_id,'candidate_sha256':p.sha(base/'contracts/candidate-v1.json'),'bound_files':len(files),'jobs':jobs,'image_calls':0}))
+
+if __name__=='__main__':
+    a=argparse.ArgumentParser();a.add_argument('--round',required=True);a.add_argument('--direction',required=True);v=a.parse_args();prepare(v.round,v.direction)

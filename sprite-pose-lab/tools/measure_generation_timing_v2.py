@@ -17,6 +17,15 @@ parse=lambda s:datetime.fromisoformat(s.replace('Z','+00:00'))
 def summarize(values):
     return {'samples':len(values),'total_s':sum(values),'min_s':min(values),'median_s':statistics.median(values),'max_s':max(values),'mean_s':statistics.mean(values)}if values else{'samples':0}
 
+def recovered_preimage_jobs(jobs):
+    """A new named raw may consume the budget while the old claim stays at zero."""
+    recovered={}
+    for job_id,data in jobs.items():
+        original=data['inputs'].get('source_preimage_job')
+        if original and data['meta']:
+            recovered.setdefault(original,[]).append(job_id)
+    return recovered
+
 
 def measure(snapshot):
     jobs={}
@@ -43,7 +52,7 @@ def measure(snapshot):
         if excluded_wrapper(cid,c['input'],raw_outputs.get(cid,{}),APP):
             excluded.append({'call_id':cid,'job_id':c['job_id'],'started_at':c['started_at'],'returned_at':outputs.get(cid,{}).get('returned_at'),'image_calls':0,'classification':'ASTRA_REVIEWED_HASH_BOUND_PREIMAGE_FAILURE'})
             del calls[cid]
-    rows=[]
+    rows=[];recoveries=recovered_preimage_jobs(jobs)
     for job_id,data in jobs.items():
         observed=[(cid,c)for cid,c in calls.items()if c['job_id']==job_id]
         meta=data['meta'];match=next(((cid,c)for cid,c in observed if meta and cid==meta.get('wrapper_call_id')),None)
@@ -64,6 +73,9 @@ def measure(snapshot):
             row['state']='PREIMAGE_FAILED_NO_IMAGE_CALL'
             row['preimage_failure_call_ids']=[e['call_id']for e in preimage_only]
             row['recovery_status']='NOT_DISPATCHED_UNCONSUMED_IMAGE_BUDGET'
+            if job_id in recoveries:
+                row['recovery_status']='RECOVERED_BY_NEW_NAMED_JOB'
+                row['recovery_jobs']=recoveries[job_id]
         exported=data['job'].parents[1]/'exports'/data['inputs']['action']/data['inputs']['direction']/'receipt.json'
         row['export_receipt_present']=exported.is_file()
         row['exported_native_cells']=data['inputs']['source_cells']if exported.is_file()else 0

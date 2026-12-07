@@ -1,0 +1,8 @@
+{
+  "thread_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "prompt": "Run JS verbatim ONCE in functions.exec; no extra tools/edits/retries:\n// @exec: {\"yield_time_ms\":120000,\"max_output_tokens\":8000}\nconst r=await tools.exec_command({\"cmd\": \"python -X utf8 -c 'import pathlib,hashlib,json,sys;b=pathlib.Path(sys.argv[1]).read_bytes();print(json.dumps([hashlib.sha256(b).hexdigest(),json.loads(b.decode(\\\"utf-8\\\"))],ensure_ascii=False))' 'D:\\\\Cloud\\\\sprite-lab\\\\sprite-pose-lab\\\\evidence\\\\experiments\\\\R037\\\\attempts\\\\POSE-R037-MOVE-E-PART2-A01\\\\tool-packet.json'\", \"max_output_tokens\": 9000});if(r.exit_code!==0){text({image_calls:0,stage:\"PREIMAGE_LOAD_FAILED\"});exit();}const a=JSON.parse(r.output);if(a[0]!==\"b4d0f2eb2ca5d78f5b130756dfb5913b3fe7d88d221d928ccd3b5eed15220430\"){text({image_calls:0,stage:\"PREIMAGE_LOAD_FAILED\"});exit();}const packet=a[1];const result=await tools.image_gen__imagegen(packet);text({job_id:\"POSE-R037-MOVE-E-PART2-A01\",actual_tool_packet:packet,output_hint:result.output_hint,image_calls:1});generatedImage(result);",
+  "wrapper_sha256": "35c7eed94a21ee797611dc7a07b9f97b06df8f5c9c8c50c887f9b6eeef0b98f4",
+  "preflight_sha256": "9766993a366f3a324f5b2b2e7a12d926744794279e3c0f17a7005b28e3d35acf",
+  "transport_adapter_sha256": "278b5a470bba5cd09a29ff468be4439a9c77e54820c511f3dd3c22997bb0330a",
+  "old_packet_unchanged": true
+}

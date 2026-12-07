@@ -22,6 +22,11 @@ def save(path,value,replace=False):
     path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
     with path.open('w'if replace else'x',encoding='utf-8')as stream:json.dump(value,stream,ensure_ascii=False,indent=2);stream.write('\n')
 
+def art_binding(clip):
+    if not clip:return None
+    return {'atlas':clip.get('atlas_sha256'),'sources':[x.get('sha256')for x in clip.get('source_atlases',[])],
+            'frames':[(x['id'],x.get('sha256'),x.get('native_sha256'),x.get('duration_ms'))for x in clip.get('frames',[])]}
+
 
 def process(round_id,job_id):
     base=APP/'evidence/experiments'/round_id;job=base/'attempts'/job_id
@@ -75,13 +80,15 @@ def process(round_id,job_id):
     print(json.dumps({'processed':job_id,'native_cells':n,'exposures':len(recipe['exposures']),'qc_flags':findings['flagged_invocations'],'version':f'ATLAS-{action.upper()}-P{base.name[1:]}'}))
 
 
-def publish(base,job,out,inputs,meta,findings):
+def publish(base,job,out,inputs,meta,findings,artifacts=None):
+    artifacts=artifacts or{}
     action=inputs['action'];direction=inputs['direction'];vid=f'ATLAS-{action.upper()}-P{base.name[1:]}'
     catalog=read(APP/'viewer/catalog.json');versions=catalog['sequences'];version=next((s for s in versions if s['id']==vid),None)
     if version is None:
         earlier=[s for s in versions if s.get('action')==action and not s['id'].startswith('COMBO-')]
         version={'id':vid,'kind':'sequence','action':action,'directions':dict(earlier[-1]['directions'])if earlier else{},'status':'新動作人物已產製，作者尚未驗收。','summary':[]}
         versions.append(version)
+    previous_direction=version['directions'].get(direction)
     rel=lambda p:'../'+p.relative_to(APP).as_posix()
     motion=read(base/'inputs/motion-catalog.json')['actions'][action];frames=[]
     for i,(source,time)in enumerate(zip(inputs['selected_sources'],inputs['timing_ms'])):
@@ -89,25 +96,38 @@ def publish(base,job,out,inputs,meta,findings):
         frames.append({**reference_fields(action,direction,source),'id':f'F{i+1:02}','label':motion['phases'][source]+('（吐氣過渡重用B）'if action=='idle'and i==3 else''),
                        'duration_ms':time,'raw':rel(frame),'sha256':sha(frame),'native_raw':rel(src),'native_sha256':sha(src),
                        'native_source':f'F{source+1:02}','guide':rel(out/f'native-cells/F{source+1:02}-guide.png'),
-                       'note':f'新{action}候選；作者尚未驗收。來源原生F{source+1:02}；沒有重畫或逐格置中。'})
+                       'note':f'新{action}候選；作者尚未驗收。來源原生F{source+1:02}；沒有重畫或逐格置中。',
+                       **artifacts.get('frames',{}).get(f'F{i+1:02}',{})})
     version['directions'][direction]={'scope':f'{action}：{inputs["source_cells"]}原生來源／{len(frames)}曝光，{sum(inputs["timing_ms"])}ms；'+('呼吸／步態循環。'if inputs['loop']else'單次。')+'作者尚未驗收。',
-        'loop':inputs['loop'],'frames':frames,'source_round':base.name,'raw_atlas':rel(job/'raw.png'),'atlas_sha256':meta['raw_sha256'],'guide_atlas':rel(base/f'guides/{action}/{direction}/volume-atlas.png'),
+        'loop':inputs['loop'],'frames':frames,'source_round':base.name,'raw_atlas':rel(artifacts.get('atlas_path',job/'raw.png')),'atlas_sha256':artifacts.get('atlas_sha256',meta['raw_sha256']),'guide_atlas':rel(artifacts.get('guide_atlas_path',base/f'guides/{action}/{direction}/volume-atlas.png')),
         'extraction':str((out/'receipt.json').relative_to(APP)),'animation':rel(out/'animation.png')}
+    for key in ['atlas_note','source_atlases','atlas_kind']:
+        if key in artifacts:version['directions'][direction][key]=artifacts[key]
+    same_art=art_binding(previous_direction)==art_binding(version['directions'][direction])
+    if same_art and previous_direction.get('reference_correction'):
+        version['directions'][direction]['reference_correction']=previous_direction['reference_correction']
+        old_frames={x['id']:x for x in previous_direction['frames']}
+        for frame in frames:
+            for key in ['guide','native_guide']:frame[key]=old_frames[frame['id']][key]
     version['status']=f'{action}目前{len(version["directions"])}/8向有新人物與動畫；程式檢查不等於AI／作者接受。'
-    version['summary']=[['方向覆蓋',f'{len(version["directions"])}/8'],['來源','各方向完整原始圖集、全部9窗、timeline與三底檢查保留'],['品質','程式旗標、AI判讀及作者接受分開；作者尚未驗收']]
+    version['summary']=[['方向覆蓋',f'{len(version["directions"])}/8'],['來源',artifacts.get('source_summary','各方向完整原始圖集、全部9窗、timeline與三底檢查保留')],['品質','程式旗標、AI判讀及作者接受分開；作者尚未驗收']]
     save(APP/'viewer/catalog.json',catalog,True)
     qa=read(APP/'viewer/qa-findings.json');previous=[s for s in versions if s.get('action')==action and s['id']!=vid];inherited=qa['versions'].get(previous[-1]['id'],{}).get('directions',{})if previous else{}
     entry=qa['versions'].setdefault(vid,{'directions':dict(inherited),'reviewer':'Original Astra review pending'})
-    entry['directions'][direction]={'status':'AI_REVIEW_PENDING','common':[f'{inputs["source_cells"]}原生來源／1次模型圖集，非獨立逐格試驗。',f'機械{findings["checker_invocations"]}次檢查、{findings["flagged_invocations"]}旗標；原Astra尚未覆核。'],
+    prior_review=entry['directions'].get(direction)
+    keep_review=same_art and prior_review and (not artifacts.get('review_sha256')or prior_review.get('review_sha256')==artifacts['review_sha256'])
+    if not keep_review:entry['directions'][direction]={'status':'AI_REVIEW_PENDING','common':[f'{inputs["source_cells"]}原生來源／{artifacts.get("source_image_calls",1)}次模型圖集，非獨立逐格試驗。',f'機械{findings["checker_invocations"]}次檢查、{findings["flagged_invocations"]}旗標；原Astra尚未覆核。'],
         'frames':{},'unknowns':['不可見或不可辨的掌指、握持及承重'],'owner_review':'NOT_REVIEWED','source':str((base/f'checks/{action}/{direction}/receipt.json').relative_to(APP))}
+    if artifacts.get('review_sha256'):entry['directions'][direction]['review_sha256']=artifacts['review_sha256']
     save(APP/'viewer/qa-findings.json',qa,True)
-    plan=read(APP/'action-production.json')
-    for d in version['directions']:
-        clip=next(c for c in plan['clips']if c['action']==action and c['direction']==d)
-        if d!=direction and clip.get('selected_version'):continue  # Preserve independently selected derived sources.
-        clip.update(production_status='PLAYABLE_DIAGNOSTIC_WITH_LIMITATIONS',selected_version=vid,owner_review='NOT_REVIEWED',owner_note='新動作作者尚未驗收',viewer_url=f'#action={action}&version={vid}&direction={d}&frame=F01')
-    produced=sum(c['selected_version']is not None for c in plan['clips']);plan['counts']['existing_playable_diagnostic_clips']=produced;plan['counts']['not_produced_clips']=64-produced
-    plan['status']='PRODUCTION_IN_PROGRESS_WITH_RETAINED_LIMITATIONS';save(APP/'action-production.json',plan,True)
+    if artifacts.get('select_for_production',True):
+        plan=read(APP/'action-production.json')
+        for d in version['directions']:
+            clip=next(c for c in plan['clips']if c['action']==action and c['direction']==d)
+            if d!=direction and clip.get('selected_version'):continue  # Preserve independently selected derived sources.
+            clip.update(production_status='PLAYABLE_DIAGNOSTIC_WITH_LIMITATIONS',selected_version=vid,owner_review='NOT_REVIEWED',owner_note='新動作作者尚未驗收',viewer_url=f'#action={action}&version={vid}&direction={d}&frame=F01')
+        produced=sum(c['selected_version']is not None for c in plan['clips']);plan['counts']['existing_playable_diagnostic_clips']=produced;plan['counts']['not_produced_clips']=64-produced
+        plan['status']='PRODUCTION_IN_PROGRESS_WITH_RETAINED_LIMITATIONS';save(APP/'action-production.json',plan,True)
     jobs=list((base/'attempts').glob('*/gui-result.json'));stats={'image_calls':len(jobs),'raw_atlases':len(jobs),'raw_candidate_cells':sum(read(p.parent/'inputs.json')['source_cells']for p in jobs),
         'new_owner_accepted_cells':0,'automatic_retries':0,'backing_image_model':'UNKNOWN','scope':'Current round actual raw returns; exposure/candidate/model calls are separate.'}
     save(base/'statistics.json',stats,True)

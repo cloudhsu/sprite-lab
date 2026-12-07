@@ -1,0 +1,482 @@
+{
+  "post_id": "P011",
+  "number": 11,
+  "theme": "2D 精靈圖研究｜骨架引導整圖實驗",
+  "title": "受擊八向補齊，回縮怎麼回站？",
+  "folder": "P011_受擊八向補齊_回縮怎麼回站",
+  "status": "draft",
+  "footer": "AI研究圖／完整固定格比較｜作者尚未驗收",
+  "facebook": "【2D 精靈圖研究｜骨架引導整圖實驗】\n\n受擊八向補齊，回縮怎麼回站？\n\n受擊動作最後補的是東向。這次要看的不是人物有沒有站好，而是開始後仰、縮到最低、往前回彈，再站直收勢，四個相位能不能接起來。\n\n東向原本有一筆沒出圖的工作。Codex查了實際事件，工具在載入產圖封包前就中止，影像模型根本沒有被呼叫。這和模型畫出錯誤手腳是兩種問題，不能一起記成一次產圖失敗。\n\n舊工作和失敗紀錄留下來，另外建立具名工作，沿用原本的提示詞與三張參照圖。為了讓輸出和檢查仍在各自的目錄內，參照檔複製到新位置；Astra逐項核對，內容與順序都相同，實際送出的封包則記自己的新雜湊。原Luna只呼叫一次，回來一張四相位完整人物圖。\n\n這次最深的回縮落在第二格：頭肩往後、雙膝彎下。第三格身體前傾回彈，第四格才站直。第三格到第四格剛好跨圖集的列，髮頂升高，但靴底仍在相近高度。不能只看頭的位置就說它跳了，也沒有把每格重新置中，讓動作變化消失。\n\nAstra看過原圖、淺深青三種底色與動畫解碼。四格朝右，同側護臂到劍柄的連接可追，另一手張開，沒有觀察到換手。掌指細序、握力和真正承重，仍有看不清楚的地方。\n\n加上先前七個方向，受擊已有八向可檢視的診斷動畫。每向四個來源格，依序停55、95、110、140毫秒，合計400毫秒，播放一次後停在回站。這輪只新增東向一張，不是重新產八張。\n\n原圖、切格、動畫、警示和前置失敗都留著。同一網頁可以切方向逐格比較，接著還要看一倍速的回站是否自然；作者尚未驗收這批動作。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜骨架引導整圖實驗】\n\n受擊八向補齊，回縮怎麼回站？\n\nCodex整理來源與切格、原Luna新增東向一張、Astra覆核。開始後仰、雙膝縮低、前傾回彈、站直收勢，四相位先分清；這批仍待作者驗收。",
+    "2/3 最深回縮在第二格。第三到第四格跨列時髮頂升高，靴底仍相近，和回站相容；不能只看頭的位置就判定漂移，也沒有逐格置中。\n\nAstra支持可見朝向與護臂到劍柄的連接，掌指細序、握力與承重仍有未知。",
+    "3/3 東向先前沒回圖，是工具在產圖前就停止，實際影像呼叫0次。保留舊紀錄後，原提示詞與三張參照內容移到新工作，再由原Luna呼叫一次。\n\n加上原七向，每向4來源、400ms一次，共8向診斷；不是把四格算四次生成。一倍速自然度仍待驗。 #精靈圖"
+  ],
+  "cards": [
+    {
+      "title": "受擊八向補齊，回縮怎麼回站？",
+      "images": [
+        {
+          "path": "evidence/experiments/R038/exports/hurt/E/native-cells/F02.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R038/exports/hurt/E/native-cells/F04.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "東向／最大回縮",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "東向／回站",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "不只換一個站姿：頭肩後退、雙膝縮低，再回彈與收勢。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "原Luna完整人物回圖，Codex切格，Astra覆核；作者尚未驗收。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "開始後仰，與縮到最深分開看",
+      "images": [
+        {
+          "path": "evidence/experiments/R038/exports/hurt/E/native-cells/F01.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R038/exports/hurt/E/native-cells/F02.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "第一格／開始反應",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "第二格／回縮最深",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "同一側護臂一路連到低位劍柄，另一手張開，四相位保持朝右。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "可見連接有支持，掌指細序與真正握力仍不能從這張圖確定。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "髮頂上升，要連靴位一起判讀",
+      "images": [
+        {
+          "path": "evidence/experiments/R038/exports/hurt/E/native-cells/F03.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R038/exports/hurt/E/native-cells/F04.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "第三格／前傾回彈",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "第四格／站直收勢",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "第三格到第四格換列，髮頂升高、靴底仍在相近高度。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "和回站相容；不直接當作漂移，也沒有逐格平移來消掉姿勢變化。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "正面與背面，也要讀到回縮",
+      "images": [
+        {
+          "path": "evidence/experiments/R026/exports/hurt/S/native-cells/F02.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R026/exports/hurt/N/native-cells/F02.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "正面／縮低",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "背面／縮低",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "同一受擊主題沿八個視角檢查，不用一張翻圖冒充另一方向。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "這裡沿用原七向來源，本輪沒有重新生成它們；作者尚未驗收。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "斜角的空手與劍，要分清前後",
+      "images": [
+        {
+          "path": "evidence/experiments/R026/exports/hurt/SW/native-cells/F02.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "evidence/experiments/R026/exports/hurt/NW/native-cells/F02.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "西南／近側空臂",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "西北／背斜回縮",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "近側空手張開、遠側低劍保留；遮住的握柄不強行搬到前面。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "Astra逐格判可見關係；重疊處的指掌與承重仍待驗。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "沒回圖，先確認有沒有到產圖那一步",
+      "images": [
+        {
+          "path": "evidence/experiments/R038/exports/hurt/E/native-cells/F02.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "先前東向工作",
+          "xy": [
+            562,
+            345
+          ],
+          "size": 31,
+          "width": 460
+        },
+        {
+          "text": "前置工具失敗\n影像呼叫0次\n原始回圖0張",
+          "xy": [
+            562,
+            410
+          ],
+          "size": 36,
+          "width": 460
+        },
+        {
+          "text": "這次另建工作\n1次影像呼叫\n4來源／400ms一次",
+          "xy": [
+            562,
+            610
+          ],
+          "size": 32,
+          "width": 460
+        },
+        {
+          "text": "原提示詞與三張參照的內容保留，只有路徑改到新工作。",
+          "xy": [
+            58,
+            850
+          ],
+          "size": 31
+        },
+        {
+          "text": "舊失敗不刪；八向合計8次回圖、32來源，不把四格算四次生成。",
+          "xy": [
+            58,
+            1050
+          ],
+          "size": 28
+        }
+      ],
+      "footer": "真實工作紀錄與AI回圖｜本輪新增1張｜作者尚未驗收"
+    }
+  ],
+  "counts": {
+    "facebook_characters": 696,
+    "threads_characters": [
+      110,
+      99,
+      122
+    ],
+    "new_image_calls_for_cards": 0
+  },
+  "assertions": [
+    {
+      "path": "evidence/experiments/R038/outcome.json",
+      "keys": [
+        "actual_image_calls"
+      ],
+      "value": 1
+    },
+    {
+      "path": "evidence/experiments/R038/outcome.json",
+      "keys": [
+        "duration_ms"
+      ],
+      "value": 400
+    },
+    {
+      "path": "evidence/experiments/R038/outcome.json",
+      "keys": [
+        "source_job_image_calls"
+      ],
+      "value": 0
+    },
+    {
+      "path": "evidence/experiments/R038/outcome.json",
+      "keys": [
+        "eight_view_set",
+        "clips"
+      ],
+      "value": 8
+    }
+  ],
+  "sources": [
+    {
+      "path": "evidence/experiments/R026/exports/hurt/N/native-cells/F02.png",
+      "sha256": "c20cf9838df2b861a3924a34f32c8c03e53fa7e2784351fd42e7f37f9a86d502"
+    },
+    {
+      "path": "evidence/experiments/R026/exports/hurt/NW/native-cells/F02.png",
+      "sha256": "7ea818739dbeefb8ace3ae53f31550095cb47193da39b75d4725aa9a01e899c5"
+    },
+    {
+      "path": "evidence/experiments/R026/exports/hurt/S/native-cells/F02.png",
+      "sha256": "2f8ca0b9de76cdf3e9c5bae6caa261c1694b85325f7f7d4d25c7372b85c6e6be"
+    },
+    {
+      "path": "evidence/experiments/R026/exports/hurt/SW/native-cells/F02.png",
+      "sha256": "556e97ab45ff2a32f71d67ae28087249a56ef05c3605970aef8c0278708cfb5e"
+    },
+    {
+      "path": "evidence/experiments/R026/outcome.json",
+      "sha256": "f9151b85bb4fb18a6e4e6ec85bec78f739d70bb070dacee55a08571c0e8f2dbe"
+    },
+    {
+      "path": "evidence/experiments/R026/reviews/astra-seven-views-A01.md",
+      "sha256": "b8c95186e0c30cdedfa7e80e8e33e1c2dda78ef4e3a2770f924750e5bf806dc7"
+    },
+    {
+      "path": "evidence/experiments/R038/exports/hurt/E/native-cells/F01.png",
+      "sha256": "0c03f87b0c7c0f6cac531750c01e2cb8043073cfb78ac99565956fd1696fee01"
+    },
+    {
+      "path": "evidence/experiments/R038/exports/hurt/E/native-cells/F02.png",
+      "sha256": "5bf2651c659ee9840e6f043535e5ec29748f8e1f62d449603484c7e5e5595178"
+    },
+    {
+      "path": "evidence/experiments/R038/exports/hurt/E/native-cells/F03.png",
+      "sha256": "df94e479a3933cd9327f7bd7b78d817404b92709ad474952c73a58916783832d"
+    },
+    {
+      "path": "evidence/experiments/R038/exports/hurt/E/native-cells/F04.png",
+      "sha256": "cb9f5c7ce7aa8f54fbf9c4341cf1e78beeed891bfc205d632542516ababdb9d0"
+    },
+    {
+      "path": "evidence/experiments/R038/inputs/equivalence.json",
+      "sha256": "2a7a3abff8803fb8aa2cedad8a572edab7f1e1fabdeeca242f1bd1350f0372b5"
+    },
+    {
+      "path": "evidence/experiments/R038/outcome.json",
+      "sha256": "5d3bd703debaf423e08f63ce13e2d1ffdff5beca5ccb64de585ac88dff06aab2"
+    },
+    {
+      "path": "evidence/experiments/R038/reviews/astra-result-A01.md",
+      "sha256": "e2aa69b94315b7935435d70b0f080f521136d67e9c5f94988e2c15c97755b5d7"
+    },
+    {
+      "path": "evidence/publications/POSE-MOTION-P011/build.py",
+      "sha256": "4c09abc32230112fcc597dc9c14b8022e82a6e1f3aab127e5fef3c1dfa59eb19"
+    },
+    {
+      "path": "evidence/publications/POSE-MOTION-P011/create_story.py",
+      "sha256": "68170da83e33553a23681cda4c6db6d84518449675642e08f9f4944a1c005304"
+    },
+    {
+      "path": "evidence/publications/POSE-R001-P001/build.py",
+      "sha256": "3ffec0c5d6f02dd2371b758854c92dc27ef5733320bc2ba6b573056239e5f5b1"
+    },
+    {
+      "path": "evidence/publications/POSE-R003-P002/build_v2.py",
+      "sha256": "a9d441643fd1c6c8f49454b7a050c65013de734eb70f2a257858533ca0dda24a"
+    }
+  ]
+}

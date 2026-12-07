@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "configuration": {
+    "python": "3.14.6",
+    "pillow": "12.3.0",
+    "platform": "Windows-11-10.0.26100-SP0"
+  },
+  "results": [
+    {
+      "check": "pose-unit",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "sprite-pose-lab/tools",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "pose-unit-A01.stdout.log",
+      "stderr": "pose-unit-A01.stderr.log"
+    },
+    {
+      "check": "current-data-replay",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-X",
+        "utf8",
+        "sprite-pose-lab/evidence/deliveries/MOTION-004-20261207/verify_republication_A01.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "current-data-replay-A01.stdout.log",
+      "stderr": "current-data-replay-A01.stderr.log"
+    },
+    {
+      "check": "distillation-unit",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "evidence/distillations/SL-D001",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "distillation-unit-A01.stdout.log",
+      "stderr": "distillation-unit-A01.stderr.log"
+    },
+    {
+      "check": "distillation-frozen",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-X",
+        "utf8",
+        "evidence/distillations/SL-D001/capture_batch.py",
+        "--verify"
+      ],
+      "exit_code": 0,
+      "stdout": "distillation-frozen-A01.stdout.log",
+      "stderr": "distillation-frozen-A01.stderr.log"
+    },
+    {
+      "check": "devlog-refresh",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-X",
+        "utf8",
+        "tools/devlog_series.py",
+        "--lab",
+        "pose"
+      ],
+      "exit_code": 0,
+      "stdout": "devlog-refresh-A01.stdout.log",
+      "stderr": "devlog-refresh-A01.stderr.log"
+    },
+    {
+      "check": "devlog-check",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-X",
+        "utf8",
+        "tools/devlog_series.py",
+        "--lab",
+        "pose",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "devlog-check-A01.stdout.log",
+      "stderr": "devlog-check-A01.stderr.log"
+    },
+    {
+      "check": "lab-validation",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-X",
+        "utf8",
+        "tools/validate_labs.py"
+      ],
+      "exit_code": 0,
+      "stdout": "lab-validation-A01.stdout.log",
+      "stderr": "lab-validation-A01.stderr.log"
+    },
+    {
+      "check": "workflow-build",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-X",
+        "utf8",
+        "sprite-pose-lab/tools/build_workflow_view.py"
+      ],
+      "exit_code": 0,
+      "stdout": "workflow-build-A01.stdout.log",
+      "stderr": "workflow-build-A01.stderr.log"
+    }
+  ]
+}
