@@ -3,7 +3,7 @@
 文件ID：DOC-WORKFLOW-VISIBILITY｜版本：1｜日期：2026-11-19｜狀態：WORKING／階段檢視已實作，人物新動畫未開始
 用途：使用者查閱與root執行共用流程｜維護：root｜審查：沿用Astra｜美術接受：使用者｜分類：本機專案
 
-來源：[FB-055](evidence/decisions/FB-055-stage-visibility.md)。規則權威：[GOVERNANCE.md](GOVERNANCE.md)；共用階段ID：[workflow-stages.json](workflow-stages.json)。原始實際事實放各輪workflow-events，使用者審閱仍引用原話。這份解釋資料如何流到同一網頁，不取代原始證據。
+來源：[FB-055](research/decisions/FB-055-stage-visibility.md)。規則權威：[GOVERNANCE.md](GOVERNANCE.md)；共用階段ID：[workflow-stages.json](workflow-stages.json)。原始實際事實放各輪workflow-events，使用者審閱仍引用原話。這份解釋資料如何流到同一網頁，不取代原始證據。
 
 ## 你怎麼看
 
@@ -52,9 +52,9 @@ idle先採三張來源姿勢的試驗提案：基本持劍、輕微吸氣抬起�
 
 此專案原有每輪workflow-events、raw／配方、凍結inventory與Markdown報告；現有工具缺少「共用階段狀態、逐步固定快照、整段涵蓋度與同頁檢視」。因此只新增專案記錄器／資料投影，重用原有資料與viewer；既有QC、Luna呼叫及封存流程保留，不改Skill或新增Skill交換格式。
 
-實作： [記錄器](tools/record_workflow_step.py)、[進度投影](tools/build_stage_board.py)、[本輪流程](evidence/experiments/R011/WORKFLOW.md)。這次是專案工作資料；正式Skill候選選取／去識別／匯出仍待後續，沒有把本頁當Skill成效證明。
+實作： [記錄器](tools/record_workflow_step.py)、[進度投影](tools/build_stage_board.py)、[本輪流程](research/experiments/R011/WORKFLOW.md)。這次是專案工作資料；正式Skill候選選取／去識別／匯出仍待後續，沒有把本頁當Skill成效證明。
 
 
 ## R031 補記：事件與網頁投影分開刷新
 
-匯入 `record_workflow_step.record_event` 只保存事件與快照。批次呼叫後須明確執行 `python sprite-layer-lab/tools/build_stage_board.py`，對外回報前再讀實際網頁輪次／格／階段；CLI recorder 入口已自帶刷新。R030／R031 原事件完整，之前漏了投影刷新，已補成38筆、零警告並以瀏覽器實際選取驗證。見 [更正與證據](evidence/decisions/R031-PROGRESS-REFRESH/WORKFLOW.md)。原IN_PROGRESS事件不等於當時網頁已即時同步，不回改歷史時間或凍結檔。
+匯入 `record_workflow_step.record_event` 只保存事件與快照。批次呼叫後須明確執行 `python sprite-layer-lab/tools/build_stage_board.py`，對外回報前再讀實際網頁輪次／格／階段；CLI recorder 入口已自帶刷新。R030／R031 原事件完整，之前漏了投影刷新，已補成38筆、零警告並以瀏覽器實際選取驗證。見 [更正與證據](research/decisions/R031-PROGRESS-REFRESH/WORKFLOW.md)。原IN_PROGRESS事件不等於當時網頁已即時同步，不回改歷史時間或凍結檔。

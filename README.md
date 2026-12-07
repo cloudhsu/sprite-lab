@@ -4,7 +4,7 @@
 
 規範入口：[LAB_GOVERNANCE.md](LAB_GOVERNANCE.md) · [Lab 索引](lab-registry.json) · [工作規則](AGENTS.md) · [結構與遷移](docs/ARCHITECTURE_AND_FILE_MAP.md)。
 
-整個專案的可轉移經驗放在根目錄 [evidence](evidence/README.md)：涵蓋各 Lab、美術流程、共用工具與治理；原始實驗仍在各 Lab。首批提煉為待審素材，不代表 Skill 已修改或通過行為驗證。
+整個專案的可轉移經驗放在根目錄 [evidence](evidence/README.md)：只放技能演化蒸餾案例、來源對照與待審資料；原圖、提示詞、圖層、實驗配方和檢查等原始研究都留在各 Lab 的 research/。首批提煉為待審素材，不代表 Skill 已修改或通過行為驗證。
 
 | 系列 | 實驗入口 | 獨立日誌網頁 |
 | --- | --- | --- |
@@ -14,11 +14,11 @@
 | 關鍵幀影片轉精靈圖 | [video](sprite-video-lab/00_START_HERE.md) | [video 日誌](sprite-video-lab/devlogs/index.html) |
 | 方法比較 | [comparisons](comparisons/00_START_HERE.md) | [比較日誌](comparisons/devlogs/index.html) |
 
-各系列日誌網頁可直接用瀏覽器開啟，篇數與草稿／發布狀態由各系列閱讀頁及 series.json 取得。pose 正在製作八動作八方向；2026-12-07補齊受擊東向，受擊已有八向診斷動畫。跑步四欄兩圖試驗保住完整靴刃，但跨來源接點仍須核人物尺度及步態，見 [MOTION-004](sprite-pose-lab/evidence/production/MOTION-004-20261207/WORKFLOW.md)。可選診斷槽包含已知失敗，不能當作合格動畫數；64段尚未完成，作者尚未驗收新批次。anatomy、video 和 CMP001 尚未執行獨立方法驗證；video 沒有影片或 sprite 產物。共用輸入見 [shared](shared/README.md)。
+各系列日誌網頁可直接用瀏覽器開啟，篇數與草稿／發布狀態由各系列閱讀頁及 series.json 取得。pose 正在製作八動作八方向；2026-12-07補齊受擊東向，受擊已有八向診斷動畫。跑步四欄兩圖試驗保住完整靴刃，但跨來源接點仍須核人物尺度及步態，見 [MOTION-004](sprite-pose-lab/research/production/MOTION-004-20261207/WORKFLOW.md)。可選診斷槽包含已知失敗，不能當作合格動畫數；64段尚未完成，作者尚未驗收新批次。anatomy、video 和 CMP001 尚未執行獨立方法驗證；video 沒有影片或 sprite 產物。共用輸入見 [shared](shared/README.md)。
 
 - [專案入口與目前狀態](sprite-layer-lab/00_START_HERE.md)
 - [實驗方法](sprite-layer-lab/METHOD.md)、[文件與證據治理](sprite-layer-lab/GOVERNANCE.md)
-- [實驗歷史](sprite-layer-lab/evidence/experiments/)、[後續補充與更正](sprite-layer-lab/evidence/amendments/)
+- [實驗歷史](sprite-layer-lab/research/experiments/)、[後續補充與更正](sprite-layer-lab/research/amendments/)
 - [Facebook／Threads 日誌預覽](sprite-layer-lab/devlogs/index.html)：每個主題一份 TXT、六張 PNG。[發布紀錄](sprite-layer-lab/devlogs/發布紀錄.md)依使用者確認投影，不記錄發布時間與貼文連結。全部本機素材採統一系列主題，與線上貼文修訂分開。
 - [後續研究與日誌規劃](docs/後續研究與日誌規劃.md)：分層效益、檢查漏報、遊戲尺寸、動作擴充，以及現有素材可寫的題目。
 - [Git 納管與目錄更名紀錄](docs/repository-management.md)

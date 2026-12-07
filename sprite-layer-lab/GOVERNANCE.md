@@ -2,7 +2,7 @@
 
 文件 ID：DOC-GOV｜版本：0.5｜狀態：WORKING｜日期：2026-11-19（Asia/Taipei）
 用途：管理方法、實驗證據與討論演化｜維護：主代理｜決策接受：使用者｜分類：本機專案工作紀錄
-來源：[R000 需求記錄](evidence/experiments/R000/inputs.json)、CloudBox document-governance 與 developing-eval；載入來源見 R000 provenance。
+來源：[R000 需求記錄](research/experiments/R000/inputs.json)、CloudBox document-governance 與 developing-eval；載入來源見 R000 provenance。
 
 ## 1. 管理原則
 
@@ -94,7 +94,7 @@ R000 只驗證檔案保存、JSON、相對連結、快照與雜湊一致性。�
 
 ## 10. 每一步完成即記錄（FB-051）
 
-來源：[使用者確認](evidence/decisions/FB-051-step-recording.md)。從後續準備工作開始，每輪步驟使用穩定ID（例如R010/S01），每次執行連到實際attempt與產物。步驟完成、失敗、停止或改案時即追加workflow-events.jsonl，再更新該輪WORKFLOW.md；不等整段動畫結束才憑記憶重建。
+來源：[使用者確認](research/decisions/FB-051-step-recording.md)。從後續準備工作開始，每輪步驟使用穩定ID（例如R010/S01），每次執行連到實際attempt與產物。步驟完成、失敗、停止或改案時即追加workflow-events.jsonl，再更新該輪WORKFLOW.md；不等整段動畫結束才憑記憶重建。
 
 每步最少記錄：時間與執行角色、目的、輸入路徑／版本／hash、實際操作與參數或prompt連結、輸出及中間產物、檢查範圍與原始結果、改善／不足／未知、採用或退回原因、下一步。原圖、圖層、mask、定位座標、含3D預覽與純2D成品均按各自用途保存。尚未開始的步驟列NOT_STARTED，不填入結果。
 
@@ -111,8 +111,8 @@ PRODUCTION_PROGRESS.md與viewer/progress.json是唯讀衍生視圖，不是第�
 
 ## R015 製作補記
 
-R015以選版契約、逐次raw/inputs/prompt/hash、workflow-events、source/mask/配方、技術旗標與AI/owner分帳，完成後C001封存。W來源UUID誤植以同次copy/hashamendment補證，原回覆不改。S/初次SW工具未完成版保留且不算成品。下一輪只能追加amendment，不覆寫本輪。詳見[R015流程](evidence/experiments/R015/WORKFLOW.md)。
+R015以選版契約、逐次raw/inputs/prompt/hash、workflow-events、source/mask/配方、技術旗標與AI/owner分帳，完成後C001封存。W來源UUID誤植以同次copy/hashamendment補證，原回覆不改。S/初次SW工具未完成版保留且不算成品。下一輪只能追加amendment，不覆寫本輪。詳見[R015流程](research/experiments/R015/WORKFLOW.md)。
 
 ## R016 肩甲接合補記
 
-R016-V002完成六向48格獨立肩甲覆袖根試作；W/SW16格原PNG保留。METHOD仍0.16，NE/NW等畫風殘差保留REVIEW，使用者接受0。來源、失敗、逐步變更與統計以[R016流程](evidence/experiments/R016/WORKFLOW.md)及[outcome](evidence/experiments/R016/outcome.json)為準，不覆寫R015已封存資料；本輪未修改或匯出Skill。
+R016-V002完成六向48格獨立肩甲覆袖根試作；W/SW16格原PNG保留。METHOD仍0.16，NE/NW等畫風殘差保留REVIEW，使用者接受0。來源、失敗、逐步變更與統計以[R016流程](research/experiments/R016/WORKFLOW.md)及[outcome](research/experiments/R016/outcome.json)為準，不覆寫R015已封存資料；本輪未修改或匯出Skill。

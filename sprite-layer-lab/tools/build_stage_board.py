@@ -5,6 +5,10 @@ example is an explicit historical import, tied to its frozen inventory and never
 promoted to a current successful sequence. No new images are generated here.
 """
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 from datetime import datetime,timezone
 import hashlib,json
 from record_workflow_step import read_stage_events,FRAME_STAGES
@@ -38,13 +42,13 @@ def aggregate_stage(records,frame_ids,stage):
          'artifacts':[],'owner_review':{'status':'NOT_REVIEWED'},'coverage':len(rows),'expected':len(frame_ids),'partial':not all_done}
 
 def build(project):
- p=Path(project).resolve();defs=json.loads((p/'workflow-stages.json').read_text(encoding='utf-8'));catalog=json.loads((p/'action-catalog.json').read_text(encoding='utf-8'))
+ p=relocate(Path(project)).resolve();defs=json.loads((p/'workflow-stages.json').read_text(encoding='utf-8'));catalog=json.loads((p/'action-catalog.json').read_text(encoding='utf-8'))
  warnings=[];sources=[];runs=[]
  def artifact(item):
-  path=p/item.get('snapshot',item['path']);expected=item.get('sha256')
+  path=relocate(p/item.get('snapshot',item['path']));expected=item.get('sha256')
   integrity='MISSING' if not path.is_file() else ('HASH_MISMATCH' if expected and sha(path)!=expected else 'OK')
-  if integrity!='OK':warnings.append({'path':path.relative_to(p).as_posix(),'status':integrity})
-  return {**item,'original_path':item['path'],'path':path.relative_to(p).as_posix(),'integrity':integrity,'image':path.suffix.lower() in {'.png','.jpg','.jpeg','.webp'}}
+  if integrity!='OK':warnings.append({'path':lab_relative(path, p).as_posix(),'status':integrity})
+  return {**item,'original_path':item['path'],'path':lab_relative(path, p).as_posix(),'integrity':integrity,'image':path.suffix.lower() in {'.png','.jpg','.jpeg','.webp'}}
  def stage_view(v):
   arts=[artifact(x) for key in ['outputs','inputs','sequence_frames'] for x in v.get(key,[])]
   for check in v.get('checks',[]):
@@ -52,25 +56,25 @@ def build(project):
   owner=dict(v.get('owner_review',{'status':'NOT_REVIEWED'}))
   if isinstance(owner.get('source'),dict):owner['source']=artifact(owner['source'])
   return {**v,'summary':v.get('operation',v.get('summary','')),'artifacts':arts,'owner_review':owner}
- for folder in sorted((p/'evidence/experiments').glob('R[0-9][0-9][0-9]')):
+ for folder in sorted((relocate(p/'evidence/experiments')).glob('R[0-9][0-9][0-9]')):
   path=folder/'workflow-events.jsonl'
   events=read_stage_events(path)
   if not events:continue
-  sources.append({'path':path.relative_to(p).as_posix(),'sha256':sha(path),'kind':'CANONICAL_STAGE_EVENTS'})
+  sources.append({'path':lab_relative(path, p).as_posix(),'sha256':sha(path),'kind':'CANONICAL_STAGE_EVENTS'})
   groups={}
   for event in events:groups.setdefault((event['action'],event['direction']),[]).append(stage_view(event))
   for (action,direction),rows in groups.items():
    frames=rows[0]['frame_ids'];round_id=folder.name
    runs.append({'id':round_id,'action':action,'direction':direction,'kind':'RECORDED','label':rows[0].get('run_label',round_id+'／實際步驟紀錄'),'frame_ids':frames,
-                'records':rows,'clip_stages':{s['id']:aggregate_stage(rows,frames,s['id']) for s in defs['stages']},'journal':path.relative_to(p).as_posix()})
+                'records':rows,'clip_stages':{s['id']:aggregate_stage(rows,frames,s['id']) for s in defs['stages']},'journal':lab_relative(path, p).as_posix()})
  # One retained real example. Read measurements; do not infer art acceptance from existence.
- base=p/'evidence/experiments/R009';inv=base/'checkpoints/C001/inventory.json'
+ base=relocate(p/'evidence/experiments/R009');inv=base/'checkpoints/C001/inventory.json'
  if inv.exists():
   inventory=json.loads(inv.read_text(encoding='utf-8'));hashes={f['path']:f['sha256'] for f in inventory['files']}
-  sources.append({'path':inv.relative_to(p).as_posix(),'sha256':sha(inv),'kind':'FROZEN_HISTORICAL_IMPORT'})
+  sources.append({'path':lab_relative(inv, p).as_posix(),'sha256':sha(inv),'kind':'FROZEN_HISTORICAL_IMPORT'})
   def old(rel,kind='RECORD'):
    path=base/rel
-   return artifact({'path':path.relative_to(p).as_posix(),'sha256':hashes[rel],'kind':kind})
+   return artifact({'path':lab_relative(path, p).as_posix(),'sha256':hashes[rel],'kind':kind})
   recipe=base/'composites/R009-V002/NW-F05.json'
   readlog=json.loads((base/'checks/R009-V002/clean-export-read-log.json').read_text(encoding='utf-8'))
   assert readlog['guide_raster_reads']==0
@@ -80,11 +84,11 @@ def build(project):
                 'summary':summary,'reason':'來自R009凍結紀錄；非本輪新產圖，未改寫原紀錄。','owner_review':{'status':'NOT_REVIEWED'},
                 'artifacts':[old(*f) if isinstance(f,tuple) else old(f) for f in files],'checks':checks or [],'source_round':'R009'})
   historical('design','DONE','REVIEW','沿用NW/F05主斬動作；使用者動作正評不擴成完整八格驗收。',['reviews/OWNER-FB049-FB050.md'])
-  guide=p/'evidence/experiments/R008/guide-variants/V02/guides/F05-full-guide.png'
+  guide=relocate(p/'evidence/experiments/R008/guide-variants/V02/guides/F05-full-guide.png')
   historical('guide','DONE','REVIEW','有3D與掌指導引；這格與其他相位的缺口仍保留。',[])
-  inv8=json.loads((p/'evidence/experiments/R008/checkpoints/C001/inventory.json').read_text(encoding='utf-8'))
+  inv8=json.loads((relocate(p/'evidence/experiments/R008/checkpoints/C001/inventory.json')).read_text(encoding='utf-8'))
   guide_hash=next(f['sha256'] for f in inv8['files'] if f['path']=='guide-variants/V02/guides/F05-full-guide.png')
-  rows[-1]['artifacts']=[artifact({'path':guide.relative_to(p).as_posix(),'sha256':guide_hash,'kind':'GUIDE_ONLY'})]
+  rows[-1]['artifacts']=[artifact({'path':lab_relative(guide, p).as_posix(),'sha256':guide_hash,'kind':'GUIDE_ONLY'})]
   historical('generate','DONE','FAIL','兩次雙靴回圖均改善方角，但投影未通過；呼叫回圖成功不等於美術成功。',[
    ('attempts/R009-NW-F05-BOOT-STYLE-A01/raw.png','AI_RAW'),('attempts/R009-NW-F05-BOOT-STYLE-A02/raw.png','AI_RAW'),
    ('attempts/R009-NW-F05-BOOT-STYLE-A02/prompt.txt','PROMPT'),('attempts/R009-NW-F05-BOOT-STYLE-A02/inputs.json','INPUTS'),
@@ -101,10 +105,10 @@ def build(project):
    ('reviews/ASTRA-boots-A02.md','AI_REVIEW'),('checks/actual-foot-dark-light.png','CONTRAST_PREVIEW'),('checks/technical-A01/report.json','AUTOMATIC_QC')])
   historical('sequence_review','NOT_STARTED','NOT_RUN','這份試驗只有單格，沒有完整八格連播結果。',[])
   historical('archive','DONE','NOT_APPLICABLE','失敗試驗已封存，來源與中間產物保留；封存不等於採用。',['00_README.md','SOURCE_CHAIN.md'])
-  rows[-1]['artifacts'].append(artifact({'path':inv.relative_to(p).as_posix(),'sha256':sha(inv),'kind':'FROZEN_INVENTORY'}))
+  rows[-1]['artifacts'].append(artifact({'path':lab_relative(inv, p).as_posix(),'sha256':sha(inv),'kind':'FROZEN_INVENTORY'}))
   frames=[f'F{i:02}' for i in range(1,9)]
   runs.append({'id':'R009','action':'atk01','direction':'NW','kind':'HISTORICAL_IMPORT','label':'R009／歷史F05修靴失敗範例','frame_ids':frames,'records':rows,
-               'clip_stages':{s['id']:aggregate_stage(rows,frames,s['id']) for s in defs['stages']},'journal':inv.relative_to(p).as_posix(),
+               'clip_stages':{s['id']:aggregate_stage(rows,frames,s['id']) for s in defs['stages']},'journal':lab_relative(inv, p).as_posix(),
                'art_view':'?view=art#version=R009-V002&direction=NW&frame=0&inspection=final'})
  # New reviews may annotate a frozen subject. Add the amendment as a new
  # visible journal entry; the retained old event and source files stay intact.
@@ -115,7 +119,7 @@ def build(project):
    if not subject:continue
    for target in runs:
     if target['kind']!='HISTORICAL_IMPORT' or target['id']!=subject.get('round') or target['action']!=event['action'] or target['direction']!=event['direction']:continue
-    expected=next((a['sha256'] for v in target['records'] for a in v.get('artifacts',[]) if a.get('original_path')==subject.get('artifact')),None)
+    expected=next((a['sha256'] for v in target['records'] for a in v.get('artifacts',[]) if relocate(p/a.get('original_path','')).resolve()==relocate(p/subject.get('artifact','')).resolve()),None)
     if expected!=subject.get('sha256'):raise ValueError('Review amendment subject hash does not match retained artifact')
     target['label']=f"{subject['round']}／歷史{event['frame']}：新增使用者否決，見逐格檢查"
     target['records'].append({**event,'summary':f"新增回饋（{source_run['id']}，原{subject['version']}）："+event['summary']})
@@ -141,4 +145,4 @@ def build(project):
  return data
 
 if __name__=='__main__':
- result=build(Path(__file__).resolve().parents[1]);print(json.dumps({'runs':len(result['runs']),'integrity_warnings':len(result['warnings']),'output':'viewer/progress.json'}))
+ result=build(relocate(Path(__file__)).resolve().parents[1]);print(json.dumps({'runs':len(result['runs']),'integrity_warnings':len(result['warnings']),'output':'viewer/progress.json'}))

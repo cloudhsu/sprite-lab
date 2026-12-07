@@ -1,0 +1,454 @@
+{
+  "post_id": "P017",
+  "number": 17,
+  "theme": "2D 精靈圖研究｜骨架引導整圖實驗",
+  "title": "借用前四格，底稿也要跟著來源走",
+  "folder": "P017_借用前四格_底稿也要跟著來源走",
+  "status": "draft",
+  "footer": "真實 AI 研究圖｜作者尚未驗收",
+  "facebook": "【2D 精靈圖研究｜骨架引導整圖實驗】\n\n借用前四格，底稿也要跟著來源走\n\n跑步兩張圖接續的研究裡，有一版沿用了前四格，只重做後四格。人物來源有保存，檢視器卻出現另一種錯：八格都拿了新後半的尺寸參照來顯示，讓前半的生成上下文被標錯了。\n\n這不是原Luna又畫歪了一次。Astra對回實際送出的參照後，指出前四格的底稿應該來自舊前半，後四格才用新模板。若只看新圖有沒有載入，不會發現這種來源錯配；同一個相位編號，也不代表它一定用了同一張參考。\n\nCodex修正時，按兩個來源各自的有序參照取回四欄，先核對原檔hash，再依當時固定的完整畫布與座標取圖。原先顯示錯的導引和收據沒有覆寫，另留一份更正，檢視器改連到正確的逐格底稿。\n\n前四格和後四格的參照角色也要說清楚。人物實圖提供的是大小與畫法，3D動作圖才是目標相位；拿第一格人物當尺寸參考，不代表第五格就應該照抄第一格的腿。這仍是跑步試驗裡尚未解決的問題。\n\n這次只改檢視用導引，沒有重新產人物。八張人物和動畫的hash保持原值，Astra逐格確認底稿能對回各自提交的參照。後來也補了同來源重新發布的檢查，避免刷新網頁時把已保存的逐格覆核洗回待審。\n\n它留下的教訓是，借用一段動作時，也得帶著那段真正使用過的上下文。人物、底稿、檢查和接受狀態都要追得到各自來源；把檢視器修好，仍不表示跑步的尺度和左右換腳已解決，作者尚未驗收。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜骨架引導整圖實驗】\n\n借用前四格，底稿也要跟著來源走\n\nCodex整理跑步新舊來源時，Astra發現：前四格人物沿用舊圖，檢視器卻全部顯示新後半的參照。這是顯示來源錯配，不是原Luna新增一次產圖失敗。",
+    "2/3 改成按各半實際提交的參照驗hash、取回對應四欄，另存更正，不覆寫原導引收據。八張人物與動畫完全沒改，也沒有新模型呼叫。",
+    "3/3 實圖參照管大小與畫法，3D圖管目標相位。底稿追對來源，仍不代表跑步的尺度與換腳問題已解決；這批動畫作者尚未驗收。 #精靈圖"
+  ],
+  "cards": [
+    {
+      "title": "借用前四格，底稿也要跟著來源走",
+      "images": [
+        {
+          "path": "research/experiments/R039/exports/move/E/native-cells/F01-guide.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R039/inspection/move/E/A02/F01-guide.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "原先誤顯示的參照",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "前半真正使用的參照",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "人物沿用前半，檢視器不能整段改用新後半的模板。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "這兩張是參照圖，不是兩次新增人物生成。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "第一格要追到前半的生成上下文",
+      "images": [
+        {
+          "path": "research/experiments/R039/exports/move/E/frames/F01.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R039/inspection/move/E/A02/F01-guide.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "沿用前半人物",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "前半實際參照",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "修正底稿來源，人物本身沒有重畫或移位。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "前半逐RGBA等於原來源，畫面差異不冒充新模型結果。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "第五格有自己的新參照",
+      "images": [
+        {
+          "path": "research/experiments/R039/exports/move/E/frames/F05.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R039/inspection/move/E/A02/F05-guide.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "新後半人物",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "後半實際參照",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "實圖模板提供大小與畫法，並不代表要照抄模板的抬腿。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "第五格是否完成對側腳接地，仍無法可靠確認。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "姿勢與尺寸參照，是不同角色",
+      "images": [
+        {
+          "path": "research/experiments/R039/guides/move/E/F05/volume.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R039/inspection/move/E/A02/F05-guide.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "第五相位／3D目標",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "實圖／大小與畫法",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "同一格可同時有相位導引及外觀上下文，兩者不互相代替。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "3D底稿正確，不代表生成結果所有肢體都已對應。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "不改人物，仍可修正檢視來源",
+      "images": [
+        {
+          "path": "research/experiments/R039/exports/move/E/frames/F04.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R039/exports/move/E/frames/F05.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "原樣保留／第四格",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "原樣保留／第五格",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "這次只更正逐格底稿，八人物與APNG的hash都不變。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "尺度接點仍有缺陷，沒有因為顯示修好就當動畫通過。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "刷新時，既有覆核也要留下",
+      "images": [
+        {
+          "path": "research/experiments/R039/exports/move/E/frames/F01.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R039/exports/move/E/frames/F05.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "已有逐格判讀",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "已有逐格判讀",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "同來源與同審查版本重播，保留評語、選用狀態與導引更正。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "換圖或換審查版本須重新待審，作者接受仍另記。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "facebook_characters": 642,
+    "threads_characters": [
+      115,
+      64,
+      65
+    ],
+    "new_image_calls_for_cards": 0
+  },
+  "assertions": [
+    {
+      "path": "research/experiments/R039/inspection/move/E/A02/receipt.json",
+      "keys": [
+        "image_calls"
+      ],
+      "value": 0
+    },
+    {
+      "path": "research/experiments/R039/inspection/move/E/A02/receipt.json",
+      "keys": [
+        "art_changes"
+      ],
+      "value": 0
+    }
+  ],
+  "sources": [
+    {
+      "path": "@repo/tools/build_pose_story.py",
+      "sha256": "751dd1d184da6ec0787e9d6117a1f2ab73e4d4b867a2e736a65dabf349b76b13"
+    },
+    {
+      "path": "research/experiments/R039/exports/move/E/frames/F01.png",
+      "sha256": "0db22ed71393b81a94dba29dec7fe87d5f46965e59dca9acfb739875ce96b90a"
+    },
+    {
+      "path": "research/experiments/R039/exports/move/E/frames/F04.png",
+      "sha256": "b9068ec4d0cb35927864277011a831a710aabf164b32e5651773b8ac5ea42fff"
+    },
+    {
+      "path": "research/experiments/R039/exports/move/E/frames/F05.png",
+      "sha256": "3c01c86ceebde0dc237133373a9c28153c053ca909c946015248de912bbb3e7a"
+    },
+    {
+      "path": "research/experiments/R039/exports/move/E/native-cells/F01-guide.png",
+      "sha256": "0db22ed71393b81a94dba29dec7fe87d5f46965e59dca9acfb739875ce96b90a"
+    },
+    {
+      "path": "research/experiments/R039/guides/move/E/F05/volume.png",
+      "sha256": "5d8b5f1a1c0a80a18c9c16581f7f03970ad3614b3ca3ab5e7017136f7b558812"
+    },
+    {
+      "path": "research/experiments/R039/inspection/move/E/A02/F01-guide.png",
+      "sha256": "9405b2fab8bd305d2e2f62c13efc77b26bd14089db61c34f7ee0e85c4d029bc1"
+    },
+    {
+      "path": "research/experiments/R039/inspection/move/E/A02/F05-guide.png",
+      "sha256": "0db22ed71393b81a94dba29dec7fe87d5f46965e59dca9acfb739875ce96b90a"
+    },
+    {
+      "path": "research/experiments/R039/inspection/move/E/A02/receipt.json",
+      "sha256": "49c3d1c351084c35cc81b04f892f01dbc97aaff8c49efa462d83e2b6fe8f75a0"
+    },
+    {
+      "path": "research/experiments/R039/inspection/move/E/A02/script-snapshots-A01.json",
+      "sha256": "1eaba015a7a2f141e280eda61906c812bf100368dfd587da263e8bfb964b68cb"
+    },
+    {
+      "path": "research/experiments/R039/outcome.json",
+      "sha256": "877904845cdbf4977d2792fe1d7d8f0bb2c5e6e9d593f04fc848b27d68c3e75a"
+    },
+    {
+      "path": "research/experiments/R039/reviews/join-astra-A01.md",
+      "sha256": "afac0713e5b3034f7a02e3d18765d2e65dd04b5b3b439573a4e76e0e02d78f54"
+    },
+    {
+      "path": "research/publications/POSE-EXPANSION-20261207/create_posts.py",
+      "sha256": "acca319c7260bdcf3a0ec50d5be98707716e47cc219dc7c2a08e44faf049a535"
+    },
+    {
+      "path": "research/publications/POSE-R001-P001/build.py",
+      "sha256": "3ffec0c5d6f02dd2371b758854c92dc27ef5733320bc2ba6b573056239e5f5b1"
+    }
+  ]
+}

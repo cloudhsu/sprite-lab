@@ -16,7 +16,7 @@ def main():
     runtime.mkdir(exist_ok=True)
     with (runtime / 'http-stdout.log').open('ab') as out, (runtime / 'http-stderr.log').open('ab') as err:
         process = subprocess.Popen(
-            [sys.executable, '-m', 'http.server', str(port), '--bind', '127.0.0.1', '--directory', str(root)],
+            [sys.executable, str(root.parent/'tools/lab_http_server.py'),'--lab','video','--port',str(port)],
             stdout=out, stderr=err, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
     record = {'pid': process.pid, 'url': f'http://127.0.0.1:{port}/viewer/',
               'root': str(root), 'purpose': 'Video lab initialization and future experiment viewer'}

@@ -1,5 +1,5 @@
 import fs from 'node:fs';import path from 'node:path';import {pathToFileURL} from 'node:url';
-import {openPage} from '../sprite-layer-lab/evidence/publications/DEVLOG-20261126/cdp-page.mjs';
+import {openPage} from '../sprite-layer-lab/research/publications/DEVLOG-20261126/cdp-page.mjs';
 const base=process.argv[2];if(!base)throw Error('Provide a new evidence output directory');fs.mkdirSync(base,{recursive:true});const file=path.resolve('sprite-layer-lab/devlogs/index.html');
 const manifest=JSON.parse(fs.readFileSync('sprite-layer-lab/devlogs/manifest.json','utf8'));
 const copies=Object.fromEntries([...new Set([1,5,22,23,33,manifest.topics])].map(n=>{const story=manifest.stories.find(s=>s.number===n);const raw=fs.readFileSync(path.join('sprite-layer-lab/devlogs',story.folder,'發文內容.txt'),'utf8').replace(/^\uFEFF/,'').replaceAll('\r\n','\n');const [facebook,rest]=raw.split('═'.repeat(22)+'\nThreads：主文與依序回覆\n'+'═'.repeat(22));return [n,{facebook:facebook.trim(),threads:rest.trim().split(/(?=^[123]\/3 )/m).map(t=>t.trim())}]}));

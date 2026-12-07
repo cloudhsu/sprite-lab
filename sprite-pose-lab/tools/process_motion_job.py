@@ -1,5 +1,9 @@
 """Lossless per-action export/QC and incremental publication into one viewer."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 from datetime import datetime, timezone
 from concurrent.futures import ThreadPoolExecutor
 import argparse
@@ -11,15 +15,15 @@ import sys
 from PIL import Image
 from attach_motion_references import reference_fields
 
-APP=Path(__file__).resolve().parents[1]
+APP=relocate(Path(__file__)).resolve().parents[1]
 ROOT=APP.parent
-CHECKER=Path('D:/Cloud/cloudbox-skills/.agents/skills/game-art-pipeline/scripts/check_sprite_crop_integrity.py')
-sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
-read=lambda p:json.loads(Path(p).read_text(encoding='utf-8'))
+CHECKER=relocate(Path('D:/Cloud/cloudbox-skills/.agents/skills/game-art-pipeline/scripts/check_sprite_crop_integrity.py'))
+sha=lambda p:hashlib.sha256(relocate(Path(p)).read_bytes()).hexdigest()
+read=lambda p:json.loads(relocate(Path(p)).read_text(encoding='utf-8'))
 
 
 def save(path,value,replace=False):
-    path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
+    path=relocate(Path(path));path.parent.mkdir(parents=True,exist_ok=True)
     with path.open('w'if replace else'x',encoding='utf-8')as stream:json.dump(value,stream,ensure_ascii=False,indent=2);stream.write('\n')
 
 def art_binding(clip):
@@ -29,7 +33,7 @@ def art_binding(clip):
 
 
 def process(round_id,job_id):
-    base=APP/'evidence/experiments'/round_id;job=base/'attempts'/job_id
+    base=relocate(APP/'evidence/experiments'/round_id);job=base/'attempts'/job_id
     inputs=read(job/'inputs.json');meta=read(job/'gui-result.json');action=inputs['action'];direction=inputs['direction'];n=inputs['source_cells']
     if inputs.get('layout')=='PADDED_EQUAL_COLUMNS':
         from process_padded_strip import process as padded_process
@@ -89,7 +93,7 @@ def publish(base,job,out,inputs,meta,findings,artifacts=None):
         version={'id':vid,'kind':'sequence','action':action,'directions':dict(earlier[-1]['directions'])if earlier else{},'status':'新動作人物已產製，作者尚未驗收。','summary':[]}
         versions.append(version)
     previous_direction=version['directions'].get(direction)
-    rel=lambda p:'../'+p.relative_to(APP).as_posix()
+    rel=lambda p:'../'+lab_relative(p, APP).as_posix()
     motion=read(base/'inputs/motion-catalog.json')['actions'][action];frames=[]
     for i,(source,time)in enumerate(zip(inputs['selected_sources'],inputs['timing_ms'])):
         src=out/f'native-cells/F{source+1:02}.png';frame=out/f'frames/F{i+1:02}.png'
@@ -100,7 +104,7 @@ def publish(base,job,out,inputs,meta,findings,artifacts=None):
                        **artifacts.get('frames',{}).get(f'F{i+1:02}',{})})
     version['directions'][direction]={'scope':f'{action}：{inputs["source_cells"]}原生來源／{len(frames)}曝光，{sum(inputs["timing_ms"])}ms；'+('呼吸／步態循環。'if inputs['loop']else'單次。')+'作者尚未驗收。',
         'loop':inputs['loop'],'frames':frames,'source_round':base.name,'raw_atlas':rel(artifacts.get('atlas_path',job/'raw.png')),'atlas_sha256':artifacts.get('atlas_sha256',meta['raw_sha256']),'guide_atlas':rel(artifacts.get('guide_atlas_path',base/f'guides/{action}/{direction}/volume-atlas.png')),
-        'extraction':str((out/'receipt.json').relative_to(APP)),'animation':rel(out/'animation.png')}
+        'extraction':str(lab_relative(out/'receipt.json', APP)),'animation':rel(out/'animation.png')}
     for key in ['atlas_note','source_atlases','atlas_kind']:
         if key in artifacts:version['directions'][direction][key]=artifacts[key]
     same_art=art_binding(previous_direction)==art_binding(version['directions'][direction])
@@ -117,7 +121,7 @@ def publish(base,job,out,inputs,meta,findings,artifacts=None):
     prior_review=entry['directions'].get(direction)
     keep_review=same_art and prior_review and (not artifacts.get('review_sha256')or prior_review.get('review_sha256')==artifacts['review_sha256'])
     if not keep_review:entry['directions'][direction]={'status':'AI_REVIEW_PENDING','common':[f'{inputs["source_cells"]}原生來源／{artifacts.get("source_image_calls",1)}次模型圖集，非獨立逐格試驗。',f'機械{findings["checker_invocations"]}次檢查、{findings["flagged_invocations"]}旗標；原Astra尚未覆核。'],
-        'frames':{},'unknowns':['不可見或不可辨的掌指、握持及承重'],'owner_review':'NOT_REVIEWED','source':str((base/f'checks/{action}/{direction}/receipt.json').relative_to(APP))}
+        'frames':{},'unknowns':['不可見或不可辨的掌指、握持及承重'],'owner_review':'NOT_REVIEWED','source':str(lab_relative(base/f'checks/{action}/{direction}/receipt.json', APP))}
     if artifacts.get('review_sha256'):entry['directions'][direction]['review_sha256']=artifacts['review_sha256']
     save(APP/'viewer/qa-findings.json',qa,True)
     if artifacts.get('select_for_production',True):
@@ -137,7 +141,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--round',required=True);p.add_argument('--job',required=True);a=p.parse_args()
     try:process(a.round,a.job)
     except Exception as exc:
-        base=APP/'evidence/experiments'/a.round;job=base/'attempts'/a.job
+        base=relocate(APP/'evidence/experiments'/a.round);job=base/'attempts'/a.job
         if(job/'gui-result.json').exists():
             stamp=datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
             save(job/('processing-error-'+stamp+'.json'),{'stage':'Native layout/export/QC/publication','error':str(exc),'raw_retained':True,'extra_image_calls':0})

@@ -3,12 +3,16 @@
 The diary move and authorized copy/cover revisions are separate recorded steps.
 """
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[1] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 from datetime import datetime, timezone
 import hashlib
 import html
 import json
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = relocate(Path(__file__)).resolve().parents[1]
 LABS = [
     ('layer', 'sprite-layer-lab', 'L', '分圖層生成實驗', 'EXISTING_EXPERIMENTAL', '分層生成、定位、遮擋與合成'),
     ('pose', 'sprite-pose-lab', 'P', '骨架引導整圖實驗', 'INITIALIZED_NOT_RUN', '骨架／姿勢引導完整人物及動作圖集'),
@@ -25,7 +29,7 @@ TOPICS = [
 
 
 def new(path, text):
-    path = ROOT / path
+    path = relocate(ROOT / path)
     path.parent.mkdir(parents=True, exist_ok=True)
     if not path.exists():
         path.write_text(text, encoding='utf-8', newline='')
@@ -42,16 +46,16 @@ def initialize():
         row = {'id': lab_id, 'path': folder, 'series_prefix': prefix, 'theme': theme,
                'status': status, 'purpose': purpose, 'entry': folder + '/00_START_HERE.md',
                'devlogs': folder + '/devlogs', 'devlog_web': folder + '/devlogs/index.html',
-               'series': folder + '/devlogs/series.json'}
+               'series': folder + '/devlogs/series.json', 'research_root':folder+'/research'}
         if lab_id == 'layer':
-            row['post_metadata_root'] = folder + '/evidence/publications/LAYER-SERIES/posts'
+            row['post_metadata_root'] = row['research_root'] + '/publications/LAYER-SERIES/posts'
             row['article_layout'] = 'flat-post-files-v1'
-            row['publication_register'] = folder + '/evidence/publications/DEVLOG-20261126/publication-status.json'
+            row['publication_register'] = row['research_root'] + '/publications/DEVLOG-20261126/publication-status.json'
         elif lab_id in ('video', 'pose'):
             series_id = lab_id.upper() + '-SERIES'
-            row['post_metadata_root'] = folder + '/evidence/publications/' + series_id + '/posts'
+            row['post_metadata_root'] = row['research_root'] + '/publications/' + series_id + '/posts'
             row['article_layout'] = 'flat-post-files-v1'
-            row['publication_register'] = folder + '/evidence/publications/' + series_id + '/publication-status.json'
+            row['publication_register'] = row['research_root'] + '/publications/' + series_id + '/publication-status.json'
             new_json(row['publication_register'], {'id': series_id + '-PUBLICATION-REGISTER',
                      'version': 1, 'authority': 'User-reported publication only; no publication dates or URLs tracked.', 'events': []})
             new(row['post_metadata_root'] + '/README.md', f'# {prefix} 系列文章 metadata\n\n各篇來源與審查另放此處，實際文章依 series.json。\n')
@@ -63,7 +67,7 @@ def initialize():
             'tools': '只放此 Lab 專屬工具；未有實作時不表示可執行產圖。',
             'devlogs': '本系列文稿、六張配圖、來源與發布狀態；不代替原始實驗。',
         }.items():
-            new(f'{folder}/{leaf}/README.md', f'# {subject}：{leaf}\n\n{description}\n\n遵循根目錄 LAB_GOVERNANCE.md。新 Lab 的初始目錄不代表實驗已執行。\n')
+            new((row['research_root']+'/'+leaf.removeprefix('evidence/') if leaf.startswith('evidence/') else f'{folder}/{leaf}')+'/README.md', f'# {subject}：{leaf}\n\n{description}\n\n遵循根目錄 LAB_GOVERNANCE.md。新 Lab 的初始目錄不代表實驗已執行。\n')
         if lab_id != 'layer':
             new(f'{folder}/00_START_HERE.md', f'# {theme}\n\n狀態：INITIALIZED_NOT_RUN。用途：{purpose}。\n\n[方法](METHOD.md) · [實驗計畫](EXPERIMENT_PLAN.md) · [本系列日誌](devlogs/index.html) · [共用規範](../LAB_GOVERNANCE.md)\n\n目前只有初始結構，尚無新產圖、正式檢查或方法成功率。\n')
             new(f'{folder}/METHOD.md', f'# {subject}方法\n\n文件 ID：METHOD-{prefix}｜版本 0.1｜狀態 DRAFT_NOT_VALIDATED｜維護 root｜接受 使用者。\n\n{purpose}。首輪設計參見[多 Lab 規劃](../docs/多Lab研究與日誌分流規劃.md)。組織結構已建立，方法本身尚未驗證。\n\n生成前須凍結本輪 contract、輸入角色／pose／相機／參考 hash；檢查、人工判讀及使用者接受分欄。未知／遮住的證據不當作通過。\n')
@@ -88,7 +92,7 @@ def initialize():
             '<p><a href="../00_START_HERE.md">本 Lab 入口</a> · <a href="../../README.md">倉庫總入口</a></p></html>')
     new_json('lab-registry.json', {'schema_version': 'sprite-lab-registry-1', 'governance': 'LAB_GOVERNANCE.md',
              'experiment_viewer_policy': 'shared-entry-by-lab', 'devlog_web_policy': 'independent-per-series',
-             'labs': rows, 'shared_root': 'shared'})
+             'labs': rows, 'shared_root': 'shared','evidence_root':'evidence','evidence_policy':'skill-evolution-distillation-only','research_policy':'per-lab-research'})
 
     for section, purpose in {'characters': '共用角色規格與來源索引', 'poses': '3D 姿勢及動作相位來源',
                              'cameras': '視角、投影與相機來源', 'anatomy': '經記錄的解剖與掌向參考',
@@ -98,7 +102,7 @@ def initialize():
     source_refs = []
     for name in ['ART_BRIEF.md', 'action-timeline.json', 'ACTION_PRODUCTION_PLAN.md', 'actors.json']:
         source = ROOT / 'sprite-layer-lab' / name
-        source_refs.append({'path': source.relative_to(ROOT).as_posix(),
+        source_refs.append({'path': lab_relative(source, ROOT).as_posix(),
                             'sha256_at_initialization': hashlib.sha256(source.read_bytes()).hexdigest(),
                             'scope': 'Existing project input; not new anatomy or motion acceptance'})
     new_json('shared/source-index.json', {'schema_version': 1, 'sources': source_refs,

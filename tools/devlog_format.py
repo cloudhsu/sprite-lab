@@ -1,11 +1,15 @@
 """Normalize authorized series headers without changing post bodies or tags."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[1] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import argparse
 from datetime import datetime, timezone
 import hashlib
 import json
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = relocate(Path(__file__)).resolve().parents[1]
 
 
 def normalize_text(raw: bytes, theme: str) -> bytes:
@@ -44,7 +48,7 @@ def main():
         rows = []
         for file, before, after in changes:
             file.write_bytes(after)
-            rows.append({'path': file.relative_to(ROOT).as_posix(),
+            rows.append({'path': lab_relative(file, ROOT).as_posix(),
                          'before_sha256': hashlib.sha256(before).hexdigest(),
                          'after_sha256': hashlib.sha256(after).hexdigest()})
         receipt.parent.mkdir(parents=True, exist_ok=True)

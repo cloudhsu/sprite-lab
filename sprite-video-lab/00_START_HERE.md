@@ -4,7 +4,7 @@
 
 研究「關鍵幀 → 影片模型補出連續動作 → 依原始時間戳抽幀 → 去背與定位 → 精靈圖動畫」。影片流暢、單格可用與整段遊戲動畫可用，分開判定。
 
-[方法](METHOD.md) · [首輪計畫](EXPERIMENT_PLAN.md) · [研究流程網頁](viewer/index.html) · [獨立日誌](devlogs/index.html) · [治理規範](../LAB_GOVERNANCE.md) · [初始化紀錄](evidence/initialization/VIDEO-INIT-20261130/WORKFLOW.md)
+[方法](METHOD.md) · [首輪計畫](EXPERIMENT_PLAN.md) · [研究流程網頁](viewer/index.html) · [獨立日誌](devlogs/index.html) · [治理規範](../LAB_GOVERNANCE.md) · [初始化紀錄](research/initialization/VIDEO-INIT-20261130/WORKFLOW.md)
 
 目前只有研究環境與方法草案：新圖片呼叫 0、影片呼叫 0、原始影片 0、輸出 sprite 0。方法尚未驗證，作者尚未驗收。尚未選定影片模型，也未指定影片執行角色；原 Luna 圖片角色不自動成為影片角色。
 

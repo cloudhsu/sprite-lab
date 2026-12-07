@@ -5,6 +5,10 @@ coordinates, replacement masks and clean-canvas export are reused. Each version
 is written once; provenance and unresolved flags are retained.
 """
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 from datetime import datetime,timezone
 import argparse,copy,hashlib,json
 import numpy as np
@@ -12,12 +16,12 @@ from PIL import Image,ImageDraw,ImageFont
 from export_locked_frame import compose_locked
 
 def publish(project,round_id,attempt_id,version,base_attempt=None,collar_contract=None):
- p=Path(project).resolve();r=p/'evidence/experiments'/round_id;r8=r.parent/'R008';job=r/'attempts'/attempt_id
- sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest();url=lambda f:'../'+f.relative_to(p).as_posix()
+ p=relocate(Path(project)).resolve();r=relocate(p/'evidence/experiments'/round_id);r8=r.parent/'R008';job=r/'attempts'/attempt_id
+ sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest();url=lambda f:'../'+lab_relative(f, p).as_posix()
  def put(path,value):
   path.parent.mkdir(parents=True,exist_ok=True)
   with path.open('x',encoding='utf-8') as f:json.dump(value,f,ensure_ascii=False,indent=2);f.write('\n')
- raw=job/'raw.png';response=json.loads((job/'response.txt').read_text(encoding='utf-8'));assert sha(raw)==sha(Path(response['raw_source']))
+ raw=job/'raw.png';response=json.loads((job/'response.txt').read_text(encoding='utf-8'));assert sha(raw)==sha(relocate(Path(response['raw_source'])))
  im=Image.open(raw).convert('RGBA');assert im.size==(1254,1254),'Measure/calibrate changed raw layout before adoption'
  refinement=None;base_raw=raw
  if base_attempt:
@@ -59,12 +63,12 @@ def publish(project,round_id,attempt_id,version,base_attempt=None,collar_contrac
  layers=[]
  for name,role,source,box in specs:
   pixels=np.asarray(source)[:,:,3].copy();pixels[box[1]:box[3],box[0]:box[2]]=0;assert not pixels.any()
-  dest=partsdir/(name+'.png');source.crop(tuple(box)).save(dest);layers.append({'id':name,'role':role,'source':dest.relative_to(p).as_posix(),'sha256':sha(dest),'paste_xy':box[:2],'storage_crop_xyxy':box})
+  dest=partsdir/(name+'.png');source.crop(tuple(box)).save(dest);layers.append({'id':name,'role':role,'source':lab_relative(dest, p).as_posix(),'sha256':sha(dest),'paste_xy':box[:2],'storage_crop_xyxy':box})
  for side,source,box in patches:
-  dest=partsdir/(side+'-BOOT.png');source.save(dest);layers.append({'id':side+'-BOOT','role':'FORMAL_AI_PATCH','source':dest.relative_to(p).as_posix(),'sha256':sha(dest),'paste_xy':box[:2],'storage_crop_xyxy':box})
+  dest=partsdir/(side+'-BOOT.png');source.save(dest);layers.append({'id':side+'-BOOT','role':'FORMAL_AI_PATCH','source':lab_relative(dest, p).as_posix(),'sha256':sha(dest),'paste_xy':box[:2],'storage_crop_xyxy':box})
  denied=[sha(f) for f in (r/'guides').glob('*.png')]
  recipe={'id':round_id+'-NW-F05-'+version,'version':version,'direction':'NW','frame':'F05','canvas':[1254,1254],'pivot':[627.,959.7679596858778],
-         'layers':layers,'forbidden_guide_raster_sha256':denied,'boot_mappings':mapping,'raw':{'path':raw.relative_to(p).as_posix(),'sha256':sha(raw)},'base_boot_raw':{'path':base_raw.relative_to(p).as_posix(),'sha256':sha(base_raw)},'base':'R008-V002','new_art_acceptance':'PENDING','limits':'Rawanatomy/projection/styleandactualseamreviewseparatefromcleanexport.'}
+         'layers':layers,'forbidden_guide_raster_sha256':denied,'boot_mappings':mapping,'raw':{'path':lab_relative(raw, p).as_posix(),'sha256':sha(raw)},'base_boot_raw':{'path':lab_relative(base_raw, p).as_posix(),'sha256':sha(base_raw)},'base':'R008-V002','new_art_acceptance':'PENDING','limits':'Rawanatomy/projection/styleandactualseamreviewseparatefromcleanexport.'}
  final,log=compose_locked(recipe,p);fp=out/'NW-F05.png';final.save(fp);recipe['final_sha256']=sha(fp);put(out/'NW-F05.json',recipe)
  diff=np.any(np.array(final)!=np.array(prior),axis=2);assert not np.any(diff&~union)
  replay,_=compose_locked(recipe,p);assert np.array_equal(np.array(final),np.array(replay));replay.save(checks/'independent-replay.png')
@@ -98,4 +102,4 @@ def publish(project,round_id,attempt_id,version,base_attempt=None,collar_contrac
 
 if __name__=='__main__':
  parser=argparse.ArgumentParser();parser.add_argument('--round',required=True);parser.add_argument('--attempt',required=True);parser.add_argument('--version',required=True);parser.add_argument('--base-attempt');parser.add_argument('--collar-contract');args=parser.parse_args()
- print(json.dumps(publish(Path(__file__).resolve().parents[1],args.round,args.attempt,args.version,args.base_attempt,args.collar_contract),ensure_ascii=False))
+ print(json.dumps(publish(relocate(Path(__file__)).resolve().parents[1],args.round,args.attempt,args.version,args.base_attempt,args.collar_contract),ensure_ascii=False))

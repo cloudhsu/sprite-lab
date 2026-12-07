@@ -4,6 +4,10 @@ The CLI resumes an existing role; image generation itself uses the built-in
 tool. Root owns hash validation, active-hold leases and exact artifact custody.
 """
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 from datetime import datetime, timezone
 import argparse
 import hashlib
@@ -15,38 +19,38 @@ import subprocess
 import sys
 from PIL import Image
 
-APP=Path(__file__).resolve().parents[1]
+APP=relocate(Path(__file__)).resolve().parents[1]
 ROOT=APP.parent
-PRODUCTION=APP/'evidence/production/MOTION-002-20261203'
+PRODUCTION=relocate(APP/'evidence/production/MOTION-002-20261203')
 SESSION='01a1ec7e-b958-7c41-a61c-63f19eba1669'
 HOLD=ROOT/'sprite-layer-lab/runtime/generation-hold.json'
-sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
-read=lambda p:json.loads(Path(p).read_text(encoding='utf-8-sig'))
+sha=lambda p:hashlib.sha256(relocate(Path(p)).read_bytes()).hexdigest()
+read=lambda p:json.loads(relocate(Path(p)).read_text(encoding='utf-8-sig'))
 
 
 def put(path,value):
-    path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
+    path=relocate(Path(path));path.parent.mkdir(parents=True,exist_ok=True)
     with path.open('x',encoding='utf-8')as stream:
         stream.write(value if isinstance(value,str)else json.dumps(value,ensure_ascii=False,indent=2)+'\n')
 
 
 def prepare(round_id,actions,directions):
-    base=APP/'evidence/experiments'/round_id
+    base=relocate(APP/'evidence/experiments'/round_id)
     if base.exists()and any(p.name!='history'for p in base.iterdir()):raise ValueError('Preserve existing round')
     base.mkdir(parents=True,exist_ok=True)
     catalog=read(PRODUCTION/'motion-catalog.json');old=read(APP/'viewer/catalog.json')
     copied={}
-    for name,path in [('identity.png',APP/'evidence/experiments/R011/inputs/identity.png'),
+    for name,path in [('identity.png',relocate(APP/'evidence/experiments/R011/inputs/identity.png')),
                       ('motion-catalog.json',PRODUCTION/'motion-catalog.json'),('envelope.json',PRODUCTION/'envelope.json'),
-                      ('builder.py',APP/'tools/build_motion_guides_v2.py'),('producer.py',Path(__file__)),
+                      ('builder.py',APP/'tools/build_motion_guides_v2.py'),('producer.py',relocate(Path(__file__))),
                       ('exporter.py',APP/'tools/export_action_atlas.py')]:
-        dest=base/'inputs'/name;dest.parent.mkdir(exist_ok=True);dest.write_bytes(path.read_bytes());copied[str(dest.relative_to(base))]={'source':str(path),'sha256':sha(path)}
+        dest=base/'inputs'/name;dest.parent.mkdir(exist_ok=True);dest.write_bytes(path.read_bytes());copied[str(lab_relative(dest, base))]={'source':str(path),'sha256':sha(path)}
     for direction in directions:
         version='ATLAS-W-P011'if direction=='W'else'ATLAS-V002'
         seq=next(s for s in old['sequences']if s['id']==version)
         frame=seq['directions'][direction]['frames'][0]
-        path=(APP/'viewer'/frame['raw']).resolve();dest=base/'inputs'/f'{direction}-appearance-only.png';dest.write_bytes(path.read_bytes())
-        copied[str(dest.relative_to(base))]={'source':str(path),'sha256':sha(path),'role':'Facing/costume rendering only, not target pose or accepted anatomy'}
+        path=relocate(APP/'viewer'/frame['raw']).resolve();dest=base/'inputs'/f'{direction}-appearance-only.png';dest.write_bytes(path.read_bytes())
+        copied[str(lab_relative(dest, base))]={'source':str(path),'sha256':sha(path),'role':'Facing/costume rendering only, not target pose or accepted anatomy'}
     jobs=[]
     views={'N':'strict BACK view, no front face', 'NE':'BACK three-quarter, screen-right and away',
            'E':'strict SIDE profile facing screen-right','SE':'FRONT three-quarter facing screen-right',
@@ -81,10 +85,10 @@ Anatomical RIGHT holds ONE straight silver sword; anatomical LEFT is empty. Cont
 ACTION {action}: {intent[action]}
 {phases}
 All remaining cells EMPTY. Adjacent figures must depict consecutive phases of ONE movement; preserve the same head/torso/boot scale and shared root/pivot. No effects, slash trails, aura, afterimages, baked guide colors or 3D scaffold. Exactly ONE raw sheet, no alternates or cleaned copies.'''
-            packet={'prompt':prompt,'transparent_background':True,'referenced_image_paths':[str(p.resolve())for p in refs]}
+            packet={'prompt':prompt,'transparent_background':True,'referenced_image_paths':[str(relocate(p).resolve())for p in refs]}
             put(job/'prompt.txt',prompt+'\n');put(job/'tool-packet.json',packet)
             put(job/'inputs.json',{'job_id':job_id,'round':round_id,'action':action,'direction':direction,
-                'references':[{'path':str(p.resolve()),'sha256':sha(p)}for p in refs],'output_path':str((job/'raw.png').resolve()),
+                'references':[{'path':str(relocate(p).resolve()),'sha256':sha(p)}for p in refs],'output_path':str(relocate(job/'raw.png').resolve()),
                 'source_cells':n,'timing_ms':motion['times'],'selected_sources':motion['selected_sources'],'loop':motion['loop']})
             wrapper='// @exec: {"yield_time_ms": 120000, "max_output_tokens": 1000}\nconst packet='+json.dumps(packet,ensure_ascii=False)+';\nconst result=await tools.image_gen__imagegen(packet);\ntext({job_id:'+json.dumps(job_id)+',output_hint:result.output_hint??null,result_keys:Object.keys(result)});\ngeneratedImage(result);\n'
             put(job/'function-call.js',wrapper);jobs.append(job_id)
@@ -98,27 +102,33 @@ All remaining cells EMPTY. Adjacent figures must depict consecutive phases of ON
     put(base/'WORKFLOW.md',f'# {round_id} 真正動作產製\n\n文件ID：POSE-{round_id}-WORKFLOW｜版本1.0｜2026-12-03｜狀態 PREPARED／人物尚未生成｜維護 root｜審查 原Astra｜美術接受 使用者。\n\nS01：依作者「製作完成」執行{actions}、{directions}，共{len(jobs)}個有界工作。每方向完整一張3×3圖集，原生來源格數及曝光分列。\n\nS02：同一套保留世界比例／左右鞋掌與深度渲染重定向到新姿勢。所有相位八向包絡程式通過，完整網格／關節、色塊、線稿和深度可追溯。骨架正確不算成圖正確。\n\nS03：固定角色身份、目標相位與視角上下文三ref；字面prompt、wrapper及來源hash保存。下一步原Astra核精確preflight，root保留active hold只開當批1–2call。人物尚未生成，不將準備當完成。\n')
     files=sorted(p for p in base.rglob('*')if p.is_file()and 'history'not in p.relative_to(base).parts and p.name!='WORKFLOW.md')
     put(base/'contracts/candidate-v1.json',{'status':'AWAITING_ORIGINAL_ASTRA','budget':read(base/'contract.json')['budget'],'jobs':jobs,
-         'bound_files':[{'path':p.relative_to(ROOT).as_posix(),'sha256':sha(p)}for p in files]})
+         'bound_files':[{'path':lab_relative(p, ROOT).as_posix(),'sha256':sha(p)}for p in files]})
     print(json.dumps({'round':round_id,'jobs':jobs,'candidate_sha256':sha(base/'contracts/candidate-v1.json'),'bound_files':len(files)}))
 
 
-def validate(base,job_id):
-    base=Path(base).resolve();proof=base/'contracts/preflight-v1.json';p=read(proof)
+def validate(base,job_id,proposed_hold=None):
+    base=relocate(Path(base)).resolve();proof=base/'contracts/preflight-v1.json';p=read(proof)
     if p['status']!='MODEL_TRIAL_ALLOWED' or job_id not in p['jobs']:raise ValueError('Unreviewed job')
     if p['budget']!={'total_image_calls':len(p['jobs']),'per_job':1,'automatic_retry':0,'repair_calls':0}:raise ValueError('Invalid budget')
     for row in p['bound_files']:
-        f=(ROOT/row['path']).resolve()
-        if not f.is_relative_to(base)or sha(f)!=row['sha256']:raise ValueError('Bound file changed: '+row['path'])
-    hold=read(HOLD);expected={'preflight':'../sprite-pose-lab/'+proof.relative_to(APP).as_posix(),'preflight_sha256':sha(proof)}
+        f=relocate(ROOT/row['path']).resolve()
+        if not lab_contains(f, base)or sha(f)!=row['sha256']:raise ValueError('Bound file changed: '+row['path'])
+    hold=read(HOLD)if proposed_hold is None else proposed_hold;expected={'preflight':'../sprite-pose-lab/'+lab_relative(proof, APP).as_posix(),'preflight_sha256':sha(proof)}
     if not hold['active']or hold['allowed_trial_jobs'].get(job_id)!=expected:raise ValueError('No exact active-hold allowance')
     job=base/'attempts'/job_id
-    if not job.is_relative_to(base)or any((job/n).exists()for n in ['call-start.json','raw.png','gui-result.json','error.json']):raise ValueError('Job already claimed or escaped')
+    if not lab_contains(job, base)or any((job/n).exists()for n in ['call-start.json','raw.png','gui-result.json','error.json']):raise ValueError('Job already claimed or escaped')
     packet=read(job/'tool-packet.json');inputs=read(job/'inputs.json')
     if len(packet['referenced_image_paths'])!=3 or packet['transparent_background']is not True:raise ValueError('Unexpected packet')
     if packet['referenced_image_paths']!=[r['path']for r in inputs['references']]:raise ValueError('Changed ref order')
     for r in inputs['references']:
-        f=Path(r['path']).resolve()
-        if not f.is_relative_to(base)or sha(f)!=r['sha256']:raise ValueError('Changed ref hash')
+        # Read-only historical relocation must never validate a different locator
+        # than the literal file that will be submitted to the image tool.
+        from pathlib import Path as LiteralPath
+        literal=LiteralPath(r['path'])
+        if not literal.is_absolute()or not literal.is_file():raise ValueError('Submitted literal reference is missing')
+        f=relocate(Path(r['path'])).resolve()
+        if literal.resolve()!=f:raise ValueError('Submitted reference is a legacy locator')
+        if not lab_contains(f, base)or sha(f)!=r['sha256']:raise ValueError('Changed ref hash')
     if inputs['output_path']!=str(job/'raw.png')or (job/'prompt.txt').read_text(encoding='utf-8').rstrip('\n')!=packet['prompt']:raise ValueError('Prompt/destination mismatch')
     return job,packet
 
@@ -157,11 +167,11 @@ def collect(job,last):
     call=calls[0];actual_hints=list(hints(outputs.get(call['call_id'],{})))
     sources=[]
     for hint in actual_hints:
-        sources.extend(Path(p).resolve()for p in re.findall(r'([A-Za-z]:\\[^:\r\n]*?\\exec-[0-9a-f-]{36}\.png)',hint))
+        sources.extend(relocate(Path(p)).resolve()for p in re.findall(r'([A-Za-z]:\\[^:\r\n]*?\\exec-[0-9a-f-]{36}\.png)',hint))
     sources=list(dict.fromkeys(sources))
     if len(sources)!=1:raise ValueError('No unique full-path image artifact in exact matching tool output')
     source=sources[0]
-    if not source.is_relative_to(Path.home()/'.codex/generated_images'/SESSION)or not source.is_file():raise ValueError('Artifact outside original role output root')
+    if not lab_contains(source, Path.home()/'.codex/generated_images'/SESSION)or not source.is_file():raise ValueError('Artifact outside original role output root')
     if (job/'raw.png').exists():raise ValueError('Never replace raw')
     shutil.copyfile(source,job/'raw.png')
     if source.read_bytes()!=(job/'raw.png').read_bytes():raise ValueError('Raw copy differs')
@@ -179,11 +189,11 @@ def collect(job,last):
 
 def run_pair(round_id,job_ids):
     if not 1<=len(job_ids)<=2:raise ValueError('Only1–2 approved calls per lease')
-    base=APP/'evidence/experiments'/round_id;proof=base/'contracts/preflight-v1.json';approval=read(base/'preflight/astra-approval.json')
+    base=relocate(APP/'evidence/experiments'/round_id);proof=base/'contracts/preflight-v1.json';approval=read(base/'preflight/astra-approval.json')
     if approval['preflight_sha256']!=sha(proof):raise ValueError('Approval hash mismatch')
     baseline=HOLD.read_bytes();hold=read(HOLD)
     if not hold['active']:raise ValueError('Preserve existing active hold')
-    for job_id in job_ids:hold['allowed_trial_jobs'][job_id]={'preflight':'../sprite-pose-lab/'+proof.relative_to(APP).as_posix(),'preflight_sha256':sha(proof)}
+    for job_id in job_ids:hold['allowed_trial_jobs'][job_id]={'preflight':'../sprite-pose-lab/'+lab_relative(proof, APP).as_posix(),'preflight_sha256':sha(proof)}
     runtime=APP/'runtime'/round_id;runtime.mkdir(exist_ok=True)
     lease_id='-'.join(job_ids);put(base/'checks'/('lease-'+lease_id+'.json'),{'baseline_hold_sha256':hashlib.sha256(baseline).hexdigest(),'jobs':job_ids,'preflight_sha256':sha(proof),'active':True})
     HOLD.write_text(json.dumps(hold,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

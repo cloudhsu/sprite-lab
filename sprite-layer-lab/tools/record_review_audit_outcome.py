@@ -1,8 +1,12 @@
 """Close this audit checkpoint honestly; no claim that the artwork is fixed."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 from datetime import datetime,timezone
 import hashlib,json
-root=Path(__file__).resolve().parents[1];r5=root/'evidence/experiments/R005';r6=root/'evidence/experiments/R006'
+root=relocate(Path(__file__)).resolve().parents[1];r5=relocate(root/'evidence/experiments/R005');r6=relocate(root/'evidence/experiments/R006')
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 now=datetime.now(timezone.utc).isoformat()
 qc=json.loads((r6/'checks/technical-A02/report.json').read_text(encoding='utf-8'))
@@ -24,7 +28,7 @@ outcome={'recorded_at_utc':now,'status':'INITIAL_ART_OWNER_REJECTED_REPAIRS_STOP
 with (r6/'outcome.json').open('x',encoding='utf-8') as f:json.dump(outcome,f,ensure_ascii=False,indent=2);f.write('\n')
 with (r6/'workflow-events.jsonl').open('a',encoding='utf-8') as f:
  f.write(json.dumps({'timestamp_utc':now,'step':'S05','status':'HELD_BEFORE_TOOL_CALL','job':held.parent.name,'call_attempted':False,
-                    'control_record':held.relative_to(r6).as_posix(),'queue_wrapper_exit':'Old runner exited after missing execution; this was a deliberate pre-call hold,not a tool failure.'},ensure_ascii=False)+'\n')
+                    'control_record':lab_relative(held, r6).as_posix(),'queue_wrapper_exit':'Old runner exited after missing execution; this was a deliberate pre-call hold,not a tool failure.'},ensure_ascii=False)+'\n')
  f.write(json.dumps({'timestamp_utc':now,'step':'S08','status':'REVIEW_PROCESS_AUDITED','ready_candidates':0,'all_art_fixed':False},ensure_ascii=False)+'\n')
 for p,notice in [(r5/'00_README.md','目前處置：V003/F05與V004/F05皆遭使用者否決。原始判讀與更正並存；正式人物候選0。'),
                  (r6/'00_README.md','目前處置：初輪A/B各2格的空手遭使用者群組否決；9次已回圖，下一個呼叫前受控停止。正式人物候選0。'),

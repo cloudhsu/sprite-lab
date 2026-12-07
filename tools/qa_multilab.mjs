@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
-import {openPage} from '../sprite-layer-lab/evidence/publications/DEVLOG-20261126/cdp-page.mjs';
+import {openPage} from '../sprite-layer-lab/research/publications/DEVLOG-20261126/cdp-page.mjs';
 
 const root=process.cwd(),registry=JSON.parse(fs.readFileSync('lab-registry.json','utf8')),results=[];
 for(const lab of registry.labs){

@@ -1,10 +1,10 @@
 # 實際目錄、來源與改名銜接
 
-文件 ID：SPRITE-LAB-MAP-001｜版本 1.6｜2026-11-30｜狀態 CURRENT STRUCTURE｜分類：內部工程｜維護 root。
+文件 ID：SPRITE-LAB-MAP-001｜版本 1.7｜2026-12-07｜狀態 CURRENT STRUCTURE｜分類：內部工程｜維護 root。
 
 ## 主入口與權威
 
-整個 Sprite Lab 的經驗提煉統一保留於 repo 根目錄 `evidence/`，入口為 `evidence/README.md`。此處放跨 Lab 案例、去識別候選、來源 hash 與演化對照；各 Lab 原始 experiments、圖層和日誌不搬移。去識別候選、人工隱私審查、正式 Eval 與 Skill 採用分開記錄。
+整個 Sprite Lab 的經驗提煉統一保留於 repo 根目錄 `evidence/`，入口為 `evidence/README.md`。此處放跨 Lab 案例、去識別候選、來源 hash 與演化對照；原始 experiments、提示詞、原圖、圖層、檢查和製作來源保留在各 Lab 的 research/；日誌文圖仍在 devlogs/。各 Lab 不再建立 evidence/。原先混用名稱的 research/evidence 邊界依 ADR-004 更正；根 evidence 只管技能蒸餾。去識別候選、人工隱私審查、正式 Eval 與 Skill 採用分開記錄。
 
 | 資料 | 當前權威與位置 | 相依投影／更新觸發 |
 | --- | --- | --- |
@@ -15,7 +15,7 @@
 | 發布確認 | evidence/publications/DEVLOG-20261126/publication-status.json | 發布紀錄.md、manifest、HTML、private metadata；只依使用者確認 |
 | 原始研究 | evidence/experiments/R000～R016、各自 frozen inventory | 不隨日誌搬動或更改；歷史路徑與 hash 保留原意 |
 
-上述 layer 路徑均相對 sprite-layer-lab。每篇只有一份 TXT 和六張 PNG，沒有 images/ 或其他附檔；各篇同層，實際篇數依 series.json。layer 日誌唯一網頁為 devlogs/index.html。其他 Lab 日誌各自獨立，未執行的系列維持零生成狀態。
+本節表內歷史 evidence 路徑現以 sprite-layer-lab/research 取代；物理權威見 registry 的 research_root，歷史資料字串不回寫。每篇只有一份 TXT 和六張 PNG，沒有 images/ 或其他附檔；各篇同層，實際篇數依 series.json。layer 日誌唯一網頁為 devlogs/index.html。其他 Lab 日誌各自獨立，未執行的系列維持零生成狀態。
 
 ## 工具責任與路徑消費者
 
@@ -34,7 +34,7 @@
 
 `sprite-pose-lab` 的 R001 在同一 SE/F05 比較骨架與骨架加體積圖，兩組均生成完整人物；不是跨 Lab 的 CMP001。現行方法／計畫為 METHOD-P／PLAN-P，實際原圖、prompt、參考 hash、preflight、失敗與覆核保存在 evidence/experiments/R001。原 Luna／Astra 繼續沿用；兩個 pose-only allowance 使用後關閉並逐位元恢復父 hold，layer 研究仍暫緩。
 
-viewer/index.html 配同一 catalog.json，8767 只服務 pose Lab。日誌採 flat-post-files-v1，由 `tools/devlog_series.py --lab pose` 刷新單一 reader；P001 起編，發布 ledger／metadata 在 evidence/publications/POSE-SERIES。舊空系列的 series.json 與 index.html 位元組留在該處 initialization-before，不回寫為曾有研究成果。P001 的文章／六圖生成器是 evidence/publications/POSE-R001-P001/build.py，真實原圖與固定展示裁窗另列，不用產圖模型假造證據。
+viewer/index.html 配同一 catalog.json，8767 只服務 pose Lab（含自己的 research，舊 /evidence 路由限定到同一 Lab）。日誌採 flat-post-files-v1，由 `tools/devlog_series.py --lab pose` 刷新單一 reader；P001 起編，發布 ledger／metadata 在 evidence/publications/POSE-SERIES。舊空系列的 series.json 與 index.html 位元組留在該處 initialization-before，不回寫為曾有研究成果。P001 的文章／六圖生成器是 evidence/publications/POSE-R001-P001/build.py，真實原圖與固定展示裁窗另列，不用產圖模型假造證據。
 
 ## Video Lab（2026-11-30 新增）
 

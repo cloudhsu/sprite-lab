@@ -1,8 +1,12 @@
 """Append owner corrections; current disposition never rewrites past verdicts."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 from datetime import datetime,timezone
 import hashlib,json
-root=Path(__file__).resolve().parents[1];r5=root/'evidence/experiments/R005';r6=root/'evidence/experiments/R006'
+root=relocate(Path(__file__)).resolve().parents[1];r5=relocate(root/'evidence/experiments/R005');r6=relocate(root/'evidence/experiments/R006')
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 def put(p,v):
     p.parent.mkdir(parents=True,exist_ok=True)

@@ -1,5 +1,9 @@
 """Read-only validation of multi-lab structure and completed legacy articles."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[1] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import argparse
 import json
 
@@ -14,17 +18,22 @@ def validate(root):
         ids.add(row['id'])
         prefixes.add(row['series_prefix'])
         for key in ['path', 'entry', 'devlogs', 'devlog_web', 'series']:
-            path = (root / row[key]).resolve()
-            if not path.is_relative_to(root) or not path.exists():
+            path = relocate(root / row[key]).resolve()
+            if not lab_contains(path, root) or not path.exists():
                 issues.append('Missing or external ' + key + ': ' + row[key])
         series = json.loads((root / row['series']).read_text(encoding='utf-8'))
         if series['lab_id'] != row['id'] or series['theme'] != row['theme']:
             issues.append('Series/registry drift: ' + row['id'])
         if series['publication_dates_tracked'] or series['post_urls_tracked']:
             issues.append('Unexpected publication time/link tracking: ' + row['id'])
-        for leaf in ['evidence/experiments', 'evidence/amendments', 'references', 'tools']:
+        evidence=(root/row['research_root']).resolve()
+        if evidence!=root/row['path']/'research'or not evidence.is_dir():issues.append('Invalid per-Lab research: '+row['id'])
+        if (root/row['path']/'evidence').exists():issues.append('Forbidden old evidence directory: '+row['id'])
+        for leaf in ['references', 'tools']:
             if not (root / row['path'] / leaf).is_dir():
                 issues.append('Missing scaffold: ' + row['id'] + '/' + leaf)
+        for leaf in ['experiments','amendments']:
+            if not(evidence/leaf).is_dir():issues.append('Missing research scaffold: '+row['id']+'/'+leaf)
         evolution = root / row['path'] / 'evolution.jsonl'
         for line in evolution.read_text(encoding='utf-8').splitlines():
             if line.strip():
@@ -44,9 +53,9 @@ def validate(root):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1])
+    parser.add_argument('--root', type=Path, default=relocate(Path(__file__)).resolve().parents[1])
     args = parser.parse_args()
-    issues = validate(args.root.resolve())
+    issues = validate(relocate(args.root).resolve())
     print(json.dumps({'status': 'FAIL' if issues else 'PASS', 'issues': issues}, ensure_ascii=False))
     raise SystemExit(1 if issues else 0)
 

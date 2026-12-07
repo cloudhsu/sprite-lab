@@ -11,11 +11,15 @@ from datetime import datetime, timezone
 import hashlib
 import json
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[1] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import re
 import subprocess
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = relocate(Path(__file__)).resolve().parents[1]
 APP = ROOT / 'sprite-layer-lab'
 DIARY = ROOT / next(row['devlogs'] for row in json.loads((ROOT / 'lab-registry.json').read_text(encoding='utf-8'))['labs'] if row['id'] == 'layer')
 
@@ -72,12 +76,12 @@ def audit(output: Path | None, verify_index: bool) -> dict:
     def checksum(file: Path) -> str | None:
         if not file.is_file():
             return None
-        name = file.relative_to(ROOT).as_posix()
+        name = lab_relative(file, ROOT).as_posix()
         return hashes.get(name) or hashlib.sha256(file.read_bytes()).hexdigest()
 
     freezes = []
     for number in range(8, 17):
-        base = APP / 'evidence' / 'experiments' / f'R{number:03}'
+        base = relocate(APP / 'evidence' / 'experiments' / f'R{number:03}')
         inventory = base / 'checkpoints' / 'C001' / 'inventory.json'
         source = json.loads(inventory.read_text(encoding='utf-8-sig'))
         failures = []
@@ -87,14 +91,14 @@ def audit(output: Path | None, verify_index: bool) -> dict:
             checked += 1
             actual = checksum(file)
             if actual != row['sha256']:
-                failures.append({'path': file.relative_to(ROOT).as_posix(), 'expected': row['sha256'], 'actual': actual})
+                failures.append({'path': lab_relative(file, ROOT).as_posix(), 'expected': row['sha256'], 'actual': actual})
         snapshots = source.get('authority_and_view_snapshots', [])
         for row in snapshots:
             file = inventory.parent / row['snapshot']
             actual = checksum(file)
             if actual != row['sha256']:
-                failures.append({'path': file.relative_to(ROOT).as_posix(), 'expected': row['sha256'], 'actual': actual})
-        freezes.append({'round': base.name, 'inventory': inventory.relative_to(ROOT).as_posix(),
+                failures.append({'path': lab_relative(file, ROOT).as_posix(), 'expected': row['sha256'], 'actual': actual})
+        freezes.append({'round': base.name, 'inventory': lab_relative(inventory, ROOT).as_posix(),
                         'source_files_checked': checked, 'authority_snapshots_checked': len(snapshots),
                         'status': 'PASS' if not failures else 'FAIL', 'failures': failures})
 
@@ -114,7 +118,7 @@ def audit(output: Path | None, verify_index: bool) -> dict:
     diary_ok = (all(diary_counts[key] == count for key, count in {'topics': expected_topics, 'texts': expected_topics, 'pngs': expected_topics * 6}.items())
                 and diary_entries == diary_counts['files'] - 1 and not diary_failures)
 
-    required = [p.relative_to(ROOT).as_posix() for folder in [APP / 'evidence', DIARY]
+    required = [lab_relative(p, ROOT).as_posix() for folder in [APP / 'evidence', DIARY]
                 for p in folder.rglob('*') if p.is_file() and '__pycache__' not in p.parts and p.suffix not in {'.pyc', '.pyo'}]
     missing_from_scope = sorted(set(required) - set(candidates))
     staged = {'status': 'NOT_RUN'}
@@ -171,8 +175,8 @@ def main() -> None:
     parser.add_argument('--output', type=Path, help='Save a receipt within the repository; defaults to read-only stdout.')
     parser.add_argument('--verify-index', action='store_true', help='Compare every candidate with its actual staged Git blob.')
     args = parser.parse_args()
-    output = args.output.resolve() if args.output else None
-    if output and not output.is_relative_to(ROOT):
+    output = relocate(args.output).resolve() if args.output else None
+    if output and not lab_contains(output, ROOT):
         raise SystemExit('Receipt must stay inside the repository.')
     result = audit(output, args.verify_index)
     if output:

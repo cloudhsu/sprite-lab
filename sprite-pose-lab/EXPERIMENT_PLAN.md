@@ -2,7 +2,7 @@
 
 文件 ID：PLAN-P｜版本 0.10｜2026-12-02｜狀態 R011 W可見修正候選／全段及其他方向未驗收｜分類：內部研究｜維護 root。
 
-最新排程依[作者具名綁定](evidence/amendments/OWNER-R001-20261130/binding.json)：A、B美術、自然姿勢與掌指均接受，偏好B持劍臂彎曲。以B原圖為SE/F05，[R002先完成SE八曝光，再逐向擴atk01八方向](evidence/experiments/R002/PLAN.md)。F08重用F01、745ms非等速，一次播放停F08。新格與動畫作者尚未驗收。
+最新排程依[作者具名綁定](research/amendments/OWNER-R001-20261130/binding.json)：A、B美術、自然姿勢與掌指均接受，偏好B持劍臂彎曲。以B原圖為SE/F05，[R002先完成SE八曝光，再逐向擴atk01八方向](research/experiments/R002/PLAN.md)。F08重用F01、745ms非等速，一次播放停F08。新格與動畫作者尚未驗收。
 
 先審共同輸入與方法假設，再以小樣本驗證。跨 Lab 的 L0/P0/P1/P2 由 comparisons/CMP001/contract.json 管理；尚未凍結為可執行呼叫。
 
@@ -17,7 +17,7 @@
 | P4 未開始 | atk01 八方向完整動畫 | 逐方向同相位，不能鏡像換持劍側；輸出圖集及動畫後重播與美術覆核分開 |
 | P5 未開始 | 一次生成整張骨架動作圖集；其他動作 | 另立圖集漏格／重複／串格／有效解析度試驗，不與逐格方法混算。idle、move、dash、atk02／03、cast、hurt 沿既有動作規劃與接點再驗 |
 
-首輪 [R001契約](evidence/experiments/R001/contract.json) 已預先定義診斷旗標與可見證據限制；[逐步紀錄](evidence/experiments/R001/WORKFLOW.md) 保存本機準備失敗、Astra 修正與後續結果。3D 導引數學正確只支持投影一致，不認證生成的人物或人體工學。
+首輪 [R001契約](research/experiments/R001/contract.json) 已預先定義診斷旗標與可見證據限制；[逐步紀錄](research/experiments/R001/WORKFLOW.md) 保存本機準備失敗、Astra 修正與後續結果。3D 導引數學正確只支持投影一致，不認證生成的人物或人體工學。
 
 本 Lab 的生成角色仍為原 Luna，Astra 原會話覆核，root 寫程式／紀錄／合併及提交。layer 維持 PAUSED_BY_OWNER；共用hold只可加入本階段精確預審的pose-only有界控制紀錄，不改 layer 圖、實驗、日誌或方法。拒絕、無圖與完成都關閉額度。
 
@@ -48,7 +48,7 @@ R002第一批尺度跳動，R003單次後靴參照仍不足，後4格已關閉�
 
 ## R009已完成與下一個有界提案
 
-2026-12-02：W全線與去BODY隱藏線兩組各1call已完成，[結果](evidence/experiments/R009/outcome.json)未採納新配方；原Luna/Astra恢復且未換角色，hold原bytes已恢復。只在B F07有近側空手改善，持劍側／F02與嚴格格界仍不足，B F04新增偏差。下一步優先測身份參照的姿勢資訊，來源與判準依[FOLLOWUP_RESEARCH](FOLLOWUP_RESEARCH.md)；新contract／預審／allowance未建立，不挪用本輪額度。
+2026-12-02：W全線與去BODY隱藏線兩組各1call已完成，[結果](research/experiments/R009/outcome.json)未採納新配方；原Luna/Astra恢復且未換角色，hold原bytes已恢復。只在B F07有近側空手改善，持劍側／F02與嚴格格界仍不足，B F04新增偏差。下一步優先測身份參照的姿勢資訊，來源與判準依[FOLLOWUP_RESEARCH](FOLLOWUP_RESEARCH.md)；新contract／預審／allowance未建立，不挪用本輪額度。
 
 ## R010／R011實際進度與停止點
 

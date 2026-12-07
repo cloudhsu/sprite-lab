@@ -3,6 +3,10 @@
 These are explicit 3D references, never substitute final sprite artwork.
 """
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import copy
 import hashlib
 import importlib.util
@@ -11,9 +15,9 @@ import math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-APP = Path(__file__).resolve().parents[1]
+APP = relocate(Path(__file__)).resolve().parents[1]
 ROOT = APP.parent
-BASE = APP / 'evidence/production/MOTION-002-20261203'
+BASE = relocate(APP / 'evidence/production/MOTION-002-20261203')
 VIEWS = {'N':90, 'NE':45, 'E':0, 'SE':-45, 'S':-90, 'SW':-135, 'W':180, 'NW':135}
 TIMES = {'atk02':[95,95,120,65,100,130], 'atk03':[90,130,130,65,90,110,140],
          'idle':[700,400,500,400], 'move':[85]*8, 'dash':[100,65,80,95,120],
@@ -28,10 +32,10 @@ THEMES = {
  'hurt':['受擊開始後仰','最大回縮屈膝','回彈恢復','回持劍待機']}
 
 
-def sha(path): return hashlib.sha256(Path(path).read_bytes()).hexdigest()
-def read(path): return json.loads(Path(path).read_text(encoding='utf-8'))
+def sha(path): return hashlib.sha256(relocate(Path(path)).read_bytes()).hexdigest()
+def read(path): return json.loads(relocate(Path(path)).read_text(encoding='utf-8'))
 def put(path, value):
-    path = Path(path); path.parent.mkdir(parents=True, exist_ok=True)
+    path = relocate(Path(path)); path.parent.mkdir(parents=True, exist_ok=True)
     with path.open('x', encoding='utf-8') as stream:
         json.dump(value, stream, ensure_ascii=False, indent=2); stream.write('\n')
 
@@ -161,14 +165,14 @@ def retarget(parts, original, j, d):
 def build():
     if BASE.exists(): raise ValueError('Retain previous guide build')
     BASE.mkdir(parents=True)
-    layer=ROOT/'sprite-layer-lab/evidence/experiments'
+    layer=relocate(ROOT/'sprite-layer-lab/evidence/experiments')
     sources={'rig.json':layer/'R004/variants/V05/model/rig-v5.json','rest-mesh.json':layer/'R014/model/F01-mesh.json',
              'rest-joints.json':layer/'R014/model/F01-landmarks.json','camera.json':layer/'R004/variants/V05/projection/camera.json',
              'renderer.py':layer/'R004/pose3d_renderer.py','follow-mesh.json':layer/'R014/model/F06-mesh.json','follow-joints.json':layer/'R014/model/F06-landmarks.json'}
     source_index=[]
     for name,path in sources.items():
         dst=BASE/'inputs'/name;dst.parent.mkdir(exist_ok=True);dst.write_bytes(path.read_bytes())
-        source_index.append({'source':str(path),'copy':str(dst.relative_to(BASE)),'sha256':sha(path)})
+        source_index.append({'source':str(path),'copy':str(lab_relative(dst, BASE)),'sha256':sha(path)})
     put(BASE/'inputs/source-index.json',source_index)
     spec=importlib.util.spec_from_file_location('retained_depth_renderer',BASE/'inputs/renderer.py');renderer=importlib.util.module_from_spec(spec);spec.loader.exec_module(renderer)
     rig=read(sources['rig.json']);parts=read(sources['rest-mesh.json'])['parts'];original={k:np.array(v) for k,v in read(sources['rest-joints.json'])['joints'].items()}

@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-11-28T06:23:45.892931+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-12-07T06:22:13.538372+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -20,19 +20,19 @@
 
 ### idle／NW／R011／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R011/workflow-events.jsonl)
+[原始紀錄](research/experiments/R011/workflow-events.jsonl)
 
 - CLIP／design：PLANNED、REVIEW。依使用者建議建立idle三張來源姿勢的試驗提案，尚未產圖。
 
 ### atk01／NW／R012／左右鞋回饋複查（原R009-V002）
 
-[原始紀錄](evidence/experiments/R012/workflow-events.jsonl)
+[原始紀錄](research/experiments/R012/workflow-events.jsonl)
 
 - F05／frame_review：DONE、FAIL。使用者指出原R009-V002兩靴都像左鞋；成對外觀FAIL，各靴鞋楦側別UNKNOWN，後靴不能當RIGHT通過。
 
 ### atk01／NW／R013／非對稱左右鞋楦真實重畫
 
-[原始紀錄](evidence/experiments/R013/workflow-events.jsonl)
+[原始紀錄](research/experiments/R013/workflow-events.jsonl)
 
 - F05／guide：DONE、REVIEW。建立具有內外側差異的一對鞋楦，保留踝位、腿姿及NW相機；Astra允許單次實圖試產。
 - F05／generate：DONE、REVIEW。同一Luna依實際新導引回傳一張雙靴RGBA；190.4秒，尚待raw與成品美術複查。
@@ -47,7 +47,7 @@
 
 ### atk01／NW／R014／atk01 NW完整八格
 
-[原始紀錄](evidence/experiments/R014/workflow-events.jsonl)
+[原始紀錄](research/experiments/R014/workflow-events.jsonl)
 
 - F01／guide：DONE、REVIEW。沿用相位rig、正向左掌指框架與左右非對稱鞋楦；保留本格完整right來源、深度及camera。
 - F02／guide：DONE、REVIEW。沿用相位rig、正向左掌指框架與左右非對稱鞋楦；保留本格完整right來源、深度及camera。
@@ -110,7 +110,7 @@
 
 ### atk01／SE／R015／atk01 SE八格
 
-[原始紀錄](evidence/experiments/R015/workflow-events.jsonl)
+[原始紀錄](research/experiments/R015/workflow-events.jsonl)
 
 - F01／guide：DONE、REVIEW。旋轉同一世界姿勢取得本向正交投影，保留色塊、線稿、深度與座標；導引不是正式RGB。
 - F02／guide：DONE、REVIEW。旋轉同一世界姿勢取得本向正交投影，保留色塊、線稿、深度與座標；導引不是正式RGB。
@@ -323,7 +323,7 @@
 
 ### atk01／N／R015／atk01 N八格
 
-[原始紀錄](evidence/experiments/R015/workflow-events.jsonl)
+[原始紀錄](research/experiments/R015/workflow-events.jsonl)
 
 - F01／guide：DONE、REVIEW。旋轉同一世界姿勢取得本向正交投影，保留色塊、線稿、深度與座標；導引不是正式RGB。
 - F02／guide：DONE、REVIEW。旋轉同一世界姿勢取得本向正交投影，保留色塊、線稿、深度與座標；導引不是正式RGB。
@@ -467,7 +467,7 @@
 
 ### atk01／NE／R015／atk01 NE八格
 
-[原始紀錄](evidence/experiments/R015/workflow-events.jsonl)
+[原始紀錄](research/experiments/R015/workflow-events.jsonl)
 
 - F01／guide：DONE、REVIEW。旋轉同一世界姿勢取得本向正交投影，保留色塊、線稿、深度與座標；導引不是正式RGB。
 - F02／guide：DONE、REVIEW。旋轉同一世界姿勢取得本向正交投影，保留色塊、線稿、深度與座標；導引不是正式RGB。
@@ -588,7 +588,7 @@
 
 ### atk01／E／R015／atk01 E八格
 
-[原始紀錄](evidence/experiments/R015/workflow-events.jsonl)
+[原始紀錄](research/experiments/R015/workflow-events.jsonl)
 
 - F01／guide：DONE、REVIEW。旋轉同一世界姿勢取得本向正交投影，保留色塊、線稿、深度與座標；導引不是正式RGB。
 - F02／guide：DONE、REVIEW。旋轉同一世界姿勢取得本向正交投影，保留色塊、線稿、深度與座標；導引不是正式RGB。
@@ -709,7 +709,7 @@
 
 ### atk01／S／R015／atk01 S八格
 
-[原始紀錄](evidence/experiments/R015/workflow-events.jsonl)
+[原始紀錄](research/experiments/R015/workflow-events.jsonl)
 
 - F01／guide：DONE、REVIEW。旋轉同一世界姿勢取得本向正交投影，保留色塊、線稿、深度與座標；導引不是正式RGB。
 - F02／guide：DONE、REVIEW。旋轉同一世界姿勢取得本向正交投影，保留色塊、線稿、深度與座標；導引不是正式RGB。
@@ -892,7 +892,7 @@
 
 ### atk01／SW／R015／atk01 SW八格
 
-[原始紀錄](evidence/experiments/R015/workflow-events.jsonl)
+[原始紀錄](research/experiments/R015/workflow-events.jsonl)
 
 - F01／guide：DONE、REVIEW。旋轉同一世界姿勢取得本向正交投影，保留色塊、線稿、深度與座標；導引不是正式RGB。
 - F02／guide：DONE、REVIEW。旋轉同一世界姿勢取得本向正交投影，保留色塊、線稿、深度與座標；導引不是正式RGB。
@@ -1027,7 +1027,7 @@
 
 ### atk01／W／R015／atk01 W八格
 
-[原始紀錄](evidence/experiments/R015/workflow-events.jsonl)
+[原始紀錄](research/experiments/R015/workflow-events.jsonl)
 
 - F01／guide：DONE、REVIEW。旋轉同一世界姿勢取得本向正交投影，保留色塊、線稿、深度與座標；導引不是正式RGB。
 - F02／guide：DONE、REVIEW。旋轉同一世界姿勢取得本向正交投影，保留色塊、線稿、深度與座標；導引不是正式RGB。
@@ -1123,7 +1123,7 @@
 
 ### atk01／S／R016／獨立肩甲 S
 
-[原始紀錄](evidence/experiments/R016/workflow-events.jsonl)
+[原始紀錄](research/experiments/R016/workflow-events.jsonl)
 
 - F01／compose：DONE、REVIEW。清舊甲後，袖座位於手臂下，新灰甲位於袖根上；保留原完整source與所有mask。
 - F02／compose：DONE、REVIEW。清舊甲後，袖座位於手臂下，新灰甲位於袖根上；保留原完整source與所有mask。
@@ -1200,7 +1200,7 @@
 
 ### atk01／SE／R016／獨立肩甲 SE
 
-[原始紀錄](evidence/experiments/R016/workflow-events.jsonl)
+[原始紀錄](research/experiments/R016/workflow-events.jsonl)
 
 - F01／compose：DONE、REVIEW。清舊甲後，袖座位於手臂下，新灰甲位於袖根上；保留原完整source與所有mask。
 - F02／compose：DONE、REVIEW。清舊甲後，袖座位於手臂下，新灰甲位於袖根上；保留原完整source與所有mask。
@@ -1270,7 +1270,7 @@
 
 ### atk01／N／R016／獨立肩甲 N
 
-[原始紀錄](evidence/experiments/R016/workflow-events.jsonl)
+[原始紀錄](research/experiments/R016/workflow-events.jsonl)
 
 - F01／compose：DONE、REVIEW。清舊甲後，袖座位於手臂下，新灰甲位於袖根上；保留原完整source與所有mask。
 - F02／compose：DONE、REVIEW。清舊甲後，袖座位於手臂下，新灰甲位於袖根上；保留原完整source與所有mask。
@@ -1333,7 +1333,7 @@
 
 ### atk01／NE／R016／獨立肩甲 NE
 
-[原始紀錄](evidence/experiments/R016/workflow-events.jsonl)
+[原始紀錄](research/experiments/R016/workflow-events.jsonl)
 
 - F01／compose：DONE、REVIEW。清舊甲後，袖座位於手臂下，新灰甲位於袖根上；保留原完整source與所有mask。
 - F02／compose：DONE、REVIEW。清舊甲後，袖座位於手臂下，新灰甲位於袖根上；保留原完整source與所有mask。
@@ -1410,7 +1410,7 @@
 
 ### atk01／E／R016／獨立肩甲 E
 
-[原始紀錄](evidence/experiments/R016/workflow-events.jsonl)
+[原始紀錄](research/experiments/R016/workflow-events.jsonl)
 
 - F01／compose：DONE、REVIEW。清舊甲後，袖座位於手臂下，新灰甲位於袖根上；保留原完整source與所有mask。
 - F02／compose：DONE、REVIEW。清舊甲後，袖座位於手臂下，新灰甲位於袖根上；保留原完整source與所有mask。
@@ -1473,7 +1473,7 @@
 
 ### atk01／NW／R016／獨立肩甲 NW
 
-[原始紀錄](evidence/experiments/R016/workflow-events.jsonl)
+[原始紀錄](research/experiments/R016/workflow-events.jsonl)
 
 - F01／compose：DONE、REVIEW。清舊甲後，袖座位於手臂下，新灰甲位於袖根上；保留原完整source與所有mask。
 - F02／compose：DONE、REVIEW。清舊甲後，袖座位於手臂下，新灰甲位於袖根上；保留原完整source與所有mask。
@@ -1540,7 +1540,7 @@
 
 ### atk01／SW／R016／獨立肩甲 SW
 
-[原始紀錄](evidence/experiments/R016/workflow-events.jsonl)
+[原始紀錄](research/experiments/R016/workflow-events.jsonl)
 
 - CLIP／design：DONE、REVIEW。沿用atk01共同八相位及745ms；本輪只修肩甲接合，W/SW沿用。
 - F01／guide：DONE、REVIEW。沿用R015既有圖與配方／導引來源，逐byte保留；本輪沒有重新執行產圖或美術認證。
@@ -1588,7 +1588,7 @@
 
 ### atk01／W／R016／獨立肩甲 W
 
-[原始紀錄](evidence/experiments/R016/workflow-events.jsonl)
+[原始紀錄](research/experiments/R016/workflow-events.jsonl)
 
 - CLIP／design：DONE、REVIEW。沿用atk01共同八相位及745ms；本輪只修肩甲接合，W/SW沿用。
 - F01／guide：DONE、REVIEW。沿用R015既有圖與配方／導引來源，逐byte保留；本輪沒有重新執行產圖或美術認證。
@@ -1636,7 +1636,7 @@
 
 ### atk01／S／R017／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R017/workflow-events.jsonl)
+[原始紀錄](research/experiments/R017/workflow-events.jsonl)
 
 - CLIP／design：DONE、REVIEW。Freeze four-case diagnostics and synthetic A/B/C before treatment execution
 - F02／frame_review：DONE、REVIEW。Replay exact source, localize original checker flags and retain original art bytes
@@ -1647,25 +1647,25 @@
 
 ### atk01／NW／R017／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R017/workflow-events.jsonl)
+[原始紀錄](research/experiments/R017/workflow-events.jsonl)
 
 - F05／frame_review：DONE、REVIEW。Replay exact source, localize original checker flags and retain original art bytes
 
 ### atk01／NE／R017／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R017/workflow-events.jsonl)
+[原始紀錄](research/experiments/R017/workflow-events.jsonl)
 
 - F03／frame_review：DONE、REVIEW。Replay exact source, localize original checker flags and retain original art bytes
 
 ### atk01／W／R017／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R017/workflow-events.jsonl)
+[原始紀錄](research/experiments/R017/workflow-events.jsonl)
 
 - F05／frame_review：DONE、REVIEW。Replay exact source, localize original checker flags and retain original art bytes
 
 ### atk01／NW／R018／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R018/workflow-events.jsonl)
+[原始紀錄](research/experiments/R018/workflow-events.jsonl)
 
 - CLIP／design：DONE、REVIEW。Freeze zero-generation same-source mask comparison before treatment output
 - F04／compose：DONE、REVIEW。Execute frozen one-pixel source-ink recovery and exact transparent-canvas composition
@@ -1678,7 +1678,7 @@
 
 ### atk01／NW／R019／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R019/workflow-events.jsonl)
+[原始紀錄](research/experiments/R019/workflow-events.jsonl)
 
 - F05／design：DONE、REVIEW。Freeze distinct full-component-behind-occluder strategy after rejected R018 trial
 - F05／compose：DONE、REVIEW。Retain X intermediate and single B candidate with full metal behind masked original foreground
@@ -1687,7 +1687,7 @@
 
 ### atk01／NW／R020／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R020/workflow-events.jsonl)
+[原始紀錄](research/experiments/R020/workflow-events.jsonl)
 
 - F05／design：DONE、REVIEW。Freeze observed arc endpoints, one rigid RGB mapping and fixed-alpha mask before candidate execution
 - F05／compose：DONE、REVIEW。One frozen same-source RGB arc translation, all original alpha retained; exact fresh-canvas replay
@@ -1696,7 +1696,7 @@
 
 ### atk01／NW／R021／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R021/workflow-events.jsonl)
+[原始紀錄](research/experiments/R021/workflow-events.jsonl)
 
 - F05／design：DONE、REVIEW。Freeze single RGB endpoint-weight contrast, exactly same37 allowed points/source colors as rejected R020
 - F05／compose：DONE、REVIEW。Execute one frozen endpoint-weight change over the original37 source mappings, all alpha exact
@@ -1705,7 +1705,7 @@
 
 ### atk01／SE／R022／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R022/workflow-events.jsonl)
+[原始紀錄](research/experiments/R022/workflow-events.jsonl)
 
 - F03／design：DONE、REVIEW。Freeze two explicit reference packets differing only optional neutral body context; no calls yet
 - F03／design：DONE、REVIEW。Correct Rwrist semantics to grip-axis proxy before calls; preserve v1 as never submitted
@@ -1720,7 +1720,7 @@
 
 ### atk01／SE／R023／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R023/workflow-events.jsonl)
+[原始紀錄](research/experiments/R023/workflow-events.jsonl)
 
 - F03／design：DONE、REVIEW。Freeze a new control and primary-body-context treatment without changing original RIGHT pixels
 - F03／design：DONE、PASS。Bind reviewed A/C exact packets and five tested guards to two fresh allowances
@@ -1731,7 +1731,7 @@
 
 ### atk01／SE／R024／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R024/workflow-events.jsonl)
+[原始紀錄](research/experiments/R024/workflow-events.jsonl)
 
 - F03／design：DONE、REVIEW。Freeze full versus half-size grip-reference presentation on identical canvas
 - F03／design：DONE、PASS。Bind exact reference-size A/D packets to two reviewed allowances
@@ -1742,7 +1742,7 @@
 
 ### atk01／SE／R025／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R025/workflow-events.jsonl)
+[原始紀錄](research/experiments/R025/workflow-events.jsonl)
 
 - F03／design：DONE、REVIEW。Freeze guide-only viewport and pixel-center inverse before fresh A/V
 - F03／guide：DONE、PASS。Allow two exact packets after v2 coordinate conflict closed
@@ -1756,7 +1756,7 @@
 
 ### atk01／SE／R026／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R026/workflow-events.jsonl)
+[原始紀錄](research/experiments/R026/workflow-events.jsonl)
 
 - F03／design：DONE、REVIEW。Freeze one contiguous task-opening change with identical four references
 - F03／guide：DONE、PASS。Allow two exact task-directive packets after input/code review
@@ -1767,7 +1767,7 @@
 
 ### atk01／SE／R027／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R027/workflow-events.jsonl)
+[原始紀錄](research/experiments/R027/workflow-events.jsonl)
 
 - F03／design：DONE、REVIEW。Freeze two source-group policies and part-specific reference routing,3calls maximum
 - F03／guide：DONE、PASS。Bind3exact packets with per-part target/routing and sequential artifact guards
@@ -1779,7 +1779,7 @@
 
 ### atk01／SE／R028／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R028/workflow-events.jsonl)
+[原始紀錄](research/experiments/R028/workflow-events.jsonl)
 
 - F03／design：DONE、REVIEW。Freeze original versus explicit endcap guide with unchanged pommel center
 - F03／guide：DONE、PASS。Bind reviewed cap-guide pair and two exact packets to bounded allowances
@@ -1790,7 +1790,7 @@
 
 ### atk01／SE／R029／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R029/workflow-events.jsonl)
+[原始紀錄](research/experiments/R029/workflow-events.jsonl)
 
 - F03／design：DONE、REVIEW。Freeze guide-only352weapon framing and canonical inverse before either new source
 - F03／guide：DONE、PASS。Bind reviewed viewport pair and two exact packets to bounded allowances
@@ -1803,7 +1803,7 @@
 
 ### atk01／SE／R030／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R030/workflow-events.jsonl)
+[原始紀錄](research/experiments/R030/workflow-events.jsonl)
 
 - F03／design：DONE、REVIEW。固定完整連續臂手的全畫布與192近景對照
 - F03／guide：DONE、PASS。Bind reviewed viewport pair and two exact packets to bounded allowances
@@ -1814,7 +1814,7 @@
 
 ### atk01／SE／R031／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R031/workflow-events.jsonl)
+[原始紀錄](research/experiments/R031/workflow-events.jsonl)
 
 - F03／design：DONE、REVIEW。固定192近景、同提示詞與參考圖，預定兩次新候選
 - F03／guide：DONE、PASS。Bind reviewed viewport pair and two exact packets to bounded allowances
@@ -1827,7 +1827,7 @@
 
 ### atk01／SE／R032／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R032/workflow-events.jsonl)
+[原始紀錄](research/experiments/R032/workflow-events.jsonl)
 
 - F03／design：DONE、REVIEW。固定零產圖的中心／可見表面量點校準契約
 - F03／guide：DONE、REVIEW。先鎖未標記主點null，再驗精確中心與端面可見性
@@ -1836,7 +1836,7 @@
 
 ### atk01／SE／R033／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R033/workflow-events.jsonl)
+[原始紀錄](research/experiments/R033/workflow-events.jsonl)
 
 - F03／design：DONE、REVIEW。固定兩組原座標手劍接觸排除診斷；四種疊序預覽均非人物成果
 - F03／register：DONE、UNKNOWN。原座標完整部件四疊序，必要外框仍未知
@@ -1845,7 +1845,7 @@
 
 ### atk01／SE／R034／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R034/workflow-events.jsonl)
+[原始紀錄](research/experiments/R034/workflow-events.jsonl)
 
 - F03／design：DONE、REVIEW。固定可見前指拆分與真重疊反例控制，0產圖
 - F03／guide：STOPPED、FAIL。保存有效重疊0的控制失敗，人物三種拆分NOT_RUN
@@ -1853,7 +1853,7 @@
 
 ### atk01／SE／R035／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R035/workflow-events.jsonl)
+[原始紀錄](research/experiments/R035/workflow-events.jsonl)
 
 - F03／design：DONE、REVIEW。新契約保留實際alpha，用獨立source-over預期驗已知控制
 - F03／guide：DONE、PASS。透明度控制有支持，前指核心三分割退回；正式人物0
@@ -1863,7 +1863,7 @@
 
 ### atk01／SE／R036／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R036/workflow-events.jsonl)
+[原始紀錄](research/experiments/R036/workflow-events.jsonl)
 
 - F03／design：DONE、REVIEW。固定兩組96握持視窗上下文對照，預算各1call
 - F03／guide：DONE、PASS。Bind reviewed viewport pair and two exact packets to bounded allowances
@@ -1877,7 +1877,7 @@
 
 ### atk01／SE／R037／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R037/workflow-events.jsonl)
+[原始紀錄](research/experiments/R037/workflow-events.jsonl)
 
 - CLIP／design：DONE、UNKNOWN。零生成全身診斷，兩配方只差固定握持窗；可見接續與定位未知分記
 - F03／register：DONE、UNKNOWN。零生成全身診斷，兩配方只差固定握持窗；可見接續與定位未知分記
@@ -1887,7 +1887,7 @@
 
 ### atk01／SE／R038／SE三格診斷，atk01完整8格仍未完成
 
-[原始紀錄](evidence/experiments/R038/workflow-events.jsonl)
+[原始紀錄](research/experiments/R038/workflow-events.jsonl)
 
 - CLIP／design：DONE、REVIEW。固定三格診斷，不當完整八格；前後同源只換F03
 - F02／register：DONE、UNKNOWN。三格診斷範圍F02；實際播放與有序靜格分項，1倍速感受UNKNOWN
@@ -1906,7 +1906,7 @@
 
 ### atk01／SE／R039／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R039/workflow-events.jsonl)
+[原始紀錄](research/experiments/R039/workflow-events.jsonl)
 
 - CLIP／design：DONE、UNKNOWN。僅刀身1988內區材質RGB；已審查單次派送，等待原圖及exactcall核對
 - F02／register：DONE、UNKNOWN。僅刀身1988內區材質RGB；已審查單次派送，等待原圖及exactcall核對
@@ -1919,7 +1919,7 @@
 
 ### atk01／SE／R040／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R040/workflow-events.jsonl)
+[原始紀錄](research/experiments/R040/workflow-events.jsonl)
 
 - CLIP／design：DONE、REVIEW。固定截線並分開量完整刀身部件與成圖可見邊；原人物未改
 - F02／frame_review：DONE、REVIEW。固定截線並分開量完整刀身部件與成圖可見邊；原人物未改
@@ -1929,7 +1929,7 @@
 
 ### atk01／SE／R041／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R041/workflow-events.jsonl)
+[原始紀錄](research/experiments/R041/workflow-events.jsonl)
 
 - CLIP／design：DONE、REVIEW。同預定F03新舊完整來源比較；人物未改，無新動畫
 - F03／frame_review：DONE、REVIEW。同預定F03新舊完整來源比較；人物未改，無新動畫
@@ -1937,7 +1937,7 @@
 
 ### atk01／SE／R042／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R042/workflow-events.jsonl)
+[原始紀錄](research/experiments/R042/workflow-events.jsonl)
 
 - F02／guide：DONE、REVIEW。原BODY清底、保留guard3px未知帶，v2原生檢查通過後既有Luna一次產透明blade
 - F02／design：DONE、PASS。原BODY清底、保留guard3px未知帶，v2原生檢查通過後既有Luna一次產透明blade
@@ -1949,7 +1949,7 @@
 
 ### atk01／SE／R043／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R043/workflow-events.jsonl)
+[原始紀錄](research/experiments/R043/workflow-events.jsonl)
 
 - F02／guide：DONE、REVIEW。原3D單刃投影只校準輸入guide，第4參照替換；精確產圖封包審查中
 - F02／design：IN_PROGRESS、NOT_RUN。原3D單刃投影只校準輸入guide，第4參照替換；精確產圖封包審查中
@@ -1960,7 +1960,7 @@
 
 ### atk01／SE／R044／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R044/workflow-events.jsonl)
+[原始紀錄](research/experiments/R044/workflow-events.jsonl)
 
 - CLIP／design：DONE、PASS。來源歸層後零生成袖座99點RGB對照；兩條三格診斷
 - F03／generate：DONE、NOT_APPLICABLE。來源歸層後零生成袖座99點RGB對照；兩條三格診斷
@@ -1972,7 +1972,7 @@
 
 ### atk01／NE／R045／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R045/workflow-events.jsonl)
+[原始紀錄](research/experiments/R045/workflow-events.jsonl)
 
 - CLIP／design：DONE、PASS。雙亮弧來源消融：BODY舊甲與新頂層分別貢獻
 - F03／compose：DONE、PASS。雙亮弧來源消融：BODY舊甲與新頂層分別貢獻
@@ -1981,7 +1981,7 @@
 
 ### atk01／NE／R046／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R046/workflow-events.jsonl)
+[原始紀錄](research/experiments/R046/workflow-events.jsonl)
 
 - CLIP／design：DONE、PASS。原甲核心抽層：原位0差、改序247；三格紋飾不一致暫緩替換
 - F03／compose：DONE、PASS。原甲核心抽層：原位0差、改序247；三格紋飾不一致暫緩替換
@@ -1991,7 +1991,7 @@
 
 ### atk01／NE／R047／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R047/workflow-events.jsonl)
+[原始紀錄](research/experiments/R047/workflow-events.jsonl)
 
 - CLIP／design：DONE、PASS。NE八格來源政策：各自原甲、同座標／原時長，候選保留
 - CLIP／compose：DONE、PASS。NE八格來源政策：各自原甲、同座標／原時長，候選保留
@@ -2002,7 +2002,7 @@
 
 ### atk01／NW／R048／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+[原始紀錄](research/experiments/R048/workflow-events.jsonl)
 
 - CLIP／design：DONE、PASS。64格來源盤點，先凍結16代表格／12撤甲與4NA；NW擴向需獨立預審
 - F03／compose：DONE、PASS。指定新甲撤層診斷
@@ -2014,7 +2014,7 @@
 
 ### atk01／N／R048／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+[原始紀錄](research/experiments/R048/workflow-events.jsonl)
 
 - F03／compose：DONE、PASS。指定新甲撤層診斷
 - F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
@@ -2023,7 +2023,7 @@
 
 ### atk01／NE／R048／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+[原始紀錄](research/experiments/R048/workflow-events.jsonl)
 
 - F03／compose：DONE、PASS。指定新甲撤層診斷
 - F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
@@ -2032,7 +2032,7 @@
 
 ### atk01／E／R048／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+[原始紀錄](research/experiments/R048/workflow-events.jsonl)
 
 - F03／compose：DONE、PASS。指定新甲撤層診斷
 - F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
@@ -2041,7 +2041,7 @@
 
 ### atk01／SE／R048／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+[原始紀錄](research/experiments/R048/workflow-events.jsonl)
 
 - F03／compose：DONE、PASS。指定新甲撤層診斷
 - F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
@@ -2050,7 +2050,7 @@
 
 ### atk01／S／R048／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+[原始紀錄](research/experiments/R048/workflow-events.jsonl)
 
 - F03／compose：DONE、PASS。指定新甲撤層診斷
 - F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
@@ -2059,7 +2059,7 @@
 
 ### atk01／SW／R048／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+[原始紀錄](research/experiments/R048/workflow-events.jsonl)
 
 - F03／compose：DONE、NOT_APPLICABLE。無指定新甲，全部原層保留；不刪最後持劍臂
 - F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
@@ -2068,7 +2068,7 @@
 
 ### atk01／W／R048／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R048/workflow-events.jsonl)
+[原始紀錄](research/experiments/R048/workflow-events.jsonl)
 
 - F03／compose：DONE、NOT_APPLICABLE。無指定新甲，全部原層保留；不刪最後持劍臂
 - F03／frame_review：DONE、REVIEW。逐格分辨保留的甲面與暗布，AI只核來源可用性，作者尚未驗收
@@ -2077,7 +2077,7 @@
 
 ### atk01／NW／R049／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R049/workflow-events.jsonl)
+[原始紀錄](research/experiments/R049/workflow-events.jsonl)
 
 - F07／design：DONE、PASS。追三點直接深度與26來源，固定856點核心及四控制一候選
 - F07／compose：DONE、PASS。原位抽層重播後，分開跨袖座13點與front19點
@@ -2086,7 +2086,7 @@
 
 ### atk01／NW／R050／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R050/workflow-events.jsonl)
+[原始紀錄](research/experiments/R050/workflow-events.jsonl)
 
 - CLIP／design：DONE、PASS。NW每相位沿舊甲，F07沿已驗E；4–6層，完整八曝光745ms，作者尚未驗收
 - CLIP／compose：DONE、PASS。NW每相位沿舊甲，F07沿已驗E；4–6層，完整八曝光745ms，作者尚未驗收
@@ -2097,7 +2097,7 @@
 
 ### atk01／N／R051／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+[原始紀錄](research/experiments/R051/workflow-events.jsonl)
 
 - CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
 - CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
@@ -2115,7 +2115,7 @@
 
 ### atk01／NE／R051／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+[原始紀錄](research/experiments/R051/workflow-events.jsonl)
 
 - CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
 - CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
@@ -2133,7 +2133,7 @@
 
 ### atk01／E／R051／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+[原始紀錄](research/experiments/R051/workflow-events.jsonl)
 
 - CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
 - CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
@@ -2151,7 +2151,7 @@
 
 ### atk01／SE／R051／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+[原始紀錄](research/experiments/R051/workflow-events.jsonl)
 
 - CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
 - CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
@@ -2169,7 +2169,7 @@
 
 ### atk01／S／R051／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+[原始紀錄](research/experiments/R051/workflow-events.jsonl)
 
 - CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
 - CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
@@ -2187,7 +2187,7 @@
 
 ### atk01／SW／R051／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+[原始紀錄](research/experiments/R051/workflow-events.jsonl)
 
 - CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
 - CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
@@ -2205,7 +2205,7 @@
 
 ### atk01／W／R051／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+[原始紀錄](research/experiments/R051/workflow-events.jsonl)
 
 - CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
 - CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
@@ -2223,7 +2223,7 @@
 
 ### atk01／NW／R051／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R051/workflow-events.jsonl)
+[原始紀錄](research/experiments/R051/workflow-events.jsonl)
 
 - CLIP／design：DONE、PASS。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
 - CLIP／generate：DONE、NOT_APPLICABLE。八相位來源選擇與原位重播；主一次745ms，另診斷loop；作者尚未驗收
@@ -2241,7 +2241,7 @@
 
 ### atk01／S／R052／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R052/workflow-events.jsonl)
+[原始紀錄](research/experiments/R052/workflow-events.jsonl)
 
 - F02／design：DONE、PASS。固定14原生點與42＋2來源，布角／斜線分開歸因
 - F02／generate：DONE、NOT_APPLICABLE。0產圖、0新美術候選；修正記錄狀態值，不重跑診斷
@@ -2251,7 +2251,7 @@
 
 ### atk01／S／R053／實際步驟紀錄
 
-[原始紀錄](evidence/experiments/R053/workflow-events.jsonl)
+[原始紀錄](research/experiments/R053/workflow-events.jsonl)
 
 - F02／design：DONE、PASS。預鎖65點與單一候選，不碰尖角／混端
 - F02／generate：DONE、NOT_APPLICABLE。0模型呼叫，沿既有完整RIGHT同座標RGBA
@@ -2263,7 +2263,7 @@
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 
-[原始紀錄](evidence/experiments/R009/checkpoints/C001/inventory.json)
+[原始紀錄](research/experiments/R009/checkpoints/C001/inventory.json)
 
 - F05／design：DONE、REVIEW。沿用NW/F05主斬動作；使用者動作正評不擴成完整八格驗收。
 - F05／guide：DONE、REVIEW。有3D與掌指導引；這格與其他相位的缺口仍保留。

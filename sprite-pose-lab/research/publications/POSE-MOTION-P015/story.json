@@ -1,0 +1,464 @@
+{
+  "post_id": "P015",
+  "number": 15,
+  "theme": "2D 精靈圖研究｜骨架引導整圖實驗",
+  "title": "圖上最低的點，不一定是鞋底",
+  "folder": "P015_圖上最低的點_不一定是鞋底",
+  "status": "draft",
+  "footer": "真實 AI 研究圖｜作者尚未驗收",
+  "facebook": "【2D 精靈圖研究｜骨架引導整圖實驗】\n\n圖上最低的點，不一定是鞋底\n\n檢查動畫有沒有滑腳，很容易先找每張圖最下面的實色點。但這個角色手上拿劍，最低點也可能是劍尖。量到輪廓變高，不能立刻說腳向上滑了同樣距離。\n\n這批衝刺圖有一個直接的例子。原Luna畫的東北向第三格到第四格，最低全輪廓從383到361，看起來少了22像素；Astra覆核指出，第四格最下面的是刀尖。這個數字描述的是人物加武器的整個輪廓，不能冒充鞋底位移。\n\n西北向是另一種情況：可見靴底第三格約400、第四格約379，確實有約21像素的上提，需要保留接合審查。兩組數字很接近，但量的東西不同，不能放在同一欄就當成同一種錯。\n\n固定地面基準仍然有用，它讓每格在同一畫布、同一根點下比較；但3D投影的兩腳可能前後站位，也可能有抬腳或收身。地線不是人體承重的證據，更不是要求兩隻鞋每格都貼在同一水平線。\n\nCodex保留原圖和量測，沒有把每格重新置中；原Luna的實際人物與Astra的可見判讀也分開記。接下來判斷定位時，得先說清楚量的是劍尖、鞋底，還是整體輪廓，再回到動作相位看這個變化是否合理。實際承重與主觀一倍速觀感仍待驗，作者尚未驗收。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜骨架引導整圖實驗】\n\n圖上最低的點，不一定是鞋底\n\nCodex整理定位檢查，原Luna人物交由Astra覆核。找整張圖最低的實色點，不一定找得到鞋底；拿劍角色的最低點可能是刀尖，這批仍待驗收。",
+    "2/3 衝刺東北向第三到第四格，最低全輪廓383→361，但第四格最低的是刀尖，不能叫22px滑腳。西北向量到可見靴底400→379，才是約21px的靴部接合問題。",
+    "3/3 固定地線幫忙對照共同畫布，不能代替承重證據。先標清楚量的是哪個部件，再判動作是否合理；沒有逐格挪腳來消掉差異，作者尚未驗收。 #精靈圖"
+  ],
+  "cards": [
+    {
+      "title": "圖上最低的點，不一定是鞋底",
+      "images": [
+        {
+          "path": "research/experiments/R024/exports/dash/NE/native-cells/F03.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R024/exports/dash/NE/native-cells/F04.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "東北／第三格",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "東北／第四格",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "全輪廓最低點383→361，第四格最低部件是刀尖。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "不能將22px輪廓差稱作22px滑腳。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "劍會隨動作改變最低點",
+      "images": [
+        {
+          "path": "research/experiments/R024/exports/dash/E/native-cells/F03.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R024/exports/dash/E/native-cells/F05.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "伸展",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "回站",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "低位持劍時，人物加武器的包圍範圍不是腳部接觸範圍。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "這裡只展示實際回圖，不從輪廓填入不可見踝點。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "量到鞋底，才談靴部接合",
+      "images": [
+        {
+          "path": "research/experiments/R024/exports/dash/NW/native-cells/F03.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R024/exports/dash/NW/native-cells/F04.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "西北／靴底約400",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "西北／靴底約379",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "這裡可見靴底上提約21px，保留定位審查。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "它與東北的22px輪廓差，不是同一個量測對象。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "前後站位，兩腳不必同高",
+      "images": [
+        {
+          "path": "research/experiments/R024/exports/dash/W/native-cells/F04.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R024/exports/dash/SW/native-cells/F04.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "側面煞停",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "斜面煞停",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "地面基準固定，腳的投影仍會受前後站位與相位影響。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "固定根點不是碰撞地形，也不是實際承重真值。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "回收抬腳，仍要回到相位看",
+      "images": [
+        {
+          "path": "research/experiments/R024/exports/dash/S/native-cells/F03.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R024/exports/dash/S/native-cells/F04.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "正面／伸展",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "正面／煞停",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "先說清楚量的是什麼，再決定這個變化是動作還是漂移。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "不把整格重新置中，避免連合理的姿勢變化一起抹掉。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "共同畫布保留問題讓人看",
+      "images": [
+        {
+          "path": "research/experiments/R024/exports/dash/NW/native-cells/F04.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R024/exports/dash/NW/native-cells/F05.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "煞停",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "回站",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "原圖、固定畫布與原始判讀保留，接點仍需要改善。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "承重、掌指和主觀一倍速觀感仍未認證。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "facebook_characters": 557,
+    "threads_characters": [
+      110,
+      82,
+      71
+    ],
+    "new_image_calls_for_cards": 0
+  },
+  "assertions": [
+    {
+      "path": "research/experiments/R024/outcome.json",
+      "keys": [
+        "ai_visible_findings",
+        "NE"
+      ],
+      "contains": "不能稱22px滑腳"
+    },
+    {
+      "path": "research/experiments/R024/outcome.json",
+      "keys": [
+        "ai_visible_findings",
+        "NW"
+      ],
+      "contains": "21px保留REVIEW"
+    }
+  ],
+  "sources": [
+    {
+      "path": "@repo/tools/build_pose_story.py",
+      "sha256": "751dd1d184da6ec0787e9d6117a1f2ab73e4d4b867a2e736a65dabf349b76b13"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/E/native-cells/F03.png",
+      "sha256": "ea4bb61a86a229c5e3d0aeae52595c7ccca4b24d2b66666ef4ebe27482e03011"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/E/native-cells/F05.png",
+      "sha256": "79b7e9df2afc14b93846b980c27847c5a76d084c03f1b7ecb662e1876b90e851"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/NE/native-cells/F03.png",
+      "sha256": "1a990b121865fb2e4fa928496798dac6c9726c74e50eceee8630ba428d123e84"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/NE/native-cells/F04.png",
+      "sha256": "999efdc173f35e327ca3a7ebf5c71a2892f303d5d902b0b56320654a576d7ac1"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/NW/native-cells/F03.png",
+      "sha256": "a3969c039363dc31563a949ae410dc0964dfcec010d76f50d597e0c75d1c89fd"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/NW/native-cells/F04.png",
+      "sha256": "faa25a2d458350ba84c7ba1dcdfcf604c9fab52de4a68d3528d1e7a920b7a229"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/NW/native-cells/F05.png",
+      "sha256": "37dc99a64dcb6c05fa0b400916f31e954cf7e2920a3f7e62a15bb60da9b8c0b1"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/S/native-cells/F03.png",
+      "sha256": "b0514ef43552fe0b2e4d55395be8eccfe3b4badd57a0428dd03c3f23265fb364"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/S/native-cells/F04.png",
+      "sha256": "0279131c70f426b59ab92c0ffddff15f00b318e8fe38670b32cd6a60a2c8d998"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/SW/native-cells/F04.png",
+      "sha256": "ae8dbd329ea6759b0a204ce5e0abe203e41518b6079b82b7ca00494507cb7cd6"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/W/native-cells/F04.png",
+      "sha256": "82fbaf53a0f986682e27732aef4e0a615e74eefb1795849c2ea55f06ee54eba1"
+    },
+    {
+      "path": "research/experiments/R024/outcome.json",
+      "sha256": "0732fc3f1d8528d73b9e2f11a831048f3095189d309e9b5dca060bd657c54d46"
+    },
+    {
+      "path": "research/experiments/R024/reviews/astra-eight-views-A01.md",
+      "sha256": "64b43c36bb6a5aa0c180f695ba5b31230a8abf6a2d6466c06cb959d4cc43193f"
+    },
+    {
+      "path": "research/publications/POSE-EXPANSION-20261207/create_posts.py",
+      "sha256": "9d95cc11a68763bbe06afdeb23d40ce51ab242a5823bd0275a446ee5a5130153"
+    },
+    {
+      "path": "research/publications/POSE-R001-P001/build.py",
+      "sha256": "3ffec0c5d6f02dd2371b758854c92dc27ef5733320bc2ba6b573056239e5f5b1"
+    }
+  ]
+}

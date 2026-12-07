@@ -17,7 +17,7 @@
 
 A、B 使用同一份事前凍結的 F05 目標與判準評分，只有 B 把該結束圖送給模型；A 仍須保留評分用目標的 hash，避免事後挑目標。能力預檢記錄工具是否把輸入結束圖直接塞入片尾；未公開即 UNKNOWN。分開評「末格符合」和「末格前一段是否自然進入目標」，事前凍結過渡區間、取樣及判準並保存原始 PTS，避免把最後一格突然換成參考圖誤當動作改善。
 
-生成前必備：實讀風格與角色權威、檢視實際參考、凍結 inputs 和 ordered refs 的 hash、工具 schema、實際 prompt、模型可取得資訊、費用／時長、角色、有效 hold／目的地檢查、門檻與停止條件。參見 [R001 草案契約](evidence/experiments/R001/contract.json)。欄位未填不啟動呼叫。
+生成前必備：實讀風格與角色權威、檢視實際參考、凍結 inputs 和 ordered refs 的 hash、工具 schema、實際 prompt、模型可取得資訊、費用／時長、角色、有效 hold／目的地檢查、門檻與停止條件。參見 [R001 草案契約](research/experiments/R001/contract.json)。欄位未填不啟動呼叫。
 
 ## 評估順序
 

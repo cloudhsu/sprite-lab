@@ -1,5 +1,9 @@
 """Bounded single-row layout trial; backend aspect support is explicitly unknown."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import argparse
 import json
 import shutil
@@ -9,16 +13,16 @@ import motion_production as p
 
 def prepare(round_id,action,direction):
     p.prepare(round_id,[action],[direction])
-    base=p.APP/'evidence/experiments'/round_id;job=base/'attempts'/f'POSE-{round_id}-{action.upper()}-{direction}-A01'
+    base=relocate(p.APP/'evidence/experiments'/round_id);job=base/'attempts'/f'POSE-{round_id}-{action.upper()}-{direction}-A01'
     history=base/'history/BASE-GRID-A01';history.mkdir(parents=True)
     for name in ['prompt.txt','tool-packet.json','inputs.json','function-call.js']:shutil.copyfile(job/name,history/name)
     shutil.copyfile(base/'contracts/candidate-v1.json',history/'candidate-v1.json')
     n=p.read(job/'inputs.json')['source_cells'];template=Image.new('RGBA',(3344,418));motion=Image.new('RGBA',(3344,418))
     source=base/f'guides/{action}/{direction}/volume-atlas.png';shutil.copyfile(source,history/'original-volume-atlas.png')
-    first=p.APP/'evidence/experiments/R019/derived-common-calibration/NW/F06.png'if action=='atk03'and direction=='NW'else base/'inputs'/f'{direction}-appearance-only.png'
-    last=p.APP/'evidence/experiments/R006/exports/NW/raw-cells/F01.png'if action=='atk03'and direction=='NW'else first
+    first=relocate(p.APP/'evidence/experiments/R019/derived-common-calibration/NW/F06.png')if action=='atk03'and direction=='NW'else base/'inputs'/f'{direction}-appearance-only.png'
+    last=relocate(p.APP/'evidence/experiments/R006/exports/NW/raw-cells/F01.png')if action=='atk03'and direction=='NW'else first
     shutil.copyfile(first,base/'inputs/rendered-first-anchor.png');shutil.copyfile(last,base/'inputs/rendered-last-anchor.png')
-    cal=p.read(p.APP/'evidence/experiments/R019/inputs/guide-common-calibration.json')if action=='atk03'and direction=='NW'else None
+    cal=p.read(relocate(p.APP/'evidence/experiments/R019/inputs/guide-common-calibration.json'))if action=='atk03'and direction=='NW'else None
     with Image.open(source)as image:
         for i in range(n):
             cell=image.crop((i%3*418,i//3*418,(i%3+1)*418,(i//3+1)*418))
@@ -50,7 +54,7 @@ All parts stay inside each fixed cell with transparent margins. Outside characte
         grid=[8,1],requested_canvas=[3344,418],final_policy='Whole sheet model output; no per-frame registration, crop guessing, anatomy shortening or copying final endpoint pixels.',context_builder_sha256=p.sha(builder))
     (base/'contract.json').write_text(json.dumps(contract,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     files=sorted(f for f in base.rglob('*')if f.is_file()and'history'not in f.relative_to(base).parts and f.name!='WORKFLOW.md'and f!=base/'contracts/candidate-v1.json')
-    candidate={'status':'AWAITING_ORIGINAL_ASTRA','jobs':contract['jobs'],'budget':contract['budget'],'bound_files':[{'path':f.relative_to(p.ROOT).as_posix(),'sha256':p.sha(f)}for f in files]}
+    candidate={'status':'AWAITING_ORIGINAL_ASTRA','jobs':contract['jobs'],'budget':contract['budget'],'bound_files':[{'path':lab_relative(f, p.ROOT).as_posix(),'sha256':p.sha(f)}for f in files]}
     (base/'contracts/candidate-v1.json').write_text(json.dumps(candidate,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(json.dumps({'strip_round':round_id,'candidate_sha256':p.sha(base/'contracts/candidate-v1.json'),'bound_files':len(files),'requested_canvas':[3344,418],'actual_backend_capability':'UNKNOWN','calls':0}))
 

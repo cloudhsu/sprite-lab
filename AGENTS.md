@@ -3,6 +3,7 @@
 先讀 [LAB_GOVERNANCE.md](LAB_GOVERNANCE.md) 與 [lab-registry.json](lab-registry.json)，目錄與系列大主題依 registry。各 Lab 方法及實驗契約另有適用範圍。
 
 - 按 Lab 保存 experiments 與 devlogs；跨方法比較歸 comparisons，共用來源歸 shared。
+- 根目錄 `evidence/` 專供技能演化蒸餾案例、來源對照與審查，不放原始研究。原圖、提示詞、圖層、配方、檢查及實驗紀錄保存在各 Lab 的 `research/`，依 registry 的 `research_root` 取用；各 Lab 不再建立 `evidence/`。歷史路徑只做讀取相容，不改寫凍結內容，也不作新產圖目的地的授權。
 - 凍結的 experiments/checkpoints/raw/歷史 receipt 不回寫；更正追加 amendment。不得靠換手、縮劍、逐格縮放或重新置中通過檢查。
 - 每步保存目的、輸入版本/hash、prompt、原圖、中間產物、輸出、原始檢查、改善／不足、決策與下一步。UNKNOWN 不算 PASS；AI 判讀不代替使用者接受。
 - 系列日誌各有獨立網頁；文章、Threads 主文和封面顯示 registry 的大主題，保留各篇子標題。發布狀態依使用者確認，不追蹤發布時間與連結。

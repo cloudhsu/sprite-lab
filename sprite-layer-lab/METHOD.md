@@ -6,7 +6,7 @@
 
 用途：單格分層方法與八方向八格製作規則｜維護：主代理｜審查：Astra｜接受：使用者，尚待審閱｜分類：本機專案方法草案
 
-適用：白髮、右手持劍、八方向揮劍；每方向八格，以action-timeline.json為當前相位權威。來源：[R000 需求記錄](evidence/experiments/R000/inputs.json)；版本演化：[evolution.jsonl](evolution.jsonl)。
+適用：白髮、右手持劍、八方向揮劍；每方向八格，以action-timeline.json為當前相位權威。來源：[R000 需求記錄](research/experiments/R000/inputs.json)；版本演化：[evolution.jsonl](evolution.jsonl)。
 
 
 
@@ -14,14 +14,14 @@
 
 
 
-當前狀態：R009核對了單格NW/F05：3D只作定位，最終在新透明畫布貼正式2D圖層，兩版guide像素輸入0／重播差異0／靴區外差異0。方靴在AI BODY來源，兩次局部修補改善造型但投影仍FAIL；不列為正式候選。使用者認為當前動作沒有明顯問題，保留主斬姿勢；這不是其他63格或全部美術接受。RIGHT劍軸REVIEW、R008原始BODY布局FAIL及R005/R006否決都保留。[單格八步閱讀版](SINGLE_FRAME_WALKTHROUGH.md) · [R009實際流程](evidence/experiments/R009/WORKFLOW.md)。
+當前狀態：R009核對了單格NW/F05：3D只作定位，最終在新透明畫布貼正式2D圖層，兩版guide像素輸入0／重播差異0／靴區外差異0。方靴在AI BODY來源，兩次局部修補改善造型但投影仍FAIL；不列為正式候選。使用者認為當前動作沒有明顯問題，保留主斬姿勢；這不是其他63格或全部美術接受。RIGHT劍軸REVIEW、R008原始BODY布局FAIL及R005/R006否決都保留。[單格八步閱讀版](SINGLE_FRAME_WALKTHROUGH.md) · [R009實際流程](research/experiments/R009/WORKFLOW.md)。
 
 
 右手的身分由「右肩 → 右肘 → 右腕 → 握柄」這條關係決定，不由它落在畫面左半或右半決定。劍的設計長度、姿勢投影長度、被遮住後的可見長度是三件事。
 
 
 
-這條身體連接鏈只是必要條件。還必須獨立檢查手本身的拇指根、虎口、食指、其餘手指與掌背方向；接到右肩的左手仍是錯誤。R001 遺漏此檢查，使用者已否定持劍手；原先「未見換手」的代理判斷已撤回，見 [R002 回饋](evidence/experiments/R002/feedback.json)。
+這條身體連接鏈只是必要條件。還必須獨立檢查手本身的拇指根、虎口、食指、其餘手指與掌背方向；接到右肩的左手仍是錯誤。R001 遺漏此檢查，使用者已否定持劍手；原先「未見換手」的代理判斷已撤回，見 [R002 回饋](research/experiments/R002/feedback.json)。
 
 
 
@@ -287,7 +287,7 @@ FP02 僅修肘部遮罩，尖角減少但仍有圓凸、凹口與平切邊，故
 
 
 
-下一步優先比較「同一完整骨架底稿，生成完整連續袖肘的整臂來源」與本固定部件試驗。必要時多產候選；先驗完整手臂、手形與劍長，再平移擺位並覆身體。不要為藏住接縫而把有問題的來源判為通過。方向由各自契約決定疊序，NW 與 SE 不能共用一份全局順序。詳見 [R002 結果](evidence/experiments/R002/00_README.md)。
+下一步優先比較「同一完整骨架底稿，生成完整連續袖肘的整臂來源」與本固定部件試驗。必要時多產候選；先驗完整手臂、手形與劍長，再平移擺位並覆身體。不要為藏住接縫而把有問題的來源判為通過。方向由各自契約決定疊序，NW 與 SE 不能共用一份全局順序。詳見 [R002 結果](research/experiments/R002/00_README.md)。
 
 
 
@@ -417,7 +417,7 @@ R009只驗單格流程，未完成新一套動作。下一階段依[EXPERIMENT_P
 
 ## 0.16 左右鞋本體與成對辨識
 
-FB-057補出R009-V002兩靴看起來都像左鞋。成對外觀FAIL，各靴鞋楦側別UNKNOWN，後靴不得當RIGHT通過。左右腿接點、檔名、鞋尖朝向或可重播不能代替鞋型側別。下一次導引須標各腳局部軸、拇趾側／第五趾側、內足弓、跟中心與踝軸，先驗一左一右本體再投影，不能只加L/R字樣或鏡像2D鞋補證。足部本體／成對、接腿位置、朝向／投影、脛踝可達性、尺度、接縫與落足分項記錄，raw與成品均須看。此輪只診斷，不重設R009兩次重產上限。[查核](evidence/experiments/R012/BOOT_PAIR_REVIEW.md)。
+FB-057補出R009-V002兩靴看起來都像左鞋。成對外觀FAIL，各靴鞋楦側別UNKNOWN，後靴不得當RIGHT通過。左右腿接點、檔名、鞋尖朝向或可重播不能代替鞋型側別。下一次導引須標各腳局部軸、拇趾側／第五趾側、內足弓、跟中心與踝軸，先驗一左一右本體再投影，不能只加L/R字樣或鏡像2D鞋補證。足部本體／成對、接腿位置、朝向／投影、脛踝可達性、尺度、接縫與落足分項記錄，raw與成品均須看。此輪只診斷，不重設R009兩次重產上限。[查核](research/experiments/R012/BOOT_PAIR_REVIEW.md)。
 
 
 ## 0.17 邊緣警示先定位，再決定修法（R017）
@@ -430,7 +430,7 @@ R017的S/F02刀身框內1008個命中不是1008個逐點確認誤報；其中兩
 
 人工已知答案測試中，B只複製3px內最近alpha>=250的RGB、保持alpha，降低指定均勻深藍白混色的誤差，仍留16個警示。它沒有同材質或連通體判斷，alpha>=250也不是全不透明；均勻淺色及無合格供體的金屬條控制不能證明跨材質安全。B維持EXPERIMENTAL，不列正式批次預設。C只刪警示alpha雖消旗，會削掉正常邊與整條半透明金屬，拒絕作自動清理預設。
 
-來源：[流程](evidence/experiments/R017/WORKFLOW.md)、[凍結契約](evidence/experiments/R017/contracts/trial-v1.json)、[實圖](evidence/experiments/R017/checks/actual/report.json)、[已知答案](evidence/experiments/R017/checks/synthetic-report.json)。本輪四張實際人物PNG位元組均保留，並未修好NE雙銀邊、NW階梯或驗收其他解剖。
+來源：[流程](research/experiments/R017/WORKFLOW.md)、[凍結契約](research/experiments/R017/contracts/trial-v1.json)、[實圖](research/experiments/R017/checks/actual/report.json)、[已知答案](research/experiments/R017/checks/synthetic-report.json)。本輪四張實際人物PNG位元組均保留，並未修好NE雙銀邊、NW階梯或驗收其他解剖。
 
 
 ## 0.18 同源修補的病灶覆蓋、造型與配方身分（R018～R021）
@@ -462,7 +462,7 @@ R022使用0.18與預審量點修訂，以SE/F03比較相同完整右臂／手／
 
 派送程式結束不是模型或產圖成功。須看內層exit、實際工具事件、exact-call artifact與raw hash；模型前失敗不混入imagegen失敗分母。既有CLI helper尚未正確傳遞內層exit，本輪保留故障證據，經review恢復同一GUI writer、未建立替代角色。未知回執先讀原會話，不盲目重送；每組一次額度不因存檔或觀察失敗自動增加。
 
-來源：[逐步流程](evidence/experiments/R022/WORKFLOW.md)、[統計](evidence/experiments/R022/STATISTICS.md)、[實際估點／區間與平移殘差](evidence/experiments/R022/checks/geometry-report.json)、[去留](evidence/experiments/R022/ASSESSMENT.md)。本節採用檢查與證據管理改善，不宣稱生成品質已達標或使用者已接受。
+來源：[逐步流程](research/experiments/R022/WORKFLOW.md)、[統計](research/experiments/R022/STATISTICS.md)、[實際估點／區間與平移殘差](research/experiments/R022/checks/geometry-report.json)、[去留](research/experiments/R022/ASSESSMENT.md)。本節採用檢查與證據管理改善，不宣稱生成品質已達標或使用者已接受。
 
 ## 0.20 參考呈現與同軸武器的比例診斷（R023／R024）
 
@@ -476,7 +476,7 @@ R023只在主目標透明處加入同座標灰BODY，原RIGHT的5720個非零alp
 
 後續固定輸入視窗只可由既有導引事前選定，同座標導引共用轉換，連同邊界、像素中心與逆映射凍結。新回圖先原生標點，再按固定映射比較；不得讀回圖bbox、吸附肩點或武器端點調倍率。這是下一輪待驗設計，尚無品質效果證據，亦不解禁generation-hold。
 
-來源：[R023流程](evidence/experiments/R023/WORKFLOW.md)、[R024流程](evidence/experiments/R024/WORKFLOW.md)、[R024統計](evidence/experiments/R024/STATISTICS.md)、[R024量測](evidence/experiments/R024/checks/geometry-report.json)。本節採用可追溯檢查與實驗定義；原八方向64格與美術限制保留，使用者接受仍0。
+來源：[R023流程](research/experiments/R023/WORKFLOW.md)、[R024流程](research/experiments/R024/WORKFLOW.md)、[R024統計](research/experiments/R024/STATISTICS.md)、[R024量測](research/experiments/R024/checks/geometry-report.json)。本節採用可追溯檢查與實驗定義；原八方向64格與美術限制保留，使用者接受仍0。
 
 ## 0.21 視窗逆映射與未知點的依賴傳播（R025）
 
@@ -490,7 +490,7 @@ R025用0.20比較全畫布與事前704固定視窗，兩個新來源都未採用
 
 輸入704方窗用於生成及事前逆映射；共同展示裁窗[390,130,700,780)僅供閱讀，沒有參與量測或選倍率。原生raw、固定單位診斷、正式合成分別標記。來源未過必要門檻就保留失敗，不為填滿最終成果或動畫而擬合。
 
-來源：[流程](evidence/experiments/R025/WORKFLOW.md)、[統計](evidence/experiments/R025/STATISTICS.md)、[可空值量測](evidence/experiments/R025/checks/geometry-report.json)、[覆核修訂](evidence/experiments/R025/reviews/astra-measure-v2.json)。本節採用檢查正確性與紀錄改進，沒有新美術、完整動畫或使用者接受；下一個任務語句對照仍待新契約與預審。
+來源：[流程](research/experiments/R025/WORKFLOW.md)、[統計](research/experiments/R025/STATISTICS.md)、[可空值量測](research/experiments/R025/checks/geometry-report.json)、[覆核修訂](research/experiments/R025/reviews/astra-measure-v2.json)。本節採用檢查正確性與紀錄改進，沒有新美術、完整動畫或使用者接受；下一個任務語句對照仍待新契約與預審。
 
 
 ## 0.22 完整部件分組、角色適用性與組合前證據（R026／R027）
@@ -505,7 +505,7 @@ R026只換一段任務開句，兩張皆來源FAIL；原位重繪句在該對較
 
 來源組、產圖呼叫、原圖、適用量欄、輸入mask、輸出mask、診斷合成、正式人物與使用者接受分別計數。R027共3call／3raw屬兩組，7適用長度欄為3FAIL／2UNKNOWN／2代理區間PASS，另5欄單件不適用；共用點不當獨立樣本，程式與AI使用同張圖不把問題數相加。右手形態支持1、手別未知1、純武器不適用1；0新合成／人物／動畫。原64格仍是既有基線，不能算新方法八方向驗證。
 
-後見端帽導引缺口只能另輪測試；不重定義舊柄尾、不放寬容差來改判。原圖和失敗保留，修正追加。詳見[R026](evidence/experiments/R026/WORKFLOW.md)、[R027流程](evidence/experiments/R027/WORKFLOW.md)、[統計](evidence/experiments/R027/STATISTICS.md)、[補核](evidence/experiments/R027/checks/assembly-eligibility.json)。使用者美術接受仍為0。
+後見端帽導引缺口只能另輪測試；不重定義舊柄尾、不放寬容差來改判。原圖和失敗保留，修正追加。詳見[R026](research/experiments/R026/WORKFLOW.md)、[R027流程](research/experiments/R027/WORKFLOW.md)、[統計](research/experiments/R027/STATISTICS.md)、[補核](research/experiments/R027/checks/assembly-eligibility.json)。使用者美術接受仍為0。
 
 
 ## 0.23 部件近景的幾何、可觀測性與完整產物路徑（R028／R029）
@@ -522,7 +522,7 @@ R028明確端帽導引只帶來名目局部改善，A尺度FAIL、BUNKNOWN；R02
 
 原RGB純藍／純白不自動等於可見污染，先看實際alpha合成與同座標多底。R029B兩個原生示例alpha1，三底各通道最大改變1；三底及所看原生刃緣未見連續暈帶，原RGBA沒有修剪。這是本來源與所看視圖的證據，不認證全部像素或其他格。警示／像素值／可見性／使用者接受各自保留，不能為消旗刪合法亮面或alpha。
 
-來源：[R028](evidence/experiments/R028/WORKFLOW.md)、[R029流程](evidence/experiments/R029/WORKFLOW.md)、[統計](evidence/experiments/R029/STATISTICS.md)、[固定inverse量測](evidence/experiments/R029/checks/geometry-report.json)、[實際alpha示例](evidence/experiments/R029/checks/alpha-sample-contribution.json)。R029實際生成使用0.22，舊方法快照與hash保留；本節採用方法解讀、尺寸核對及來源追溯改善，完整角色的下一步仍是臂手來源與實際組合驗證。
+來源：[R028](research/experiments/R028/WORKFLOW.md)、[R029流程](research/experiments/R029/WORKFLOW.md)、[統計](research/experiments/R029/STATISTICS.md)、[固定inverse量測](research/experiments/R029/checks/geometry-report.json)、[實際alpha示例](research/experiments/R029/checks/alpha-sample-contribution.json)。R029實際生成使用0.22，舊方法快照與hash保留；本節採用方法解讀、尺寸核對及來源追溯改善，完整角色的下一步仍是臂手來源與實際組合驗證。
 
 
 ## 0.24 量點同位性、可觀測性與僅排除的診斷分支（R030～R032）
@@ -537,7 +537,7 @@ R030／R031固定近景三張臂手來源皆長度UNKNOWN，原圖、估點、�
 
 0.22的必要來源門檻繼續管「有支持後試組」與正式mask／人物合成，未知仍不通過。另新增範圍更窄、用途不同的研究分支：可另立明確契約作零產圖、僅排除明顯不相容的可見接觸診斷。它不宣稱來源已合格，不回寫舊診斷／採用布林，也不輸出可採用人物。契約必須綁來源、完整部件、原逆映射、誤差與停止條件；不得為湊接觸縮放、拉伸或隱藏缺件。只有可見握區與柄段在納入定位誤差後仍明確分離，才判該註冊組合不相容；重疊、握軸不可見或前後遮擋不明均UNKNOWN，不設「重疊即通過」。這是明示的reject-only診斷分流，不能拿來繞過有支持試組或正式採用門檻；實作仍須另輪精確覆核。
 
-本節採用量測語意與研究分流的改進，沒有提升已實測整格／八方向動畫正確率，也沒有使用者美術接受。後續實際手劍接觸、肩甲接合、左右靴與完整動作仍待實圖驗證。來源：[R031](evidence/experiments/R031/WORKFLOW.md)、[R032逐步流程](evidence/experiments/R032/WORKFLOW.md)、[校準報告](evidence/experiments/R032/checks/calibration-report.json)、[原生未標記觀測](evidence/experiments/R032/reviews/astra-unmarked-observations.json)。
+本節採用量測語意與研究分流的改進，沒有提升已實測整格／八方向動畫正確率，也沒有使用者美術接受。後續實際手劍接觸、肩甲接合、左右靴與完整動作仍待實圖驗證。來源：[R031](research/experiments/R031/WORKFLOW.md)、[R032逐步流程](research/experiments/R032/WORKFLOW.md)、[校準報告](research/experiments/R032/checks/calibration-report.json)、[原生未標記觀測](research/experiments/R032/reviews/astra-unmarked-observations.json)。
 
 
 ## 0.25 遮擋核心、未知補集與透明度控制（R034～R035）
@@ -550,7 +550,7 @@ R034事前以alpha255核心作已知遮擋控制，但實際指腹核心參照25
 
 程式精確重組與差異侷限只支持機械維度：R035三情境均在524px部件重疊內、arm可精確重組，AI仍分別退回可見分割。統計將控制、生成、標註、mask情境、機械、AI與使用者接受分開。舊臂長／握軸UNKNOWN及正式來源權限不變；本節沒有新人物、八方向動畫或美術接受。
 
-來源：[R034停止流程](evidence/experiments/R034/WORKFLOW.md)、[局部alpha](evidence/experiments/R034/checks/foreground-core-alpha.json)、[R035流程](evidence/experiments/R035/WORKFLOW.md)、[對照數值](evidence/experiments/R035/checks/occlusion-report.json)、[實際覆核](evidence/experiments/R035/reviews/astra-final-review.json)。
+來源：[R034停止流程](research/experiments/R034/WORKFLOW.md)、[局部alpha](research/experiments/R034/checks/foreground-core-alpha.json)、[R035流程](research/experiments/R035/WORKFLOW.md)、[對照數值](research/experiments/R035/checks/occlusion-report.json)、[實際覆核](research/experiments/R035/reviews/astra-final-review.json)。
 
 
 ## 0.26 連續接觸窗與跨窗驗證（R036）
@@ -563,7 +563,7 @@ R034事前以alpha255核心作已知遮擋控制，但實際指腹核心參照25
 
 觀測先鎖hash再算數值；source和candidate半徑都計入。B兩點支持、兩點UNKNOWN，袖口合併半徑3.12485超過3，這份註記即使零中心誤差也無法PASS。不得縮半徑或反覆重標把UNKNOWN變過關。這是精度不足而非直接證明畫錯；改案須另輪事前定義新可觀測資料，不回改本輪。
 
-兩個exactcall及完整output_hint原路徑均核位元後才比較，不早挑圖改後續job。正式採用仍0，B只保留局部視覺候選；內握軸、完整臂長與新八方向動畫未驗證。來源：[流程](evidence/experiments/R036/WORKFLOW.md)、[特徵](evidence/experiments/R036/checks/feature-report.json)、[精度](evidence/experiments/R036/checks/precision-budget.json)、[原生覆核](evidence/experiments/R036/reviews/astra-final-review.json)。
+兩個exactcall及完整output_hint原路徑均核位元後才比較，不早挑圖改後續job。正式採用仍0，B只保留局部視覺候選；內握軸、完整臂長與新八方向動畫未驗證。來源：[流程](research/experiments/R036/WORKFLOW.md)、[特徵](research/experiments/R036/checks/feature-report.json)、[精度](research/experiments/R036/checks/precision-budget.json)、[原生覆核](research/experiments/R036/reviews/astra-final-review.json)。
 
 
 ## 0.27 共同鄰格的單次時間對照（R038）
@@ -576,7 +576,7 @@ APNG解碼、原時長、實際來源hash、播放器停止／重播、軟體時
 
 可見端點與半徑先鎖再算；刃根到尖端是可見投影描述，不量刃寬、筆觸或真3D骨長，也不可把3Dguard和可見blade-root當相同點直接判比例。R038兩F03刃根估點差1px，半徑合計8px，不能據此聲稱位移。B維持局部候選；原定位、臂長與拳內軸UNKNOWN不變。
 
-本輪兩版均有共同F03刃面與墨線風格差異，未因B新增斷接而退回，但沒有新正式格、完整八方向動畫或使用者接受。新介入先從較小材質因素另立契約，不為匹配舊柔來源便任意模糊ART_BRIEF要求的俐落輪廓。來源：[流程](evidence/experiments/R038/WORKFLOW.md)、[時間](evidence/experiments/R038/checks/playback-browser.json)、[可見特徵](evidence/experiments/R038/checks/visible-feature-report.json)、[覆核](evidence/experiments/R038/reviews/astra-final-review.json)。
+本輪兩版均有共同F03刃面與墨線風格差異，未因B新增斷接而退回，但沒有新正式格、完整八方向動畫或使用者接受。新介入先從較小材質因素另立契約，不為匹配舊柔來源便任意模糊ART_BRIEF要求的俐落輪廓。來源：[流程](research/experiments/R038/WORKFLOW.md)、[時間](research/experiments/R038/checks/playback-browser.json)、[可見特徵](research/experiments/R038/checks/visible-feature-report.json)、[覆核](research/experiments/R038/reviews/astra-final-review.json)。
 
 
 ## 0.28 內部RGB修補與真實匯出證據（R039）
@@ -589,7 +589,7 @@ APNG解碼、原時長、實際來源hash、播放器停止／重播、軟體時
 
 候選配方只帶現行操作欄位；父finalhash、舊readlog與舊局部修正是歷史來源，不得複製成新結果。輸出PNG後填真final_sha256及本次raster_reads，再驗重播。R039v1兩項缺陷在0call時被Astra擋下，48綁檔保留後修正為v2，123測試通過才准單次生成；凍結與修正不可混寫。
 
-本輪材質候選不採用，沒有新正式圖或完整八方向驗證。刃寬、外輪廓、手別與原骨長未知不變；跨格寬度差先對同相機3D投影與實圖截面查證，不先假設變細必須補寬。來源：[流程](evidence/experiments/R039/WORKFLOW.md)、[套用](evidence/experiments/R039/checks/application.json)、[raw統計](evidence/experiments/R039/checks/raw-source-report.json)、[去留](evidence/experiments/R039/reviews/astra-final-review.json)。
+本輪材質候選不採用，沒有新正式圖或完整八方向驗證。刃寬、外輪廓、手別與原骨長未知不變；跨格寬度差先對同相機3D投影與實圖截面查證，不先假設變細必須補寬。來源：[流程](research/experiments/R039/WORKFLOW.md)、[套用](research/experiments/R039/checks/application.json)、[raw統計](research/experiments/R039/checks/raw-source-report.json)、[去留](research/experiments/R039/reviews/astra-final-review.json)。
 
 
 ## 0.29 先確認部件身份再量跨格投影（R040）
@@ -598,7 +598,7 @@ APNG解碼、原時長、實際來源hash、播放器停止／重播、軟體時
 
 完整部件的搜尋區先經可見身份確認，唯一前景段兩端均在有限窗才可量；成圖另逐側檢查與部件alpha邊是否相容，遮擋／多段／碰界保留未知。同位置alpha相同仍不能排除別層貢獻。採樣步長不代表輪廓精度，alpha門檻與有限端點擾動都保存分母、未知及範圍，不寫成信賴區間。
 
-R040三個截面與三alpha下，本三格部件寬排序F02>F04>F03，固定網格F03>F02>F04，投影單獨不足解釋這些來源。這不認證網格是美術標準，也不證明F03需補寬；墨線、抗鋸齒、根語意與繞軸轉角仍限制歸因。原人物未改、零生成，只有量測流程改進。[流程](evidence/experiments/R040/WORKFLOW.md) · [全部截面](evidence/experiments/R040/measurements/REPORT.md)。
+R040三個截面與三alpha下，本三格部件寬排序F02>F04>F03，固定網格F03>F02>F04，投影單獨不足解釋這些來源。這不認證網格是美術標準，也不證明F03需補寬；墨線、抗鋸齒、根語意與繞軸轉角仍限制歸因。原人物未改、零生成，只有量測流程改進。[流程](research/experiments/R040/WORKFLOW.md) · [全部截面](research/experiments/R040/measurements/REPORT.md)。
 
 
 ## 0.30 先還原原層，再驗完整來源（R042）
@@ -609,7 +609,7 @@ R040三個截面與三alpha下，本三格部件寬排序F02>F04>F03，固定網
 
 範圍檢查須先查原生像素，再查合成座標。固定mask映回native時記像素中心映射、閾值與遮擋例外，原raw不改；不能先做有損縮圖，讓越界點消失。R042v1在0call時被2508→1254單點反例擋下，76綁檔與舊test保留；v2先native再canonical、139全套／8直接控制通過才准一次。實際raw1254兩套同報2630，不當兩次獨立失敗。
 
-候選用新透明畫布及當次來源hash／readlog重組，原BODY像素與slot外RGBA保護。alpha0隱藏RGB若無法由既有alpha-over配方精確表示便拒絕，不能輸出後偷偷補數值。來源模型、傳輸、完整性、風格、幾何、AI去留與使用者接受分欄。R042來源未套用，沒有新正式格／動畫；來源：[流程](evidence/experiments/R042/WORKFLOW.md)、[清底](evidence/experiments/R042/checks/clearance-proof.json)、[原生報告](evidence/experiments/R042/checks/raw-source-report.json)、[退回](evidence/experiments/R042/reviews/astra-source.json)。
+候選用新透明畫布及當次來源hash／readlog重組，原BODY像素與slot外RGBA保護。alpha0隱藏RGB若無法由既有alpha-over配方精確表示便拒絕，不能輸出後偷偷補數值。來源模型、傳輸、完整性、風格、幾何、AI去留與使用者接受分欄。R042來源未套用，沒有新正式格／動畫；來源：[流程](research/experiments/R042/WORKFLOW.md)、[清底](research/experiments/R042/checks/clearance-proof.json)、[原生報告](research/experiments/R042/checks/raw-source-report.json)、[退回](research/experiments/R042/reviews/astra-source.json)。
 
 ## 透明邊緣與可見色邊先作來源歸層（R044）
 
@@ -617,7 +617,7 @@ R040三個截面與三alpha下，本三格部件寬排序F02>F04>F03，固定網
 
 局部修色前固定原圖hash、真正寫入mask、保護點、同材質供色表、單一候選預算與去留條件。色值變更與alpha／輪廓變更分開量測；以相同canvas/pivot/order在新透明畫布重組，證明其他層與mask外RGBA不變。三底與實際縮覽檢查改善之外，也查新色階／平色及輪廓缺口。配方角色FORMAL_AI_ART只指原AI來源，衍生RGB操作須另記，不能暗示正式採用。
 
-R044僅證明一格99點同布面取色減弱局部紫紅；仍有灰紫與平色，512差異小，使用者未接受。99點mask、閾值與最近鄰取色不作跨格通用規則。短序列沿既有90／140／65ms只替換中格；pixel與時長通過不等於live動作接受。[流程](evidence/experiments/R044/WORKFLOW.md)與[統計](evidence/experiments/R044/STATISTICS.md)保留本格限制。
+R044僅證明一格99點同布面取色減弱局部紫紅；仍有灰紫與平色，512差異小，使用者未接受。99點mask、閾值與最近鄰取色不作跨格通用規則。短序列沿既有90／140／65ms只替換中格；pixel與時長通過不等於live動作接受。[流程](research/experiments/R044/WORKFLOW.md)與[統計](research/experiments/R044/STATISTICS.md)保留本格限制。
 
 ## 0.32 原值抽層、來源與疊序分開驗證（R045／R046）
 
@@ -627,7 +627,7 @@ R044僅證明一格99點同布面取色減弱局部紫紅；仍有灰紫與平�
 
 原來源alpha保持原值，不保證改序後8位合成alpha逐位相同。R046同一點未量化union均73283/289，但逐步取整輸出253／254，原始資料與輸出差異照實保存，不輸出後補值掩蓋。仍須記本次final hash與readlog，歷史來源不可冒充新輸出。
 
-單格可讀仍要查相鄰格的服裝設計元素。R046移除中格內銀圈後，原NE前後格仍雙圈，故只留單格、不替換動畫。這是有序靜格設計差異，不當作1倍播放感知證明。下一輪按各相位來源／遮擋立契約，再擴整方向；不同方向不共用同一mask或層序。[R045來源](evidence/experiments/R045/WORKFLOW.md) · [R046流程](evidence/experiments/R046/WORKFLOW.md) · [統計](evidence/experiments/R046/STATISTICS.md)。
+單格可讀仍要查相鄰格的服裝設計元素。R046移除中格內銀圈後，原NE前後格仍雙圈，故只留單格、不替換動畫。這是有序靜格設計差異，不當作1倍播放感知證明。下一輪按各相位來源／遮擋立契約，再擴整方向；不同方向不共用同一mask或層序。[R045來源](research/experiments/R045/WORKFLOW.md) · [R046流程](research/experiments/R046/WORKFLOW.md) · [統計](research/experiments/R046/STATISTICS.md)。
 
 ## 0.33 從單格變更擴到完整方向的來源政策（R047）
 
@@ -637,7 +637,7 @@ R047 NE各相位保留原BODY甲、只撤各自冗餘新頂層，候選等於每
 
 邏輯曝光、不同影像內容、PNG與APNG包裝分開計。保留原745ms，F08逐byte重用F01；F08到下週期F01同姿勢合計180ms不另重新置中或改節奏。固定地面錨點不認證舊腳型／接地正確。來源RGBA不編輯也不表示撤層後成品alpha不變，差分與alpha警示逐格保存。
 
-完整方向技術重播、逐相位美術覆核、軟體播放時間、live感知及作者接受分欄。其他方向先核來源／遮擋，不能批次刪同名頂層；本NE仍為候選且共同缺陷保留。[流程](evidence/experiments/R047/WORKFLOW.md) · [統計](evidence/experiments/R047/STATISTICS.md)。
+完整方向技術重播、逐相位美術覆核、軟體播放時間、live感知及作者接受分欄。其他方向先核來源／遮擋，不能批次刪同名頂層；本NE仍為候選且共同缺陷保留。[流程](research/experiments/R047/WORKFLOW.md) · [統計](research/experiments/R047/STATISTICS.md)。
 
 ## 0.34 來源可見與完整存留疊序分開把關（R048）
 
@@ -645,7 +645,7 @@ R047 NE各相位保留原BODY甲、只撤各自冗餘新頂層，候選等於每
 
 指定來源以身份選取，缺席記NA不改圖，重複身份拒絕；禁止以最後一層或固定層數判斷。R048 W/SW代表格末層是持劍臂，完整64配方的層數也隨相位改變。N/F03需新甲但F05仍有舊甲，同方向不能自動同政策。
 
-alpha退縮警示只作看圖索引。E/F05、SE/F05警示0卻失去可辨甲面，因暗布仍不透底；NW/F05少量外緣退縮也不等同內端斷接。部件身份、可見接合、完整存留疊序與alpha支撐分欄。失敗後另立契約才修遮罩或改序，不在凍結對照內反覆調到通過。[流程](evidence/experiments/R048/WORKFLOW.md) · [統計](evidence/experiments/R048/STATISTICS.md)。
+alpha退縮警示只作看圖索引。E/F05、SE/F05警示0卻失去可辨甲面，因暗布仍不透底；NW/F05少量外緣退縮也不等同內端斷接。部件身份、可見接合、完整存留疊序與alpha支撐分欄。失敗後另立契約才修遮罩或改序，不在凍結對照內反覆調到通過。[流程](research/experiments/R048/WORKFLOW.md) · [統計](research/experiments/R048/STATISTICS.md)。
 
 ## 0.35 先追分類路徑，再分開跨過的遮擋層（R049）
 
@@ -653,7 +653,7 @@ alpha退縮警示只作看圖索引。E/F05、SE/F05警示0卻失去可辨甲面
 
 以已確認現行BODY甲面原值抽層時，核心跨過多層須逐層分開比較。R049原位C重播B逐byte相同；移過socket改13點但尖角仍在，再移過RIGHT-front改19點才消除。核心與二者支撐15／19點、交集0，支撐數與真正像素差異分開。遮罩固定，不依候選調到過關；混邊／暗框留原BODY。
 
-本格E三底靜格有局部支持，短紫邊及其他未知保留；只是一格可用基準。完整方向另立全相位來源／遮擋契約，不能把單格AI通過當整向接受。[流程](evidence/experiments/R049/WORKFLOW.md) · [統計](evidence/experiments/R049/STATISTICS.md)。
+本格E三底靜格有局部支持，短紫邊及其他未知保留；只是一格可用基準。完整方向另立全相位來源／遮擋契約，不能把單格AI通過當整向接受。[流程](research/experiments/R049/WORKFLOW.md) · [統計](research/experiments/R049/STATISTICS.md)。
 
 ## 0.36 完整方向可有經驗證的相位疊序例外（R050）
 
@@ -661,7 +661,7 @@ alpha退縮警示只作看圖索引。E/F05、SE/F05警示0卻失去可辨甲面
 
 本NW4/5/5/5/4/4/6/4層、37貼放，三底有序靜格支持同款甲族與可見接合。F07逐byte沿E；F08逐byte回用F01，原745ms與跨週期同姿勢180ms保留。原來源值不編輯不表示最終alpha不變；外弧縮回與內接縫警示要逐點辨識。
 
-一方向政策、邏輯曝光、不同PNG、重用局部候選、APNG包裝和模型呼叫分開計。NE與NW的條件改善可供八向整合，但其他方向仍用各自證據；共同紫邊／掌足等限制與作者尚未驗收不得被方向技術通過覆蓋。[流程](evidence/experiments/R050/WORKFLOW.md) · [統計](evidence/experiments/R050/STATISTICS.md)。
+一方向政策、邏輯曝光、不同PNG、重用局部候選、APNG包裝和模型呼叫分開計。NE與NW的條件改善可供八向整合，但其他方向仍用各自證據；共同紫邊／掌足等限制與作者尚未驗收不得被方向技術通過覆蓋。[流程](research/experiments/R050/WORKFLOW.md) · [統計](research/experiments/R050/STATISTICS.md)。
 
 ## 0.37 整包覆蓋、可見支持與接受分欄（R051）
 
@@ -669,16 +669,16 @@ alpha退縮警示只作看圖索引。E/F05、SE/F05警示0卻失去可辨甲面
 
 全向驗證沿各向有序相位再橫看同一相位，每格分甲袖、持劍肩肘腕、握持刃柄、空手、靴位、相位。局部支持可與缺陷／遮擋／細節不足同欄並存，不把可見握拳當手別，或靴位當左右鞋／承重。明標缺陷欄位不是全部缺陷數，更不是生成失敗或作者拒絕率；未知不填零。
 
-檢視器亦需實測讀側：declaredground先核實際recipe尺寸/pivot，線與標籤讀當格有效來源；首格僅供比較，缺失不抹掉有效當格。底稿／3D與實際層分開，快取URL/hash及正常快取載入另核；檔案存在不代表顯示正確。固定地面／軟體播放不認證承重或主觀1x接受。[全流程](evidence/experiments/R051/WORKFLOW.md) · [分項覆核](evidence/experiments/R051/reviews/ART_MATRIX.md) · [讀側](evidence/experiments/R051/READSIDE.md)。
+檢視器亦需實測讀側：declaredground先核實際recipe尺寸/pivot，線與標籤讀當格有效來源；首格僅供比較，缺失不抹掉有效當格。底稿／3D與實際層分開，快取URL/hash及正常快取載入另核；檔案存在不代表顯示正確。固定地面／軟體播放不認證承重或主觀1x接受。[全流程](research/experiments/R051/WORKFLOW.md) · [分項覆核](research/experiments/R051/reviews/ART_MATRIX.md) · [讀側](research/experiments/R051/READSIDE.md)。
 
 ## 0.38 分片互補、重採樣與最終over分開驗證（R052）
 
 原低解析度前後片逐頻相加還原完整部件，仍須在最終畫布重驗。若先分片再獨立LANCZOS，抗鋸齒重疊經alpha-over不等於原值相加，可能在同一連續袖面留下透明交界；實際中層BODY的遮擋必須另查。R052 S/F02五點完整alpha250/252，舊片over191–200，BODY均0，三底支持斜線因果；這不認證全臂595差值都是缺陷。
 
-烘焙在ORIGINAL-outside的問題仍沿歷史配方追源。附近的尖角可是另一層：本3點為袖座單獨供色，整片省略雖去尖卻開頸肩孔，故不可直接當修正版。來源定位、數值差、反事實省略、實際修補候選及作者接受分開；後續只在預鎖的可辨內帶另立一次對照，沒有供色證據的邊留未知。[流程](evidence/experiments/R052/WORKFLOW.md) · [統計](evidence/experiments/R052/STATISTICS.md)。
+烘焙在ORIGINAL-outside的問題仍沿歷史配方追源。附近的尖角可是另一層：本3點為袖座單獨供色，整片省略雖去尖卻開頸肩孔，故不可直接當修正版。來源定位、數值差、反事實省略、實際修補候選及作者接受分開；後續只在預鎖的可辨內帶另立一次對照，沒有供色證據的邊留未知。[流程](research/experiments/R052/WORKFLOW.md) · [統計](research/experiments/R052/STATISTICS.md)。
 
 ## 0.39 可辨袖內帶的完整父件RGBA回用（R053）
 
 確認重採樣分片缺口後，先鎖定無BODY／袖座／甲供色的連續袖面內帶，保護原暗輪廓、混端及其他問題。R053只取完整RIGHT同座標65點，先清原三承載層同點，再另層正常貼入，新透明成品罩內等父、外等原，原來源alpha248–252不強填255。中間層和完整父件／mask／配方保留，不能再以patchalpha重乘一次或在輸出後補值。
 
-三底支持中央線減弱，兩端殘線較孤立、尖角仍在，512差小；一候選不重調mask，也不直接替換完整方向。各格源分組與層數依責任決定，本格7層只是結果，不作普遍配置。局部改善、有序靜格／軟體播放、全方向及作者接受分欄。[流程](evidence/experiments/R053/WORKFLOW.md) · [結果與限制](evidence/experiments/R053/ASSESSMENT.md)。
+三底支持中央線減弱，兩端殘線較孤立、尖角仍在，512差小；一候選不重調mask，也不直接替換完整方向。各格源分組與層數依責任決定，本格7層只是結果，不作普遍配置。局部改善、有序靜格／軟體播放、全方向及作者接受分欄。[流程](research/experiments/R053/WORKFLOW.md) · [結果與限制](research/experiments/R053/ASSESSMENT.md)。

@@ -1,5 +1,9 @@
 """Only explicitly reviewed, hash-bound preimage failures may be excluded."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import hashlib
 import json
 import re
@@ -10,8 +14,8 @@ import motion_production as p
 digest=lambda value:hashlib.sha256(value.encode('utf-8')).hexdigest()
 
 def excluded_wrapper(call_id,code,output,app=None):
-    app=Path(app)if app is not None else p.APP
-    registry=app/'evidence/measurements/WRAPPER-CALL-EXCLUSIONS.json'
+    app=relocate(Path(app))if app is not None else p.APP
+    registry=relocate(app/'evidence/measurements/WRAPPER-CALL-EXCLUSIONS.json')
     if not registry.exists():return False
     row=p.read(registry).get('entries',{}).get(call_id)
     if not row:return False
@@ -33,7 +37,7 @@ def emitted_packets(value):
         if isinstance(v,(dict,list)):yield from emitted_packets(v)
 
 def collect_actual(job,result_file):
-    job=Path(job);packet=p.read(job/'tool-packet.json');started=p.read(job/'call-start.json')['recorded_at_utc'];result=p.read(result_file)
+    job=relocate(Path(job));packet=p.read(job/'tool-packet.json');started=p.read(job/'call-start.json')['recorded_at_utc'];result=p.read(result_file)
     log=next((Path.home()/'.codex/sessions').glob('**/*'+p.SESSION+'*'));calls={};outputs={}
     with log.open(encoding='utf-8')as f:
         for line in f:
@@ -58,11 +62,11 @@ def collect_actual(job,result_file):
         literal=re.sub(r'(?m)^(\s*)(prompt|transparent_background|referenced_image_paths)\s*:',r'\1"\2":',code[match.end():]);submitted,_=json.JSONDecoder().raw_decode(literal)
     if submitted!=packet or code.count('tools.image_gen__imagegen(')!=1:raise ValueError('Actual image packet differs')
     hints=list(p.hints(outputs.get(call['call_id'],{})));paths=[]
-    for hint in hints:paths.extend(Path(s).resolve()for s in re.findall(r'([A-Za-z]:\\[^:\r\n]*?\\exec-[0-9a-f-]{36}\.png)',hint))
+    for hint in hints:paths.extend(relocate(Path(s)).resolve()for s in re.findall(r'([A-Za-z]:\\[^:\r\n]*?\\exec-[0-9a-f-]{36}\.png)',hint))
     paths=list(dict.fromkeys(paths))
     if len(paths)!=1:raise ValueError('No unique exact-call fullpath artifact')
     source=paths[0]
-    if not source.is_relative_to(Path.home()/'.codex/generated_images'/p.SESSION)or not source.is_file():raise ValueError('Unexpected source')
+    if not lab_contains(source, Path.home()/'.codex/generated_images'/p.SESSION)or not source.is_file():raise ValueError('Unexpected source')
     raw=job/'raw.png'
     if raw.exists():raise ValueError('Never overwrite raw')
     shutil.copyfile(source,raw)

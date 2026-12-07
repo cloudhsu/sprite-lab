@@ -1,5 +1,9 @@
 """Mechanical checks on eight native atlas cells; visual acceptance stays separate."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import argparse
 import hashlib
 import json
@@ -7,21 +11,21 @@ import subprocess
 import sys
 from PIL import Image
 
-APP=Path(__file__).resolve().parents[1]
-CHECKER=Path('D:/Cloud/cloudbox-skills/.agents/skills/game-art-pipeline/scripts/check_sprite_crop_integrity.py')
+APP=relocate(Path(__file__)).resolve().parents[1]
+CHECKER=relocate(Path('D:/Cloud/cloudbox-skills/.agents/skills/game-art-pipeline/scripts/check_sprite_crop_integrity.py'))
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 
 
 def check(round_id,direction,run,export_subdir=None):
     assert round_id.startswith('R') and round_id[1:].isdigit() and direction in ['N','NE','E','SE','S','SW','W','NW'] and run.isalnum()
-    base=APP/'evidence/experiments'/round_id;export=(base/'exports'/(export_subdir or direction)).resolve()
-    if not export.is_relative_to((base/'exports').resolve()):raise ValueError('Export escaped this round')
+    base=relocate(APP/'evidence/experiments'/round_id);export=relocate(base/'exports'/(export_subdir or direction)).resolve()
+    if not lab_contains(export, relocate(base/'exports').resolve()):raise ValueError('Export escaped this round')
     recipe=json.loads((export/'extraction.json').read_text(encoding='utf-8'))
     out=base/'checks'/f'ATLAS-NATIVE-{direction}-{run}';assert not out.exists(),'Retain previous check run';out.mkdir(parents=True)
     rows=[]
     for i in range(8):
         f=f'F{i+1:02}';raw=export/'raw-cells'/f'{f}.png';before=sha(raw);assert before==recipe['rows'][i]['sha256']
-        im=Image.open(raw).convert('RGBA');row={'frame':f,'raw':raw.relative_to(base).as_posix(),'sha256':before,'size':list(im.size),'alpha_extrema':list(im.getchannel('A').getextrema()),'checks':[],'owner_review':'NOT_REVIEWED'}
+        im=Image.open(raw).convert('RGBA');row={'frame':f,'raw':lab_relative(raw, base).as_posix(),'sha256':before,'size':list(im.size),'alpha_extrema':list(im.getchannel('A').getextrema()),'checks':[],'owner_review':'NOT_REVIEWED'}
         for label,color in [('light','#f5f1e7'),('dark','#24343e'),('teal','#007e82')]:
             canvas=Image.new('RGBA',im.size,color);canvas.alpha_composite(im);canvas.convert('RGB').save(out/f'{f}-{label}.png')
         for mode in ['edge-clip','stray-fragment','matte-residue','edge-fringe']:

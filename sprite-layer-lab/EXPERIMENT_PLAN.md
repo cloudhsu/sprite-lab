@@ -2,12 +2,12 @@
 
 文件 ID：DOC-PLAN｜版本：0.41｜狀態：PAUSED_BY_OWNER／後續研究待恢復｜日期：2026-11-30（Asia/Taipei）
 用途：安排代表格試驗、atk01八方向及後續全動作製作｜維護：主代理｜審查：Astra｜接受：使用者，尚待審閱｜分類：本機專案工作紀錄
-目前方法來源：[METHOD.md](METHOD.md) 0.39；記錄規則：[GOVERNANCE.md](GOVERNANCE.md) 0.5。各輪生成時的方法快照維持原值，R005使用0.11、R006使用0.12，不回寫為當前方法版本。R005/V004與R006 A/B新否決、生成受控停止、下一個F05完整腕掌導引前置條件，見[審查恢復流程](evidence/experiments/R006/REVIEW_RECOVERY.md)。
+目前方法來源：[METHOD.md](METHOD.md) 0.39；記錄規則：[GOVERNANCE.md](GOVERNANCE.md) 0.5。各輪生成時的方法快照維持原值，R005使用0.11、R006使用0.12，不回寫為當前方法版本。R005/V004與R006 A/B新否決、生成受控停止、下一個F05完整腕掌導引前置條件，見[審查恢復流程](research/experiments/R006/REVIEW_RECOVERY.md)。
 
 <a id="future-layer-20261130"></a>
 ## 2026-11-30：暫緩 layer，保留三個後續研究方向
 
-使用者原話與範圍見 [OWNER-20261130-LAYER-REST](evidence/decisions/OWNER-20261130-LAYER-REST.md)。目前先轉 pose 研究，layer 研究排程為 **PAUSED_BY_OWNER**。這次只記錄規劃，新增產圖呼叫、修圖候選與動畫均為 0；不把有研究想法當成已恢復執行。
+使用者原話與範圍見 [OWNER-20261130-LAYER-REST](research/decisions/OWNER-20261130-LAYER-REST.md)。目前先轉 pose 研究，layer 研究排程為 **PAUSED_BY_OWNER**。這次只記錄規劃，新增產圖呼叫、修圖候選與動畫均為 0；不把有研究想法當成已恢復執行。
 
 本節是現行 layer 後續研究排序；下面原有各輪／跨動作計畫保留為來源與歷史，不是正在執行的佇列。METHOD 仍為 0.39，R051 主版、R053 局部候選與凍結證據不變。三項均為 BACKLOG_NOT_STARTED，尚未配置生成預算或保留下一個 R 編號。
 
@@ -19,7 +19,7 @@
 
 ### NEXT-L01：追查透明接縫，殘線與尖角分案
 
-**現有證據。** [R052](evidence/experiments/R052/WORKFLOW.md) 已用單層／prefix／omit 診斷區分袖座尖角與分片 alpha 差；[R053](evidence/experiments/R053/ASSESSMENT.md) 只在 65 點袖內帶以完整父來源改善中央斜線，兩端殘線更孤立、腋下尖角保留，512 全身差異很小。這不代表整袖或 S 八格修好。
+**現有證據。** [R052](research/experiments/R052/WORKFLOW.md) 已用單層／prefix／omit 診斷區分袖座尖角與分片 alpha 差；[R053](research/experiments/R053/ASSESSMENT.md) 只在 65 點袖內帶以完整父來源改善中央斜線，兩端殘線更孤立、腋下尖角保留，512 全身差異很小。這不代表整袖或 S 八格修好。
 
 **待驗假設。** 沿殘端逐點追到實際供色層與遮擋責任後，或可在不改甲緣、墨邊及其他部位的前提下改善一個局部接縫；不是擴大原 65 點 mask 就自然成立。
 
@@ -34,7 +34,7 @@
 
 ### NEXT-L02：拆層方式、上下文與修補成本
 
-**現有證據。** [R049](evidence/experiments/R049/WORKFLOW.md)、[R050](evidence/experiments/R050/WORKFLOW.md) 支持特定 NW 相位沿原圖抽層／改序可保留來源，但不證明全方向通用；R052 另指出低解析分片互補，不保證縮放後 alpha-over 還能互補。[R027](evidence/experiments/R027/STATISTICS.md) 的完整臂手劍與拆開生成兩組均退回，且 scope／refs 有共變限制，不能拿它當某種拆層已勝出的結論。
+**現有證據。** [R049](research/experiments/R049/WORKFLOW.md)、[R050](research/experiments/R050/WORKFLOW.md) 支持特定 NW 相位沿原圖抽層／改序可保留來源，但不證明全方向通用；R052 另指出低解析分片互補，不保證縮放後 alpha-over 還能互補。[R027](research/experiments/R027/STATISTICS.md) 的完整臂手劍與拆開生成兩組均退回，且 scope／refs 有共變限制，不能拿它當某種拆層已勝出的結論。
 
 **第一子輪：零生成處理鏈對照。** 固定同一份完整父部件、幾何遮擋規則、最終畫布、縮放器／參數與最終疊序，只改分片與縮放的先後。比較 A「先分片再縮放」和 B「先縮放再按同一幾何規則分片」，保存完整來源、兩組所有片、遮擋 mask、座標與重建配方。先查一個已知接縫，不把整幅像素差直接算成缺陷或可改範圍；先確認實際來源解析度，不把放大衍生圖稱為原生模型輸出。
 
@@ -46,7 +46,7 @@
 
 ### NEXT-L03：從單格到跨格一致性
 
-**現有證據。** [R051 的 56 姿勢分項表](evidence/experiments/R051/reviews/ART_MATRIX.md) 保留方向／相位缺陷與未知；[R053](evidence/experiments/R053/ASSESSMENT.md) 只有局部支持，同鄰格有序靜格與軟體播放不等於一倍速主觀閃色驗收。不能因單格接縫減弱就直接換入主版。
+**現有證據。** [R051 的 56 姿勢分項表](research/experiments/R051/reviews/ART_MATRIX.md) 保留方向／相位缺陷與未知；[R053](research/experiments/R053/ASSESSMENT.md) 只有局部支持，同鄰格有序靜格與軟體播放不等於一倍速主觀閃色驗收。不能因單格接縫減弱就直接換入主版。
 
 **最小對照。** 沿既有 R053 三相位資料的實際順序與時長，A 為完整未改序列，B 只替換同一中間格；兩側鄰格逐位元相同。先驗使用同一背景、顯示尺度、固定地面／pivot 和播放條件；改等速只作另列診斷，不取代原非等速時間。若 NEXT-L01／02 尚無可留候選，先保留原問題，不硬做新動畫。
 
@@ -56,7 +56,7 @@
 
 ### 暫緩、恢復與日誌界線
 
-- 目前三項只入 backlog，不新增 layer 呼叫、候選或日誌；保留既有 viewer、全部父件／圖層、主版與失敗。現有草稿及發布紀錄不重設，發布狀態依 [正式 ledger](evidence/publications/DEVLOG-20261126/publication-status.json)。
+- 目前三項只入 backlog，不新增 layer 呼叫、候選或日誌；保留既有 viewer、全部父件／圖層、主版與失敗。現有草稿及發布紀錄不重設，發布狀態依 [正式 ledger](research/publications/DEVLOG-20261126/publication-status.json)。
 - 使用者明確恢復 layer 後，root 再讀回當時版本與 hash、現有缺陷、角色及 hold；先選一個最小案例，經既有 Astra 預審才執行。列出本輪判準、呼叫預算和停止條件；不能把這份規劃當成產圖 allowance。
 - 建議恢復順序為 NEXT-L01 的單端點診斷、NEXT-L02 的零生成子輪，再用 NEXT-L03 查候選是否跨格穩定；生成策略子輪待前置結果決定。這是未驗證排序，恢復時可依新證據改案並追加理由。
 - pose 整圖／骨架研究繼續歸 sprite-pose-lab；獨立解剖方法歸 anatomy；跨 Lab 效益歸 comparisons。layer 暫緩不代表問題已解決，也不阻擋另一 Lab 的獨立工作。
@@ -66,7 +66,7 @@
 
 ## R012補記左右鞋配對（FB-057）
 
-原R009-V002雙靴成對外觀遭使用者否決；兩靴像素側別UNKNOWN，不當RIGHT通過。先補有內外側差異的足部導引。本輪產圖0，不重設R009兩次上限；原主斬動作正評保留。[查核](evidence/experiments/R012/BOOT_PAIR_REVIEW.md)。
+原R009-V002雙靴成對外觀遭使用者否決；兩靴像素側別UNKNOWN，不當RIGHT通過。先補有內外側差異的足部導引。本輪產圖0，不重設R009兩次上限；原主斬動作正評保留。[查核](research/experiments/R012/BOOT_PAIR_REVIEW.md)。
 
 ## 每階段可見與idle三格試案（2026-11-19）
 
@@ -80,7 +80,7 @@ idle先以3張來源姿勢試驗，待連播再決定，不作最終格數。R01
 
 8動作×8方向是64段方向動畫；目前只有atk01確定每方向8格、共64邏輯格。其他動作總格數未知，連段補格另計。保留atk01既有單段回收尾格，連段另由隨揮／接點銜接，不在每段間回idle。
 
-[R010實際步驟](evidence/experiments/R010/WORKFLOW.md) · [實際準備度](evidence/experiments/R010/READINESS.md)。以下原有單格→64格範圍專指atk01，歷史內容保持當時語境。
+[R010實際步驟](research/experiments/R010/WORKFLOW.md) · [實際準備度](research/experiments/R010/READINESS.md)。以下原有單格→64格範圍專指atk01，歷史內容保持當時語境。
 
 ## 當前決定與後續範圍（2026-11-19）
 
@@ -92,7 +92,7 @@ R009已驗證定位畫布與乾淨輸出分離，兩次靴部局部產圖均未�
 
 64是邏輯交付格；F08若共用F01需顯式標記，最多56個不同姿勢資產，獨立呼叫／共用素材另計。逐格、逐段、整套的通過分開報。遊戲實際顯示尺寸仍需指定並做可讀性檢查；1254實驗畫布不冒充最終遊戲尺寸。
 
-[單格閱讀說明](SINGLE_FRAME_WALKTHROUGH.md) · [後續執行閱讀視圖](evidence/experiments/R009/ROADMAP.md) · [R009結果](evidence/experiments/R009/STATISTICS.md)
+[單格閱讀說明](SINGLE_FRAME_WALKTHROUGH.md) · [後續執行閱讀視圖](research/experiments/R009/ROADMAP.md) · [R009結果](research/experiments/R009/STATISTICS.md)
 
 以下各輪是當時的規劃及演化歷史；「尚未執行」「六／八未決」等原敘述只適用該段當時，不作目前進度。
 
@@ -180,11 +180,11 @@ R004追加回饋：動作／踏步看起來正確；待機劍外歪須修正。V
 
 ## R015 製作補記
 
-R015完成七向新來源、逐向遮擋與定向修正的試產；原始14calls加4有界repair＝18raw，整合64格，METHOD0.16未普遍升格。詳見[R015流程](evidence/experiments/R015/WORKFLOW.md)。
+R015完成七向新來源、逐向遮擋與定向修正的試產；原始14calls加4有界repair＝18raw，整合64格，METHOD0.16未普遍升格。詳見[R015流程](research/experiments/R015/WORKFLOW.md)。
 
 ## R016 肩甲接合補記
 
-R016-V002完成六向48格獨立肩甲覆袖根試作；W/SW16格原PNG保留。METHOD仍0.16，NE/NW等畫風殘差保留REVIEW，使用者接受0。來源、失敗、逐步變更與統計以[R016流程](evidence/experiments/R016/WORKFLOW.md)及[outcome](evidence/experiments/R016/outcome.json)為準，不覆寫R015已封存資料；本輪未修改或匯出Skill。
+R016-V002完成六向48格獨立肩甲覆袖根試作；W/SW16格原PNG保留。METHOD仍0.16，NE/NW等畫風殘差保留REVIEW，使用者接受0。來源、失敗、逐步變更與統計以[R016流程](research/experiments/R016/WORKFLOW.md)及[outcome](research/experiments/R016/outcome.json)為準，不覆寫R015已封存資料；本輪未修改或匯出Skill。
 
 
 ## 2026-11-27 當前研究優先順序
@@ -260,7 +260,7 @@ R030提案NOT_RUN：連續ARM_HAND完整導引的新全畫布控制，對照事�
 
 ## R030 實測與 R031 優先問題（2026-11-28）
 
-R030 連續臂手全畫布對固定192近景共2call，A尺度FAIL、B尺度UNKNOWN；B兩位置代理支持，但沒有可採用臂手。右手／握姿／連續性支持不代替全部來源與接合檢查。方法0.23保留，見[本輪流程](evidence/experiments/R030/WORKFLOW.md)。
+R030 連續臂手全畫布對固定192近景共2call，A尺度FAIL、B尺度UNKNOWN；B兩位置代理支持，但沒有可採用臂手。右手／握姿／連續性支持不代替全部來源與接合檢查。方法0.23保留，見[本輪流程](research/experiments/R030/WORKFLOW.md)。
 
 R031尚未執行：先固定R030-B的192視窗與同提示詞/原門檻，小量新候選看變異，事前定固定預算與是否全數完成。不能依回圖改窗、縮半徑或選近端點；只保留必要項目有支持的來源進後續獨立手劍接觸診斷。不得把單案例候選選擇率當八方向普遍正確率；每次仍須新預審與有界額度。
 

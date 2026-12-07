@@ -74,7 +74,7 @@ R008可追溯的BODY校準為整層等比scale約0.590291、平移約[223.00,298
 | 前側左靴補丁 | 112×90 | [370,837] |
 | 後側右靴補丁 | 116×82 | [632,895] |
 
-[實際配方與hash](evidence/experiments/R009/composites/R009-V002/NW-F05.json)保存裁圖原點、每層身分、來源與拒絕讀入的導引hash。這個例子的1254只用於實驗；遊戲實際顯示尺寸尚未定稿，輸出遊戲尺寸前另驗可讀性。
+[實際配方與hash](research/experiments/R009/composites/R009-V002/NW-F05.json)保存裁圖原點、每層身分、來源與拒絕讀入的導引hash。這個例子的1254只用於實驗；遊戲實際顯示尺寸尚未定稿，輸出遊戲尺寸前另驗可讀性。
 
 ## 第6、7步：在另一張乾淨畫布輸出
 
@@ -96,7 +96,7 @@ GUIDE3D、骨架、定位格線、3D色塊、深度預覽的RGBA一律拒絕。�
 
 R009-V001／V002都實際完成上述乾淨輸出，正式層5個、3D像素輸入0、重播全RGBA差異0、靴區外差異0。已知導引改標正式層仍會被hash規則拒絕；另外保留了實際注入3D圖層遭拒的反例。
 
-正式層的[完整來源鏈](evidence/experiments/R009/SOURCE_CHAIN.md)可追回原始AI圖、R008登錄與R009補丁。真正瀏覽器已檢查桌面／手機、來源連結、三張實際說明圖及失敗標示；[檢查與產圖統計](evidence/experiments/R009/STATISTICS.md)保留自動旗標，不混成美術全通過。
+正式層的[完整來源鏈](research/experiments/R009/SOURCE_CHAIN.md)可追回原始AI圖、R008登錄與R009補丁。真正瀏覽器已檢查桌面／手機、來源連結、三張實際說明圖及失敗標示；[檢查與產圖統計](research/experiments/R009/STATISTICS.md)保留自動旗標，不混成美術全通過。
 
 靴部修補仍不足：A01鞋底投影變平；A02加了鞋底與脛部位置點後，鞋底斜向反而不符原圖，沒有通過。這些是圖像邊緣取樣，不能推論骨架或真實承重。兩次生成上限已用完，這輪停止產圖；原姿勢不以錯誤新靴取代。
 
@@ -106,15 +106,15 @@ R009-V001／V002都實際完成上述乾淨輸出，正式層5個、3D像素輸�
 
 **A｜定位預覽，含3D，禁止當成最終成果。**
 
-![含3D的定位預覽，不能交付](evidence/experiments/R009/previews/R009-V002/registration-preview-WITH-GUIDE.png)
+![含3D的定位預覽，不能交付](research/experiments/R009/previews/R009-V002/registration-preview-WITH-GUIDE.png)
 
 **B｜座標檢查圖，框線與字樣也不進最終成果。**
 
-![正式局部圖與貼圖座標](evidence/experiments/R009/previews/R009-V002/locked-coordinates-DEBUG.png)
+![正式局部圖與貼圖座標](research/experiments/R009/previews/R009-V002/locked-coordinates-DEBUG.png)
 
 **C｜新透明畫布的實際輸出；保留為修靴失敗試驗。**
 
-![純2D來源輸出，靴部投影未通過](evidence/experiments/R009/composites/R009-V002/NW-F05.png)
+![純2D來源輸出，靴部投影未通過](research/experiments/R009/composites/R009-V002/NW-F05.png)
 
 ## 從單格到八方向八格
 
@@ -122,6 +122,6 @@ R009-V001／V002都實際完成上述乾淨輸出，正式層5個、3D像素輸�
 
 每方向套同一3D動作與相機尺度，但重新取得投影、雙手朝向與遮擋；不能鏡像右手持劍者，也不能全程照抄NW疊序。F08若共用F01素材，會明記共用，不把重複格灌成獨立產圖成功。3D指掌導引目前只有本例細化過，不能宣稱其餘63格已有同等證據。
 
-[後續範圍與分批檢查](evidence/experiments/R009/ROADMAP.md)是[EXPERIMENT_PLAN.md](EXPERIMENT_PLAN.md)的閱讀視圖。下一步先補目前未過的基準項與各相位導引，不批量複製已知錯誤；不需要重新向使用者請示已授權的本機試驗。
+[後續範圍與分批檢查](research/experiments/R009/ROADMAP.md)是[EXPERIMENT_PLAN.md](EXPERIMENT_PLAN.md)的閱讀視圖。下一步先補目前未過的基準項與各相位導引，不批量複製已知錯誤；不需要重新向使用者請示已授權的本機試驗。
 
-[原始回饋](evidence/experiments/R009/reviews/OWNER-FB049-FB050.md) · [像素來源查核](evidence/experiments/R009/checks/guide-free-replay.json) · [Astra審查](evidence/experiments/R009/reviews/ASTRA-boot-provenance-and-frame-workflow.md) · [單格試驗](evidence/experiments/R009/00_README.md)
+[原始回饋](research/experiments/R009/reviews/OWNER-FB049-FB050.md) · [像素來源查核](research/experiments/R009/checks/guide-free-replay.json) · [Astra審查](research/experiments/R009/reviews/ASTRA-boot-provenance-and-frame-workflow.md) · [單格試驗](research/experiments/R009/00_README.md)

@@ -3,13 +3,17 @@
 This stage never publishes a half-cycle as a complete movement clip.
 """
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 from concurrent.futures import ThreadPoolExecutor
 import argparse,importlib.util,json,math,subprocess,sys
 import numpy as np
 from PIL import Image
 import motion_production as p
 
-CHECKER=Path('D:/Cloud/cloudbox-skills/.agents/skills/game-art-pipeline/scripts/check_sprite_crop_integrity.py')
+CHECKER=relocate(Path('D:/Cloud/cloudbox-skills/.agents/skills/game-art-pipeline/scripts/check_sprite_crop_integrity.py'))
 
 def validate_pair(first,second):
     good='PART_MECHANICALLY_EXTRACTED_AI_REVIEW_PENDING'
@@ -18,7 +22,7 @@ def validate_pair(first,second):
     if first['global_source_indices']!=list(range(4))or second['global_source_indices']!=list(range(4,8)):raise ValueError('Global phase order differs')
 
 def extract(base,job_id):
-    base=Path(base).resolve();job=base/'attempts'/job_id;inputs=p.read(job/'inputs.json');meta=p.read(job/'gui-result.json')
+    base=relocate(Path(base)).resolve();job=base/'attempts'/job_id;inputs=p.read(job/'inputs.json');meta=p.read(job/'gui-result.json')
     if inputs['layout']!='CHUNKED_EQUAL_COLUMNS':raise ValueError('Not a chunk contract')
     expected={'PART1':list(range(4)),'PART2':list(range(4,8))}
     if inputs['part']not in expected or inputs['source_frame_indices']!=expected[inputs['part']]or inputs['grid']!=[4,1]or inputs['direction']not in ['N','NE','E','SE','S','SW','W','NW']:raise ValueError('Invalid chunk identity or phases')

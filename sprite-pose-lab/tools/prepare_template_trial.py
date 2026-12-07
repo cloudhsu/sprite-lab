@@ -4,6 +4,10 @@ Only reference composition changes: all final character pixels still come
 from the original Luna's built-in generation; no final layer patching.
 """
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import argparse
 import json
 import shutil
@@ -13,7 +17,7 @@ import motion_production as p
 
 def prepare(round_id,action,directions):
     p.prepare(round_id,[action],directions)
-    base=p.APP/'evidence/experiments'/round_id
+    base=relocate(p.APP/'evidence/experiments'/round_id)
     history=base/'history/BASE-CONTEXT-A01';history.mkdir(parents=True)
     shutil.copyfile(base/'contracts/candidate-v1.json',history/'candidate-v1.json')
     n=p.read(base/'inputs/motion-catalog.json')['actions'][action]['source_cells']
@@ -31,7 +35,7 @@ def prepare(round_id,action,directions):
             canvas.save(guide)
         packet=p.read(job/'tool-packet.json');packet['referenced_image_paths'][2]=str(motion)
         if action=='idle':
-            canonical=p.read(p.APP/'evidence/experiments/R020/attempts/POSE-R020-IDLE-NW-A01/tool-packet.json')['prompt']
+            canonical=p.read(relocate(p.APP/'evidence/experiments/R020/attempts/POSE-R020-IDLE-NW-A01/tool-packet.json'))['prompt']
             prompt=canonical.replace('NW fixed view exactly as Reference2.',direction+' fixed view exactly as Reference2.')
         else:
             prompt=packet['prompt']
@@ -54,7 +58,7 @@ def prepare(round_id,action,directions):
     (base/'contract.json').write_text(json.dumps(contract,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     files=sorted(f for f in base.rglob('*')if f.is_file()and'history'not in f.relative_to(base).parts and f.name!='WORKFLOW.md'and f!=base/'contracts/candidate-v1.json')
     candidate={'status':'AWAITING_ORIGINAL_ASTRA','jobs':contract['jobs'],'budget':contract['budget'],
-               'bound_files':[{'path':f.relative_to(p.ROOT).as_posix(),'sha256':p.sha(f)}for f in files]}
+               'bound_files':[{'path':lab_relative(f, p.ROOT).as_posix(),'sha256':p.sha(f)}for f in files]}
     (base/'contracts/candidate-v1.json').write_text(json.dumps(candidate,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(json.dumps({'template_round':round_id,'candidate_sha256':p.sha(base/'contracts/candidate-v1.json'),'jobs':contract['jobs'],'bound_files':len(files),'model_calls':0}))
 

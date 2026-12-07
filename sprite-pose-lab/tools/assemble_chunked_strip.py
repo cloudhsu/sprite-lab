@@ -1,5 +1,9 @@
 """Zero-generation assembly; publish only after a hash-bound original-Astra review."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import argparse,json,shutil
 from PIL import Image
 import motion_production as p
@@ -8,10 +12,10 @@ from process_motion_job import publish,save
 
 def source_base_for(folder,base):
     if not(folder/'source-origin.json').exists():return base
-    origin=p.read(folder/'source-origin.json');source_base=Path(origin['source_base']).resolve()
-    source_receipt=Path(origin['source_receipt']).resolve()
-    if(not source_base.is_relative_to((p.APP/'evidence/experiments').resolve())
-       or not source_receipt.is_relative_to(source_base)
+    origin=p.read(folder/'source-origin.json');source_base=relocate(Path(origin['source_base'])).resolve()
+    source_receipt=relocate(Path(origin['source_receipt'])).resolve()
+    if(not lab_contains(source_base, relocate(p.APP/'evidence/experiments').resolve())
+       or not lab_contains(source_receipt, source_base)
        or p.sha(source_receipt)!=origin['source_receipt_sha256']
        or p.sha(folder/'receipt.json')!=origin['source_receipt_sha256']):
         raise ValueError('Borrowed source binding changed')
@@ -19,7 +23,7 @@ def source_base_for(folder,base):
 
 def rendered_targets(inputs):
     """Recover each column's actual submitted rendering context, not this round's anchor."""
-    ref=inputs['references'][1];path=Path(ref['path']);top=inputs['padding']['top']
+    ref=inputs['references'][1];path=relocate(Path(ref['path']));top=inputs['padding']['top']
     if p.sha(path)!=ref['sha256']:raise ValueError('Submitted reference changed')
     with Image.open(path)as image:
         if image.mode!='RGBA'or inputs['grid']!=[4,1]or image.size!=(4*418,top+418+inputs['padding']['bottom']):
@@ -27,7 +31,7 @@ def rendered_targets(inputs):
         return [image.crop((i*418,top,(i+1)*418,top+418))for i in range(4)]
 
 def assemble(base,direction):
-    base=Path(base).resolve();parts=[base/f'parts/{direction}/PART{i}'for i in [1,2]]
+    base=relocate(Path(base)).resolve();parts=[base/f'parts/{direction}/PART{i}'for i in [1,2]]
     receipts=[p.read(x/'receipt.json')for x in parts];validate_pair(*receipts)
     out=base/f'exports/move/{direction}';native=out/'native-cells';native.mkdir(parents=True,exist_ok=False);frames=out/'frames';frames.mkdir()
     images=[];sources=[];extras={};scale=receipts[0]['shared_matrix']['scale'];top=-receipts[0]['shared_matrix']['translation'][1]
@@ -51,7 +55,7 @@ def assemble(base,direction):
                 with Image.open(base/f'guides/move/{direction}/{f}/{name}')as image:references.append((field,image.convert('RGBA')))
             for field,reference in references:
                 mapped=reference.transform(size,Image.Transform.AFFINE,(scale,0,0,0,scale,-top),Image.Resampling.BICUBIC)
-                dest=native/(f+'-'+field+'.png');mapped.save(dest);extra[field]='../'+dest.relative_to(p.APP).as_posix()
+                dest=native/(f+'-'+field+'.png');mapped.save(dest);extra[field]='../'+lab_relative(dest, p.APP).as_posix()
             extras[f]=extra
     duration=p.read(base/'inputs/motion-catalog.json')['actions']['move']['times']
     images[0].save(out/'animation.png',save_all=True,append_images=images[1:],duration=duration,loop=0,disposal=0,blend=0)
@@ -89,7 +93,7 @@ def assemble(base,direction):
     print(json.dumps({'status':report['status'],'dimensions':report['same_dimensions'],'solid_lost':report['solid_mapping_loss'],'exposures':8,'duration_ms':sum(duration),'animation_sha256':report['animation_sha256']}))
 
 def publish_reviewed(base,direction):
-    base=Path(base).resolve();out=base/f'exports/move/{direction}';report=p.read(out/'receipt.json')
+    base=relocate(Path(base)).resolve();out=base/f'exports/move/{direction}';report=p.read(out/'receipt.json')
     approval=p.read(base/'reviews/join-astra-approval-A01.json')
     if approval['status']not in ['DIAGNOSTIC_PAIR_SUPPORTED','DIAGNOSTIC_WITH_JOIN_DEFECTS']or approval['animation_sha256']!=p.sha(out/'animation.png')or approval['source_hashes']!=[s['raw_sha256']for s in report['sources']]:raise ValueError('No bound join review')
     job=(base/'attempts'/report['sources'][-1]['job']);inputs=p.read(job/'inputs.json')
@@ -100,7 +104,7 @@ def publish_reviewed(base,direction):
        'review_sha256':p.sha(base/'reviews/join-astra-approval-A01.json'),
        'select_for_production':approval['status']=='DIAGNOSTIC_PAIR_SUPPORTED',
        'source_summary':'本輪E由2張原始四欄圖組成8格；其他方向保留歷史來源與各自限制。',
-       'source_atlases':[{'label':f'原始PART{i+1}','path':'../'+Path(s['path']).relative_to(p.APP).as_posix(),'sha256':s['raw_sha256']}for i,s in enumerate(report['sources'])]}
+       'source_atlases':[{'label':f'原始PART{i+1}','path':'../'+lab_relative(relocate(Path(s['path'])), p.APP).as_posix(),'sha256':s['raw_sha256']}for i,s in enumerate(report['sources'])]}
     findings={'checker_invocations':report['checker_invocations'],'flagged_invocations':report['flagged_invocations']}
     publish(base,job,out,inputs,{'raw_sha256':artifacts['atlas_sha256']},findings,artifacts=artifacts)
     cat=p.read(p.APP/'viewer/catalog.json');seq=next(s for s in cat['sequences']if s['id']==f'ATLAS-MOVE-P{base.name[1:]}')

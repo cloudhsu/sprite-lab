@@ -1,9 +1,13 @@
 """Resume the same Luna serially for a retained project queue, no hidden retries."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 from datetime import datetime,timezone
 import json,subprocess,sys
-project=Path(__file__).resolve().parents[1]
-queue=Path(sys.argv[1]).resolve();queue.relative_to(project/'evidence/experiments')
+project=relocate(Path(__file__)).resolve().parents[1]
+queue=relocate(Path(sys.argv[1])).resolve();lab_relative(queue, relocate(project/'evidence/experiments'))
 root=queue.parent.parent
 for name in json.loads(queue.read_text(encoding='utf-8'))['jobs']:
     folder=root/'attempts'/name

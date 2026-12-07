@@ -50,6 +50,20 @@ class TuiDispatchTests(unittest.TestCase):
             with self.assertRaises(ValueError):t.begin('R024',ids)
         self.assertEqual(t.p.HOLD.read_bytes(),self.hold)
 
+    def test_invalid_round_or_unreviewed_job_writes_no_reservation_or_hold(self):
+        for round_id,jobs in [('../R024',[self.job_id]),('R024',['../../foreign']),('R024',['POSE-R024-DASH-NE-A01'])]:
+            with self.subTest(round_id=round_id,jobs=jobs),self.assertRaises(ValueError):t.begin(round_id,jobs)
+            self.assertEqual(t.p.HOLD.read_bytes(),self.hold)
+            self.assertFalse((self.job/'tui-send-reservation-A03.json').exists())
+        self.assertFalse((self.app/'runtime/production-20261204').exists())
+
+    def test_packet_precheck_failure_never_opens_lease(self):
+        with patch.object(t.p,'validate',side_effect=ValueError('missing literal ref')):
+            with self.assertRaisesRegex(ValueError,'literal'):t.begin('R024',[self.job_id])
+        self.assertEqual(t.p.HOLD.read_bytes(),self.hold)
+        self.assertFalse((self.job/'tui-send-reservation-A03.json').exists())
+        self.assertFalse((self.app/'runtime/production-20261204').exists())
+
     def test_unrelated_health_and_preclaim_image_do_not_count(self):
         before=self.image_event();before['timestamp']='2026-12-04T08:00:00Z'
         self.events([before,{'timestamp':'2026-12-04T08:50:00Z','payload':{'type':'custom_tool_call','call_id':'health','input':'text({generation_calls:0});'}}])
@@ -65,6 +79,8 @@ class TuiDispatchTests(unittest.TestCase):
     def test_old_close_is_readonly_after_next_lease_starts(self):
         v=t.begin('R024',[self.job_id],self.job_id);t.close(v['lease'])
         other='POSE-R024-DASH-NW-A01';job=self.base/'attempts'/other;job.mkdir();(job/'function-call.js').write_bytes(b'next-wrapper')
+        proof=self.base/'contracts/preflight-v1.json';data=t.p.read(proof);data['jobs'].append(other);self.write(proof,data)
+        self.write(self.base/'preflight/astra-approval.json',{'preflight_sha256':t.p.sha(proof)})
         with patch.object(t.p,'validate',return_value=(job,{})):next_lease=t.begin('R024',[other])
         active=t.p.HOLD.read_bytes();again=t.close(v['lease']);self.assertEqual(t.p.HOLD.read_bytes(),active)
         self.assertEqual(again['jobs'],[self.job_id]);t.close(next_lease['lease'])

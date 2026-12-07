@@ -4,15 +4,19 @@ Usage: python tools/capture_round_checks.py R005 [R006 ...]
 Deduplicate identical PNG hashes but retain each consuming file as an alias.
 """
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import hashlib,json,subprocess,sys,time
 from datetime import datetime,timezone
 from PIL import Image
 from resolve_image_source import resolve_image_source
-project=Path(__file__).resolve().parents[1]
-tool=Path(r'D:\Cloud\cloudbox-skills\.agents\skills\game-art-pipeline\scripts\check_sprite_crop_integrity.py')
+project=relocate(Path(__file__)).resolve().parents[1]
+tool=relocate(Path(r'D:\Cloud\cloudbox-skills\.agents\skills\game-art-pipeline\scripts\check_sprite_crop_integrity.py'))
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 for round_id in sys.argv[1:]:
-    root=project/'evidence/experiments'/round_id
+    root=relocate(project/'evidence/experiments'/round_id)
     number=1
     while (root/f'checks/technical-A{number:02}').exists():number+=1
     dest=root/f'checks/technical-A{number:02}';dest.mkdir(parents=True)
@@ -56,8 +60,8 @@ for round_id in sys.argv[1:]:
             'returned_character_calls':sum(r['raw_returned'] and r['purpose']=='CHARACTER_ART' for r in calls),
             'returned_documentation_calls':sum(r['raw_returned'] and r['purpose']=='DOCUMENTATION' for r in calls),
             'no_image_calls':sum(not r['raw_returned'] for r in calls),
-            'images':[{'sha256':h,'representative':str(paths[0].relative_to(project)).replace('\\','/'),
-                       'aliases':[p.relative_to(project).as_posix() for p in paths]} for h,paths in images.items()],
+            'images':[{'sha256':h,'representative':str(lab_relative(paths[0], project)).replace('\\','/'),
+                       'aliases':[lab_relative(p, project).as_posix() for p in paths]} for h,paths in images.items()],
             'QC':results,'flagged_unique_images':len(set(h for r in results for h in r['flagged_image_sha256'])),
             'scope':'Only completed local attempts and retained composite frames at this checkpoint; actual user/Astra/geometry verdicts are separate.'}
     (dest/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

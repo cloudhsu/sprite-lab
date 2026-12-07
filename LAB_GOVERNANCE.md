@@ -1,6 +1,6 @@
 # Sprite Lab 多系列實驗與日誌規範
 
-文件 ID：SPRITE-LAB-GOV-001｜版本 1.2｜2026-11-30｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
+文件 ID：SPRITE-LAB-GOV-001｜版本 1.3｜2026-12-07｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
 
 本文件管理跨 Lab 分工、命名、來源、日誌與檢視政策。各 Lab 的 METHOD、實驗契約及凍結證據繼續管各自方法；建立目錄不代表方法已驗證。實際目錄與大主題唯一索引為 [lab-registry.json](lab-registry.json)。
 
@@ -17,6 +17,10 @@
 實驗與文章分別以 `(lab_id, experiment_id)`、`(lab_id, post_id)` 識別。每項資料有一個主要歸屬，跨 Lab 用路徑、版本及 hash 引用；shared 管共用來源和格式，不抄出另一份可漂移的當前規格。
 
 ## 實驗紀錄
+
+原始研究保存在各 Lab 的 `research/`：包含 experiments、原圖、失敗、prompt、圖層、mask、座標、配方、檢查、reviews、checkpoints、日誌來源與製作紀錄。物理路徑唯一權威為 registry 的 `research_root`。根目錄 `evidence/` 只放技能演化蒸餾的案例、去識別候選、來源版本／hash 對照及其審查；原始研究中的佐證檔不因名稱含 evidence 就搬進蒸餾區。
+
+2026-12-07曾誤把全部研究搬到根 evidence，當日已在未提交狀態更正，原始資料歸回各 Lab 的 research。各 Lab 的舊 evidence 名稱移除；內容、凍結收據及作者文圖不改，舊 path 字串由限定範圍的讀取解析器和本機 HTTP 路由相容。新產圖仍須綁定實際存在的本輪物理參照及新目的地，不能沿用舊字串冒充。決策與逐檔清單見 [ADR-004](docs/decisions/ADR-004-evidence-and-research.md) 及 [遷移紀錄](docs/migrations/EVIDENCE-001-20261207/WORKFLOW.md)。
 
 每輪在呼叫前凍結 contract、固定與改動因素、角色／姿勢／相機輸入、判準、呼叫預算、重試及停止條件。每步完成、失敗或改案即記 workflow event，連到實際 prompt、原圖、圖層、mask、座標、合成、檢查和回饋。
 
@@ -38,7 +42,7 @@ video 另存實際影片呼叫／原片／失敗、模型可取得資訊、關�
 
 layer 日誌統一放在 sprite-layer-lab/devlogs，各篇採 Lnnn_主題資料夾。其他 Lab 依 registry 前綴各自從 001 起，video 使用 Vnnn。每篇資料夾只放發文內容.txt 與六張 PNG，圖片與文章同層，不設 images 子資料夾。每系列只保留 devlogs/index.html 一份閱讀網頁；篇數由 series.json 與實際素材取得，不在治理文件複製可漂移總數。
 
-series.json 管篇號及路徑；來源、審查與製作 metadata 放 evidence/publications/LAYER-SERIES/posts/Lnnn，不混入發文資料夾。現行刷新工具為根目錄 tools/devlog_series.py，只讀 TXT、PNG 與既有發布 ledger，生成網頁、目錄及狀態投影；不改文圖。舊 20261126-fb-threads 已整合移除，原批次輔助檔以 .snapshot 封存於 evidence，見 [ADR-002](docs/decisions/ADR-002-flat-layer-devlogs.md) 及 [MLAB-002](docs/migrations/MLAB-002/WORKFLOW.md)。歷史證據繼續描述當時路徑。
+series.json 管篇號及路徑；來源、審查與製作 metadata 放 sprite-layer-lab/research/publications/LAYER-SERIES/posts/Lnnn，不混入發文資料夾。現行刷新工具為根目錄 tools/devlog_series.py，只讀 TXT、PNG 與既有發布 ledger，生成網頁、目錄及狀態投影；不改文圖。舊 20261126-fb-threads 已整合移除，原批次輔助檔以 .snapshot 封存於該 Lab 的 research，見 [ADR-002](docs/decisions/ADR-002-flat-layer-devlogs.md) 及 [MLAB-002](docs/migrations/MLAB-002/WORKFLOW.md)。歷史證據繼續描述當時路徑。
 
 上述 metadata 路徑為 layer；其他系列依 registry 的 post_metadata_root／publication_register。刷新 video 使用 `python tools/devlog_series.py --lab video`。新系列在有實測發現前維持零文章，不將初始化當成果日誌。
 

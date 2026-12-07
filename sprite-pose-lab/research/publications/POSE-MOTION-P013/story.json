@@ -1,0 +1,473 @@
+{
+  "post_id": "P013",
+  "number": 13,
+  "theme": "2D 精靈圖研究｜骨架引導整圖實驗",
+  "title": "衝刺不是把跑步播快一點",
+  "folder": "P013_衝刺不是把跑步播快一點",
+  "status": "draft",
+  "footer": "真實 AI 研究圖｜作者尚未驗收",
+  "facebook": "【2D 精靈圖研究｜骨架引導整圖實驗】\n\n衝刺不是把跑步播快一點\n\n做完移動的試圖後，衝刺還需要單獨看。跑步要有左右腳交替的循環；衝刺則要能讀出蓄力、蹬出、伸展、煞停、回站。如果只把跑步縮短播放時間，動作的起落和停止仍然不會出現。\n\n這批由原Luna產出完整人物，Codex依同一套3D相位切格，Astra再逐方向看可見的身體和武器。東向五個相位已可分辨，西南向也看得到蹬出後伸展，再把前腳收回煞停。每格的人物都保留在完整畫布，沒有逐格重新置中。\n\n五格也不是各播一樣久。這批依序停100、65、80、95、120毫秒，共460毫秒，播放一次後停在回站。中段較快，末端多留一些時間，讓診斷時能分清是在衝刺途中，還是已經停下。\n\n動勢出來了，定位卻還沒有全部解決。西北向第三格到第四格的可見靴底上提約21像素；東向第五格也比第一格高。這些都保留審查，不靠每格補位消掉。3D相位正確，也不能直接當作生成角色的承重正確。\n\n八方向各有一張回圖，共40個來源格、八段診斷。可見方向與持劍關係有Astra的支持，腳底接合和遊戲尺寸下的自然度仍待驗，作者尚未驗收。這段研究留下的重點是先把動作主題分清，再看播放節奏和定位，不能只改速度。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #精靈圖 #Claude #Codex #AI協作 #AIAgent",
+  "threads": [
+    "1/3 【2D 精靈圖研究｜骨架引導整圖實驗】\n\n衝刺不是把跑步播快一點\n\nCodex整理3D相位、原Luna產人物、Astra覆核。跑步是交替循環，衝刺要能分出蓄力、蹬出、伸展、煞停、回站，不能只縮短播放時間；這批仍是待驗收診斷。",
+    "2/3 五格依序100、65、80、95、120ms，共460ms，單次停在回站。東向與西南向的動勢可辨，但沒有逐格置中來讓定位看似穩定。",
+    "3/3 八方向共8次回圖、40來源格。西北向第三到第四格的可見靴底上提約21px，仍保留審查；3D相位不等於生成角色承重正確，作者尚未驗收。 #精靈圖"
+  ],
+  "cards": [
+    {
+      "title": "衝刺不是把跑步播快一點",
+      "images": [
+        {
+          "path": "research/experiments/R024/exports/dash/E/native-cells/F01.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R024/exports/dash/E/native-cells/F03.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "蓄力／東向",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "伸展／東向",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "先壓低身體，再把動勢送出去；它需要自己的動作相位。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "原Luna人物、Codex切格、Astra可見判讀；作者尚未驗收。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "蹬出與伸展要分清楚",
+      "images": [
+        {
+          "path": "research/experiments/R024/exports/dash/SW/native-cells/F02.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R024/exports/dash/SW/native-cells/F03.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "第二格／蹬出",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "第三格／伸展",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "同一西南角度，接連姿勢表達的是短促衝刺，不是重複站姿。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "隱藏掌指、真實握力與腳部承重沒有從輪廓推成通過。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "向前之後，還需要能停下",
+      "images": [
+        {
+          "path": "research/experiments/R024/exports/dash/SW/native-cells/F03.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R024/exports/dash/SW/native-cells/F04.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "伸展",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "煞停",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "起動和停止一起看，前腳收勢也是動作的一部分。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "西南方向可見持劍與空手分工支持，作者尚未驗收。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "第五格要讀得到回站",
+      "images": [
+        {
+          "path": "research/experiments/R024/exports/dash/E/native-cells/F04.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R024/exports/dash/E/native-cells/F05.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "第四格／煞停",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "第五格／回站",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "這一批播放460ms一次，末段有120ms，停在回站。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "可辨回站不表示兩端定位已完全接好；東向仍待查。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "後斜角，也要看中途的接合",
+      "images": [
+        {
+          "path": "research/experiments/R024/exports/dash/NW/native-cells/F03.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R024/exports/dash/NW/native-cells/F04.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "西北／伸展",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "西北／煞停",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "第三到第四格可見靴底上提約21px，保留審查。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "不逐格挪腳修平，也不把固定地線當承重真值。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    },
+    {
+      "title": "八向有圖，仍各有待驗項目",
+      "images": [
+        {
+          "path": "research/experiments/R024/exports/dash/N/native-cells/F03.png",
+          "box": [
+            58,
+            345,
+            460,
+            450
+          ]
+        },
+        {
+          "path": "research/experiments/R024/exports/dash/S/native-cells/F03.png",
+          "box": [
+            562,
+            345,
+            460,
+            450
+          ]
+        }
+      ],
+      "text": [
+        {
+          "text": "正背／中段",
+          "xy": [
+            58,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "正面／中段",
+          "xy": [
+            562,
+            295
+          ],
+          "size": 27,
+          "width": 460
+        },
+        {
+          "text": "八次回圖、40來源格；各460ms單次，是診斷覆蓋。",
+          "xy": [
+            58,
+            835
+          ],
+          "size": 31
+        },
+        {
+          "text": "前後側腳的相位偏差、接合與主觀自然度仍分開列。",
+          "xy": [
+            58,
+            1040
+          ],
+          "size": 28
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "facebook_characters": 566,
+    "threads_characters": [
+      116,
+      69,
+      75
+    ],
+    "new_image_calls_for_cards": 0
+  },
+  "assertions": [
+    {
+      "path": "research/experiments/R024/outcome.json",
+      "keys": [
+        "actual_image_calls"
+      ],
+      "value": 8
+    },
+    {
+      "path": "research/experiments/R024/outcome.json",
+      "keys": [
+        "native_sources"
+      ],
+      "value": 40
+    },
+    {
+      "path": "research/experiments/R024/outcome.json",
+      "keys": [
+        "duration_each_ms"
+      ],
+      "value": 460
+    }
+  ],
+  "sources": [
+    {
+      "path": "@repo/tools/build_pose_story.py",
+      "sha256": "751dd1d184da6ec0787e9d6117a1f2ab73e4d4b867a2e736a65dabf349b76b13"
+    },
+    {
+      "path": "research/experiments/R024/attempts/POSE-R024-DASH-NW-A01/inputs.json",
+      "sha256": "d0977c57318998a34a4ca55982fe4e95d7565354051e6b9ae6386d83d60b163f"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/E/native-cells/F01.png",
+      "sha256": "01b489348d1161b9f93a8793ab59962197af55992158017bdc6654c202071df2"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/E/native-cells/F03.png",
+      "sha256": "ea4bb61a86a229c5e3d0aeae52595c7ccca4b24d2b66666ef4ebe27482e03011"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/E/native-cells/F04.png",
+      "sha256": "560ad94ce08e9c1e821a4976c0ab44b2fda57e3074cac0fcb7e32f03da1d3fd9"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/E/native-cells/F05.png",
+      "sha256": "79b7e9df2afc14b93846b980c27847c5a76d084c03f1b7ecb662e1876b90e851"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/N/native-cells/F03.png",
+      "sha256": "7b5532c09168490ec6ffcb2cde69385e9db0ee0ab04e60a29fa5252608836574"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/NW/native-cells/F03.png",
+      "sha256": "a3969c039363dc31563a949ae410dc0964dfcec010d76f50d597e0c75d1c89fd"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/NW/native-cells/F04.png",
+      "sha256": "faa25a2d458350ba84c7ba1dcdfcf604c9fab52de4a68d3528d1e7a920b7a229"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/S/native-cells/F03.png",
+      "sha256": "b0514ef43552fe0b2e4d55395be8eccfe3b4badd57a0428dd03c3f23265fb364"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/SW/native-cells/F02.png",
+      "sha256": "8360f77c6aeb6ac4fba271968fbfa9703630ee6e1b8201a58d764cdbd3dadeff"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/SW/native-cells/F03.png",
+      "sha256": "42572f2dc97e8dd761c39b1fa1a8e04e7f92618de032312ac65ddbc09ce0aa4d"
+    },
+    {
+      "path": "research/experiments/R024/exports/dash/SW/native-cells/F04.png",
+      "sha256": "ae8dbd329ea6759b0a204ce5e0abe203e41518b6079b82b7ca00494507cb7cd6"
+    },
+    {
+      "path": "research/experiments/R024/outcome.json",
+      "sha256": "0732fc3f1d8528d73b9e2f11a831048f3095189d309e9b5dca060bd657c54d46"
+    },
+    {
+      "path": "research/experiments/R024/reviews/astra-eight-views-A01.md",
+      "sha256": "64b43c36bb6a5aa0c180f695ba5b31230a8abf6a2d6466c06cb959d4cc43193f"
+    },
+    {
+      "path": "research/publications/POSE-EXPANSION-20261207/create_posts.py",
+      "sha256": "9d95cc11a68763bbe06afdeb23d40ce51ab242a5823bd0275a446ee5a5130153"
+    },
+    {
+      "path": "research/publications/POSE-R001-P001/build.py",
+      "sha256": "3ffec0c5d6f02dd2371b758854c92dc27ef5733320bc2ba6b573056239e5f5b1"
+    }
+  ]
+}

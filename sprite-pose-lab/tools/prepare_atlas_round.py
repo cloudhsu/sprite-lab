@@ -4,6 +4,10 @@ Prepares only. Existing Astra must review the resulting exact hashes before
 root installs a bounded pose allowance. No hold changes or model calls here.
 """
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import argparse
 import hashlib
 import importlib.util
@@ -12,7 +16,7 @@ import subprocess
 import sys
 from PIL import Image,ImageDraw,ImageFont
 
-APP=Path(__file__).resolve().parents[1]
+APP=relocate(Path(__file__)).resolve().parents[1]
 ROOT=APP.parent
 VIEWS={
  'N':'N is a STRICT BACK view, facing away from the viewer. NO visible face or front chest. Show back hair, back coat and armor, heels/back of boots. Do not copy the SE face or sideways lunge orientation from Reference1. Anatomical RIGHT remains right even when naturally hidden by the torso.',
@@ -28,32 +32,32 @@ sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 
 def prepare(round_id,directions,resume_after_preparation_failure=False):
     assert round_id.startswith('R') and round_id[1:].isdigit() and directions and len(set(directions))==len(directions) and all(d in VIEWS for d in directions)
-    base=APP/'evidence/experiments'/round_id
+    base=relocate(APP/'evidence/experiments'/round_id)
     if base.exists():
         assert resume_after_preparation_failure and {p.name for p in base.iterdir()}=={'history'},'Round exists; retain before revision'
     else:base.mkdir(parents=True)
     def save(path,obj):
         path.parent.mkdir(parents=True,exist_ok=True);assert not path.exists()
         path.write_bytes(obj if isinstance(obj,bytes) else (obj.encode() if isinstance(obj,str) else (json.dumps(obj,ensure_ascii=False,indent=2)+'\n').encode()))
-    sources=[('anchor-B-F05.png',APP/'evidence/experiments/R004/inputs/anchor-B-F05.png'),('parent-hold-before.json',ROOT/'sprite-layer-lab/runtime/generation-hold.json'),('actors.json',APP/'evidence/experiments/R004/inputs/actors.json'),('generator.py.snapshot',Path(__file__))]
+    sources=[('anchor-B-F05.png',relocate(APP/'evidence/experiments/R004/inputs/anchor-B-F05.png')),('parent-hold-before.json',ROOT/'sprite-layer-lab/runtime/generation-hold.json'),('actors.json',relocate(APP/'evidence/experiments/R004/inputs/actors.json')),('generator.py.snapshot',relocate(Path(__file__)))]
     for d in directions:
         for i in range(1,9):
             f=f'F{i:02}';srcf='F01' if i==8 else f
-            source=ROOT/f'sprite-layer-lab/evidence/experiments/R015/guides/{d}/{srcf}' if d!='NW' else ROOT/f'sprite-layer-lab/evidence/experiments/R014/guides/{srcf}'
+            source=relocate(ROOT/f'sprite-layer-lab/evidence/experiments/R015/guides/{d}/{srcf}') if d!='NW' else relocate(ROOT/f'sprite-layer-lab/evidence/experiments/R014/guides/{srcf}')
             sources.append((d+'/'+f+'-volume.png',source/'color-shading.png'))
-            sources.append((d+'/'+f+'-joints.json',source/'landmarks.json')) if d!='NW' else sources.append((d+'/'+f+'-world-joints.json',ROOT/f'sprite-layer-lab/evidence/experiments/R014/model/{srcf}-landmarks.json'))
-    if 'NW' in directions:sources.append(('projector.py.snapshot',ROOT/'sprite-layer-lab/evidence/experiments/R004/pose3d_renderer.py'))
+            sources.append((d+'/'+f+'-joints.json',source/'landmarks.json')) if d!='NW' else sources.append((d+'/'+f+'-world-joints.json',relocate(ROOT/f'sprite-layer-lab/evidence/experiments/R014/model/{srcf}-landmarks.json')))
+    if 'NW' in directions:sources.append(('projector.py.snapshot',relocate(ROOT/'sprite-layer-lab/evidence/experiments/R004/pose3d_renderer.py')))
     for name,src in sources:save(base/'inputs'/name,src.read_bytes())
     save(base/'inputs/source-index.json',[{'source':str(s),'copy':'inputs/'+n,'sha256':sha(s)}for n,s in sources])
     if 'NW' in directions:
-        spec=importlib.util.spec_from_file_location('existing_pose_projector',ROOT/'sprite-layer-lab/evidence/experiments/R004/pose3d_renderer.py')
+        spec=importlib.util.spec_from_file_location('existing_pose_projector',relocate(ROOT/'sprite-layer-lab/evidence/experiments/R004/pose3d_renderer.py'))
         projector=importlib.util.module_from_spec(spec);spec.loader.exec_module(projector)
         for i in range(1,9):
             f=f'F{i:02}';world=json.loads((base/'inputs/NW'/f'{f}-world-joints.json').read_text(encoding='utf-8'));camera=world['camera']
             names=list(world['joints']);projected=projector.camera_project([world['joints'][n]for n in names],135,camera['pitch_degrees'])
             points={n:[float(projected[j,0]*camera['scale_px_per_unit']+camera['origin'][0]),float(projected[j,1]*camera['scale_px_per_unit']+camera['origin'][1])]for j,n in enumerate(names)}
             save(base/'inputs/NW'/f'{f}-joints.json',{'frame':f,'direction':'NW','yaw':135,'native_canvas':[512,512],'projected_joints':points,'derivation':'Existing camera_project, world camera scale/origin; no new projection convention','world_source_sha256':sha(base/'inputs/NW'/f'{f}-world-joints.json'),'projector_sha256':sha(base/'inputs/projector.py.snapshot')})
-    original=json.loads((APP/'evidence/experiments/R004/attempts/POSE-R004-SE-ATLAS-A01/tool-packet.json').read_text(encoding='utf-8'))['prompt']
+    original=json.loads((relocate(APP/'evidence/experiments/R004/attempts/POSE-R004-SE-ATLAS-A01/tool-packet.json')).read_text(encoding='utf-8'))['prompt']
     for d in directions:
         atlas=Image.new('RGB',(1254,1254),'white');draw=ImageDraw.Draw(atlas);font=ImageFont.truetype('C:/Windows/Fonts/arial.ttf',15)
         for i in range(9):
@@ -72,10 +76,10 @@ def prepare(round_id,directions,resume_after_preparation_failure=False):
         job_id=f'POSE-{round_id}-{d}-ATLAS-A01';job=base/'attempts'/job_id
         packet={'prompt':prompt,'transparent_background':True,'referenced_image_paths':[str(base/'inputs/anchor-B-F05.png'),str(base/'guides'/f'{d}-action-atlas.png')]}
         save(job/'prompt.txt',prompt+'\n');save(job/'tool-packet.json',packet)
-        save(job/'inputs.json',{'job_id':job_id,'lab_id':'pose','experiment':round_id,'direction':d,'references':[{'path':p,'sha256':sha(Path(p))}for p in packet['referenced_image_paths']],'output_path':str(job/'raw.png'),'requested_model':'gpt-6-luna','backing_image_model':'UNKNOWN'})
-        wrapper=(APP/'evidence/experiments/R004/attempts/POSE-R004-SE-ATLAS-A01/function-call.js').read_text(encoding='utf-8').replace('R004',round_id).replace('--arm SE','--arm '+d).replace(f'POSE-{round_id}-SE-ATLAS-A01',job_id)
+        save(job/'inputs.json',{'job_id':job_id,'lab_id':'pose','experiment':round_id,'direction':d,'references':[{'path':p,'sha256':sha(relocate(Path(p)))}for p in packet['referenced_image_paths']],'output_path':str(job/'raw.png'),'requested_model':'gpt-6-luna','backing_image_model':'UNKNOWN'})
+        wrapper=(relocate(APP/'evidence/experiments/R004/attempts/POSE-R004-SE-ATLAS-A01/function-call.js')).read_text(encoding='utf-8').replace('R004',round_id).replace('--arm SE','--arm '+d).replace(f'POSE-{round_id}-SE-ATLAS-A01',job_id)
         save(job/'function-call.js',wrapper)
-    old=APP/'evidence/experiments/R002'
+    old=relocate(APP/'evidence/experiments/R002')
     jobs={d:f'POSE-{round_id}-{d}-ATLAS-A01'for d in directions}
     guard=(old/'dispatch.py').read_text(encoding='utf-8');a=guard.index('JOBS = ');z=guard.index('\n',a);guard=guard[:a]+'JOBS = '+repr(jobs)+guard[z:];guard=guard.replace("'total_image_calls': 6",f"'total_image_calls': {len(directions)}")
     save(base/'dispatch.py',guard)
@@ -88,7 +92,7 @@ def prepare(round_id,directions,resume_after_preparation_failure=False):
         template=template.replace('const frames=["F04", "F06"];','const frames='+json.dumps(ds)+';')
         template=template.replace(f'const job="POSE-{round_id}-SE-"+frame+"-A01";',f'const job="POSE-{round_id}-"+frame+"-ATLAS-A01";')
         save(base/'contracts'/f'batch-{n:02}.js',template)
-    contract=json.loads((APP/'evidence/experiments/R004/contract.json').read_text(encoding='utf-8'))
+    contract=json.loads((relocate(APP/'evidence/experiments/R004/contract.json')).read_text(encoding='utf-8'))
     contract.update(id=f'POSE-{round_id}-CONTRACT-v1',purpose='DIRECTIONAL FULL ACTION ATLAS DIAGNOSTIC, NOT PRODUCTION ADOPTION',directions=directions,
       hypothesis='The same atlas context can retain target camera/facing and anatomical ownership across new directions; static pose guides do not prove generated anatomy.',
       budget={'total_image_calls':len(directions),'per_job':1,'automatic_retry':0,'repair_calls':0},batches=batches,
@@ -98,9 +102,9 @@ def prepare(round_id,directions,resume_after_preparation_failure=False):
     contract['stops']=['moderation/hash/role/destination failure stops all not-started jobs','each named job one call only, no retries; total budget as declared','unclear grid correspondence: no guessed extraction','root records facing/phase/scale findings and existing Astra reviews current pair before next pair; unrelated directions remain diagnostic candidates, not production acceptance']
     save(base/'contract.json',contract)
     run=subprocess.run([sys.executable,'-X','utf8','-m','unittest','-v','test_dispatch.py'],cwd=base,capture_output=True,text=True);save(base/'checks/guard-unittest.json',{'exit_code':run.returncode,'stdout':run.stdout,'stderr':run.stderr});assert run.returncode==0
-    save(base/'checks/preparation.json',{'generator':str(Path(__file__)),'generator_sha256':sha(Path(__file__)),'directions':directions,'guide_canvas':[1254,1254],'cell':[418,418],'native_volume':[512,512],'uniform_guide_scale':418/512,'new_image_calls':0,'max_concurrent_calls':2})
+    save(base/'checks/preparation.json',{'generator':str(relocate(Path(__file__))),'generator_sha256':sha(relocate(Path(__file__))),'directions':directions,'guide_canvas':[1254,1254],'cell':[418,418],'native_volume':[512,512],'uniform_guide_scale':418/512,'new_image_calls':0,'max_concurrent_calls':2})
     files=[p for p in base.rglob('*')if p.is_file() and '__pycache__' not in p.parts]
-    save(base/'contracts/preflight-candidate.json',{'id':f'POSE-{round_id}-PREFLIGHT-v1','status':'AWAITING_EXACT_ASTRA_REVIEW','budget':contract['budget'],'job_ids':list(jobs.values()),'max_concurrent_calls':2,'bound_files':[{'path':p.relative_to(ROOT).as_posix(),'sha256':sha(p)}for p in sorted(files)],'parent_hold_before_sha256':sha(base/'inputs/parent-hold-before.json')})
+    save(base/'contracts/preflight-candidate.json',{'id':f'POSE-{round_id}-PREFLIGHT-v1','status':'AWAITING_EXACT_ASTRA_REVIEW','budget':contract['budget'],'job_ids':list(jobs.values()),'max_concurrent_calls':2,'bound_files':[{'path':lab_relative(p, ROOT).as_posix(),'sha256':sha(p)}for p in sorted(files)],'parent_hold_before_sha256':sha(base/'inputs/parent-hold-before.json')})
     print(json.dumps({'round':round_id,'candidate':sha(base/'contracts/preflight-candidate.json'),'bound_files':len(files),'directions':directions}))
 
 

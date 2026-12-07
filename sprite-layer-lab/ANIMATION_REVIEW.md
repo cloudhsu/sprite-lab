@@ -3,7 +3,7 @@
 文件ID：DOC-ANIMATION-REVIEW｜版本：1.1｜日期：2026-11-19｜狀態：WORKING／準備與驗證規則，不代表已完成美術檢查
 用途：階段6／7執行清單｜維護：root｜審查：Astra｜美術接受：使用者｜分類：本機專案
 
-來源：[FB-056](evidence/decisions/FB-056-motion-ground-reference.md)、game-2d-art-pipeline主流程step4及sprite-sheet-qc-gate、game-art-pipeline動態／可讀性要求；已讀來源路徑與hash留在R011。工具沿用既有sprite QC及位移／投影資料，不新增另一套影像測量框架。
+來源：[FB-056](research/decisions/FB-056-motion-ground-reference.md)、game-2d-art-pipeline主流程step4及sprite-sheet-qc-gate、game-art-pipeline動態／可讀性要求；已讀來源路徑與hash留在R011。工具沿用既有sprite QC及位移／投影資料，不新增另一套影像測量框架。
 
 | 檢查 | 如何看／記錄 | 不得替代為 |
 | --- | --- | --- |
@@ -25,4 +25,4 @@
 未來整段DONE需完整按序的來源格manifest、每格圖像／時長及實際連播檢查來源；非適用狀態不能當已檢查。若重曝，來源清單保持唯一有序，曝光表另外列；atk01初版維持權威八相位順序。
 
 
-FB-057新增：左右鞋成對／內外側／拇趾側與投影分項檢查，原R009-V002成對外觀FAIL／各鞋側別UNKNOWN，不得以接到正確腿當鞋型通過。[原始判讀](evidence/experiments/R012/BOOT_PAIR_REVIEW.md)。
+FB-057新增：左右鞋成對／內外側／拇趾側與投影分項檢查，原R009-V002成對外觀FAIL／各鞋側別UNKNOWN，不得以接到正確腿當鞋型通過。[原始判讀](research/experiments/R012/BOOT_PAIR_REVIEW.md)。

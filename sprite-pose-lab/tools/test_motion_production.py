@@ -62,5 +62,15 @@ class MotionDispatchTests(unittest.TestCase):
         (self.job/'prompt.txt').write_text('different',encoding='utf-8');self.refresh()
         with self.assertRaisesRegex(ValueError,'Prompt'):production.validate(self.base,self.job_id)
 
+    def test_missing_literal_ref_is_rejected_even_when_legacy_translation_has_bytes(self):
+        missing=self.root/'removed-evidence/ref.png'
+        inputs=production.read(self.job/'inputs.json');packet=production.read(self.job/'tool-packet.json')
+        real=Path(inputs['references'][0]['path']);inputs['references'][0]['path']=str(missing);packet['referenced_image_paths'][0]=str(missing)
+        self.write(self.job/'inputs.json',inputs);self.write(self.job/'tool-packet.json',packet);self.refresh()
+        original=production.relocate
+        with patch.object(production,'relocate',side_effect=lambda value:real if value==missing else original(value)):
+            with self.assertRaisesRegex(ValueError,'literal reference'):production.validate(self.base,self.job_id)
+        self.assertFalse((self.job/'call-start.json').exists())
+
 
 if __name__=='__main__':unittest.main()

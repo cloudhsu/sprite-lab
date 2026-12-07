@@ -1,5 +1,9 @@
 """R037: four equal columns per image, retained global phase IDs and shared inverse."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import argparse,json,shutil
 from PIL import Image
 import motion_production as p
@@ -10,14 +14,14 @@ def prepare(round_id,direction,parts=None,anchor_override=None,reuse_first=None)
     if not parts or len(parts)!=len(set(parts))or any(x not in ['PART1','PART2']for x in parts):raise ValueError('Invalid parts')
     if reuse_first and parts!=['PART2']:raise ValueError('Reused first half requires only PART2 generation')
     if parts==['PART2']and not reuse_first:raise ValueError('PART2 needs an explicitly retained first half')
-    base=p.APP/'evidence/experiments'/round_id
+    base=relocate(p.APP/'evidence/experiments'/round_id)
     if base.exists():raise ValueError('Retain existing experiment')
     base.mkdir(parents=True);inp=base/'inputs';inp.mkdir()
-    source=p.APP/'evidence/experiments/R031';catalog=p.read(source/'inputs/motion-catalog.json');motion=catalog['actions']['move']
+    source=relocate(p.APP/'evidence/experiments/R031');catalog=p.read(source/'inputs/motion-catalog.json');motion=catalog['actions']['move']
     for name in ['identity.png','motion-catalog.json','exporter.py','envelope.json','producer.py']:
         shutil.copyfile(source/'inputs'/name,inp/name)
-    anchor_source=Path(anchor_override).resolve()if anchor_override else source/'inputs'/f'{direction}-first-anchor.png';anchor=inp/f'{direction}-first-anchor.png';shutil.copyfile(anchor_source,anchor)
-    for name,src in [('padded-core.py',p.APP/'tools/process_padded_strip.py'),('processor.py',p.APP/'tools/process_chunked_strip.py'),('builder.py',Path(__file__))]:shutil.copyfile(src,inp/name)
+    anchor_source=relocate(Path(anchor_override)).resolve()if anchor_override else source/'inputs'/f'{direction}-first-anchor.png';anchor=inp/f'{direction}-first-anchor.png';shutil.copyfile(anchor_source,anchor)
+    for name,src in [('padded-core.py',p.APP/'tools/process_padded_strip.py'),('processor.py',p.APP/'tools/process_chunked_strip.py'),('builder.py',relocate(Path(__file__)))]:shutil.copyfile(src,inp/name)
     rows=[{'source':str(anchor_source),'destination':str(anchor),'sha256':p.sha(anchor)}]
     for i in range(8):
         src=p.PRODUCTION/f'guides/move/{direction}/F{i+1:02}';dest=base/f'guides/move/{direction}/F{i+1:02}';shutil.copytree(src,dest)
@@ -53,11 +57,11 @@ Every complete boot, arm, head and visible blade tip must remain INSIDE its own 
         p.put(job/'inputs.json',inputs);p.put(job/'prompt.txt',prompt+'\n');p.put(job/'tool-packet.json',packet)
         p.put(job/'function-call.js','// @exec: {"yield_time_ms":120000,"max_output_tokens":1000}\nconst packet='+json.dumps(packet,ensure_ascii=False)+';\nconst result=await tools.image_gen__imagegen(packet);\ntext({job_id:'+json.dumps(job_id)+',output_hint:result.output_hint,image_calls:1});\ngeneratedImage(result);\n');jobs.append(job_id)
     if reuse_first:
-        parent=Path(reuse_first).resolve();old=parent/f'parts/{direction}/PART1';dest=base/f'parts/{direction}/PART1'
-        if not parent.is_relative_to((p.APP/'evidence/experiments').resolve())or p.read(old/'receipt.json')['status']!='PART_MECHANICALLY_EXTRACTED_AI_REVIEW_PENDING':raise ValueError('Invalid retained first half')
+        parent=relocate(Path(reuse_first)).resolve();old=parent/f'parts/{direction}/PART1';dest=base/f'parts/{direction}/PART1'
+        if not lab_contains(parent, relocate(p.APP/'evidence/experiments').resolve())or p.read(old/'receipt.json')['status']!='PART_MECHANICALLY_EXTRACTED_AI_REVIEW_PENDING':raise ValueError('Invalid retained first half')
         shutil.copytree(old,dest)
         p.put(dest/'source-origin.json',{'source_base':str(parent),'source_receipt':str(old/'receipt.json'),'source_receipt_sha256':p.sha(old/'receipt.json'),'reuse_only_no_new_image_call':True})
-    p.put(inp/'source-index.json',{'sources':rows,'reused_first_base':str(Path(reuse_first).resolve())if reuse_first else None,
+    p.put(inp/'source-index.json',{'sources':rows,'reused_first_base':str(relocate(Path(reuse_first)).resolve())if reuse_first else None,
         'anchor_changed_from_standing':bool(anchor_override),'prior_failures':'R0318cols clipping; R0372image body-scale jump. Failed raws never used as final art.'})
     p.put(base/'contract.json',{'id':f'POSE-{round_id}-FOUR-COLUMN-TRIAL','status':'BOUNDED_PRODUCTION_TRIAL','actions':['move'],'directions':[direction],
         'jobs':jobs,'budget':{'total_image_calls':len(jobs),'per_job':1,'automatic_retry':0,'repair_calls':0},
@@ -75,7 +79,7 @@ Every complete boot, arm, head and visible blade tip must remain INSIDE its own 
         'requested_role_model':'gpt-6-luna','backing_image_model':'UNKNOWN','original_session':p.SESSION})
     if anchor_override:
         p.put(base/'inputs/context-delta.json',{'rendered_anchor_source':str(anchor_source),'rendered_anchor_sha256':p.sha(anchor_source),
-          'reused_first_base':str(Path(reuse_first).resolve())if reuse_first else None,'new_image_jobs':jobs,
+          'reused_first_base':str(relocate(Path(reuse_first)).resolve())if reuse_first else None,'new_image_jobs':jobs,
           'fixed':['Identity image bytes','3Dtarget5to8','camera/timing/fixedinverse and gates','Original Luna session/tool'],
           'changed':['Reference2 rendered context now comes from first generated half','One reference-role sentence tells model not to copyF01 leg support'],
           'comparison':'R037 original FAIL stays; borrowed PART1 is not an independent new sample. NewB needs exact same2170x725 as retainedA.'})
@@ -86,7 +90,7 @@ Every complete boot, arm, head and visible blade tip must remain INSIDE its own 
     p.put(base/'WORKFLOW.md',workflow)
     files=sorted(f for f in base.rglob('*')if f.is_file()and f.name!='WORKFLOW.md')
     p.put(base/'contracts/candidate-v1.json',{'status':'AWAITING_ORIGINAL_ASTRA','jobs':jobs,'budget':p.read(base/'contract.json')['budget'],
-        'bound_files':[{'path':f.relative_to(p.ROOT).as_posix(),'sha256':p.sha(f)}for f in files]})
+        'bound_files':[{'path':lab_relative(f, p.ROOT).as_posix(),'sha256':p.sha(f)}for f in files]})
     print(json.dumps({'round':round_id,'candidate_sha256':p.sha(base/'contracts/candidate-v1.json'),'bound_files':len(files),'jobs':jobs,'image_calls':0}))
 
 if __name__=='__main__':

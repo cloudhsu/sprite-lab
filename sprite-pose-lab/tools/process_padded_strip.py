@@ -1,5 +1,9 @@
 """Deterministic fixed-column source preservation and shared inverse mapping."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime,timezone
 import hashlib
@@ -10,11 +14,11 @@ import sys
 import numpy as np
 from PIL import Image
 
-APP=Path(__file__).resolve().parents[1]
-sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+APP=relocate(Path(__file__)).resolve().parents[1]
+sha=lambda p:hashlib.sha256(relocate(Path(p)).read_bytes()).hexdigest()
 
 def write(path,data):
-    path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
+    path=relocate(Path(path));path.parent.mkdir(parents=True,exist_ok=True)
     with path.open('x',encoding='utf-8')as f:json.dump(data,f,ensure_ascii=False,indent=2);f.write('\n')
 
 def split_columns(image,count=8):
@@ -89,19 +93,19 @@ def process(base,job,inputs,meta,publish,checker):
     write(checks/'receipt.json',findings)
     publish(base,job,out,inputs,meta,findings)
     cat_path=APP/'viewer/catalog.json';cat=json.loads(cat_path.read_text(encoding='utf-8'));vid=f'ATLAS-{action.upper()}-P{base.name[1:]}'
-    clip=next(v for v in cat['sequences']if v['id']==vid)['directions'][direction];clip['derivation']='../'+(out/'receipt.json').relative_to(APP).as_posix()
+    clip=next(v for v in cat['sequences']if v['id']==vid)['directions'][direction];clip['derivation']='../'+lab_relative(out/'receipt.json', APP).as_posix()
     for i,f in enumerate(clip['frames']):
         f['native_note']='固定全高來源欄；原始寬度floor等分，未當正方格。播放是全段同矩陣還原的418衍生，來源與配方保留。'
         f['note']='單排固定全高欄，先RGBA重建原圖；全部來源同s='+str(418/width)+'、t[0,-348]。沒有逐格擬合／置中；作者尚未驗收。'
         source=inputs['selected_sources'][i]
         for key,name in [('motion_guide','volume.png'),('line_guide','lineart.png')]:
             local=base/f'guides/{action}/{direction}/F{source+1:02}'/name
-            if local.is_file():f[key]='../'+local.relative_to(APP).as_posix();f[key+'_sha256']=sha(local)
+            if local.is_file():f[key]='../'+lab_relative(local, APP).as_posix();f[key+'_sha256']=sha(local)
         if action=='atk01'and i==7:
-            native8=native/'F08.png';f.update(native_raw='../'+native8.relative_to(APP).as_posix(),native_sha256=sha(native8),native_source='F08',native_note='模型原生第8全高欄另檢；播放第8曝光顯式重用F01，沒有把這次重用當模型自然回站。')
+            native8=native/'F08.png';f.update(native_raw='../'+lab_relative(native8, APP).as_posix(),native_sha256=sha(native8),native_source='F08',native_note='模型原生第8全高欄另檢；播放第8曝光顯式重用F01，沒有把這次重用當模型自然回站。')
             for key,name in [('native_motion_guide','volume.png'),('native_line_guide','lineart.png')]:
                 local=base/f'guides/{action}/{direction}/F08'/name
-                if local.is_file():f[key]='../'+local.relative_to(APP).as_posix()
+                if local.is_file():f[key]='../'+lab_relative(local, APP).as_posix()
     cat_path.write_text(json.dumps(cat,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     with (base/'WORKFLOW.md').open('a',encoding='utf-8')as f:f.write(f'\nS04-{direction}：raw {meta["raw_sha256"]}，原生{dimensions}，固定8欄重建相等；全部{n}來源同s{418/width}/t[0,-348]，0實色出框，{len(qc)}檢查/{findings["flagged_invocations"]}旗標。完整欄、衍生、三底、動畫保留；AI覆核／作者驗收分列。\n')
     import measure_generation_timing_v2 as measure_generation_timing

@@ -1,8 +1,12 @@
 """Inventory the audit checkpoint and close only our isolated QA browser."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 from datetime import datetime,timezone
 import hashlib,json,urllib.request
-root=Path(__file__).resolve().parents[1];r6=root/'evidence/experiments/R006'
+root=relocate(Path(__file__)).resolve().parents[1];r6=relocate(root/'evidence/experiments/R006')
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 paths=[root/'METHOD.md',root/'review-readiness.json',root/'viewer/catalog.json',root/'viewer/app.js',
        root/'viewer/index.html',root/'viewer/workflow-build.json',root/'viewer/workflow-content.html',
@@ -17,7 +21,7 @@ value={'checkpoint_id':'REVIEW-AUDIT-C001','created_at_utc':datetime.now(timezon
        'document_revision_policy':'Changes after this cutoff require a new record/version; this manifest is retained unchanged.',
        'browser_qa':'PASS after same-document navigation correction; failed A01 retained',
        'art_acceptance':'NONE; six related artifacts blocked; no anatomy fix claimed',
-       'files':[{'path':p.relative_to(root).as_posix(),'sha256':sha(p),'bytes':p.stat().st_size} for p in paths]}
+       'files':[{'path':lab_relative(p, root).as_posix(),'sha256':sha(p),'bytes':p.stat().st_size} for p in paths]}
 folder=r6/'checkpoints/REVIEW-AUDIT-C001';folder.mkdir(parents=True,exist_ok=False)
 with (folder/'inventory.json').open('x',encoding='utf-8') as f:json.dump(value,f,ensure_ascii=False,indent=2);f.write('\n')
 with (folder/'README.md').open('x',encoding='utf-8') as f:

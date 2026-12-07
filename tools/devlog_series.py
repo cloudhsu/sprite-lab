@@ -3,6 +3,10 @@
 No article or image bytes are written. --check verifies projections without writes.
 """
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[1] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import argparse
 import csv
 import hashlib
@@ -11,7 +15,7 @@ import io
 import json
 import re
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = relocate(Path(__file__)).resolve().parents[1]
 LABELS = ['主題封面', '當時問題', '對照觀察', '處理流程', '結果與限制', '這次心得']
 
 
@@ -24,10 +28,10 @@ def digest(path):
 
 
 def contained(base, relative):
-    if Path(relative).is_absolute():
+    if relocate(Path(relative)).is_absolute():
         raise ValueError('Expected relative path: ' + relative)
-    target = (base / relative).resolve()
-    if not target.is_relative_to(base.resolve()) or target == base.resolve():
+    target = relocate(base / relative).resolve()
+    if not lab_contains(target, relocate(base).resolve()) or target == relocate(base).resolve():
         raise ValueError('External path: ' + relative)
     return target
 
@@ -45,7 +49,7 @@ def parse_copy(raw):
 
 
 def collect(root, lab_id='layer'):
-    root = root.resolve()
+    root = relocate(root).resolve()
     registry = read(root / 'lab-registry.json')
     lab = next(row for row in registry['labs'] if row['id'] == lab_id)
     logs = contained(root, lab['devlogs'])
@@ -55,7 +59,7 @@ def collect(root, lab_id='layer'):
         raise ValueError('Series has not adopted the flat article layout')
     if series['theme'] != lab['theme'] or series['lab_id'] != lab_id:
         raise ValueError('Series/registry identity drift')
-    ledger = read(contained(app, lab['publication_register'].removeprefix(lab['path'] + '/')))
+    ledger = read(contained(root, lab['publication_register']))
     states = {}
     for event in ledger['events']:
         if event['reported_status'] != 'published' or event['evidence_type'] != 'OWNER_REPORTED':
@@ -106,7 +110,7 @@ def collect(root, lab_id='layer'):
         stories.append({**public, 'folder': entry['path']})
     if set(states) - {s['number'] for s in stories}:
         raise ValueError('Publication refers to a missing post')
-    if {p.resolve() for p in logs.iterdir() if p.is_dir()} != folders:
+    if {relocate(p).resolve() for p in logs.iterdir() if p.is_dir()} != folders:
         raise ValueError('Unregistered article directory')
     if any(p != logs / 'index.html' for p in logs.rglob('*.html')):
         raise ValueError('Exactly one public reader is required')
@@ -141,7 +145,7 @@ def projections(root, lab_id='layer'):
         platforms = '、'.join({'facebook': 'Facebook', 'threads': 'Threads'}.get(p, p) for p in s['published_platforms'])
         published_lines.append(f"| {s['post_id']} | {s['title']} | {'已發布' if s['status'] == 'published' else '草稿'} | {platforms or '—'} |")
     output[logs / '發布紀錄.md'] = '\n'.join(published_lines) + '\n'
-    metadata_path = Path(lab['post_metadata_root']).relative_to(lab['path']).as_posix()
+    metadata_path = lab['post_metadata_root'] + '（相對倉庫根目錄）'
     refresh_command = 'python tools/devlog_series.py' + ('' if lab_id == 'layer' else ' --lab ' + lab_id)
     output[logs / '使用方式.txt'] = (f"每篇 {lab['series_prefix']}nnn_主題 資料夾只有發文內容.txt 與六張 PNG，可直接一起選取發文。\n"
         '本系列只用 index.html 瀏覽、搜尋及複製 FB／Threads 文稿。\n'
@@ -155,17 +159,17 @@ def projections(root, lab_id='layer'):
     sums = []
     for file in sorted(files):
         value = hashlib.sha256(encoded[file]).hexdigest() if file in encoded else digest(file)
-        sums.append(value + '  ' + file.relative_to(logs).as_posix())
+        sums.append(value + '  ' + lab_relative(file, logs).as_posix())
     encoded[logs / 'SHA256SUMS'] = ('\n'.join(sums) + '\n').encode('utf-8')
     return encoded, {'topics': len(stories), 'images': len(stories) * 6, 'published': published,
                      'drafts': len(stories) - published, 'article_or_image_writes': 0}
 
 
 def sync(root=ROOT, lab_id='layer', check=False):
-    output, result = projections(root.resolve(), lab_id)
+    output, result = projections(relocate(root).resolve(), lab_id)
     changed = [p for p, data in output.items() if not p.exists() or p.read_bytes() != data]
     if check and changed:
-        raise ValueError('Stale projections: ' + ', '.join(str(p.relative_to(root)) for p in changed))
+        raise ValueError('Stale projections: ' + ', '.join(str(lab_relative(p, root)) for p in changed))
     if not check:
         for file in changed:
             pending = file.with_name(file.name + '.pending')

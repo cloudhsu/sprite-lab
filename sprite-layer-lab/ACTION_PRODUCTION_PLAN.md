@@ -3,7 +3,7 @@
 文件ID：DOC-ACTION-PRODUCTION｜版本：1.5｜日期：2026-11-20｜狀態：WORKING／整體規劃已排，新增動作尚未產圖
 用途：安排製作順序、相依、連段銜接與交付｜維護：root｜審查：沿用Astra｜美術接受：使用者｜分類：本機專案
 
-目前atk01八方向各8格試作R015-V001已齊，正式美術接受仍0；單格、來源與遮擋限制繼續留存。先補目前基準問題並完成atk01；其餘動作已列入後續，不在這輪同時開工。原始需求與範圍解讀見[FB-052～054](evidence/decisions/FB-052-054-action-planning.md)。
+目前atk01八方向各8格試作R015-V001已齊，正式美術接受仍0；單格、來源與遮擋限制繼續留存。先補目前基準問題並完成atk01；其餘動作已列入後續，不在這輪同時開工。原始需求與範圍解讀見[FB-052～054](research/decisions/FB-052-054-action-planning.md)。
 
 ## 1. 範圍與製作順序
 
@@ -98,7 +98,7 @@ root寫prompt／整合與執行權威檢查，同一Luna執行產圖，同一Ast
 
 規則分工：[action-catalog.json](action-catalog.json)管動作清單與順序；[action-timeline.json](action-timeline.json)管atk01相位；[METHOD.md](METHOD.md)管產圖合成；[EXPERIMENT_PLAN.md](EXPERIMENT_PLAN.md)管試驗；[GOVERNANCE.md](GOVERNANCE.md)管記錄；這份是跨動作的閱讀與協調視圖。
 
-[本次實際步驟](evidence/experiments/R010/WORKFLOW.md) · [既有資料準備度](evidence/experiments/R010/READINESS.md) · [統一網頁](http://127.0.0.1:8765/viewer/?view=workflow)
+[本次實際步驟](research/experiments/R010/WORKFLOW.md) · [既有資料準備度](research/experiments/R010/READINESS.md) · [統一網頁](http://127.0.0.1:8765/viewer/?view=workflow)
 
 
 ## 每階段可見與逐步保存（FB-055）
@@ -113,8 +113,8 @@ atk01/NW八格已形成可播放分層試作R014-V007，8邏輯格／7unique PNG
 
 ## 2026-11-20 R015 八向試產狀態
 
-使用者「那剩下方向也做一做」後，七向新製56格，NW沿R014-V007，整合R015-V001共64格；選版／瑕疵與完整紀錄見[R015](evidence/experiments/R015/00_README.md)。18calls全部回圖，這是試產完成，不是8方向美術驗收。後續idle、move、dash、atk02/03、cast、hurt仍PLANNED。
+使用者「那剩下方向也做一做」後，七向新製56格，NW沿R014-V007，整合R015-V001共64格；選版／瑕疵與完整紀錄見[R015](research/experiments/R015/00_README.md)。18calls全部回圖，這是試產完成，不是8方向美術驗收。後續idle、move、dash、atk02/03、cast、hurt仍PLANNED。
 
 ## R016 肩甲接合補記
 
-R016-V002完成六向48格獨立肩甲覆袖根試作；W/SW16格原PNG保留。METHOD仍0.16，NE/NW等畫風殘差保留REVIEW，使用者接受0。來源、失敗、逐步變更與統計以[R016流程](evidence/experiments/R016/WORKFLOW.md)及[outcome](evidence/experiments/R016/outcome.json)為準，不覆寫R015已封存資料；本輪未修改或匯出Skill。
+R016-V002完成六向48格獨立肩甲覆袖根試作；W/SW16格原PNG保留。METHOD仍0.16，NE/NW等畫風殘差保留REVIEW，使用者接受0。來源、失敗、逐步變更與統計以[R016流程](research/experiments/R016/WORKFLOW.md)及[outcome](research/experiments/R016/outcome.json)為準，不覆寫R015已封存資料；本輪未修改或匯出Skill。

@@ -9,7 +9,7 @@ with socket.socket() as probe:
     if probe.connect_ex(('127.0.0.1',port))==0:
         raise SystemExit('Port 8765 is already occupied; inspect and reuse the existing viewer instead of replacing it.')
 with (runtime/'http-stdout.log').open('ab') as out, (runtime/'http-stderr.log').open('ab') as err:
-    proc=subprocess.Popen([sys.executable,'-m','http.server',str(port),'--bind','127.0.0.1','--directory',str(root)],stdout=out,stderr=err,creationflags=subprocess.CREATE_NO_WINDOW)
+    proc=subprocess.Popen([sys.executable,str(root.parent/'tools/lab_http_server.py'),'--lab','layer','--port',str(port)],stdout=out,stderr=err,creationflags=subprocess.CREATE_NO_WINDOW)
 record={'pid':proc.pid,'url':f'http://127.0.0.1:{port}/viewer/','root':str(root),'purpose':'user-requested persistent local experiment viewer'}
 (runtime/'server.json').write_text(json.dumps(record,indent=2),encoding='utf-8')
 print(json.dumps(record))

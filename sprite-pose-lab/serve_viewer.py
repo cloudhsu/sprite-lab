@@ -15,7 +15,7 @@ def main():
     runtime=root/'runtime'
     runtime.mkdir(exist_ok=True)
     with (runtime/'http-stdout.log').open('ab') as out,(runtime/'http-stderr.log').open('ab') as err:
-        proc=subprocess.Popen([sys.executable,'-m','http.server',str(port),'--bind','127.0.0.1','--directory',str(root)],stdout=out,stderr=err,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+        proc=subprocess.Popen([sys.executable,str(root.parent/'tools/lab_http_server.py'),'--lab','pose','--port',str(port)],stdout=out,stderr=err,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
     record={'pid':proc.pid,'root':str(root),'url':f'http://127.0.0.1:{port}/viewer/','purpose':'Pose research single viewer and independent P-series reader'}
     (runtime/'server.json').write_text(json.dumps(record,indent=2),encoding='utf-8')
     print(json.dumps(record))

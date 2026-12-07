@@ -1,15 +1,19 @@
 """Append timing evidence from the original-role transcript, never infer backend time."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 from datetime import datetime, timezone
 import argparse
 import hashlib
 import json
 import statistics
 
-APP=Path(__file__).resolve().parents[1]
+APP=relocate(Path(__file__)).resolve().parents[1]
 SESSION='01a1ec7e-b958-7c41-a61c-63f19eba1669'
-sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
-read=lambda p:json.loads(Path(p).read_text(encoding='utf-8'))
+sha=lambda p:hashlib.sha256(relocate(Path(p)).read_bytes()).hexdigest()
+read=lambda p:json.loads(relocate(Path(p)).read_text(encoding='utf-8'))
 parse=lambda s:datetime.fromisoformat(s.replace('Z','+00:00'))
 
 
@@ -19,7 +23,7 @@ def summarize(values):
 
 def measure(snapshot):
     jobs={}
-    for base in (APP/'evidence/experiments').iterdir():
+    for base in (relocate(APP/'evidence/experiments')).iterdir():
         if not(base.name.startswith('R')and base.name[1:].isdigit()and int(base.name[1:])>=12):continue
         for job in (base/'attempts').glob('*'):
             if not(job/'call-start.json').exists():continue
@@ -97,9 +101,9 @@ def measure(snapshot):
             'Atlas return, candidate cells, exposures, mechanical flags, AI verdict and user acceptance are different metrics.',
             'No price inferred from role token logs; backing model, provider request count/retries and per-image billing unexposed remainUNKNOWN.',
             'Running jobs have no final duration; unused budget is not a failed call.']}
-    out=APP/'evidence/measurements/GENERATION-TIMING-20261203'/f'{snapshot}.json';out.parent.mkdir(parents=True,exist_ok=True)
+    out=relocate(APP/'evidence/measurements/GENERATION-TIMING-20261203'/f'{snapshot}.json');out.parent.mkdir(parents=True,exist_ok=True)
     with out.open('x',encoding='utf-8')as stream:json.dump(payload,stream,ensure_ascii=False,indent=2);stream.write('\n')
-    projection={'snapshot':out.relative_to(APP).as_posix(),'snapshot_sha256':sha(out),**payload}
+    projection={'snapshot':lab_relative(out, APP).as_posix(),'snapshot_sha256':sha(out),**payload}
     (APP/'viewer').mkdir(parents=True,exist_ok=True)
     (APP/'viewer/generation-metrics.json').write_text(json.dumps(projection,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(json.dumps({'snapshot':snapshot,'counts':payload['counts'],'timing_seconds':payload['timing_seconds']},ensure_ascii=False))

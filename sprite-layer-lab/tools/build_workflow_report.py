@@ -4,6 +4,10 @@ Source documents are read-only. Historical one-shot R005/R006 record writers
 were removed in R017; their previous source is retained in its input snapshot.
 """
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains, resolve_lab_reference
 from datetime import datetime, timezone
 import hashlib
 import html
@@ -68,8 +72,8 @@ def flow_svg(source):
 
 
 def build(root):
-    root = Path(root).resolve()
-    registry = json.loads((root / 'evidence/workflows/report-sources.json').read_text(encoding='utf-8'))
+    root = relocate(Path(root)).resolve()
+    registry = json.loads((relocate(root / 'evidence/workflows/report-sources.json')).read_text(encoding='utf-8'))
     engine = MarkdownIt('commonmark', {'html': False}).enable('table')
     default_fence = engine.renderer.rules.get('fence')
     def fence(tokens, idx, options, env):
@@ -79,8 +83,8 @@ def build(root):
     sections, manifest, nav = [], [], []
     for row in registry['sources']:
         name = row['method']
-        source = (root / row['source_md']).resolve()
-        if not source.is_relative_to(root):
+        source = relocate(root / row['source_md']).resolve()
+        if not lab_contains(source, root):
             raise ValueError('External workflow source')
         raw = source.read_bytes()
         tokens = engine.parse(raw.decode('utf-8-sig'))
@@ -90,15 +94,15 @@ def build(root):
                     attr = 'href' if token.type == 'link_open' else 'src'
                     value = token.attrGet(attr)
                     if value and not re.match(r'^(?:[a-z]+:|#|/)', value):
-                        resolved = (source.parent / value).resolve()
-                        if not resolved.is_relative_to(root):
+                        resolved = resolve_lab_reference(root, value, source)
+                        if not lab_contains(resolved, root):
                             raise ValueError('External relative workflow link')
-                        token.attrSet(attr, '../' + resolved.relative_to(root).as_posix())
+                        token.attrSet(attr, '../' + lab_relative(resolved, root).as_posix())
                 if token.children:
                     adjust(token.children)
         adjust(tokens)
         rendered = engine.renderer.render(tokens, engine.options, {})
-        link = '../' + source.relative_to(root).as_posix()
+        link = '../' + lab_relative(source, root).as_posix()
         safe = html.escape(name)
         sections.append(f'<section class="method-card" id="method-{safe}"><div class="method-kicker">{safe} <a href="{link}" target="_blank" rel="noopener">來源 Markdown ↗</a></div>{rendered}</section>')
         nav.append(f'<a href="#method-{safe}">{safe}</a>')
@@ -117,4 +121,4 @@ def build(root):
 
 
 if __name__ == '__main__':
-    print(json.dumps(build(Path(__file__).resolve().parents[1]), ensure_ascii=False))
+    print(json.dumps(build(relocate(Path(__file__)).resolve().parents[1]), ensure_ascii=False))

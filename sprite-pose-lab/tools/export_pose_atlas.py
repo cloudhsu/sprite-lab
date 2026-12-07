@@ -1,12 +1,16 @@
 """Lossless fixed-grid extraction and once-only action playback projection."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import argparse
 import hashlib
 import json
 import shutil
 from PIL import Image
 
-APP=Path(__file__).resolve().parents[1]
+APP=relocate(Path(__file__)).resolve().parents[1]
 TIMES=[90,90,140,65,65,95,110,90]
 LABELS=['平常持劍','抬肘','舉劍過頭','前踏啟斬','主斬','隨揮','回收','回站姿']
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
@@ -33,14 +37,14 @@ def extract(raw,out,guide=None):
         alpha=im.getchannel('A');opaque=alpha.point(lambda v:255 if v>=128 else 0)
         borders=[opaque.crop(box)for box in [(0,0,cell,2),(0,cell-2,cell,cell),(0,0,2,cell),(cell-2,0,cell,cell)]]
         edge_pixels=sum(band.histogram()[255]for band in borders)
-        rows.append({'frame':f,'rect':[x,y,x+cell,y+cell],'raw_cell':p.relative_to(out).as_posix(),'sha256':sha(p),
+        rows.append({'frame':f,'rect':[x,y,x+cell,y+cell],'raw_cell':lab_relative(p, out).as_posix(),'sha256':sha(p),
                      'alpha_nonzero':cell*cell-alpha.histogram()[0],'alpha_ge128':sum(alpha.histogram()[128:]),'edge_2px_alpha_ge128':edge_pixels})
         if guide and i<8:
             with Image.open(guide)as g:g.crop((i%3*g.width//3,i//3*g.height//3,(i%3+1)*g.width//3,(i//3+1)*g.height//3)).save(out/'raw-cells'/f'{f}-guide.png')
     selected=out/'frames';selected.mkdir();frames=[]
     for i in range(8):
         src=out/'raw-cells'/('F01.png' if i==7 else f'F{i+1:02}.png');dest=selected/f'F{i+1:02}.png';shutil.copyfile(src,dest);assert sha(src)==sha(dest)
-        frames.append({'id':f'F{i+1:02}','label':LABELS[i],'duration_ms':TIMES[i],'source':src.relative_to(out).as_posix(),'selected':dest.relative_to(out).as_posix(),'sha256':sha(dest)})
+        frames.append({'id':f'F{i+1:02}','label':LABELS[i],'duration_ms':TIMES[i],'source':lab_relative(src, out).as_posix(),'selected':lab_relative(dest, out).as_posix(),'sha256':sha(dest)})
     images=[Image.open(selected/f'F{i+1:02}.png').convert('RGBA')for i in range(8)]
     apng=out/'atk01-once.png';images[0].save(apng,save_all=True,append_images=images[1:],duration=TIMES,loop=1,disposal=0,blend=0)
     with Image.open(apng)as anim:
@@ -58,7 +62,7 @@ def extract(raw,out,guide=None):
 
 
 def raw_for_direction(round_path,direction,job_id=None):
-    base=Path(round_path).resolve()
+    base=relocate(Path(round_path)).resolve()
     name=job_id or f'POSE-{base.name}-{direction}-ATLAS-A01'
     if not name.isascii() or not name.replace('-','').isalnum() or not name.startswith(f'POSE-{base.name}-{direction}-ATLAS-'):
         raise ValueError('Explicit job must belong to this round and direction')
@@ -67,15 +71,15 @@ def raw_for_direction(round_path,direction,job_id=None):
     meta=json.loads((job/'gui-result.json').read_text(encoding='utf-8'))
     inputs=json.loads((job/'inputs.json').read_text(encoding='utf-8'))
     if meta['job_id']!=job.name or meta['raw_sha256']!=sha(raw):raise ValueError('Job identity/raw SHA mismatch')
-    if Path(meta['raw_destination']).resolve()!=raw or Path(inputs['output_path']).resolve()!=raw:raise ValueError('Artifact destination mismatch')
+    if relocate(Path(meta['raw_destination'])).resolve()!=raw or relocate(Path(inputs['output_path'])).resolve()!=raw:raise ValueError('Artifact destination mismatch')
     return raw
 
 
 def project(round_path,direction,receipt,out,version_id,job_id=None,guide_path=None):
-    round_path=Path(round_path).resolve();out=Path(out).resolve();app=APP.resolve()
+    round_path=relocate(Path(round_path)).resolve();out=relocate(Path(out)).resolve();app=relocate(APP).resolve()
     atlas_path=raw_for_direction(round_path,direction,job_id)
-    guide_path=Path(guide_path).resolve() if guide_path else round_path/'guides'/f'{direction}-action-atlas.png'
-    if not guide_path.is_relative_to((round_path/'guides').resolve()):raise ValueError('Guide escaped round guides')
+    guide_path=relocate(Path(guide_path)).resolve() if guide_path else round_path/'guides'/f'{direction}-action-atlas.png'
+    if not lab_contains(guide_path, relocate(round_path/'guides').resolve()):raise ValueError('Guide escaped round guides')
     # Independently prove every cut cell belongs to this exact raw, before projection.
     with Image.open(atlas_path)as native:
         assert list(native.size)==receipt['native_canvas']
@@ -93,30 +97,30 @@ def project(round_path,direction,receipt,out,version_id,job_id=None,guide_path=N
     entries=[]
     for f in receipt['frames']:
         guide_id='F01' if f['id']=='F08' else f['id'];guide=out/'raw-cells'/f'{guide_id}-guide.png'
-        entries.append({**f,'raw':'../'+(out/f['selected']).relative_to(app).as_posix(),'guide':'../'+guide.relative_to(app).as_posix(),
-          'native_raw':'../'+(out/'raw-cells'/(f['id']+'.png')).relative_to(app).as_posix(),'native_sha256':receipt['rows'][int(f['id'][1:])-1]['sha256'],
+        entries.append({**f,'raw':'../'+lab_relative(out/f['selected'], app).as_posix(),'guide':'../'+lab_relative(guide, app).as_posix(),
+          'native_raw':'../'+lab_relative(out/'raw-cells'/(f['id']+'.png'), app).as_posix(),'native_sha256':receipt['rows'][int(f['id'][1:])-1]['sha256'],
           'note':('新圖集F05候選，並非作者接受的原B。' if f['id']=='F05' else '圖集候選；作者尚未驗收。')+('F08逐位元重用F01；原生第8格另存。' if f['id']=='F08' else ''),
           'canvas':receipt['cell']})
-    seq['directions'][direction]={'scope':f'{round_path.name}：1次圖集呼叫／8個原生候選格／8次播放曝光。固定{receipt["cell"][0]}²格窗；F08 copy F01，745ms once。此序列F05是新候選；原B請選R001。','frames':entries,'source_round':round_path.name,'extraction':'../'+(out/'extraction.json').relative_to(app).as_posix(),'raw_atlas':'../'+atlas_path.relative_to(app).as_posix(),'atlas_sha256':sha(atlas_path),'guide_atlas':'../'+guide_path.relative_to(app).as_posix()}
+    seq['directions'][direction]={'scope':f'{round_path.name}：1次圖集呼叫／8個原生候選格／8次播放曝光。固定{receipt["cell"][0]}²格窗；F08 copy F01，745ms once。此序列F05是新候選；原B請選R001。','frames':entries,'source_round':round_path.name,'extraction':'../'+lab_relative(out/'extraction.json', app).as_posix(),'raw_atlas':'../'+lab_relative(atlas_path, app).as_posix(),'atlas_sha256':sha(atlas_path),'guide_atlas':'../'+lab_relative(guide_path, app).as_posix()}
     count=len(seq['directions']);seq['status']=f'atk01整段圖集診斷：已抽出{count}/8方向；新格與動畫作者尚未驗收。各方向缺陷與AI判讀另列，抽幀成功不等於動作通過。'
     seq['summary']=[['目標','完整atk01八方向；其餘動作按階段規劃'],['來源粒度',f'{count}張方向圖集，不是{count*8}次獨立生成'],['解析度',f'本方向固定{receipt["cell"][0]}×{receipt["cell"][1]}；較獨立1254²單格低'],['F05來源','此序列重新生成；已接受B保留在R001/R002/R003'],['動畫','745ms非等速，一次停F08；原生第8格保留但播放重用F01'],['接受','新圖與完整動畫作者尚未驗收']]
     catalog.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 
 
 def export_direction(base,direction,version_id='ATLAS-V001',job_id=None,guide_path=None,output_subdir=None):
-    base=Path(base).resolve();raw=raw_for_direction(base,direction,job_id)
-    out=(base/'exports'/(output_subdir or direction)).resolve()
-    guide=Path(guide_path).resolve() if guide_path else base/'guides'/f'{direction}-action-atlas.png'
-    if not out.is_relative_to((base/'exports').resolve()) or out==base/'exports':raise ValueError('Export escaped round exports')
-    if not guide.is_relative_to((base/'guides').resolve()):raise ValueError('Guide escaped round guides')
+    base=relocate(Path(base)).resolve();raw=raw_for_direction(base,direction,job_id)
+    out=relocate(base/'exports'/(output_subdir or direction)).resolve()
+    guide=relocate(Path(guide_path)).resolve() if guide_path else base/'guides'/f'{direction}-action-atlas.png'
+    if not lab_contains(out, relocate(base/'exports').resolve()) or out==base/'exports':raise ValueError('Export escaped round exports')
+    if not lab_contains(guide, relocate(base/'guides').resolve()):raise ValueError('Guide escaped round guides')
     receipt=extract(raw,out,guide)
-    save(out/'source-binding.json',{'job_id':raw.parent.name,'raw_sha256':sha(raw),'metadata_sha256':sha(raw.parent/'gui-result.json'),'inputs_sha256':sha(raw.parent/'inputs.json'),'exporter_sha256':sha(Path(__file__)),'guide_sha256':sha(guide),'mapping':'Exact named job only; nine raw cells verified pixel-equal before viewer projection'})
+    save(out/'source-binding.json',{'job_id':raw.parent.name,'raw_sha256':sha(raw),'metadata_sha256':sha(raw.parent/'gui-result.json'),'inputs_sha256':sha(raw.parent/'inputs.json'),'exporter_sha256':sha(relocate(Path(__file__))),'guide_sha256':sha(guide),'mapping':'Exact named job only; nine raw cells verified pixel-equal before viewer projection'})
     project(base,direction,receipt,out,version_id,job_id,guide)
     return receipt
 
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--round',required=True);p.add_argument('--direction',required=True);p.add_argument('--version',default='ATLAS-V001');a=p.parse_args()
-    b=(APP/'evidence/experiments'/a.round).resolve();assert b.is_relative_to(APP/'evidence/experiments')
+    b=relocate(APP/'evidence/experiments'/a.round).resolve();assert lab_contains(b, relocate(APP/'evidence/experiments'))
     r=export_direction(b,a.direction,a.version)
     print(json.dumps({'round':a.round,'direction':a.direction,'cell':r['cell'],'ninth_cell':r['ninth_cell'],'duration_ms':745,'raw_cells':8,'selected_exposures':8}))

@@ -1,5 +1,9 @@
 """R031+ trial: preserve rendered scale context in a declared 3:1 column sheet."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import argparse
 import json
 import shutil
@@ -23,21 +27,21 @@ IDENTITY='Same silver-white short layered hair, navy fitted SHORT coat with pale
 def prepare_atk01_n(round_id,directions):
     """Scoped N repair; old producer has no atk01 authoring branch."""
     if directions!=['N']:raise ValueError('Legacy surface repair is N-only')
-    base=p.APP/'evidence/experiments'/round_id
+    base=relocate(p.APP/'evidence/experiments'/round_id)
     if base.exists():raise ValueError('Retain existing round')
     base.mkdir(parents=True);inp=base/'inputs';inp.mkdir()
-    for name,source in [('identity.png',p.APP/'evidence/experiments/R011/inputs/identity.png'),('producer.py',Path(p.__file__)),('exporter.py',p.APP/'tools/export_action_atlas.py'),('renderer.py',p.PRODUCTION/'inputs/renderer.py')]:shutil.copyfile(source,inp/name)
+    for name,source in [('identity.png',relocate(p.APP/'evidence/experiments/R011/inputs/identity.png')),('producer.py',relocate(Path(p.__file__))),('exporter.py',p.APP/'tools/export_action_atlas.py'),('renderer.py',p.PRODUCTION/'inputs/renderer.py')]:shutil.copyfile(source,inp/name)
     catalog=p.read(p.PRODUCTION/'motion-catalog.json');phases=['背向自然持劍站姿','抬遠側右肘蓄勢，頭後露出可見刃','右劍過頭蓄力','踏穩啟斬，劍向前方遠離相機','前踏主斬，照深度只露可見刃段','低位隨揮朝遠方，刀刃和護手全部被身體遮住，保持邏輯右手握持，禁止側掃展示','收勢回收遠側右手，左手空','回原背向中立站姿']
     catalog['actions']['atk01']={'source_cells':8,'phases':phases,'times':[90,90,140,65,65,95,110,90],'selected_sources':[0,1,2,3,4,5,6,0],'loop':False}
     p.put(inp/'motion-catalog.json',catalog)
     old=next(v for v in p.read(p.APP/'viewer/catalog.json')['sequences']if v['id']=='ATLAS-V002')['directions']['N']['frames'][0]
-    source=(p.APP/'viewer'/old['raw']).resolve();shutil.copyfile(source,inp/'N-appearance-only.png')
+    source=relocate(p.APP/'viewer'/old['raw']).resolve();shutil.copyfile(source,inp/'N-appearance-only.png')
     camera=p.read(p.PRODUCTION/'envelope.json');scale=camera['scale'];origin=np.array(camera['origin']);sys.dont_write_bytecode=True
     spec=importlib.util.spec_from_file_location('retained_surface_renderer',inp/'renderer.py');renderer=importlib.util.module_from_spec(spec);spec.loader.exec_module(renderer)
     guide=base/'guides/atk01/N';guide.mkdir(parents=True);atlas=Image.new('RGBA',(1254,1254));lines=Image.new('RGBA',(1254,1254));envelope=[];sources=[]
     views={'N':90,'NE':45,'E':0,'SE':-45,'S':-90,'SW':-135,'W':180,'NW':135}
     for i in range(8):
-        mesh_path=p.ROOT/f'sprite-layer-lab/evidence/experiments/R014/model/F{i+1:02}-mesh.json';joint_path=mesh_path.with_name(f'F{i+1:02}-landmarks.json')
+        mesh_path=relocate(p.ROOT/f'sprite-layer-lab/evidence/experiments/R014/model/F{i+1:02}-mesh.json');joint_path=mesh_path.with_name(f'F{i+1:02}-landmarks.json')
         mesh=p.read(mesh_path)['parts'];joints=p.read(joint_path)['joints'];vertices=np.concatenate([np.array(m['vertices'])for m in mesh])
         p.put(inp/f'world/atk01/F{i+1:02}.json',{'phase':phases[i],'parts':mesh,'joints':joints,'source_mesh_sha256':p.sha(mesh_path),'source_joints_sha256':p.sha(joint_path),'scope':'Complete retained world meshes, depth surface render only; not observed final anatomy'})
         sources.extend([{'path':str(mesh_path),'sha256':p.sha(mesh_path)},{'path':str(joint_path),'sha256':p.sha(joint_path)}])
@@ -66,7 +70,7 @@ def prepare(round_id,action,directions,first_map=None,last_map=None):
     first_map=p.read(first_map)if first_map else{};last_map=p.read(last_map)if last_map else{}
     if action=='atk01':prepare_atk01_n(round_id,directions)
     else:p.prepare(round_id,[action],directions)
-    base=p.APP/'evidence/experiments'/round_id
+    base=relocate(p.APP/'evidence/experiments'/round_id)
     history=base/'history/UNEXECUTED-SQUARE-PREP';history.mkdir(parents=True)
     shutil.copyfile(base/'contracts/candidate-v1.json',history/'candidate-v1.json')
     n=p.read(base/'inputs/motion-catalog.json')['actions'][action]['source_cells']
@@ -75,8 +79,8 @@ def prepare(round_id,action,directions,first_map=None,last_map=None):
         job=base/'attempts'/f'POSE-{round_id}-{action.upper()}-{direction}-A01';old=history/direction;old.mkdir()
         for name in ['prompt.txt','tool-packet.json','inputs.json','function-call.js']:shutil.copyfile(job/name,old/name)
         guide=base/f'guides/{action}/{direction}/volume-atlas.png';shutil.copyfile(guide,old/'original-motion-atlas.png')
-        first=Path(first_map[direction])if direction in first_map else base/'inputs'/f'{direction}-appearance-only.png'
-        last=Path(last_map[direction])if direction in last_map else first
+        first=relocate(Path(first_map[direction]))if direction in first_map else base/'inputs'/f'{direction}-appearance-only.png'
+        last=relocate(Path(last_map[direction]))if direction in last_map else first
         anchor=base/'inputs'/f'{direction}-first-anchor.png';shutil.copyfile(first,anchor)
         endpoint=base/'inputs'/f'{direction}-last-anchor.png';shutil.copyfile(last,endpoint)
         target=Image.new('RGBA',(WIDTH,HEIGHT));motion=Image.new('RGBA',(WIDTH,HEIGHT))
@@ -115,7 +119,7 @@ Every limb and blade belongs entirely to its own column. Keep complete boots, ha
     (base/'contract.json').write_text(json.dumps(contract,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     with (base/'WORKFLOW.md').open('a',encoding='utf-8')as f:f.write('\nS03a：上文初始3×3只是未派送準備，已封history。本輪改3344×1115單排8全高欄，原418目標置y348，上/下留白348/349；原圖固定floor欄、重建RGBA、一矩陣還原及出框alpha另驗。先代表2方向，原Astra精確預審前0call。\n')
     files=sorted(f for f in base.rglob('*')if f.is_file()and'history'not in f.relative_to(base).parts and'__pycache__'not in f.parts and f.name!='WORKFLOW.md'and f!=base/'contracts/candidate-v1.json')
-    candidate={'status':'AWAITING_ORIGINAL_ASTRA','jobs':contract['jobs'],'budget':contract['budget'],'bound_files':[{'path':f.relative_to(p.ROOT).as_posix(),'sha256':p.sha(f)}for f in files]}
+    candidate={'status':'AWAITING_ORIGINAL_ASTRA','jobs':contract['jobs'],'budget':contract['budget'],'bound_files':[{'path':lab_relative(f, p.ROOT).as_posix(),'sha256':p.sha(f)}for f in files]}
     (base/'contracts/candidate-v1.json').write_text(json.dumps(candidate,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(json.dumps({'round':round_id,'candidate_sha256':p.sha(base/'contracts/candidate-v1.json'),'bound_files':len(files),'jobs':contract['jobs'],'image_calls':0}))
 

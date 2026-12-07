@@ -1,11 +1,15 @@
 """Expose preserved 3D color/line sources separately from rendered edit targets."""
 from pathlib import Path
+import sys as _evidence_sys
+_evidence_tools = str(Path(__file__).resolve().parents[2] / 'tools')
+if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
+from evidence_paths import relocate, lab_relative, lab_contains
 import hashlib
 import json
 import re
 
-APP=Path(__file__).resolve().parents[1]
-MASTER=APP/'evidence/production/MOTION-002-20261203/guides'
+APP=relocate(Path(__file__)).resolve().parents[1]
+MASTER=relocate(APP/'evidence/production/MOTION-002-20261203/guides')
 
 
 def reference_fields(action,direction,source):
@@ -14,7 +18,7 @@ def reference_fields(action,direction,source):
     for key,name in [('motion_guide','volume.png'),('line_guide','lineart.png')]:
         p=base/name
         if p.is_file():
-            result[key]='../'+p.relative_to(APP).as_posix()
+            result[key]='../'+lab_relative(p, APP).as_posix()
             result[key+'_sha256']=hashlib.sha256(p.read_bytes()).hexdigest()
     return result
 
