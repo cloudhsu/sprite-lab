@@ -2,6 +2,8 @@
 
 白髮劍士的 2D 精靈圖方法研究：分層生成、骨架引導整圖、解剖參考、關鍵幀影片轉精靈圖與跨方法比較。
 
+**授權範圍：** [MIT License](LICENSE) 只適用於 Cloud Hsu 有權授權的程式碼，例如檢視器程式、腳本和測試。角色圖、精靈圖、動畫、影片、參考素材、提示詞、研究紀錄與開發日誌均不在 MIT 授權範圍內；同一檔案內嵌的文章與素材也不因此取得 MIT 授權。第三方內容依其原授權。未另行標示的非程式內容，公開供閱讀，不在此授予額外重用權限。
+
 規範入口：[LAB_GOVERNANCE.md](LAB_GOVERNANCE.md) · [Lab 索引](lab-registry.json) · [工作規則](AGENTS.md) · [結構與遷移](docs/ARCHITECTURE_AND_FILE_MAP.md)。
 
 整個專案的可轉移經驗放在根目錄 [evidence](evidence/README.md)：只放技能演化蒸餾案例、來源對照與待審資料；原圖、提示詞、圖層、實驗配方和檢查等原始研究都留在各 Lab 的 research/。首批提煉為待審素材，不代表 Skill 已修改或通過行為驗證。
