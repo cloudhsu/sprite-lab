@@ -1,5 +1,7 @@
 # 分圖層研究交付與重播入口
 
+2026-12-08 續做：[八向站姿與西北向透明殘像](research/deliveries/LAYER-STANCE-20261208/README.md)。首尾 8 對相同，已定位 NW 原圖保留層的低透明度殘像；未新增動作，作者尚未驗收。
+
 2026-12-08 補充：[Layer 袖面接縫與南向連播交接](research/deliveries/LAYER-CLOSEOUT-20261208/README.md)。本輪只做既有來源診斷與重播，未更換主版，作者尚未驗收。
 
 文件ID：LAYER-RESEARCH-HANDOFF｜版本1.0｜2026-11-28｜研究交付基準｜方法0.39｜作者尚未驗收人物美術。
