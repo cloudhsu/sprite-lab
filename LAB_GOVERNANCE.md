@@ -38,6 +38,8 @@ video 另存實際影片呼叫／原片／失敗、模型可取得資訊、關�
 
 每篇成稿為一份 UTF-8 TXT（Facebook＋Threads 主文及回覆）、六張 1080×1350 PNG、來源和檢查紀錄。真正研究圖與概念插畫標示清楚；文稿／配圖尚未製作的初始目錄標 NOT_WRITTEN，不當成完成稿。
 
+每篇日誌的 Facebook 文稿及 Threads 最後一則回覆，文末各附一行 `Sprite Lab：https://github.com/cloudhsu/sprite-lab`。此為倉庫入口，並非發布紀錄的貼文連結；本機文稿補連結不表示同步已發布貼文。
+
 發布狀態只依使用者確認；不追蹤發布時間及貼文連結。01～06 已確認 Facebook、Threads 均已發布。本機統一格式不代表線上貼文已同步，修訂前素材由 Git 及遷移收據可追溯。
 
 layer 日誌統一放在 sprite-layer-lab/devlogs，各篇採 Lnnn_主題資料夾。其他 Lab 依 registry 前綴各自從 001 起，video 使用 Vnnn。每篇資料夾只放發文內容.txt 與六張 PNG，圖片與文章同層，不設 images 子資料夾。每系列只保留 devlogs/index.html 一份閱讀網頁；篇數由 series.json 與實際素材取得，不在治理文件複製可漂移總數。
