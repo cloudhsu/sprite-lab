@@ -1,5 +1,7 @@
 # 分圖層研究交付與重播入口
 
+2026-12-08 補充：[Layer 袖面接縫與南向連播交接](research/deliveries/LAYER-CLOSEOUT-20261208/README.md)。本輪只做既有來源診斷與重播，未更換主版，作者尚未驗收。
+
 文件ID：LAYER-RESEARCH-HANDOFF｜版本1.0｜2026-11-28｜研究交付基準｜方法0.39｜作者尚未驗收人物美術。
 
 本次工作已形成可追溯的方法、對照結果、八方向驗證與日誌。交付依據為[原完整要求](research/deliveries/GOAL-AUDIT-20261128/REQUEST.md)及[25條覆蓋表](research/deliveries/GOAL-AUDIT-20261128/checks/requirements.json)。底層產圖模型名稱未由來源工具提供，仍記UNKNOWN；既有Luna/Astra角色與active generation-hold保留。
