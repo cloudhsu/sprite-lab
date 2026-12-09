@@ -1,0 +1,81 @@
+{
+  "id": "DEVLOG-NUMBERED-HEADINGS-VALIDATION-A01",
+  "observed_at_utc": "2026-12-09T03:52:24.078790+00:00",
+  "status": "PASS",
+  "commands": [
+    {
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_devlog_series.py",
+        "-v"
+      ],
+      "cwd": "D:\\Cloud\\sprite-lab-worktrees\\action-inventory-20261209",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_checksum_order_uses_relative_posix_names (test_devlog_series.SeriesTests.test_checksum_order_uses_relative_posix_names) ... ok\ntest_duplicate_id_is_rejected (test_devlog_series.SeriesTests.test_duplicate_id_is_rejected) ... ok\ntest_malformed_thread_parts_are_rejected (test_devlog_series.SeriesTests.test_malformed_thread_parts_are_rejected) ... ok\ntest_missing_image_fails_before_any_projection_write (test_devlog_series.SeriesTests.test_missing_image_fails_before_any_projection_write) ... ok\ntest_missing_reader_can_be_recreated_from_authoritative_inputs (test_devlog_series.SeriesTests.test_missing_reader_can_be_recreated_from_authoritative_inputs) ... ok\ntest_numbering_changes_only_two_lines_and_keeps_bom_and_newlines (test_devlog_series.SeriesTests.test_numbering_changes_only_two_lines_and_keeps_bom_and_newlines) ... ok\ntest_numbering_rejects_ambiguous_or_wrong_headings (test_devlog_series.SeriesTests.test_numbering_rejects_ambiguous_or_wrong_headings) ... ok\ntest_path_escape_is_rejected (test_devlog_series.SeriesTests.test_path_escape_is_rejected) ... ok\ntest_platform_confirmation_is_additive (test_devlog_series.SeriesTests.test_platform_confirmation_is_additive) ... ok\ntest_sync_preserves_owner_bytes_and_is_idempotent (test_devlog_series.SeriesTests.test_sync_preserves_owner_bytes_and_is_idempotent) ... ok\ntest_wrong_post_number_is_rejected_before_projection_write (test_devlog_series.SeriesTests.test_wrong_post_number_is_rejected_before_projection_write) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 1.031s\n\nOK\n"
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/devlog_series.py",
+        "--lab",
+        "layer",
+        "--check"
+      ],
+      "cwd": "D:\\Cloud\\sprite-lab-worktrees\\action-inventory-20261209",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"topics\": 56, \"images\": 336, \"published\": 10, \"drafts\": 46, \"article_or_image_writes\": 0, \"check\": true, \"changed_projections\": 0}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/devlog_series.py",
+        "--lab",
+        "pose",
+        "--check"
+      ],
+      "cwd": "D:\\Cloud\\sprite-lab-worktrees\\action-inventory-20261209",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"topics\": 17, \"images\": 102, \"published\": 3, \"drafts\": 14, \"article_or_image_writes\": 0, \"check\": true, \"changed_projections\": 0}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/devlog_series.py",
+        "--lab",
+        "video",
+        "--check"
+      ],
+      "cwd": "D:\\Cloud\\sprite-lab-worktrees\\action-inventory-20261209",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"topics\": 0, \"images\": 0, \"published\": 0, \"drafts\": 0, \"article_or_image_writes\": 0, \"check\": true, \"changed_projections\": 0}\n",
+      "stderr": ""
+    }
+  ],
+  "author_posts_checked_against_git_base": 73,
+  "authorized_changed_lines_per_post": 2,
+  "unchanged_pngs": 438,
+  "inventory_links_checked_in_original_full_workspace": 31,
+  "inventory_missing_local_links": [],
+  "art_review": "NOT_RUN; no new image generation or anatomy acceptance"
+}

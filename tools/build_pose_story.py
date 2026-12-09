@@ -3,6 +3,7 @@ from pathlib import Path
 import argparse,hashlib,importlib.util,io,json,subprocess,sys
 from PIL import Image,ImageDraw
 from evidence_paths import REPO,resolve_lab_reference
+from devlog_headings import number_post_headings
 
 APP=REPO/'sprite-pose-lab'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -31,7 +32,7 @@ def build(path,write=False):
     out=APP/'devlogs'/story['folder']
     if not out.resolve().is_relative_to(APP/'devlogs')or not out.name.startswith(story['post_id']+'_'):raise ValueError('Article destination')
     separator='═'*22+'\nThreads：主文與依序回覆\n'+'═'*22
-    content=story['facebook'].strip()+'\n\n'+separator+'\n\n'+'\n\n'.join(story['threads'])+'\n';artifacts={out/'發文內容.txt':content.encode('utf-8')};cards=[]
+    content=story['facebook'].strip()+'\n\n'+separator+'\n\n'+'\n\n'.join(story['threads'])+'\n';artifacts={out/'發文內容.txt':number_post_headings(content.encode('utf-8'),story['theme'],story['number'])};cards=[]
     for i,card in enumerate(story['cards']):
         canvas=Image.new('RGBA',(1080,1350),'#f2f4ed');draw=ImageDraw.Draw(canvas)
         draw.text((58,44),'2D 精靈圖研究',font=render.font(31),fill='#5c776f');draw.text((58,92),'骨架引導整圖實驗',font=render.font(66),fill='#203c42')

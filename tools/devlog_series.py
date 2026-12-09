@@ -7,6 +7,7 @@ import sys as _evidence_sys
 _evidence_tools = str(Path(__file__).resolve().parents[1] / 'tools')
 if _evidence_tools not in _evidence_sys.path: _evidence_sys.path.insert(0, _evidence_tools)
 from evidence_paths import relocate, lab_relative, lab_contains
+from devlog_headings import series_heading
 import argparse
 import csv
 import hashlib
@@ -90,11 +91,11 @@ def collect(root, lab_id='layer'):
         if {p.name for p in folder.iterdir()} != names or any(not p.is_file() or p.is_symlink() for p in folder.iterdir()):
             raise ValueError('Each article needs only one TXT and six PNGs: ' + post_id)
         facebook, threads = parse_copy((folder / '發文內容.txt').read_bytes())
-        heading = '【' + lab['theme'] + '】'
+        heading = series_heading(lab['theme'], story['number'])
         if not facebook.startswith(heading + '\n') or not threads[0].startswith('1/3 ' + heading + '\n'):
-            raise ValueError('Missing series theme: ' + post_id)
+            raise ValueError('Missing numbered series theme: ' + post_id)
         event = states.get(story['number'])
-        story.update(facebook=facebook, threads=threads, series_theme=lab['theme'],
+        story.update(facebook=facebook, threads=threads, series_theme=lab['theme'], heading=heading,
                      status='published' if event else 'draft',
                      published_platforms=(event.get('platforms') or []) if event else [],
                      publication_evidence=event['id'] if event else None,
@@ -105,7 +106,7 @@ def collect(root, lab_id='layer'):
         metadata[meta_file] = story.copy()
         # Public reader is a view; source paths and review/manufacturing records
         # belong only in the private metadata tree.
-        public = {key: story[key] for key in ['post_id', 'number', 'title', 'facebook', 'threads',
+        public = {key: story[key] for key in ['post_id', 'number', 'title', 'heading', 'facebook', 'threads',
                   'status', 'published_platforms', 'publication_evidence', 'images']}
         stories.append({**public, 'folder': entry['path']})
     if set(states) - {s['number'] for s in stories}:
@@ -157,7 +158,7 @@ def projections(root, lab_id='layer'):
     encoded = {file: text.encode('utf-8') for file, text in output.items()}
     files = {p for p in logs.rglob('*') if p.is_file() and p.name != 'SHA256SUMS'} | {p for p in encoded if p.is_relative_to(logs)}
     sums = []
-    for file in sorted(files):
+    for file in sorted(files, key=lambda p: lab_relative(p, logs).as_posix()):
         value = hashlib.sha256(encoded[file]).hexdigest() if file in encoded else digest(file)
         sums.append(value + '  ' + lab_relative(file, logs).as_posix())
     encoded[logs / 'SHA256SUMS'] = ('\n'.join(sums) + '\n').encode('utf-8')

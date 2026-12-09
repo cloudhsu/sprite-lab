@@ -9,6 +9,7 @@ MODULE = Path(__file__).resolve().parents[1] / 'tools/devlog_series.py'
 SPEC = importlib.util.spec_from_file_location('devlog_series_under_test', MODULE)
 SERIES = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(SERIES)
+from devlog_headings import number_post_headings, series_heading
 
 
 class SeriesTests(unittest.TestCase):
@@ -31,8 +32,8 @@ class SeriesTests(unittest.TestCase):
             'evidence_type': 'OWNER_REPORTED', 'story_numbers': [1], 'platforms': ['facebook', 'threads']}]})
         self.save('lab/private/L001/post.json', {'post_id': 'L001', 'number': 1, 'title': 'Topic',
             'folder': 'devlogs/L001_topic', 'facebook': 'stale copy', 'sources': ['frozen evidence']})
-        self.raw = ('\ufeff【Theme】\n\nOwner edit __TOPIC_COUNT__ </script>\n\n' + '═' * 22 +
-            '\nThreads：主文與依序回覆\n' + '═' * 22 + '\n\n1/3 【Theme】\n\nOne\n\n2/3 Two\n\n3/3 Three\n').encode()
+        self.raw = ('\ufeff【Theme-1】\n\nOwner edit __TOPIC_COUNT__ </script>\n\n' + '═' * 22 +
+            '\nThreads：主文與依序回覆\n' + '═' * 22 + '\n\n1/3 【Theme-1】\n\nOne\n\n2/3 Two\n\n3/3 Three\n').encode()
         (self.folder / '發文內容.txt').write_bytes(self.raw)
         for i, label in enumerate(SERIES.LABELS, 1):
             (self.folder / f'{i:02}_{label}.png').write_bytes(b'unchanged-image')
@@ -59,6 +60,36 @@ class SeriesTests(unittest.TestCase):
         self.assertEqual(SERIES.sync(self.root, check=True)['changed_projections'], 0)
         self.assertNotIn('frozen evidence', reader)
         self.assertNotIn('sources', SERIES.read(self.logs / 'manifest.json')['stories'][0])
+        self.assertEqual(SERIES.read(self.logs / 'manifest.json')['stories'][0]['heading'], '【Theme-1】')
+
+    def test_wrong_post_number_is_rejected_before_projection_write(self):
+        (self.folder / '發文內容.txt').write_bytes(self.raw.replace('【Theme-1】'.encode(), '【Theme-2】'.encode()))
+        with self.assertRaisesRegex(ValueError, 'numbered series theme'):
+            SERIES.sync(self.root)
+        self.assertEqual((self.logs / 'index.html').read_text(), 'old reader')
+
+    def test_checksum_order_uses_relative_posix_names(self):
+        SERIES.sync(self.root)
+        names = [line.split('  ', 1)[1] for line in (self.logs / 'SHA256SUMS').read_text('utf-8').splitlines()]
+        self.assertEqual(names, sorted(names))
+
+    def test_numbering_changes_only_two_lines_and_keeps_bom_and_newlines(self):
+        for newline in ('\n', '\r\n'):
+            before = ('\ufeff【Theme】' + newline + 'Owner says 【Theme】 #tag' + newline +
+                      '1/3 【Theme】' + newline + 'Body' + newline).encode('utf-8')
+            expected = ('\ufeff【Theme-11】' + newline + 'Owner says 【Theme】 #tag' + newline +
+                        '1/3 【Theme-11】' + newline + 'Body' + newline).encode('utf-8')
+            after = number_post_headings(before, 'Theme', 11)
+            self.assertEqual(after, expected)
+            self.assertEqual(number_post_headings(after, 'Theme', 11), after)
+
+    def test_numbering_rejects_ambiguous_or_wrong_headings(self):
+        for raw in ('【Theme】\nNo thread', '【Theme】\n1/3 【Theme】\n1/3 【Theme】\n',
+                    '【Theme-2】\n1/3 【Theme】\n'):
+            with self.assertRaises(ValueError):
+                number_post_headings(raw.encode('utf-8'), 'Theme', 1)
+        with self.assertRaises(ValueError):
+            series_heading('Theme', 0)
 
     def test_platform_confirmation_is_additive(self):
         ledger = SERIES.read(self.root / 'lab/ledger.json')
