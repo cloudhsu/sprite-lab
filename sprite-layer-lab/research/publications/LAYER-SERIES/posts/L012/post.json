@@ -2,7 +2,7 @@
   "number": 12,
   "title": "方形鞋子，到底是在哪一步變出來的",
   "folder": "devlogs/L012_方形鞋子_到底是在哪一步變出來的",
-  "status": "draft",
+  "status": "published",
   "release_state": "NOT_PUBLISHED",
   "facebook": "【2D 精靈圖研究｜分圖層生成實驗-12】\n\n方形鞋子，到底是在哪一步變出來的\n\n有一版人物圖的鞋子看起來很方，我當時懷疑是不是 3D 底層露了出來。\n\n這個懷疑很合理，因為流程裡確實有三維色塊做定位。我希望的做法，是用它記下貼圖座標，再在沒有 3D 底的新透明畫布上輸出正式成果。\n\n不過，後來和 AI 回查來源時，查到方形鞋輪廓已經存在於 AI 人物原圖。把成圖用純 2D 圖層重播，方鞋還在，所以不能把這次問題直接歸咎於最後漏掉底圖。\n\n這個差別會決定修哪裡。若是合成誤把導引帶進成品，就修輸出流程；若問題已經在生成來源，單純清掉底層並不會讓鞋子變好看。\n\n這次最有用的，是我還能從成圖追回來源。先查清楚錯誤在哪一層發生，再決定下一步，不用只靠最後那張圖猜。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #遊戲美術 #Claude #Codex #AI協作 #AIAgent\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
   "threads": [
@@ -150,7 +150,10 @@
     }
   ],
   "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
-  "published_platforms": [],
-  "publication_evidence": null,
+  "published_platforms": [
+    "facebook",
+    "threads"
+  ],
+  "publication_evidence": "PUB-006",
   "heading": "【2D 精靈圖研究｜分圖層生成實驗-12】"
 }
