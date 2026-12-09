@@ -6,6 +6,8 @@
 
 規範入口：[LAB_GOVERNANCE.md](LAB_GOVERNANCE.md) · [Lab 索引](lab-registry.json) · [工作規則](AGENTS.md) · [結構與遷移](docs/ARCHITECTURE_AND_FILE_MAP.md)。
 
+共用[產圖模型資料](image-models/README.md)：模型差異、價格、帳號／API 條件及本專案實際存取驗證，與各 Lab 的方法驗證分開。
+
 整個專案的可轉移經驗放在根目錄 [evidence](evidence/README.md)：只放技能演化蒸餾案例、來源對照與待審資料；原圖、提示詞、圖層、實驗配方和檢查等原始研究都留在各 Lab 的 research/。首批提煉為待審素材，不代表 Skill 已修改或通過行為驗證。
 
 | 系列 | 實驗入口 | 獨立日誌網頁 |

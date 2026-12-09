@@ -1,0 +1,14 @@
+{
+  "reviewer": "existing /root/astra_art_review",
+  "status": "SUPPORTED_WITH_ONE_CATALOG_CORRECTION",
+  "scope": "API access/custody and documentation only; not sprite art acceptance",
+  "image_viewed": true,
+  "raw_sha256": "b6be2d2a4a9472b660fbd8d0873b22cdd2281473a984b219ae4564d95f7ce07d",
+  "findings": [
+    "PNG1024 RGB, one CLI output, hold byte-for-byte restored",
+    "SDK HTTP attempts, snapshot, usage and actual fees UNKNOWN",
+    "Sunburst opaque PNG only; Flare dry-run only; Google not tested"
+  ],
+  "required_correction": "Do not assert built-in image model differs from CLI default; same_as_cli_default must be UNKNOWN",
+  "root_disposition": "RESOLVED: replaced not_equivalent_to_cli_default with cli_default_model and same_as_cli_default UNKNOWN; no generation rerun"
+}

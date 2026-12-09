@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "framework": "unittest",
+  "command": "python -B -X utf8 -m unittest discover -s tests -p test_image_model_probe.py -v",
+  "tests": 6,
+  "scope": [
+    "review guard",
+    "output preservation",
+    "existing log rejection",
+    "secret redaction and one-shot claim",
+    "hold restore on timeout",
+    "non-PNG classification"
+  ],
+  "test_file_sha256": "44fc47820cbe05e186f347fbf1b0683afd3d3640da6efdaeb99bd95e2b46f5d5",
+  "runner_sha256": "a8be7d7f8018470dfa17e4cf274e200d9a92dfc31ede080fad7bc3e82980432c",
+  "method": "root-recorded summary of actual command result; no API calls in tests",
+  "prior_harness_issue": "First 4-test run: 2 errors due unresolved Windows temp path spelling; fixed fixture root.resolve before final 6-test PASS"
+}

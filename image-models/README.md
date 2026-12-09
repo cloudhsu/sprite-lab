@@ -1,0 +1,30 @@
+# 產圖模型資料與存取驗證
+
+文件 ID：SPRITE-IMAGE-MODELS-001｜版本 1.0｜查證日：2026-12-09｜維護：root｜分類：共用模型資料；不是新 Lab 或美術驗收。
+
+本目錄位於專案根目錄 `D:\Cloud\sprite-lab\image-models`，統一保存模型名稱、呼叫入口、官方能力、價格、使用條件及本專案的實測狀態。模型更新後追加新查證，不把舊模型或未測功能自動當作通過。
+
+| 模型／入口 | 用途與已知差異 | 本專案狀態 |
+| --- | --- | --- |
+| GPT Image 2.6 Sunburst／`gpt-image-2.6-sunburst` | 官方定位為細節品質與編修控制 | **實測回圖成功**：1 張 1024×1024 opaque PNG，整段 12.08 秒；其餘新功能未測 |
+| GPT Image 2.6 Flare／`gpt-image-2.6-flare` | 官方定位為快速生成與互動迭代；token 單價與 Sunburst 相同 | CLI 離線參數檢查通過，尚未實際回圖 |
+| Google Nano Banana 3／`gemini-nano-banana-3` | 官方列出原生透明、區域編修、圖層分解等能力 | 官方文件已查證，尚未在本專案執行 Google 產圖 |
+| Codex 內建 `image_gen__imagegen` | 過去 Layer／Pose 使用的路徑，不需本機 API Key | 已有歷史回圖；工具沒有公開可選的底層圖片模型，不冒稱是 2.6 |
+
+- [價格、使用條件與入口](PRICING_AND_ACCESS.md)
+- [機器可讀模型目錄](catalog.json)
+- [本次 GPT 2.6 存取測試](../comparisons/research/model-access/API-GPT26-20261209-A01/README.md)：完整提示詞、CLI 命令、前置檢查、原圖或失敗、計時及 hold 復原證據。
+
+**能力狀態分開記錄：** 官方宣稱支援、CLI 能組出請求、伺服器實際接受並回圖、特定功能實測、美術／方法驗收，是不同層級。基本 PNG 回圖不代表 GIF、SVG、透明背景或精靈圖一致性已驗證。
+
+共用模型資料放本目錄。人物、圖層與方法實驗仍依 registry 放各 Lab 的 `research/`；此次跨 Lab 的 API 存取測試保存在 `comparisons/research/model-access/`，本目錄只索引原件。根 `evidence/` 仍專供技能演化蒸餾。
+
+金鑰由使用者指定的專案外檔案在執行時讀取，不複製、不寫入模型目錄／Git／提示詞／收據；不記金鑰內容或金鑰 hash。模型選擇不修改既有 Luna／Astra 角色模型的紀錄。
+
+## 官方來源
+
+- [GPT Image 2.6 Sunburst](https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst)
+- [GPT Image 2.6 Flare](https://developers.openai.com/api/docs/models/gpt-image-2.6-flare)
+- [OpenAI Images API](https://developers.openai.com/api/reference/resources/images/methods/generate)
+- [Google Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/)
+- [Google Cloud 開發說明](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3)

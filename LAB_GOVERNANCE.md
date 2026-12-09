@@ -1,6 +1,6 @@
 # Sprite Lab 多系列實驗與日誌規範
 
-文件 ID：SPRITE-LAB-GOV-001｜版本 1.4｜2026-12-09｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
+文件 ID：SPRITE-LAB-GOV-001｜版本 1.5｜2026-12-09｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
 
 本文件管理跨 Lab 分工、命名、來源、日誌與檢視政策。各 Lab 的 METHOD、實驗契約及凍結證據繼續管各自方法；建立目錄不代表方法已驗證。實際目錄與大主題唯一索引為 [lab-registry.json](lab-registry.json)。
 
@@ -15,6 +15,8 @@
 | comparison／comparisons | 固定案例、跨方法比較與統計 | C |
 
 實驗與文章分別以 `(lab_id, experiment_id)`、`(lab_id, post_id)` 識別。每項資料有一個主要歸屬，跨 Lab 用路徑、版本及 hash 引用；shared 管共用來源和格式，不抄出另一份可漂移的當前規格。
+
+專案根目錄 `image-models/` 保存共用產圖模型名稱、價格、使用條件、官方能力及本地存取狀態；它不是新 Lab。API 存取測試的提示詞、原始回圖／失敗及收據放在 `comparisons/research/model-access/`，人物方法實驗繼續歸各 Lab/research。官方支援、離線封包有效、實際回圖、特定功能驗證及作者接受分層；金鑰只從使用者授權的專案外來源讀取，不納入 Git、提示詞或收據。
 
 ## 實驗紀錄
 

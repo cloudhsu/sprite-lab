@@ -1,0 +1,153 @@
+{
+  "schema_version": "sprite-image-model-catalog-1",
+  "checked_at_utc": "2026-12-09T09:47:58.478325+00:00",
+  "authority": "Official capabilities and prices are documented facts; project success requires the linked actual test result.",
+  "models": [
+    {
+      "provider": "OpenAI",
+      "model_id": "gpt-image-2.6-sunburst",
+      "description": "Detailed visual work and precise editing",
+      "official_source": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+      "price": {
+        "currency": "USD",
+        "unit": "per_1M_tokens",
+        "text_input": 5,
+        "image_input": 8,
+        "image_output": 30,
+        "actual_cost_observed": false
+      },
+      "documented_features": [
+        "image_generation",
+        "image_editing",
+        "png",
+        "transparent_background",
+        "complexity",
+        "gif_preview",
+        "svg_preview"
+      ],
+      "observed_access": {
+        "status": "API_IMAGE_RETURNED",
+        "test_result": "comparisons/research/model-access/API-GPT26-20261209-A01/result.json",
+        "live_feature_passes": [
+          "opaque_png_generation"
+        ],
+        "requested_model_accepted": true,
+        "provider_returned_model": "UNKNOWN",
+        "last_test_completed_at_utc": "2026-12-09T09:50:21.913977+00:00",
+        "returned_images": 1,
+        "image_size": [
+          1024,
+          1024
+        ],
+        "elapsed_wall_seconds": 12.08,
+        "cost_usd": null,
+        "usage_tokens": null
+      },
+      "local_cli": {
+        "explicit_model_png_dry_run": "PASS",
+        "complexity_exposed": false,
+        "gif_exposed": false,
+        "svg_exposed": false,
+        "actual_usage_exported": false
+      }
+    },
+    {
+      "provider": "OpenAI",
+      "model_id": "gpt-image-2.6-flare",
+      "description": "Fast iteration and interactive generation",
+      "official_source": "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
+      "price": {
+        "currency": "USD",
+        "unit": "per_1M_tokens",
+        "text_input": 5,
+        "image_input": 8,
+        "image_output": 30,
+        "actual_cost_observed": false
+      },
+      "documented_features": [
+        "image_generation",
+        "image_editing",
+        "png",
+        "transparent_background",
+        "complexity",
+        "gif_preview",
+        "svg_preview"
+      ],
+      "observed_access": {
+        "status": "DRY_RUN_ONLY",
+        "test_result": null,
+        "live_feature_passes": []
+      },
+      "local_cli": {
+        "explicit_model_png_dry_run": "PASS",
+        "complexity_exposed": false,
+        "gif_exposed": false,
+        "svg_exposed": false,
+        "actual_usage_exported": false
+      }
+    },
+    {
+      "provider": "Google",
+      "model_id": "gemini-nano-banana-3",
+      "description": "Image generation, editing and reusable layer decomposition",
+      "official_source": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+      "price": {
+        "currency": "USD",
+        "unit": "standard_image_output_only_per_image",
+        "1K": 0.0336,
+        "2K": 0.0504,
+        "4K": 0.113,
+        "8K": 0.3402,
+        "input_and_thinking_extra": true
+      },
+      "documented_features": [
+        "native_alpha",
+        "binary_mask_editing",
+        "layer_decomposition",
+        "layered_svg",
+        "multi_turn_editing"
+      ],
+      "observed_access": {
+        "status": "DOCUMENTED_NOT_TESTED",
+        "live_feature_passes": []
+      },
+      "uses_openai_skill_cli": false
+    },
+    {
+      "provider": "OpenAI",
+      "model_id": "BUILTIN_BACKING_MODEL_UNKNOWN",
+      "tool": "image_gen__imagegen",
+      "description": "Historical Sprite Lab built-in image generation route",
+      "observed_access": {
+        "status": "HISTORICAL_IMAGES_RETURNED_MODEL_UNKNOWN",
+        "explicit_model_selection_exposed": false,
+        "remaining_account_quota_exposed": false
+      },
+      "cli_default_model": "gpt-image-2",
+      "same_as_cli_default": "UNKNOWN"
+    }
+  ],
+  "openart_snapshot": {
+    "checked_date": "2026-12-09",
+    "plan": "Free",
+    "credits": 0,
+    "generation_performed": false,
+    "default_config_credits": {
+      "nano-banana-3": {
+        "text2image": 27,
+        "image2image": 30
+      },
+      "gpt-image-2-6-sunburst": {
+        "text2image": 32,
+        "image2image": 34
+      },
+      "gpt-image-2-6-flare": {
+        "text2image": 32,
+        "image2image": 34
+      }
+    },
+    "upgrade_url": "https://openart.ai/pricing?utm_source=mcp"
+  },
+  "credential_material_included": false,
+  "path_base": "repository_root"
+}

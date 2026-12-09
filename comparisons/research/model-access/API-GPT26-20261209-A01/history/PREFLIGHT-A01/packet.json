@@ -1,0 +1,61 @@
+{
+  "schema_version": "model-access-probe-1",
+  "job_id": "MODEL-ACCESS-GPT26-SUNBURST-A01",
+  "model": "gpt-image-2.6-sunburst",
+  "cli_invocation_budget": 1,
+  "credential_file": "D:/Cloud/api_key.txt",
+  "credential_material_recorded": false,
+  "output": "D:\\Cloud\\sprite-lab\\comparisons\\research\\model-access\\API-GPT26-20261209-A01\\raw.png",
+  "parent_hold_sha256": "99aae1619e001495ff7d6d204f25042dda88fa82d7124b4a6d4f84f093211ef0",
+  "bound_inputs": [
+    {
+      "path": "D:\\Cloud\\sprite-lab\\comparisons\\research\\model-access\\API-GPT26-20261209-A01\\run_probe.py",
+      "sha256": "395ec46cd55c045f7706950984876718d9806cb373e13a690e5276a63f2dedae"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\comparisons\\research\\model-access\\API-GPT26-20261209-A01\\prompt.txt",
+      "sha256": "df7a14174659130bd8ac6871ed46c43d02bc0380883a0827d01621c4ee19c4f0"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\comparisons\\research\\model-access\\API-GPT26-20261209-A01\\parent-hold-before.json",
+      "sha256": "99aae1619e001495ff7d6d204f25042dda88fa82d7124b4a6d4f84f093211ef0"
+    },
+    {
+      "path": "C:\\Users\\cloud_hsu\\.codex\\skills\\.system\\imagegen\\scripts\\image_gen.py",
+      "sha256": "3666b807de3f0a1d0a4a767b886d612c0b8f71025c500bba6693d1c6995a0873"
+    }
+  ],
+  "command": [
+    "D:\\Cloud\\sprite-lab\\sprite-pose-lab\\runtime\\MODEL-API-PREFLIGHT-20261209\\venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\Users\\cloud_hsu\\.codex\\skills\\.system\\imagegen\\scripts\\image_gen.py",
+    "generate",
+    "--model",
+    "gpt-image-2.6-sunburst",
+    "--prompt-file",
+    "D:\\Cloud\\sprite-lab\\comparisons\\research\\model-access\\API-GPT26-20261209-A01\\prompt.txt",
+    "--size",
+    "1024x1024",
+    "--quality",
+    "low",
+    "--background",
+    "opaque",
+    "--output-format",
+    "png",
+    "--out",
+    "D:\\Cloud\\sprite-lab\\comparisons\\research\\model-access\\API-GPT26-20261209-A01\\raw.png",
+    "--no-augment"
+  ],
+  "success_criterion": "API returns a decodable PNG; not a sprite quality or new-feature acceptance",
+  "stop_condition": "One CLI invocation, 300-second outer timeout, no orchestrator retries or fallback model",
+  "sdk_retries": "Default OpenAI SDK retries may occur; exact HTTP attempt count UNKNOWN",
+  "response_metadata_limit": "Unchanged skill CLI saves base64 image bytes only; response model/usage/request_id unavailable unless error text exposes a code",
+  "roles": {
+    "executor_session": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+    "reviewer": "existing /root/astra_art_review",
+    "requested_role_model": "gpt-6-luna",
+    "requested_role_model_is_not_image_model": true
+  }
+}
