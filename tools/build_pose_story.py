@@ -4,6 +4,7 @@ import argparse,hashlib,importlib.util,io,json,subprocess,sys
 from PIL import Image,ImageDraw
 from evidence_paths import REPO,resolve_lab_reference
 from devlog_headings import number_post_headings
+import add_cover_logo
 
 APP=REPO/'sprite-pose-lab'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -42,6 +43,7 @@ def build(path,write=False):
             end=render.wrapped(draw,text['text'],tuple(text['xy']),text.get('width',960),size=text.get('size',30),gap=text.get('gap',13))
             if end>=1260:raise ValueError('Card text overflow')
         draw.line((58,1260,1022,1260),fill='#b9ccc0',width=2);draw.text((58,1280),card.get('footer',story['footer']),font=render.font(23),fill='#58736a')
+        if i==0:add_cover_logo.apply(canvas)  # owner 2026-12-13: every cover carries the CloudBox logo
         buffer=io.BytesIO();canvas.convert('RGB').save(buffer,format='PNG');dest=out/f'{i+1:02}_{render.LABELS[i]}.png';artifacts[dest]=buffer.getvalue()
         cards.append({'path':dest.relative_to(APP).as_posix(),'sha256':hashlib.sha256(buffer.getvalue()).hexdigest(),'size':[1080,1350],'sources':card.get('images',[])})
     # Check every existing author artifact before writing even one missing file.

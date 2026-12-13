@@ -1,6 +1,6 @@
 # Sprite Lab 多系列實驗與日誌規範
 
-文件 ID：SPRITE-LAB-GOV-001｜版本 1.5｜2026-12-09｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
+文件 ID：SPRITE-LAB-GOV-001｜版本 1.6｜2026-12-13｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
 
 本文件管理跨 Lab 分工、命名、來源、日誌與檢視政策。各 Lab 的 METHOD、實驗契約及凍結證據繼續管各自方法；建立目錄不代表方法已驗證。實際目錄與大主題唯一索引為 [lab-registry.json](lab-registry.json)。
 
@@ -41,6 +41,8 @@ video 另存實際影片呼叫／原片／失敗、模型可取得資訊、關�
 2026-12-09 起，Facebook 文稿及 Threads 主文的標頭統一為 `【系列大主題-篇號】`，例如 Layer 第 11 篇為 `【2D 精靈圖研究｜分圖層生成實驗-11】`；篇號依各系列 post_id 的數字部分，不補前導零。閱讀網頁每篇也顯示此標頭。registry 的大主題、子標題及既有封面保持各自用途；本次授權只改本機文稿標頭與網頁投影，不代表線上已發布貼文同步變更。批次變更及逐稿前後 hash 見 [標頭調整紀錄](docs/migrations/DEVLOG-HEADINGS-20261209/README.md)。
 
 每篇成稿為一份 UTF-8 TXT（Facebook＋Threads 主文及回覆）、六張 1080×1350 PNG、來源和檢查紀錄。真正研究圖與概念插畫標示清楚；文稿／配圖尚未製作的初始目錄標 NOT_WRITTEN，不當成完成稿。
+
+2026-12-13 起，各系列封面（01_主題封面.png）右上角附 CloudBox logo（`shared/brand/`），由 `tools/add_cover_logo.py` 就地合成、不另存副本；新封面產生後執行同一工具。已發布篇的本機封面因此與線上不同，線上貼文不同步。見 [封面 logo 紀錄](docs/migrations/COVER-LOGO-20261213/README.md)。
 
 每篇日誌的 Facebook 文稿及 Threads 最後一則回覆，文末各附一行 `Sprite Lab：https://github.com/cloudhsu/sprite-lab`。此為倉庫入口，並非發布紀錄的貼文連結；本機文稿補連結不表示同步已發布貼文。
 
