@@ -2,7 +2,7 @@
   "number": 14,
   "title": "讓動畫站得住，要先有固定的比較基準",
   "folder": "devlogs/L014_讓動畫站得住_要先有固定的比較基準",
-  "status": "draft",
+  "status": "published",
   "release_state": "NOT_PUBLISHED",
   "facebook": "【2D 精靈圖研究｜分圖層生成實驗-14】\n\n讓動畫站得住，要先有固定的比較基準\n\n一張一張人物圖分開看，可能都還順眼；接起來播放，角色卻會像在飄。\n\n這次和 AI 做精靈圖，我也把畫布、pivot 和地面參考放進同一個預覽。重點是每格用同一套座標，不能為了讓單張看起來置中，就依各自的包圍盒重新搬人物。\n\n尤其拿劍角色的輪廓變化很大。劍一舉高，整張圖的範圍就變了；如果用範圍中心對齊，人物身體也可能被跟著搬走，播放時自然就跳。\n\n地面線也不是要讓所有鞋底在畫面上永遠同高。斜俯視有前後深度，跨步和抬腳更會改變鞋底位置。它提供的是固定的參照，不是把動作壓回同一條線。\n\n目前做的是開發預覽中的座標與連播檢查，還不能等同已驗證遊戲裡的世界位移或碰撞。先把這個界線留住，畫面上的修正才不會互相干擾。\n\n#獨立遊戲 #遊戲開發 #開發日誌 #2D動畫 #Claude #Codex #AI協作 #AIAgent\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
   "threads": [
@@ -160,7 +160,11 @@
     }
   ],
   "publication_authority": "evidence/publications/DEVLOG-20261126/publication-status.json",
-  "published_platforms": [],
-  "publication_evidence": null,
+  "published_platforms": [
+    "facebook",
+    "instagram",
+    "threads"
+  ],
+  "publication_evidence": "PUB-007",
   "heading": "【2D 精靈圖研究｜分圖層生成實驗-14】"
 }

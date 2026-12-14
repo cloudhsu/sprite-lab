@@ -143,7 +143,7 @@ def projections(root, lab_id='layer'):
                        '唯一狀態來源：`' + lab['publication_register'] + '`。此頁及網頁都是投影。', '',
                        '| 篇號 | 主題 | 狀態 | 平台 |', '| --- | --- | --- | --- |']
     for s in stories:
-        platforms = '、'.join({'facebook': 'Facebook', 'threads': 'Threads'}.get(p, p) for p in s['published_platforms'])
+        platforms = '、'.join({'facebook': 'Facebook', 'instagram': 'Instagram', 'threads': 'Threads'}.get(p, p) for p in s['published_platforms'])
         published_lines.append(f"| {s['post_id']} | {s['title']} | {'已發布' if s['status'] == 'published' else '草稿'} | {platforms or '—'} |")
     output[logs / '發布紀錄.md'] = '\n'.join(published_lines) + '\n'
     metadata_path = lab['post_metadata_root'] + '（相對倉庫根目錄）'
