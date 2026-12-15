@@ -1,0 +1,53 @@
+{
+  "id": "PIXEL-R007",
+  "date": "2026-12-15",
+  "status": "FROZEN_BEFORE_DRAW",
+  "hypothesis": "An explicit native redraw guided by preferred B may retain readable semantic details, at the cost of authoring time and possible geometry/style drift.",
+  "inputs": [
+    {
+      "path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+      "sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R005/B/P1/palette.json",
+      "sha256": "d4064fe428771c337802c0774eddfba4500ed60698e87b9af9dffa9fe931e4e1"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R004/processed/B/conversion.json",
+      "sha256": "9897cfaf225a6fab9c15d78b1a4662d0268e42891f5723ade9ef5cadc2bcd15e"
+    }
+  ],
+  "method": "root AI authors new native semantic polygons/lines/pixels from blank canvas through existing pixel_paint; no raster copying, tracing, underlay or generated image",
+  "fixed_task": [
+    "same B identity/front standing/right sword/empty left",
+    "128x128 canvas/ground y116",
+    "same R005 B P1 32-color palette",
+    "target hair-to-sole height100; actual measured by native body layers"
+  ],
+  "comparison": "Separate workflow exploration versus R006 conversion; not a single-factor resampler comparison because geometry and color-group decisions are reauthored.",
+  "budget": {
+    "image_model_calls": 0,
+    "initial_drawings": 1,
+    "max_review_revisions": 1
+  },
+  "criteria": [
+    "native1x/4x appeal and identity",
+    "connected shoulders/arms/right grip and empty left",
+    "blade/grip alignment",
+    "fixed ground and no clipping",
+    "command/layer replay, binary alpha/max32 colors"
+  ],
+  "stop": [
+    "At most one scoped review revision; retain failed native draft",
+    "No per-part rescale/shortened sword/hand transfer to pass checks",
+    "No new pose/direction animation"
+  ],
+  "operator": "root AI, not Luna image-generation role",
+  "renderer_sha256": "597bd756faa5c7194d9d244f560254ea8c16d229ef73d3d5a2b71926572f2982",
+  "author_script_sha256": "d983cda50a9b570f928962c486da7edf16cbce5956cb2d18bdf21ff53125708e",
+  "timing": "Pillow render time recorded; full AI reasoning/authoring time UNKNOWN, no claim of end-to-end throughput",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  }
+}

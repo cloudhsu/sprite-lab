@@ -1,0 +1,158 @@
+{
+  "lab_id": "pixel",
+  "post_id": "X006",
+  "number": 6,
+  "theme": "2D 精靈圖研究｜像素化與遊戲內驗證",
+  "folder": "X006_同一張B_換縮格或從空白重畫",
+  "title": "同一張B，再比兩種縮格與原生重畫",
+  "sources": [
+    {
+      "path": "sprite-pixel-lab/research/experiments/R006/contract.json",
+      "sha256": "1b459583d1b62774d431a88ee3e588de24d8e1436dfef045a55a07e83834a085"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R006/metrics.json",
+      "sha256": "5de2cd04793a30314a9317ae1024d68f32287ac1d9dba5eb1a66b35a9db1872e"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R006/RESULTS.md",
+      "sha256": "61f3873dc4ba769239c5a384d06c042b7a317fa1fd4f83accdcf4cced998bb4a"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R006/reviews/astra-results.json",
+      "sha256": "2bbd1eb5745c9b3b90d00a4534b7da5cb88caf12e85ef1e140edaa51bd4016de"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R006/amendments/PLACEMENT-20261215-A01.json",
+      "sha256": "8c4f95b66de62d59dddbf2384f4e55803554db27bc7008b2fc7ce96835af57f8"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R007/contract.json",
+      "sha256": "e8d625c3477f0360e34e4e1ed5624b87293e81d8d05ee6ee0ef16349c22d4186"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R007/RESULTS.md",
+      "sha256": "7a1e15eb2dd04e7e68a5efeb366a9f3d2ecaab49ba214c62a4363b160fd167a4"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R007/drawing-A02.json",
+      "sha256": "b106a96526dac44adccc9c4b7cb799b9a433af185bedc02615efd2a6f154324d"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R007/revision-A02.json",
+      "sha256": "89499b2017f1703127b98e3174a137caa766d0d50f736311abd26d6958ebf3c1"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R007/reviews/astra-A02.json",
+      "sha256": "3bde99a479ebbfadb95c2e56d9544586784450c7ee98b6ae288a168627e6978f"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R007/checks/A02-qc.json",
+      "sha256": "c477a73f01e81a37ee6bac19ffa3e4367b5c16ca6aa02351ecff235af7a7aa6b"
+    },
+    {
+      "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X006/METHOD-A01/writing-brief.json",
+      "sha256": "4c1cf4f003f3af7f428c140d1d9f8f618232e3320e48b500f9079839fb3b82ca"
+    }
+  ],
+  "style_reference": {
+    "authority": "USER_SELECTED_MUSE_REWRITE",
+    "source": {
+      "path": "sprite-layer-lab/devlogs/L026_持劍手與劍柄軸線要分開檢查/threads-rewrite-20261214.md",
+      "sha256": "76e8868e0c5ea71f8424050fa8f25ac9283c1767f021920f50cccf4bd2ef599d"
+    },
+    "source_commit": "0241947e",
+    "adopted": "First-part hook + concrete finding + question; method and repository in reply two; limits and single hashtag in reply three."
+  },
+  "artifact_review_label": "文稿作者尚未驗收",
+  "facebook": "【2D 精靈圖研究｜像素化與遊戲內驗證-6】\n同一張B，再比兩種縮格與原生重畫\n\n作者先前比較偏好B，接下來就固定這張原圖，試兩件不同的事：換縮格方法，或讓AI看著B從空白像素畫布重畫。這輪沒有再呼叫產圖模型，原B的比較偏好也不自動套到新結果。\n\n第一個實驗R006只換取樣器。來源、裁切、39×100前景範圍、128²畫布、色盤、透明門檻和貼圖位置都固定；BOX用區域平均，NEAREST取最近的來源像素。BOX還先逐像素重播，確認與原R005 B/P1基準相同，沒有偷偷換一張較好的底圖。\n\n結果沒有單一贏家。Astra在原生尺寸看，BOX的臉、肩袖與手柄交界比較連續，最近鄰的腰扣和衣襬較醒目，但髮梢與空手指緣較零碎。兩張共有1580個像素不同，其中43個透明度不同；固定眼區的藍色占優點從2到4，這些數字都不能代替看眼神和造型。\n\n第二個實驗R007才是真正從空白畫。AI只把B當視覺參照，用同一色盤，重新安排頭髮、五官、外套、肩臂、手劍和靴子的輪廓與色群，Pillow照整數座標執行。沒有把B的PNG貼在底層，也沒有逐像素抄圖。色塊、明暗、細節與10個圖層都留著，可以從指令重播。\n\n重畫初稿102個操作，藍眼、髮束和腰扣在1倍下比較清楚，持劍手卻像皮膚橫搭在柄頂。Astra指出後，只在指定握柄範圍修一次，實改15像素，區外0變動；最新A02共103個操作。掌與柄的交界部分改善，拳形仍偏方，拇指和被擋住的指掌接觸仍看不清。這個限制也跟著成品保留。\n\n這兩個實驗要分開解讀：R006控制幾何，只換取樣；R007連造型與色群都重新設計，所以不能把它當第三種濾鏡，也不能只憑它有22個可見色、能重播，就說比原B更好。\n\n目前有的是一張來源、兩種取樣、一次原生重畫和一次局改。程式通過透明、邊界與重播檢查，Astra也已覆核，但作者還沒選這輪的方法。工具繪製時間有存，AI觀察和寫指令的完整工時沒有量到，不能拿程式執行秒數去宣布成本勝負。\n\n先把三種結果放在同一頁看原尺寸，再決定值得往哪一支完善。這輪仍只有正面靜態，還沒有擴成四方向動畫。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+  "threads": [
+    "1/3 同一張B，最近鄰縮格也沒有全面勝過BOX。\n\nBOX的臉和肩袖較連續，最近鄰的腰扣、衣襬較醒目，髮梢卻更零碎。這輪固定一張來源，只換取樣器。\n\n你會優先保留細節的銳利，還是小圖整體的連續？\n\n【2D 精靈圖研究｜像素化與遊戲內驗證-6】 · 1/3",
+    "2/3 承上：另外讓AI看B，從空白128²重新畫。沒有貼底圖，保留10層、色塊到細節的指令。初稿握柄不清楚，只修指定範圍15像素，最新103操作，區外0變動。\n\n這是重新安排造型的工作流，不是第三個取樣器；本輪0次新產圖。\n\n完整紀錄在 Sprite Lab：https://github.com/cloudhsu/sprite-lab",
+    "3/3 重畫握柄只是部分改善，拳形仍偏方，隱藏指掌接觸看不清。能重播與機械檢查過關，不代表美術已接受。\n\n三種結果都留在同頁比較；一張正面來源、尚未選定新方法，也還沒做四向動畫。 #像素美術\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab"
+  ],
+  "instagram": "【2D 精靈圖研究｜像素化與遊戲內驗證-6】\n同一張B，可以換縮格，也可以重新畫。\n\nR006只換BOX／最近鄰，色盤與位置固定。BOX的臉、肩袖較連續，最近鄰的腰扣與衣襬較醒目；這例沒有全面贏家。\n\nR007由AI看B從空白128²重畫，保留10層。握柄修一次15像素，最新103操作，掌柄交界部分改善，仍有方拳與隱藏接觸限制。\n\n本輪0次新產圖，一張來源。原生重畫會改造型，不能當第三個取樣器；作者尚未選這輪的方法，沒有四向動畫。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab\n#像素美術 #PixelArt #遊戲開發",
+  "cards": [
+    {
+      "title": "同一張B，換取樣或重新畫",
+      "body": "左BOX、中最近鄰、右空白畫布重畫A02。本輪0次新產圖；取樣與重畫是不同實驗。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R006/comparisons/all-methods-A02.png",
+          "sha256": "9924dd1d80de891dd5962c63a78c0f0ed2e916acc3f48ae6cd2c77fd824e7bae",
+          "height": 400,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "1 控制縮格，另做原生重畫",
+      "body": "R006只換取樣器；R007重新設計幾何與色群。這張是依實際流程繪製的說明圖。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X006/METHOD-A01/media/workflow.png",
+          "sha256": "0a088d0e48e08e8ee5e8caad94444896d8529cc76eda480b06b138901d9dc419",
+          "height": 450,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "2 最近鄰較銳，仍有取捨",
+      "body": "BOX臉與肩袖較連續；最近鄰腰扣、衣襬較醒目，髮梢與指緣較碎。眼區藍點2→4不是眼神通過。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R006/comparisons/sampler-pair.png",
+          "sha256": "20fa5b5631ea05d288ffdb073014ed8ebfef4a6a1381d3a933d9cdbfebb66353",
+          "height": 458,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "3 真的從空白畫，留下各階段",
+      "body": "AI以B為視覺參照安排格點，Pillow執行；色塊→陰影→細節。保留10層，不把匯入PNG當重畫。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R006/comparisons/native-stages-A02.png",
+          "sha256": "5ef2a931ce73828153023660a039bffcbc9a2fef3b1f6d6763d408ccb8239882",
+          "height": 400,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "4 握柄失敗，只修一次",
+      "body": "半開ROI [45,74,54,82)，改15像素，區外0變動。掌柄交界部分改善；拳形仍方、拇指接觸未知。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X006/METHOD-A01/media/grip-revision.png",
+          "sha256": "e2aa56f491a422e6836edc4127f0eed1f745c1bfe252a75503f8b500c46250e4",
+          "height": 350,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "5 差異留著，作者再選方法",
+      "body": "新版本尚未驗收。一張B來源不能保證全動作；完整AI工時未量測，不拿render時間宣稱更便宜。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R006/comparisons/baseline-and-redraw-A02.png",
+          "sha256": "0de96b4d8facf67c4b648263f148ba92c4ef984a2afbd9b14b9f483733d2fd82",
+          "height": 458,
+          "resample": "NEAREST"
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "claims": [
+      "R006 single resampler factor",
+      "R007 semantic geometry redesigned",
+      "one source, zero new image calls",
+      "grip partly improved, final art unreviewed"
+    ],
+    "source_checks": "Actual frozen contracts/PNGs/metrics/ROI delta and existing Astra reviews; no end-to-end cost or full-animation claim"
+  }
+}

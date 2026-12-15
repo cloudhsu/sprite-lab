@@ -1,0 +1,70 @@
+{
+  "rounds": [
+    "R006",
+    "R007"
+  ],
+  "methods": [
+    {
+      "id": "BOX",
+      "label": "B原圖／BOX轉換",
+      "stages": {
+        "base": "../research/experiments/R006/BOX/final.png",
+        "shading": "../research/experiments/R006/BOX/final.png",
+        "final": "../research/experiments/R006/BOX/final.png"
+      },
+      "links": {
+        "契約": "../research/experiments/R006/contract.json",
+        "收據": "../research/experiments/R006/BOX/receipt.json",
+        "取樣與座標補充": "../research/experiments/R006/amendments/PLACEMENT-20261215-A01.json"
+      },
+      "owner_label": "既有B P1重播基準；本輪未選取樣",
+      "role": "同一B raw／固定P1色盤與座標，只換取樣方式；無局部修繪。"
+    },
+    {
+      "id": "NEAREST",
+      "label": "B原圖／最近鄰轉換",
+      "stages": {
+        "base": "../research/experiments/R006/NEAREST/final.png",
+        "shading": "../research/experiments/R006/NEAREST/final.png",
+        "final": "../research/experiments/R006/NEAREST/final.png"
+      },
+      "links": {
+        "契約": "../research/experiments/R006/contract.json",
+        "收據": "../research/experiments/R006/NEAREST/receipt.json",
+        "取樣與座標補充": "../research/experiments/R006/amendments/PLACEMENT-20261215-A01.json"
+      },
+      "owner_label": "新方法候選，作者尚未驗收",
+      "role": "同一B raw／固定P1色盤與座標，只換取樣方式；無局部修繪。"
+    },
+    {
+      "id": "REDRAW",
+      "label": "AI看B／空白原生畫布重畫",
+      "stages": {
+        "base": "../research/experiments/R007/A02/01-base.png",
+        "shading": "../research/experiments/R007/A02/02-shading.png",
+        "final": "../research/experiments/R007/A02/final.png"
+      },
+      "links": {
+        "契約": "../research/experiments/R007/contract.json",
+        "收據": "../research/experiments/R007/A02/receipt.json",
+        "繪圖指令": "../research/experiments/R007/drawing-A02.json",
+        "圖層 trousers-and-boots": "../research/experiments/R007/A02/layers/trousers-and-boots.png",
+        "圖層 coat": "../research/experiments/R007/A02/layers/coat.png",
+        "圖層 sleeves-and-bracers": "../research/experiments/R007/A02/layers/sleeves-and-bracers.png",
+        "圖層 belt-and-buckle": "../research/experiments/R007/A02/layers/belt-and-buckle.png",
+        "圖層 neck-and-collar": "../research/experiments/R007/A02/layers/neck-and-collar.png",
+        "圖層 pauldrons": "../research/experiments/R007/A02/layers/pauldrons.png",
+        "圖層 lowered-straight-sword": "../research/experiments/R007/A02/layers/lowered-straight-sword.png",
+        "圖層 right-grip-and-empty-left": "../research/experiments/R007/A02/layers/right-grip-and-empty-left.png",
+        "圖層 face-and-eyes": "../research/experiments/R007/A02/layers/face-and-eyes.png",
+        "圖層 hair-clusters": "../research/experiments/R007/A02/layers/hair-clusters.png",
+        "握柄修訂範圍": "../research/experiments/R007/revision-A02.json",
+        "保留A01": "../research/experiments/R007/A01/final.png"
+      },
+      "owner_label": "新方法候選，作者尚未驗收",
+      "role": "AI自行安排語意形狀，無底圖匯入或逐像素描摹；A02共103操作／10層，握柄局改15像素、區外0變動。握柄僅部分改善，拳形仍偏方，隱藏指掌接觸未知。"
+    }
+  ],
+  "logical_source_grid": "UNKNOWN",
+  "owner_scope": "先前偏好B不自動接受這些新版本"
+}

@@ -41,7 +41,7 @@ def build(story_path):
     registry=json.loads((ROOT/'lab-registry.json').read_bytes())
     lab=next(x for x in registry['labs'] if x['id']==story['lab_id'])
     app=ROOT/lab['path'];folder=ROOT/lab['devlogs']/story['folder']
-    if story['post_id'] not in {'L057','P018','X001','X002','X003','X004','X005'} or not folder.name.startswith(story['post_id']+'_'):
+    if story['post_id'] not in {'L057','P018','X001','X002','X003','X004','X005','X006'} or not folder.name.startswith(story['post_id']+'_'):
         raise ValueError('This builder only owns the named continuation drafts')
     for row in story['sources']:
         if sha(ROOT/row['path'])!=row['sha256']:raise ValueError('Changed research source')

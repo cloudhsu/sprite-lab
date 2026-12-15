@@ -1,0 +1,50 @@
+{
+  "id": "PIXEL-R006-PLACEMENT-CLARIFICATION-A01",
+  "discovered_in": "R006 readback",
+  "status": "METADATA_CLARIFICATION_NO_PIXEL_CHANGES",
+  "cause": "Pillow Image.paste mutates the passed two-entry box list to four bbox entries; serialized inherited transform.translation therefore contains [x0,y0,x1,y1], not a pure translation vector.",
+  "actual_placement": {
+    "A_if_present": {
+      "origin": [
+        44,
+        16
+      ],
+      "size": [
+        39,
+        100
+      ],
+      "destination_bbox": [
+        44,
+        16,
+        83,
+        116
+      ]
+    },
+    "B": {
+      "origin": [
+        44,
+        16
+      ],
+      "size": [
+        39,
+        100
+      ],
+      "destination_bbox": [
+        44,
+        16,
+        83,
+        116
+      ]
+    }
+  },
+  "image_outputs_changed": false,
+  "raw_or_historical_receipts_rewritten": false,
+  "actual_sampling": {
+    "R005": "BOX for all palette arms",
+    "R006_BOX": "BOX",
+    "R006_NEAREST": "NEAREST"
+  },
+  "inherited_transform_resampling_field": "R006 NEAREST receipt keeps the source R004 transform.resampling=BOX as inherited metadata. The actual executed resize uses NEAREST, shown by method field and frozen execution source. It must not be interpreted as the NEAREST algorithm.",
+  "proof": "R006 BOX pixels replay exactly equal R005 B P1; native output hashes retained. Use actual_placement origin/size and actual_sampling here when reading inherited transform.",
+  "future_rule": "Pass tuple(origin) to Image.paste and record algorithm separately from inherited source transform; do not silently rewrite frozen receipts."
+}

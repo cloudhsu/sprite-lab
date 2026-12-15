@@ -1,0 +1,12 @@
+{
+  "command": "python -X utf8 -m unittest discover -s tests -p test_devlog_series.py -q",
+  "result": "INFRASTRUCTURE_ERROR",
+  "exit_code": 1,
+  "reported_tests": 22,
+  "reported_errors": 44,
+  "representative_error": "PermissionError [WinError 5] creating lab under C:/Users/cloud_hsu/AppData/Local/Temp/tmp... and cleanup through CLOUD_~1 alias",
+  "execution_scope": "setUp/cleanup could not write OS temp; these are not 44 product defects",
+  "tool_chunk_id": "9e75e6",
+  "full_stderr": "NOT_CAPTURED: original exec response was truncated (20726 tokens). Representative diagnostic and test count retained here.",
+  "resolution": "Use a task-specific writable directory under workspace runtime for this standard unittest child process only; no test logic changes."
+}

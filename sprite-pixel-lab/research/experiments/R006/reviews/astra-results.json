@@ -1,0 +1,28 @@
+{
+  "id": "PIXEL-R006",
+  "reviewer": "Astra",
+  "verdict": "RETAIN_BOTH_SAMPLING_EXAMPLES",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "本輪兩種取樣作者尚未驗收"
+  },
+  "source_B_sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+  "output_sha256": {
+    "BOX": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+    "NEAREST": "be02156e95cc551a751bb22afc35e89b43ae1423080f4ceb8fe0fc840be45fa0"
+  },
+  "views": "B 原參照、兩種取樣各自的 128×128 淺底與深底 1 倍、4 倍。",
+  "visible_comparison": {
+    "BOX": "1 倍下頭髮到臉、肩甲到袖、手腕到劍柄的色帶較連續。衣襬及靴筒仍分得開，眼口深淺和金屬切面較柔，暗底上的外沿偏弱。",
+    "NEAREST": "腰扣、衣襬滾邊、眼線與護手的明暗分界較硬，1 倍下衣裝線條較醒目。4 倍淺底可見髮梢、肩甲邊及護手旁的單點與不均勻階梯；有些輪廓比 BOX 零碎，尤其畫面右側空手的指緣。",
+    "shared": "兩張均可追到畫面左肩、袖、護腕至握柄，護手下方可辨長刃；另一手垂下且手邊沒有劍。兩靴都完整，暗底讓深靴的外緣較難辨。"
+  },
+  "unknown": [
+    "掌指包柄的前後接觸、空手逐指拓撲、目光與承重，均無足夠 1 倍證據。",
+    "眼窗的藍色占優像素 2→4 僅反映色彩。來源的邏輯網格與其他動作的結果未知。"
+  ],
+  "independent_pixel_check": "讀原 B、P1 色盤及原座標，記憶體各自以 BOX、NEAREST 重算，兩項全畫布 RGBA 皆與對應 final.png 相符。",
+  "metadata_clarification": "amendments/PLACEMENT-20261215-A01.json 記錄實際原點 [44,16]、大小 [39,100]、及各組取樣器。舊 NEAREST receipt 內 transform.resampling=BOX 為繼承欄位。",
+  "decision": "兩種結果可作同一來源的取捨對照。臉與輪廓連續優先時 BOX 有優點，局部服飾反差則可對讀 NEAREST；兩組保留供作者選。",
+  "new_image_model_calls": 0
+}

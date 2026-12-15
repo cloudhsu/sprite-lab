@@ -1,0 +1,50 @@
+{
+  "id": "PIXEL-R006",
+  "date": "2026-12-15",
+  "status": "FROZEN_BEFORE_PROCESSING",
+  "hypothesis": "Nearest sampling may preserve B pixel-style color clusters differently than area averaging.",
+  "inputs": [
+    {
+      "path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+      "sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R005/B/P1/palette.json",
+      "sha256": "d4064fe428771c337802c0774eddfba4500ed60698e87b9af9dffa9fe931e4e1"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R004/processed/B/conversion.json",
+      "sha256": "9897cfaf225a6fab9c15d78b1a4662d0268e42891f5723ade9ef5cadc2bcd15e"
+    }
+  ],
+  "fixed": [
+    "B raw hash",
+    "same source bbox/39x100 fit/translation[44,16]/128x128 canvas",
+    "same R005 B P1 32-entry palette and fixed palette remapping",
+    "alpha threshold128, no dither, no local edits"
+  ],
+  "variable": "resampler only: BOX versus NEAREST; no phase shift or registration search",
+  "budget": {
+    "new_image_calls": 0,
+    "methods": 2,
+    "runs_per_method": 1,
+    "repair_revisions": 0
+  },
+  "criteria": [
+    "baseline BOX pixel-replay equals R005 B P1",
+    "native view face/material/silhouette/weapon continuity",
+    "binary alpha/max32 colors/canvas and source bytes",
+    "record all checker flags"
+  ],
+  "stops": [
+    "no manual phase alignment or per-component scaling",
+    "no mask/retouch to hide bad sampling",
+    "no animation expansion"
+  ],
+  "limits": "One B source; nearest is sampling, not logical-grid reconstruction or AI redraw. Source logical grid UNKNOWN.",
+  "tool_sha256": "d983cda50a9b570f928962c486da7edf16cbce5956cb2d18bdf21ff53125708e",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  }
+}
