@@ -16,7 +16,7 @@
 <h2>流程與目前範圍</h2><div class="steps"><div class="step">1 來源／骨架投影</div><div class="step">2 共同提示詞／Astra 預審</div><div class="step">3 原 Luna 各一次</div><div class="step">4 原生檢查／AI 覆核</div><div class="step">5 結果、限制與日誌</div></div>
 <div class="scroll"><table><thead><tr><th>項目</th><th>目前紀錄</th></tr></thead><tbody id="summary"></tbody></table></div>
 <p>全部原圖使用同一完整畫布，不逐格置中、縮放。綠線是固定根點高度基準，斜向踩步的雙腳不必同高；它不是碰撞地形。底稿、地線只供診斷，原圖下載不含這些標記。來源中的 Rwrist 是握點代理，護腕口另看；看不清的握點、掌向或遮住部位維持未知。每組一張不能證明一般成功率；A、B 也不是 layer 與 pose 的同期方法比較。</p>
-<footer>此頁投影 catalog.json、qa-findings.json、action-production.json 與各輪真實檔案。程式通過、AI 意見與使用者美術接受分開。Layer 研究仍暫緩。</footer>
+<footer>此頁投影 catalog.json、qa-findings.json、action-production.json、model-comparison.json 與各輪真實檔案。程式通過、AI 意見與使用者美術接受分開。Layer 研究仍暫緩。</footer>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const artURL=f=>f.raw+(f.sha256?'?sha='+f.sha256:'');
@@ -104,4 +104,4 @@ Promise.all(['catalog.json','qa-findings.json','../action-production.json','gene
 $('refresh-generation-timing').onclick=async()=>{try{const r=await fetch('generation-metrics.json',{cache:'no-store'});if(!r.ok)throw Error(r.status);renderGenerationTiming(await r.json());}catch(e){$('generation-timing-title').textContent='統計刷新失敗，顯示前次快照：'+e;}};
 $('action').onchange=()=>selectAction($('action').value,null,$('direction').value,$('frame').value);
 $('version').onchange=()=>selectVersion($('direction').value,$('frame').value);$('direction').onchange=()=>selectDirection($('frame').value);$('frame').onchange=()=>{stop();render();};for(const id of ['arm','background','bones','ground','inspection','reference-view'])$(id).onchange=()=>{if(data&&version())render();};$('play').onclick=play;$('stop').onclick=()=>{stop();$('play-state').textContent='已手動停止';};
-</script></body></html>
+</script><script src="model-comparison.js"></script></body></html>

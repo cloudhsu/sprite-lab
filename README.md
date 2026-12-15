@@ -34,3 +34,5 @@
 在 `sprite-pose-lab` 內執行 `python serve_viewer.py`，開啟 <http://127.0.0.1:8767/viewer/> 切換動作、版本、八方向、原生格、來源圖集、底稿與動畫，亦可查看實際產圖次數與工具耗時。P 系列日誌使用自己的同一份閱讀頁。layer 研究目前依使用者要求暫緩，入口的後續規劃保留。
 
 本倉庫保存正式實驗資料與日誌；瀏覽器快取、執行中的 PID／連線狀態與 Python 快取不納管。歷史記錄內的舊絕對路徑保留為當時的事實，未批次取代。封存與技術檢查通過不代表角色美術或整段動畫已獲使用者驗收。
+
+2026-12-15：[GPT 2.6 兩難格十二候選結果](sprite-pose-lab/research/experiments/R040/RESULTS.md) · [Pixel art／2D 遊戲工具調查（doc）](doc/pixel-art-tools/README.md)。兩者分開記錄：R040 有實際回圖，工具調查尚未測新服務。

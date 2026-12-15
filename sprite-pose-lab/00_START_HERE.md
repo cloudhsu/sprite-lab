@@ -41,3 +41,7 @@ ATLAS-V001已有8向逐格／745ms連播，含已標示失敗；ATLAS-V002只將
 ## 全動作八向入口（2026-12-02規劃時快照）
 
 [八動作八方向擴展計畫](ACTION_EXPANSION_PLAN.md)當時列64段覆蓋表：atk01八向已有可播診斷，其餘56段未製作。同一viewer可選動作，未製作不放佔位圖。作者對R011整體大致肯定；具體逐格接受未指定。先準備NW atk02／03接段、並行idle錨點，此段描述當時尚未產圖的狀態；目前以本文上方最新入口及action-production.json為準。
+
+## 2026-12-15 R040：GPT 2.6 固定難格模型比較
+
+原 Luna 完成 Sunburst／Flare 各六張1024透明原圖；同SE/F05與W/F01各三次，原Astra匿名覆核後揭盲。Sunburst在本兩案較近導引，Flare本批CLI較快；空手／關節／握持未知與視角缺陷保留，作者尚未驗收。這是12張單格重複候選，沒有增加動畫槽位。[同一網頁比較](http://127.0.0.1:8767/viewer/?models=R040&case=W-F01) · [結果與分母](research/experiments/R040/RESULTS.md) · [執行續記](research/experiments/R040/WORKFLOW-A02.md) · [P018草稿](devlogs/index.html)。舊R040 status.json與WORKFLOW描述授權前狀態，現況依outcome-A02.json及續記；凍結原件不回寫。

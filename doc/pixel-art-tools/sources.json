@@ -1,0 +1,662 @@
+{
+  "document_id": "SPRITE-PIXEL-TOOLS-001",
+  "schema": "sprite-tool-survey-sources-1",
+  "version": "1.0",
+  "checked_date": "2026-12-15",
+  "timezone": "Asia/Taipei",
+  "scope": "User-requested external tool/model reference only; not adoption or experiment results",
+  "local_actions": {
+    "paid_calls": 0,
+    "generations": 0,
+    "credentials_read": false,
+    "installs": 0,
+    "logins": 0,
+    "git_mutations": 0
+  },
+  "candidate_count": 8,
+  "candidates": [
+    {
+      "id": "pixellab",
+      "category": "CLOUD_AI_SERVICE_WITH_PYTHON_SDK",
+      "name_is_user_intent": "UNCONFIRMED_CANDIDATE",
+      "model_selection": "PixFlux/BitForge method families; exact backend snapshot UNKNOWN",
+      "python_sdk": "OFFICIAL_DOCUMENTED_NOT_INSTALLED",
+      "api": "OFFICIAL_PUBLISHED_NOT_CALLED",
+      "eight_directions": "PRO_UI_DOCUMENTED_API_EQUIVALENCE_UNCONFIRMED",
+      "skeleton_animation": "OFFICIAL_DOCUMENTED_NOT_TESTED",
+      "transparent_output": "8-direction Pro UI option documented",
+      "amodal_layer_decomposition": "UNKNOWN_NOT_ESTABLISHED",
+      "commercial_use": "FAQ says yes; do not train new models with generated images",
+      "software_sdk_license": "UNKNOWN_NOT_CONFIRMED",
+      "pricing_usd": "UNKNOWN_CURRENT_DYNAMIC_PRICE_NOT_OBSERVED",
+      "source_ids": [
+        "PL-SDK",
+        "PL-SDK-VERSION",
+        "PL-ACCESS",
+        "PL-8DIR",
+        "PL-SKELETON",
+        "PL-FAQ",
+        "PL-HOME",
+        "PL-API-V1",
+        "PL-API-V2"
+      ]
+    },
+    {
+      "id": "retrodiffusion",
+      "category": "CLOUD_PIXEL_ART_MODEL_SERVICE",
+      "model_selection": "Named model families and prompt_style selector; exact backend snapshot UNKNOWN",
+      "python_sdk": "Official Python REST examples; dedicated SDK not required",
+      "api": "REST_V2_DOCUMENTED_NOT_CALLED",
+      "eight_directions": "view rotation styles documented; full action in every direction NOT_ESTABLISHED",
+      "animation": "GIF or spritesheet documented",
+      "transparent_output": "remove_bg per style documented",
+      "amodal_layer_decomposition": "UNKNOWN_NOT_ESTABLISHED",
+      "commercial_use": "Supplier FAQ permits personal and commercial output use",
+      "pricing_usd": {
+        "rd_lite_per_image": 0.05,
+        "rd_core_per_image": 0.1,
+        "rd_pro_per_image": 0.18,
+        "new_account_trial": 0.5,
+        "legacy_8_dir_rotation_per_request": 0.25,
+        "before_use": "check_cost authoritative; current account balance UNKNOWN"
+      },
+      "source_ids": [
+        "RD-API",
+        "RD-EXAMPLES",
+        "RD-HOME"
+      ]
+    },
+    {
+      "id": "ludo",
+      "category": "MULTIMODAL_GAME_ASSET_SERVICE",
+      "model_selection": "Hydra/Ignis/Ignis Pixel user-facing labels; exact backing checkpoint UNKNOWN",
+      "python_sdk": "UNKNOWN_OFFICIAL_SDK_NOT_CONFIRMED",
+      "api": "REST_DOCUMENTED_PRO_OR_STUDIO_NOT_CALLED",
+      "eight_directions": "3D-model render pipeline documented separately from sprite animation",
+      "animation": "Image/keyframe/motion-reference spritesheets documented",
+      "transparent_output": "Alpha export documented for sprite VFX; check selected mode",
+      "amodal_layer_decomposition": "Service lists layer decomposition; exact API/model contract NOT_INSPECTED",
+      "commercial_use": "Official FAQ says all plans; plan/API scope separate",
+      "pricing_usd": {
+        "pro_per_month": 50,
+        "pro_credits": 1000,
+        "studio_per_month": 350,
+        "studio_credits": 10000,
+        "web_free_trial": "Does not provide API/MCP/CLI access"
+      },
+      "source_ids": [
+        "LUDO-API",
+        "LUDO-DEVELOPER",
+        "LUDO-SPRITE",
+        "LUDO-DIRECTION",
+        "LUDO-FAQ",
+        "LUDO-TERMS"
+      ]
+    },
+    {
+      "id": "scenario",
+      "category": "MULTI_MODEL_AND_CUSTOM_STYLE_PLATFORM",
+      "model_selection": "By platform model/workflow; exact tested model NONE",
+      "python_sdk": "UNKNOWN_OFFICIAL_SDK_NOT_CONFIRMED; inspected SDK is TypeScript",
+      "api": "REST_DOCUMENTED_ELIGIBLE_PLANS_NOT_CALLED",
+      "eight_directions": "UNKNOWN_DEDICATED_CONTRACT_NOT_FOUND",
+      "animation": "Platform supports video/sprite assets; per-model contract required",
+      "transparent_output": "PER_MODEL_NOT_ESTABLISHED",
+      "amodal_layer_decomposition": "UNKNOWN_NOT_ESTABLISHED",
+      "commercial_use": "Pricing FAQ restricts free output to personal/evaluation; Terms 3.1 links plan restrictions, 4.3 general asset grant and 7.4 plan-scoped API use; not a legal adjudication",
+      "pricing_usd": {
+        "starter_per_month": 15,
+        "starter_credits": 1500,
+        "pro_per_month": 45,
+        "pro_credits": 5000,
+        "free_daily_credits": 50,
+        "card_required_for_free": true,
+        "free_api_eligibility": "UNKNOWN"
+      },
+      "source_ids": [
+        "SC-API",
+        "SC-SDK",
+        "SC-PRICE",
+        "SC-TERMS"
+      ]
+    },
+    {
+      "id": "layer",
+      "category": "MULTI_PROVIDER_GAME_ART_PLATFORM",
+      "model_selection": "Per-model choice; exact tested model NONE",
+      "python_sdk": "UNKNOWN_OFFICIAL_SDK_NOT_CONFIRMED; inspected SDK is JS/TS",
+      "api": "REST_DOCUMENTED_NOT_CALLED",
+      "eight_directions": "PER_MODEL_NOT_ESTABLISHED",
+      "animation": "Video/export/workflow capabilities; per-model contract required",
+      "transparent_output": "Per-model generation or separate removal/export operation",
+      "amodal_layer_decomposition": "PSD layer export documented; does not establish complete hidden body parts",
+      "commercial_use": "Platform and chosen model terms apply",
+      "benchmarking_status": "PRIOR_WRITTEN_APPROVAL_REQUIREMENT_IN_TERMS_7_8_IV; research selection deferred",
+      "pricing_usd": "Creative Units per model; current free balance and fixed monthly price UNKNOWN",
+      "source_ids": [
+        "LY-API",
+        "LY-EXPORT",
+        "LY-PRICE",
+        "LY-TERMS",
+        "LY-COMMERCIAL"
+      ]
+    },
+    {
+      "id": "pyxel",
+      "category": "PYTHON_GAME_ENGINE_NOT_AI",
+      "api": "LOCAL_PYTHON_ENGINE",
+      "generation_model": false,
+      "local_validation": "NOT_RUN_THIS_SURVEY",
+      "price": "FREE_SOFTWARE",
+      "software_license": "MIT",
+      "source_ids": [
+        "PYXEL",
+        "PYXEL-LICENSE"
+      ]
+    },
+    {
+      "id": "pillow",
+      "category": "PYTHON_RASTER_LIBRARY_NOT_AI",
+      "api": "LOCAL_PYTHON_LIBRARY",
+      "generation_model": false,
+      "local_validation": "NO_NEW_RUN_THIS_SURVEY; existing project pipeline uses Pillow",
+      "price": "FREE_SOFTWARE",
+      "software_license": "MIT-CMU",
+      "source_ids": [
+        "PILLOW",
+        "PILLOW-LICENSE"
+      ]
+    },
+    {
+      "id": "pixelorama",
+      "category": "PIXEL_EDITOR_NOT_PYTHON_AI_MODEL",
+      "api": "EDITOR_AND_EXPORT_CLI_DOCUMENTED",
+      "generation_model": false,
+      "local_validation": "NOT_RUN_THIS_SURVEY",
+      "price": "FREE_OPEN_SOURCE_DISTRIBUTION; store distribution price not surveyed",
+      "software_license": "MIT",
+      "source_ids": [
+        "PIXELORAMA",
+        "PIXELORAMA-LICENSE"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "PL-SDK",
+      "title": "PixelLab Python SDK",
+      "url": "https://github.com/pixellab-code/pixellab-python",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "README: Features, Installation, Usage, Support",
+      "claims_supported": [
+        "Official Python SDK exists; PixFlux/BitForge, skeleton/text animation, inpainting and rotation listed",
+        "README points to v1 developer docs"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "PL-SDK-VERSION",
+      "title": "PixelLab SDK project metadata",
+      "url": "https://github.com/pixellab-code/pixellab-python/blob/master/pyproject.toml",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "[tool.poetry] / dependencies",
+      "claims_supported": [
+        "Repository declares 1.0.8 and Python ^3.8; not proof of current PyPI version"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "PL-ACCESS",
+      "title": "Ways to use PixelLab",
+      "url": "https://www.pixellab.ai/docs/ways-to-use-pixellab",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Overview; Characters; API Access",
+      "claims_supported": [
+        "UI sprite sheets/frames and Python SDK are separately documented"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "PL-8DIR",
+      "title": "Create 8-directional sprite (Pro)",
+      "url": "https://www.pixellab.ai/docs/tools/create-8-rotations-pro",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "How It Works; Options; Limitations",
+      "claims_supported": [
+        "Eight views in 3x3 grid; alpha default on; per-frame maximum 168 square; requires Tier 1",
+        "Page explicitly lists Creator/editor availability; Python/API equivalence not established"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "PL-SKELETON",
+      "title": "Animate with skeleton",
+      "url": "https://www.pixellab.ai/docs/tools/animate-with-skeleton",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Skeleton setup; Generate; Limitations",
+      "claims_supported": [
+        "Fixed canvas sizes 16/32/64/128/256; freeze/generate/inpaint workflow; requires Tier 1"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "PL-FAQ",
+      "title": "PixelLab FAQ",
+      "url": "https://www.pixellab.ai/docs/faq",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "General: generated images commercially",
+      "claims_supported": [
+        "FAQ permits commercial images and asks not to train new models with them"
+      ],
+      "retrieval_status": "READABLE_UPDATE_DATE_NOT_STATED",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "PL-HOME",
+      "title": "PixelLab homepage",
+      "url": "https://www.pixellab.ai/",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Free trial; v2 code example; subscription area",
+      "claims_supported": [
+        "Free trial without credit card; v2 route example; subscription plans are dynamically loaded"
+      ],
+      "retrieval_status": "READABLE_PRICE_AMOUNT_NOT_OBSERVED",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "PL-API-V1",
+      "title": "PixelLab API v1 docs",
+      "url": "https://api.pixellab.ai/v1/docs",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Dynamic API documentation",
+      "claims_supported": [],
+      "retrieval_status": "NO_READABLE_BODY",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "PL-API-V2",
+      "title": "PixelLab API v2 docs",
+      "url": "https://api.pixellab.ai/v2/docs",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Dynamic API documentation",
+      "claims_supported": [],
+      "retrieval_status": "NO_READABLE_BODY",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "RD-API",
+      "title": "Retro Diffusion API reference",
+      "url": "https://retrodiffusion.ai/app/guide/api",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Overview; Images In; Animations; Pricing; public style catalog",
+      "claims_supported": [
+        "REST v2 and shared balance",
+        "Per-style reference/background/size limits; GIF or PNG sheet",
+        "8_dir_rotation and advanced rotate are view generation, not a full action in every direction"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "RD-EXAMPLES",
+      "title": "Retro Diffusion official API examples",
+      "url": "https://github.com/Retro-Diffusion/api-examples",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "README: Pricing and examples",
+      "claims_supported": [
+        "Official Python examples; check_cost; named style cost table"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "RD-HOME",
+      "title": "Retro Diffusion official homepage",
+      "url": "https://retrodiffusion.ai/",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "FAQ: cost, free trial, commercial games",
+      "claims_supported": [
+        "Lite/Core/Pro USD per image; new-account trial balance; commercial FAQ"
+      ],
+      "retrieval_status": "READABLE_UPDATE_DATE_NOT_STATED",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "LUDO-API",
+      "title": "Ludo REST API",
+      "url": "https://ludo.ai/developers/api",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Setup in 3 steps",
+      "claims_supported": [
+        "API accessible on Pro and Studio; HTTP endpoint published"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "LUDO-DEVELOPER",
+      "title": "Ludo developer plans and costs",
+      "url": "https://ludo.ai/developers",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Plans and credits; FAQ",
+      "claims_supported": [
+        "Pro 50 USD/month/1000 credits; Studio 350 USD/month/10000 credits",
+        "Free trial/Indie are web only; API draws credits even with unlimited web features"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "LUDO-SPRITE",
+      "title": "Ludo Sprite Generator",
+      "url": "https://ludo.ai/docs/sprite-generator",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Guides; Choosing a Model; Keyframe Animation; New Direction",
+      "claims_supported": [
+        "Hydra/Ignis/Ignis Pixel user-facing model labels",
+        "Reference, three keyframes, motion transfer and spritesheet guides exist"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "LUDO-DIRECTION",
+      "title": "Ludo Directional Sprites",
+      "url": "https://ludo.ai/docs/directional-sprites",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Steps 1-4; Using Directional Sprites from the API and MCP",
+      "claims_supported": [
+        "Up to eight views rendered from one 3D model; accessories/rigging are a separate method"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "LUDO-FAQ",
+      "title": "Ludo game asset generation FAQ",
+      "url": "https://ludo.ai/docs/game-asset-generation",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Commercial use; credits",
+      "claims_supported": [
+        "Official FAQ describes output license for personal/commercial use on every plan"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "LUDO-TERMS",
+      "title": "Jet Play Terms of Service and EULA",
+      "url": "https://ludo.ai/documents/Jet%20Play%20Terms%20of%20Service%20and%20EULA%20%284%20Nov%202026%29.pdf",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "4 Nov 2026; Outputs grant",
+      "claims_supported": [
+        "Official terms define output assets and commercial exploitation grant"
+      ],
+      "retrieval_status": "SEARCH_EXCERPT_ONLY",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "SC-API",
+      "title": "Scenario API",
+      "url": "https://docs.scenario.com/",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Welcome / API reference",
+      "claims_supported": [
+        "Public REST API and models/workflows integration"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "SC-SDK",
+      "title": "Scenario SDK Helpers",
+      "url": "https://docs.scenario.com/sdk-helpers",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Introduction; Installation",
+      "claims_supported": [
+        "Inspected official SDK helper docs are TypeScript; Python SDK not confirmed"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "SC-PRICE",
+      "title": "Scenario pricing",
+      "url": "https://www.scenario.com/pricing",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Monthly cards; Free tier; Outputs and licensing",
+      "claims_supported": [
+        "Starter/Pro current monthly plans; free 50 daily credits with card",
+        "Pricing FAQ describes paid commercial rights and free personal/evaluation restriction"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "SC-TERMS",
+      "title": "Scenario Terms and Conditions",
+      "url": "https://www.scenario.com/terms-and-conditions",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "2026-07-16 v2.1.1; sections 3.1, 4.3, 7.1, 7.4",
+      "claims_supported": [
+        "Free-tier plan restrictions refer to pricing; generated-asset grant and API commercial use within plan scope",
+        "API access is for eligible plans"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "LY-API",
+      "title": "Layer API documentation",
+      "url": "https://layer.ai/docs",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Key concepts; Start building",
+      "claims_supported": [
+        "REST API, JS/TS SDK; capabilities and cost vary by model"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "LY-EXPORT",
+      "title": "Layer download/export",
+      "url": "https://help.layer.ai/articles/6488399938-download-and-export-assets",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "2026-11-03; Download as / PSD explode layers",
+      "claims_supported": [
+        "Editor exports PSD and video PNG sequences; not evidence of all underlying models producing amodal body layers"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "LY-PRICE",
+      "title": "Layer pricing",
+      "url": "https://layer.ai/pricing",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Dynamic calculator; Creative Unit model rate table",
+      "claims_supported": [
+        "Costs vary by model and units; zero-usage calculator is not a free-quota promise"
+      ],
+      "retrieval_status": "READABLE_FREE_ALLOWANCE_NOT_CONFIRMED",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "LY-TERMS",
+      "title": "Layer Terms of Service",
+      "url": "https://layer.ai/terms-of-service",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "2026-10-08; sections 2.1, 7.2, 7.8(iv)",
+      "claims_supported": [
+        "Lawful personal/commercial use; model-specific conditions",
+        "Benchmarking platform requires express prior written approval per listed clause"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "LY-COMMERCIAL",
+      "title": "Layer commercial use and ownership",
+      "url": "https://help.layer.ai/articles/3357964685-commercial-use-and-ownership",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "2026-10-12; Commercial use; Model licences",
+      "claims_supported": [
+        "Supplier summary distinguishes platform ownership from underlying model license"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "PYXEL",
+      "title": "Pyxel official site",
+      "url": "https://kitao.dev/pyxel/",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Introduction",
+      "claims_supported": [
+        "Python retro game engine, not AI generator; free MIT"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "PYXEL-LICENSE",
+      "title": "Pyxel LICENSE",
+      "url": "https://github.com/kitao/pyxel/blob/main/LICENSE",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "MIT License",
+      "claims_supported": [
+        "Permissive software license with notice preservation"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "PILLOW",
+      "title": "Pillow Image module",
+      "url": "https://pillow.readthedocs.io/en/stable/reference/Image.html",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "alpha_composite; image manipulation",
+      "claims_supported": [
+        "Python raster processing functions, not semantic generative model"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "PILLOW-LICENSE",
+      "title": "Pillow About",
+      "url": "https://pillow.readthedocs.io/en/stable/about.html#license",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "License; docs header",
+      "claims_supported": [
+        "MIT-CMU; stable docs header 13.0.0; not project-installed-version evidence"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "PIXELORAMA",
+      "title": "Pixelorama official site",
+      "url": "https://pixelorama.org/",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "Animation; Non-destructive Editing; Game Development",
+      "claims_supported": [
+        "Layers, onion-skin frames, sprite/GIF/video exports and CLI export"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    },
+    {
+      "source_id": "PIXELORAMA-LICENSE",
+      "title": "Pixelorama LICENSE",
+      "url": "https://github.com/Orama-Interactive/Pixelorama/blob/master/LICENSE",
+      "kind": "OFFICIAL_DOCUMENT_OR_PROVIDER_REPOSITORY",
+      "checked_date": "2026-12-15",
+      "section": "MIT License",
+      "claims_supported": [
+        "Open-source software license; separate from PixelLab cloud AI"
+      ],
+      "retrieval_status": "READABLE",
+      "web_content_hash": "NOT_CAPTURED",
+      "local_service_execution": "NOT_RUN"
+    }
+  ],
+  "unresolved": [
+    "User has not named the Python pixel art tool",
+    "PixelLab SDK versus v2/Pro API parity",
+    "PixelLab current primary-source subscription/API price",
+    "Every account entitlement/balance and exact backend snapshot",
+    "Layer platform benchmarking permission applicability"
+  ],
+  "existing_model_authority": "../../image-models/README.md",
+  "original_research_policy": "Keep actual trials in owning Lab/research; doc is a reference view only"
+}

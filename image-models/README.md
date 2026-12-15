@@ -1,13 +1,13 @@
 # 產圖模型資料與存取驗證
 
-文件 ID：SPRITE-IMAGE-MODELS-001｜版本 1.0｜查證日：2026-12-09｜維護：root｜分類：共用模型資料；不是新 Lab 或美術驗收。
+文件 ID：SPRITE-IMAGE-MODELS-001｜版本 1.1｜查證日：2026-12-15｜維護：root｜分類：共用模型資料；不是新 Lab 或美術驗收。
 
 本目錄位於專案根目錄 `D:\Cloud\sprite-lab\image-models`，統一保存模型名稱、呼叫入口、官方能力、價格、使用條件及本專案的實測狀態。模型更新後追加新查證，不把舊模型或未測功能自動當作通過。
 
 | 模型／入口 | 用途與已知差異 | 本專案狀態 |
 | --- | --- | --- |
-| GPT Image 2.6 Sunburst／`gpt-image-2.6-sunburst` | 官方定位為細節品質與編修控制 | **實測回圖成功**：1 張 1024×1024 opaque PNG，整段 12.08 秒；其餘新功能未測 |
-| GPT Image 2.6 Flare／`gpt-image-2.6-flare` | 官方定位為快速生成與互動迭代；token 單價與 Sunburst 相同 | CLI 離線參數檢查通過，尚未實際回圖 |
+| GPT Image 2.6 Sunburst／`gpt-image-2.6-sunburst` | 官方定位為細節品質與編修控制 | R040 實際 6 張 1024 透明參照圖；中位 CLI 22.83 秒，仍有姿勢差異。原 opaque smoke 紀錄保留 |
+| GPT Image 2.6 Flare／`gpt-image-2.6-flare` | 官方定位為快速生成與互動迭代；token 單價與 Sunburst 相同 | R040 實際 6 張 1024 透明參照圖；中位 CLI 11.71 秒，仍有面向／肘方向差異 |
 | Google Nano Banana 3／`gemini-nano-banana-3` | 官方列出原生透明、區域編修、圖層分解等能力 | 官方文件已查證，尚未在本專案執行 Google 產圖 |
 | Codex 內建 `image_gen__imagegen` | 過去 Layer／Pose 使用的路徑，不需本機 API Key | 已有歷史回圖；工具沒有公開可選的底層圖片模型，不冒稱是 2.6 |
 
@@ -28,3 +28,5 @@
 - [OpenAI Images API](https://developers.openai.com/api/reference/resources/images/methods/generate)
 - [Google Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/)
 - [Google Cloud 開發說明](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3)
+
+2026-12-15：[R040 完整執行與限制](../sprite-pose-lab/research/experiments/R040/RESULTS.md)及 [CMP002 跨模型解讀](../comparisons/research/experiments/CMP002/RESULTS-A02.md)。12 回圖、基本格式／尺寸／透明像素通過；首次草稿比較尚無作者驗收、修補成本或完整動畫結論。PixelLab 等其他工具文件見 [doc/pixel-art-tools](../doc/pixel-art-tools/README.md)，仍未實測。

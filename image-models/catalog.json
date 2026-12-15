@@ -1,6 +1,6 @@
 {
   "schema_version": "sprite-image-model-catalog-1",
-  "checked_at_utc": "2026-12-09T09:47:58.478325+00:00",
+  "checked_at_utc": "2026-12-15T03:03:11.633518+00:00",
   "authority": "Official capabilities and prices are documented facts; project success requires the linked actual test result.",
   "models": [
     {
@@ -27,21 +27,22 @@
       ],
       "observed_access": {
         "status": "API_IMAGE_RETURNED",
-        "test_result": "comparisons/research/model-access/API-GPT26-20261209-A01/result.json",
+        "test_result": "sprite-pose-lab/research/experiments/R040/outcome-A02.json",
         "live_feature_passes": [
-          "opaque_png_generation"
+          "reference_conditioned_edit",
+          "transparent_png_1024"
         ],
         "requested_model_accepted": true,
         "provider_returned_model": "UNKNOWN",
-        "last_test_completed_at_utc": "2026-12-09T09:50:21.913977+00:00",
-        "returned_images": 1,
+        "returned_images": 6,
         "image_size": [
           1024,
           1024
         ],
-        "elapsed_wall_seconds": 12.08,
+        "median_cli_wall_seconds": 22.8295,
         "cost_usd": null,
-        "usage_tokens": null
+        "usage_tokens": null,
+        "limits": "Only basic image format/access supported; visible pose deviations and hidden anatomy retained; no owner acceptance."
       },
       "local_cli": {
         "explicit_model_png_dry_run": "PASS",
@@ -49,7 +50,27 @@
         "gif_exposed": false,
         "svg_exposed": false,
         "actual_usage_exported": false
-      }
+      },
+      "previous_observations": [
+        {
+          "status": "API_IMAGE_RETURNED",
+          "test_result": "comparisons/research/model-access/API-GPT26-20261209-A01/result.json",
+          "live_feature_passes": [
+            "opaque_png_generation"
+          ],
+          "requested_model_accepted": true,
+          "provider_returned_model": "UNKNOWN",
+          "last_test_completed_at_utc": "2026-12-09T09:50:21.913977+00:00",
+          "returned_images": 1,
+          "image_size": [
+            1024,
+            1024
+          ],
+          "elapsed_wall_seconds": 12.08,
+          "cost_usd": null,
+          "usage_tokens": null
+        }
+      ]
     },
     {
       "provider": "OpenAI",
@@ -74,9 +95,23 @@
         "svg_preview"
       ],
       "observed_access": {
-        "status": "DRY_RUN_ONLY",
-        "test_result": null,
-        "live_feature_passes": []
+        "status": "API_IMAGE_RETURNED",
+        "test_result": "sprite-pose-lab/research/experiments/R040/outcome-A02.json",
+        "live_feature_passes": [
+          "reference_conditioned_edit",
+          "transparent_png_1024"
+        ],
+        "requested_model_accepted": true,
+        "provider_returned_model": "UNKNOWN",
+        "returned_images": 6,
+        "image_size": [
+          1024,
+          1024
+        ],
+        "median_cli_wall_seconds": 11.711,
+        "cost_usd": null,
+        "usage_tokens": null,
+        "limits": "Only basic image format/access supported; visible pose deviations and hidden anatomy retained; no owner acceptance."
       },
       "local_cli": {
         "explicit_model_png_dry_run": "PASS",
@@ -84,7 +119,14 @@
         "gif_exposed": false,
         "svg_exposed": false,
         "actual_usage_exported": false
-      }
+      },
+      "previous_observations": [
+        {
+          "status": "DRY_RUN_ONLY",
+          "test_result": null,
+          "live_feature_passes": []
+        }
+      ]
     },
     {
       "provider": "Google",

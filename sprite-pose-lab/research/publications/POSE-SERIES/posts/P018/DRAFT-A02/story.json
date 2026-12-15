@@ -1,0 +1,123 @@
+{
+  "lab_id": "pose",
+  "post_id": "P018",
+  "number": 18,
+  "theme": "2D 精靈圖研究｜骨架引導整圖實驗",
+  "title": "肘彎了，方向卻沒跟上",
+  "folder": "P018_肘彎了_方向卻沒跟上",
+  "facebook": "【2D 精靈圖研究｜骨架引導整圖實驗-18】\n肘彎了，方向卻沒跟上\n\n這輪換成 GPT Image 2.6，先試兩個老問題：向前出劍時，持劍手臂能不能跟上底稿；人物朝西時，遠側的持劍手會不會自然被身體遮住。\n\n我請 AI 固定同一角色、同一套參考和提示詞，只換 Sunburst／Flare。每個案例、每個模型各產三次，一共十二張。這些是同一格的重複候選，完整動畫還沒做到這一步。\n\n比較時先藏模型名字，讓 Astra 看圖，再揭開編號。最有意思的是：有些手臂明明畫出了彎肘，肘卻向後張，拳收在腰腹附近。底稿要的是向右前送出握點。只檢查「有沒有彎」，還是會放過錯的動作方向。\n\n朝西的站姿也有類似問題。Flare 兩張把人物轉向右前，武器也露在腿前。這時候先要查面向和遮擋，不能看到近側手拿劍，就直接把問題定成左手持劍。人物已經轉身，左右手的判讀條件也變了。\n\n這輪 Sunburst 的人物占幅和西向視角比較接近導引；Flare 回圖比較快，六次的中位耗時約 11.71 秒，Sunburst 約 22.83 秒。這是這批 CLI 回圖的量測，沒有拿來估實際費用。\n\n十二張的 PNG、尺寸與透明像素檢查都過了，但圖上的問題仍要逐項看。空手也有偏低的情況；我之前接受過自然下垂的空手，所以這次先把導引差異記下來，不用程式或 AI 意見替我決定美術去留。\n\n這兩個難格目前讓 Sunburst 比較適合接著研究，但還有看不清的握持、關節和鞋別，沒有宣稱整個模型已通過。接下來想固定模型，再只改一種導引或身份參考，看看能不能縮小這些偏差。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+  "threads": [
+    "1/3 肘彎了，出劍方向還是可能錯。\n\n這次我請 AI 固定同一角色和兩個難格，比較 GPT Image 2.6 的 Sunburst／Flare。匿名看圖時發現：有些肘向後張，拳收回腰腹，沒有跟著底稿向前送。\n\n你檢查動作時，會只看有沒有彎肘，還是連肘尖和握點一起看？\n\n【2D 精靈圖研究｜骨架引導整圖實驗-18】 · 1/3",
+    "2/3 承上：兩個案例、兩個模型，各重複三次，共十二張，提示詞和參考不隨模型改。這輪 Flare 中位 11.71 秒，Sunburst 22.83 秒；Sunburst 在人物占幅和西向視角較接近導引，空手等差異仍保留。\n\n完整紀錄在 Sprite Lab：https://github.com/cloudhsu/sprite-lab",
+    "3/3 限制也講清楚：這是兩個難格的首次草稿比較，沒有完整動畫、修補迴圈或作者驗收。W 向有人物轉身時，先查面向與遮擋；被遮住的握持還是未知，不能直接判成換手。實際費用也未取得。 #精靈圖"
+  ],
+  "style_reference": {
+    "authority": "USER_SELECTED_MUSE_REWRITE",
+    "source": {
+      "path": "sprite-layer-lab/research/publications/LAYER-SERIES/posts/L026/threads-rewrite-20261214.md",
+      "sha256": "76e8868e0c5ea71f8424050fa8f25ac9283c1767f021920f50cccf4bd2ef599d"
+    },
+    "source_commit": "588e26fe1a4ebcd256c76f6539aa0620d0d349cb",
+    "adopted": "Hook first; method in reply 2; limits and one topic hashtag in reply 3; series number at first-part end."
+  },
+  "sources": [
+    {
+      "path": "sprite-pose-lab/research/experiments/R040/RESULTS.md",
+      "sha256": "1924c15e3c6db4cb0c46d4821f28d33503e3be76b03beef7a239e28486c631f8"
+    },
+    {
+      "path": "sprite-pose-lab/research/experiments/R040/outcome-A02.json",
+      "sha256": "fe431db3ff1982a5609ab22a7524226b3dc07f4b969970ba4d4a058cc382dc1b"
+    },
+    {
+      "path": "sprite-pose-lab/research/experiments/R040/reviews/astra-blind.json",
+      "sha256": "d793752f3091f08c1a75bf6e589954de01854273135706f0dfcd29487a5166ed"
+    },
+    {
+      "path": "sprite-pose-lab/research/experiments/R040/reviews/unblinded-mapping.json",
+      "sha256": "bb8c89c1bb6a68d0915a40107b745f260bf096d34e03b416d8f4be9ed19c7762"
+    },
+    {
+      "path": "comparisons/research/experiments/CMP002/result-A02.json",
+      "sha256": "0b1a0a10af18a68f31e4935842ab2d02f59d76a54c821c87033936520a249562"
+    },
+    {
+      "path": "sprite-pose-lab/research/experiments/R040/AMENDMENT-PRESENTATION-A02.md",
+      "sha256": "4aad59f1e2655af65fad389508876d5fc82146cc8bcfc804ac9cae599d455963"
+    }
+  ],
+  "cards": [
+    {
+      "title": "肘有彎，\n還得看握點送去哪裡",
+      "images": [
+        {
+          "path": "sprite-pose-lab/research/experiments/R040/previews/SE-F05-A03-models-ms.png",
+          "sha256": "11497744a67a1340481255c215873a1976c32932b974159d59c1914244455ae2",
+          "height": 490
+        }
+      ],
+      "body": "同一底稿、同一提示詞，只換模型。\n右肘的方向與握點位置仍要逐項看。\n本輪十二張首次草稿，作者尚未驗收。"
+    },
+    {
+      "title": "先固定要做的動作，\n再問成圖有沒有跟上",
+      "images": [
+        {
+          "path": "sprite-pose-lab/research/experiments/R040/inputs/SE-F05-guide1024.png",
+          "sha256": "0745ab47673d5d0f1b72303a1d78ad917b8c3c43ca698e93f1b148e3d9db64fa",
+          "crop": [
+            350,
+            420,
+            890,
+            880
+          ],
+          "height": 400
+        }
+      ],
+      "body": "實際生成導引的局部展示；沒有改成圖。\n本案的肩、肘、握點要向右前送。\n有彎肘，只回答了其中一件事。"
+    },
+    {
+      "title": "人物已轉身，\n先查面向與遮擋",
+      "images": [
+        {
+          "path": "sprite-pose-lab/research/experiments/R040/previews/W-F01-A02-models-ms.png",
+          "sha256": "75bca1bde074c30c9e9a4c9c1dc79e14a6b8fb947d1537846c87b9afeac3669f",
+          "height": 490
+        }
+      ],
+      "body": "W 案例：左為 Sunburst，右為 Flare。\n右圖轉向右前、武器展露在腿前。\n不能只靠這張，就判成解剖學換手。"
+    },
+    {
+      "title": "畫得快與跟得準，\n各自留下量測",
+      "images": [
+        {
+          "path": "sprite-pose-lab/research/experiments/R040/previews/timing-table-ms.png",
+          "sha256": "73de001de345eed76eaaed7300a1c3a259e7725e741a1ade56da1488c987a44a",
+          "height": 450
+        }
+      ],
+      "body": "兩個案例，各模型各三次。\n這是本輪 CLI 回圖耗時，\n沒有實際用量與費用可換算。"
+    },
+    {
+      "title": "看得見的遮擋，\n與看不見的握持分開",
+      "images": [
+        {
+          "path": "sprite-pose-lab/research/experiments/R040/previews/W-F01-A01-models-ms.png",
+          "sha256": "e2200149752115a40de9a1e508331aa70af2253b4691e8be69d37e8dd2928678",
+          "height": 490
+        }
+      ],
+      "body": "近側空手、部分劍被腿遮住可分別觀察。\n遠側完整指柄接觸仍看不清。\n透明 PNG 和程式通過不替人體蓋章。"
+    },
+    {
+      "title": "十二張候選，\n還沒變成一段動畫",
+      "images": [
+        {
+          "path": "sprite-pose-lab/research/experiments/R040/previews/SE-F05-A01-models-ms.png",
+          "sha256": "56b1a334529139769d61bef858f4140c27089b5eb34df898e56c8d4857005e8e",
+          "height": 420
+        }
+      ],
+      "body": "每個難格只是重複產生三次。\nSunburst 本兩案較接近導引，仍有偏差。\n\n下一輪固定模型，只改一種參考資訊。\n新動作與八方向仍要另外驗。"
+    }
+  ]
+}
