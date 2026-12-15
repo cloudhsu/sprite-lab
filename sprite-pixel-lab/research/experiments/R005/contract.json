@@ -1,0 +1,59 @@
+{
+  "id": "PIXEL-R005",
+  "date": "2026-12-15",
+  "hypothesis": "Two reserved blue palette entries may preserve small iris identity colors lost in global median-cut allocation.",
+  "sources": [
+    {
+      "arm": "A",
+      "path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-ILLUSTRATION-A01/raw.png",
+      "sha256": "409eb24301de9426e159e3e6f3fce9e7646527fb6676197250cd4173899fb465"
+    },
+    {
+      "arm": "B",
+      "path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+      "sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104"
+    }
+  ],
+  "fixed": [
+    "same raw refs, alpha bbox, BOX reduction and static transform as R004",
+    "128x128, threshold128, max32 visible colors, no dither",
+    "same fixed-palette Pillow remapping for P0/P1; no local repaint"
+  ],
+  "variable": "P0 adaptive32 palette versus P1 adaptive30 plus proposed shadow blue [55,90,145] and light blue [115,165,210]",
+  "budget": {
+    "image_model_calls": 0,
+    "candidates": 4,
+    "iterations": 1
+  },
+  "stop": "Keep failures/side effects; no anatomy repair, no animation expansion, no extra palette tuning in this round",
+  "criteria": [
+    "count blue-dominant iris pixels in declared small eye ROIs",
+    "check native appearance for new blue casts on armor/hair/skin",
+    "32 colors/binary alpha/transform equality and pixel replay"
+  ],
+  "eye_rois_inclusive": {
+    "A": [
+      59,
+      35,
+      72,
+      38
+    ],
+    "B": [
+      58,
+      36,
+      71,
+      39
+    ]
+  },
+  "limits": [
+    "Two existing sources, not four independent model samples",
+    "Palette color choices are exploratory, not an accepted art bible",
+    "P0 reuses adaptive32 colors but both P0/P1 explicitly remap; R004 median-cut output is not assumed pixel-identical to P0"
+  ],
+  "tool_sha256": "b7c0ac1eb9cd5f81e92fca616d6a45df3a4ed0aa325b82303c41815d18dcd0f7",
+  "pillow": "12.3.0",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  }
+}

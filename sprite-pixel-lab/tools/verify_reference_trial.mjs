@@ -1,0 +1,41 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {openPage} from '../../sprite-layer-lab/research/publications/DEVLOG-20261126/cdp-page.mjs';
+const evaluate=async(page,fn)=>{const r=await page.call('Runtime.evaluate',{expression:'('+fn.toString()+')()',awaitPromise:true,returnByValue:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value;};
+const path=process.argv[2]||'sprite-pixel-lab/research/experiments/R004/checks/browser.json',report={};
+const page=await openPage('http://127.0.0.1:8769/viewer/?trial='+Date.now()+'#reference-trial');
+try{
+  report.desktop=await evaluate(page,async()=>{
+    const check=(x,m)=>{if(!x)throw Error(m);};
+    for(let i=0;i<100&&!window.referenceTrial;i++)await new Promise(r=>setTimeout(r,50));
+    check(!!window.referenceTrial,'new viewer module loaded');const results=[];
+    for(const stage of ['raw','converted','retouched','protected']){
+      document.getElementById('ref-stage').value=stage;await referenceTrial.render();const canvases=[...document.querySelectorAll('#reference-trial canvas')];
+      check(canvases.length===3,'three comparisons');const sizes=canvases.map(c=>[c.width,c.height]);
+      if(stage==='raw')check(JSON.stringify(sizes)===JSON.stringify([[1024,1536],[1254,1254],[128,128]]),'exact raw sizes');
+      else check(sizes.every(s=>s[0]===128&&s[1]===128),'native128 canvases');
+      results.push({stage,sizes,captions:[...document.querySelectorAll('#reference-trial article>p:first-of-type')].map(p=>p.textContent)});
+    }
+    const urls=referenceTrial.data.arms.flatMap(a=>[a.raw,a.converted,a.retouched,a.protected,...Object.values(a.links||{})]);
+    for(const u of new Set(urls))check((await fetch(u)).ok,'local asset/link exists: '+u);
+    check(document.getElementById('paint-status').textContent.includes('作者否決'),'old Q current rejection status');return {results,links:new Set(urls).size};
+  });
+  await page.call('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
+  report.mobile=await evaluate(page,async()=>{await referenceTrial.render();return {viewport:innerWidth,content:document.documentElement.scrollWidth,canvasWidths:[...document.querySelectorAll('#reference-trial canvas')].map(c=>c.getBoundingClientRect().width)};});
+  assert(report.mobile.canvasWidths.every(w=>w<=354),'mobile canvases fit');
+  assert(report.mobile.content<=report.mobile.viewport+1,'mobile page has no horizontal overflow');
+}finally{await page.close();}
+const reader=await openPage('http://127.0.0.1:8769/devlogs/?trial='+Date.now());
+try{
+  report.devlog=await evaluate(reader,async()=>{
+    const check=(x,m)=>{if(!x)throw Error(m);};const story=stories.find(s=>s.post_id==='X003');check(!!story,'new post indexed');
+    const topic=document.querySelector('.topic[data-number="3"]');check(!!topic,'new post DOM');topic.open=true;
+    const images=[...topic.querySelectorAll('img')];for(const im of images){im.loading='eager';await im.decode();check(im.naturalWidth===1080&&im.naturalHeight===1350,'card dimensions');}check(images.length===6,'six cards');
+    let copied='';Object.defineProperty(navigator,'clipboard',{value:{writeText:async t=>{copied=t;}},configurable:true});
+    for(const key of ['3-fb','3-thread-0','3-thread-1','3-thread-2','3-ig']){topic.querySelector(`[data-copy="${key}"]`).click();await new Promise(r=>setTimeout(r,20));const parts=key.split('-'),expected=parts[1]==='fb'?story.facebook:parts[1]==='ig'?story.instagram:story.threads[Number(parts[2])];check(copied===expected,'exact platform text copy');}
+    const boxes=[...topic.querySelectorAll('input[data-platform]')];check(boxes.length===3&&boxes.every(x=>!x.checked),'three unpublished platforms');
+    document.getElementById('search').value='Q版畫醜';document.getElementById('search').dispatchEvent(new Event('input',{bubbles:true}));
+    check(topic.style.display!=='none'&&!topic.hidden,'search finds X003');return {posts:stories.length,images:images.length,platforms:boxes.map(x=>x.dataset.platform),status:story.status,copyButtons:5};
+  });
+}finally{await reader.close();}
+fs.writeFileSync(path,JSON.stringify(report,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify({viewer:'PASS',stages:4,links:report.desktop.links,devlog:report.devlog,mobile:report.mobile}));

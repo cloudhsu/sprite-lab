@@ -6,7 +6,7 @@
 
 本目錄依使用者更正，整合在既有 `docs/pixel-art-tools/`。既有 GPT／Gemini 共用模型與實測狀態仍以 [image-models](../../image-models/README.md) 為準；此處不複製另一份當前價格表。原始人物實驗依 [Lab registry](../../lab-registry.json) 留在各 Lab/research，技能蒸餾才進根 evidence。
 
-遊戲製作工具見 [GAME_TOOLS.md](GAME_TOOLS.md)；最新免費網頁／API 條件見 [FREE_TRIALS.md](FREE_TRIALS.md)。後者是追加查證，若本文件較早的摘要不同，以其中的官方來源與限制為準；尚未登入驗證任何服務帳號。
+遊戲製作工具見 [GAME_TOOLS.md](GAME_TOOLS.md)；最新免費網頁／API 條件見 [FREE_TRIALS.md](FREE_TRIALS.md)。[AI像素製作流程](AI_PIXEL_WORKFLOWS.md)整理一般2D／像素參照、轉換、局部修繪、原生生成及直接繪圖的差別。這些是追加查證，若本文件較早的摘要不同，以各文件的官方來源與限制為準；尚未登入驗證任何候選服務帳號。
 
 使用者後續明確要研究 **AI搭建並操作像素工具直接繪製**：先同角色正面決定樣式／細緻度，再做四向動作，穩定後八向。主線以 [Pixel Lab實驗定義](../../sprite-pixel-lab/EXPERIMENT_DEFINITION.md) 為準；[紅白機／超任／後期範例](PIXEL_ART_REFERENCES.md) 供選風格。Pyxel已在Lab隔離環境安裝並完成R001原生渲染，與初次調查的未安裝狀態分開；雲端AI候選目前仍未測。
 

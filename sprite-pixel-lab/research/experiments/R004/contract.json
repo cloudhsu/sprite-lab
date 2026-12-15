@@ -1,0 +1,71 @@
+{
+  "id": "PIXEL-R004",
+  "date": "2026-12-15",
+  "status": "FROZEN_BEFORE_GENERATION",
+  "hypothesis": "Pixel-style references may preserve useful clusters better than ordinary illustration when passed through the same pixel-tool conversion and explicit AI-local-patch workflow.",
+  "variable": "Reference rendering instruction: ordinary cel illustration vs pixel art. Actual anatomy/style/pose deviations are outcomes, not controlled guarantees.",
+  "fixed": [
+    "same identity input/hash",
+    "same front standing pose instructions",
+    "same chibi proportions instructions",
+    "same single tool and original Luna session",
+    "same downstream 128x128 conversion recipe"
+  ],
+  "baseline": {
+    "path": "sprite-pixel-lab/research/experiments/R003/A03/final.png",
+    "sha256": "f7e8d40a4cf9c4f272e2227d4e2c35892934c7be10e44e20e235a65fbdfed34f",
+    "owner_review": "REJECTED",
+    "role": "historical aesthetic failure, NOT a causal matched control: body height/proportions differ"
+  },
+  "downstream": {
+    "canvas": [
+      128,
+      128
+    ],
+    "fit_box": [
+      12,
+      16,
+      116,
+      116
+    ],
+    "registration": "one static uniform fit of full alpha>=128 bbox, bottom at y=115, horizontally centered; preserve transform; not a per-frame animation policy",
+    "resampling": "BOX area reduction",
+    "alpha_threshold": 128,
+    "visible_color_budget": 32,
+    "dither": "NONE",
+    "patch_budget": "at most one root AI-authored local edit version per arm, at most 8 operations, retain exact diff and original converted base",
+    "naming": "conversion plus local retouch; NOT independent redraw"
+  },
+  "budget": {
+    "total_image_calls": 2,
+    "per_job": 1,
+    "automatic_retry": 0,
+    "repair_calls": 0
+  },
+  "jobs": [
+    "PIXEL-R004-ILLUSTRATION-A01",
+    "PIXEL-R004-PIXEL-B01"
+  ],
+  "role_session": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "requested_role_model": "gpt-6-luna",
+  "backing_image_model": "UNKNOWN",
+  "criteria": [
+    "front facing and right weapon/empty left",
+    "appealing silhouette/face, recognizable identity",
+    "palette/alpha/canvas and repeatable conversion",
+    "native 1x and integer enlargement",
+    "actual local edit changes tracked, no conversion called redraw"
+  ],
+  "stop": [
+    "hash/destination/hold mismatch: no call",
+    "tool or moderation failure: no retry/prompt change",
+    "anatomy/face failure retained, no direction expansion",
+    "no style or animation acceptance inferred"
+  ],
+  "statistics": "2 references from 2 calls, not 2 successes by default; mechanical result, AI opinion and owner decision separate; n=1 per arm supports exploration only",
+  "timing": "Date.now wall time immediately around awaited image tool call; includes tool queue/network; no backend compute claim; preprocessing and patch replay measured separately",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  }
+}

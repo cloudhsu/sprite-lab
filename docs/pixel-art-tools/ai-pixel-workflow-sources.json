@@ -1,0 +1,410 @@
+{
+  "document_id": "SPRITE-AI-PIXEL-WORKFLOWS-001",
+  "schema": "sprite-ai-pixel-workflow-survey-1",
+  "version": "1.0",
+  "checked_date": "2026-12-15",
+  "timezone": "Asia/Taipei",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "display": "作者尚未驗收"
+  },
+  "scope": "七個官方來源、六類製作流程；支援R004設計/判讀，不宣稱R004或其他Lab尚未執行、不代替其research",
+  "governance_read": [
+    "AGENTS.md",
+    "LAB_GOVERNANCE.md version 1.9",
+    "lab-registry.json"
+  ],
+  "source_count": 7,
+  "workflow_count": 6,
+  "definitions": {
+    "pixel_look": "外觀像pixel art，未保證同一邏輯網格",
+    "declared_logical_grid": "原生畫布/邏輯像素/顯示縮放明確；只是技術規格",
+    "pure_conversion": "重採樣、量化、色盤或網格轉換，不含語意補畫",
+    "redraw": "重新安排輪廓與色群，可能由模型或LLM繪圖指令完成",
+    "mechanical_pass": "不等於美術接受"
+  },
+  "proposed_small_comparison": {
+    "status": "PROPOSAL_NOT_EXECUTED_BY_THIS_SURVEY",
+    "intended_relation": "供root的R004參考；實際契約、呼叫及結果依Lab/research",
+    "control_variable": "參照類型：同角色一般2D vs pixel art",
+    "fixed_factors": [
+      "角色/站姿/視角",
+      "目標畫布/錨點/比例",
+      "轉換實作與參數",
+      "修繪工具/指令/預算",
+      "逐段判準"
+    ],
+    "retained_stages": [
+      "A0一般2D原圖",
+      "B0不處理的pixel參照",
+      "A1/B1相同流程的轉換底稿",
+      "A2/B2各自由底稿修繪後的結果"
+    ],
+    "confounders": [
+      "換參照時同時換角色/姿態",
+      "同時更換生成模型或工具",
+      "只比較最終圖而丟掉轉換底稿",
+      "把pixel參照已被轉換破壞的結果當參照本身無效"
+    ],
+    "recommended_measures": [
+      "轉換耗時",
+      "修繪/呼叫輪數",
+      "工具操作次數",
+      "人工修補時間",
+      "每段新增/改善缺陷",
+      "原生與整數倍預覽",
+      "機械檢查/AI覆核/作者接受分欄"
+    ],
+    "success_claim_limit": "少樣本僅探索，不提供泛化成功率"
+  },
+  "local_actions": {
+    "installs": 0,
+    "credentials_read": 0,
+    "image_generation_calls": 0,
+    "drawing_calls": 0,
+    "provider_api_calls": 0,
+    "tests_executed": 0,
+    "git_mutations": 0,
+    "files_written_only": [
+      "docs/pixel-art-tools/AI_PIXEL_WORKFLOWS.md",
+      "docs/pixel-art-tools/ai-pixel-workflow-sources.json"
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "W-S01-PILLOW",
+      "title": "Pillow Image module",
+      "url": "https://pillow.readthedocs.io/en/stable/reference/Image.html",
+      "sections": [
+        "Image.resize",
+        "Image.quantize"
+      ],
+      "official_claims": [
+        "指定目標大小與重採樣濾鏡",
+        "量化成P模式、指定palette與dither",
+        "RGBA預設量化方法與RGB不同"
+      ],
+      "scope_limits": [
+        "非AI生成器，不提供語意補畫",
+        "stable文件目前顯示13.0.0；本機版本未確認"
+      ],
+      "retrieval": "READABLE_OFFICIAL_DOCUMENTATION",
+      "checked_date": "2026-12-15",
+      "content_hash": "NOT_CAPTURED",
+      "local_execution": "NOT_RUN_BY_THIS_SURVEY"
+    },
+    {
+      "source_id": "W-S02-PYXEL",
+      "title": "Pyxel API Reference",
+      "url": "https://raw.githubusercontent.com/kitao/pyxel/main/docs/api-reference.md",
+      "sections": [
+        "Graphics: pset/line/rect/fill",
+        "Image drawing functions",
+        "Image.load",
+        "Image.save",
+        "init/run"
+      ],
+      "official_claims": [
+        "像素與幾何繪圖API；Image也有相應繪圖函式",
+        "Image.load可按目前色盤映射或替換色盤",
+        "PNG保存與指定畫布、更新/繪圖迴圈"
+      ],
+      "scope_limits": [
+        "不是AI模型",
+        "API文件採main，可變；未pin專案實驗版本",
+        "部分座標接受float；實驗整數約束需另外定義",
+        "API可用不等於LLM畫圖品質已驗證"
+      ],
+      "retrieval": "READABLE_OFFICIAL_REPOSITORY_RAW",
+      "checked_date": "2026-12-15",
+      "content_hash": "NOT_CAPTURED",
+      "local_execution": "NOT_RUN_BY_THIS_SURVEY"
+    },
+    {
+      "source_id": "W-S03-PL-CONVERT",
+      "title": "PixelLab — Image to pixel art",
+      "url": "https://www.pixellab.ai/docs/tools/image-to-pixel-art",
+      "sections": [
+        "Description",
+        "Guidance",
+        "Color",
+        "General",
+        "Limitations"
+      ],
+      "official_claims": [
+        "圖片轉pixel art，有guidance、target palette、去背、seed等選項",
+        "一般縮小四倍；較大requested size可能在背景再resize"
+      ],
+      "scope_limits": [
+        "同頁Tier 1大小描述重複，精確方案上限待確認",
+        "UI工具與API功能等價性未證明",
+        "未確認本帳號可用性"
+      ],
+      "retrieval": "READABLE_OFFICIAL_DOCUMENTATION",
+      "checked_date": "2026-12-15",
+      "content_hash": "NOT_CAPTURED",
+      "local_execution": "NOT_RUN_BY_THIS_SURVEY"
+    },
+    {
+      "source_id": "W-S04-PL-SKELETON",
+      "title": "PixelLab — Animate with skeleton",
+      "url": "https://www.pixellab.ai/docs/tools/animate-with-skeleton",
+      "sections": [
+        "Skeleton setup",
+        "Freeze frames / Custom inpainting",
+        "Recommended workflow",
+        "Limitations"
+      ],
+      "official_claims": [
+        "模板或動畫估骨架後可手動修改",
+        "凍結好幀、對選定部分inpaint再產生",
+        "固定列舉的方形畫布，至少Tier 1"
+      ],
+      "scope_limits": [
+        "骨架/人物品質仍需檢查",
+        "沒有保證左右手/手掌/跨格身份一定正確",
+        "本次未呼叫或測API等價性"
+      ],
+      "retrieval": "READABLE_OFFICIAL_DOCUMENTATION",
+      "checked_date": "2026-12-15",
+      "content_hash": "NOT_CAPTURED",
+      "local_execution": "NOT_RUN_BY_THIS_SURVEY"
+    },
+    {
+      "source_id": "W-S05-RD-HOME",
+      "title": "Retro Diffusion — AI Pixel Art Generator",
+      "url": "https://retrodiffusion.ai/",
+      "sections": [
+        "Real pixel grid",
+        "FAQ: actual pixel art",
+        "Pixel Art Fixer",
+        "Advanced Animations"
+      ],
+      "official_claims": [
+        "供應商宣稱真實像素網格與1x原尺寸下載",
+        "有pixel fixer、生成與動畫工作流"
+      ],
+      "scope_limits": [
+        "產品能力宣稱，非本專案實測",
+        "生成、修圖和純轉換不得混算",
+        "本輪未重新核對價格/領用資格"
+      ],
+      "retrieval": "READABLE_OFFICIAL_PRODUCT_PAGE",
+      "checked_date": "2026-12-15",
+      "content_hash": "NOT_CAPTURED",
+      "local_execution": "NOT_RUN_BY_THIS_SURVEY"
+    },
+    {
+      "source_id": "W-S06-RD-API",
+      "title": "Retro Diffusion API guide",
+      "url": "https://retrodiffusion.ai/app/guide/api",
+      "sections": [
+        "Styles & Discovery",
+        "Images In: img2img & References",
+        "Animations",
+        "Edit Tools API / Inpainting mask rules"
+      ],
+      "official_claims": [
+        "style-specific尺寸、參照欄位與影像輸入",
+        "reference_images內容/風格引導與input_image路徑不同",
+        "局部inpaint有mask/soft_inpaint規則",
+        "rotate為八朝向，其他指定樣式處理動作"
+      ],
+      "scope_limits": [
+        "概述Core img2img例子與default style支持欄位表有input_image不一致，需當次查style與實際驗證",
+        "需帳號/key/額度，本次未用",
+        "原生網格/alpha/角色一致性仍需檢驗",
+        "八朝向不是八方向各一段完整動作"
+      ],
+      "retrieval": "READABLE_OFFICIAL_DOCUMENTATION",
+      "checked_date": "2026-12-15",
+      "content_hash": "NOT_CAPTURED",
+      "local_execution": "NOT_RUN_BY_THIS_SURVEY"
+    },
+    {
+      "source_id": "W-S07-LUDO",
+      "title": "Ludo — How to Make and Animate Pixel Art Sprites with AI",
+      "url": "https://ludo.ai/docs/sprite-generator/pixel-art-sprites",
+      "sections": [
+        "Steps 1–7",
+        "Specs",
+        "Tips",
+        "FAQ: styles, palette, presets"
+      ],
+      "official_claims": [
+        "可用既有pixel起始圖或Convert to Pixel Art",
+        "Free Pixel為pixel look，非strict grid；其他具名樣式不同",
+        "Ignis Pixel、True Size、Pixel Art nearest-neighbor匯出",
+        "Edit Spritesheet重渲整段，宜從原動畫再修改",
+        "生成器無精確palette設定；另可轉換/離線recolor"
+      ],
+      "scope_limits": [
+        "特定motion來源與模型入口有限制，不能對所有模式泛稱相同能力",
+        "放大輸出不會新增細節",
+        "官方工作流程不是本專案動畫成功證據",
+        "本次未使用帳號或重查方案價格"
+      ],
+      "retrieval": "READABLE_OFFICIAL_DOCUMENTATION",
+      "checked_date": "2026-12-15",
+      "content_hash": "NOT_CAPTURED",
+      "local_execution": "NOT_RUN_BY_THIS_SURVEY"
+    }
+  ],
+  "workflows": [
+    {
+      "workflow_id": "W01",
+      "name": "一般2D參照→純轉換",
+      "class": "DETERMINISTIC_CONVERSION_BASELINE",
+      "input": "一般2D圖、alpha與宣告畫布",
+      "operations": [
+        "固定縮放與位置",
+        "色盤映射/量化",
+        "原生及整數倍預覽"
+      ],
+      "semantic_redraw": false,
+      "source_ids": [
+        "W-S01-PILLOW",
+        "W-S02-PYXEL"
+      ],
+      "limitations": [
+        "縮圖或減色不補畫角色",
+        "匯入工具可能再次色盤映射"
+      ],
+      "status": "DOCUMENTED_CAPABILITY_PLUS_PROJECT_PROPOSAL",
+      "local_execution": "NOT_RUN_BY_THIS_SURVEY",
+      "owner_art_acceptance": "NOT_REVIEWED"
+    },
+    {
+      "workflow_id": "W02",
+      "name": "一般2D參照→轉換底稿→AI修繪",
+      "class": "CONVERSION_THEN_REDRAW",
+      "input": "W01底稿與同角色要求",
+      "operations": [
+        "凍結底稿",
+        "依mask或明確繪圖修改重畫",
+        "分別評底稿及修繪結果"
+      ],
+      "semantic_redraw": "必須有生成/像素編輯操作才能列為重畫",
+      "source_ids": [
+        "W-S03-PL-CONVERT",
+        "W-S06-RD-API",
+        "W-S02-PYXEL"
+      ],
+      "limitations": [
+        "模型與API路徑不同",
+        "工具確實修改不代表美術成功"
+      ],
+      "status": "DOCUMENTED_CAPABILITY_PLUS_PROJECT_PROPOSAL",
+      "local_execution": "NOT_RUN_BY_THIS_SURVEY",
+      "owner_art_acceptance": "NOT_REVIEWED"
+    },
+    {
+      "workflow_id": "W03",
+      "name": "pixel art參照→相同轉換/修繪流程",
+      "class": "REFERENCE_TYPE_CONTROL",
+      "input": "同角色的pixel art參照",
+      "operations": [
+        "保留未處理B0",
+        "固定與W01/W02相同管線及預算",
+        "比較既有色群的保留與損失"
+      ],
+      "semantic_redraw": "依所選第二段操作，不由input是否pixel決定",
+      "source_ids": [
+        "W-S01-PILLOW",
+        "W-S07-LUDO",
+        "W-S02-PYXEL"
+      ],
+      "limitations": [
+        "本來正確的pixel art可能被再次轉換損壞",
+        "同時換角色/姿勢不能當單一參照因素"
+      ],
+      "status": "DOCUMENTED_CAPABILITY_PLUS_PROJECT_PROPOSAL",
+      "local_execution": "NOT_RUN_BY_THIS_SURVEY",
+      "owner_art_acceptance": "NOT_REVIEWED"
+    },
+    {
+      "workflow_id": "W04",
+      "name": "專用原生pixel模型",
+      "class": "NATIVE_PIXEL_MODEL_GENERATION",
+      "input": "角色/風格說明及可用參照",
+      "operations": [
+        "綁定style/尺寸/模型可取得資訊",
+        "保留raw",
+        "查網格與角色品質"
+      ],
+      "semantic_redraw": true,
+      "source_ids": [
+        "W-S05-RD-HOME",
+        "W-S06-RD-API"
+      ],
+      "limitations": [
+        "供應商網格宣稱與本地驗證分開",
+        "實際底層模型未取得時記UNKNOWN",
+        "需要合法可用的服務通道與本輪契約"
+      ],
+      "status": "DOCUMENTED_CAPABILITY_PLUS_PROJECT_PROPOSAL",
+      "local_execution": "NOT_RUN_BY_THIS_SURVEY",
+      "owner_art_acceptance": "NOT_REVIEWED"
+    },
+    {
+      "workflow_id": "W05",
+      "name": "LLM直接操作繪圖API",
+      "class": "LLM_AUTHORED_PIXEL_DRAWING",
+      "input": "角色說明/參照與固定原生畫布",
+      "operations": [
+        "LLM編排輪廓/色群",
+        "產出可重現指令或程式",
+        "檢視原生結果後有界修改"
+      ],
+      "semantic_redraw": true,
+      "source_ids": [
+        "W-S02-PYXEL"
+      ],
+      "limitations": [
+        "Pyxel非AI模型",
+        "只有load/blt既有縮圖不算直接重畫",
+        "網格正確不代表圖畫得好",
+        "整數座標/色盤約束由實驗自行綁定"
+      ],
+      "status": "DOCUMENTED_CAPABILITY_PLUS_PROJECT_PROPOSAL",
+      "local_execution": "NOT_RUN_BY_THIS_SURVEY",
+      "owner_art_acceptance": "NOT_REVIEWED"
+    },
+    {
+      "workflow_id": "W06",
+      "name": "姿勢/關鍵幀/動畫控制",
+      "class": "POSE_TEMPORAL_EXTENSION",
+      "input": "已選定造型與骨架/起始幀/動作參照",
+      "operations": [
+        "固定造型與相機",
+        "骨架/凍結幀/關鍵幀控制",
+        "逐格及地面錨點連播驗證",
+        "先四向穩定再八向"
+      ],
+      "semantic_redraw": true,
+      "source_ids": [
+        "W-S04-PL-SKELETON",
+        "W-S07-LUDO",
+        "W-S06-RD-API"
+      ],
+      "limitations": [
+        "來源/模型支援範圍有限",
+        "Tier1骨架資格不等於免費",
+        "八朝向不等於完整動作",
+        "靜態/骨架通過不等於動畫通過"
+      ],
+      "status": "DOCUMENTED_CAPABILITY_PLUS_PROJECT_PROPOSAL",
+      "local_execution": "NOT_RUN_BY_THIS_SURVEY",
+      "owner_art_acceptance": "NOT_REVIEWED"
+    }
+  ],
+  "provenance": {
+    "retrieval": "官方公開文件；未登入、未下載或執行服務工具",
+    "source_content_hash": "NOT_CAPTURED",
+    "runtime_versions": "NOT_CHECKED_BY_THIS_SURVEY",
+    "actual_backing_model": "NOT_OBSERVED_BY_THIS_SURVEY",
+    "complete_snapshots_saved": false,
+    "existing_lab_results_modified": false,
+    "price_survey_expanded": false
+  }
+}

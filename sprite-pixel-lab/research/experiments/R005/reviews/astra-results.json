@@ -1,0 +1,44 @@
+{
+  "round": "PIXEL-R005",
+  "reviewer": "Astra",
+  "status": "PALETTE_COLOR_RETENTION_SUPPORTED_ON_TWO_EXISTING_SOURCES",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  },
+  "scope": "R004 兩張原圖，各以固定色盤重映射 P0（自適應 32 色）及 P1（自適應 30 色加兩個指定藍色）。本輪 0 次生成、0 次局部修繪。已看原生 1 倍與亮暗兩底 4 倍比較。",
+  "observations": {
+    "A": {
+      "source_sha256": "409eb24301de9426e159e3e6f3fce9e7646527fb6676197250cd4173899fb465",
+      "blue_dominant_roi_pixels_P0_P1": [
+        0,
+        3
+      ],
+      "changed_pixels_whole_inside_outside_roi": [
+        299,
+        7,
+        292
+      ],
+      "visual": "P1 在眼線附近多出一小片冷藍，較 P0 接近原圖的顏色。1 倍仍以深眼線為主，嘴與瀏海的分隔沒有因此變清楚。"
+    },
+    "B": {
+      "source_sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+      "blue_dominant_roi_pixels_P0_P1": [
+        1,
+        2
+      ],
+      "changed_pixels_whole_inside_outside_roi": [
+        316,
+        4,
+        312
+      ],
+      "visual": "P0 已有少量眼部藍色，P1 再多一點。4 倍可定位，1 倍兩張的臉讀起來很接近；衣領和靴口仍是較清楚的形狀。"
+    }
+  },
+  "comparison": "兩來源的 P0／P1 分別實際用到 32／31 種可見色，同一來源的 alpha 完全相同。兩底均未見頭髮、皮膚或銀甲出現醒目的新藍斑；眼窗外仍有顏色變動，色盤調整影響全圖。",
+  "limits": [
+    "眼窗的藍色像素數是色差指標，不能認證虹膜形狀、注視方向或表情。",
+    "兩張既有來源各做兩種處理；四個輸出共享來源。結果只支持這兩例的小面積顏色保留，不代表 P1 整體造型優於 P0。R004 與 R005 的轉換成品應分別引用。"
+  ],
+  "next_step": "保留 P0/P1 讓作者以原生 1 倍看臉，再用 4 倍確認顏色位置。若要分辨眼形與眼色的作用，可在作者選定的一張與同一色盤上，另作只改眼形的小對照。"
+}

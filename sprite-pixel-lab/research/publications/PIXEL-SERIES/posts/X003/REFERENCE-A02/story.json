@@ -1,0 +1,140 @@
+{
+  "lab_id": "pixel",
+  "post_id": "X003",
+  "number": 3,
+  "theme": "2D 精靈圖研究｜像素化與遊戲內驗證",
+  "folder": "X003_Q版畫醜之後_先換參照還是工作流",
+  "title": "Q版畫醜之後：先換參照，還是換工作流？",
+  "sources": [
+    {
+      "path": "sprite-pixel-lab/research/experiments/R004/RESULTS.md",
+      "sha256": "2114dab3e7881a376631fcf0976e5cb6194ea568bc7b7510d65b5bf7a6cc25be"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R004/statistics.json",
+      "sha256": "7c18522231f8b04283852eb185b6421c02fc6d3a01ee223a2e86b57774353653"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R004/reviews/astra-results.json",
+      "sha256": "34f5fc14af5a83dfdf438fd0efff861356b8017365747683d6462ebd6d47b55a"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R005/contract.json",
+      "sha256": "1db9384af7e771b125c5157547ef4a00b3643d026761c747108041b037de5992"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R005/metrics.json",
+      "sha256": "fe01857541a46ba87ae600ccd455cb5640b67ba44dd25aa2396dce12518e1809"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R005/RESULTS.md",
+      "sha256": "05c733f2f8fd0f55a74b621d3da8851556b74012d37e24f831dd273e4d457548"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R005/reviews/astra-results.json",
+      "sha256": "da1ed31403bcbc67d8a993b41ead1693f84d88f36990d5af292af92902883f9c"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R003/amendments/OWNER-REVIEW-20261215.json",
+      "sha256": "0a9621453fd46ef29d9fe3ef88d3f0db788c0918d26c848ef3482864a14a6d08"
+    }
+  ],
+  "style_reference": {
+    "authority": "USER_SELECTED_MUSE_REWRITE",
+    "source": {
+      "path": "sprite-layer-lab/devlogs/L026_持劍手與劍柄軸線要分開檢查/threads-rewrite-20261214.md",
+      "sha256": "76e8868e0c5ea71f8424050fa8f25ac9283c1767f021920f50cccf4bd2ef599d"
+    },
+    "source_commit": "0241947e",
+    "adopted": "First-part hook + concrete finding + question; method and repository in reply two; limits and single hashtag in reply three."
+  },
+  "facebook": "【2D 精靈圖研究｜像素化與遊戲內驗證-3】\nQ版畫醜之後：先換參照，還是換工作流？\n\n前一版Q版被直接指出「太醜」。這個回饋很有用：AI雖然能把格點、圖層、重播都做出來，仍然可能畫不好角色。舊圖和當時的檢查全部保留，沒有因為程式過關就把它當成美術完成。\n\n這次先從正面站姿重試。同一個白髮劍士，請同一個產圖角色各做一張參照：A是一般2D插畫，B是像素風格圖。兩張都要求右手持劍、左手空，再送進同一套Python流程。\n\n第一段只做轉換：同樣的128×128透明畫布、BOX縮格、最多32色、無抖色與固定靜態定位。原參照、轉換底稿都留下。第二段才看圖局改：A實改6像素，B實改4像素，指定區域外沒有變。這叫轉換後局部修繪，沒有獨立重畫整個角色。\n\n新參照的人物造型更完整，但縮格後，兩張的藍眼睛都不明顯了。Astra在原尺寸比較，認為B的衣領、下襬和靴口較容易分辨；這只是這對候選的觀察，不代表像素參照一定比較好。\n\n於是再做一輪不花產圖呼叫的色盤對照：自適32色，對照自適30色加兩個保留藍色。A眼區的藍色像素從0增至3，B從1增至2。A的眼色保留較明顯，B在原尺寸差異很小；全圖色盤也連帶改了眼區外的顏色，不能說只有眼睛被修好。\n\n這輪兩次產圖都拿到原圖，沒有重試；工具等待時間分別36.883秒、46.004秒，不是底層模型純計算時間。這兩次工具回傳都沒有提供底層模型名稱，因此記UNKNOWN。一次局改收據遇到路徑錯誤，保留PNG、重播核對再補紀錄，沒重畫或重新產圖；沒存到的精確耗時也沒有補造。\n\n目前能提煉的是：先分清設計參照、像素轉換和真正修繪，才知道哪一步把角色弄壞。兩組各一張，舊Q版76px、新轉換前景100px，比例也不同，不能拿它們宣稱成功率或尺寸優劣。新圖作者尚未驗收，手指被柄遮住的接觸仍看不清，也還沒做四方向動畫。\n\n下一步先選正面造型，再完善角色關鍵色與面部色群，決定是否值得做真正的參照重畫。醜案例不刪，讓後面的改善有起點可以回看。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+  "threads": [
+    "1/3 AI能重播每一個像素，角色還是可能畫得很醜。\n\n前版Q版被否決後，這次改拿兩種參照重試：一般2D插畫，和像素風格圖。造型比較完整了，縮格後，兩張的藍眼睛都不明顯了。\n\n你會先選好看的角色設計，還是先把像素網格與色盤固定？\n\n【2D 精靈圖研究｜像素化與遊戲內驗證-3】 · 1/3",
+    "2/3 承上：同角色正面、同一Python流程，先存原參照，再做128²縮格／量化，最後各自局改。A改6像素，B改4像素，這是局部修繪，沒有整個重畫。\n\n再用原圖做零產圖色盤對照，替藍色留位置。A眼色較看得出來，B在原尺寸差異很小。\n\n完整紀錄在 Sprite Lab：https://github.com/cloudhsu/sprite-lab",
+    "3/3 這次保留醜稿、原圖、轉換、改像素的差異和失敗收據。兩組各一張，還不能宣稱哪條流程成功率高。換色盤也改了眼區外的顏色，少量藍點不等於眼神自然。\n\n新圖作者尚未驗收；先把正面造型與色群做好，再四方向。 #像素美術\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab"
+  ],
+  "instagram": "【2D 精靈圖研究｜像素化與遊戲內驗證-3】\nQ版畫醜之後，先把問題拆開。\n\n一般2D參照／像素參照 → 同一縮格與32色轉換 → 明示局部修繪 → 原尺寸檢查。\n\n兩張新參照有較完整的角色設計，轉換卻損失藍眼色。再測保留兩個藍色色位，A有小幅改善，B差異很小；這還不是完整的像素工作流。\n\n六張看舊失敗稿、兩張參照、轉換底稿、修繪結果、保留色盤，以及下一步。每組n=1，新候選作者尚未驗收，沒有四向動畫。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab\n#像素美術 #PixelArt #遊戲開發",
+  "cards": [
+    {
+      "title": "Q版畫醜之後，先換參照？",
+      "body": "舊稿被作者否決，程式通過也不代表好看。這次用一般2D與像素參照重試；新候選尚未驗收。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R003/A03/final.png",
+          "sha256": "f7e8d40a4cf9c4f272e2227d4e2c35892934c7be10e44e20e235a65fbdfed34f",
+          "height": 384,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "1 先做兩種設計參照",
+      "body": "同身份、正面站姿、同角色各一次：A一般2D，B像素風。這是原圖縮覽，不是128²原生像素稿。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R004/comparisons/raw-pair-preview.png",
+          "sha256": "1221f7f297bcc76531449a3c597b7daf3bcc8e0e06e52c09d4f946422e5445ba",
+          "height": 435
+        }
+      ]
+    },
+    {
+      "title": "2 同樣轉換，五官卻變弱",
+      "body": "同BOX縮格、32色上限、二值透明。兩張都不再有明確藍眼色；轉換不是AI重新畫角色。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R004/comparisons/converted-pair.png",
+          "sha256": "eb14aa7b504d7f5aed35ba36e1dd9d302c8578d2cc464df03fb436de59b50f03",
+          "height": 458,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "3 看圖，再做有界局部修繪",
+      "body": "A四操作實改6像素，B三操作實改4像素；指定區外0變動。改動很小，藍眼色仍沒有補回。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R004/comparisons/retouched-pair.png",
+          "sha256": "2806726fc97f7c7014f566a7f2778dde977a1bb74da14ccb6977deb962807ff1",
+          "height": 458,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "4 留兩個藍色色位，效果有限",
+      "body": "A眼區藍色點0→3；B 1→2。這是全圖色盤對照，眼區外也變色，不能稱只修眼睛。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R004/comparisons/A-palette-comparison.png",
+          "sha256": "c5fd1f40bb45b0fe6f456bb7edfa9746877ad4dd4eec2e477d708024e6bd0e79",
+          "height": 458,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "5 留失敗，也留下一步",
+      "body": "兩次產圖36.883／46.004秒，無重試。下一步先選造型、修色群；兩例不足以決定通用贏家，尚未做四向。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R004/comparisons/protected-pair.png",
+          "sha256": "95343aaff2fa7c692cf4dc49c8e1056275e379857fc0a16c083d6b5213f689b8",
+          "height": 458,
+          "resample": "NEAREST"
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "LOCAL_DRAFT",
+    "known_limits": [
+      "n=1 per reference instruction",
+      "conversion and partial retouch are not complete redraw",
+      "owner rejected historical Q; new candidates NOT_REVIEWED",
+      "no animations"
+    ]
+  }
+}
