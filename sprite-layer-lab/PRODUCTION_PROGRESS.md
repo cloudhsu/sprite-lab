@@ -1,6 +1,6 @@
 # 製作進度與階段紀錄
 
-文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-12-07T06:22:13.538372+00:00
+文件ID：DOC-PROGRESS-VIEW｜狀態：由原始紀錄產生的閱讀視圖｜更新：2026-12-15T02:34:09.126286+00:00
 
 規則：[WORKFLOW_VISIBILITY.md](WORKFLOW_VISIBILITY.md)。原始實際步驟在各輪workflow-events，使用者判斷在原始回饋；本檢視不新增接受。
 
@@ -2260,6 +2260,14 @@
 - F02／frame_review：DONE、REVIEW。三底中央線減弱，殘線兩端與尖角保留，只留局部候選
 - F02／sequence_review：DONE、REVIEW。同F01/F03之間只換F02；三格320ms是診斷，未驗完整攻擊
 - F02／archive：DONE、REVIEW。保留65點袖內帶局部候選；殘線與尖角保留，主八向不改
+
+### atk01／S／R054／實際步驟紀錄
+
+[原始紀錄](research/experiments/R054/workflow-events.jsonl)
+
+- F02／design：DONE、PASS。固定範圍的原生分片順序對照
+- F02／compose：DONE、PASS。固定範圍的原生分片順序對照
+- F02／frame_review：DONE、REVIEW。固定範圍的原生分片順序對照
 
 ### atk01／NW／R009／歷史F05：新增使用者否決，見逐格檢查
 
