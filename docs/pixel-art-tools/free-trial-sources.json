@@ -1,0 +1,393 @@
+{
+  "document_id": "SPRITE-PIXEL-FREE-001",
+  "schema": "sprite-free-trial-survey-1",
+  "version": "1.0",
+  "checked_date": "2026-12-15",
+  "timezone": "Asia/Taipei",
+  "scope": "公開官方免費試用與免費程式生成資格；不是帳號實測、採購決策或法律判定",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "display": "作者尚未驗收"
+  },
+  "local_actions": {
+    "accounts_created": 0,
+    "logins": 0,
+    "trial_claims": 0,
+    "credential_reads": 0,
+    "installs": 0,
+    "generation_calls": 0,
+    "paid_calls": 0,
+    "provider_api_calls_including_estimates": 0,
+    "git_mutations": 0
+  },
+  "status_definitions": {
+    "DOCUMENTED": "官方公開資料明示，未驗證使用者帳號",
+    "DOCUMENTED_CONDITIONAL": "官方資料支持，但有額度、方案或付款條件",
+    "NOT_INCLUDED": "官方明示該免費方案不包含此項",
+    "UNKNOWN": "未找到足夠官方公開依據，或需登入觀測",
+    "NOT_RUN": "本機／帳號實際操作未執行"
+  },
+  "services": [
+    {
+      "service_id": "retro-diffusion",
+      "name": "Retro Diffusion",
+      "applicable_offer": "新帳號一次性 USD balance；與 website-only daily free usage 分開",
+      "manual_free": "DOCUMENTED",
+      "programmatic_free_generation": "DOCUMENTED_CONDITIONAL",
+      "programmatic_basis": "新帳號起始 US$0.50 balance；API 與網站共用帳號 balance。不是無限免費 API，也不是將 daily usage 轉給 API。",
+      "card_requirement": "起始 US$0.50 官方稱 no card needed",
+      "quota": {
+        "amount": 0.5,
+        "unit": "USD balance",
+        "frequency": "new account initial grant",
+        "official_examples": "10 RD Lite images 或 5 RD Core images"
+      },
+      "expiry": {
+        "documented": "官方 pricing 與 guide 稱 balance 不到期；本次沒有實際帳號收據",
+        "actual_account_status": "NOT_RUN"
+      },
+      "separate_daily_free_usage": {
+        "channel": "website only",
+        "api_included": false,
+        "amount": "UNKNOWN",
+        "reset_time": "UNKNOWN",
+        "coexistence_on_specific_account": "UNKNOWN"
+      },
+      "feature_scope": {
+        "sprites": "DOCUMENTED",
+        "advanced_action_animation": "walking / idle / attack 等；一般 US$0.14 per run，應用前 estimate",
+        "eight_direction": "rotate 生成八朝向，US$0.10 per run；不是各方向完整動作",
+        "skeleton_joint_control_free_contract": "UNKNOWN",
+        "selected_style_eligibility_on_new_account": "NOT_RUN"
+      },
+      "suggested_bounded_test": {
+        "status": "PROPOSED_NOT_RUN",
+        "items": [
+          {"style_family": "rd_lite", "quantity": 1, "published_usd": 0.05},
+          {"style": "rd_advanced_animation__rotate", "quantity": 1, "published_usd": 0.1},
+          {"style": "rd_advanced_animation__idle", "quantity": 1, "published_usd": 0.14}
+        ],
+        "published_sum_usd": 0.29,
+        "requirements": "帳號先確認餘額及 key；逐次 check_cost；輸入尺寸與所選 style 相容；不自動儲值；未核價不執行"
+      },
+      "source_ids": ["RD-HOME-FREE", "RD-PRICING-FREE", "RD-GUIDE-BALANCE", "RD-API-FREE"]
+    },
+    {
+      "service_id": "pixellab",
+      "name": "PixelLab",
+      "tool_identity": "具官方 Python SDK 的合理候選；使用者未確認其未具名工具就是 PixelLab",
+      "applicable_offer": "Free trial",
+      "manual_free": "DOCUMENTED_CONDITIONAL",
+      "programmatic_free_generation": "UNKNOWN",
+      "programmatic_basis": "API 與 Python SDK 存在，不足以證明 trial 額度可透過 API 使用",
+      "card_requirement": "首頁：No credit card required",
+      "claim_process": "FAQ 指向試用工具說明影片片尾的 code；本次未申領",
+      "quota": {"amount": "UNKNOWN", "unit": "limited generations", "frequency": "UNKNOWN"},
+      "expiry": {"documented": "UNKNOWN", "actual_account_status": "NOT_RUN"},
+      "feature_scope": {
+        "trial_tools": "只有較容易使用的部分工具；完整清單 UNKNOWN",
+        "animate_with_skeleton": "至少 Tier 1；不能當作 Free trial 包含",
+        "eight_direction_pro": "Requires Tier 1 subscription；Creator / editor extensions；非八方向全動作",
+        "older_rotation_or_text_animation_free": "UNKNOWN",
+        "new_pro_api_sdk_parity": "UNKNOWN"
+      },
+      "source_ids": ["PL-HOME-FREE", "PL-FAQ-FREE", "PL-SKELETON-TIER", "PL-8DIR-TIER", "PL-SDK-ACCESS"]
+    },
+    {
+      "service_id": "ludo",
+      "name": "Ludo.ai",
+      "applicable_offer": "Free Trial",
+      "manual_free": "DOCUMENTED",
+      "programmatic_free_generation": "NOT_INCLUDED",
+      "programmatic_basis": "Free trial / Indie 僅 web；生成用 API / MCP / CLI / Unity 須 Pro 或 Studio",
+      "card_requirement": "試用免卡",
+      "quota": {
+        "amount": 30,
+        "unit": "generation credits",
+        "frequency": "once at sign-up",
+        "seats": 1,
+        "projects": 1,
+        "concurrent_generations": 1
+      },
+      "expiry": {
+        "documented": "UNKNOWN：未將付費訂閱／加購點的期限套用至一次性 trial",
+        "actual_account_status": "NOT_RUN"
+      },
+      "feature_scope": {
+        "sprite_animation_trial": "官方 assets guide 明說可做少量 sprite animations",
+        "three_d_trial": "官方 assets guide 明說可做少量 3D models",
+        "complete_eight_direction_rigged_pipeline_within_trial": "UNKNOWN",
+        "per_model_feature_access": "UNKNOWN",
+        "free_local_toolbox": "離線既有資產處理工具免帳號／credits；不是免費 AI 生成"
+      },
+      "source_ids": ["LUDO-ASSETS-TRIAL", "LUDO-ACCOUNT-TRIAL", "LUDO-DEV-GATE", "LUDO-SPRITE-CAP", "LUDO-DIRECTION-CAP", "LUDO-CLI-TOOLBOX"]
+    },
+    {
+      "service_id": "scenario",
+      "name": "Scenario",
+      "applicable_offer": "Free plan",
+      "manual_free": "DOCUMENTED_CONDITIONAL",
+      "programmatic_free_generation": "NOT_INCLUDED",
+      "programmatic_basis": "Free API key 不工作，API 須 Starter 或以上付費方案",
+      "card_requirement": "詳細 help：註冊可不放卡；管理員領每日免費 CU 前須加入付款方式，不收費；不得重用另一 Free organization 已使用的付款方式",
+      "quota": {
+        "amount": 50,
+        "unit": "CU per organization",
+        "frequency": "daily",
+        "reset_utc": "00:00",
+        "reset_asia_taipei": "08:00",
+        "rollover": false,
+        "seats": 1,
+        "projects": 1,
+        "concurrent_generations": 2
+      },
+      "expiry": {"documented": "當日未用 CU 不累積；Free 計畫本身結束日期 UNKNOWN", "actual_account_status": "NOT_RUN"},
+      "feature_scope": {
+        "all_generation_models_claim": "官方稱 Free 可跑每個生成模型，不等於所有編輯器工具皆免費",
+        "pixelating_background_removal_textures_model_import": "Starter 或以上",
+        "canvas_custom_training": "Pro 或以上",
+        "skeleton_or_eight_direction_action_contract": "UNKNOWN",
+        "commercial_use": "Free 僅 personal / evaluation；升級不追溯舊輸出商用，需付費時重生"
+      },
+      "source_difference": "pricing 首頁簡寫 sign-up 需卡；詳細 help 將免卡註冊與加付款方式領點分開，兩者一併保留",
+      "source_ids": ["SC-PRICE-FREE", "SC-FREE-DETAIL", "SC-API-GATE"]
+    },
+    {
+      "service_id": "layer",
+      "name": "Layer.ai",
+      "applicable_offer": "No subscription / Rewards / discretionary promotions",
+      "manual_free": "UNKNOWN",
+      "programmatic_free_generation": "UNKNOWN",
+      "programmatic_basis": "API 從 workspace CU 消耗；未找到新戶普遍免費 CU 及免費 API 資格的固定公開保證",
+      "card_requirement": "一般註冊 UNKNOWN；achievement units 領取須 workspace 先買過 units",
+      "quota": {"amount": "UNKNOWN", "unit": "CU", "frequency": "promotional / reward specific"},
+      "expiry": {
+        "documented": "Rewards 視窗顯示 claimed units 可用時間，未登入無法觀測；不得套用一次購買 CU 不到期規則",
+        "actual_account_status": "NOT_RUN"
+      },
+      "feature_scope": {
+        "model_dependent_api": "平台支援 image / pose / mask / workflows；不保證每個模型都支援相同輸入",
+        "free_pose_layer_animation_entitlement": "UNKNOWN",
+        "zero_seat_fee": "不等於免費生成額度"
+      },
+      "research_terms": {
+        "scope": "Layer platform Terms of Service，不擴張到所有生成模型",
+        "clause": "7.8(iv)",
+        "observed_requirement": "benchmarking needs express prior written approval",
+        "permission_requested_or_received": false
+      },
+      "source_ids": ["LY-PLANS-FREE", "LY-CU-REWARDS", "LY-REWARDS-DETAIL", "LY-API-BILLING", "LY-TERMS-FREE", "LY-PRICING-ENTRY"]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "RD-HOME-FREE",
+      "url": "https://retrodiffusion.ai/",
+      "title": "AI Pixel Art Generator for Games & Sprites",
+      "section": "FAQ: Can I try it for free? / Do you have an API?; closing start block",
+      "claims_supported": ["新戶 US$0.50、免卡", "API 共用同一帳號 balance", "balance never expires 宣稱"],
+      "retrieval_status": "READABLE_OFFICIAL_PAGE"
+    },
+    {
+      "source_id": "RD-PRICING-FREE",
+      "url": "https://retrodiffusion.ai/pricing",
+      "title": "Pricing: Plans from $10/mo or Pay as You Go",
+      "section": "Pay as you go, or pick a plan; Monthly usage",
+      "claims_supported": ["新帳號 US$0.50、免卡", "balance 不到期", "月 plan usage 與 balance 不同"],
+      "retrieval_status": "READABLE_OFFICIAL_PAGE"
+    },
+    {
+      "source_id": "RD-GUIDE-BALANCE",
+      "url": "https://retrodiffusion.ai/app/guide",
+      "title": "Retro Diffusion User Guide",
+      "section": "Costs & Balance",
+      "claims_supported": ["新戶初始餘額、免卡、不到期之 guide 表述", "10 Lite 或 5 Core 例子"],
+      "retrieval_status": "OFFICIAL_SEARCH_EXTRACT_READABLE; later find request failed; cross-checked homepage/pricing"
+    },
+    {
+      "source_id": "RD-API-FREE",
+      "url": "https://retrodiffusion.ai/app/guide/api",
+      "title": "Pixel Art API & MCP Server Docs",
+      "section": "Overview & Authentication; Advanced animations; Pricing & Budgeting; Plans on the API",
+      "claims_supported": ["同一 prepaid USD balance", "daily free usage 網站限定", "免費 check_cost 不生成", "rotate US$0.10、一般 advanced US$0.14、Lite US$0.05", "rotate 非動作、八朝向", "style-specific input size requirements"],
+      "retrieval_status": "READABLE_OFFICIAL_PAGE"
+    },
+    {
+      "source_id": "PL-HOME-FREE",
+      "url": "https://www.pixellab.ai/",
+      "title": "PixelLab — AI Generator for Pixel Art Game Assets",
+      "section": "Try for free; No credit card required",
+      "entry_url": "https://www.pixellab.ai/signup",
+      "claims_supported": ["免費入口、免卡"],
+      "retrieval_status": "READABLE_OFFICIAL_PAGE; sign-up page viewed without submitting"
+    },
+    {
+      "source_id": "PL-FAQ-FREE",
+      "url": "https://www.pixellab.ai/docs/faq",
+      "title": "Frequently asked questions",
+      "section": "Free trial",
+      "claims_supported": ["code 在說明影片片尾", "有限 generations、部分容易使用工具才納入", "未提供本次可驗證的確切 quota/expiry/API trial entitlement"],
+      "retrieval_status": "READABLE_OFFICIAL_PAGE"
+    },
+    {
+      "source_id": "PL-SKELETON-TIER",
+      "url": "https://www.pixellab.ai/docs/tools/animate-with-skeleton",
+      "title": "Animate with skeleton",
+      "section": "6. Limitations",
+      "claims_supported": ["骨架動畫至少 Tier 1"],
+      "retrieval_status": "READABLE_OFFICIAL_PAGE"
+    },
+    {
+      "source_id": "PL-8DIR-TIER",
+      "url": "https://www.pixellab.ai/docs/tools/create-8-rotations-pro",
+      "title": "Create 8-directional sprite (Pro)",
+      "section": "Limitations; Methods",
+      "claims_supported": ["八方向視圖而非全動作", "Tier 1 subscription", "Creator/editor extensions"],
+      "retrieval_status": "READABLE_OFFICIAL_PAGE"
+    },
+    {
+      "source_id": "PL-SDK-ACCESS",
+      "url": "https://github.com/pixellab-code/pixellab-python",
+      "title": "PixelLab Python SDK",
+      "section": "README / API documentation link",
+      "claims_supported": ["官方 Python SDK 存在，不能單憑存在判定免費 API"],
+      "retrieval_status": "READABLE_OFFICIAL_REPOSITORY_RECHECKED; existence only, no free entitlement inferred"
+    },
+    {
+      "source_id": "LUDO-ASSETS-TRIAL",
+      "url": "https://ludo.ai/docs/game-asset-generation",
+      "title": "Generating Game Assets",
+      "section": "Where do I start with the free trial?; What does each asset type cost?",
+      "claims_supported": ["30 credits 免卡", "可少量 sprite animation / 3D", "trial 不可 API"],
+      "retrieval_status": "READABLE_OFFICIAL_SEARCH_EXTRACT"
+    },
+    {
+      "source_id": "LUDO-ACCOUNT-TRIAL",
+      "url": "https://ludo.ai/docs/account",
+      "title": "User Account and Subscription",
+      "section": "Plans and Prices; What each plan includes; API, MCP and CLI",
+      "claims_supported": ["trial 註冊一次30點、1seat/1project/1concurrency", "API方案門檻", "付費點期限不代表 trial 到期時間"],
+      "retrieval_status": "READABLE_OFFICIAL_PAGE_AND_SEARCH_EXTRACT"
+    },
+    {
+      "source_id": "LUDO-DEV-GATE",
+      "url": "https://ludo.ai/developers",
+      "title": "Developers — Build with Ludo, your way",
+      "section": "Which plan do I need?; Which plans include the CLI, MCP, API and Unity plugin?",
+      "claims_supported": ["Free trial / Indie web only", "生成 API/MCP/CLI/Unity 需 Pro/Studio", "付費 API 消耗 credits，即使web unlimited"],
+      "retrieval_status": "READABLE_OFFICIAL_SEARCH_EXTRACT"
+    },
+    {
+      "source_id": "LUDO-SPRITE-CAP",
+      "url": "https://ludo.ai/docs/sprite-generator",
+      "title": "Sprite Generator",
+      "section": "reference / keyframe / motion workflows",
+      "claims_supported": ["平台 sprite 動畫功能；不提供 trial 所有功能保證"],
+      "retrieval_status": "READABLE_OFFICIAL_PAGE_RECHECKED; capability only, not trial eligibility"
+    },
+    {
+      "source_id": "LUDO-DIRECTION-CAP",
+      "url": "https://ludo.ai/docs/directional-sprites",
+      "title": "Directional Sprites",
+      "section": "3D source / rendering directions",
+      "claims_supported": ["3D rigged render 多方向功能；完整 trial pipeline 可用性仍UNKNOWN"],
+      "retrieval_status": "READABLE_OFFICIAL_PAGE_RECHECKED; capability only, not trial eligibility"
+    },
+    {
+      "source_id": "LUDO-CLI-TOOLBOX",
+      "url": "https://ludo.ai/developers/cli",
+      "title": "Ludo CLI",
+      "section": "Free Asset Toolbox",
+      "claims_supported": ["離線工具免帳號、免credits；不等於生成 API 免費"],
+      "retrieval_status": "READABLE_OFFICIAL_SEARCH_EXTRACT"
+    },
+    {
+      "source_id": "SC-PRICE-FREE",
+      "url": "https://www.scenario.com/pricing",
+      "title": "Pricing — Scenario",
+      "section": "Is there a free tier? Do I need a credit card?; Outputs & licensing",
+      "claims_supported": ["50 daily credits", "首頁 sign-up需卡簡寫", "Free personal/evaluation"],
+      "retrieval_status": "READABLE_OFFICIAL_PAGE"
+    },
+    {
+      "source_id": "SC-FREE-DETAIL",
+      "url": "https://help.scenario.com/articles/4276871610-pricing-plans",
+      "title": "Pricing & Plans",
+      "official_updated_date_from_search": "2026-12-11",
+      "section": "The Free plan; Daily limits and reset time; What needs a paid plan",
+      "claims_supported": ["免卡註冊但領點先加入付款方式", "50CU/org/day、00UTC重置、不carryover", "1seat/1project/2generations", "pixelating等需Starter、Canvas/training需Pro", "Free不可API", "Free personal/evaluation、商用須付費時重生"],
+      "retrieval_status": "READABLE_OFFICIAL_PAGE_AND_SEARCH_EXTRACT"
+    },
+    {
+      "source_id": "SC-API-GATE",
+      "url": "https://help.scenario.com/articles/7934059476-api-usage-and-credits-compute-units",
+      "title": "API Usage and Credits (Compute Units)",
+      "official_updated_date_from_search": "2026-10-09",
+      "section": "Access Requirements; Estimating Costs",
+      "claims_supported": ["API每個付費方案Starter起，Free不可用", "API與web同CU", "dryRun估價不生成"],
+      "retrieval_status": "READABLE_OFFICIAL_SEARCH_EXTRACT"
+    },
+    {
+      "source_id": "LY-PLANS-FREE",
+      "url": "https://help.layer.ai/articles/4837944856-plans",
+      "title": "Plans and what they include",
+      "official_updated_date_from_search": "2026-10-11",
+      "section": "No subscription",
+      "claims_supported": ["無訂閱仍需買units或Rewards", "無seat費不等於免費生成"],
+      "retrieval_status": "READABLE_OFFICIAL_SEARCH_EXTRACT"
+    },
+    {
+      "source_id": "LY-CU-REWARDS",
+      "url": "https://help.layer.ai/articles/5688880891-creative-units",
+      "title": "Creative Units",
+      "official_updated_date_from_search": "2026-11-30",
+      "section": "One balance for the whole workspace; Earned units; One-time packages",
+      "claims_supported": ["achievement units領取須先買過units", "workspace共用CU", "一次購買期限不套用Rewards"],
+      "retrieval_status": "READABLE_OFFICIAL_PAGE_AND_SEARCH_EXTRACT"
+    },
+    {
+      "source_id": "LY-REWARDS-DETAIL",
+      "url": "https://help.layer.ai/articles/2034065165-earn-free-creative-units",
+      "title": "Earn free Creative Units with rewards",
+      "official_updated_date_from_search": "2026-11-05",
+      "section": "Before you start; Result",
+      "claims_supported": ["Rewards數量顯示視窗內", "期限在視窗註記", "workspace共享、Enterprise/child workspaces不領Rewards"],
+      "retrieval_status": "READABLE_OFFICIAL_SEARCH_EXTRACT"
+    },
+    {
+      "source_id": "LY-API-BILLING",
+      "url": "https://layer.ai/docs/creative-units",
+      "title": "Creative Units & billing — Layer Docs",
+      "section": "Estimate before you execute; Workspace balance",
+      "claims_supported": ["API按workspace CU消耗", "有estimate不等於免費生成", "未提供普遍新戶free grant保證"],
+      "retrieval_status": "READABLE_OFFICIAL_SEARCH_EXTRACT"
+    },
+    {
+      "source_id": "LY-TERMS-FREE",
+      "url": "https://layer.ai/terms-of-service",
+      "title": "Terms of Service — Layer AI",
+      "section": "5.5 Creative Units; 7.8(iv) Use Restrictions",
+      "claims_supported": ["免費促銷CU屬平台自行決定", "Layer platform benchmarking需事先明確書面許可"],
+      "retrieval_status": "READABLE_OFFICIAL_PAGE",
+      "legal_scope_note": "僅記Layer平台當日公開條款；不是所有模型條款或法律判定"
+    },
+    {
+      "source_id": "LY-PRICING-ENTRY",
+      "url": "https://layer.ai/pricing",
+      "title": "Layer Pricing — Usage-Based AI for Game Studios",
+      "section": "Start for free; usage calculator; $0 per seat",
+      "claims_supported": ["免費入口不提供本次可驗證的固定新戶額度", "零seat費與零用量估價不代表free generation"],
+      "retrieval_status": "READABLE_OFFICIAL_PAGE"
+    }
+  ],
+  "provenance": {
+    "all_sources_checked_date": "2026-12-15",
+    "source_type": "official public documentation / official repository only",
+    "web_content_hash": "NOT_CAPTURED",
+    "source_snapshot_limit": "本頁記錄查證時的官方文字與位置；不宣稱保存完整網站快照，動態帳號資格未觀測",
+    "api_credit_balance_observed": false,
+    "image_quality_observed": false,
+    "shared_git_index_touched": false,
+    "readme_or_other_docs_modified_by_this_followup": false
+  }
+}

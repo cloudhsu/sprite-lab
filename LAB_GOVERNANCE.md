@@ -1,6 +1,6 @@
 # Sprite Lab 多系列實驗與日誌規範
 
-文件 ID：SPRITE-LAB-GOV-001｜版本 1.6｜2026-12-13｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
+文件 ID：SPRITE-LAB-GOV-001｜版本 1.7｜2026-12-15｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
 
 本文件管理跨 Lab 分工、命名、來源、日誌與檢視政策。各 Lab 的 METHOD、實驗契約及凍結證據繼續管各自方法；建立目錄不代表方法已驗證。實際目錄與大主題唯一索引為 [lab-registry.json](lab-registry.json)。
 
@@ -12,9 +12,12 @@
 | pose／sprite-pose-lab | 骨架／姿勢導引的完整人物及圖集 | P |
 | anatomy／sprite-anatomy-lab | 解剖參考、掌向、左右腳與檢查方法，供各生成方法引用 | A |
 | video／sprite-video-lab | 關鍵幀控制影片、原始時間戳抽幀、去背及 sprite 動畫驗證 | V |
+| pixel／sprite-pixel-lab | 固定畫布像素化、色盤、整數顯示與 Pyxel 動畫驗證 | X |
 | comparison／comparisons | 固定案例、跨方法比較與統計 | C |
 
 實驗與文章分別以 `(lab_id, experiment_id)`、`(lab_id, post_id)` 識別。每項資料有一個主要歸屬，跨 Lab 用路徑、版本及 hash 引用；shared 管共用來源和格式，不抄出另一份可漂移的當前規格。
+
+pixel 於 2026-12-15 依使用者要求建立，研究 Pyxel 的本機像素素材與遊戲內顯示。它不是同名近似的雲端 PixelLab 服務。首輪重用 Pose 素材作衍生轉換，不計新產圖；固定畫布、錨點與時間軸，不能逐格重新置中消除漂移。原生像素生成、插畫像素化、靜態檢查、headless 渲染及實機驗證分開記錄。共用工具調查集中既有 `docs/pixel-art-tools/`，不另設根目錄 `doc/`。
 
 專案根目錄 `image-models/` 保存共用產圖模型名稱、價格、使用條件、官方能力及本地存取狀態；它不是新 Lab。API 存取測試的提示詞、原始回圖／失敗及收據放在 `comparisons/research/model-access/`，人物方法實驗繼續歸各 Lab/research。官方支援、離線封包有效、實際回圖、特定功能驗證及作者接受分層；金鑰只從使用者授權的專案外來源讀取，不納入 Git、提示詞或收據。
 

@@ -4,7 +4,9 @@
 
 這份資料回答「Python 能接什麼 pixel art 工具、哪些服務值得做下一輪 sprite 對照」。使用者尚未提供具名工具，**PixelLab 是合理候選，並未確認就是使用者指的工具**。本輪沒有安裝、登入、讀取金鑰、建立帳號、付費或產圖。
 
-本目錄依使用者指示放在根目錄 `doc/`。既有 GPT／Gemini 共用模型與實測狀態仍以 [image-models](../../image-models/README.md) 為準；此處不複製另一份當前價格表。原始人物實驗依 [Lab registry](../../lab-registry.json) 留在各 Lab/research，技能蒸餾才進根 evidence。
+本目錄依使用者更正，整合在既有 `docs/pixel-art-tools/`。既有 GPT／Gemini 共用模型與實測狀態仍以 [image-models](../../image-models/README.md) 為準；此處不複製另一份當前價格表。原始人物實驗依 [Lab registry](../../lab-registry.json) 留在各 Lab/research，技能蒸餾才進根 evidence。
+
+遊戲製作工具見 [GAME_TOOLS.md](GAME_TOOLS.md)；最新免費網頁／API 條件見 [FREE_TRIALS.md](FREE_TRIALS.md)。後者是追加查證，若本文件較早的摘要不同，以其中的官方來源與限制為準；尚未登入驗證任何服務帳號。
 
 ## 先辨認 Python 工具
 

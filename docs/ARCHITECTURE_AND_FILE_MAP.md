@@ -65,3 +65,7 @@ R023／R024保留四張完整來源原圖，全部未採用；METHOD0.20管理�
 
 
 R025完整來源視窗對照未採用，METHOD0.21只採固定逆映射與未知點依賴處理。L038為38篇／228圖中的新草稿；01～06發布紀錄不變。原生source-only入口與canonical固定單位診斷分開，輸入ROI與展示裁窗分開；V的null袖根不會被展示裁窗或bbox補造。
+
+## Pixel Lab 與工具調查（2026-12-15）
+
+`sprite-pixel-lab` 的原始研究在 `research/`；共用工具調查整合於 `docs/pixel-art-tools/`，不保留根 `doc/`。X 系列使用 registry、flat-post-files-v1 與單一 devlogs/index.html。R001 重用 Pose 來源做固定像素轉換，0 次新 API；原生 headless 擷取與網頁投影分開。研究頁由 serve_viewer.py 在 127.0.0.1:8769 服務，只暴露本 Lab。新 Lab 沒有歷史 evidence 路徑，不增加舊路徑解析授權。

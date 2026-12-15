@@ -16,6 +16,7 @@
 | 骨架引導整圖 | [pose](sprite-pose-lab/00_START_HERE.md) | [pose 日誌](sprite-pose-lab/devlogs/index.html) |
 | 解剖結構與姿勢 | [anatomy](sprite-anatomy-lab/00_START_HERE.md) | [anatomy 日誌](sprite-anatomy-lab/devlogs/index.html) |
 | 關鍵幀影片轉精靈圖 | [video](sprite-video-lab/00_START_HERE.md) | [video 日誌](sprite-video-lab/devlogs/index.html) |
+| 像素化與遊戲內驗證 | [pixel](sprite-pixel-lab/00_START_HERE.md) | [pixel 日誌](sprite-pixel-lab/devlogs/index.html) |
 | 方法比較 | [comparisons](comparisons/00_START_HERE.md) | [比較日誌](comparisons/devlogs/index.html) |
 
 各系列日誌網頁可直接用瀏覽器開啟，篇數與草稿／發布狀態由各系列閱讀頁及 series.json 取得。pose 正在製作八動作八方向；2026-12-07補齊受擊東向，受擊已有八向診斷動畫。跑步四欄兩圖試驗保住完整靴刃，但跨來源接點仍須核人物尺度及步態，見 [MOTION-004](sprite-pose-lab/research/production/MOTION-004-20261207/WORKFLOW.md)。可選診斷槽包含已知失敗，不能當作合格動畫數；64段尚未完成，作者尚未驗收新批次。anatomy、video 和 CMP001 尚未執行獨立方法驗證；video 沒有影片或 sprite 產物。共用輸入見 [shared](shared/README.md)。
@@ -35,4 +36,4 @@
 
 本倉庫保存正式實驗資料與日誌；瀏覽器快取、執行中的 PID／連線狀態與 Python 快取不納管。歷史記錄內的舊絕對路徑保留為當時的事實，未批次取代。封存與技術檢查通過不代表角色美術或整段動畫已獲使用者驗收。
 
-2026-12-15：[GPT 2.6 兩難格十二候選結果](sprite-pose-lab/research/experiments/R040/RESULTS.md) · [Pixel art／2D 遊戲工具調查（doc）](doc/pixel-art-tools/README.md)。兩者分開記錄：R040 有實際回圖，工具調查尚未測新服務。
+2026-12-15：[GPT 2.6 兩難格十二候選結果](sprite-pose-lab/research/experiments/R040/RESULTS.md) · [Pixel art／2D 遊戲工具調查](docs/pixel-art-tools/README.md)。兩者分開記錄：R040 有實際回圖，工具調查尚未測新服務。

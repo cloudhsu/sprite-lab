@@ -1,0 +1,24 @@
+{
+  "reviewer": "existing /root/astra_art_review session",
+  "mode": "READ_ONLY_DESIGN_AND_OUTPUT_REVIEW",
+  "contract_sha256": "0708db4c72357cd8c7adf40622a768d8379f259346bcb4fdb8a6be4c131cbeca",
+  "design": "Whole-canvas resampling filter is the only changed factor; same palette, threshold and sources confirmed.",
+  "issues": [
+    "Native A01 used different backgrounds per variant; cannot compare appearance fairly there.",
+    "Source once playback and diagnostic looping must be separated.",
+    "Written PNGs and final source hashes require hard validation, not only recorded booleans."
+  ],
+  "resolutions": [
+    "native-A02 uses same-background pairs at dark index 0 and light index 7.",
+    "A02 once 745ms holds F08; original two-loop native evidence retained.",
+    "Independent checks/mechanical-A02.json validates 16 written PNGs and source hashes."
+  ],
+  "observed": [
+    "Both variants retain visible F03 raised blade, F04 forward step, F05 forward weapon silhouette, F06 downward-left blade.",
+    "Coat tails, trousers and boots lose tonal separation into similar dark-blue regions.",
+    "F03 blade looks more fragmented in A and more continuous in B; insufficient to select an overall winner."
+  ],
+  "unknown": ["Far-side palm and digits", "Hidden grip contact", "Foot load-bearing"],
+  "decision": "R001 MAY_BE_ARCHIVED; not owner art acceptance",
+  "recorded_by": "root from existing Astra handback; no replacement reviewer"
+}

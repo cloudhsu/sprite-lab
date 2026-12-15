@@ -41,8 +41,8 @@ def build(story_path):
     registry=json.loads((ROOT/'lab-registry.json').read_bytes())
     lab=next(x for x in registry['labs'] if x['id']==story['lab_id'])
     app=ROOT/lab['path'];folder=ROOT/lab['devlogs']/story['folder']
-    if story['post_id'] not in {'L057','P018'} or not folder.name.startswith(story['post_id']+'_'):
-        raise ValueError('This builder only owns the two new continuation drafts')
+    if story['post_id'] not in {'L057','P018','X001'} or not folder.name.startswith(story['post_id']+'_'):
+        raise ValueError('This builder only owns the named continuation drafts')
     for row in story['sources']:
         if sha(ROOT/row['path'])!=row['sha256']:raise ValueError('Changed research source')
     if story['theme']!=lab['theme'] or len(story['cards'])!=6 or len(story['threads'])!=3:
@@ -68,7 +68,8 @@ def build(story_path):
                 im=im.convert('RGBA')
                 if image_row.get('crop'):im=im.crop(image_row['crop'])
                 w,h=im.size;scale=min(968/w,image_row.get('height',500)/h)
-                im=im.resize((round(w*scale),round(h*scale)),Image.Resampling.LANCZOS)
+                resample=Image.Resampling.NEAREST if image_row.get('resample')=='NEAREST' else Image.Resampling.LANCZOS
+                im=im.resize((round(w*scale),round(h*scale)),resample)
                 canvas.alpha_composite(im,(56,y));y+=im.height+22
         end=wrapped(draw,card['body'],(56,y+10),968,size=31)
         if end>1235:raise ValueError('Card overflow: '+str(i+1))

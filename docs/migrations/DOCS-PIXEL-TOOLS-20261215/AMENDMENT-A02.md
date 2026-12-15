@@ -1,0 +1,7 @@
+# 移動後調查 metadata 追加說明
+
+移動當下七檔均已逐一核對hash相等。之後允許原研究小幫手在新位置作必要更正；`free-trial-sources.json` 的hash由 `2ee7a4e5cee758d99ba070d5e5e286b31c690cfc4ae8382e0635b80fc25eb8da` 變為 `4e810c17374066a909c9d8a24af855b0ca66764a9eb1f4436dcb1ffce34cab8f`。
+
+root收尾稽核抓到差異，已向同一pixel_tools_research角色核實：僅PL-SDK-ACCESS、LUDO-SPRITE-CAP、LUDO-DIRECTION-CAP三筆retrieval_status從沿用前輪，改為此次重新讀過官方repository／頁面。額度、價格、結論與URL沒有更動；Ludo兩筆仍只證明能力、不證明trial資格。這是搬移後授權的查證更新，不是移動改壞位元組。
+
+README另由root更新為docs路徑與免費條件入口，移動前hash在before-inventory；當前hash在receipt。其餘五檔（包括FREE_TRIALS.md）仍符合before-inventory。receipt.json的當前七檔hash均已讀回相符；不覆寫原移動清單或舊hash。
