@@ -1,0 +1,49 @@
+{
+  "status": "MODEL_TRIAL_ALLOWED",
+  "candidate_sha256": "7e29042b3848fa957f79702fc41607a84634e27ed333c83c67da6b5ff684d109",
+  "candidate": "candidate-v3.json",
+  "reviewer": "Astra",
+  "jobs": [
+    "PIXEL-R009-B-REPEAT-01",
+    "PIXEL-R009-B-REPEAT-02"
+  ],
+  "verified_bound_file_count": 24,
+  "job_bindings": [
+    {
+      "job": "PIXEL-R009-B-REPEAT-01",
+      "packet_sha256": "a1bc275a212463cd78f90b65e0fee6876df6a1173ace9fc3eebb1506d4cd6eaf",
+      "exact_wrapper": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/function-call-v2.js",
+      "wrapper_sha256": "13dd5921b4722f354ce403b9eb2a0893ebba8e461436e2247b2ffbdf2747ea10"
+    },
+    {
+      "job": "PIXEL-R009-B-REPEAT-02",
+      "packet_sha256": "a1bc275a212463cd78f90b65e0fee6876df6a1173ace9fc3eebb1506d4cd6eaf",
+      "exact_wrapper": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-02/function-call-v2.js",
+      "wrapper_sha256": "18e585ad4ed9fa12bd867c4c8fa5050ea012488839fa1c6cf0373d5771fd1acf"
+    }
+  ],
+  "fixed_baseline_files_checked": [
+    {
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261215-02/decision.json",
+      "sha256": "61f71893338b4c6f30e4eca3260bdc836f58166c034a9b90f69f4a08e0be407b"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R005/B/P1/palette.json",
+      "sha256": "d4064fe428771c337802c0774eddfba4500ed60698e87b9af9dffa9fe931e4e1"
+    }
+  ],
+  "scope": "兩個具名正面站姿工作，既有 Luna 依序執行；root 各自 consume 後，worker 原樣執行該 job 的 function-call-v2.js。",
+  "budget": {
+    "maximum_builtin_image_calls": 2,
+    "maximum_per_job": 1,
+    "retries": 0,
+    "repair_calls": 0,
+    "external_API_or_key_access": false
+  },
+  "limits": [
+    "核可範圍僅限綁定封包及讀取該封包、一次性消耗票據的命令；照常適用執行環境核准。",
+    "同一 packet_bytes 同時驗 SHA 與解碼，排他領取先於交付。已領票即不重派；工具、權限、收圖或來源核對失敗即停。第一張成功收存並核對原圖與收據後才可派送第二張。",
+    "R008 的偏離樣本另列。兩張新圖只測相同請求的可見變異；seed 與底層模型版本未知。新產圖與 BOX 成品均待作者判斷，本輪無其他方向或動畫。"
+  ],
+  "test_evidence": "checks/guard-tests-v3.json（既有紀錄，10 個 Python 測試、5 個 Node 模擬測試；本次審查未重跑）。"
+}

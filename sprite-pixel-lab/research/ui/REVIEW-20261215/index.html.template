@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>像素實驗比較｜Sprite Lab</title>
+  <link rel="stylesheet" href="review.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到實驗比較</a>
+<header class="topbar">
+  <div><span class="brand">SPRITE LAB</span><span class="brand-sub">像素實驗比較</span></div>
+  <nav aria-label="其他入口"><a href="../devlogs/">實驗日誌</a><a href="http://127.0.0.1:8767/viewer/" target="_blank" rel="noopener">Pose</a><a href="http://127.0.0.1:8765/viewer/" target="_blank" rel="noopener">Layer</a></nav>
+</header>
+<div class="shell">
+  <aside class="sidebar" aria-label="實驗選擇">
+    <div class="sidebar-title">選一輪，看看差在哪裡</div>
+    <div id="case-nav" class="case-nav"><p>讀取實驗索引…</p></div>
+    <details class="history-nav"><summary>歷史研究與風格參考</summary><div id="history-nav" class="case-nav"></div></details>
+    <p class="sidebar-note">每輪原圖與失敗都保留。<br>AI覆核與你的驗收分開記錄。</p>
+  </aside>
+  <main id="main" tabindex="-1">
+    <div class="current-decision"><span class="decision-icon" aria-hidden="true">✓</span><div><strong>目前只保留：B原圖 → BOX轉換</strong><span>你已接受這兩張正面圖；最近鄰與AI看圖重畫不採用。</span></div><a id="owner-record" href="../research/reviews/OWNER-20261215-02/decision.json" target="_blank">查看回饋紀錄</a></div>
+    <section id="experiment" aria-labelledby="case-title">
+      <div class="case-eyebrow"><span id="case-id"></span><span id="case-state" class="badge"></span></div>
+      <h1 id="case-title">讀取比較內容…</h1>
+      <p id="case-question" class="question"></p>
+      <div class="experiment-brief"><div class="change-box"><span class="small-label">這輪改了什麼</span><strong id="case-change"></strong></div><div><span class="small-label">哪些保持不變</span><ul id="case-fixed" class="chips"></ul></div></div>
+      <ol id="case-flow" class="flow" aria-label="這輪製作流程"></ol>
+      <p id="case-conclusion" class="conclusion"></p>
+      <div id="comparison-controls" class="toolbar">
+        <label id="variant-label">比較內容 <select id="variant"></select></label>
+        <label id="stage-label">重畫階段 <select id="stage"><option value="final">最終圖</option><option value="base">色塊起形</option><option value="shading">明暗色群</option></select></label>
+        <label>像素稿倍率 <select id="zoom"><option value="1">1× 原尺寸</option><option value="2" selected>2×</option><option value="4">4×</option></select></label>
+        <label>背景 <select id="background"><option value="light">淺底</option><option value="dark">深底</option><option value="checker">透明棋盤</option></select></label>
+        <label class="check"><input id="guides" type="checkbox">名義地面／錨點</label>
+      </div>
+      <div id="comparison" class="comparison" aria-live="polite"></div>
+      <div id="legacy-player" hidden></div>
+      <div id="reference-gallery" hidden></div>
+      <p id="display-note" class="muted"></p>
+      <div id="case-notes" class="notes"></div>
+      <details class="trace"><summary>研究紀錄與可重現資料</summary><div id="trace-links"></div><p>原始提示詞、圖層、配方與失敗保存在各輪研究中；這個頁面只整理比較，不改動原圖。</p></details>
+      <section class="feedback" aria-labelledby="feedback-title">
+        <div><h2 id="feedback-title">看完這輪，再告訴我真實結果</h2><p>可直接回到對話說你的判斷，也可把下面的文字連同比較版本一起複製。</p></div>
+        <label class="sr-only" for="feedback-text">你的比較回饋</label>
+        <textarea id="feedback-text" rows="2" placeholder="例如：左圖可接受，右圖的髮形與手不行。"></textarea>
+        <div class="feedback-actions"><button id="copy-feedback" type="button">複製比較與回饋</button><span id="copy-status" role="status"></span></div>
+        <small>複製後貼回對話，才會追加到正式紀錄；此處不會自行更動驗收狀態。</small>
+      </section>
+    </section>
+    <p id="load-error" class="load-error" role="alert" hidden></p>
+  </main>
+</div>
+<script type="module" src="review.js"></script>
+</body>
+</html>

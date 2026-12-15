@@ -1,0 +1,50 @@
+{
+  "id": "PIXEL-R009",
+  "date": "2026-12-15",
+  "status": "FROZEN_BEFORE_GENERATION",
+  "hypothesis": "Measure visible variation when repeating the accepted B request/tool path, then separate raw-art variation from fixed BOX processing.",
+  "original_prompt_path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R004\\attempts\\PIXEL-R004-PIXEL-B01\\prompt.txt",
+  "original_prompt_sha256": "5bc3fb3d1d0a6e95ea03e24b00269a6b8939013a03d56ed066e08e8410b31366",
+  "original_B_raw_sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+  "accepted_baseline_decision": "sprite-pixel-lab/research/reviews/OWNER-20261215-02/decision.json",
+  "fixed": [
+    "same original B prompt text",
+    "same identity ref bytes",
+    "same original Luna session and built-in tool path",
+    "front standing / right sword / empty left",
+    "accepted B P1 fixed palette / BOX / alpha>=128 / no dither / static whole fit to 128x128"
+  ],
+  "previous_failed_trial": "R008 actual wrapper changed the style prompt; 1 call retained as off-protocol, 0 valid B samples. R009 loads the verified packet from file instead of transcribing prompt.",
+  "variation": "Independent tool calls; seed is not exposed. Backing model/version UNKNOWN, so this is request-path repeatability, not proof of a frozen model.",
+  "budget": {
+    "total_image_calls": 2,
+    "per_job": 1,
+    "automatic_retry": 0,
+    "repair_calls": 0
+  },
+  "jobs": [
+    "PIXEL-R009-B-REPEAT-01",
+    "PIXEL-R009-B-REPEAT-02"
+  ],
+  "session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "requested_role_model": "gpt-6-luna",
+  "backing_image_model": "UNKNOWN",
+  "API_or_key_access": false,
+  "checks": [
+    "exact prompt/ref hashes and per-call timing/provenance",
+    "raw full-body/front/handedness and identity",
+    "BOX derived transparency/edge/canvas/palette check",
+    "AI review separate from owner acceptance"
+  ],
+  "stops": [
+    "hash/destination/hold mismatch: no call",
+    "one exclusive consume claim before each call; consumed never resent",
+    "tool/moderation error: stop batch, no prompt change or fallback",
+    "preserve failures, no local redraw repair",
+    "no direction/motion expansion until owner decides generation and workflow"
+  ],
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "新重產候選作者尚未驗收"
+  }
+}

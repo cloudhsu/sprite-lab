@@ -1,0 +1,992 @@
+{
+  "schema": "pixel-review-catalog-1",
+  "decision_source": "sprite-pixel-lab/research/reviews/OWNER-20261215-02/decision.json",
+  "decision_sha256": "61f71893338b4c6f30e4eca3260bdc836f58166c034a9b90f69f4a08e0be407b",
+  "baseline_scope": "目前只接受這張正面B原圖與BOX成品；不代表四向／八向動畫驗收。",
+  "cases": [
+    {
+      "id": "baseline",
+      "title": "已接受的製作基準",
+      "question": "目前保留哪條流程？",
+      "change": "從像素風B原圖，以BOX轉成可用小圖。",
+      "fixed": [
+        "同一白髮劍士",
+        "正面靜態",
+        "透明128×128成品"
+      ],
+      "flow": [
+        "身份參照",
+        "模型直接產像素風B",
+        "BOX縮格＋固定色盤",
+        "128²透明成品"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+          "sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+          "title": "B：模型生成的像素風原圖",
+          "kind": "raw",
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "owner_status": "ACCEPTED",
+          "note": "直接以原角色身份參照生成，原始1254×1254；這裡只縮覽。",
+          "links": {
+            "身份參照原圖": "../research/experiments/R004/inputs/identity.png",
+            "實際產圖提示詞": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/prompt.txt",
+            "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json"
+          }
+        },
+        {
+          "path": "../research/experiments/R006/BOX/final.png",
+          "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+          "title": "B：BOX轉換",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "ACCEPTED",
+          "note": "與R005 B/P1的PNG位元相同；沒有局部重畫。",
+          "links": {}
+        }
+      ],
+      "summary": "你已接受B原圖與BOX轉換。最近鄰和AI重畫不採用；原圖、失敗及過程都保留。",
+      "status": "ACCEPTED",
+      "group": "current",
+      "choices": [],
+      "notes": [],
+      "links": {}
+    },
+    {
+      "id": "R009",
+      "title": "R009｜同樣的B請求再產兩次",
+      "question": "同一請求，能否穩定延續已接受的B？",
+      "change": "獨立重產兩次；原圖與BOX分開看。",
+      "fixed": [
+        "原B prompt及身份圖位元",
+        "同一Luna／built-in路徑",
+        "同P1色盤／BOX規則",
+        "正面自然站姿"
+      ],
+      "flow": [
+        "讀取核准封包",
+        "兩次獨立生成",
+        "原圖與基準對照",
+        "同BOX轉換再對照"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+          "sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+          "title": "B：模型生成的像素風原圖",
+          "kind": "raw",
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "owner_status": "ACCEPTED",
+          "note": "直接以原角色身份參照生成，原始1254×1254；這裡只縮覽。",
+          "links": {
+            "身份參照原圖": "../research/experiments/R004/inputs/identity.png",
+            "實際產圖提示詞": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/prompt.txt",
+            "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json"
+          }
+        },
+        {
+          "path": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+          "sha256": "00b8fbdce03afc8ad9dc10c918776c3865d8a22acfa452b8239b5c3b48c16b91",
+          "title": "重產1：原圖",
+          "kind": "raw",
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "同B請求，獨立產圖42.370秒；新候選作者尚未驗收。",
+          "links": {
+            "實際封包": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/tool-packet.json",
+            "產圖與耗時收據": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/gui-result.json",
+            "BOX配方": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/receipt.json"
+          }
+        }
+      ],
+      "summary": "原圖與成品均等待你逐張判斷；生成成功或機械通過不等於美術接受。",
+      "status": "PENDING",
+      "group": "research",
+      "choices": [
+        {
+          "id": "1-raw",
+          "label": "重產1｜原圖",
+          "panels": [
+            {
+              "path": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+              "sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+              "title": "B：模型生成的像素風原圖",
+              "kind": "raw",
+              "dimensions": [
+                1254,
+                1254
+              ],
+              "owner_status": "ACCEPTED",
+              "note": "直接以原角色身份參照生成，原始1254×1254；這裡只縮覽。",
+              "links": {
+                "身份參照原圖": "../research/experiments/R004/inputs/identity.png",
+                "實際產圖提示詞": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/prompt.txt",
+                "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+              "sha256": "00b8fbdce03afc8ad9dc10c918776c3865d8a22acfa452b8239b5c3b48c16b91",
+              "title": "重產1：原圖",
+              "kind": "raw",
+              "dimensions": [
+                1254,
+                1254
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "同B請求，獨立產圖42.370秒；新候選作者尚未驗收。",
+              "links": {
+                "實際封包": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/tool-packet.json",
+                "產圖與耗時收據": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/gui-result.json",
+                "BOX配方": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/receipt.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "1-BOX",
+          "label": "重產1｜BOX成品",
+          "panels": [
+            {
+              "path": "../research/experiments/R006/BOX/final.png",
+              "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "title": "B：BOX轉換",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "ACCEPTED",
+              "note": "與R005 B/P1的PNG位元相同；沒有局部重畫。",
+              "links": {}
+            },
+            {
+              "path": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+              "sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+              "title": "重產1：BOX成品",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "同B請求，獨立產圖42.370秒；新候選作者尚未驗收。",
+              "links": {
+                "實際封包": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/tool-packet.json",
+                "產圖與耗時收據": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/gui-result.json",
+                "BOX配方": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/receipt.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2-raw",
+          "label": "重產2｜原圖",
+          "panels": [
+            {
+              "path": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+              "sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+              "title": "B：模型生成的像素風原圖",
+              "kind": "raw",
+              "dimensions": [
+                1254,
+                1254
+              ],
+              "owner_status": "ACCEPTED",
+              "note": "直接以原角色身份參照生成，原始1254×1254；這裡只縮覽。",
+              "links": {
+                "身份參照原圖": "../research/experiments/R004/inputs/identity.png",
+                "實際產圖提示詞": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/prompt.txt",
+                "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-02/raw.png",
+              "sha256": "a928cdcfbed377a48e353fc1b39bd735e220f7b6c2fae0e8f062900c0fcb6fe0",
+              "title": "重產2：原圖",
+              "kind": "raw",
+              "dimensions": [
+                1254,
+                1254
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "同B請求，獨立產圖38.265秒；新候選作者尚未驗收。",
+              "links": {
+                "實際封包": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-02/tool-packet.json",
+                "產圖與耗時收據": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-02/gui-result.json",
+                "BOX配方": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-02/receipt.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2-BOX",
+          "label": "重產2｜BOX成品",
+          "panels": [
+            {
+              "path": "../research/experiments/R006/BOX/final.png",
+              "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "title": "B：BOX轉換",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "ACCEPTED",
+              "note": "與R005 B/P1的PNG位元相同；沒有局部重畫。",
+              "links": {}
+            },
+            {
+              "path": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-02/final.png",
+              "sha256": "35e4e2a9b7c3843de18520553bb3bdb90e9e5ef77729135763f7fe6699e0a4ee",
+              "title": "重產2：BOX成品",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "同B請求，獨立產圖38.265秒；新候選作者尚未驗收。",
+              "links": {
+                "實際封包": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-02/tool-packet.json",
+                "產圖與耗時收據": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-02/gui-result.json",
+                "BOX配方": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-02/receipt.json"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "底層模型版本與seed UNKNOWN；只測同請求路徑，不保證模型固定。",
+        "n=2，不能推估長期成功率；各靜態稿按同一整體fit規則，尚未擴動畫。"
+      ],
+      "links": {
+        "完整研究紀錄": "../research/experiments/R009/RESULTS.md",
+        "Astra意見（非作者驗收）": "../research/experiments/R009/reviews/astra-results.json"
+      }
+    },
+    {
+      "id": "R008",
+      "title": "R008｜封包不符，停止這批",
+      "question": "為什麼這張不能當B重產結果？",
+      "change": "預定B像素風卻實送A插畫風，屬執行偏差。",
+      "fixed": [
+        "原角色身份圖",
+        "原Luna",
+        "原圖逐位元保存"
+      ],
+      "flow": [
+        "預定B封包",
+        "實際prompt偏離",
+        "收存檢查攔下",
+        "保留失敗並停第2張"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+          "sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+          "title": "B：模型生成的像素風原圖",
+          "kind": "raw",
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "owner_status": "ACCEPTED",
+          "note": "直接以原角色身份參照生成，原始1254×1254；這裡只縮覽。",
+          "links": {
+            "身份參照原圖": "../research/experiments/R004/inputs/identity.png",
+            "實際產圖提示詞": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/prompt.txt",
+            "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json"
+          }
+        },
+        {
+          "path": "../research/experiments/R008/attempts/PIXEL-R008-B-REPEAT-01/raw.png",
+          "sha256": "1627a5a00eade3d6dc154eb9799142771535cb4ae9374678d48e80a22befcc53",
+          "title": "R008：實際偏離B提示詞的回圖",
+          "kind": "raw",
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "owner_status": "INVALID",
+          "note": "實際送出A插畫Style，精確wrapper檢查攔到。不是有效B重產樣本，也不是作者否決這張新圖。",
+          "links": {
+            "預定封包": "../research/experiments/R008/attempts/PIXEL-R008-B-REPEAT-01/tool-packet.json",
+            "實際送出封包": "../research/experiments/R008/attempts/PIXEL-R008-B-REPEAT-01/actual-tool-packet.json",
+            "偏差與耗時收據": "../research/experiments/R008/attempts/PIXEL-R008-B-REPEAT-01/deviation-result.json"
+          }
+        }
+      ],
+      "summary": "1次產圖、0個有效B重產樣本。沒有因此新增作者美術判定；下一輪用檔案封包與一次領取修正。",
+      "status": "INVALID",
+      "group": "research",
+      "choices": [],
+      "notes": [
+        "此圖未做BOX或修繪，不把無效樣本混入同條件統計。"
+      ],
+      "links": {
+        "完整研究紀錄": "../research/experiments/R008/RESULTS.md"
+      }
+    },
+    {
+      "id": "R006",
+      "title": "R006｜只換縮格方式",
+      "question": "BOX與最近鄰，差在哪？",
+      "change": "唯一改動：縮格取樣器 BOX ↔ NEAREST。",
+      "fixed": [
+        "同一B原圖",
+        "同一32色色盤",
+        "同一裁切與位置",
+        "同一透明規則"
+      ],
+      "flow": [
+        "B原圖",
+        "BOX／NEAREST取樣",
+        "同色盤與透明處理",
+        "並排比較"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R006/BOX/final.png",
+          "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+          "title": "B：BOX轉換",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "ACCEPTED",
+          "note": "與R005 B/P1的PNG位元相同；沒有局部重畫。",
+          "links": {}
+        },
+        {
+          "path": "../research/experiments/R006/NEAREST/final.png",
+          "sha256": "be02156e95cc551a751bb22afc35e89b43ae1423080f4ceb8fe0fc840be45fa0",
+          "title": "B：最近鄰轉換",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "REJECTED",
+          "note": "只換取樣器，色盤、位置與透明門檻保持。",
+          "links": {}
+        }
+      ],
+      "summary": "你的結論：BOX可接受，最近鄰不接受。保留兩張作為本輪對照。",
+      "status": "DECIDED",
+      "group": "research",
+      "choices": [],
+      "notes": [],
+      "links": {
+        "完整研究紀錄": "../research/experiments/R006/RESULTS.md",
+        "Astra意見（非作者驗收）": "../research/experiments/R006/reviews/astra-results.json"
+      }
+    },
+    {
+      "id": "R007",
+      "title": "R007｜看B從空白重畫",
+      "question": "重新畫，能否保住B的造型？",
+      "change": "由AI看模型B原圖重新設計格點；左邊BOX僅作已接受成品對照。",
+      "fixed": [
+        "模型B原圖作參照",
+        "128²畫布",
+        "同一色盤",
+        "只做正面"
+      ],
+      "flow": [
+        "模型B原圖（視覺參照）",
+        "空白原生畫布",
+        "AI安排色群／10層",
+        "一次握柄局改"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R006/BOX/final.png",
+          "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+          "title": "B：BOX轉換",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "ACCEPTED",
+          "note": "與R005 B/P1的PNG位元相同；沒有局部重畫。",
+          "links": {}
+        },
+        {
+          "path": "../research/experiments/R007/A02/final.png",
+          "sha256": "df237e1d3b4dfb39c420593b86a679b8f87b3a4961c60167a50a9cf1f2b66050",
+          "title": "AI看B重畫 A02",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "REJECTED",
+          "note": "這支原生重畫方法已被否決；保留階段與圖層。",
+          "links": {
+            "繪圖指令": "../research/experiments/R007/drawing-A02.json",
+            "操作收據": "../research/experiments/R007/A02/receipt.json",
+            "圖層 trousers-and-boots": "../research/experiments/R007/A02/layers/trousers-and-boots.png",
+            "圖層 coat": "../research/experiments/R007/A02/layers/coat.png",
+            "圖層 sleeves-and-bracers": "../research/experiments/R007/A02/layers/sleeves-and-bracers.png",
+            "圖層 belt-and-buckle": "../research/experiments/R007/A02/layers/belt-and-buckle.png",
+            "圖層 neck-and-collar": "../research/experiments/R007/A02/layers/neck-and-collar.png",
+            "圖層 pauldrons": "../research/experiments/R007/A02/layers/pauldrons.png",
+            "圖層 lowered-straight-sword": "../research/experiments/R007/A02/layers/lowered-straight-sword.png",
+            "圖層 right-grip-and-empty-left": "../research/experiments/R007/A02/layers/right-grip-and-empty-left.png",
+            "圖層 face-and-eyes": "../research/experiments/R007/A02/layers/face-and-eyes.png",
+            "圖層 hair-clusters": "../research/experiments/R007/A02/layers/hair-clusters.png"
+          },
+          "stages": {
+            "base": "../research/experiments/R007/A02/01-base.png",
+            "shading": "../research/experiments/R007/A02/02-shading.png",
+            "final": "../research/experiments/R007/A02/final.png"
+          }
+        }
+      ],
+      "summary": "你的結論：AI看圖重畫完全不接受。這支方案停止延伸，A01／A02與全部圖層保留。",
+      "status": "REJECTED",
+      "group": "research",
+      "choices": [
+        {
+          "id": "A02",
+          "label": "A02｜握柄修訂後",
+          "panels": [
+            {
+              "path": "../research/experiments/R006/BOX/final.png",
+              "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "title": "B：BOX轉換",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "ACCEPTED",
+              "note": "與R005 B/P1的PNG位元相同；沒有局部重畫。",
+              "links": {}
+            },
+            {
+              "path": "../research/experiments/R007/A02/final.png",
+              "sha256": "df237e1d3b4dfb39c420593b86a679b8f87b3a4961c60167a50a9cf1f2b66050",
+              "title": "AI看B重畫 A02",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "REJECTED",
+              "note": "這支原生重畫方法已被否決；保留階段與圖層。",
+              "links": {
+                "繪圖指令": "../research/experiments/R007/drawing-A02.json",
+                "操作收據": "../research/experiments/R007/A02/receipt.json",
+                "圖層 trousers-and-boots": "../research/experiments/R007/A02/layers/trousers-and-boots.png",
+                "圖層 coat": "../research/experiments/R007/A02/layers/coat.png",
+                "圖層 sleeves-and-bracers": "../research/experiments/R007/A02/layers/sleeves-and-bracers.png",
+                "圖層 belt-and-buckle": "../research/experiments/R007/A02/layers/belt-and-buckle.png",
+                "圖層 neck-and-collar": "../research/experiments/R007/A02/layers/neck-and-collar.png",
+                "圖層 pauldrons": "../research/experiments/R007/A02/layers/pauldrons.png",
+                "圖層 lowered-straight-sword": "../research/experiments/R007/A02/layers/lowered-straight-sword.png",
+                "圖層 right-grip-and-empty-left": "../research/experiments/R007/A02/layers/right-grip-and-empty-left.png",
+                "圖層 face-and-eyes": "../research/experiments/R007/A02/layers/face-and-eyes.png",
+                "圖層 hair-clusters": "../research/experiments/R007/A02/layers/hair-clusters.png"
+              },
+              "stages": {
+                "base": "../research/experiments/R007/A02/01-base.png",
+                "shading": "../research/experiments/R007/A02/02-shading.png",
+                "final": "../research/experiments/R007/A02/final.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "A01",
+          "label": "A01｜初稿（保留失敗）",
+          "panels": [
+            {
+              "path": "../research/experiments/R006/BOX/final.png",
+              "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "title": "B：BOX轉換",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "ACCEPTED",
+              "note": "與R005 B/P1的PNG位元相同；沒有局部重畫。",
+              "links": {}
+            },
+            {
+              "path": "../research/experiments/R007/A01/final.png",
+              "sha256": "663ee8c0f0e665a6468211359b52c13235bb383d0e6b350dc00a05431df88ad7",
+              "title": "AI看B重畫 A01",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "REJECTED_METHOD",
+              "note": "這支原生重畫方法已被否決；保留階段與圖層。",
+              "links": {
+                "繪圖指令": "../research/experiments/R007/drawing-A01.json",
+                "操作收據": "../research/experiments/R007/A01/receipt.json",
+                "圖層 trousers-and-boots": "../research/experiments/R007/A01/layers/trousers-and-boots.png",
+                "圖層 coat": "../research/experiments/R007/A01/layers/coat.png",
+                "圖層 sleeves-and-bracers": "../research/experiments/R007/A01/layers/sleeves-and-bracers.png",
+                "圖層 belt-and-buckle": "../research/experiments/R007/A01/layers/belt-and-buckle.png",
+                "圖層 neck-and-collar": "../research/experiments/R007/A01/layers/neck-and-collar.png",
+                "圖層 pauldrons": "../research/experiments/R007/A01/layers/pauldrons.png",
+                "圖層 lowered-straight-sword": "../research/experiments/R007/A01/layers/lowered-straight-sword.png",
+                "圖層 right-grip-and-empty-left": "../research/experiments/R007/A01/layers/right-grip-and-empty-left.png",
+                "圖層 face-and-eyes": "../research/experiments/R007/A01/layers/face-and-eyes.png",
+                "圖層 hair-clusters": "../research/experiments/R007/A01/layers/hair-clusters.png"
+              },
+              "stages": {
+                "base": "../research/experiments/R007/A01/01-base.png",
+                "shading": "../research/experiments/R007/A01/02-shading.png",
+                "final": "../research/experiments/R007/A01/final.png"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "AI曾判斷局部可讀性改善，與你的整體美術否決分開記錄。",
+        "103操作／10層或程式通過，都沒有使這張圖獲得接受。"
+      ],
+      "links": {
+        "完整研究紀錄": "../research/experiments/R007/RESULTS.md",
+        "Astra意見（非作者驗收）": "../research/experiments/R007/reviews/astra-results.json"
+      }
+    },
+    {
+      "id": "R004",
+      "title": "R004｜模型先畫哪種圖",
+      "question": "一般2D與像素風來源有何不同？",
+      "change": "生成時的媒材提示：A一般2D插畫，B直接像素風。",
+      "fixed": [
+        "相同身份參照",
+        "相同正面站姿要求",
+        "同一Luna角色",
+        "後續共用Python規則"
+      ],
+      "flow": [
+        "原角色身份圖",
+        "A一般2D／B像素風",
+        "共用縮格／減色",
+        "各自小範圍修繪"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R004/attempts/PIXEL-R004-ILLUSTRATION-A01/raw.png",
+          "sha256": "409eb24301de9426e159e3e6f3fce9e7646527fb6676197250cd4173899fb465",
+          "title": "A：一般2D插畫參照",
+          "kind": "raw",
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "owner_status": "REFERENCE_ONLY",
+          "note": "A分支成品已否決，原參照只作來源展示。",
+          "links": {}
+        },
+        {
+          "path": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+          "sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+          "title": "B：模型生成的像素風原圖",
+          "kind": "raw",
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "owner_status": "ACCEPTED",
+          "note": "直接以原角色身份參照生成，原始1254×1254；這裡只縮覽。",
+          "links": {
+            "身份參照原圖": "../research/experiments/R004/inputs/identity.png",
+            "實際產圖提示詞": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/prompt.txt",
+            "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json"
+          }
+        }
+      ],
+      "summary": "先前你否決A，偏好B；最新明確接受的是B原圖與BOX成品。",
+      "status": "DECIDED",
+      "group": "research",
+      "choices": [
+        {
+          "id": "raw",
+          "label": "模型原參照",
+          "panels": [
+            {
+              "path": "../research/experiments/R004/attempts/PIXEL-R004-ILLUSTRATION-A01/raw.png",
+              "sha256": "409eb24301de9426e159e3e6f3fce9e7646527fb6676197250cd4173899fb465",
+              "title": "A：一般2D插畫參照",
+              "kind": "raw",
+              "dimensions": [
+                1024,
+                1536
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "A分支成品已否決，原參照只作來源展示。",
+              "links": {}
+            },
+            {
+              "path": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+              "sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+              "title": "B：模型生成的像素風原圖",
+              "kind": "raw",
+              "dimensions": [
+                1254,
+                1254
+              ],
+              "owner_status": "ACCEPTED",
+              "note": "直接以原角色身份參照生成，原始1254×1254；這裡只縮覽。",
+              "links": {
+                "身份參照原圖": "../research/experiments/R004/inputs/identity.png",
+                "實際產圖提示詞": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/prompt.txt",
+                "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "converted",
+          "label": "共用規則轉換後",
+          "panels": [
+            {
+              "path": "../research/experiments/R004/processed/A/converted.png",
+              "sha256": "60994f4ac04c5d3b25d1bb0898490091692d116f8f81732e895f3644046b1087",
+              "title": "A：一般2D來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "REJECTED_METHOD",
+              "note": "",
+              "links": {}
+            },
+            {
+              "path": "../research/experiments/R004/processed/B/converted.png",
+              "sha256": "0f8ba4627b96ddcb76b8c5cb50599cb181653a88a7717b5f0a4f486e9acf0073",
+              "title": "B：像素風來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "這個中間版本未單獨列入接受；可用基準是B原圖與BOX。",
+              "links": {}
+            }
+          ]
+        },
+        {
+          "id": "retouched",
+          "label": "局部修繪後",
+          "panels": [
+            {
+              "path": "../research/experiments/R004/processed/A/retouched.png",
+              "sha256": "4b6509c71396104817a6e0d42c8e72733355cd85fbaf63fb5d2c97273cb12197",
+              "title": "A：一般2D來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "REJECTED_METHOD",
+              "note": "",
+              "links": {}
+            },
+            {
+              "path": "../research/experiments/R004/processed/B/retouched.png",
+              "sha256": "1108465b42e97e0e7e4705efb102b4798cd117035f94d428181a8346b67fe3f9",
+              "title": "B：像素風來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "這個中間版本未單獨列入接受；可用基準是B原圖與BOX。",
+              "links": {}
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "各條件一張，實際比例與筆觸也不同，不能據此推成通用成功率。"
+      ],
+      "links": {
+        "完整研究紀錄": "../research/experiments/R004/RESULTS.md",
+        "Astra意見（非作者驗收）": "../research/experiments/R004/reviews/astra-results.json"
+      }
+    },
+    {
+      "id": "R005",
+      "title": "R005｜只換色盤分配",
+      "question": "預留藍色色位，有何影響？",
+      "change": "色盤分配：自適32色 ↔ 自適30色＋兩個藍色。",
+      "fixed": [
+        "每組同一原圖",
+        "同一縮格與位置",
+        "同樣最多32色",
+        "沒有新產圖"
+      ],
+      "flow": [
+        "沿用A／B原圖",
+        "固定BOX縮格",
+        "兩種色盤",
+        "成品對照"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R005/B/P0/final.png",
+          "sha256": "5047b3d1f9c74eb8428a92f7b3ab0030d6dbdb0067b336873faf7c25c8574d37",
+          "title": "B：自適32色",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "",
+          "links": {}
+        },
+        {
+          "path": "../research/experiments/R005/B/P1/final.png",
+          "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+          "title": "B：自適30＋兩個藍色",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "ACCEPTED",
+          "note": "B/P1與你接受的BOX成品為相同PNG。",
+          "links": {}
+        }
+      ],
+      "summary": "B/P1與已接受BOX是相同圖；其他中間版本沒有因此自動通過。",
+      "status": "DECIDED",
+      "group": "research",
+      "choices": [
+        {
+          "id": "B",
+          "label": "B來源（像素風）",
+          "panels": [
+            {
+              "path": "../research/experiments/R005/B/P0/final.png",
+              "sha256": "5047b3d1f9c74eb8428a92f7b3ab0030d6dbdb0067b336873faf7c25c8574d37",
+              "title": "B：自適32色",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "",
+              "links": {}
+            },
+            {
+              "path": "../research/experiments/R005/B/P1/final.png",
+              "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "title": "B：自適30＋兩個藍色",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "ACCEPTED",
+              "note": "B/P1與你接受的BOX成品為相同PNG。",
+              "links": {}
+            }
+          ]
+        },
+        {
+          "id": "A",
+          "label": "A來源（保留失敗）",
+          "panels": [
+            {
+              "path": "../research/experiments/R005/A/P0/final.png",
+              "sha256": "3e193733f4dc4800e15735d390ec126ac5bce764ad12114e49ec058402b6d59c",
+              "title": "A：自適32色",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "REJECTED_METHOD",
+              "note": "",
+              "links": {}
+            },
+            {
+              "path": "../research/experiments/R005/A/P1/final.png",
+              "sha256": "cc4c02a3bfeb35ff0a5527e79fca4cadf55db8008b2351874a05ebbce1346198",
+              "title": "A：自適30＋兩個藍色",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "REJECTED_METHOD",
+              "note": "",
+              "links": {}
+            }
+          ]
+        }
+      ],
+      "notes": [],
+      "links": {
+        "完整研究紀錄": "../research/experiments/R005/RESULTS.md",
+        "Astra意見（非作者驗收）": "../research/experiments/R005/reviews/astra-results.json"
+      }
+    },
+    {
+      "id": "R002-R003",
+      "title": "R002／R003｜早期直接繪圖",
+      "question": "沒有模型設計圖，AI能畫到什麼程度？",
+      "change": "一般比例與Q版的幾何、人物高度都改了。",
+      "fixed": [
+        "128²空白畫布",
+        "直接工具指令",
+        "0次影像模型呼叫"
+      ],
+      "flow": [
+        "角色身份參照",
+        "AI寫格點與色群",
+        "工具原生繪製",
+        "局部修稿"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R002/A02/final.png",
+          "sha256": "0ff4d3bde93a28fb9bd43934756f76f041db4ac4aeded49f901368f83eb2d90e",
+          "title": "一般比例 A02",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "歷史直接繪圖試稿，不是後來模型生成的B。",
+          "links": {
+            "繪圖指令": "../research/experiments/R002/drawing-A02.json",
+            "圖層 trousers-boots": "../research/experiments/R002/A02/layers/trousers-boots.png",
+            "圖層 coat": "../research/experiments/R002/A02/layers/coat.png",
+            "圖層 arms": "../research/experiments/R002/A02/layers/arms.png",
+            "圖層 bracers": "../research/experiments/R002/A02/layers/bracers.png",
+            "圖層 belt": "../research/experiments/R002/A02/layers/belt.png",
+            "圖層 sword": "../research/experiments/R002/A02/layers/sword.png",
+            "圖層 hands": "../research/experiments/R002/A02/layers/hands.png",
+            "圖層 neck-collar": "../research/experiments/R002/A02/layers/neck-collar.png",
+            "圖層 shoulder-armor": "../research/experiments/R002/A02/layers/shoulder-armor.png",
+            "圖層 face": "../research/experiments/R002/A02/layers/face.png",
+            "圖層 hair": "../research/experiments/R002/A02/layers/hair.png"
+          }
+        },
+        {
+          "path": "../research/experiments/R003/A03/final.png",
+          "sha256": "f7e8d40a4cf9c4f272e2227d4e2c35892934c7be10e44e20e235a65fbdfed34f",
+          "title": "Q版 A03",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "REJECTED_METHOD",
+          "note": "歷史直接繪圖試稿，不是後來模型生成的B。",
+          "links": {
+            "繪圖指令": "../research/experiments/R003/drawing-A03.json",
+            "圖層 trousers-boots": "../research/experiments/R003/A03/layers/trousers-boots.png",
+            "圖層 coat": "../research/experiments/R003/A03/layers/coat.png",
+            "圖層 arms-bracers": "../research/experiments/R003/A03/layers/arms-bracers.png",
+            "圖層 belt": "../research/experiments/R003/A03/layers/belt.png",
+            "圖層 sword": "../research/experiments/R003/A03/layers/sword.png",
+            "圖層 hands": "../research/experiments/R003/A03/layers/hands.png",
+            "圖層 shoulder-armor-collar": "../research/experiments/R003/A03/layers/shoulder-armor-collar.png",
+            "圖層 face": "../research/experiments/R003/A03/layers/face.png",
+            "圖層 hair": "../research/experiments/R003/A03/layers/hair.png",
+            "圖層 pupil-finishing": "../research/experiments/R003/A03/layers/pupil-finishing.png"
+          }
+        }
+      ],
+      "summary": "Q版造型被否決；一般比例未另驗收。這是歷史探索，沒有採為目前基準。",
+      "status": "ARCHIVED",
+      "group": "history",
+      "choices": [],
+      "notes": [],
+      "links": {}
+    },
+    {
+      "id": "R001",
+      "title": "R001｜早期縮圖動畫",
+      "question": "既有動作插畫如何縮成像素？",
+      "change": "取樣濾鏡：NEAREST與LANCZOS。",
+      "fixed": [
+        "同一Pose來源",
+        "固定16色含透明",
+        "固定128²",
+        "原始非等速時間表"
+      ],
+      "flow": [
+        "既有動作圖",
+        "兩種取樣",
+        "同色盤與錨點",
+        "逐格／連播檢查"
+      ],
+      "panels": [],
+      "summary": "歷史前處理研究；不是原生像素生成，也沒有因新B可用就通過此動畫。",
+      "status": "ARCHIVED",
+      "group": "history",
+      "choices": [],
+      "notes": [
+        "地面與pivot是名義參考，不證明實際足底接觸。"
+      ],
+      "links": {
+        "完整研究紀錄": "../research/experiments/R001/RESULTS.md"
+      }
+    },
+    {
+      "id": "references",
+      "title": "外部像素風格參考",
+      "question": "可以參考哪些年代與細緻度？",
+      "change": "官方遊戲畫面／人物圖，供觀察樣式。",
+      "fixed": [],
+      "flow": [
+        "官方來源",
+        "風格觀察",
+        "同角色試稿",
+        "作者選樣"
+      ],
+      "panels": [],
+      "summary": "外部參考，不是本Lab產出或可直接使用的遊戲素材。",
+      "status": "REFERENCE",
+      "group": "history",
+      "choices": [],
+      "notes": [],
+      "links": {}
+    }
+  ],
+  "owner_labels": {
+    "ACCEPTED": "作者接受",
+    "REJECTED": "作者不接受",
+    "REJECTED_METHOD": "此方法不採用",
+    "NOT_REVIEWED": "未單獨驗收",
+    "REFERENCE_ONLY": "僅作來源參照"
+  },
+  "provenance_policy": "機械檢查／AI意見／作者判斷分開；每輪資料保留，後續結論追加。"
+}

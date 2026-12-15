@@ -1,0 +1,9 @@
+{
+  "status": "FAILED_BEFORE_READY",
+  "tool_chunk_id": "ddffa5",
+  "error": "ReferenceError: process is not defined",
+  "cause": "The loaded-panel render loop referred to a variable scoped inside the earlier asset loop.",
+  "fix": "Carry the isProcess field with each loaded panel and refer to v.isProcess in the final layout loop.",
+  "raw_or_sprite_pixels_changed": false,
+  "new_image_calls": 0
+}

@@ -1,0 +1,104 @@
+{
+  "post_id": "X007",
+  "number": 7,
+  "title": "選到一張B之後，同提示詞能再畫出來嗎？",
+  "folder": "devlogs/X007_選到一張B之後_同提示詞能重產嗎",
+  "status": "draft",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  },
+  "threads_copy_format": "muse-three-part-v1",
+  "source_record": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X007/LAYOUT-A02/story.json",
+  "sources": [
+    {
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261215-02/decision.json",
+      "sha256": "61f71893338b4c6f30e4eca3260bdc836f58166c034a9b90f69f4a08e0be407b"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R008/RESULTS.md",
+      "sha256": "d210d70dbd9581064cc8d4ddc24f96faaa5830e936ba136839100993a5dfe895"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R008/statistics.json",
+      "sha256": "57caf773266fd9f615c9452006b73b934ccec92a752cb62a8895c4f99706a105"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R009/contract.json",
+      "sha256": "220dc27a47736b4b1045b4c1db1621e7755ce7a681e42d6b96a2e122b2c1a1d2"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R009/statistics.json",
+      "sha256": "36e944b5c49bf1b3b867a1469006ef19699888f0f8f71b3747217feaa90a389b"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R009/RESULTS.md",
+      "sha256": "79ff619bd7ee9c1f029d1c09ef0f31b7612e1428ebc8f3c2048644fcee18ba54"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R009/reviews/astra-results.json",
+      "sha256": "a9cbc1c37ca22da1c3612846853d9f5ef36411d68cfe1794b7edfebacf2dd65a"
+    }
+  ],
+  "style_reference": {
+    "authority": "USER_SELECTED_MUSE_REWRITE",
+    "source": {
+      "path": "sprite-layer-lab/devlogs/L026_持劍手與劍柄軸線要分開檢查/threads-rewrite-20261214.md",
+      "sha256": "76e8868e0c5ea71f8424050fa8f25ac9283c1767f021920f50cccf4bd2ef599d"
+    },
+    "adopted": "三段：發現／具體問題；方法；限制與單一hashtag。"
+  },
+  "published_platforms": [],
+  "facebook": "【2D 精靈圖研究｜像素化與遊戲內驗證-7】\n選到一張B之後，同提示詞能再畫出來嗎？\n\n作者看完前幾輪，確認B原圖與BOX轉換可以，最近鄰與AI看圖從空白重畫都不採用。這次先把判斷綁到實際圖檔，失敗稿和原來的AI意見都留下，不把「程式能重播」當成「畫得好」。\n\n接著要回答另一個問題：可接受的是這一張圖，還是一條比較穩定的工作流？所以先不擴方向，用原B的同一份提示詞、身份參照與工具路徑，再產兩次。每張都保留模型原圖，再套相同BOX、固定色盤與透明規則，沒有加局部修圖。\n\n中間先踩到一次執行錯誤。R008實際呼叫把像素風Style改成普通插畫，收存時的精確腳本核對攔下了這件事。這次花了1次呼叫、36.591秒，回圖仍保存，但有效B樣本是0；整批停止，第二張沒繼續。它不能混入同條件對照，也不能算模型畫不好。\n\nR009改為直接讀取已審查的JSON封包，核對同一份位元組、實驗編號與一次領取紀錄後，才交給模型。兩次有效產圖分別42.370秒、38.265秒。原圖、BOX成品、座標、色盤、檢查與耗時都在同一頁，能選重產1或2，再分開看原圖及小圖。\n\n這輪新候選仍待作者驗收。兩次生成只是小規模重產觀察；seed和底層影像模型版本不可取得，不能說已鎖定模型，也不能用兩張圖估長期成功率。原圖生成耗時與BOX處理時間分開記，未量到的AI規劃工時不補成假數字。\n\n現在先比較完正面產圖與工作流，定案後才做其他方向。對我來說，這輪新增的經驗不只是再拿兩張圖來看，而是先證明：我們比較的，真的是預先說好的條件。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+  "threads": [
+    "1/3 一張像素圖可以，不代表同提示詞再產也穩。\n\n作者接受B原圖與BOX，最近鄰與AI重畫不採用。接下來先固定正面重產兩次，原圖和BOX成品分開看，暫不擴方向。\n\n你會先選一張最好看的，還是先確認這條流程能不能再做一次？\n\n【2D 精靈圖研究｜像素化與遊戲內驗證-7】 · 1/3",
+    "2/3 重產前先遇到執行偏差：R008實送的Style變成普通插畫。核對攔下後，1次呼叫仍保留，但0個有效B樣本，沒有硬算進比較。\n\nR009改成直接讀已核對的檔案封包，兩次產圖42.370秒／38.265秒，再套同一BOX規則，沒有局部修圖。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+    "3/3 新圖還沒經作者驗收；程式檢查通過，也不能代替這一步。\n\n只有2張重產圖，底層模型版本和seed未知，先不宣稱成功率或量產穩定。把失敗、條件與原圖保留下來，下次才知道改進從哪裡開始。 #像素美術\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab"
+  ],
+  "series_theme": "2D 精靈圖研究｜像素化與遊戲內驗證",
+  "heading": "【2D 精靈圖研究｜像素化與遊戲內驗證-7】",
+  "publication_evidence": null,
+  "counts": {
+    "facebook_characters": 702,
+    "threads_characters": [
+      141,
+      173,
+      151
+    ],
+    "instagram_characters": 234
+  },
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "22731bf5cb4088d2eee4ef1accbdef606625d549c284f605a40df63056f17233"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "de638c19bc07c4aa3d352a15ea13575dca7a440d115e4fee7cfbd225f1a54a6a"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "2898d3c919cb91a3f37d86c5471cd0a69410e30f58707831dcf021c098c53418"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "c771f36a4e3da876ee50a0a83e6393acc3e4ae009682088461f88130243a1420"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "780e092a117608ef63252949f077fb87c21f0faec56762554b66e0a6f1c3ee28"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "a2841e035d7597d9130ac02212011df452d174b84d1b77b078cca4b5b154ee95"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab pixel",
+  "instagram": "【2D 精靈圖研究｜像素化與遊戲內驗證-7】\n選到一張B之後，再測兩次同請求。\n\n原B與BOX已獲接受；最近鄰、AI重畫保留失敗。R008提示詞執行偏差被攔下，不算有效B樣本。R009直接讀核准封包，2次原圖各套同一BOX，沒有局部修圖。\n\n兩張新圖仍待作者驗收，n=2不能代表量產穩定；先比較完正面工作流，再做其他方向。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab\n#像素美術 #PixelArt #遊戲開發"
+}

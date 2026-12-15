@@ -1,0 +1,23 @@
+{
+  "unittest": {
+    "command": "python -B -X utf8 -m unittest discover -s sprite-pixel-lab/tests -p test_b_repeat_file_guard.py -v",
+    "exit_code": 0,
+    "tests": 10,
+    "stdout": "Ran 10 tests in 0.377s; OK"
+  },
+  "node_standard_runner": {
+    "chunk_id": "df6565",
+    "wall_time_seconds": 0.7893328,
+    "exit_code": 0,
+    "original_token_count": 79,
+    "output": "✔ valid packet calls exactly once (8.4029ms)\n✔ wrong job calls zero (0.585ms)\n✔ wrong hash calls zero (0.1467ms)\n✔ empty JSON calls zero (0.1283ms)\n✔ missing transparency calls zero (0.1713ms)\nℹ tests 5\nℹ suites 0\nℹ pass 5\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 217.1341\n"
+  },
+  "previous_node_attempt": {
+    "command": "node --test sprite-pixel-lab/tests/test_file_packet_loader.mjs",
+    "exit_code": 1,
+    "error": "spawn EPERM",
+    "actual_test_cases_executed": 0,
+    "recovery": "unchanged suite with normal subprocess permissions"
+  },
+  "scope": "mock fixtures only; 0 actual image calls"
+}

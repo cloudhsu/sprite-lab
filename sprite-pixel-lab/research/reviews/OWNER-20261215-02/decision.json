@@ -1,0 +1,55 @@
+{
+  "id": "PIXEL-OWNER-20261215-02",
+  "date": "2026-12-15",
+  "source": "User conversation",
+  "original_user_wording": [
+    "B的圖跟B的Box轉換ok,其他不行",
+    "AI看圖重畫也是完全不行"
+  ],
+  "accepted": [
+    {
+      "id": "B_RAW",
+      "label": "模型生成的B像素風原圖",
+      "path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+      "sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104"
+    },
+    {
+      "id": "B_BOX",
+      "label": "B的BOX轉換",
+      "path": "sprite-pixel-lab/research/experiments/R006/BOX/final.png",
+      "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c"
+    }
+  ],
+  "accepted_identical_aliases": [
+    {
+      "id": "R005_B_P1",
+      "same_as": "B_BOX",
+      "basis": "Exact PNG bytes/SHA-256 identical, not an additional independent owner judgment",
+      "path": "sprite-pixel-lab/research/experiments/R005/B/P1/final.png",
+      "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c"
+    }
+  ],
+  "rejected": [
+    {
+      "id": "B_NEAREST",
+      "label": "最近鄰轉換",
+      "path": "sprite-pixel-lab/research/experiments/R006/NEAREST/final.png",
+      "sha256": "be02156e95cc551a751bb22afc35e89b43ae1423080f4ceb8fe0fc840be45fa0"
+    },
+    {
+      "id": "B_REDRAW_A02",
+      "label": "AI看B從空白畫布重畫",
+      "path": "sprite-pixel-lab/research/experiments/R007/A02/final.png",
+      "sha256": "df237e1d3b4dfb39c420593b86a679b8f87b3a4961c60167a50a9cf1f2b66050"
+    }
+  ],
+  "workflow_decision": {
+    "continue_baseline": "B pixel-style raw → BOX reduction with the accepted fixed palette/alpha/placement",
+    "stop_current_redraw_branch": "R007 root-AI blank-canvas redraw implementation is rejected; no further unsolicited repair/generation",
+    "retain": "All versions, stages, layers and previous AI reviews remain as comparison history"
+  },
+  "scope": "Current single front-facing character and shown final results. Does not accept animation, all directions, every B intermediate, or a universal model/tool quality claim.",
+  "specific_reason": "NOT_PROVIDED; do not invent a defect or attribute AI hypotheses to owner",
+  "new_image_calls": 0,
+  "historical_records_rewritten": false
+}

@@ -1,0 +1,25 @@
+{
+  "status": "MODEL_TRIAL_ALLOWED",
+  "candidate_sha256": "4c33a8194778c28fb2dba786a928536daba883acbf026a5b9b210ad8ec81993f",
+  "candidate_file": "candidate-v2.json",
+  "jobs": [
+    "PIXEL-R008-B-REPEAT-01",
+    "PIXEL-R008-B-REPEAT-02"
+  ],
+  "reviewer": "Astra",
+  "verified_bound_files": 18,
+  "session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "scope": "僅這兩個正面站姿 job 順序執行，由既有 Luna 各呼叫一次內建影像工具。",
+  "budget": {
+    "maximum_builtin_calls": 2,
+    "max_calls_per_job": 1,
+    "retries": 0,
+    "repair_calls": 0,
+    "external_API_or_key_access": false
+  },
+  "limits": [
+    "每次建立一次性 claim 前須核對整份 leased hold 與核准封包。第一張待回、失敗、未收存或收據與原圖 SHA 不符即不得開第二張。工具或審核錯誤停止；結束後依原 hold 位元還原。",
+    "僅比較相同請求路徑下的可見差異；後端模型與 seed 未提供，兩張不足以估成功率。藏在握柄後的手指與握持深度仍依實圖列未知。",
+    "固定 BOX 衍生處理，供作者比較；此預審不核可重畫、動作、其他方向或任何新圖的美術品質。"
+  ]
+}
