@@ -1,0 +1,139 @@
+{
+  "lab_id": "pixel",
+  "post_id": "X004",
+  "number": 4,
+  "theme": "2D 精靈圖研究｜像素化與遊戲內驗證",
+  "folder": "X004_A組範例_一般2D插畫轉像素",
+  "title": "A組範例：先產一般2D插畫，再轉成像素",
+  "sources": [
+    {
+      "path": "sprite-pixel-lab/research/experiments/R004/contract.json",
+      "sha256": "9fce4d35c8ee3fff78d73ff26f35fb47180a35c242d243d2155f61a741bba399"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R004/RESULTS.md",
+      "sha256": "2114dab3e7881a376631fcf0976e5cb6194ea568bc7b7510d65b5bf7a6cc25be"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R004/reviews/astra-results.json",
+      "sha256": "34f5fc14af5a83dfdf438fd0efff861356b8017365747683d6462ebd6d47b55a"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R004/amendments/OWNER-REVIEW-20261215-A01.json",
+      "sha256": "36dae607861a1e588e83fcb3c45abb3729e094292d19561b7cf5f570db0f8a2c"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R005/contract.json",
+      "sha256": "1db9384af7e771b125c5157547ef4a00b3643d026761c747108041b037de5992"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R005/metrics.json",
+      "sha256": "fe01857541a46ba87ae600ccd455cb5640b67ba44dd25aa2396dce12518e1809"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R005/amendments/OWNER-REVIEW-20261215-A01.json",
+      "sha256": "f05aabc22faddabcc8cae3d7acd89f5d331ee7a1af8826169cd273c1bc0f0a03"
+    },
+    {
+      "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/history/WORKFLOW-EXAMPLES-20261215/writing-brief.json",
+      "sha256": "a796801bf317109a4ec93b5016b6eba9b5fc9e6782c0970b35d223970583cec5"
+    }
+  ],
+  "style_reference": {
+    "authority": "USER_SELECTED_MUSE_REWRITE",
+    "source": {
+      "path": "sprite-layer-lab/devlogs/L026_持劍手與劍柄軸線要分開檢查/threads-rewrite-20261214.md",
+      "sha256": "76e8868e0c5ea71f8424050fa8f25ac9283c1767f021920f50cccf4bd2ef599d"
+    },
+    "source_commit": "0241947e",
+    "adopted": "First-part hook + concrete finding + question; method and repository in reply two; limits and single hashtag in reply three."
+  },
+  "artifact_review_label": "文稿作者尚未驗收",
+  "facebook": "【2D 精靈圖研究｜像素化與遊戲內驗證-4】\nA組範例：先產一般2D插畫，再轉成像素\n\n這次先把不被接受的A組留下來，作為完整範例。作者看過R004、R005後表示兩輪都是B較好，無法接受A；沒有指定是哪個部位導致這個判斷，不能替作者補上理由。\n\nA的起點是原始白髮劍士圖。這張舊圖只提供髮型、服裝、肩甲和右手持劍等身份，新的正面站姿另寫進提示詞。Luna呼叫產圖工具，要求平滑線條、清楚賽璐璐色塊的一般2D Q版插畫，這一步還沒有製作原生像素圖。\n\n收到1024×1536的透明原圖後，再由Python處理：依前景輪廓整體等比縮到固定範圍，用BOX縮格，量化為最多32色，將透明度轉成二值，放進128×128畫布。處理座標和參數都有保存。工具只在轉換已有畫面，不會自行重想眼神、衣褶或輪廓。\n\nA的轉換稿仍看得出白髮、肩甲、外套和單劍，五官與藍眼色卻變弱。AI看圖後只在臉部範圍做四個繪圖操作，實際改了6個像素，區外沒有變；這種很小的修繪，沒有重畫整張角色。Astra認為嘴線與眼部深淺略可讀，這個局部改善並未改變作者不接受A組成品的判斷。\n\nR005再從同一張A原圖重跑色盤對照：自適32色，對照自適30色加兩個保留藍色。眼區藍色占優像素從0到3，但全圖其他顏色也跟著變。這輪沒有再產圖，也不是拿已修過的A圖接著畫；作者仍偏好B。\n\n與B流程真正不同的地方在產圖那一步：A先產一般插畫，B直接產像素風角色。兩者後來都經過相同縮格、量化和小範圍修繪。A這張的失敗只能說明這次選用的設計與處理組合沒有被接受，不能推出所有一般2D圖轉像素都不可行。\n\n這個案例讓下一輪有具體問題可測：保留原圖作對照，改用角色部位的色盤與色群重建，是否比只補幾點更有效？這還是後續計畫，尚未實驗。A來源只生成一次，工具等待36.883秒；沒有做四方向動畫，也沒有把程式通過當美術接受。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+  "threads": [
+    "1/3 一張完成度不錯的2D插畫，縮成像素後也可能不被接受。\n\n這次A先產一般2D角色，再做128²縮格與32色轉換。局部修了6像素，作者看過兩輪後仍表示無法接受A，較偏好B。\n\n你會先重畫整個臉部色群，還是從角色設計比例重試？\n\n【2D 精靈圖研究｜像素化與遊戲內驗證-4】 · 1/3",
+    "2/3 承上：A先由Luna請模型產平滑的一般2D正面Q版，再交Python縮格、量化與透明處理。B在產圖時就要求像素風格，後面才接相同工具流程。\n\n原圖、轉換稿和局部修繪分開保留；轉換不是AI從空白畫布重畫。\n\n完整紀錄在 Sprite Lab：https://github.com/cloudhsu/sprite-lab",
+    "3/3 R005沿用A原圖改色盤，沒有再產圖。眼區保留到更多藍色，也連帶改變全圖其他顏色，仍未獲作者接受。\n\n這是一張來源的失敗例，不能代表一般2D轉像素全部不行；具體不接受的原因也沒有替作者猜。尚未做四向動畫。 #像素美術\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab"
+  ],
+  "instagram": "【2D 精靈圖研究｜像素化與遊戲內驗證-4】\n先產一般2D插畫，再轉像素：A組怎麼做？\n\n原身份參照 → 模型產一般2D正面Q版 → Python縮格／32色／透明 → 局部修繪6像素。\n\n原圖的五官與眼色在小圖變弱；R005另從原圖改色盤，仍未改變作者「無法接受A、較偏好B」的判斷。作者沒有指定是哪個部位造成不接受，我們保留原話與前後圖。\n\n這是一張來源的工作流範例，並非所有一般2D轉像素方法的結論；尚未製作四向動畫。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab\n#像素美術 #PixelArt #遊戲開發",
+  "cards": [
+    {
+      "title": "A組：一般2D圖轉像素",
+      "body": "左是模型一般2D參照縮覽，右是128²轉換稿。作者在R004／R005都不接受A成品；保留這條流程作失敗例。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/history/WORKFLOW-EXAMPLES-20261215/media/A-raw-to-converted.png",
+          "sha256": "7bea54f74356fd03d713feb474a0b509da203f6b7030aa6474437ff0a9ceaa14",
+          "height": 450,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "1 先請模型畫一般2D角色",
+      "body": "同一身份圖另寫正面站姿，要求平滑線條與cel色塊。原圖1024×1536；這一步還沒有畫原生像素。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/history/WORKFLOW-EXAMPLES-20261215/media/A-raw-to-converted.png",
+          "sha256": "7bea54f74356fd03d713feb474a0b509da203f6b7030aa6474437ff0a9ceaa14",
+          "height": 450,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "2 A、B在哪一步分開？",
+      "body": "起點同一身份參照；產圖媒材不同，後面共用Python處理。流程圖是說明，不是新實驗結果。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/history/WORKFLOW-EXAMPLES-20261215/media/A-B-workflow.png",
+          "sha256": "99d28ef510ae50d5062b31af6160f1dccad30ddab56f4aa28daae231b1b89999",
+          "height": 450,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "3 局部修6像素，沒有整張重畫",
+      "body": "A四個操作，實變6像素，指定區外0變動。五官對比略變，沒有補回整套臉部色群。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/history/WORKFLOW-EXAMPLES-20261215/media/A-local-before-after.png",
+          "sha256": "d17db9f4f57637866c8142de87566b3536c78272246538b5f7b1e8b2f06ceae4",
+          "height": 458,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "4 色盤小試，仍未獲接受",
+      "body": "R005重用A原圖，0次新產圖。眼區藍色點0→3，但其他區域也換色；作者仍比較偏好B。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R004/comparisons/A-palette-comparison.png",
+          "sha256": "c5fd1f40bb45b0fe6f456bb7edfa9746877ad4dd4eec2e477d708024e6bd0e79",
+          "height": 458,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "5 保留A失敗例，再研究B",
+      "body": "作者兩輪都較偏好B，無法接受A；未指定原因。單張差異不能推成一般插畫流程全部失敗。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R004/comparisons/retouched-pair.png",
+          "sha256": "2806726fc97f7c7014f566a7f2778dde977a1bb74da14ccb6977deb962807ff1",
+          "height": 458,
+          "resample": "NEAREST"
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "audience": "想用AI與像素工具製作遊戲角色的開發者",
+    "structure": "Failure worked example",
+    "claim": "Explain actual A lineage and preserve rejection without inventing its cause",
+    "owner_art_status": "A rejected; B comparatively preferred, final acceptance unconfirmed"
+  }
+}

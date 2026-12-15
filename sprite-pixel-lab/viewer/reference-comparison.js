@@ -15,7 +15,7 @@ async function render(){
     canvas.width=isRaw?img.naturalWidth:128;canvas.height=isRaw?img.naturalHeight:128;
     canvas.style.width=(isRaw?Math.min(384,innerWidth-36):128*scale)+'px';canvas.style.height='auto';
     const c=canvas.getContext('2d');c.fillStyle=bg;c.fillRect(0,0,canvas.width,canvas.height);c.imageSmoothingEnabled=false;c.drawImage(img,0,0);
-    const caption=document.createElement('p');caption.style.maxWidth='500px';caption.textContent=arm.label+' · '+(isRaw?'原始'+img.naturalWidth+'×'+img.naturalHeight+'縮覽，不代表邏輯網格':128+'×128原生圖 · '+scale+'×')+' · '+arm.owner_label;
+    const caption=document.createElement('p');caption.style.maxWidth='500px';caption.textContent=arm.label+' · '+(isRaw?'原始'+img.naturalWidth+'×'+img.naturalHeight+'縮覽，不代表邏輯網格':128+'×128原生圖 · '+scale+'×')+' · '+(isRaw?(arm.raw_review_label||arm.owner_label):arm.owner_label);
     const metrics=document.createElement('p');metrics.style.maxWidth='500px';metrics.textContent=arm.metrics;
     const links=document.createElement('p');for(const [name,url]of Object.entries(arm.links||{})){const a=document.createElement('a');a.href=url;a.target='_blank';a.textContent=name;a.style.marginRight='12px';links.append(a);}
     row.append(canvas,caption,metrics,links);rows.push(row);

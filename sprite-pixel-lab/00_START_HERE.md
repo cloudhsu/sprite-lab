@@ -11,7 +11,7 @@
 - [X 系列日誌](devlogs/index.html)：新篇草稿，作者尚未驗收。
 - 共用工具／免費通道調查：[docs/pixel-art-tools](../docs/pixel-art-tools/README.md)。未呼叫新雲端服務。
 
-目前[R002一般比例](research/experiments/R002/RESULTS.md)尚未驗收；[R003 Q版最新A03](research/experiments/R003/RESULTS-A03.md)已被作者否決造型，[原稿與追加回饋保留](research/experiments/R003/amendments/OWNER-REVIEW-20261215.json)。[R004兩種參照對照](research/experiments/R004/RESULTS.md)及[R005保留關鍵色](research/experiments/R005/RESULTS.md)已試作，作者尚未驗收；沒有新四向動畫。操作教學為X001，舊縮圖稿順延X002，X003記錄醜案例與換參照後的發現；舊稿保留。R001仍是前處理研究，見 [原範圍更正](research/amendments/PIXEL-SCOPE-20261215/README.md)。
+目前[R002一般比例](research/experiments/R002/RESULTS.md)尚未驗收；[R003 Q版最新A03](research/experiments/R003/RESULTS-A03.md)已被作者否決造型，[原稿與追加回饋保留](research/experiments/R003/amendments/OWNER-REVIEW-20261215.json)。R004／R005最新作者回饋為A不接受、B比較偏好，尚未確認B定稿，見[樣式表](STYLE_TARGET.md)；沒有新四向動畫。操作教學X001、縮圖稿X002、探索X003均保留；X004／X005分別說明A失敗例與B如何從身份圖生成像素風參照，再用同規則工具處理。其他[工作流選項與下一輪建議](../docs/pixel-art-tools/WORKFLOW_OPTIONS.md)分列已測／未測。R001仍是前處理研究，見 [原範圍更正](research/amendments/PIXEL-SCOPE-20261215/README.md)。
 
 重播一般版的可編輯來源：在專案根執行 `python sprite-pixel-lab/tools/replay_drawing.py --source research/experiments/R002/drawing-A02.json --name normal-check`。輸出到新建的runtime/REPLAY-normal-check，不覆寫研究；名稱已存在就換新名稱。Q版來源改為research/experiments/R003/drawing-A03.json。這只重播繪圖指令，不會呼叫圖片模型。
 

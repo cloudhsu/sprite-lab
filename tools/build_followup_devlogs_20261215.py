@@ -41,7 +41,7 @@ def build(story_path):
     registry=json.loads((ROOT/'lab-registry.json').read_bytes())
     lab=next(x for x in registry['labs'] if x['id']==story['lab_id'])
     app=ROOT/lab['path'];folder=ROOT/lab['devlogs']/story['folder']
-    if story['post_id'] not in {'L057','P018','X001','X002','X003'} or not folder.name.startswith(story['post_id']+'_'):
+    if story['post_id'] not in {'L057','P018','X001','X002','X003','X004','X005'} or not folder.name.startswith(story['post_id']+'_'):
         raise ValueError('This builder only owns the named continuation drafts')
     for row in story['sources']:
         if sha(ROOT/row['path'])!=row['sha256']:raise ValueError('Changed research source')
@@ -76,7 +76,8 @@ def build(story_path):
         end=wrapped(draw,card['body'],(56,y+10),968,size=31)
         if end>1235:raise ValueError('Card overflow: '+str(i+1))
         draw.line((56,1260,1024,1260),fill='#b9ccc0',width=2)
-        draw.text((56,1282),f"{story['post_id']} · 實測圖／診斷對照 · 作者尚未驗收",font=font(23),fill='#58736a')
+        review_label=story.get('artifact_review_label','作者尚未驗收')
+        draw.text((56,1282),f"{story['post_id']} · 實測圖／診斷對照 · {review_label}",font=font(23),fill='#58736a')
         if i==0:add_cover_logo.apply(canvas)
         buf=io.BytesIO();canvas.convert('RGB').save(buf,format='PNG')
         path=folder/f'{i+1:02}_{LABELS[i]}.png';outputs[path]=buf.getvalue()
