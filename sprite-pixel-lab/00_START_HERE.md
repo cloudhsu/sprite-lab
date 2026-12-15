@@ -1,14 +1,17 @@
 # Sprite Pixel Lab
 
-文件 ID：PIXEL-ENTRY-001｜v1.0｜2026-12-15｜維護 root｜作者驗收：使用者。
+文件 ID：PIXEL-ENTRY-001｜v1.1｜2026-12-15｜維護 root｜作者驗收：使用者。
 
-本 Lab 使用 **Pyxel（Python 遊戲引擎）**研究像素素材、色盤、固定錨點與動畫顯示。雲端 **PixelLab AI** 是另一個服務，不能混稱同一工具。原始研究留在本 Lab 的 `research/`；根目錄 evidence 只收技能蒸餾。
+本 Lab 研究 **AI 搭建並使用像素工具直接繪製角色與動作**。第一步做出可編輯、可重播、有像素美術完成度的同角色正面圖，再選風格／細緻度，之後做N/E/S/W四方向動作，穩定後才八向。Pyxel可供繪製API及播放驗證，工具不限一款；雲端PixelLab是另一個候選服務。原始研究留在本Lab的research，根evidence只收技能蒸餾。
 
-- [現行方法](METHOD.md)、[後續實驗](EXPERIMENT_PLAN.md)
+- [實驗定義](EXPERIMENT_DEFINITION.md)、[樣式選擇草案](STYLE_TARGET.md)、[現行方法](METHOD.md)、[分階段計畫](EXPERIMENT_PLAN.md)
+- [紅白機／超任／後期參考範例](../docs/pixel-art-tools/PIXEL_ART_REFERENCES.md)：先用同角色正面決定樣式，不直接套用別款角色。
 - [R001 契約](research/experiments/R001/contract.json)、[實測結果](research/experiments/R001/RESULTS.md)
 - [統一成果檢視器](viewer/index.html)：逐格、非等速動畫、深淺背景、整數放大、原生 Pyxel 擷取。
 - [X 系列日誌](devlogs/index.html)：新篇草稿，作者尚未驗收。
 - 共用工具／免費通道調查：[docs/pixel-art-tools](../docs/pixel-art-tools/README.md)。未呼叫新雲端服務。
+
+目前AI直接像素繪圖試作尚未執行。R001與X001是已完成的縮圖／色盤前處理試驗，保留其原始結論，不當作新主線已畫出人物；見 [範圍更正](research/amendments/PIXEL-SCOPE-20261215/README.md)。
 
 啟動本機檢視：在專案根目錄執行 `python sprite-pixel-lab/serve_viewer.py`，再開啟 <http://127.0.0.1:8769/viewer/>。不要直接以 file URL 開成果頁，資料透過本機 HTTP 讀取。
 

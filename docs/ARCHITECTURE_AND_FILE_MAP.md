@@ -69,3 +69,5 @@ R025完整來源視窗對照未採用，METHOD0.21只採固定逆映射與未知
 ## Pixel Lab 與工具調查（2026-12-15）
 
 `sprite-pixel-lab` 的原始研究在 `research/`；共用工具調查整合於 `docs/pixel-art-tools/`，不保留根 `doc/`。X 系列使用 registry、flat-post-files-v1 與單一 devlogs/index.html。R001 重用 Pose 來源做固定像素轉換，0 次新 API；原生 headless 擷取與網頁投影分開。研究頁由 serve_viewer.py 在 127.0.0.1:8769 服務，只暴露本 Lab。新 Lab 沒有歷史 evidence 路徑，不增加舊路徑解析授權。
+
+同日使用者澄清主線為AI搭建／操作像素工具直接繪製，不限產圖模型。`EXPERIMENT_DEFINITION.md`管研究定義，`STYLE_TARGET.md`是待選角色樣式草案：先正面候選與細緻度，再四方向動作，穩定才八向。R001／X001保留其原方法，舊入口／METHOD／PLAN／registry／治理／viewer hash與快照在 `research/amendments/PIXEL-SCOPE-20261215`。NES／SNES／後期的共用範例在 `docs/pixel-art-tools/`，正式繪圖來源和修訂仍留Lab/research。

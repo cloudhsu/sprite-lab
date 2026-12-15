@@ -1,0 +1,661 @@
+{
+  "document_id": "SPRITE-PIXEL-REF-001",
+  "schema": "sprite-pixel-art-reference-survey-1",
+  "version": "1.0",
+  "checked_date": "2026-12-15",
+  "timezone": "Asia/Taipei",
+  "scope": "Official visual references for user-defined AI-operated native pixel-art tools; same-character front style choice first, N/E/S/W actions next, eight directions after stability",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "display": "作者尚未驗收"
+  },
+  "source_count": 15,
+  "game_count": 9,
+  "asset_count": 13,
+  "group_counts": {
+    "NES_FAMICOM": 2,
+    "SNES_LINEAGE": 3,
+    "LATE_GBA_MODERN": 4
+  },
+  "front_candidate_viewing_order": [
+    {
+      "rank": 1,
+      "game_id": "gba-minish",
+      "status": "PROPOSED_NOT_SELECTED",
+      "reason": "Actual south-facing top-down character; balanced detail reference"
+    },
+    {
+      "rank": 2,
+      "game_id": "nes-zelda",
+      "status": "PROPOSED_NOT_SELECTED",
+      "reason": "Clear front minimal-cluster baseline; display image not native canvas"
+    },
+    {
+      "rank": 3,
+      "game_id": "snes-chrono-lineage",
+      "status": "PROPOSED_NOT_SELECTED",
+      "reason": "More detailed standing figures; modern port caveat"
+    },
+    {
+      "rank": 4,
+      "game_id": "snes-alttp",
+      "status": "NEEDS_CLEARER_FRONT_EVIDENCE",
+      "reason": "Low-resolution official previews only"
+    }
+  ],
+  "visual_assessment_limits": {
+    "color_counts_not_inferred": true,
+    "asset_dimensions_not_character_dimensions": true,
+    "static_images_not_animation_validation": true,
+    "hd2d_selected": false,
+    "source_images_are_reference_not_reusable_project_art": true
+  },
+  "local_actions": {
+    "ai_generations": 0,
+    "installs": 0,
+    "credential_reads": 0,
+    "game_downloads": 0,
+    "game_capture_runs": 0,
+    "images_written_to_disk": 0,
+    "commercial_sprite_sheets_downloaded": 0,
+    "git_mutations": 0
+  },
+  "sources": [
+    {
+      "source_id": "S-NES-ZELDA",
+      "url": "https://www.nintendo.com/jp/famicom/software/zelda1/index.html",
+      "title": "Nintendo：ゼルダの伝説",
+      "checked_date": "2026-12-15",
+      "purpose": "官方NES/FDS作品內容及像素展示資產",
+      "retrieval_method": "web_open_and_official_public_content",
+      "content_hash": "NOT_CAPTURED"
+    },
+    {
+      "source_id": "S-MARIO-HISTORY",
+      "url": "https://www.nintendo.com/jp/character/mario/history/index.html",
+      "title": "Nintendo：マリオポータル History",
+      "checked_date": "2026-12-15",
+      "purpose": "SMB/SMW年代、平台、gallery入口；JS內容另追官方JSON",
+      "retrieval_method": "web_open_and_official_public_content",
+      "content_hash": "NOT_CAPTURED"
+    },
+    {
+      "source_id": "S-ALTTP",
+      "url": "https://www.nintendo.co.jp/n02/shvc/zl/index.html",
+      "title": "Nintendo：ゼルダの伝説 神々のトライフォース 原SNES頁",
+      "checked_date": "2026-12-15",
+      "purpose": "三張官方GIF來源；原頁Shift_JIS，文字需按正確編碼讀",
+      "retrieval_method": "web_open_and_official_public_content",
+      "content_hash": "NOT_CAPTURED"
+    },
+    {
+      "source_id": "S-SMW",
+      "url": "https://www.nintendo.co.jp/clvs/soft/mario_world.html",
+      "title": "Nintendo：Super Mario World — SNES Classic",
+      "checked_date": "2026-12-15",
+      "purpose": "確認SNES作品身分與官方操作影片入口；畫面asset取Mario History",
+      "retrieval_method": "web_open_and_official_public_content",
+      "content_hash": "NOT_CAPTURED"
+    },
+    {
+      "source_id": "S-CT-STEAM",
+      "url": "https://store.steampowered.com/app/613830/CHRONO_TRIGGER/",
+      "title": "Square Enix：CHRONO TRIGGER Steam官方商店",
+      "checked_date": "2026-12-15",
+      "purpose": "現代移植版官方畫面及graphics已更新的說明",
+      "retrieval_method": "web_open_and_official_public_content",
+      "content_hash": "NOT_CAPTURED"
+    },
+    {
+      "source_id": "S-MINISH",
+      "url": "https://www.nintendo.co.jp/event/e3/gbasoft/legendofzelda/index.html",
+      "title": "Nintendo E3：The Minish Cap",
+      "checked_date": "2026-12-15",
+      "purpose": "GBA E3預覽官方畫面；版本未當成零售逐像素相同",
+      "retrieval_method": "web_open_and_official_public_content",
+      "content_hash": "NOT_CAPTURED"
+    },
+    {
+      "source_id": "S-CROSSCODE",
+      "url": "https://store.steampowered.com/app/368340/CrossCode/",
+      "title": "Radical Fish / Deck13：CrossCode Steam官方商店",
+      "checked_date": "2026-12-15",
+      "purpose": "現代作品；SNES-style官方自述與gallery",
+      "retrieval_method": "web_open_and_official_public_content",
+      "content_hash": "NOT_CAPTURED"
+    },
+    {
+      "source_id": "S-OWLBOY",
+      "url": "https://store.steampowered.com/app/115800/Owlboy/",
+      "title": "D-Pad Studio：Owlboy Steam官方商店",
+      "checked_date": "2026-12-15",
+      "purpose": "側視飛行畫面與官方作品定位",
+      "retrieval_method": "web_open_and_official_public_content",
+      "content_hash": "NOT_CAPTURED"
+    },
+    {
+      "source_id": "S-CHAINED",
+      "url": "https://store.steampowered.com/app/1229240/Chained_Echoes/",
+      "title": "Umami Tiger / Deck13：Chained Echoes Steam官方商店",
+      "checked_date": "2026-12-15",
+      "purpose": "現代16-bit-style自述及gallery",
+      "retrieval_method": "web_open_and_official_public_content",
+      "content_hash": "NOT_CAPTURED"
+    },
+    {
+      "source_id": "S-MARIO-DATA",
+      "url": "https://www.nintendo.com/jp/character/mario/assets/json/history/history.json",
+      "title": "Nintendo Mario History official JSON",
+      "checked_date": "2026-12-15",
+      "purpose": "確認SMB/SMW gallery圖片URL；其影片note明示3DS Virtual Console",
+      "retrieval_method": "in_memory_urllib_json_read_no_auth",
+      "content_hash": "NOT_CAPTURED"
+    },
+    {
+      "source_id": "S-STEAM-API-368340",
+      "url": "https://store.steampowered.com/api/appdetails?appids=368340&l=english",
+      "title": "Steam official appdetails: CrossCode",
+      "checked_date": "2026-12-15",
+      "purpose": "只讀公開screenshots.path_thumbnail/path_full；不用community上傳圖",
+      "retrieval_method": "in_memory_urllib_json_read_no_auth",
+      "content_hash": "NOT_CAPTURED"
+    },
+    {
+      "source_id": "S-STEAM-API-115800",
+      "url": "https://store.steampowered.com/api/appdetails?appids=115800&l=english",
+      "title": "Steam official appdetails: Owlboy",
+      "checked_date": "2026-12-15",
+      "purpose": "只讀公開screenshots.path_thumbnail/path_full；不用community上傳圖",
+      "retrieval_method": "in_memory_urllib_json_read_no_auth",
+      "content_hash": "NOT_CAPTURED"
+    },
+    {
+      "source_id": "S-STEAM-API-1229240",
+      "url": "https://store.steampowered.com/api/appdetails?appids=1229240&l=english",
+      "title": "Steam official appdetails: Chained Echoes",
+      "checked_date": "2026-12-15",
+      "purpose": "只讀公開screenshots.path_thumbnail/path_full；不用community上傳圖",
+      "retrieval_method": "in_memory_urllib_json_read_no_auth",
+      "content_hash": "NOT_CAPTURED"
+    },
+    {
+      "source_id": "S-STEAM-API-613830",
+      "url": "https://store.steampowered.com/api/appdetails?appids=613830&l=english",
+      "title": "Steam official appdetails: CHRONO TRIGGER",
+      "checked_date": "2026-12-15",
+      "purpose": "只讀公開screenshots.path_thumbnail/path_full；不用community上傳圖",
+      "retrieval_method": "in_memory_urllib_json_read_no_auth",
+      "content_hash": "NOT_CAPTURED"
+    },
+    {
+      "source_id": "S-CT-SNES",
+      "url": "https://www.jp.square-enix.com/company/ja/news/pdf/f68ae2fcc47ed772bdd2459fe089ac55.pdf",
+      "title": "Square Enix 2008-10-02：CHRONO TRIGGER移植公告",
+      "checked_date": "2026-12-15",
+      "purpose": "第1頁明示原作1995年SNES；只用於作品出身，不用於現代port像素規格",
+      "retrieval_method": "official_web_search_extracted_pdf_text",
+      "content_hash": "NOT_CAPTURED"
+    }
+  ],
+  "games": [
+    {
+      "game_id": "nes-zelda",
+      "name": "The Legend of Zelda",
+      "group": "NES_FAMICOM",
+      "source_ids": [
+        "S-NES-ZELDA"
+      ],
+      "asset_ids": [
+        "A-NES-ZELDA"
+      ],
+      "front_status": "FRONT_VISIBLE_DISPLAY_ASSET",
+      "limitations": "Japanese FDS official page; enlarged/circled display, not raw sprite and not all regional versions",
+      "original_palette_count": "UNKNOWN",
+      "native_character_dimensions": "UNKNOWN",
+      "original_animation_frame_count": "UNKNOWN",
+      "art_observations_authority": "Only actually viewed assets; no hardware-era color-count inference"
+    },
+    {
+      "game_id": "nes-smb",
+      "name": "Super Mario Bros.",
+      "group": "NES_FAMICOM",
+      "source_ids": [
+        "S-MARIO-HISTORY",
+        "S-MARIO-DATA"
+      ],
+      "asset_ids": [
+        "A-NES-SMB"
+      ],
+      "front_status": "SIDE_VIEW_ONLY_IN_SELECTED_ASSET",
+      "limitations": "Display frame; gallery video marked 3DS VC; selected Mario transformation not universal palette",
+      "original_palette_count": "UNKNOWN",
+      "native_character_dimensions": "UNKNOWN",
+      "original_animation_frame_count": "UNKNOWN",
+      "art_observations_authority": "Only actually viewed assets; no hardware-era color-count inference"
+    },
+    {
+      "game_id": "snes-alttp",
+      "name": "The Legend of Zelda: A Link to the Past",
+      "group": "SNES_LINEAGE",
+      "source_ids": [
+        "S-ALTTP"
+      ],
+      "asset_ids": [
+        "A-SNES-ALTTP-A",
+        "A-SNES-ALTTP-B",
+        "A-SNES-ALTTP-C"
+      ],
+      "front_status": "INSUFFICIENT_FOR_CLEAN_FRONT_DETAIL",
+      "limitations": "128x98 site GIFs; no hand, color count or exact outline-width judgment",
+      "original_palette_count": "UNKNOWN",
+      "native_character_dimensions": "UNKNOWN",
+      "original_animation_frame_count": "UNKNOWN",
+      "art_observations_authority": "Only actually viewed assets; no hardware-era color-count inference"
+    },
+    {
+      "game_id": "snes-smw",
+      "name": "Super Mario World",
+      "group": "SNES_LINEAGE",
+      "source_ids": [
+        "S-SMW",
+        "S-MARIO-HISTORY",
+        "S-MARIO-DATA"
+      ],
+      "asset_ids": [
+        "A-SNES-SMW"
+      ],
+      "front_status": "SIDE_VIEW_ONLY_IN_SELECTED_ASSET",
+      "limitations": "Framed display; gallery video 3DS VC; not N/E/S/W proportion authority",
+      "original_palette_count": "UNKNOWN",
+      "native_character_dimensions": "UNKNOWN",
+      "original_animation_frame_count": "UNKNOWN",
+      "art_observations_authority": "Only actually viewed assets; no hardware-era color-count inference"
+    },
+    {
+      "game_id": "snes-chrono-lineage",
+      "name": "CHRONO TRIGGER",
+      "group": "SNES_LINEAGE",
+      "source_ids": [
+        "S-CT-SNES",
+        "S-CT-STEAM",
+        "S-STEAM-API-613830"
+      ],
+      "asset_ids": [
+        "A-CT-FRONT",
+        "A-CT-BATTLE"
+      ],
+      "front_status": "FRONT_FACING_STANDING_FIGURES_IN_MODERN_PORT_SCENE",
+      "limitations": "Steam modern port with revamped graphics; no original SNES pixel specification inferred",
+      "original_palette_count": "UNKNOWN",
+      "native_character_dimensions": "UNKNOWN",
+      "original_animation_frame_count": "UNKNOWN",
+      "art_observations_authority": "Only actually viewed assets; no hardware-era color-count inference"
+    },
+    {
+      "game_id": "gba-minish",
+      "name": "The Legend of Zelda: The Minish Cap",
+      "group": "LATE_GBA_MODERN",
+      "source_ids": [
+        "S-MINISH"
+      ],
+      "asset_ids": [
+        "A-GBA-MINISH"
+      ],
+      "front_status": "FRONT_SOUTH_FACING_TOP_DOWN_VISIBLE",
+      "limitations": "Official E3 preview JPEG; not guaranteed identical to retail",
+      "original_palette_count": "UNKNOWN",
+      "native_character_dimensions": "UNKNOWN",
+      "original_animation_frame_count": "UNKNOWN",
+      "art_observations_authority": "Only actually viewed assets; no hardware-era color-count inference"
+    },
+    {
+      "game_id": "modern-crosscode",
+      "name": "CrossCode",
+      "group": "LATE_GBA_MODERN",
+      "source_ids": [
+        "S-CROSSCODE",
+        "S-STEAM-API-368340"
+      ],
+      "asset_ids": [
+        "A-CROSS-BATTLE",
+        "A-CROSS-BACK"
+      ],
+      "front_status": "NOT_CONFIRMED_IN_SELECTED_ASSETS",
+      "limitations": "Modern SNES-style is not SNES hardware compliance; effects obscure limbs",
+      "original_palette_count": "UNKNOWN",
+      "native_character_dimensions": "UNKNOWN",
+      "original_animation_frame_count": "UNKNOWN",
+      "art_observations_authority": "Only actually viewed assets; no hardware-era color-count inference"
+    },
+    {
+      "game_id": "modern-owlboy",
+      "name": "Owlboy",
+      "group": "LATE_GBA_MODERN",
+      "source_ids": [
+        "S-OWLBOY",
+        "S-STEAM-API-115800"
+      ],
+      "asset_ids": [
+        "A-OWL-SIDE"
+      ],
+      "front_status": "SIDE_VIEW_ONLY_IN_SELECTED_ASSET",
+      "limitations": "One frame is not animation timing or eight-direction evidence",
+      "original_palette_count": "UNKNOWN",
+      "native_character_dimensions": "UNKNOWN",
+      "original_animation_frame_count": "UNKNOWN",
+      "art_observations_authority": "Only actually viewed assets; no hardware-era color-count inference"
+    },
+    {
+      "game_id": "modern-chained",
+      "name": "Chained Echoes",
+      "group": "LATE_GBA_MODERN",
+      "source_ids": [
+        "S-CHAINED",
+        "S-STEAM-API-1229240"
+      ],
+      "asset_ids": [
+        "A-CHAINED-SCENE"
+      ],
+      "front_status": "NOT_CONFIRMED_IN_SELECTED_ASSET",
+      "limitations": "Modern 16-bit-style; dialogue portrait and gameplay sprite have different detail",
+      "original_palette_count": "UNKNOWN",
+      "native_character_dimensions": "UNKNOWN",
+      "original_animation_frame_count": "UNKNOWN",
+      "art_observations_authority": "Only actually viewed assets; no hardware-era color-count inference"
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "A-NES-ZELDA",
+      "game_id": "nes-zelda",
+      "source_id": "S-NES-ZELDA",
+      "url": "https://www.nintendo.com/jp/famicom/software/zelda1/assets/img/chara_circle_1.png",
+      "asset_kind": "front_pixel_display_with_circle",
+      "observed_use": "官網正面像素人物展示；圓框與放大，不是原始sprite",
+      "checked_date": "2026-12-15",
+      "dimensions_px": [
+        358,
+        358
+      ],
+      "dimensions_status": "MEASURED_FROM_DECODED_REMOTE_ASSET",
+      "format": "PNG",
+      "raw_asset_sha256": "124daaada14c5afb1bff9803b7f0258deba468dfeec1b3c24f559e37c3fd385e",
+      "visually_inspected": true,
+      "fetch_method": "urllib into memory; PIL decoded size; original bytes base64 displayed through image()",
+      "saved_to_repository": false,
+      "sprite_sheet_extracted": false,
+      "native_character_dimensions": "UNKNOWN"
+    },
+    {
+      "asset_id": "A-NES-SMB",
+      "game_id": "nes-smb",
+      "source_id": "S-MARIO-DATA",
+      "url": "https://www.nintendo.com/jp/character/mario/history/img/games/smb/img-modal-02.png",
+      "asset_kind": "framed_gameplay_screenshot",
+      "observed_use": "側視Mario；保留白框，非原生畫面尺寸",
+      "checked_date": "2026-12-15",
+      "dimensions_px": [
+        552,
+        483
+      ],
+      "dimensions_status": "MEASURED_FROM_DECODED_REMOTE_ASSET",
+      "format": "PNG",
+      "raw_asset_sha256": "0ad890c1271c9a5db1a1e08f81383b2784d6e7b46712c96fe05c39ecdc9a817d",
+      "visually_inspected": true,
+      "fetch_method": "urllib into memory; PIL decoded size; original bytes base64 displayed through image()",
+      "saved_to_repository": false,
+      "sprite_sheet_extracted": false,
+      "native_character_dimensions": "UNKNOWN"
+    },
+    {
+      "asset_id": "A-SNES-ALTTP-A",
+      "game_id": "snes-alttp",
+      "source_id": "S-ALTTP",
+      "url": "https://www.nintendo.co.jp/n02/shvc/zl/zl_ga.gif",
+      "asset_kind": "small_gameplay_preview",
+      "observed_use": "低解析boss/場景色群預覽，不分析手指",
+      "checked_date": "2026-12-15",
+      "dimensions_px": [
+        128,
+        98
+      ],
+      "dimensions_status": "MEASURED_FROM_DECODED_REMOTE_ASSET",
+      "format": "GIF",
+      "raw_asset_sha256": "292ee59740b077fbd708e0808cde57b3cf76b67a29ebcc1a66660239a41eb526",
+      "visually_inspected": true,
+      "fetch_method": "urllib into memory; PIL decoded size; original bytes base64 displayed through image()",
+      "saved_to_repository": false,
+      "sprite_sheet_extracted": false,
+      "native_character_dimensions": "UNKNOWN"
+    },
+    {
+      "asset_id": "A-SNES-ALTTP-B",
+      "game_id": "snes-alttp",
+      "source_id": "S-ALTTP",
+      "url": "https://www.nintendo.co.jp/n02/shvc/zl/zl_gb.gif",
+      "asset_kind": "small_gameplay_preview",
+      "observed_use": "低解析地形與角色尺度預覽",
+      "checked_date": "2026-12-15",
+      "dimensions_px": [
+        128,
+        98
+      ],
+      "dimensions_status": "MEASURED_FROM_DECODED_REMOTE_ASSET",
+      "format": "GIF",
+      "raw_asset_sha256": "b31ac0643ec2d10bdd43eb424767cf2e079d5655b23d3b95551d93bd3f56817d",
+      "visually_inspected": true,
+      "fetch_method": "urllib into memory; PIL decoded size; original bytes base64 displayed through image()",
+      "saved_to_repository": false,
+      "sprite_sheet_extracted": false,
+      "native_character_dimensions": "UNKNOWN"
+    },
+    {
+      "asset_id": "A-SNES-ALTTP-C",
+      "game_id": "snes-alttp",
+      "source_id": "S-ALTTP",
+      "url": "https://www.nintendo.co.jp/n02/shvc/zl/zl_gc.gif",
+      "asset_kind": "small_gameplay_preview",
+      "observed_use": "低解析戰鬥色群預覽",
+      "checked_date": "2026-12-15",
+      "dimensions_px": [
+        128,
+        98
+      ],
+      "dimensions_status": "MEASURED_FROM_DECODED_REMOTE_ASSET",
+      "format": "GIF",
+      "raw_asset_sha256": "11d6c69dca03a52a631dea9c926b8a7e6f090be6aff296c61e1876ddb2c64cba",
+      "visually_inspected": true,
+      "fetch_method": "urllib into memory; PIL decoded size; original bytes base64 displayed through image()",
+      "saved_to_repository": false,
+      "sprite_sheet_extracted": false,
+      "native_character_dimensions": "UNKNOWN"
+    },
+    {
+      "asset_id": "A-SNES-SMW",
+      "game_id": "snes-smw",
+      "source_id": "S-MARIO-DATA",
+      "url": "https://www.nintendo.com/jp/character/mario/history/img/games/world/img-modal-02.png",
+      "asset_kind": "framed_gameplay_screenshot",
+      "observed_use": "側視騎乘/空中輪廓，有展示外框",
+      "checked_date": "2026-12-15",
+      "dimensions_px": [
+        552,
+        488
+      ],
+      "dimensions_status": "MEASURED_FROM_DECODED_REMOTE_ASSET",
+      "format": "PNG",
+      "raw_asset_sha256": "45b52292d63557207f55c77f08c21bbc6001911a990e3750569b3ef765796e1f",
+      "visually_inspected": true,
+      "fetch_method": "urllib into memory; PIL decoded size; original bytes base64 displayed through image()",
+      "saved_to_repository": false,
+      "sprite_sheet_extracted": false,
+      "native_character_dimensions": "UNKNOWN"
+    },
+    {
+      "asset_id": "A-CT-FRONT",
+      "game_id": "snes-chrono-lineage",
+      "source_id": "S-STEAM-API-613830",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613830/ss_b92c46019720da5518bf69492c1f646f9c67dc29.600x338.jpg?t=1785246249",
+      "asset_kind": "modern_port_gameplay_thumbnail",
+      "observed_use": "王座場景朝向畫面的站立人物；不是SNES原版擷取",
+      "checked_date": "2026-12-15",
+      "dimensions_px": [
+        600,
+        337
+      ],
+      "dimensions_status": "MEASURED_FROM_DECODED_REMOTE_ASSET",
+      "format": "JPEG",
+      "raw_asset_sha256": "76aa29384a57c6182ae317501cc84d6ddbf6730c7af82587cfce619e9bf5573e",
+      "visually_inspected": true,
+      "fetch_method": "urllib into memory; PIL decoded size; original bytes base64 displayed through image()",
+      "saved_to_repository": false,
+      "sprite_sheet_extracted": false,
+      "native_character_dimensions": "UNKNOWN",
+      "official_full_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613830/ss_b92c46019720da5518bf69492c1f646f9c67dc29.1920x1080.jpg?t=1785246249",
+      "full_asset_dimensions": "NOT_MEASURED",
+      "screenshot_index_zero_based": 0
+    },
+    {
+      "asset_id": "A-CT-BATTLE",
+      "game_id": "snes-chrono-lineage",
+      "source_id": "S-STEAM-API-613830",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613830/ss_0e2d9f93550aa58ec19e3163d120fa6fa4b88189.600x338.jpg?t=1785246249",
+      "asset_kind": "modern_port_gameplay_thumbnail",
+      "observed_use": "背面人物、群體與戰鬥特效",
+      "checked_date": "2026-12-15",
+      "dimensions_px": [
+        600,
+        337
+      ],
+      "dimensions_status": "MEASURED_FROM_DECODED_REMOTE_ASSET",
+      "format": "JPEG",
+      "raw_asset_sha256": "ba1c54359e260a4a9a380fba2cf8f474f32edee678a63fb3f1d1e6d1cdae426e",
+      "visually_inspected": true,
+      "fetch_method": "urllib into memory; PIL decoded size; original bytes base64 displayed through image()",
+      "saved_to_repository": false,
+      "sprite_sheet_extracted": false,
+      "native_character_dimensions": "UNKNOWN",
+      "official_full_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613830/ss_0e2d9f93550aa58ec19e3163d120fa6fa4b88189.1920x1080.jpg?t=1785246249",
+      "full_asset_dimensions": "NOT_MEASURED",
+      "screenshot_index_zero_based": 2
+    },
+    {
+      "asset_id": "A-GBA-MINISH",
+      "game_id": "gba-minish",
+      "source_id": "S-MINISH",
+      "url": "https://www.nintendo.co.jp/event/e3/gbasoft/legendofzelda/ss04.jpg",
+      "asset_kind": "e3_preview_gameplay_screenshot",
+      "observed_use": "俯視朝南Link，正面像素造型候選",
+      "checked_date": "2026-12-15",
+      "dimensions_px": [
+        240,
+        160
+      ],
+      "dimensions_status": "MEASURED_FROM_DECODED_REMOTE_ASSET",
+      "format": "JPEG",
+      "raw_asset_sha256": "e973ab8bc5ffb192f41de23c931dbff381b5226dfd0cc417e5417fca69b19229",
+      "visually_inspected": true,
+      "fetch_method": "urllib into memory; PIL decoded size; original bytes base64 displayed through image()",
+      "saved_to_repository": false,
+      "sprite_sheet_extracted": false,
+      "native_character_dimensions": "UNKNOWN"
+    },
+    {
+      "asset_id": "A-CROSS-BATTLE",
+      "game_id": "modern-crosscode",
+      "source_id": "S-STEAM-API-368340",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368340/ss_7fecc64f6470652a1464371fa9e7a767a84fd95d.600x338.jpg?t=1788522282",
+      "asset_kind": "gameplay_thumbnail",
+      "observed_use": "亮色特效與角色遮擋；不當正面標準",
+      "checked_date": "2026-12-15",
+      "dimensions_px": [
+        599,
+        338
+      ],
+      "dimensions_status": "MEASURED_FROM_DECODED_REMOTE_ASSET",
+      "format": "JPEG",
+      "raw_asset_sha256": "4efea0eb9f2d8972762ebd2e54e80500b3eaf0579f0e6109fe3191e914d7b2e5",
+      "visually_inspected": true,
+      "fetch_method": "urllib into memory; PIL decoded size; original bytes base64 displayed through image()",
+      "saved_to_repository": false,
+      "sprite_sheet_extracted": false,
+      "native_character_dimensions": "UNKNOWN"
+    },
+    {
+      "asset_id": "A-CROSS-BACK",
+      "game_id": "modern-crosscode",
+      "source_id": "S-STEAM-API-368340",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368340/ss_d3a31c9e26a7621d70e7d6b70bacca187d48d13c.600x338.jpg?t=1788522282",
+      "asset_kind": "gameplay_thumbnail",
+      "observed_use": "沙漠中的角色背面與場景密度",
+      "checked_date": "2026-12-15",
+      "dimensions_px": [
+        599,
+        338
+      ],
+      "dimensions_status": "MEASURED_FROM_DECODED_REMOTE_ASSET",
+      "format": "JPEG",
+      "raw_asset_sha256": "8bf59dfb6595543a05e1298aea2148fbaef40e90fd9ebc8f723a41c85a2e23f4",
+      "visually_inspected": true,
+      "fetch_method": "urllib into memory; PIL decoded size; original bytes base64 displayed through image()",
+      "saved_to_repository": false,
+      "sprite_sheet_extracted": false,
+      "native_character_dimensions": "UNKNOWN",
+      "official_full_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368340/ss_d3a31c9e26a7621d70e7d6b70bacca187d48d13c.1920x1080.jpg?t=1788522282",
+      "full_asset_dimensions": "NOT_MEASURED",
+      "screenshot_index_zero_based": 6
+    },
+    {
+      "asset_id": "A-OWL-SIDE",
+      "game_id": "modern-owlboy",
+      "source_id": "S-STEAM-API-115800",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115800/ss_bc3d33f0f888e90feb0d5c884b7e66b2a5685804.600x338.jpg?t=1793528438",
+      "asset_kind": "gameplay_thumbnail",
+      "observed_use": "側視飛行翼形、角色與石雕背景分離",
+      "checked_date": "2026-12-15",
+      "dimensions_px": [
+        600,
+        336
+      ],
+      "dimensions_status": "MEASURED_FROM_DECODED_REMOTE_ASSET",
+      "format": "JPEG",
+      "raw_asset_sha256": "958124ada89bcf661c7c82391be410f14108c7378f56e0eb25989b62937eb197",
+      "visually_inspected": true,
+      "fetch_method": "urllib into memory; PIL decoded size; original bytes base64 displayed through image()",
+      "saved_to_repository": false,
+      "sprite_sheet_extracted": false,
+      "native_character_dimensions": "UNKNOWN"
+    },
+    {
+      "asset_id": "A-CHAINED-SCENE",
+      "game_id": "modern-chained",
+      "source_id": "S-STEAM-API-1229240",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229240/ss_b25ed2e671e7b616ec14e7ed3a2f483909e368c4.600x338.jpg?t=1796652333",
+      "asset_kind": "gameplay_thumbnail",
+      "observed_use": "側向小人物、巨大獸體與對話大頭像的細節分工",
+      "checked_date": "2026-12-15",
+      "dimensions_px": [
+        600,
+        337
+      ],
+      "dimensions_status": "MEASURED_FROM_DECODED_REMOTE_ASSET",
+      "format": "JPEG",
+      "raw_asset_sha256": "fd926ab1bbf228e9373a5e609e15aaee24c74e18a7b9e55cf85b74fa37f54a74",
+      "visually_inspected": true,
+      "fetch_method": "urllib into memory; PIL decoded size; original bytes base64 displayed through image()",
+      "saved_to_repository": false,
+      "sprite_sheet_extracted": false,
+      "native_character_dimensions": "UNKNOWN",
+      "official_full_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229240/ss_b25ed2e671e7b616ec14e7ed3a2f483909e368c4.1920x1080.jpg?t=1796652333",
+      "full_asset_dimensions": "NOT_MEASURED",
+      "screenshot_index_zero_based": 0
+    }
+  ],
+  "notes": [
+    "All 13 selected asset dimensions and SHA256 measured in memory; no commercial image files saved.",
+    "Official full-size Steam URLs are metadata links only; their dimensions NOT_MEASURED.",
+    "An unavailable fitz import was observed while considering PDF inspection; no install performed and no PDF asset used for visual assessment.",
+    "A failed oversized image transport attempt was not used as inspected evidence; only displayed selected assets enter this catalog.",
+    "Source official pages are not downloaded webpage snapshots; content hashes NOT_CAPTURED."
+  ]
+}
