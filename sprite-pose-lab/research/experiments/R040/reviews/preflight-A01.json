@@ -1,0 +1,16 @@
+{
+  "status": "BLOCKED",
+  "packet_sha256": "ee1466717fb1d3b233995ee4931cfbbabf0c9f8ea86782a886e0e1623a997198",
+  "reviewer": "existing Astra",
+  "findings": [
+    "Bind single packet bytes to approval/claims/lease; check no mutation before each call",
+    "Exclusive stdout/stderr and batch receipt protection",
+    "Retain non-PNG artifact as format failure and stop batch"
+  ],
+  "initial_guard_tests": {
+    "ran": 5,
+    "passed": 2,
+    "errors": 3,
+    "cause": "Temporary Windows path spelling differs after resolve; no actual API call"
+  }
+}

@@ -42,6 +42,20 @@ class SeriesTests(unittest.TestCase):
         target.parent.mkdir(parents=True)
         target.write_text('<h1>__SERIES_THEME__</h1>__TOPIC_COUNT__<script>const stories=__STORIES_JSON__;</script>')
 
+    def test_muse_format_keeps_hook_first_and_heading_last(self):
+        meta=json.loads(self.metadata.read_bytes());meta['threads_copy_format']='muse-three-part-v1'
+        self.metadata.write_text(json.dumps(meta),encoding='utf-8')
+        body=self.raw.decode('utf-8').replace('1/3 【Theme-1】\n\nOne','1/3 Hook first.\n\nOne\n\n【Theme-1】 · 1/3')
+        (self.folder/'發文內容.txt').write_text(body,encoding='utf-8')
+        rows=SERIES.collect(self.root)[3]
+        self.assertTrue(rows[0]['threads'][0].startswith('1/3 Hook first.'))
+        self.assertTrue(rows[0]['threads'][0].endswith('【Theme-1】 · 1/3'))
+
+    def test_muse_format_rejects_missing_series_number(self):
+        meta=json.loads(self.metadata.read_bytes());meta['threads_copy_format']='muse-three-part-v1'
+        self.metadata.write_text(json.dumps(meta),encoding='utf-8')
+        with self.assertRaises(ValueError):SERIES.collect(self.root)
+
     def save(self, name, value):
         path = self.root / name
         path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,119 @@
+{
+  "lab_id": "layer",
+  "post_id": "L057",
+  "number": 57,
+  "theme": "2D 精靈圖研究｜分圖層生成實驗",
+  "title": "單獨疊好了，放回人物還有線",
+  "folder": "L057_單獨疊好了_放回人物還有線",
+  "facebook": "【2D 精靈圖研究｜分圖層生成實驗-57】\n單獨疊好了，放回人物還有線\n\n上次把袖子拆開查，發現有一條斜線是合成時產生的：先切成前後片，各自放大，再疊回去，半透明邊界不一定能還原完整手臂。\n\n但單獨一條手臂疊得回來，還不能直接說人物也修好了。人物裡還插著身體、袖座和肩甲，前後關係會影響最後看到的像素。\n\n這次我請 AI 沿用同一份完整手臂，先放大到最終畫布，再切前後片，只在事先固定的袖面小範圍替換。其他圖層、座標和順序都沒動，也沒有重新產圖。\n\n結果有改善，但沒有整條消失。淺底和青底上，往右上肩甲延伸的階梯斜線縮短了；左下線段、末端短折和原本的腋下尖角還在。換成深底或看全身縮圖，差別就小很多。\n\n程式量到允許區有 1008 個像素，真正改了 334 點，區域外沒有差異。這只能證明修改有守住範圍，不是證明 334 點都畫對了。AI 靜格覆核保留這個局部候選，我還沒把它換進主版本。\n\n我也把它放回完整八格攻擊，只換第二格，保留原本 745 毫秒的節奏。逐格和動畫檔的像素、時間對得起來；真正播放時值不值得換，還要另外看。\n\n這輪比較有用的收穫是：修正部件的處理順序之後，還得回到真正的合成關係驗一次。局部線縮短，跟整個動作做好，是兩件進度。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+  "threads": [
+    "1/3 單獨疊好的手臂，放回人物還是可能有線。\n\n這次我請 AI 把「先放大再切片」放回真正的身體、袖座和肩甲疊序。袖面右上斜線縮短了，左下殘線還在；全身縮圖的差別也很小。\n\n你修局部接縫時，會先看放大圖，還是直接放回動畫判斷？\n\n【2D 精靈圖研究｜分圖層生成實驗-57】 · 1/3",
+    "2/3 承上：這輪沒有重新產圖，只換事先固定範圍內的兩張手臂分片。允許區 1008 點，實改 334 點，區域外沒有差異；其餘七格和 745 毫秒節奏保留。\n\n完整紀錄在 Sprite Lab：https://github.com/cloudhsu/sprite-lab",
+    "3/3 限制也講清楚：原腋下尖角沒有修好，左下線段還在。AI 靜格覆核保留局部候選，主版本尚未替換，作者尚未驗收。像素和時間對得起來，也不能代替實際播放的觀感。 #精靈圖"
+  ],
+  "style_reference": {
+    "authority": "USER_SELECTED_MUSE_REWRITE",
+    "source": {
+      "path": "sprite-layer-lab/research/publications/LAYER-SERIES/posts/L026/threads-rewrite-20261214.md",
+      "sha256": "76e8868e0c5ea71f8424050fa8f25ac9283c1767f021920f50cccf4bd2ef599d"
+    },
+    "source_commit": "588e26fe1a4ebcd256c76f6539aa0620d0d349cb",
+    "adopted": "Hook and small conclusion; method in reply 2; limits and one topic hashtag in reply 3; series number at end of first part."
+  },
+  "sources": [
+    {
+      "path": "sprite-layer-lab/research/experiments/R054/results.json",
+      "sha256": "7fb3187a1973a45b7bed1114aa7a87e042bd897d51a0af3c6e7fd30bb5221f6b"
+    },
+    {
+      "path": "sprite-layer-lab/research/experiments/R054/reviews/astra-art.json",
+      "sha256": "93e9f4f309968ac1f2302b4ce8a6173d10eba33e4e0166ac3d2ee63b7b6ffa2d"
+    },
+    {
+      "path": "sprite-layer-lab/research/experiments/R054/WORKFLOW.md",
+      "sha256": "3648e1417dac8801d1a9d8d94b3acb68d6f6b9b6007cffa9deebb55dcf7a66d2"
+    },
+    {
+      "path": "sprite-layer-lab/research/experiments/R054/contract-v3.json",
+      "sha256": "6a691ae8a44ab61805b9f506a87a17f205f6d71caba8d7544778932448274cfa"
+    },
+    {
+      "path": "sprite-layer-lab/research/experiments/R054/AMENDMENT-A01.md",
+      "sha256": "d243e827b71cec9ed98edc69b627763245d73743f96d082cc9a2379ab992d85e"
+    }
+  ],
+  "cards": [
+    {
+      "title": "先放大再切片，\n放回人物還有效嗎？",
+      "images": [
+        {
+          "path": "sprite-layer-lab/research/experiments/R054/previews/fullbody512.png",
+          "sha256": "826f45fd82973738dfd6c76507294a2570ce34857e8b275a9805772294d97eba",
+          "height": 480
+        }
+      ],
+      "body": "同一格、同一套身體與肩甲。\n新產圖 0；只改既有袖面的小範圍。\n本輪保留局部候選，作者尚未驗收。"
+    },
+    {
+      "title": "一條袖面斜線，\n可能出在切片和放大的順序",
+      "images": [
+        {
+          "path": "sprite-layer-lab/research/experiments/R054/previews/seam10x-light.png",
+          "sha256": "04956608605e300213e6f26811badf41bce00974723887f25792f864ed16d3b8",
+          "height": 420
+        }
+      ],
+      "body": "左：先切片，再各自放大。\n右：完整父件先放大，再切片。\n這次保留真正的中間遮擋層。"
+    },
+    {
+      "title": "右上線段縮短了，\n左下短折還在",
+      "images": [
+        {
+          "path": "sprite-layer-lab/research/experiments/R054/previews/seam10x-teal.png",
+          "sha256": "f0342f3d3ead140fcf719f7c54aff4ef53d75a692d94f7af25496e80fcd98024",
+          "height": 420
+        }
+      ],
+      "body": "青底放大對照；原像素展示為 10 倍。\n改善只限本格局部，不是整條接縫消失。\n原本的腋下尖角也沒有修。"
+    },
+    {
+      "title": "固定來源與範圍，\n才知道這次改的是什麼",
+      "images": [
+        {
+          "path": "sprite-layer-lab/research/experiments/R054/previews/fullbody512.png",
+          "sha256": "826f45fd82973738dfd6c76507294a2570ce34857e8b275a9805772294d97eba",
+          "height": 360
+        }
+      ],
+      "body": "完整手臂 → 放大 → 原生畫布分片\n→ 放回原疊序 → 三底看圖 → 八格對照\n\n允許 1008 點；實改 334 點；區外差異 0。\n其他層、座標及七個相位保留。"
+    },
+    {
+      "title": "深底和全身縮圖，\n差別其實很小",
+      "images": [
+        {
+          "path": "sprite-layer-lab/research/experiments/R054/previews/seam10x-navy.png",
+          "sha256": "db9015170a6b4aca04c22f6c0e5d445ea7817678618efffb2e2e6dc5dc8adfc0",
+          "height": 420
+        }
+      ],
+      "body": "局部靜格有改善，不代表播放一定有感。\nA/B 各八格，保留 745 毫秒非等速節奏。\n動畫檔解碼核對不代替作者目視。"
+    },
+    {
+      "title": "量到差異，\n還要知道它能證明什麼",
+      "images": [
+        {
+          "path": "sprite-layer-lab/research/experiments/R054/masks/actual-difference1254.png",
+          "sha256": "a4730e23010e346bfc79511ba58df2c3b2f2c14028e57dab23008102907750bc",
+          "crop": [
+            505,
+            570,
+            553,
+            604
+          ],
+          "height": 350
+        }
+      ],
+      "body": "白色是這個候選實際改動的位置。\n334 個像素不是 334 次人物成功。\n\n下一步先查殘線來源，不擴本輪遮罩；\n主版本保留，作者尚未驗收。"
+    }
+  ]
+}

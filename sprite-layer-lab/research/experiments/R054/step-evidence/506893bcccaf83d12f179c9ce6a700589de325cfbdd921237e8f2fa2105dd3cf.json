@@ -1,0 +1,184 @@
+{
+  "id": "SWORDSMAN-ACTION-CATALOG-v1",
+  "version": 5,
+  "status": "WORKING_PRODUCTION_PLAN_NOT_ART_ACCEPTANCE",
+  "source_feedback": [
+    "FB-052",
+    "FB-053",
+    "FB-054",
+    "FB-055"
+  ],
+  "authority": "Action IDs, scope, production order and frame-count proposals. Actual execution/review facts come from per-round workflow events; atk01 phases from action-timeline.json.",
+  "character": "Existing white-haired anatomical RIGHT-handed swordsman",
+  "directions": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "direction_production_order": [
+    "NW",
+    "SE",
+    "E",
+    "W",
+    "N",
+    "S",
+    "NE",
+    "SW"
+  ],
+  "actions": [
+    {
+      "id": "idle",
+      "owner_aliases": [
+        "idel"
+      ],
+      "label": "待機",
+      "production_order": 4,
+      "frame_count": null,
+      "frame_count_status": "THREE_FRAME_TRIAL_PROPOSED_NOT_FINAL",
+      "loop": true,
+      "status": "PLANNED",
+      "purpose": "Stable stance and subtle breathing; establishes the shared transition anchor. Existing atk01 F01 can inform the anchor, not substitute for an entire new loop.",
+      "anchor_preparation_milestone": "M0",
+      "full_loop_delivery_milestone": "M4",
+      "proposed_frame_count": 3,
+      "trial_plan": "evidence/experiments/R011/IDLE_THREE_FRAME_TRIAL.md"
+    },
+    {
+      "id": "atk01",
+      "label": "第一段攻擊／目前的揮劍",
+      "production_order": 1,
+      "frame_count": 8,
+      "timeline": "action-timeline.json",
+      "loop": false,
+      "status": "EIGHT_DIRECTION_INTEGRATED_DIAGNOSTIC_ART_REVIEW",
+      "purpose": "Conditional8direction sourceintegration:NE R047,NW R050,other6original. Keepvisibledefects/unknowns; notowneracceptance.",
+      "trial_production": {
+        "version": "R051-INTEGRATED",
+        "directions_with_eight_frames": 8,
+        "shoulder_repaired_directions": 6,
+        "W_SW_retained_directions": 2,
+        "owner_accepted_directions": 0,
+        "source": "evidence/experiments/R051/outcome.json",
+        "policy_selected_directions": [
+          "NE",
+          "NW"
+        ],
+        "original_art_retained_directions": [
+          "N",
+          "E",
+          "SE",
+          "S",
+          "SW",
+          "W"
+        ],
+        "reused_policy_versions": {
+          "NE": "R047-SINGLE-SOURCE",
+          "NW": "R050-POLICY"
+        },
+        "historical_shoulder_repair_counts_note": "Existing6/2repaircoverage inherited; R051 doesnotclaim6newrepairs."
+      },
+      "trial_history": [
+        {
+          "version": "R015-V001",
+          "directions_with_eight_frames": 8,
+          "owner_accepted_directions": 0,
+          "source": "evidence/experiments/R015/outcome.json"
+        },
+        {
+          "version": "R016-V002",
+          "directions_with_eight_frames": 8,
+          "shoulder_repaired_directions": 6,
+          "W_SW_retained_directions": 2,
+          "owner_accepted_directions": 0,
+          "source": "evidence/experiments/R016/outcome.json"
+        }
+      ]
+    },
+    {
+      "id": "atk02",
+      "label": "第二段攻擊",
+      "production_order": 2,
+      "frame_count": null,
+      "loop": false,
+      "status": "PLANNED",
+      "purpose": "Connect naturally from atk01 follow-through without resetting to idle. Proposed reverse/side slash is a draft, not a frozen pose contract."
+    },
+    {
+      "id": "atk03",
+      "label": "第三段攻擊／收尾",
+      "production_order": 3,
+      "frame_count": null,
+      "loop": false,
+      "status": "PLANNED",
+      "purpose": "Connect from atk02, deliver a distinct finishing motion, then recover to the shared idle anchor. Proposed heavy finishing slash remains a draft."
+    },
+    {
+      "id": "move",
+      "label": "一般移動",
+      "production_order": 5,
+      "frame_count": null,
+      "loop": true,
+      "status": "PLANNED",
+      "purpose": "Complete gait cycle with correct alternating support; walking/running style and cadence to be fixed during its pose design."
+    },
+    {
+      "id": "dash",
+      "label": "衝刺",
+      "production_order": 6,
+      "frame_count": null,
+      "loop": null,
+      "status": "PLANNED",
+      "purpose": "Distinct push-off, forward lean and recovery; short burst versus sustained sprint and any start/loop/end split to be fixed in its contract."
+    },
+    {
+      "id": "cast",
+      "label": "施法",
+      "production_order": 7,
+      "frame_count": null,
+      "loop": false,
+      "status": "PLANNED",
+      "purpose": "Right hand keeps holding the sword; anatomically LEFT hand casts without holding a prop. Preparation, release and recovery; gestures, spell type and frame count fixed in its future contract. Magic VFX separate from character."
+    },
+    {
+      "id": "hurt",
+      "label": "受傷",
+      "production_order": 8,
+      "frame_count": null,
+      "loop": false,
+      "status": "PLANNED",
+      "purpose": "Readable recoil and recovery while retaining character facing and handedness; no implicit death, knockdown or game-world knockback implementation."
+    }
+  ],
+  "production_order_note": "production_order sorts complete action-set delivery: atk01,atk02,atk03,idle,move,dash,cast,hurt. Only idle anchor preparation begins concurrently in M0; its full loop does not block atk01.",
+  "counts": {
+    "planned_actions": 8,
+    "directions_per_action": 8,
+    "planned_directional_clips": 64,
+    "atk01_logical_frame_cells": 64,
+    "all_action_frame_cells": null,
+    "note": "64 directional clips is not 64 total sprite cells. Only atk01 currently has 8 frames per direction; other counts are intentionally unspecified. F08/F01 reuse must be explicit."
+  },
+  "combo": {
+    "chain": [
+      "atk01",
+      "atk02",
+      "atk03"
+    ],
+    "standalone_exit": "Return to idle when no next segment is selected.",
+    "chain_exit": "Use an authored follow-through-to-next-windup transition instead of playing the idle-return tail between hits.",
+    "atk01_existing_timeline_unchanged": true,
+    "transition_frame_indices": null,
+    "input_cancel_windows_ms": null,
+    "turn_during_combo": "UNSPECIFIED_GAMEPLAY_RULE; keep the same facing for the first art continuity trial.",
+    "scope": "Visual pose and timing continuity only; no damage, input buffering or combat-code behavior is implemented by this plan.",
+    "atk01_standalone_timing_ms": 745,
+    "transition_extra_frame_cells": null
+  },
+  "current_generation_policy": "R011 builds the stage view and idle proposal; image calls0. Later production uses its own actual input contract; frozen R009 failed-trial limits are not reset.",
+  "readable_plan": "ACTION_PRODUCTION_PLAN.md"
+}

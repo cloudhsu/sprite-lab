@@ -92,7 +92,11 @@ def collect(root, lab_id='layer'):
             raise ValueError('Each article needs only one TXT and six PNGs: ' + post_id)
         facebook, threads = parse_copy((folder / '發文內容.txt').read_bytes())
         heading = series_heading(lab['theme'], story['number'])
-        if not facebook.startswith(heading + '\n') or not threads[0].startswith('1/3 ' + heading + '\n'):
+        thread_heading_ok = threads[0].startswith('1/3 ' + heading + '\n')
+        if story.get('threads_copy_format') == 'muse-three-part-v1':
+            # New owner-selected format keeps the hook first and series ID last.
+            thread_heading_ok = threads[0].endswith(heading + ' · 1/3')
+        if not facebook.startswith(heading + '\n') or not thread_heading_ok:
             raise ValueError('Missing numbered series theme: ' + post_id)
         event = states.get(story['number'])
         story.update(facebook=facebook, threads=threads, series_theme=lab['theme'], heading=heading,

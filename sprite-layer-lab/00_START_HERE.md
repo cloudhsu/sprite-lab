@@ -73,3 +73,5 @@
 最新局部來源診斷：[R052](research/experiments/R052/WORKFLOW.md)。尖角／斜線兩因已分，沒有新增修圖候選；主八向仍R051，作者尚未驗收。
 
 R053局部袖內帶候選：65點中央斜線減弱，兩端與尖角仍在，作者尚未驗收。[單格對照](http://127.0.0.1:8765/viewer/#version=R053-CANDIDATE&direction=S&frame=0&inspection=final) · [流程](research/experiments/R053/WORKFLOW.md)。主動畫仍R051。
+
+2026-12-15 R054：原生畫布分片放回真實遮擋疊序，保留一個 S/F02 局部改善候選；主 R051 不換，作者尚未驗收。[A/B流程](research/experiments/R054/WORKFLOW.md) · [檢視](http://127.0.0.1:8765/viewer/#version=R054-CANDIDATE&direction=S&frame=1&inspection=final)。L057 為新草稿，Threads 參照 Muse 三段寫法。
