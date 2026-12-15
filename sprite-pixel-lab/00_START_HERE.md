@@ -11,7 +11,9 @@
 - [X 系列日誌](devlogs/index.html)：新篇草稿，作者尚未驗收。
 - 共用工具／免費通道調查：[docs/pixel-art-tools](../docs/pixel-art-tools/README.md)。未呼叫新雲端服務。
 
-目前AI直接像素繪圖試作尚未執行。R001與X001是已完成的縮圖／色盤前處理試驗，保留其原始結論，不當作新主線已畫出人物；見 [範圍更正](research/amendments/PIXEL-SCOPE-20261215/README.md)。
+目前[R002一般比例](research/experiments/R002/RESULTS.md)與[R003 Q版最新A03](research/experiments/R003/RESULTS-A03.md)已有原生正面候選、階段稿與圖層，作者尚未驗收；沒有新四向動畫。操作教學為X001，舊縮圖稿順延X002；原稿與metadata保留在research/publications/PIXEL-SERIES/history/RENUMBER-20261215。R001仍是前處理研究，見 [原範圍更正](research/amendments/PIXEL-SCOPE-20261215/README.md)。
+
+重播一般版的可編輯來源：在專案根執行 `python sprite-pixel-lab/tools/replay_drawing.py --source research/experiments/R002/drawing-A02.json --name normal-check`。輸出到新建的runtime/REPLAY-normal-check，不覆寫研究；名稱已存在就換新名稱。Q版來源改為research/experiments/R003/drawing-A03.json。這只重播繪圖指令，不會呼叫圖片模型。
 
 啟動本機檢視：在專案根目錄執行 `python sprite-pixel-lab/serve_viewer.py`，再開啟 <http://127.0.0.1:8769/viewer/>。不要直接以 file URL 開成果頁，資料透過本機 HTTP 讀取。
 

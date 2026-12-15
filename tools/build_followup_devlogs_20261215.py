@@ -41,7 +41,7 @@ def build(story_path):
     registry=json.loads((ROOT/'lab-registry.json').read_bytes())
     lab=next(x for x in registry['labs'] if x['id']==story['lab_id'])
     app=ROOT/lab['path'];folder=ROOT/lab['devlogs']/story['folder']
-    if story['post_id'] not in {'L057','P018','X001'} or not folder.name.startswith(story['post_id']+'_'):
+    if story['post_id'] not in {'L057','P018','X001','X002'} or not folder.name.startswith(story['post_id']+'_'):
         raise ValueError('This builder only owns the named continuation drafts')
     for row in story['sources']:
         if sha(ROOT/row['path'])!=row['sha256']:raise ValueError('Changed research source')
@@ -52,6 +52,8 @@ def build(story_path):
         raise ValueError('Numbered theme missing')
     separator='═'*22+'\nThreads：主文與依序回覆\n'+'═'*22
     text=story['facebook'].strip()+'\n\n'+separator+'\n\n'+'\n\n'.join(story['threads'])+'\n'
+    if story.get('instagram'):
+        text+='\n'+'═'*22+'\nInstagram：貼文文案\n'+'═'*22+'\n\n'+story['instagram'].strip()+'\n'
     outputs={folder/'發文內容.txt':text.encode('utf-8')}
     cards=[]
     for i,card in enumerate(story['cards']):

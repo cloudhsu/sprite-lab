@@ -21,7 +21,7 @@
 
 各系列日誌網頁可直接用瀏覽器開啟，篇數與草稿／發布狀態由各系列閱讀頁及 series.json 取得。pose 正在製作八動作八方向；2026-12-07補齊受擊東向，受擊已有八向診斷動畫。跑步四欄兩圖試驗保住完整靴刃，但跨來源接點仍須核人物尺度及步態，見 [MOTION-004](sprite-pose-lab/research/production/MOTION-004-20261207/WORKFLOW.md)。可選診斷槽包含已知失敗，不能當作合格動畫數；64段尚未完成，作者尚未驗收新批次。anatomy、video 和 CMP001 尚未執行獨立方法驗證；video 沒有影片或 sprite 產物。共用輸入見 [shared](shared/README.md)。
 
-pixel先研究AI搭建／使用像素繪圖工具，畫同角色正面並選風格與細緻度，再做N/E/S/W四向動作，穩定後才八向。見 [實驗定義](sprite-pixel-lab/EXPERIMENT_DEFINITION.md) 與 [紅白機／超任／後期參考](docs/pixel-art-tools/PIXEL_ART_REFERENCES.md)。R001縮圖結果與X001保留為前處理研究，不當作AI直接繪製成果。
+pixel先研究AI搭建／使用像素繪圖工具；R002一般比例與R003 Q版已有原生正面候選，樣式待選，再做N/E/S/W四向動作，穩定後才八向。見 [實驗定義](sprite-pixel-lab/EXPERIMENT_DEFINITION.md) 與 [紅白機／超任／後期參考](docs/pixel-art-tools/PIXEL_ART_REFERENCES.md)。操作教學排X001，R001縮圖日誌順延X002，保留原稿與編號對照，不把縮圖當直接繪製。
 
 - [專案入口與目前狀態](sprite-layer-lab/00_START_HERE.md)
 - [實驗方法](sprite-layer-lab/METHOD.md)、[文件與證據治理](sprite-layer-lab/GOVERNANCE.md)

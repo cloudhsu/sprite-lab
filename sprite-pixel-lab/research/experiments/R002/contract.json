@@ -1,0 +1,49 @@
+{
+  "id": "PIXEL-R002",
+  "date": "2026-12-15",
+  "status": "FROZEN_BEFORE_DRAW",
+  "user_task": "Use existing character reference for normal native pixel front, then independently draw chibi; log results.",
+  "method": "Root AI authors integer pixel drawing commands; Pillow rasterizes at native resolution; no resize, tracing or image model.",
+  "reference": {
+    "path": "sprite-pose-lab/research/experiments/R001/attempts/POSE-R001-SE-F05-B-A01/raw.png",
+    "sha256": "1afdf5c00215779646785b6b93628236ccd71018c417eb838c42a70e7b283c71",
+    "role": "identity only, not attack pose or pixel art"
+  },
+  "drawing_source_sha256": "32959bd56bac9371c12f035178724ef7f79872f389e7434afbf2d26eb4e0d95e",
+  "drawing_author_sha256": "1169a0235c9dc92ac37208f946f61cce9113fad4164bfed0033dc52b8c5cfa47",
+  "renderer_sha256": "597bd756faa5c7194d9d244f560254ea8c16d229ef73d3d5a2b71926572f2982",
+  "fixed": {
+    "canvas": [
+      128,
+      128
+    ],
+    "native": true,
+    "direction": "S",
+    "pose": "front neutral sword lowered",
+    "anchor": [
+      64,
+      119
+    ]
+  },
+  "comparison_limit": "Normal/chibi is stylization exploration; head/body geometry and native height both differ; not single-factor causal evidence.",
+  "budget": {
+    "image_model_calls": 0,
+    "initial_candidate": 1,
+    "max_review_revisions": 2
+  },
+  "checks": [
+    "native integer pixels",
+    "binary alpha",
+    "body height excluding weapon",
+    "editable layers",
+    "decoded-pixel replay",
+    "dark/light visibility",
+    "shared sprite edge/QC",
+    "AI independent review",
+    "owner decision"
+  ],
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  }
+}

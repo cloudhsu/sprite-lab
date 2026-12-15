@@ -1,0 +1,78 @@
+{
+  "status": "FINAL_BOUNDED_EYE_REVISION",
+  "changed_pixels_from_A02": 23,
+  "outside_eye_regions": 0,
+  "reason": "Astra A02 found both pupil clusters too close to nose; repaint eye interiors symmetrically",
+  "body_height_px": 76,
+  "operations": 77,
+  "layers": 10,
+  "source_sha256": "b48bdea4f0846521293dd870e2edda5a9a04a29a7e444daf67c274b04755c59b",
+  "checks": [
+    {
+      "mode": "edge-clip",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\Users\\cloud_hsu\\.codex\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "edge-clip",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A03\\final.png"
+      ],
+      "exit_code": 0,
+      "stdout": "--- scanned 1 files ---\n",
+      "stderr": ""
+    },
+    {
+      "mode": "stray-fragment",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\Users\\cloud_hsu\\.codex\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "stray-fragment",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A03\\final.png"
+      ],
+      "exit_code": 0,
+      "stdout": "--- scanned 1 files ---\n",
+      "stderr": ""
+    },
+    {
+      "mode": "matte-residue",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\Users\\cloud_hsu\\.codex\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "matte-residue",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A03\\final.png"
+      ],
+      "exit_code": 0,
+      "stdout": "--- scanned 1 files ---\n",
+      "stderr": ""
+    },
+    {
+      "mode": "edge-fringe",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\Users\\cloud_hsu\\.codex\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "edge-fringe",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A03\\final.png"
+      ],
+      "exit_code": 0,
+      "stdout": "--- scanned 1 files ---\n",
+      "stderr": ""
+    },
+    {
+      "mode": "scale-consistency",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\Users\\cloud_hsu\\.codex\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "scale-consistency",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A03\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A02\\final.png"
+      ],
+      "exit_code": 0,
+      "stdout": "scale-consistency OK for D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A03\\final.png against 1 reference(s)\n",
+      "stderr": ""
+    }
+  ],
+  "image_model_calls": 0,
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  }
+}

@@ -1,6 +1,6 @@
 # Sprite Lab 多系列實驗與日誌規範
 
-文件 ID：SPRITE-LAB-GOV-001｜版本 1.8｜2026-12-15｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
+文件 ID：SPRITE-LAB-GOV-001｜版本 1.9｜2026-12-15｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
 
 本文件管理跨 Lab 分工、命名、來源、日誌與檢視政策。各 Lab 的 METHOD、實驗契約及凍結證據繼續管各自方法；建立目錄不代表方法已驗證。實際目錄與大主題唯一索引為 [lab-registry.json](lab-registry.json)。
 
@@ -43,7 +43,7 @@ video 另存實際影片呼叫／原片／失敗、模型可取得資訊、關�
 
 2026-12-09 起，Facebook 文稿及 Threads 主文的標頭統一為 `【系列大主題-篇號】`，例如 Layer 第 11 篇為 `【2D 精靈圖研究｜分圖層生成實驗-11】`；篇號依各系列 post_id 的數字部分，不補前導零。閱讀網頁每篇也顯示此標頭。registry 的大主題、子標題及既有封面保持各自用途；本次授權只改本機文稿標頭與網頁投影，不代表線上已發布貼文同步變更。批次變更及逐稿前後 hash 見 [標頭調整紀錄](docs/migrations/DEVLOG-HEADINGS-20261209/README.md)。
 
-每篇成稿為一份 UTF-8 TXT（Facebook＋Threads 主文及回覆）、六張 1080×1350 PNG、來源和檢查紀錄。真正研究圖與概念插畫標示清楚；文稿／配圖尚未製作的初始目錄標 NOT_WRITTEN，不當成完成稿。
+每篇新成稿為一份 UTF-8 TXT（給作者閱讀的實驗敘事／Facebook、Threads主文及回覆、可選Instagram貼文文案）、六張1080×1350 PNG；不另為Muse新增Markdown。來源和檢查留research。真正研究圖與概念插畫標示清楚；尚未製作的初始目錄標NOT_WRITTEN，不當完成稿。
 
 2026-12-13 起，各系列封面（01_主題封面.png）右上角附 CloudBox logo（`shared/brand/`），由 `tools/add_cover_logo.py` 就地合成、不另存副本；新封面產生後執行同一工具。已發布篇的本機封面因此與線上不同，線上貼文不同步。見 [封面 logo 紀錄](docs/migrations/COVER-LOGO-20261213/README.md)。
 
@@ -51,7 +51,7 @@ video 另存實際影片呼叫／原片／失敗、模型可取得資訊、關�
 
 發布狀態只依使用者確認；不追蹤發布時間及貼文連結。01～06 已確認 Facebook、Threads 均已發布。本機統一格式不代表線上貼文已同步，修訂前素材由 Git 及遷移收據可追溯。
 
-layer 日誌統一放在 sprite-layer-lab/devlogs，各篇採 Lnnn_主題資料夾。其他 Lab 依 registry 前綴各自從 001 起，video 使用 Vnnn。每篇資料夾只放發文內容.txt 與六張 PNG，圖片與文章同層，不設 images 子資料夾。每系列只保留 devlogs/index.html 一份閱讀網頁；篇數由 series.json 與實際素材取得，不在治理文件複製可漂移總數。
+layer 日誌統一放在 sprite-layer-lab/devlogs，各篇採 Lnnn_主題資料夾。其他 Lab 依 registry 前綴各自從001起，video使用Vnnn。核心為發文內容.txt與六張PNG，文圖同層，不設images。2026-12-15使用者允許Muse既有／後續自行改寫的具名MD保留同層，供作者或代發代理讀：threads-rewrite／instagram-copy／dynamic-reel-caption／group-post-draft-YYYYMMDD.md與publishing-agent.md。它們只列來源連結／hash，不自動取代TXT或取得發布授權；其他製作資料仍歸research。每系列一份devlogs/index.html；篇數由series.json與實際素材取得。
 
 series.json 管篇號及路徑；來源、審查與製作 metadata 放 sprite-layer-lab/research/publications/LAYER-SERIES/posts/Lnnn，不混入發文資料夾。現行刷新工具為根目錄 tools/devlog_series.py，只讀 TXT、PNG 與既有發布 ledger，生成網頁、目錄及狀態投影；不改文圖。舊 20261126-fb-threads 已整合移除，原批次輔助檔以 .snapshot 封存於該 Lab 的 research，見 [ADR-002](docs/decisions/ADR-002-flat-layer-devlogs.md) 及 [MLAB-002](docs/migrations/MLAB-002/WORKFLOW.md)。歷史證據繼續描述當時路徑。
 
@@ -68,3 +68,11 @@ series.json 管篇號及路徑；來源、審查與製作 metadata 放 sprite-la
 ## 2026-12-15 Threads 新稿格式與協作
 
 依使用者指定，新草稿可參照 Muse 的三段改寫：首段先放發現與小結論、具體問題，系列編號放段尾；第二段說方法並附倉庫連結；第三段寫必要限制、心得及一個主題 hashtag。新稿 metadata 使用 `threads_copy_format=muse-three-part-v1`，首段仍保留 `【系列大主題-篇號】 · 1/3`。舊格式繼續有效，reader 不改作者 TXT，既有 Muse 改寫稿與研究修改不當作可丟棄的生成快取。這是文案形式採用，不自動採納舊稿內容、發布狀態或方法驗收。
+
+## 2026-12-15 三平台與發布紀錄
+
+新稿的IG文案放同一TXT的Threads第三段之後，以22個═、`Instagram：貼文文案`、22個═分隔；舊篇沒有IG稿仍有效，不代作者批次補寫。Muse可在同篇持續改寫，當前作者TXT與具名草稿各自保留，不讓重建覆寫未採納手改。
+
+全部Lab的發布紀錄MD／CSV以Facebook、Instagram、Threads三欄，✓表示已確認發布、-表示未發布；舊紀錄平台從未補明才顯?，不把未知算發布。已補明平台的後續事件可解決早先泛稱「已發布」的未知旗標，不能憑有IG稿就勾IG。網站checkbox是本機暫選，正式狀態只讀ledger；沒有發文或永久儲存作用。
+
+ledger保留原事件，使用者可明示unpublished撤標，或具名三平台reset_all_platforms重設待重發。2026-12-15使用者要求Pose全系列待Muse重發，追加POSE-PUB-RESET-001，當時18篇三平台皆未發布；不代表撤下線上舊文。使用者另要求Pixel操作教學放第一篇，原未發布縮圖稿順延第二篇；舊稿與metadata保存在該系列history/RENUMBER-20261215，原始研究與既有收據不改寫。

@@ -1,6 +1,6 @@
 # AI 像素繪圖工作流
 
-文件 ID：PIXEL-METHOD-001｜v0.2｜2026-12-15｜狀態：新方法待實作；目標樣式尚未選定，作者尚未驗收。
+文件 ID：PIXEL-METHOD-001｜v0.3｜2026-12-15｜狀態：R002／R003已試作；目標樣式尚未選定，作者尚未驗收。
 
 方法定義以 [EXPERIMENT_DEFINITION.md](EXPERIMENT_DEFINITION.md) 為準，樣式權威為 [STYLE_TARGET.md](STYLE_TARGET.md)。本方法研究 AI 搭建及使用像素工具直接繪製角色，從正面完整人物試畫開始；先選樣式，再做四向動作，穩定後才八向。
 

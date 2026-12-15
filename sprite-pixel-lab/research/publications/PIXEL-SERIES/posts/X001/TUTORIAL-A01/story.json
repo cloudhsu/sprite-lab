@@ -1,0 +1,139 @@
+{
+  "lab_id": "pixel",
+  "post_id": "X001",
+  "number": 1,
+  "theme": "2D 精靈圖研究｜像素化與遊戲內驗證",
+  "folder": "X001_AI怎麼用像素工具畫出角色",
+  "title": "AI怎麼用像素工具畫出角色：從格點到一般版與Q版",
+  "sources": [
+    {
+      "path": "sprite-pixel-lab/research/experiments/R002/RESULTS.md",
+      "sha256": "acfa0aa55009bf9a075b054aed2383172869918d608623da55d81655bcbe316c"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R003/RESULTS.md",
+      "sha256": "6634e69882f7cf04e09368a32c3f81031492771789646aa993b486cd5afbbeca"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R002/revision-A02.json",
+      "sha256": "05ff976f503dcd52806dc177ec9eb3c7dafe23dd309dc82d3e6e1525a63585e3"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R003/revision-A02.json",
+      "sha256": "dad7e5b175e1376bfce0f5481cf2d8a8e5eb15f0870670a6379b4fc0930f7e34"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R002/checks/mechanical.json",
+      "sha256": "0d6ce87362e8d1767971386727dabf65903342ec2136d41d61a1c312ccd88c5b"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R002/checks/shared-qc.json",
+      "sha256": "17b9162a59fe8c6b4e4305d23cf0cdaf21455f3c9b8c0459ac2ef186b744c760"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R003/checks/shared-qc.json",
+      "sha256": "7baa1666c57e76e548a8122c5a09d93fac248500de635d1be81456eb4e162a72"
+    }
+  ],
+  "style_reference": {
+    "authority": "USER_SELECTED_MUSE_REWRITE",
+    "source": {
+      "path": "sprite-layer-lab/devlogs/L026_持劍手與劍柄軸線要分開檢查/threads-rewrite-20261214.md",
+      "sha256": "76e8868e0c5ea71f8424050fa8f25ac9283c1767f021920f50cccf4bd2ef599d"
+    },
+    "source_commit": "0241947e",
+    "adopted": "First-part hook + concrete finding + question; method and repository in reply two; limits and single hashtag in reply three."
+  },
+  "editorial": {
+    "audience": "想讓AI幫忙製作2D角色素材的開發者",
+    "promise": "具體展示AI如何透過像素工具作畫、讀回與局部修訂；不把工具成功當美術完成",
+    "structure": "Worked how-to with actual before/after",
+    "scope": "Static front candidates, no movement or direction animation",
+    "known_limits": [
+      "Normal gaze remains weak",
+      "Small grip detail not observable",
+      "Owner style not selected"
+    ]
+  },
+  "facebook": "【2D 精靈圖研究｜像素化與遊戲內驗證-1】\nAI怎麼用像素工具畫出角色：從格點到一般版與Q版\n\n這個實驗想先回答一件事：如果讓AI直接操作像素工具，能不能把同一個白髮劍士畫成有完成度的遊戲角色？這次先做一般比例正面，再重畫Q版，留下能讀回、修改和重播的來源。\n\n第一步，先看角色參考，列出一定要保留的東西：白短髮、深藍淺邊外套、銀灰肩甲與護腕、棕腰帶、長靴和右手的單劍。參考只管人物身份，新的站姿和每一個像素都重新安排。\n\n第二步，建立128×128的透明畫布與固定色盤。這輪用Python的Pillow繪圖工具，AI把多邊形、線、矩形和像素點寫成可編輯指令；工具照座標落色，不會替AI理解哪一隻是右手。\n\n第三步，把頭髮、臉、身體、雙臂、肩甲、腰帶、手與劍分層，先鋪色塊，再加成群的陰影，最後補輪廓、五官與衣襬邊。每個階段都存圖，圖層數依這張圖需要決定，沒有固定每個人物都要幾層。\n\n第四步，真的把圖縮回原尺寸看，再放大檢查。一般版初稿的瀏海壓住眼睛，拳和劍柄也擠成一塊。我請Astra看圖後，AI只改臉與雙手的區域，改了159個像素，其他區域沒有變。眼睛與護手關係比較清楚，但細小的握柄接觸仍看不清。\n\n第五步，再做Q版。大頭、短身、短臂和靴子都重新畫，不是把一般版整張縮小。一般版人物高106像素，Q版76像素；畫布都是128×128。Q版第一次的眼睛像兩塊白面，後來只補了眼內8個像素的瞳點，讓視線有落點。\n\n最後，從存下來的指令重播，核對真正輸出的PNG、透明、色盤與邊界，再在深淺背景看一次。這樣能追查改了哪裡，也能保留沒畫好的前版；程式檢查過了，仍不等於角色美術或掌指已經正確。\n\n目前兩張都是正面候選，還沒有選定目標樣式，也沒有開始四方向動畫。下一步先看哪種比例與細節值得保留，再依選定樣式做動作。這輪沒有呼叫圖片生成模型，繪圖決策由AI做，Pillow執行原生像素指令。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+  "threads": [
+    "1/3 AI畫像素角色，也可以從一串繪圖指令開始。\n\n這次用同一個白髮劍士，先畫一般比例，再重畫Q版。瀏海一開始壓住眼睛，Q版又像兩塊白眼；真的看原尺寸，才知道該修哪幾個像素。\n\n你看小角色時，最先在意輪廓、眼神，還是持劍的手？\n\n【2D 精靈圖研究｜像素化與遊戲內驗證-1】 · 1/3",
+    "2/3 承上：AI在128×128格點安排圖層、色塊、陰影與細節，Pillow照指令繪製。一般版修臉和雙手159像素，Q版補眼內8像素，前版和圖層都保留。兩版身高106／76像素，Q版是重新畫，沒有整張縮放。\n\n完整紀錄在 Sprite Lab：https://github.com/cloudhsu/sprite-lab",
+    "3/3 限制也講清楚：這是兩張正面造型候選，沒有完整動畫。一般版眼神還弱，精確握柄也看不清；重播和透明檢查不能代替美術驗收。下一步先選樣式，再做四方向動作。 #像素美術"
+  ],
+  "instagram": "【2D 精靈圖研究｜像素化與遊戲內驗證-1】\nAI怎麼用像素工具畫出角色？\n\n先看角色參考，抓住白髮、深藍外套、肩甲、腰帶、靴子和右手單劍，再由AI安排原生格點。這輪用Pillow執行繪圖指令，按色塊、陰影、細節保留階段圖和圖層。\n\n六張圖依序看完成候選、色塊起形、明暗、一般版修稿、Q版眼神和深底對照。一般版106px、Q版76px；兩張都在128×128畫布重新畫。\n\n目前是正面試稿，樣式還待選，沒有開始四向動畫。程式可重播，不代表美術已通過；細小握持還看不清。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab\n#像素美術 #PixelArt #遊戲開發",
+  "cards": [
+    {
+      "title": "AI怎麼用像素工具畫出角色",
+      "body": "先一般比例，再獨立重畫Q版。AI決定格點與色群，Pillow執行繪製；目前是未驗收的正面候選。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R002/comparisons/final-pair.png",
+          "sha256": "7deb49268f7d47252b0e1a4540e07c5db93a8193e8312753a7376d1cf6ea1cd5",
+          "height": 430,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "1 看參照，再鋪原生色塊",
+      "body": "抓住白髮、外套、肩甲、腰帶與單劍。128²透明畫布上重新安排形狀，不把原人物圖縮小當成完成稿。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R002/comparisons/base-pair.png",
+          "sha256": "652c1029800e63e649583f565037b37cd6dc5bde30ed729026e74a707147659e",
+          "height": 430,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "2 分層，加明暗與細節",
+      "body": "色塊 → 成群陰影 → 五官與衣襬。保留指令、圖層和各階段，之後才能準確回改。圖層數依畫面需要。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R002/comparisons/shading-pair.png",
+          "sha256": "c6802c436091d2d4056d0ccbeae4a1df3d4268b3002c76d52804f8aa84e24098",
+          "height": 430,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "3 看真圖，修臉和雙手",
+      "body": "一般版A01眼睛被瀏海壓住。A02只改臉與雙手159像素，指定區外0變動；握柄細節仍未認證。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R002/comparisons/normal-revision.png",
+          "sha256": "517cc79d04a12c811d7f662396be4732b68ac3e061c4cd61aaeae61c70175a4f",
+          "height": 430,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "4 Q版重畫，再修眼內8像素",
+      "body": "大頭、短身和短臂重新排。先前眼睛像白面，只補深瞳點；放大圖用來看格點，原尺寸也要能讀到視線。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R002/comparisons/q-eye-revision.png",
+          "sha256": "bd57119568d54e2789eb8e06757bd3354b59e194777848d3e5a5d7f9ac86cdc8",
+          "height": 370,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "5 重播與檢查，最後仍要看美術",
+      "body": "保留前版、圖層、PNG與檢查紀錄。106／76是人物高，128²是畫布。兩版都尚未驗收，四向動畫還沒做。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/experiments/R002/comparisons/dark-final-pair.png",
+          "sha256": "47bcb15ad0e40832c17e251c69533f513ec8f074647b88377be218d49f99e58e",
+          "height": 430,
+          "resample": "NEAREST"
+        }
+      ]
+    }
+  ]
+}

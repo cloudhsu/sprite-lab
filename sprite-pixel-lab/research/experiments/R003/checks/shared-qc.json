@@ -1,0 +1,81 @@
+{
+  "checker_sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8",
+  "calls": [
+    {
+      "mode": "edge-clip",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\Users\\cloud_hsu\\.codex\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "edge-clip",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A01\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A02\\final.png"
+      ],
+      "exit_code": 0,
+      "stdout": "--- scanned 2 files ---\n",
+      "stderr": "",
+      "files": 2
+    },
+    {
+      "mode": "stray-fragment",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\Users\\cloud_hsu\\.codex\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "stray-fragment",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A01\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A02\\final.png"
+      ],
+      "exit_code": 0,
+      "stdout": "--- scanned 2 files ---\n",
+      "stderr": "",
+      "files": 2
+    },
+    {
+      "mode": "matte-residue",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\Users\\cloud_hsu\\.codex\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "matte-residue",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A01\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A02\\final.png"
+      ],
+      "exit_code": 0,
+      "stdout": "--- scanned 2 files ---\n",
+      "stderr": "",
+      "files": 2
+    },
+    {
+      "mode": "edge-fringe",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\Users\\cloud_hsu\\.codex\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "edge-fringe",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A01\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A02\\final.png"
+      ],
+      "exit_code": 0,
+      "stdout": "--- scanned 2 files ---\n",
+      "stderr": "",
+      "files": 2
+    },
+    {
+      "mode": "scale-consistency",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "C:\\Users\\cloud_hsu\\.codex\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "scale-consistency",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A02\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A01\\final.png"
+      ],
+      "exit_code": 0,
+      "stdout": "scale-consistency OK for D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R003\\A02\\final.png against 1 reference(s)\n",
+      "stderr": "",
+      "files": 1
+    }
+  ],
+  "not_applicable": {
+    "grid-gutter": "Independent 128px PNGs, not a sheet",
+    "sequence-qc": "Static style candidates, not motion frames",
+    "region-fill-consistency": "No animated phase sequence"
+  },
+  "limits": "Flags require visual review; no flag or exit0 does not prove art/anatomy acceptance."
+}
