@@ -43,11 +43,27 @@ def record():
 
 
 def build():
-    d=json.loads(DECISION.read_bytes());accepted={r['sha256']for r in d['accepted']};rejected={r['sha256']for r in d['rejected']}
+    index=RESEARCH/'reviews/index.json'
+    entries=json.loads(index.read_bytes())['decisions']if index.exists()else[{'path':rel(DECISION),'sha256':sha(DECISION)}]
+    judgments={};decisions=[]
+    for entry in entries:
+        source=(ROOT/entry['path']).resolve()
+        if not source.is_relative_to(RESEARCH/'reviews')or sha(source)!=entry['sha256']:raise ValueError('Changed owner decision source')
+        decision=json.loads(source.read_bytes());decisions.append((source,decision))
+        for status,key in [('ACCEPTED','accepted'),('REJECTED','rejected')]:
+            for row in decision.get(key,[]):
+                path=(ROOT/row['path']).resolve()
+                if not path.is_relative_to(APP)or sha(path)!=row['sha256']:raise ValueError('Owner decision image changed')
+                judgments[row['sha256']]={'status':status,'row':row,'source':source}
     def asset(p,title,kind='native',fallback='NOT_REVIEWED',note='',links=None):
-        h=sha(p);state='ACCEPTED'if h in accepted else'REJECTED'if h in rejected else fallback
+        h=sha(p);judgment=judgments.get(h);state=judgment['status']if judgment else fallback
+        links=dict(links or {})
+        if judgment:
+            links['本圖作者回饋']=url(judgment['source'])
+            reasons=judgment['row'].get('reason_components',[])
+            if reasons:note+=' 作者不接受：'+'、'.join(reasons)+'。'
         with Image.open(p)as im:dim=list(im.size)
-        return {'path':url(p),'sha256':h,'title':title,'kind':kind,'dimensions':dim,'owner_status':state,'note':note,'links':links or {}}
+        return {'path':url(p),'sha256':h,'title':title,'kind':kind,'dimensions':dim,'owner_status':state,'note':note,'links':links}
     r4=RESEARCH/'experiments/R004';r5=RESEARCH/'experiments/R005';r6=RESEARCH/'experiments/R006';r7=RESEARCH/'experiments/R007'
     raw=asset(r4/'attempts/PIXEL-R004-PIXEL-B01/raw.png','B：模型生成的像素風原圖','raw',note='直接以原角色身份參照生成，原始1254×1254；這裡只縮覽。',links={'身份參照原圖':url(r4/'inputs/identity.png'),'實際產圖提示詞':url(r4/'attempts/PIXEL-R004-PIXEL-B01/prompt.txt'),'產圖收據':url(r4/'attempts/PIXEL-R004-PIXEL-B01/gui-result.json')})
     box=asset(r6/'BOX/final.png','B：BOX轉換',note='與R005 B/P1的PNG位元相同；沒有局部重畫。')
@@ -70,9 +86,14 @@ def build():
             receipt=json.loads((r9/f'attempts/{j}/gui-result.json').read_bytes())
             for kind,name,baseline in [('raw','原圖',raw),('BOX','BOX成品',box)]:
                 p=r9/f'attempts/{j}/raw.png'if kind=='raw'else r9/f'processed/{j}/final.png'
-                candidate=asset(p,f'重產{number}：{name}','raw'if kind=='raw'else'native',note=f"同B請求，獨立產圖{receipt['image_tool_elapsed_ms']/1000:.3f}秒；新候選作者尚未驗收。",links={'實際封包':url(r9/f'attempts/{j}/tool-packet.json'),'產圖與耗時收據':url(r9/f'attempts/{j}/gui-result.json'),'BOX配方':url(r9/f'processed/{j}/receipt.json')})
+                candidate=asset(p,f'重產{number}：{name}','raw'if kind=='raw'else'native',note=f"同B請求，獨立產圖{receipt['image_tool_elapsed_ms']/1000:.3f}秒。",links={'實際封包':url(r9/f'attempts/{j}/tool-packet.json'),'產圖與耗時收據':url(r9/f'attempts/{j}/gui-result.json'),'BOX配方':url(r9/f'processed/{j}/receipt.json')})
                 choices.append({'id':f'{number}-{kind}','label':f'重產{number}｜{name}','panels':[baseline,candidate]})
-        case('R009','R009｜同樣的B請求再產兩次','同一請求，能否穩定延續已接受的B？','獨立重產兩次；原圖與BOX分開看。',['原B prompt及身份圖位元','同一Luna／built-in路徑','同P1色盤／BOX規則','正面自然站姿'],['讀取核准封包','兩次獨立生成','原圖與基準對照','同BOX轉換再對照'],choices[0]['panels'],'原圖與成品均等待你逐張判斷；生成成功或機械通過不等於美術接受。','PENDING',choices=choices,notes=['底層模型版本與seed UNKNOWN；只測同請求路徑，不保證模型固定。','n=2，不能推估長期成功率；各靜態稿按同一整體fit規則，尚未擴動畫。'])
+        reviewed=[v for v in choices if v['panels'][1]['owner_status']in ['ACCEPTED','REJECTED']]
+        summaries=[v['label']+'：'+('作者接受'if v['panels'][1]['owner_status']=='ACCEPTED'else'作者不接受')for v in reviewed]
+        summary='；'.join(summaries)+f'。其餘{len(choices)-len(reviewed)}項作者尚未驗收；原因與精確圖檔見各圖的作者回饋。'if reviewed else'原圖與成品均等待你逐張判斷；生成成功或機械通過不等於美術接受。'
+        c=case('R009','R009｜同樣的B請求再產兩次','同一請求，能否穩定延續已接受的B？','獨立重產兩次；原圖與BOX分開看。',['原B prompt及身份圖位元','同一Luna／built-in路徑','同P1色盤／BOX規則','正面自然站姿'],['讀取核准封包','兩次獨立生成','原圖與基準對照','同BOX轉換再對照'],choices[0]['panels'],summary,'DECIDED'if reviewed else'PENDING',choices=choices,notes=['底層模型版本與seed UNKNOWN；只測同請求路徑，不保證模型固定。','n=2，不能推估長期成功率；各靜態稿按同一整體fit規則，尚未擴動畫。'])
+        for source,decision in decisions:
+            if decision.get('experiment_id')=='R009':c['links']['本輪作者回饋']=url(source)
     r8=RESEARCH/'experiments/R008'
     if (r8/'statistics.json').exists():
         wrong=asset(r8/'attempts/PIXEL-R008-B-REPEAT-01/raw.png','R008：實際偏離B提示詞的回圖','raw',fallback='INVALID',note='實際送出A插畫Style，精確wrapper檢查攔到。不是有效B重產樣本，也不是作者否決這張新圖。',links={'預定封包':url(r8/'attempts/PIXEL-R008-B-REPEAT-01/tool-packet.json'),'實際送出封包':url(r8/'attempts/PIXEL-R008-B-REPEAT-01/actual-tool-packet.json'),'偏差與耗時收據':url(r8/'attempts/PIXEL-R008-B-REPEAT-01/deviation-result.json')})
@@ -97,8 +118,8 @@ def build():
             if p.exists():c['links']['完整研究紀錄']=url(p)
             review=RESEARCH/'experiments'/c['id']/'reviews/astra-results.json'
             if review.exists():c['links']['Astra意見（非作者驗收）']=url(review)
-    output={'schema':'pixel-review-catalog-1','decision_source':rel(DECISION),'decision_sha256':sha(DECISION),'baseline_scope':'目前只接受這張正面B原圖與BOX成品；不代表四向／八向動畫驗收。','cases':cases,'owner_labels':{'ACCEPTED':'作者接受','REJECTED':'作者不接受','REJECTED_METHOD':'此方法不採用','NOT_REVIEWED':'未單獨驗收','REFERENCE_ONLY':'僅作來源參照'},'provenance_policy':'機械檢查／AI意見／作者判斷分開；每輪資料保留，後續結論追加。'}
-    (VIEW/'experiment-catalog.json').write_text(json.dumps(output,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print('Catalog built:',len(cases),'cases; accepted assets:',len(d['accepted']))
+    output={'schema':'pixel-review-catalog-1','decision_source':rel(DECISION),'decision_sha256':sha(DECISION),'owner_decision_sources':entries,'baseline_scope':'目前只接受這張正面B原圖與BOX成品；不代表四向／八向動畫驗收。','cases':cases,'owner_labels':{'ACCEPTED':'作者接受','REJECTED':'作者不接受','REJECTED_METHOD':'此方法不採用','NOT_REVIEWED':'作者尚未驗收','REFERENCE_ONLY':'僅作來源參照'},'provenance_policy':'機械檢查／AI意見／作者判斷分開；每輪資料保留，後續結論追加。'}
+    (VIEW/'experiment-catalog.json').write_text(json.dumps(output,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print('Catalog built:',len(cases),'cases; accepted assets:',sum(v['status']=='ACCEPTED'for v in judgments.values()))
 
 
 def publish():

@@ -1,9 +1,10 @@
 import fs from 'node:fs';
+import path from 'node:path';
 import assert from 'node:assert/strict';
 import {openPage} from '../../sprite-layer-lab/research/publications/DEVLOG-20261126/cdp-page.mjs';
 const output=process.argv[2]||'sprite-pixel-lab/research/ui/REVIEW-20261215/checks/browser.json';
-fs.mkdirSync('sprite-pixel-lab/research/ui/REVIEW-20261215/checks',{recursive:true});
-const screenshotDir='sprite-pixel-lab/research/ui/REVIEW-20261215/screenshots/'+output.split(/[\\/]/).at(-1).replace(/\.json$/,'');
+fs.mkdirSync(path.dirname(output),{recursive:true});
+const screenshotDir=path.join(path.dirname(output),'../screenshots',path.basename(output,'.json'));
 fs.mkdirSync(screenshotDir,{recursive:true});
 const report={};
 async function evaluate(page,fn){const r=await page.call('Runtime.evaluate',{expression:'('+fn.toString()+')()',awaitPromise:true,returnByValue:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value;}
@@ -22,7 +23,14 @@ try{
         if(id==='R006')check(badges[0].includes('接受')&&badges[1].includes('不接受'),'BOX accepted, nearest rejected');
         if(id==='R007')check(badges[0].includes('接受')&&(badges[1].includes('不接受')||badges[1].includes('不採用')),'native redraw remains rejected');
         if(id==='R004'&&variant.id==='raw')check(badges[1].includes('接受')&&!badges[0].includes('作者接受'),'raw B accepted only');
-        if(id==='R009')check(badges[0].includes('作者接受')&&badges[1].includes('作者尚未驗收'),'repeat candidates cannot inherit acceptance');
+        if(id==='R009'){
+          check(badges[0].includes('作者接受'),'accepted BOX or raw baseline stays accepted');
+          if(variant.id==='1-BOX'){
+            check(badges[1].includes('作者不接受'),'owner rejected repeat 1 BOX');
+            const note=panels[1].querySelector('.asset-note').textContent;
+            check(['頭髮','鞋子','手'].every(reason=>note.includes(reason)),'exact owner reasons visible');
+          }else check(badges[1].includes('作者尚未驗收'),'raws and repeat 2 BOX remain unreviewed');
+        }
         if(id==='R008')check(badges[1].includes('執行無效')&&!badges[1].includes('作者不接受'),'invalid protocol is separate from art rejection');
       }
     }

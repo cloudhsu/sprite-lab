@@ -1,0 +1,66 @@
+{
+  "id": "PIXEL-OWNER-20261216-01",
+  "date": "2026-12-16",
+  "source": "User pasted viewer report in conversation",
+  "source_report": {
+    "path": "sprite-pixel-lab/research/reviews/OWNER-20261216-01/user-feedback.txt",
+    "sha256": "49065d3c19dc59acde55c23be4a99be2e26509dfe53507ba4cf2f2d7298ad788"
+  },
+  "original_user_wording": [
+    "左圖可接受,右圖頭髮,鞋子,手不行"
+  ],
+  "experiment_id": "R009",
+  "variant_id": "1-BOX",
+  "stage": "final",
+  "display": {
+    "zoom": 2,
+    "background": "light",
+    "nominal_anchor_visible": false
+  },
+  "accepted": [
+    {
+      "id": "B_BOX",
+      "label": "已接受B／BOX基準再次確認",
+      "reaffirmation": true,
+      "path": "sprite-pixel-lab/research/experiments/R006/BOX/final.png",
+      "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c"
+    }
+  ],
+  "rejected": [
+    {
+      "id": "R009_REPEAT_01_BOX",
+      "label": "R009重產1／BOX成品",
+      "reason_components": [
+        "頭髮",
+        "鞋子",
+        "手"
+      ],
+      "path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+      "sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c"
+    }
+  ],
+  "not_reviewed": [
+    {
+      "status": "NOT_REVIEWED",
+      "label": "作者尚未驗收",
+      "path": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+      "sha256": "00b8fbdce03afc8ad9dc10c918776c3865d8a22acfa452b8239b5c3b48c16b91"
+    },
+    {
+      "status": "NOT_REVIEWED",
+      "label": "作者尚未驗收",
+      "path": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-02/raw.png",
+      "sha256": "a928cdcfbed377a48e353fc1b39bd735e220f7b6c2fae0e8f062900c0fcb6fe0"
+    },
+    {
+      "status": "NOT_REVIEWED",
+      "label": "作者尚未驗收",
+      "path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-02/final.png",
+      "sha256": "35e4e2a9b7c3843de18520553bb3bdb90e9e5ef77729135763f7fe6699e0a4ee"
+    }
+  ],
+  "scope": "Only this final BOX candidate is rejected. No inference about either raw image, repeat 2 BOX, all B requests, anatomical handedness, or cause in generation versus conversion.",
+  "next_step": "Keep front-only comparison; inspect the original and BOX stages before proposing a single-factor trial. No image repair or generation performed by this recording.",
+  "new_image_calls": 0,
+  "historical_records_rewritten": false
+}

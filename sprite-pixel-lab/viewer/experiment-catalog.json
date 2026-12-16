@@ -2,6 +2,16 @@
   "schema": "pixel-review-catalog-1",
   "decision_source": "sprite-pixel-lab/research/reviews/OWNER-20261215-02/decision.json",
   "decision_sha256": "61f71893338b4c6f30e4eca3260bdc836f58166c034a9b90f69f4a08e0be407b",
+  "owner_decision_sources": [
+    {
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261215-02/decision.json",
+      "sha256": "61f71893338b4c6f30e4eca3260bdc836f58166c034a9b90f69f4a08e0be407b"
+    },
+    {
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261216-01/decision.json",
+      "sha256": "8935f876a98a3ee233e17fff4e39efec04345d4bc8bdc1fbb68990261ce7a3da"
+    }
+  ],
   "baseline_scope": "目前只接受這張正面B原圖與BOX成品；不代表四向／八向動畫驗收。",
   "cases": [
     {
@@ -35,7 +45,8 @@
           "links": {
             "身份參照原圖": "../research/experiments/R004/inputs/identity.png",
             "實際產圖提示詞": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/prompt.txt",
-            "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json"
+            "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json",
+            "本圖作者回饋": "../research/reviews/OWNER-20261215-02/decision.json"
           }
         },
         {
@@ -49,7 +60,9 @@
           ],
           "owner_status": "ACCEPTED",
           "note": "與R005 B/P1的PNG位元相同；沒有局部重畫。",
-          "links": {}
+          "links": {
+            "本圖作者回饋": "../research/reviews/OWNER-20261216-01/decision.json"
+          }
         }
       ],
       "summary": "你已接受B原圖與BOX轉換。最近鄰和AI重畫不採用；原圖、失敗及過程都保留。",
@@ -91,7 +104,8 @@
           "links": {
             "身份參照原圖": "../research/experiments/R004/inputs/identity.png",
             "實際產圖提示詞": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/prompt.txt",
-            "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json"
+            "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json",
+            "本圖作者回饋": "../research/reviews/OWNER-20261215-02/decision.json"
           }
         },
         {
@@ -104,7 +118,7 @@
             1254
           ],
           "owner_status": "NOT_REVIEWED",
-          "note": "同B請求，獨立產圖42.370秒；新候選作者尚未驗收。",
+          "note": "同B請求，獨立產圖42.370秒。",
           "links": {
             "實際封包": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/tool-packet.json",
             "產圖與耗時收據": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/gui-result.json",
@@ -112,8 +126,8 @@
           }
         }
       ],
-      "summary": "原圖與成品均等待你逐張判斷；生成成功或機械通過不等於美術接受。",
-      "status": "PENDING",
+      "summary": "重產1｜BOX成品：作者不接受。其餘3項作者尚未驗收；原因與精確圖檔見各圖的作者回饋。",
+      "status": "DECIDED",
       "group": "research",
       "choices": [
         {
@@ -134,7 +148,8 @@
               "links": {
                 "身份參照原圖": "../research/experiments/R004/inputs/identity.png",
                 "實際產圖提示詞": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/prompt.txt",
-                "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json"
+                "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json",
+                "本圖作者回饋": "../research/reviews/OWNER-20261215-02/decision.json"
               }
             },
             {
@@ -147,7 +162,7 @@
                 1254
               ],
               "owner_status": "NOT_REVIEWED",
-              "note": "同B請求，獨立產圖42.370秒；新候選作者尚未驗收。",
+              "note": "同B請求，獨立產圖42.370秒。",
               "links": {
                 "實際封包": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/tool-packet.json",
                 "產圖與耗時收據": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/gui-result.json",
@@ -171,7 +186,9 @@
               ],
               "owner_status": "ACCEPTED",
               "note": "與R005 B/P1的PNG位元相同；沒有局部重畫。",
-              "links": {}
+              "links": {
+                "本圖作者回饋": "../research/reviews/OWNER-20261216-01/decision.json"
+              }
             },
             {
               "path": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
@@ -182,12 +199,13 @@
                 128,
                 128
               ],
-              "owner_status": "NOT_REVIEWED",
-              "note": "同B請求，獨立產圖42.370秒；新候選作者尚未驗收。",
+              "owner_status": "REJECTED",
+              "note": "同B請求，獨立產圖42.370秒。 作者不接受：頭髮、鞋子、手。",
               "links": {
                 "實際封包": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/tool-packet.json",
                 "產圖與耗時收據": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/gui-result.json",
-                "BOX配方": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/receipt.json"
+                "BOX配方": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/receipt.json",
+                "本圖作者回饋": "../research/reviews/OWNER-20261216-01/decision.json"
               }
             }
           ]
@@ -210,7 +228,8 @@
               "links": {
                 "身份參照原圖": "../research/experiments/R004/inputs/identity.png",
                 "實際產圖提示詞": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/prompt.txt",
-                "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json"
+                "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json",
+                "本圖作者回饋": "../research/reviews/OWNER-20261215-02/decision.json"
               }
             },
             {
@@ -223,7 +242,7 @@
                 1254
               ],
               "owner_status": "NOT_REVIEWED",
-              "note": "同B請求，獨立產圖38.265秒；新候選作者尚未驗收。",
+              "note": "同B請求，獨立產圖38.265秒。",
               "links": {
                 "實際封包": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-02/tool-packet.json",
                 "產圖與耗時收據": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-02/gui-result.json",
@@ -247,7 +266,9 @@
               ],
               "owner_status": "ACCEPTED",
               "note": "與R005 B/P1的PNG位元相同；沒有局部重畫。",
-              "links": {}
+              "links": {
+                "本圖作者回饋": "../research/reviews/OWNER-20261216-01/decision.json"
+              }
             },
             {
               "path": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-02/final.png",
@@ -259,7 +280,7 @@
                 128
               ],
               "owner_status": "NOT_REVIEWED",
-              "note": "同B請求，獨立產圖38.265秒；新候選作者尚未驗收。",
+              "note": "同B請求，獨立產圖38.265秒。",
               "links": {
                 "實際封包": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-02/tool-packet.json",
                 "產圖與耗時收據": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-02/gui-result.json",
@@ -274,6 +295,7 @@
         "n=2，不能推估長期成功率；各靜態稿按同一整體fit規則，尚未擴動畫。"
       ],
       "links": {
+        "本輪作者回饋": "../research/reviews/OWNER-20261216-01/decision.json",
         "完整研究紀錄": "../research/experiments/R009/RESULTS.md",
         "Astra意見（非作者驗收）": "../research/experiments/R009/reviews/astra-results.json"
       }
@@ -309,7 +331,8 @@
           "links": {
             "身份參照原圖": "../research/experiments/R004/inputs/identity.png",
             "實際產圖提示詞": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/prompt.txt",
-            "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json"
+            "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json",
+            "本圖作者回饋": "../research/reviews/OWNER-20261215-02/decision.json"
           }
         },
         {
@@ -370,7 +393,9 @@
           ],
           "owner_status": "ACCEPTED",
           "note": "與R005 B/P1的PNG位元相同；沒有局部重畫。",
-          "links": {}
+          "links": {
+            "本圖作者回饋": "../research/reviews/OWNER-20261216-01/decision.json"
+          }
         },
         {
           "path": "../research/experiments/R006/NEAREST/final.png",
@@ -383,7 +408,9 @@
           ],
           "owner_status": "REJECTED",
           "note": "只換取樣器，色盤、位置與透明門檻保持。",
-          "links": {}
+          "links": {
+            "本圖作者回饋": "../research/reviews/OWNER-20261215-02/decision.json"
+          }
         }
       ],
       "summary": "你的結論：BOX可接受，最近鄰不接受。保留兩張作為本輪對照。",
@@ -425,7 +452,9 @@
           ],
           "owner_status": "ACCEPTED",
           "note": "與R005 B/P1的PNG位元相同；沒有局部重畫。",
-          "links": {}
+          "links": {
+            "本圖作者回饋": "../research/reviews/OWNER-20261216-01/decision.json"
+          }
         },
         {
           "path": "../research/experiments/R007/A02/final.png",
@@ -478,7 +507,9 @@
               ],
               "owner_status": "ACCEPTED",
               "note": "與R005 B/P1的PNG位元相同；沒有局部重畫。",
-              "links": {}
+              "links": {
+                "本圖作者回饋": "../research/reviews/OWNER-20261216-01/decision.json"
+              }
             },
             {
               "path": "../research/experiments/R007/A02/final.png",
@@ -528,7 +559,9 @@
               ],
               "owner_status": "ACCEPTED",
               "note": "與R005 B/P1的PNG位元相同；沒有局部重畫。",
-              "links": {}
+              "links": {
+                "本圖作者回饋": "../research/reviews/OWNER-20261216-01/decision.json"
+              }
             },
             {
               "path": "../research/experiments/R007/A01/final.png",
@@ -618,7 +651,8 @@
           "links": {
             "身份參照原圖": "../research/experiments/R004/inputs/identity.png",
             "實際產圖提示詞": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/prompt.txt",
-            "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json"
+            "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json",
+            "本圖作者回饋": "../research/reviews/OWNER-20261215-02/decision.json"
           }
         }
       ],
@@ -657,7 +691,8 @@
               "links": {
                 "身份參照原圖": "../research/experiments/R004/inputs/identity.png",
                 "實際產圖提示詞": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/prompt.txt",
-                "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json"
+                "產圖收據": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/gui-result.json",
+                "本圖作者回饋": "../research/reviews/OWNER-20261215-02/decision.json"
               }
             }
           ]
@@ -777,7 +812,9 @@
           ],
           "owner_status": "ACCEPTED",
           "note": "B/P1與你接受的BOX成品為相同PNG。",
-          "links": {}
+          "links": {
+            "本圖作者回饋": "../research/reviews/OWNER-20261216-01/decision.json"
+          }
         }
       ],
       "summary": "B/P1與已接受BOX是相同圖；其他中間版本沒有因此自動通過。",
@@ -812,7 +849,9 @@
               ],
               "owner_status": "ACCEPTED",
               "note": "B/P1與你接受的BOX成品為相同PNG。",
-              "links": {}
+              "links": {
+                "本圖作者回饋": "../research/reviews/OWNER-20261216-01/decision.json"
+              }
             }
           ]
         },
@@ -985,7 +1024,7 @@
     "ACCEPTED": "作者接受",
     "REJECTED": "作者不接受",
     "REJECTED_METHOD": "此方法不採用",
-    "NOT_REVIEWED": "未單獨驗收",
+    "NOT_REVIEWED": "作者尚未驗收",
     "REFERENCE_ONLY": "僅作來源參照"
   },
   "provenance_policy": "機械檢查／AI意見／作者判斷分開；每輪資料保留，後續結論追加。"
