@@ -32,7 +32,12 @@ try{
           }else check(badges[1].includes('作者尚未驗收'),'raws and repeat 2 BOX remain unreviewed');
         }
         if(id==='R008')check(badges[1].includes('執行無效')&&!badges[1].includes('作者不接受'),'invalid protocol is separate from art rejection');
-        if(id==='R013')check(badges.every(b=>b.includes('作者尚未驗收')),'new source-reference outputs cannot inherit the accepted reference verdict');
+        if(id==='R013'){
+          const preferred=variant.id==='2-BOX';
+          check(badges[0].includes('作者尚未驗收'),'original-source output remains unreviewed');
+          check(preferred?badges[1].includes('作者較偏好')&&badges[1].includes('尚未確認接受'):badges[1].includes('作者尚未驗收'),'only B02 BOX has relative preference, never full acceptance');
+          check(panels[0].querySelector('h2').textContent.startsWith('比較圖1｜')&&panels[1].querySelector('h2').textContent.startsWith('比較圖2｜'),'ordinal labels survive vertical or horizontal layout');
+        }
         if(id==='R010')check(badges.every(b=>b.includes('來源參照')),'diagnostic crops are references, not new owner art verdicts');
       }
     }

@@ -50,7 +50,7 @@ def build():
         source=(ROOT/entry['path']).resolve()
         if not source.is_relative_to(RESEARCH/'reviews')or sha(source)!=entry['sha256']:raise ValueError('Changed owner decision source')
         decision=json.loads(source.read_bytes());decisions.append((source,decision))
-        for status,key in [('ACCEPTED','accepted'),('REJECTED','rejected')]:
+        for status,key in [('ACCEPTED','accepted'),('REJECTED','rejected'),('PREFERRED','preferred')]:
             for row in decision.get(key,[]):
                 path=(ROOT/row['path']).resolve()
                 if not path.is_relative_to(APP)or sha(path)!=row['sha256']:raise ValueError('Owner decision image changed')
@@ -67,6 +67,9 @@ def build():
             links['本圖作者回饋']=url(judgment['source'])
             reasons=judgment['row'].get('reason_components',[])
             if reasons:note+=' 作者不接受：'+'、'.join(reasons)+'。'
+            if state=='PREFERRED':
+                note=note.replace('此新輸出作者尚未驗收。','此BOX獲作者相對偏好，尚未確認接受。')
+                note+=' '+judgment['row'].get('scope','作者較偏好，尚未確認接受。')
         with Image.open(p)as im:dim=list(im.size)
         return {'path':url(p),'sha256':h,'title':title,'kind':kind,'dimensions':dim,'owner_status':state,'note':note,'links':links}
     r4=RESEARCH/'experiments/R004';r5=RESEARCH/'experiments/R005';r6=RESEARCH/'experiments/R006';r7=RESEARCH/'experiments/R007'
@@ -106,14 +109,19 @@ def build():
         for number in [1,2]:
             for kind,label in [('BOX','BOX成品'),('raw','模型原圖')]:
                 panels=[]
-                for arm,title in [('ORIGINAL','原角色圖作參照'),('ACCEPTED','已接受B圖作參照')]:
+                for ordinal,(arm,title) in enumerate([('ORIGINAL','原角色圖作參照'),('ACCEPTED','已接受B圖作參照')],1):
                     prefix='A'if arm=='ORIGINAL'else'B';sample=samples[f'{arm}-{prefix}{number:02}'];p=ROOT/sample['BOX_path'if kind=='BOX'else'raw_path']
                     attempt=(ROOT/sample['raw_path']).parent;source=json.loads((attempt/'inputs.json').read_bytes())['references'][0]
                     note=f"同一B提示詞，生成{sample['image_tool_elapsed_ms']/1000:.3f}秒；此新輸出作者尚未驗收。"+(' 此控制圖沿用R012，沒有再次產圖。'if sample['reused_control']else'')
-                    panels.append(asset(p,f'{title}｜第{number}張｜{label}','native'if kind=='BOX'else'raw',note=note,links={'這次提供的參照':url(Path(source['path'])),'實際提示詞':url(attempt/'prompt.txt'),'產圖與耗時':url(ROOT/sample['call_receipt']),'BOX配方':url((ROOT/sample['BOX_path']).parent/'receipt.json')}))
+                    panels.append(asset(p,f'比較圖{ordinal}｜{title}｜第{number}組｜{label}','native'if kind=='BOX'else'raw',note=note,links={'這次提供的參照':url(Path(source['path'])),'實際提示詞':url(attempt/'prompt.txt'),'產圖與耗時':url(ROOT/sample['call_receipt']),'BOX配方':url((ROOT/sample['BOX_path']).parent/'receipt.json')}))
                 reference_choices.append({'id':f'{number}-{kind}','label':f'第{number}組｜{label}','panels':panels})
         c=case('R013','R013｜只換參照圖片','已接受的B作參照，能否保住頭髮、鞋子與手？','原角色身份圖 ↔ 已接受B圖；提示詞逐字相同。',['每種參照各2張、每次1張參照','相同正面站姿／持劍側要求','原Luna直接呼叫產圖技能','同BOX／固定色盤／透明規則'],['同一B提示詞','兩種參照來源','原圖各2張','同BOX後製再比較'],reference_choices[0]['panels'],'4張原圖及4張BOX均待作者驗收；「已接受B」只指參照來源。原角色第1張沿用R012，R013新產其餘3張。','PENDING',choices=reference_choices,notes=['B參照同時帶有造型、站姿和像素風資訊，不能把差異單獨歸因於風格。','跨已記錄批次各取2張，seed與底層模型UNKNOWN；靜態參照重現不代表跨姿勢或動畫泛化。'])
         c['links'].update({'前置環境失敗（0產圖）':url(RESEARCH/'experiments/R011/RESULTS.md'),'R012控制圖與收存相容紀錄':url(RESEARCH/'experiments/R012/RESULTS.md')})
+        preferred=[p for choice in reference_choices for p in choice['panels']if p['owner_status']=='PREFERRED']
+        if preferred:
+            c['status']='DECIDED'
+            c['summary']='第二組比較圖2（上下排版的下圖）／B02 BOX獲作者相對偏好，尚未確認接受；其餘7個raw／BOX作者尚未驗收。'
+            c['notes'].append('作者原話「這次第二組第二張感覺比較好」，並澄清「box的」。圖卡編號不隨上下／左右排版改變；此次偏好不表示其他圖被否決，也未確認勝過既有B基準。')
     r9=RESEARCH/'experiments/R009';jobs=['PIXEL-R009-B-REPEAT-01','PIXEL-R009-B-REPEAT-02']
     if all((r9/f'processed/{j}/final.png').exists()for j in jobs):
         choices=[]
@@ -153,7 +161,7 @@ def build():
             if p.exists():c['links']['完整研究紀錄']=url(p)
             review=RESEARCH/'experiments'/c['id']/'reviews/astra-results.json'
             if review.exists():c['links']['Astra意見（非作者驗收）']=url(review)
-    output={'schema':'pixel-review-catalog-1','decision_source':rel(DECISION),'decision_sha256':sha(DECISION),'owner_decision_sources':entries,'baseline_scope':'目前只接受這張正面B原圖與BOX成品；不代表四向／八向動畫驗收。','cases':cases,'owner_labels':{'ACCEPTED':'作者接受','REJECTED':'作者不接受','REJECTED_METHOD':'此方法不採用','NOT_REVIEWED':'作者尚未驗收','REFERENCE_ONLY':'僅作來源參照'},'provenance_policy':'機械檢查／AI意見／作者判斷分開；每輪資料保留，後續結論追加。'}
+    output={'schema':'pixel-review-catalog-1','decision_source':rel(DECISION),'decision_sha256':sha(DECISION),'owner_decision_sources':entries,'baseline_scope':'目前只接受這張正面B原圖與BOX成品；不代表四向／八向動畫驗收。','cases':cases,'owner_labels':{'ACCEPTED':'作者接受','REJECTED':'作者不接受','REJECTED_METHOD':'此方法不採用','PREFERRED':'作者較偏好｜尚未確認接受','NOT_REVIEWED':'作者尚未驗收','REFERENCE_ONLY':'僅作來源參照'},'provenance_policy':'機械檢查／AI意見／作者判斷分開；每輪資料保留，後續結論追加。'}
     (VIEW/'experiment-catalog.json').write_text(json.dumps(output,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print('Catalog built:',len(cases),'cases; accepted unique hashes:',len({v['row']['sha256']for v in judgments.values()if v['status']=='ACCEPTED'}))
 
 

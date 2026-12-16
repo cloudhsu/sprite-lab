@@ -1,6 +1,6 @@
 import {createLegacyPlayer,renderReferenceGallery} from './review-history.js';
 const $=id=>document.getElementById(id),imageCache=new Map(),drafts=new Map(),selections=new Map();
-const labels={ACCEPTED:'✓ 作者接受',REJECTED:'× 作者不接受',REJECTED_METHOD:'× 此方法不採用',NOT_REVIEWED:'• 作者尚未驗收',REFERENCE_ONLY:'來源參照',DECIDED:'已有作者回饋',ARCHIVED:'歷史保留',REFERENCE:'外部參考',PENDING:'• 等待作者驗收',INVALID:'執行無效｜封包不符',DIAGNOSTIC:'部位診斷｜非驗收'};
+const labels={ACCEPTED:'✓ 作者接受',REJECTED:'× 作者不接受',REJECTED_METHOD:'× 此方法不採用',PREFERRED:'★ 作者較偏好｜尚未確認接受',NOT_REVIEWED:'• 作者尚未驗收',REFERENCE_ONLY:'來源參照',DECIDED:'已有作者回饋',ARCHIVED:'歷史保留',REFERENCE:'外部參考',PENDING:'• 等待作者驗收',INVALID:'執行無效｜封包不符',DIAGNOSTIC:'部位診斷｜非驗收'};
 const aliases={'front-method-comparison':'R006','reference-trial':'R004','native-drawing':'R002-R003','pixel-references':'references'};
 let catalog,state,serial=0,displayed=[],legacy=null,legacyLoading=null,galleryReady=false,galleryLoading=null,readyForFeedback=false,committedView=null;
 const text=(tag,value,cls)=>{const e=document.createElement(tag);e.textContent=value;if(cls)e.className=cls;return e;};
