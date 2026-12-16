@@ -1,0 +1,12 @@
+{
+  "job_id": "PIXEL-R012-ORIGINAL-A01",
+  "Luna_reported_image_calls": 1,
+  "Luna_reported_image_tool_elapsed_ms": 38596,
+  "original_collector_error": "ValueError: Expected exactly one frozen direct script call",
+  "observed_execution_form": "Luna cmd.exe type-read frozen direct-call.js, stored the exact output, then loaded and executed it via AsyncFunction. The frozen imagegen source is inside that string rather than inlined as the outer exec input.",
+  "actual_Luna_turn_id": "01a27ce4-9b05-7f60-80d6-6c0dcbee1a41",
+  "classification": "COLLECTOR_EXECUTION_FORMAT_COMPATIBILITY_CHECK_PENDING",
+  "image_retry": false,
+  "next_job_dispatched": false,
+  "action": "Retain the original collection error. Verify the saved source-read event, store/load execution and unique actual host generation event before accepting an append-only compatibility collection. No prompt/source change or second image call."
+}

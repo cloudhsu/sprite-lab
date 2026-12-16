@@ -54,9 +54,14 @@ def build():
             for row in decision.get(key,[]):
                 path=(ROOT/row['path']).resolve()
                 if not path.is_relative_to(APP)or sha(path)!=row['sha256']:raise ValueError('Owner decision image changed')
-                judgments[row['sha256']]={'status':status,'row':row,'source':source}
+                judgments[rel(path)]={'status':status,'row':row,'source':source}
+        for alias in decision.get('accepted_identical_aliases',[]):
+            original=next(r for r in decision['accepted']if r['id']==alias['same_as'])
+            path=(ROOT/alias['path']).resolve()
+            if not path.is_relative_to(APP)or sha(path)!=alias['sha256']or alias['sha256']!=original['sha256']:raise ValueError('Invalid explicit identical alias')
+            judgments[rel(path)]={'status':'ACCEPTED','row':alias,'source':source}
     def asset(p,title,kind='native',fallback='NOT_REVIEWED',note='',links=None):
-        h=sha(p);judgment=judgments.get(h);state=judgment['status']if judgment else fallback
+        h=sha(p);judgment=judgments.get(rel(p.resolve()));state=judgment['status']if judgment and judgment['row']['sha256']==h else fallback
         links=dict(links or {})
         if judgment:
             links['本圖作者回饋']=url(judgment['source'])
@@ -79,6 +84,36 @@ def build():
         obj={'id':id,'title':title,'question':question,'change':change,'fixed':fixed,'flow':flow,'panels':panels,'summary':summary,'status':status,'group':group,'choices':choices or [],'notes':notes or [],'links':{}}
         cases.append(obj);return obj
     case('baseline','已接受的製作基準','目前保留哪條流程？','從像素風B原圖，以BOX轉成可用小圖。',['同一白髮劍士','正面靜態','透明128×128成品'],['身份參照','模型直接產像素風B','BOX縮格＋固定色盤','128²透明成品'],[raw,box],'你已接受B原圖與BOX轉換。最近鄰和AI重畫不採用；原圖、失敗及過程都保留。','ACCEPTED','current')
+    r10=RESEARCH/'experiments/R010';manifest=r10/'viewer-integration-A02.json'
+    if manifest.exists():
+        proposal=json.loads(manifest.read_bytes());diagnostic_choices=[]
+        for part in proposal['variants']:
+            for stage in reversed(part['stages']):
+                panels=[]
+                for item in stage['assets']:
+                    p=ROOT/item['path']
+                    if sha(p)!=item['sha256']:raise ValueError('Diagnostic asset changed')
+                    parent='父圖原B已接受。'if item['case_id']=='original-B'else'父圖重產1／BOX已否決；其原圖尚未驗收。'
+                    links={'完整父圖':url(ROOT/item['parent_path']),'裁切與座標':url(r10/'roi-mappings.json')}
+                    links.update({r['label']:url(ROOT/r['path'])for r in part['references']})
+                    panels.append(asset(p,('已接受原B'if item['case_id']=='original-B'else'R009重產1')+'｜'+stage['label'],'raw-crop'if stage['id']=='raw'else'crop',fallback='REFERENCE_ONLY',note='既有圖的診斷裁切，不當新增人物候選。'+parent,links=links))
+                diagnostic_choices.append({'id':part['id']+'-'+stage['id'],'label':part['label']+'｜'+stage['label'],'panels':panels})
+        c=case('R010','R010｜頭髮、鞋子與手從哪裡變了？','原圖造型差異，還是縮格後的細節流失？','只裁切既有圖的相應範圍作診斷，沒有新生成或修圖。',['原B與被否決的重產1','原始圖／既有BOX均不更動','四個相同畫布ROI','按各自歷史座標回溯raw'],['保留原圖與BOX','標頭髮／雙手／鞋ROI','回溯各自原圖範圍','分開看原圖與BOX局部'],diagnostic_choices[0]['panels'],'髮束、手緣與靴面在raw已不同；BOX又減少可見細線。這是AI描述性觀察，尚不能判定你不喜歡的造型由哪一步造成。','DIAGNOSTIC',choices=diagnostic_choices,notes=['原B raw與BOX已獲接受；重產1 BOX被否決，重產1 raw未驗收；局部裁切不是新的美術驗收。','四個ROI包含裝備與背景脈絡，不是部件mask；不同raw與數值變換沒有跨圖逐像素配準。','建議切8×／12×看BOX局部；這些裁切不會被貼回人物，沒有更動幾何。'])
+        c['links'].update({'診斷座標與來源':url(r10/'roi-mappings.json'),'原B raw接受範圍更正':url(r10/'RESULTS-AMENDMENT-A02.md')})
+    r13=RESEARCH/'experiments/R013'
+    if (r13/'analysis-index.json').exists():
+        data=json.loads((r13/'analysis-index.json').read_bytes());samples={s['sample_id']:s for s in data['samples']};reference_choices=[]
+        for number in [1,2]:
+            for kind,label in [('BOX','BOX成品'),('raw','模型原圖')]:
+                panels=[]
+                for arm,title in [('ORIGINAL','原角色圖作參照'),('ACCEPTED','已接受B圖作參照')]:
+                    prefix='A'if arm=='ORIGINAL'else'B';sample=samples[f'{arm}-{prefix}{number:02}'];p=ROOT/sample['BOX_path'if kind=='BOX'else'raw_path']
+                    attempt=(ROOT/sample['raw_path']).parent;source=json.loads((attempt/'inputs.json').read_bytes())['references'][0]
+                    note=f"同一B提示詞，生成{sample['image_tool_elapsed_ms']/1000:.3f}秒；此新輸出作者尚未驗收。"+(' 此控制圖沿用R012，沒有再次產圖。'if sample['reused_control']else'')
+                    panels.append(asset(p,f'{title}｜第{number}張｜{label}','native'if kind=='BOX'else'raw',note=note,links={'這次提供的參照':url(Path(source['path'])),'實際提示詞':url(attempt/'prompt.txt'),'產圖與耗時':url(ROOT/sample['call_receipt']),'BOX配方':url((ROOT/sample['BOX_path']).parent/'receipt.json')}))
+                reference_choices.append({'id':f'{number}-{kind}','label':f'第{number}組｜{label}','panels':panels})
+        c=case('R013','R013｜只換參照圖片','已接受的B作參照，能否保住頭髮、鞋子與手？','原角色身份圖 ↔ 已接受B圖；提示詞逐字相同。',['每種參照各2張、每次1張參照','相同正面站姿／持劍側要求','原Luna直接呼叫產圖技能','同BOX／固定色盤／透明規則'],['同一B提示詞','兩種參照來源','原圖各2張','同BOX後製再比較'],reference_choices[0]['panels'],'4張原圖及4張BOX均待作者驗收；「已接受B」只指參照來源。原角色第1張沿用R012，R013新產其餘3張。','PENDING',choices=reference_choices,notes=['B參照同時帶有造型、站姿和像素風資訊，不能把差異單獨歸因於風格。','跨已記錄批次各取2張，seed與底層模型UNKNOWN；靜態參照重現不代表跨姿勢或動畫泛化。'])
+        c['links'].update({'前置環境失敗（0產圖）':url(RESEARCH/'experiments/R011/RESULTS.md'),'R012控制圖與收存相容紀錄':url(RESEARCH/'experiments/R012/RESULTS.md')})
     r9=RESEARCH/'experiments/R009';jobs=['PIXEL-R009-B-REPEAT-01','PIXEL-R009-B-REPEAT-02']
     if all((r9/f'processed/{j}/final.png').exists()for j in jobs):
         choices=[]
@@ -113,13 +148,13 @@ def build():
     case('R001','R001｜早期縮圖動畫','既有動作插畫如何縮成像素？','取樣濾鏡：NEAREST與LANCZOS。',['同一Pose來源','固定16色含透明','固定128²','原始非等速時間表'],['既有動作圖','兩種取樣','同色盤與錨點','逐格／連播檢查'],[],'歷史前處理研究；不是原生像素生成，也沒有因新B可用就通過此動畫。','ARCHIVED','history',notes=['地面與pivot是名義參考，不證明實際足底接觸。'])
     case('references','外部像素風格參考','可以參考哪些年代與細緻度？','官方遊戲畫面／人物圖，供觀察樣式。',[],['官方來源','風格觀察','同角色試稿','作者選樣'],[],'外部參考，不是本Lab產出或可直接使用的遊戲素材。','REFERENCE','history')
     for c in cases:
-        if c['id'].startswith('R00')and c['id']not in ['R002-R003']:
+        if len(c['id'])==4 and c['id'][0]=='R'and c['id'][1:].isdigit():
             p=RESEARCH/'experiments'/c['id']/'RESULTS.md'
             if p.exists():c['links']['完整研究紀錄']=url(p)
             review=RESEARCH/'experiments'/c['id']/'reviews/astra-results.json'
             if review.exists():c['links']['Astra意見（非作者驗收）']=url(review)
     output={'schema':'pixel-review-catalog-1','decision_source':rel(DECISION),'decision_sha256':sha(DECISION),'owner_decision_sources':entries,'baseline_scope':'目前只接受這張正面B原圖與BOX成品；不代表四向／八向動畫驗收。','cases':cases,'owner_labels':{'ACCEPTED':'作者接受','REJECTED':'作者不接受','REJECTED_METHOD':'此方法不採用','NOT_REVIEWED':'作者尚未驗收','REFERENCE_ONLY':'僅作來源參照'},'provenance_policy':'機械檢查／AI意見／作者判斷分開；每輪資料保留，後續結論追加。'}
-    (VIEW/'experiment-catalog.json').write_text(json.dumps(output,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print('Catalog built:',len(cases),'cases; accepted assets:',sum(v['status']=='ACCEPTED'for v in judgments.values()))
+    (VIEW/'experiment-catalog.json').write_text(json.dumps(output,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print('Catalog built:',len(cases),'cases; accepted unique hashes:',len({v['row']['sha256']for v in judgments.values()if v['status']=='ACCEPTED'}))
 
 
 def publish():

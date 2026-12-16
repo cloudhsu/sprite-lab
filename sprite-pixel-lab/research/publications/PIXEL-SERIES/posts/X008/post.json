@@ -1,0 +1,104 @@
+{
+  "post_id": "X008",
+  "number": 8,
+  "title": "頭髮、鞋子、手不行，先查原圖還是縮格",
+  "folder": "devlogs/X008_頭髮鞋子手不行_先查原圖還是縮格",
+  "status": "draft",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  },
+  "threads_copy_format": "muse-three-part-v1",
+  "source_record": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X008/DIAGNOSIS-A01/story.json",
+  "sources": [
+    {
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261216-01/decision.json",
+      "sha256": "8935f876a98a3ee233e17fff4e39efec04345d4bc8bdc1fbb68990261ce7a3da"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R010/contract.json",
+      "sha256": "1d51962b50c8d3f8876efb53c1b8c6ce1256810b1153eb22cdcb932b1092a802"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R010/RESULTS.md",
+      "sha256": "35b9a335bdcb61ea3df1d4807fecd2a8687835b4e2e3fb8381396ab0ff54ae97"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R010/RESULTS-AMENDMENT-A02.md",
+      "sha256": "cfd7578da93a814944a6f0dad247449e15e8c8bdb0886fe92ec71306327e4ac9"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R010/amendments/OWNER-SCOPE-A03.json",
+      "sha256": "dbde282cff62066f09b82952484f7e5449f9dc3766d1b74c6a64445d88bcdc5a"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R010/statistics.json",
+      "sha256": "bbc8287f1d1cb4331efbd3794c21b9efc1f1e2c39f520c12c711cab33cd6a244"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R010/reviews/astra-results.json",
+      "sha256": "234f04aaaea9b8ea67f095cdf5d36d8207b2e593a6c9c1a0a524d91e70ee1ce6"
+    }
+  ],
+  "style_reference": {
+    "authority": "USER_SELECTED_MUSE_REWRITE",
+    "source": {
+      "path": "sprite-layer-lab/devlogs/L026_持劍手與劍柄軸線要分開檢查/threads-rewrite-20261214.md",
+      "sha256": "76e8868e0c5ea71f8424050fa8f25ac9283c1767f021920f50cccf4bd2ef599d"
+    },
+    "adopted": "Three parts: finding/question, concrete method, limits and one topic hashtag."
+  },
+  "published_platforms": [],
+  "facebook": "【2D 精靈圖研究｜像素化與遊戲內驗證-8】\n頭髮、鞋子、手不行，先查原圖還是縮格\n\n作者看R009重產1的BOX，回覆：「左圖可接受,右圖頭髮,鞋子,手不行。」這次先把這個判斷綁到那張成品，回到同部位的原圖找差異，沒有直接修手或重畫一張蓋過它。\n\nR010圈了四個範圍：頭髮、持劍手、空手、鞋子與靴下段。兩張既有原圖、兩張既有BOX，各裁出四個部位，保留16張原尺寸局部和6張診斷板。這輪0次新產圖，也沒有改原人物像素。\n\n原圖裁切不是把兩張人物拉成同樣形狀。先從各自既有的裁切、縮圖尺寸和貼圖座標，回推對應的原圖範圍；只取矩形，不扭曲、不移動零件。圈選範圍包含腕甲、劍柄或背景脈絡，也不是精準部件分割。\n\nAI觀察到，兩張原圖的髮束分線、掌邊凹口、指側暗線與靴面高光本來就不同；BOX之後，部分髮線與手指細線又合成少數像素。這讓問題更具體，但還不能說作者不喜歡的造型，全是模型或全是縮格造成。\n\n接受範圍也要說清楚：原B原圖與BOX早已獲作者接受；重產1只有BOX被否決，原圖尚未驗收。把原B切成四個局部，也不會多出四次美術接受。Astra已覆核來源與裁切，16張局部逐像素等於各自父圖的指定矩形，這只證明我們確實在看原來的圖。\n\n沒有由「手不行」自行改寫成換手、拇指反向或左右腳錯誤。那些需要另外看得清楚的證據，這次就保留未知。\n\n下一輪先固定後製，改參照內容，再讓原圖和BOX分開接受判斷。若後續原圖可接受、縮格卻不行，才值得固定那張原圖，單獨研究減色、取樣或局部色群。先把正面工作流看明白，再擴其他方向。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+  "threads": [
+    "1/3 頭髮、鞋子、手不行，先別急著再畫一張。\n\n回看同部位，髮束、掌緣和靴面在原圖已不同，縮成BOX後又少了一些細線。這次先留下局部對照，還不能把原因全算給某一步。\n\n你會先看原圖造型，還是先調縮格方法？\n\n【2D 精靈圖研究｜像素化與遊戲內驗證-8】 · 1/3",
+    "2/3 用頭髮、持劍手、空手、鞋子四個範圍，從既有兩張raw和兩張BOX裁出16張原尺寸局部，0次新產圖、0人物修圖。\n\n原圖範圍依各自歷史座標回推；沒有把零件扭成同形狀，也沒有用圈選矩形冒充部件mask。六張診斷板和座標都保留。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+    "3/3 原B原圖與BOX已接受；重產1只有BOX被否決，其raw仍待驗收。裁切讀回過關，不會替這一步作美術決定。\n\n「手不行」也沒有被自動改寫成左右手錯。先保留看得見的差異和仍未知的原因，下一輪只改一項。 #像素美術\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab"
+  ],
+  "series_theme": "2D 精靈圖研究｜像素化與遊戲內驗證",
+  "heading": "【2D 精靈圖研究｜像素化與遊戲內驗證-8】",
+  "publication_evidence": null,
+  "counts": {
+    "facebook_characters": 708,
+    "threads_characters": [
+      133,
+      166,
+      159
+    ],
+    "instagram_characters": 252
+  },
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "9accf571e7dc0d53d22bd246f8d3414878639171a1976d5ff0194d2a2dc51451"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "8ab5877c4494ab6686abafad15e22c7a478ce1aadc05c3fb851eb967473d1805"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "737decf635130fbbd6b9927193790747cc78fe543a6ef513eaec41cf4a35e3ce"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "05b4d750cfdbf1326c5493524ca33e529eca1c66c43b14fe7d21fbb832cc2e91"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "6354db80432a1b894fa4b810d1b64be5a8154f1aefd86fc7c83a641d2aeac282"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "021d905a3d5aab298248ac7393e26b5a8e620f1fead6183641cf637d7dd02d53"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab pixel",
+  "instagram": "【2D 精靈圖研究｜像素化與遊戲內驗證-8】\n頭髮、鞋子、手不行，先看問題在哪一步。\n\n四個圈選範圍、16張既有raw／BOX裁切、6張診斷板；0新產圖、0人物修圖。髮束、掌緣與靴面在原圖已不同，縮格後細線又合併。\n\n原B raw與BOX已接受；重產1只有BOX被否決。來源讀回正確不等於找到了全部原因，也不自動判左右手錯。先把正面流程看清楚，再擴其他方向。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab\n#像素美術 #PixelArt #遊戲開發"
+}

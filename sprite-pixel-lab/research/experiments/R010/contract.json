@@ -1,0 +1,59 @@
+{
+  "id": "PIXEL-R010",
+  "date": "2026-12-16",
+  "status": "FROZEN_BEFORE_DERIVED_DISPLAY_OUTPUTS",
+  "frozen_utc": "2026-12-16T03:12:54.315081+00:00",
+  "title": "頭髮／鞋子／手：原圖與BOX診斷",
+  "purpose": "Localize visible differences in two existing raw/BOX pairs; distinguish AI observations, unknowns and future hypotheses",
+  "hypotheses": [
+    "Some visible design differences may already exist before BOX conversion",
+    "Reduction may weaken part readability, but two different raws/transforms do not isolate causation"
+  ],
+  "budget": {
+    "image_generation_calls": 0,
+    "repair_calls": 0,
+    "new_independent_candidate_images": 0,
+    "source_raw_images_reused": 2,
+    "source_box_images_reused": 2,
+    "planned_native_crops": 16,
+    "planned_display_boards": 5
+  },
+  "fixed": [
+    "Exact bound source image/receipt/palette/owner-feedback hashes",
+    "Common four half-open BOX context ROIs",
+    "Each case keeps its existing sourcebbox/resized_size/origin; no refit",
+    "Display-only raw crops and integer NEAREST BOX enlargements"
+  ],
+  "variable": "Observed case and historical stage only; descriptive diagnosis, not a randomized or causal intervention",
+  "frozen_files": {
+    "inputs.json": "9c5a051e6b792bee717efd6f192fc5a8e72a39cc403828c9d6d1a387477a204f",
+    "rois.json": "5d3632072c37c1de8de5b768b00c033720e82a144de29f1fc72e75e7d01686f5",
+    "inputs/diagnose_r009_parts.py.snapshot": "a7c085eb1b427e004707fe71de560e72638e8a9fd2e8bb094616e35549a4edfb"
+  },
+  "tool_path": "sprite-pixel-lab/tools/diagnose_r009_parts.py",
+  "tool_sha256": "a7c085eb1b427e004707fe71de560e72638e8a9fd2e8bb094616e35549a4edfb",
+  "technical_checks": [
+    "All bound hashes match before and after",
+    "Copied transforms match their historical receipts",
+    "Raw alpha>=128 bbox agrees with receipt",
+    "Every saved raw/BOX native crop equals its source rectangle pixels",
+    "Saved PNG hashes/dimensions read back; exactly16 crops and5 boards"
+  ],
+  "acceptance_boundaries": [
+    "Only original B BOX ae82...a1c accepted; only repeat1 BOX461b...729c rejected",
+    "Raw images and new diagnostic crops are NOT_REVIEWED by owner",
+    "No handedness error or isolated cause inferred",
+    "AI crop observations are not Astra review or owner acceptance"
+  ],
+  "stops": [
+    "Hash drift or ROI/source transform mismatch: stop",
+    "Existing derived output: refuse overwrite",
+    "No generation, geometry warp, repositioning, anatomy repair or expansion beyond front standing"
+  ],
+  "output_scope": "Only sprite-pixel-lab/research/experiments/R010; original PNGs and other rounds read-only",
+  "tool_scope": "One new diagnostic script at sprite-pixel-lab/tools/diagnose_r009_parts.py",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "R010診斷成果作者尚未驗收"
+  }
+}

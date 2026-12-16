@@ -1,0 +1,604 @@
+{
+  "id": "PIXEL-R010-VIEWER-PROPOSAL-A02",
+  "integration_status": "PROPOSAL_ONLY_NO_VIEWER_FILES_CHANGED",
+  "experiment_id": "R010",
+  "title": "頭髮／鞋子／手：原圖與BOX診斷",
+  "default_variant": "hair",
+  "default_stage": "final",
+  "render_policy": {
+    "use_actual_asset_dimensions": true,
+    "integer_zoom_only": true,
+    "no_force_128_by_128": true,
+    "no_raw_box_size_normalization": true
+  },
+  "source_owner_decision": {
+    "id": "OWNER_DECISION",
+    "path": "sprite-pixel-lab/research/reviews/OWNER-20261216-01/decision.json",
+    "sha256": "8935f876a98a3ee233e17fff4e39efec04345d4bc8bdc1fbb68990261ce7a3da",
+    "bytes": 2566
+  },
+  "source_owner_scope": "Original B raw and B BOX accepted by OWNER-20261215-02; B BOX reaffirmed and only R009 repeat1 BOX rejected by OWNER-20261216-01. Repeat1 raw remains NOT_REVIEWED. All new R010 crops/boards remain NOT_REVIEWED and never inherit parent acceptance/rejection.",
+  "variants": [
+    {
+      "id": "hair",
+      "label": "頭髮（含額前與臉側背景脈絡）",
+      "box_roi_half_open": [
+        46,
+        15,
+        85,
+        45
+      ],
+      "stages": [
+        {
+          "id": "raw",
+          "label": "原圖局部",
+          "assets": [
+            {
+              "case_id": "original-B",
+              "label": "Original B / 原圖局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/original-B/hair/raw.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/original-B/hair/raw.png",
+              "sha256": "79cab7c45f3911f7c6193a2a32d87ebc38c2c0dddd8e748ee69425f1ed32e782",
+              "native_size": [
+                396,
+                308
+              ],
+              "stage": "raw",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 1,
+              "parent_path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+              "parent_sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+              "parent_owner_status": "ACCEPTED",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              },
+              "parent_owner_decision": {
+                "id": "PIXEL-OWNER-20261215-02",
+                "path": "sprite-pixel-lab/research/reviews/OWNER-20261215-02/decision.json",
+                "sha256": "61f71893338b4c6f30e4eca3260bdc836f58166c034a9b90f69f4a08e0be407b",
+                "accepted_item_id": "B_RAW"
+              }
+            },
+            {
+              "case_id": "repeat-01",
+              "label": "R009 repeat1 / 原圖局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/repeat-01/hair/raw.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/repeat-01/hair/raw.png",
+              "sha256": "ee68dfc782322218a0ffc49cf4f1f081dffaa8f5f39a3d404bfd1677a5640c89",
+              "native_size": [
+                377,
+                290
+              ],
+              "stage": "raw",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 1,
+              "parent_path": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+              "parent_sha256": "00b8fbdce03afc8ad9dc10c918776c3865d8a22acfa452b8239b5c3b48c16b91",
+              "parent_owner_status": "NOT_REVIEWED",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              }
+            }
+          ],
+          "preserve_native_dimensions": true,
+          "no_forced_128_square": true,
+          "no_cross_case_geometric_alignment": true
+        },
+        {
+          "id": "final",
+          "label": "BOX局部",
+          "assets": [
+            {
+              "case_id": "original-B",
+              "label": "Original B / BOX局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/original-B/hair/box.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/original-B/hair/box.png",
+              "sha256": "27f47a4fe1a8895b687cf3866b22b27feec894bc49d2e7a8e497f3604f4b8688",
+              "native_size": [
+                39,
+                30
+              ],
+              "stage": "final",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 10,
+              "parent_path": "sprite-pixel-lab/research/experiments/R006/BOX/final.png",
+              "parent_sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "parent_owner_status": "ACCEPTED_BASELINE_REAFFIRMED",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              }
+            },
+            {
+              "case_id": "repeat-01",
+              "label": "R009 repeat1 / BOX局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/repeat-01/hair/box.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/repeat-01/hair/box.png",
+              "sha256": "b952636e07e45e6d8f9d02c8adf630fd824fd140d30e2fead976795f61013fd1",
+              "native_size": [
+                39,
+                30
+              ],
+              "stage": "final",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 10,
+              "parent_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+              "parent_sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+              "parent_owner_status": "REJECTED_HEAD_HAIR_SHOES_HANDS",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              }
+            }
+          ],
+          "preserve_native_dimensions": true,
+          "no_forced_128_square": true,
+          "no_cross_case_geometric_alignment": true
+        }
+      ],
+      "references": [
+        {
+          "label": "四欄診斷板（raw1x／BOX10x）",
+          "path": "sprite-pixel-lab/research/experiments/R010/boards/hair-raw-box.png",
+          "sha256": "774dc35c2ea327d014be8837cd9652b1bf1fa83f9bb45bcb51a66c3eb538a25e",
+          "stage": "diagnostic"
+        }
+      ]
+    },
+    {
+      "id": "weapon-hand",
+      "label": "持劍手（畫面左，含腕甲／柄／護手脈絡）",
+      "box_roi_half_open": [
+        42,
+        69,
+        57,
+        87
+      ],
+      "stages": [
+        {
+          "id": "raw",
+          "label": "原圖局部",
+          "assets": [
+            {
+              "case_id": "original-B",
+              "label": "Original B / 原圖局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/original-B/weapon-hand/raw.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/original-B/weapon-hand/raw.png",
+              "sha256": "a032e11ff4cc776c593763e5115e4fe0d0e243237a9d572339e76dad403c9a3e",
+              "native_size": [
+                139,
+                192
+              ],
+              "stage": "raw",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 1,
+              "parent_path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+              "parent_sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+              "parent_owner_status": "ACCEPTED",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              },
+              "parent_owner_decision": {
+                "id": "PIXEL-OWNER-20261215-02",
+                "path": "sprite-pixel-lab/research/reviews/OWNER-20261215-02/decision.json",
+                "sha256": "61f71893338b4c6f30e4eca3260bdc836f58166c034a9b90f69f4a08e0be407b",
+                "accepted_item_id": "B_RAW"
+              }
+            },
+            {
+              "case_id": "repeat-01",
+              "label": "R009 repeat1 / 原圖局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/repeat-01/weapon-hand/raw.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/repeat-01/weapon-hand/raw.png",
+              "sha256": "893b411828678e9b4af379ec617a8763887aaeb0adcf611d6362c1971a040e15",
+              "native_size": [
+                139,
+                180
+              ],
+              "stage": "raw",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 1,
+              "parent_path": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+              "parent_sha256": "00b8fbdce03afc8ad9dc10c918776c3865d8a22acfa452b8239b5c3b48c16b91",
+              "parent_owner_status": "NOT_REVIEWED",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              }
+            }
+          ],
+          "preserve_native_dimensions": true,
+          "no_forced_128_square": true,
+          "no_cross_case_geometric_alignment": true
+        },
+        {
+          "id": "final",
+          "label": "BOX局部",
+          "assets": [
+            {
+              "case_id": "original-B",
+              "label": "Original B / BOX局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/original-B/weapon-hand/box.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/original-B/weapon-hand/box.png",
+              "sha256": "bf0dc55ff85a5276647225344618ae4c0812fd763fa7deddb621d88e68f91ec7",
+              "native_size": [
+                15,
+                18
+              ],
+              "stage": "final",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 10,
+              "parent_path": "sprite-pixel-lab/research/experiments/R006/BOX/final.png",
+              "parent_sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "parent_owner_status": "ACCEPTED_BASELINE_REAFFIRMED",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              }
+            },
+            {
+              "case_id": "repeat-01",
+              "label": "R009 repeat1 / BOX局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/repeat-01/weapon-hand/box.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/repeat-01/weapon-hand/box.png",
+              "sha256": "e05c50309f63167435bf4a977928726292effa8c7b704fc3ff2ee7bd22303854",
+              "native_size": [
+                15,
+                18
+              ],
+              "stage": "final",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 10,
+              "parent_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+              "parent_sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+              "parent_owner_status": "REJECTED_HEAD_HAIR_SHOES_HANDS",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              }
+            }
+          ],
+          "preserve_native_dimensions": true,
+          "no_forced_128_square": true,
+          "no_cross_case_geometric_alignment": true
+        }
+      ],
+      "references": [
+        {
+          "label": "四欄診斷板（raw1x／BOX10x）",
+          "path": "sprite-pixel-lab/research/experiments/R010/boards/weapon-hand-raw-box.png",
+          "sha256": "5093b5c84d70345b3eb7bbcf262a615cf22be1eacb7a54b6d02a3af5ab51bcb4",
+          "stage": "diagnostic"
+        }
+      ]
+    },
+    {
+      "id": "empty-hand",
+      "label": "空手（畫面右，含腕甲脈絡）",
+      "box_roi_half_open": [
+        74,
+        70,
+        87,
+        87
+      ],
+      "stages": [
+        {
+          "id": "raw",
+          "label": "原圖局部",
+          "assets": [
+            {
+              "case_id": "original-B",
+              "label": "Original B / 原圖局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/original-B/empty-hand/raw.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/original-B/empty-hand/raw.png",
+              "sha256": "d4f478f73cd3ee8cf9a457a0dcc2d55f210d96302f781e1d87395bcc0a048e21",
+              "native_size": [
+                97,
+                181
+              ],
+              "stage": "raw",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 1,
+              "parent_path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+              "parent_sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+              "parent_owner_status": "ACCEPTED",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              },
+              "parent_owner_decision": {
+                "id": "PIXEL-OWNER-20261215-02",
+                "path": "sprite-pixel-lab/research/reviews/OWNER-20261215-02/decision.json",
+                "sha256": "61f71893338b4c6f30e4eca3260bdc836f58166c034a9b90f69f4a08e0be407b",
+                "accepted_item_id": "B_RAW"
+              }
+            },
+            {
+              "case_id": "repeat-01",
+              "label": "R009 repeat1 / 原圖局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/repeat-01/empty-hand/raw.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/repeat-01/empty-hand/raw.png",
+              "sha256": "aa6871a52aa8db7eecc1c0170ca5eab9a7a1c61b78e8447c83118dd00c666063",
+              "native_size": [
+                100,
+                170
+              ],
+              "stage": "raw",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 1,
+              "parent_path": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+              "parent_sha256": "00b8fbdce03afc8ad9dc10c918776c3865d8a22acfa452b8239b5c3b48c16b91",
+              "parent_owner_status": "NOT_REVIEWED",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              }
+            }
+          ],
+          "preserve_native_dimensions": true,
+          "no_forced_128_square": true,
+          "no_cross_case_geometric_alignment": true
+        },
+        {
+          "id": "final",
+          "label": "BOX局部",
+          "assets": [
+            {
+              "case_id": "original-B",
+              "label": "Original B / BOX局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/original-B/empty-hand/box.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/original-B/empty-hand/box.png",
+              "sha256": "88f5c7ddde03706a7d67acd46d26feb46bfe9e5d452f130be415044100c6a462",
+              "native_size": [
+                13,
+                17
+              ],
+              "stage": "final",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 10,
+              "parent_path": "sprite-pixel-lab/research/experiments/R006/BOX/final.png",
+              "parent_sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "parent_owner_status": "ACCEPTED_BASELINE_REAFFIRMED",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              }
+            },
+            {
+              "case_id": "repeat-01",
+              "label": "R009 repeat1 / BOX局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/repeat-01/empty-hand/box.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/repeat-01/empty-hand/box.png",
+              "sha256": "45478379d8ba420a681d1adb63a699e69f0626537af10c132e8493d7a4757704",
+              "native_size": [
+                13,
+                17
+              ],
+              "stage": "final",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 10,
+              "parent_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+              "parent_sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+              "parent_owner_status": "REJECTED_HEAD_HAIR_SHOES_HANDS",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              }
+            }
+          ],
+          "preserve_native_dimensions": true,
+          "no_forced_128_square": true,
+          "no_cross_case_geometric_alignment": true
+        }
+      ],
+      "references": [
+        {
+          "label": "四欄診斷板（raw1x／BOX10x）",
+          "path": "sprite-pixel-lab/research/experiments/R010/boards/empty-hand-raw-box-A01.png",
+          "sha256": "baa355297ba21c9d29cf80433abe9ea6d54588affb8f37aacf7a37f3f2952b69",
+          "stage": "diagnostic"
+        }
+      ]
+    },
+    {
+      "id": "shoes",
+      "label": "雙鞋／靴下段（含鞋筒與鞋面）",
+      "box_roi_half_open": [
+        48,
+        95,
+        85,
+        118
+      ],
+      "stages": [
+        {
+          "id": "raw",
+          "label": "原圖局部",
+          "assets": [
+            {
+              "case_id": "original-B",
+              "label": "Original B / 原圖局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/original-B/shoes/raw.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/original-B/shoes/raw.png",
+              "sha256": "1af795bb387eaddf4b5c9a59994e139d76d4ed3585f22adc912bc23f4be46460",
+              "native_size": [
+                375,
+                223
+              ],
+              "stage": "raw",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 1,
+              "parent_path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+              "parent_sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+              "parent_owner_status": "ACCEPTED",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              },
+              "parent_owner_decision": {
+                "id": "PIXEL-OWNER-20261215-02",
+                "path": "sprite-pixel-lab/research/reviews/OWNER-20261215-02/decision.json",
+                "sha256": "61f71893338b4c6f30e4eca3260bdc836f58166c034a9b90f69f4a08e0be407b",
+                "accepted_item_id": "B_RAW"
+              }
+            },
+            {
+              "case_id": "repeat-01",
+              "label": "R009 repeat1 / 原圖局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/repeat-01/shoes/raw.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/repeat-01/shoes/raw.png",
+              "sha256": "25f232643911080573996319defd1535e598366944b78684ee99864941dd4345",
+              "native_size": [
+                357,
+                210
+              ],
+              "stage": "raw",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 1,
+              "parent_path": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+              "parent_sha256": "00b8fbdce03afc8ad9dc10c918776c3865d8a22acfa452b8239b5c3b48c16b91",
+              "parent_owner_status": "NOT_REVIEWED",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              }
+            }
+          ],
+          "preserve_native_dimensions": true,
+          "no_forced_128_square": true,
+          "no_cross_case_geometric_alignment": true
+        },
+        {
+          "id": "final",
+          "label": "BOX局部",
+          "assets": [
+            {
+              "case_id": "original-B",
+              "label": "Original B / BOX局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/original-B/shoes/box.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/original-B/shoes/box.png",
+              "sha256": "f4e425514d85298a445fdbcb0ef73f3fbf750ad784dd40b6054508d1211621d1",
+              "native_size": [
+                37,
+                23
+              ],
+              "stage": "final",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 10,
+              "parent_path": "sprite-pixel-lab/research/experiments/R006/BOX/final.png",
+              "parent_sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "parent_owner_status": "ACCEPTED_BASELINE_REAFFIRMED",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              }
+            },
+            {
+              "case_id": "repeat-01",
+              "label": "R009 repeat1 / BOX局部",
+              "path": "sprite-pixel-lab/research/experiments/R010/parts/repeat-01/shoes/box.png",
+              "viewer_relative_url": "../research/experiments/R010/parts/repeat-01/shoes/box.png",
+              "sha256": "79ee59326c02e8027a560749c99fd3a10c0a5e3424f6963d9f8bdb32e6fa13d1",
+              "native_size": [
+                37,
+                23
+              ],
+              "stage": "final",
+              "asset_role": "display_only_native_crop",
+              "display_integer_scale_suggestion": 10,
+              "parent_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+              "parent_sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+              "parent_owner_status": "REJECTED_HEAD_HAIR_SHOES_HANDS",
+              "crop_owner_review": {
+                "status": "NOT_REVIEWED",
+                "label": "診斷裁切作者尚未驗收"
+              }
+            }
+          ],
+          "preserve_native_dimensions": true,
+          "no_forced_128_square": true,
+          "no_cross_case_geometric_alignment": true
+        }
+      ],
+      "references": [
+        {
+          "label": "四欄診斷板（raw1x／BOX10x）",
+          "path": "sprite-pixel-lab/research/experiments/R010/boards/shoes-raw-box.png",
+          "sha256": "6ba7f893874c81ccb7b61e8f3a3adb73d8edd669ba8087a823df9ae6c52a1af2",
+          "stage": "diagnostic"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "label": "ROI與回溯座標",
+      "path": "sprite-pixel-lab/research/experiments/R010/roi-mappings.json",
+      "stage": "reference"
+    },
+    {
+      "label": "診斷總覽",
+      "path": "sprite-pixel-lab/research/experiments/R010/boards/box-roi-overview.png",
+      "sha256": "f48a93d3eda202f114c8b4fb8d57e2fa8c8f31c7f0452f36cacd8f9e613bfbbb",
+      "stage": "diagnostic"
+    },
+    {
+      "label": "原結果（接受範圍併讀A02更正）",
+      "path": "sprite-pixel-lab/research/experiments/R010/RESULTS.md",
+      "stage": "reference"
+    },
+    {
+      "label": "原始使用者回饋",
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261216-01/user-feedback.txt",
+      "sha256": "49065d3c19dc59acde55c23be4a99be2e26509dfe53507ba4cf2f2d7298ad788",
+      "stage": "reference"
+    },
+    {
+      "label": "A02：既有作者接受範圍更正",
+      "path": "sprite-pixel-lab/research/experiments/R010/RESULTS-AMENDMENT-A02.md",
+      "sha256": "cfd7578da93a814944a6f0dad247449e15e8c8bdb0886fe92ec71306327e4ac9",
+      "stage": "reference"
+    },
+    {
+      "label": "原B raw／BOX的既有接受判定",
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261215-02/decision.json",
+      "sha256": "61f71893338b4c6f30e4eca3260bdc836f58166c034a9b90f69f4a08e0be407b",
+      "stage": "reference"
+    },
+    {
+      "label": "A02追加收據",
+      "path": "sprite-pixel-lab/research/experiments/R010/amendments/OWNER-SCOPE-A02.json",
+      "stage": "reference"
+    }
+  ],
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "R010診斷成果作者尚未驗收"
+  },
+  "amendment": {
+    "id": "PIXEL-R010-OWNER-SCOPE-A02",
+    "recorded_utc": "2026-12-16T03:25:36.311025+00:00",
+    "supersedes": {
+      "path": "sprite-pixel-lab/research/experiments/R010/viewer-integration.json",
+      "sha256": "8560dd97dc95ef7ad05f4354ee6703a9cbc7e16a9d41c9a6beac0924d8f04626"
+    },
+    "scope": "Correct prior owner acceptance of original B raw; preserve all diagnostic crop NOT_REVIEWED statuses",
+    "results_amendment_path": "sprite-pixel-lab/research/experiments/R010/RESULTS-AMENDMENT-A02.md",
+    "record_path": "sprite-pixel-lab/research/experiments/R010/amendments/OWNER-SCOPE-A02.json",
+    "no_existing_records_rewritten": true
+  },
+  "source_owner_decisions": [
+    {
+      "id": "PIXEL-OWNER-20261215-02",
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261215-02/decision.json",
+      "sha256": "61f71893338b4c6f30e4eca3260bdc836f58166c034a9b90f69f4a08e0be407b"
+    },
+    {
+      "id": "PIXEL-OWNER-20261216-01",
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261216-01/decision.json",
+      "sha256": "8935f876a98a3ee233e17fff4e39efec04345d4bc8bdc1fbb68990261ce7a3da"
+    }
+  ]
+}

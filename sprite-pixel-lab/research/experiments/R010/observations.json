@@ -1,0 +1,94 @@
+{
+  "id": "PIXEL-R010-OBSERVATIONS",
+  "recorded_utc": "2026-12-16T03:19:13.656832+00:00",
+  "owner_decision_path": "sprite-pixel-lab/research/reviews/OWNER-20261216-01/decision.json",
+  "owner_scope": "Only original B BOX accepted and R009 repeat1 BOX rejected; both raws and these diagnostic views NOT_REVIEWED",
+  "ai_review_is_not_astra_review": true,
+  "not_a_causal_experiment": true,
+  "component_observations": [
+    {
+      "part_id": "hair",
+      "raw_ai_observation": "兩張raw的頂部髮束、額前分縫及外側尖端已不同；重產1有不同的大片亮面。",
+      "box_ai_observation": "兩圖細髮線都被縮成較少亮暗格，重產1的髮團分區與輪廓不同。",
+      "unknowns": [
+        "兩張raw髮型的作者偏好未驗收",
+        "造型差異與縮格各自對拒絕的因果貢獻UNKNOWN"
+      ],
+      "observer": "existing pixel_tools_research role; AI observation only",
+      "owner_art_status": "NOT_REVIEWED",
+      "causal_attribution": "UNKNOWN",
+      "evidence_paths": [
+        "boards/hair-raw-box.png"
+      ]
+    },
+    {
+      "part_id": "weapon-hand",
+      "raw_ai_observation": "握柄上方的皮膚外緣、掌內凹口和握持色塊已不同。",
+      "box_ai_observation": "指側、柄與護手附近線條剩少數像素，兩圖開口及護手輪廓不同。",
+      "unknowns": [
+        "沒有對左右手或拇指方向作判定",
+        "腕甲/握持幾何是否符合作者標準仍需作者看圖"
+      ],
+      "observer": "existing pixel_tools_research role; AI observation only",
+      "owner_art_status": "NOT_REVIEWED",
+      "causal_attribution": "UNKNOWN",
+      "evidence_paths": [
+        "boards/weapon-hand-raw-box.png"
+      ]
+    },
+    {
+      "part_id": "empty-hand",
+      "raw_ai_observation": "指側外緣、掌內深色裂隙與腕甲交接輪廓已不同。",
+      "box_ai_observation": "縮格後裂隙與皮膚色群壓縮，細部分指更難觀察。",
+      "unknowns": [
+        "不從脈絡ROI推手指數或解剖手別",
+        "差異的可接受程度不由像素/顏色數代判"
+      ],
+      "observer": "existing pixel_tools_research role; AI observation only",
+      "owner_art_status": "NOT_REVIEWED",
+      "causal_attribution": "UNKNOWN",
+      "evidence_paths": [
+        "boards/empty-hand-raw-box-A01.png"
+      ]
+    },
+    {
+      "part_id": "shoes",
+      "raw_ai_observation": "鞋筒橫帶、鞋面高光、鞋尖與鞋底外緣已不同。",
+      "box_ai_observation": "縫線與高光成為較少亮暗格，靴筒與鞋尖外觀不同。",
+      "unknowns": [
+        "真實腳長與左右腳正確性未判",
+        "沒有隔離BOX、alpha閾值及色盤映射各自的影響"
+      ],
+      "observer": "existing pixel_tools_research role; AI observation only",
+      "owner_art_status": "NOT_REVIEWED",
+      "causal_attribution": "UNKNOWN",
+      "evidence_paths": [
+        "boards/shoes-raw-box.png"
+      ]
+    }
+  ],
+  "next_hypotheses": [
+    {
+      "id": "H1",
+      "hypothesis": "作者拒絕的部分造型可能在raw已存在",
+      "status": "TO_BE_TESTED",
+      "next_evidence": "作者依部位分別看raw與BOX，不先指定哪個階段有罪"
+    },
+    {
+      "id": "H2",
+      "hypothesis": "固定BOX下，加強單項raw造型約束可能使最終局部更接近接受基準",
+      "status": "PROPOSED_NOT_RUN",
+      "constraints": "另輪契約只改一個因素；新呼叫及hold另處理"
+    },
+    {
+      "id": "H3",
+      "hypothesis": "若raw可接受而BOX不可接受，固定raw/變換的有界局部色群重畫可能改善小格表達",
+      "status": "PROPOSED_NOT_RUN",
+      "constraints": "保留diff、無幾何warp或部件重放；與本輪診斷分開"
+    }
+  ],
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "R010診斷成果作者尚未驗收"
+  }
+}

@@ -1,0 +1,54 @@
+"""Append a wider empty-hand display board; preserve the first frozen output."""
+import sys
+sys.dont_write_bytecode = True
+from pathlib import Path
+import importlib.util
+import json
+
+ROOT = Path.cwd().resolve()
+TOOL = ROOT / 'sprite-pixel-lab/tools/diagnose_r009_parts.py'
+spec = importlib.util.spec_from_file_location('r010_frozen_display_tool', TOOL)
+m = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(m)
+contract, inputs, rois = m.check_inputs()
+m.verify()
+part = next(p for p in rois['parts'] if p['id'] == 'empty-hand')
+panels, expected, source_crops = [], [], []
+for case in rois['cases']:
+    for stage, factor in [('raw', 1), ('box', 10)]:
+        relative = 'parts/' + case['id'] + '/empty-hand/' + stage + '.png'
+        path = m.BASE / relative
+        crop = m.Image.open(path).convert('RGBA')
+        rendered = m.display(crop, factor, rois['background_rgb'])
+        padded = m.Image.new('RGB', (max(240, rendered.width), rendered.height), tuple(rois['background_rgb']))
+        padded.paste(rendered, (0, 0))
+        label = case['label_en'] + (' raw' if stage == 'raw' else ' BOX')
+        panels.append((label, padded, crop, factor))
+        expected.append(rendered)
+        source_crops.append({'path': path.relative_to(ROOT).as_posix(), 'sha256': m.sha(path)})
+board, layout = m.panel_board(part, panels, rois)
+path = m.png('boards/empty-hand-raw-box-A01.png', board)
+actual = m.Image.open(path).convert('RGB')
+for row, rendered in zip(layout, expected):
+    x, y = row['panel_rect_half_open'][:2]
+    rect = [x, y, x + rendered.width, y + rendered.height]
+    if actual.crop(rect).tobytes() != rendered.tobytes():
+        raise ValueError('Padding revision changed crop display pixels')
+    row['source_display_rect_half_open'] = rect
+m.check_inputs()
+record = {'id': 'PIXEL-R010-DISPLAY-LAYOUT-A01', 'reason': 'First empty-hand board clipped the final dimension label; source pixels were fully visible.',
+          'change': 'Add background padding to the four display cells; keep raw1x and BOX10x unchanged.',
+          'original_board': {'path': (m.BASE / 'boards/empty-hand-raw-box.png').relative_to(ROOT).as_posix(),
+                             'sha256': m.sha(m.BASE / 'boards/empty-hand-raw-box.png')},
+          'preferred_board': {'path': path.relative_to(ROOT).as_posix(), 'sha256': m.sha(path), 'size': list(board.size),
+                              'stage': 'diagnostic', 'panels': layout},
+          'source_crops': source_crops, 'snapshot_sha256': m.sha(Path(__file__)),
+          'original_artifacts_manifest_unchanged': m.sha(m.BASE / 'artifacts.json'),
+          'new_image_calls': 0, 'original_png_writes': 0, 'geometric_warp': False,
+          'part_repositioning': False, 'owner_review': {'status': 'NOT_REVIEWED', 'label': '顯示版面更正作者尚未驗收'}}
+m.put('amendments/DISPLAY-LAYOUT-A01.json', record)
+m.put('checks/display-layout-A01-readback.json', {'status': 'PASS_TECHNICAL_READBACK',
+      'source_display_panels_equal': 4, 'original_inputs_still_match': len(inputs['files']),
+      'new_board_sha256': m.sha(path), 'frozen_original_outputs_preserved': True,
+      'art_quality_status': 'NOT_ASSESSED_BY_THIS_CHECK'})
+print(json.dumps({'status': 'APPENDED_DISPLAY_ONLY', 'board': str(path), 'sha256': m.sha(path)}, ensure_ascii=False))

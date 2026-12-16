@@ -17,7 +17,7 @@ try{
   assert.equal(report.baseline.case,'baseline');assert.equal(report.baseline.panels,2);assert(report.baseline.labels.every(s=>s.includes('作者接受')));assert.deepEqual(report.baseline.canvases,[[1254,1254],[128,128]]);await screenshot(page,'baseline-desktop');
   report.cases=await evaluate(page,async()=>{
     const app=window.spriteReviewApp,check=(x,m)=>{if(!x)throw Error(m);},results=[];
-    for(const id of ['R009','R008','R006','R007','R004','R005','R002-R003'].filter(id=>app.catalog.cases.some(c=>c.id===id))){
+    for(const id of ['R013','R010','R009','R008','R006','R007','R004','R005','R002-R003'].filter(id=>app.catalog.cases.some(c=>c.id===id))){
       await app.selectCase(id);const c=app.catalog.cases.find(c=>c.id===id),variants=c.choices.length?c.choices:[{id:''}];
       for(const variant of variants){if(variant.id)await app.update({variant:variant.id,stage:'final'});const panels=[...document.querySelectorAll('#comparison .art-card')];check(panels.length===2,id+' has exactly one pair');const badges=panels.map(c=>c.querySelector('.badge').textContent);results.push({id,variant:variant.id,badges,images:app.displayed.map(x=>x.path)});
         if(id==='R006')check(badges[0].includes('接受')&&badges[1].includes('不接受'),'BOX accepted, nearest rejected');
@@ -32,12 +32,27 @@ try{
           }else check(badges[1].includes('作者尚未驗收'),'raws and repeat 2 BOX remain unreviewed');
         }
         if(id==='R008')check(badges[1].includes('執行無效')&&!badges[1].includes('作者不接受'),'invalid protocol is separate from art rejection');
+        if(id==='R013')check(badges.every(b=>b.includes('作者尚未驗收')),'new source-reference outputs cannot inherit the accepted reference verdict');
+        if(id==='R010')check(badges.every(b=>b.includes('來源參照')),'diagnostic crops are references, not new owner art verdicts');
       }
     }
     const paths=new Set();for(const c of app.catalog.cases){const arrays=[c.panels,...c.choices.map(v=>v.panels)];for(const group of arrays)for(const a of group){paths.add(a.path);for(const v of Object.values(a.stages||{}))paths.add(v);for(const v of Object.values(a.links||{}))paths.add(v);}for(const v of Object.values(c.links||{}))paths.add(v);}
     for(const p of paths)check((await fetch(p)).ok,'local link exists: '+p);
     return {variants:results,localLinks:paths.size};
   });
+  if(report.baseline.catalogCount>=11){
+    report.crops=await evaluate(page,async()=>{
+      const app=window.spriteReviewApp;await app.selectCase('R010');await app.update({variant:'empty-hand-final',zoom:12,guides:false});
+      const canvases=[...document.querySelectorAll('#comparison canvas')];
+      const sizes=canvases.map(c=>({native:[c.width,c.height],display:[c.getBoundingClientRect().width,c.getBoundingClientRect().height]}));
+      const feedback=await app.feedbackReport();return {sizes,zoom:app.state.zoom,feedback,guidesDisabled:document.getElementById('guides').disabled};
+    });
+    assert.equal(report.crops.zoom,12);assert(report.crops.guidesDisabled);
+    for(const c of report.crops.sizes){assert.notEqual(c.native[0],128);assert.equal(c.display[0],c.native[0]*12);assert.equal(c.display[1],c.native[1]*12);}
+    assert(report.crops.feedback.includes('選擇倍率：12×'));assert(report.crops.feedback.includes('實際顯示：12×'));await screenshot(page,'R010-detail-desktop');
+    report.rawCrops=await evaluate(page,async()=>{await spriteReviewApp.update({variant:'empty-hand-raw'});return [...document.querySelectorAll('#comparison canvas')].map(c=>({native:[c.width,c.height],display:[c.getBoundingClientRect().width,c.getBoundingClientRect().height]}));});
+    for(const c of report.rawCrops){assert.equal(c.native[0],c.display[0]);assert.equal(c.native[1],c.display[1]);}
+  }
   if(report.baseline.catalogCount>9){await evaluate(page,async()=>{await spriteReviewApp.selectCase('R009');});await screenshot(page,'R009-desktop');}
   await evaluate(page,async()=>{await spriteReviewApp.selectCase('R006');});await screenshot(page,'R006-desktop');
   report.redraw=await evaluate(page,async()=>{

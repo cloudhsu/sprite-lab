@@ -1,0 +1,12 @@
+{
+  "job_id": "PIXEL-R011-ORIGINAL-A01",
+  "stage": "Luna read-only shell launch before reading packet or loader",
+  "error": "CreateProcessAsUserW failed: 5 (access denied)",
+  "Luna_reported_image_calls": 0,
+  "root_verified_image_input_ticket_absent": true,
+  "root_verified_raw_absent": true,
+  "root_verified_all_bound_hashes": true,
+  "root_verified_full_leased_hold_hash": true,
+  "proposed_recovery": "Reuse the same original role and unconsumed image-input ticket; read the exact loader using cmd.exe with explicit workdir and normal permissions, then execute original wrapper once. No prompt/code/ref changes, no additional claim or image retry.",
+  "status": "AWAITING_ORIGINAL_ASTRA_RECOVERY_REVIEW"
+}

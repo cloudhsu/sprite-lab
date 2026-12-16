@@ -73,6 +73,635 @@
       "links": {}
     },
     {
+      "id": "R010",
+      "title": "R010｜頭髮、鞋子與手從哪裡變了？",
+      "question": "原圖造型差異，還是縮格後的細節流失？",
+      "change": "只裁切既有圖的相應範圍作診斷，沒有新生成或修圖。",
+      "fixed": [
+        "原B與被否決的重產1",
+        "原始圖／既有BOX均不更動",
+        "四個相同畫布ROI",
+        "按各自歷史座標回溯raw"
+      ],
+      "flow": [
+        "保留原圖與BOX",
+        "標頭髮／雙手／鞋ROI",
+        "回溯各自原圖範圍",
+        "分開看原圖與BOX局部"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R010/parts/original-B/hair/box.png",
+          "sha256": "27f47a4fe1a8895b687cf3866b22b27feec894bc49d2e7a8e497f3604f4b8688",
+          "title": "已接受原B｜BOX局部",
+          "kind": "crop",
+          "dimensions": [
+            39,
+            30
+          ],
+          "owner_status": "REFERENCE_ONLY",
+          "note": "既有圖的診斷裁切，不當新增人物候選。父圖原B已接受。",
+          "links": {
+            "完整父圖": "../research/experiments/R006/BOX/final.png",
+            "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+            "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/hair-raw-box.png"
+          }
+        },
+        {
+          "path": "../research/experiments/R010/parts/repeat-01/hair/box.png",
+          "sha256": "b952636e07e45e6d8f9d02c8adf630fd824fd140d30e2fead976795f61013fd1",
+          "title": "R009重產1｜BOX局部",
+          "kind": "crop",
+          "dimensions": [
+            39,
+            30
+          ],
+          "owner_status": "REFERENCE_ONLY",
+          "note": "既有圖的診斷裁切，不當新增人物候選。父圖重產1／BOX已否決；其原圖尚未驗收。",
+          "links": {
+            "完整父圖": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+            "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+            "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/hair-raw-box.png"
+          }
+        }
+      ],
+      "summary": "髮束、手緣與靴面在raw已不同；BOX又減少可見細線。這是AI描述性觀察，尚不能判定你不喜歡的造型由哪一步造成。",
+      "status": "DIAGNOSTIC",
+      "group": "research",
+      "choices": [
+        {
+          "id": "hair-final",
+          "label": "頭髮（含額前與臉側背景脈絡）｜BOX局部",
+          "panels": [
+            {
+              "path": "../research/experiments/R010/parts/original-B/hair/box.png",
+              "sha256": "27f47a4fe1a8895b687cf3866b22b27feec894bc49d2e7a8e497f3604f4b8688",
+              "title": "已接受原B｜BOX局部",
+              "kind": "crop",
+              "dimensions": [
+                39,
+                30
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖原B已接受。",
+              "links": {
+                "完整父圖": "../research/experiments/R006/BOX/final.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/hair-raw-box.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R010/parts/repeat-01/hair/box.png",
+              "sha256": "b952636e07e45e6d8f9d02c8adf630fd824fd140d30e2fead976795f61013fd1",
+              "title": "R009重產1｜BOX局部",
+              "kind": "crop",
+              "dimensions": [
+                39,
+                30
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖重產1／BOX已否決；其原圖尚未驗收。",
+              "links": {
+                "完整父圖": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/hair-raw-box.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "hair-raw",
+          "label": "頭髮（含額前與臉側背景脈絡）｜原圖局部",
+          "panels": [
+            {
+              "path": "../research/experiments/R010/parts/original-B/hair/raw.png",
+              "sha256": "79cab7c45f3911f7c6193a2a32d87ebc38c2c0dddd8e748ee69425f1ed32e782",
+              "title": "已接受原B｜原圖局部",
+              "kind": "raw-crop",
+              "dimensions": [
+                396,
+                308
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖原B已接受。",
+              "links": {
+                "完整父圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/hair-raw-box.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R010/parts/repeat-01/hair/raw.png",
+              "sha256": "ee68dfc782322218a0ffc49cf4f1f081dffaa8f5f39a3d404bfd1677a5640c89",
+              "title": "R009重產1｜原圖局部",
+              "kind": "raw-crop",
+              "dimensions": [
+                377,
+                290
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖重產1／BOX已否決；其原圖尚未驗收。",
+              "links": {
+                "完整父圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/hair-raw-box.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "weapon-hand-final",
+          "label": "持劍手（畫面左，含腕甲／柄／護手脈絡）｜BOX局部",
+          "panels": [
+            {
+              "path": "../research/experiments/R010/parts/original-B/weapon-hand/box.png",
+              "sha256": "bf0dc55ff85a5276647225344618ae4c0812fd763fa7deddb621d88e68f91ec7",
+              "title": "已接受原B｜BOX局部",
+              "kind": "crop",
+              "dimensions": [
+                15,
+                18
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖原B已接受。",
+              "links": {
+                "完整父圖": "../research/experiments/R006/BOX/final.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/weapon-hand-raw-box.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R010/parts/repeat-01/weapon-hand/box.png",
+              "sha256": "e05c50309f63167435bf4a977928726292effa8c7b704fc3ff2ee7bd22303854",
+              "title": "R009重產1｜BOX局部",
+              "kind": "crop",
+              "dimensions": [
+                15,
+                18
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖重產1／BOX已否決；其原圖尚未驗收。",
+              "links": {
+                "完整父圖": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/weapon-hand-raw-box.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "weapon-hand-raw",
+          "label": "持劍手（畫面左，含腕甲／柄／護手脈絡）｜原圖局部",
+          "panels": [
+            {
+              "path": "../research/experiments/R010/parts/original-B/weapon-hand/raw.png",
+              "sha256": "a032e11ff4cc776c593763e5115e4fe0d0e243237a9d572339e76dad403c9a3e",
+              "title": "已接受原B｜原圖局部",
+              "kind": "raw-crop",
+              "dimensions": [
+                139,
+                192
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖原B已接受。",
+              "links": {
+                "完整父圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/weapon-hand-raw-box.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R010/parts/repeat-01/weapon-hand/raw.png",
+              "sha256": "893b411828678e9b4af379ec617a8763887aaeb0adcf611d6362c1971a040e15",
+              "title": "R009重產1｜原圖局部",
+              "kind": "raw-crop",
+              "dimensions": [
+                139,
+                180
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖重產1／BOX已否決；其原圖尚未驗收。",
+              "links": {
+                "完整父圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/weapon-hand-raw-box.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "empty-hand-final",
+          "label": "空手（畫面右，含腕甲脈絡）｜BOX局部",
+          "panels": [
+            {
+              "path": "../research/experiments/R010/parts/original-B/empty-hand/box.png",
+              "sha256": "88f5c7ddde03706a7d67acd46d26feb46bfe9e5d452f130be415044100c6a462",
+              "title": "已接受原B｜BOX局部",
+              "kind": "crop",
+              "dimensions": [
+                13,
+                17
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖原B已接受。",
+              "links": {
+                "完整父圖": "../research/experiments/R006/BOX/final.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/empty-hand-raw-box-A01.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R010/parts/repeat-01/empty-hand/box.png",
+              "sha256": "45478379d8ba420a681d1adb63a699e69f0626537af10c132e8493d7a4757704",
+              "title": "R009重產1｜BOX局部",
+              "kind": "crop",
+              "dimensions": [
+                13,
+                17
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖重產1／BOX已否決；其原圖尚未驗收。",
+              "links": {
+                "完整父圖": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/empty-hand-raw-box-A01.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "empty-hand-raw",
+          "label": "空手（畫面右，含腕甲脈絡）｜原圖局部",
+          "panels": [
+            {
+              "path": "../research/experiments/R010/parts/original-B/empty-hand/raw.png",
+              "sha256": "d4f478f73cd3ee8cf9a457a0dcc2d55f210d96302f781e1d87395bcc0a048e21",
+              "title": "已接受原B｜原圖局部",
+              "kind": "raw-crop",
+              "dimensions": [
+                97,
+                181
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖原B已接受。",
+              "links": {
+                "完整父圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/empty-hand-raw-box-A01.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R010/parts/repeat-01/empty-hand/raw.png",
+              "sha256": "aa6871a52aa8db7eecc1c0170ca5eab9a7a1c61b78e8447c83118dd00c666063",
+              "title": "R009重產1｜原圖局部",
+              "kind": "raw-crop",
+              "dimensions": [
+                100,
+                170
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖重產1／BOX已否決；其原圖尚未驗收。",
+              "links": {
+                "完整父圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/empty-hand-raw-box-A01.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shoes-final",
+          "label": "雙鞋／靴下段（含鞋筒與鞋面）｜BOX局部",
+          "panels": [
+            {
+              "path": "../research/experiments/R010/parts/original-B/shoes/box.png",
+              "sha256": "f4e425514d85298a445fdbcb0ef73f3fbf750ad784dd40b6054508d1211621d1",
+              "title": "已接受原B｜BOX局部",
+              "kind": "crop",
+              "dimensions": [
+                37,
+                23
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖原B已接受。",
+              "links": {
+                "完整父圖": "../research/experiments/R006/BOX/final.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/shoes-raw-box.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R010/parts/repeat-01/shoes/box.png",
+              "sha256": "79ee59326c02e8027a560749c99fd3a10c0a5e3424f6963d9f8bdb32e6fa13d1",
+              "title": "R009重產1｜BOX局部",
+              "kind": "crop",
+              "dimensions": [
+                37,
+                23
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖重產1／BOX已否決；其原圖尚未驗收。",
+              "links": {
+                "完整父圖": "../research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/shoes-raw-box.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shoes-raw",
+          "label": "雙鞋／靴下段（含鞋筒與鞋面）｜原圖局部",
+          "panels": [
+            {
+              "path": "../research/experiments/R010/parts/original-B/shoes/raw.png",
+              "sha256": "1af795bb387eaddf4b5c9a59994e139d76d4ed3585f22adc912bc23f4be46460",
+              "title": "已接受原B｜原圖局部",
+              "kind": "raw-crop",
+              "dimensions": [
+                375,
+                223
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖原B已接受。",
+              "links": {
+                "完整父圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/shoes-raw-box.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R010/parts/repeat-01/shoes/raw.png",
+              "sha256": "25f232643911080573996319defd1535e598366944b78684ee99864941dd4345",
+              "title": "R009重產1｜原圖局部",
+              "kind": "raw-crop",
+              "dimensions": [
+                357,
+                210
+              ],
+              "owner_status": "REFERENCE_ONLY",
+              "note": "既有圖的診斷裁切，不當新增人物候選。父圖重產1／BOX已否決；其原圖尚未驗收。",
+              "links": {
+                "完整父圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "裁切與座標": "../research/experiments/R010/roi-mappings.json",
+                "四欄診斷板（raw1x／BOX10x）": "../research/experiments/R010/boards/shoes-raw-box.png"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "原B raw與BOX已獲接受；重產1 BOX被否決，重產1 raw未驗收；局部裁切不是新的美術驗收。",
+        "四個ROI包含裝備與背景脈絡，不是部件mask；不同raw與數值變換沒有跨圖逐像素配準。",
+        "建議切8×／12×看BOX局部；這些裁切不會被貼回人物，沒有更動幾何。"
+      ],
+      "links": {
+        "診斷座標與來源": "../research/experiments/R010/roi-mappings.json",
+        "原B raw接受範圍更正": "../research/experiments/R010/RESULTS-AMENDMENT-A02.md",
+        "完整研究紀錄": "../research/experiments/R010/RESULTS.md",
+        "Astra意見（非作者驗收）": "../research/experiments/R010/reviews/astra-results.json"
+      }
+    },
+    {
+      "id": "R013",
+      "title": "R013｜只換參照圖片",
+      "question": "已接受的B作參照，能否保住頭髮、鞋子與手？",
+      "change": "原角色身份圖 ↔ 已接受B圖；提示詞逐字相同。",
+      "fixed": [
+        "每種參照各2張、每次1張參照",
+        "相同正面站姿／持劍側要求",
+        "原Luna直接呼叫產圖技能",
+        "同BOX／固定色盤／透明規則"
+      ],
+      "flow": [
+        "同一B提示詞",
+        "兩種參照來源",
+        "原圖各2張",
+        "同BOX後製再比較"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R013/processed/ORIGINAL-A01/final.png",
+          "sha256": "b3927d09d35e62f305cdfd75b4c56e8f068177c3f2232b85ad44ea4a3856007e",
+          "title": "原角色圖作參照｜第1張｜BOX成品",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "同一B提示詞，生成38.596秒；此新輸出作者尚未驗收。 此控制圖沿用R012，沒有再次產圖。",
+          "links": {
+            "這次提供的參照": "../research/experiments/R012/inputs/original.png",
+            "實際提示詞": "../research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/prompt.txt",
+            "產圖與耗時": "../research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/gui-result.json",
+            "BOX配方": "../research/experiments/R013/processed/ORIGINAL-A01/receipt.json"
+          }
+        },
+        {
+          "path": "../research/experiments/R013/processed/ACCEPTED-B01/final.png",
+          "sha256": "0e1e9fc3b49f14403dbe501881983c77e49b83dee48d2e1ede3eb433b2bc8b0f",
+          "title": "已接受B圖作參照｜第1張｜BOX成品",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "同一B提示詞，生成40.987秒；此新輸出作者尚未驗收。",
+          "links": {
+            "這次提供的參照": "../research/experiments/R013/inputs/accepted.png",
+            "實際提示詞": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B01/prompt.txt",
+            "產圖與耗時": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B01/gui-result.json",
+            "BOX配方": "../research/experiments/R013/processed/ACCEPTED-B01/receipt.json"
+          }
+        }
+      ],
+      "summary": "4張原圖及4張BOX均待作者驗收；「已接受B」只指參照來源。原角色第1張沿用R012，R013新產其餘3張。",
+      "status": "PENDING",
+      "group": "research",
+      "choices": [
+        {
+          "id": "1-BOX",
+          "label": "第1組｜BOX成品",
+          "panels": [
+            {
+              "path": "../research/experiments/R013/processed/ORIGINAL-A01/final.png",
+              "sha256": "b3927d09d35e62f305cdfd75b4c56e8f068177c3f2232b85ad44ea4a3856007e",
+              "title": "原角色圖作參照｜第1張｜BOX成品",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "同一B提示詞，生成38.596秒；此新輸出作者尚未驗收。 此控制圖沿用R012，沒有再次產圖。",
+              "links": {
+                "這次提供的參照": "../research/experiments/R012/inputs/original.png",
+                "實際提示詞": "../research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/prompt.txt",
+                "產圖與耗時": "../research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/gui-result.json",
+                "BOX配方": "../research/experiments/R013/processed/ORIGINAL-A01/receipt.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R013/processed/ACCEPTED-B01/final.png",
+              "sha256": "0e1e9fc3b49f14403dbe501881983c77e49b83dee48d2e1ede3eb433b2bc8b0f",
+              "title": "已接受B圖作參照｜第1張｜BOX成品",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "同一B提示詞，生成40.987秒；此新輸出作者尚未驗收。",
+              "links": {
+                "這次提供的參照": "../research/experiments/R013/inputs/accepted.png",
+                "實際提示詞": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B01/prompt.txt",
+                "產圖與耗時": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B01/gui-result.json",
+                "BOX配方": "../research/experiments/R013/processed/ACCEPTED-B01/receipt.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "1-raw",
+          "label": "第1組｜模型原圖",
+          "panels": [
+            {
+              "path": "../research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/raw.png",
+              "sha256": "d7f2426f6a34a447514eb9af229815005f562654095ad1a334f11caac5d9c1c8",
+              "title": "原角色圖作參照｜第1張｜模型原圖",
+              "kind": "raw",
+              "dimensions": [
+                1199,
+                1312
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "同一B提示詞，生成38.596秒；此新輸出作者尚未驗收。 此控制圖沿用R012，沒有再次產圖。",
+              "links": {
+                "這次提供的參照": "../research/experiments/R012/inputs/original.png",
+                "實際提示詞": "../research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/prompt.txt",
+                "產圖與耗時": "../research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/gui-result.json",
+                "BOX配方": "../research/experiments/R013/processed/ORIGINAL-A01/receipt.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B01/raw.png",
+              "sha256": "86a9ae068e754a00ce21453ab39435e930b4ca23799b425bfbf0f29e326ea509",
+              "title": "已接受B圖作參照｜第1張｜模型原圖",
+              "kind": "raw",
+              "dimensions": [
+                1122,
+                1402
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "同一B提示詞，生成40.987秒；此新輸出作者尚未驗收。",
+              "links": {
+                "這次提供的參照": "../research/experiments/R013/inputs/accepted.png",
+                "實際提示詞": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B01/prompt.txt",
+                "產圖與耗時": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B01/gui-result.json",
+                "BOX配方": "../research/experiments/R013/processed/ACCEPTED-B01/receipt.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2-BOX",
+          "label": "第2組｜BOX成品",
+          "panels": [
+            {
+              "path": "../research/experiments/R013/processed/ORIGINAL-A02/final.png",
+              "sha256": "12773963448be03f1f986851e7fa40795ee07ee38cc600b1e88326f9cc71224a",
+              "title": "原角色圖作參照｜第2張｜BOX成品",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "同一B提示詞，生成40.706秒；此新輸出作者尚未驗收。",
+              "links": {
+                "這次提供的參照": "../research/experiments/R013/inputs/original.png",
+                "實際提示詞": "../research/experiments/R013/attempts/PIXEL-R013-ORIGINAL-A02/prompt.txt",
+                "產圖與耗時": "../research/experiments/R013/attempts/PIXEL-R013-ORIGINAL-A02/gui-result.json",
+                "BOX配方": "../research/experiments/R013/processed/ORIGINAL-A02/receipt.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R013/processed/ACCEPTED-B02/final.png",
+              "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+              "title": "已接受B圖作參照｜第2張｜BOX成品",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "同一B提示詞，生成40.593秒；此新輸出作者尚未驗收。",
+              "links": {
+                "這次提供的參照": "../research/experiments/R013/inputs/accepted.png",
+                "實際提示詞": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/prompt.txt",
+                "產圖與耗時": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/gui-result.json",
+                "BOX配方": "../research/experiments/R013/processed/ACCEPTED-B02/receipt.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2-raw",
+          "label": "第2組｜模型原圖",
+          "panels": [
+            {
+              "path": "../research/experiments/R013/attempts/PIXEL-R013-ORIGINAL-A02/raw.png",
+              "sha256": "d01e7041a1bad998d59027f1aa866fa4c6057f8d1a26fc322649a37bb68d95ba",
+              "title": "原角色圖作參照｜第2張｜模型原圖",
+              "kind": "raw",
+              "dimensions": [
+                1199,
+                1312
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "同一B提示詞，生成40.706秒；此新輸出作者尚未驗收。",
+              "links": {
+                "這次提供的參照": "../research/experiments/R013/inputs/original.png",
+                "實際提示詞": "../research/experiments/R013/attempts/PIXEL-R013-ORIGINAL-A02/prompt.txt",
+                "產圖與耗時": "../research/experiments/R013/attempts/PIXEL-R013-ORIGINAL-A02/gui-result.json",
+                "BOX配方": "../research/experiments/R013/processed/ORIGINAL-A02/receipt.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+              "sha256": "7a616cb0c05ebdd276fab7a3c6a3d9e561ef207d83458eaaa7ffb755effeac72",
+              "title": "已接受B圖作參照｜第2張｜模型原圖",
+              "kind": "raw",
+              "dimensions": [
+                1122,
+                1402
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "同一B提示詞，生成40.593秒；此新輸出作者尚未驗收。",
+              "links": {
+                "這次提供的參照": "../research/experiments/R013/inputs/accepted.png",
+                "實際提示詞": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/prompt.txt",
+                "產圖與耗時": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/gui-result.json",
+                "BOX配方": "../research/experiments/R013/processed/ACCEPTED-B02/receipt.json"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "B參照同時帶有造型、站姿和像素風資訊，不能把差異單獨歸因於風格。",
+        "跨已記錄批次各取2張，seed與底層模型UNKNOWN；靜態參照重現不代表跨姿勢或動畫泛化。"
+      ],
+      "links": {
+        "前置環境失敗（0產圖）": "../research/experiments/R011/RESULTS.md",
+        "R012控制圖與收存相容紀錄": "../research/experiments/R012/RESULTS.md",
+        "完整研究紀錄": "../research/experiments/R013/RESULTS.md",
+        "Astra意見（非作者驗收）": "../research/experiments/R013/reviews/astra-results.json"
+      }
+    },
+    {
       "id": "R009",
       "title": "R009｜同樣的B請求再產兩次",
       "question": "同一請求，能否穩定延續已接受的B？",
@@ -813,7 +1442,7 @@
           "owner_status": "ACCEPTED",
           "note": "B/P1與你接受的BOX成品為相同PNG。",
           "links": {
-            "本圖作者回饋": "../research/reviews/OWNER-20261216-01/decision.json"
+            "本圖作者回饋": "../research/reviews/OWNER-20261215-02/decision.json"
           }
         }
       ],
@@ -850,7 +1479,7 @@
               "owner_status": "ACCEPTED",
               "note": "B/P1與你接受的BOX成品為相同PNG。",
               "links": {
-                "本圖作者回饋": "../research/reviews/OWNER-20261216-01/decision.json"
+                "本圖作者回饋": "../research/reviews/OWNER-20261215-02/decision.json"
               }
             }
           ]

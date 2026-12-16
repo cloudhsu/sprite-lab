@@ -1,6 +1,6 @@
 # Sprite Pixel Lab
 
-文件 ID：PIXEL-ENTRY-001｜v1.2｜2026-12-15｜維護 root｜作者驗收：使用者。
+文件 ID：PIXEL-ENTRY-001｜v1.3｜2026-12-16｜維護 root｜作者驗收：使用者。
 
 本 Lab 研究 **AI 搭建並使用像素工具直接繪製角色與動作**。第一步做出可編輯、可重播、有像素美術完成度的同角色正面圖，再選風格／細緻度，之後做N/E/S/W四方向動作，穩定後才八向。Pyxel可供繪製API及播放驗證，工具不限一款；雲端PixelLab是另一個候選服務。原始研究留在本Lab的research，根evidence只收技能蒸餾。
 
@@ -18,6 +18,10 @@
 最新[R006取樣比較](research/experiments/R006/RESULTS.md)與[R007 B參照原生重畫](research/experiments/R007/RESULTS.md)都在新版同頁保留。預設先看已接受的B原圖與BOX；切R006看取樣差異，切R007看被否決重畫與全部10層。[R008](research/experiments/R008/RESULTS.md)因實際prompt偏離停止，1call／0有效B樣本；[R009](research/experiments/R009/RESULTS.md)以原B請求、檔案直接載入重產兩次，原圖及同一BOX後製分開驗收；候選不能繼承原B接受。網址可保存實驗／候選／階段，例如 `#experiment=R009&variant=1-BOX&stage=final&zoom=4&bg=dark`。
 
 畫面下方「複製比較與回饋」會附當前圖檔路徑、SHA256、階段及實際倍率，貼回對話即可；不會改正式驗收或發布狀態。載入期間按鈕停用，切換實驗時保留當次文字草稿。
+
+目前新增[R010部位診斷](research/experiments/R010/RESULTS-AMENDMENT-A02.md)：頭髮、持劍手、空手、鞋子可切原圖／BOX局部，支援8×／12×，裁切保留實際長寬。[R013參照內容比較](research/experiments/R013/RESULTS.md)則固定同提示詞與後製，兩種參照各2張；R012控制圖1張＋R013新產3張，4張原圖與4張BOX均待作者驗收。已收到的R009重產1／BOX否決維持有效，原因為頭髮、鞋子、手。
+
+本輪依使用者偏好，由原Luna直接依imagegen技能用內建產圖；API額度來源為使用者告知，待可用再續API對照。本輪沒有API呼叫，底層影像模型／seed仍UNKNOWN。日誌X008說明部位診斷，X009記參照來源實驗；都是本機未發布草稿，作者尚未驗收。
 
 新增X007記錄原B選擇、R008執行偏差與R009重產／耗時，三平台維持草稿；[同一日誌閱讀頁](devlogs/index.html)有FB、Instagram、Threads各自複製及三欄發布勾選。原X001～X006文圖未變。
 

@@ -21,6 +21,8 @@
 
 金鑰由使用者指定的專案外檔案在執行時讀取，不複製、不寫入模型目錄／Git／提示詞／收據；不記金鑰內容或金鑰 hash。模型選擇不修改既有 Luna／Astra 角色模型的紀錄。
 
+2026-12-16使用路由：使用者表示API額度已用完，待下次有額度再續API實驗；沒有API時，由原Luna依imagegen技能使用內建產圖。額度狀態來源為USER_REPORTED，本輪沒有向供應商查詢或讀取金鑰。API與Luna／內建路徑的呼叫、耗時及結果分開記錄；本次工具未回傳底層影像模型名稱，記UNKNOWN。各輪保留具名呼叫預算與原始成果。
+
 ## 官方來源
 
 - [GPT Image 2.6 Sunburst](https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst)

@@ -1,0 +1,100 @@
+{
+  "post_id": "X009",
+  "number": 9,
+  "title": "用已接受的B作參照，能保住造型嗎？",
+  "folder": "devlogs/X009_用已接受的B作參照_能保住造型嗎",
+  "status": "draft",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  },
+  "threads_copy_format": "muse-three-part-v1",
+  "source_record": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X009/REFERENCE-A03/story.json",
+  "sources": [
+    {
+      "path": "sprite-pixel-lab/research/experiments/R013/contract.json",
+      "sha256": "d1f30ad8dd1a6315922ba67548ae0182f3f4d75448e87e003d9c3937db0bed53"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R013/analysis-index.json",
+      "sha256": "2d4292ee59b73022a39ea53c51766624a3360c720c88dc2d9794d0acb08de16a"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R013/statistics.json",
+      "sha256": "d2e089af9292a3e83138af75f2022f44ede23ff50df11cff4ac60e979dcfce82"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R013/RESULTS.md",
+      "sha256": "fb40070fcfc3741feb932f9eb9db17ec0250854551508d0f624f1c3d61fb13e3"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R013/reviews/astra-results.json",
+      "sha256": "a01bcb87cf5fc2065a4b57d601641eab483d1235247b1358db0a408fbcaa4e42"
+    },
+    {
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261216-01/decision.json",
+      "sha256": "8935f876a98a3ee233e17fff4e39efec04345d4bc8bdc1fbb68990261ce7a3da"
+    }
+  ],
+  "style_reference": {
+    "authority": "USER_SELECTED_MUSE_REWRITE",
+    "source": {
+      "path": "sprite-layer-lab/devlogs/L026_持劍手與劍柄軸線要分開檢查/threads-rewrite-20261214.md",
+      "sha256": "76e8868e0c5ea71f8424050fa8f25ac9283c1767f021920f50cccf4bd2ef599d"
+    },
+    "adopted": "Three parts: finding/question, method, limits and one topic hashtag."
+  },
+  "published_platforms": [],
+  "facebook": "【2D 精靈圖研究｜像素化與遊戲內驗證-9】\n用已接受的B作參照，能保住造型嗎？\n\n上一輪作者指出重產1的頭髮、鞋子、手不行。局部診斷看到原圖造型已不同，BOX之後細線又合併。這輪先固定後製，只換提供給模型的參照圖片。\n\n一邊用原本的角色身份圖，另一邊用已接受的B像素風正面圖。兩邊都用原B那份提示詞，每次一張參照，要求同一個正面自然站姿、解剖右手持劍、左手空垂。提示詞中的參照角色仍是IDENTITY ONLY，沒有只替某組加更強的風格指令。\n\n每種參照各兩張。這次原Luna直接依imagegen技能用內建產圖；API額度狀態依使用者告知，本輪沒有走API。這次工具回傳未提供底層影像模型名稱或 seed，兩者都記為 UNKNOWN。\n\n第一張原角色參照圖沿用R012已核實的原圖，後面在R013新增三次呼叫；兩個批次的來源與時間都明列。前置環境或收存格式問題另留失敗紀錄，這張控制圖沒有因記錄問題再產一次。合併得到四張原圖，再各套同BOX、同固定色盤、同透明規則，沒有局部修圖。\n\n四次工具等待時間依序是38.596、40.987、40.706、40.593秒。R013本身新呼叫3次，另借用既有原圖1張；四張BOX是衍生結果，不多算四次生成。逐像素檢查有0張raw與參考B相同，這個數字只比整張RGBA畫布，包含尺寸，不排除局部照抄或移位。原參照回圖是1199×1312，B參照回圖是1122×1402，機制未明；圖卡改按真實比例縮覽，不把原圖拉成同一正方形，也不據此保證新姿勢或動畫。\n\n機械檢查有4/4張BOX通過，裁切檢查器旗標0次、錯誤0次。原圖、成品、參照來源與Astra意見都留在同一頁，作者尚未驗收這八個原圖／BOX畫面。「已接受B」說的是參照圖，沒有讓右側新輸出自動通過。\n\n這次只比較兩張參照圖片的內容。B同時多了像素風、正面站姿和造型資訊，所以即使看起來較接近，也不能單獨歸功於風格。每組只有2張，seed和底層模型版本未知，也不能用這樣的小樣本估量產成功率。\n\n下一步仍先看頭髮、鞋子和握持，再由作者分開判斷原圖與BOX。先選定值得完善的正面流程，再往四方向與完整動作走。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+  "threads": [
+    "1/3 把已接受的B當參照，新圖會比較像嗎？\n\n這次提示詞與BOX配方固定，只換原角色圖或B圖，每種各2張。已接受的是參照來源；新原圖和小圖仍待作者驗收。\n\n你會先看髮形是否保住，還是握劍和鞋子的完成度？\n\n【2D 精靈圖研究｜像素化與遊戲內驗證-9】 · 1/3",
+    "2/3 原Luna直接呼叫產圖技能，這輪用內建工具，沒有走API。借用1張已核實控制圖，再新產3張，四張都保留raw及同BOX輸出。\n\n四次等待時間：38.596、40.987、40.706、40.593秒；後製另記。這次工具回傳未提供底層影像模型名稱或 seed，兩者都記為 UNKNOWN。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+    "3/3 B參照同時帶有像素風、站姿和造型資訊，這次沒有把它們拆開；每組2張也不夠估長期成功率。\n\n原圖實際尺寸也不同；整張畫布比對不等於排除局部照抄。先看原圖，再看BOX。機械檢查或沿用好參照，都不能替作者接受新成品；正面工作流定案後才擴方向。 #像素美術\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab"
+  ],
+  "series_theme": "2D 精靈圖研究｜像素化與遊戲內驗證",
+  "heading": "【2D 精靈圖研究｜像素化與遊戲內驗證-9】",
+  "publication_evidence": null,
+  "counts": {
+    "facebook_characters": 952,
+    "threads_characters": [
+      132,
+      198,
+      179
+    ],
+    "instagram_characters": 230
+  },
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "82a4254e6068bf29039ffc0fe1dfcbcce42d5528058fa6c47d547b0ad9c357ca"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "8818e2da94d08e0bb603d67092d1b58a5956fc9ec710e6e22b787282d15d3fac"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "84524d6c8ad1500d8a65a67e226693acae13ceb59bce97e5ab5279f2b121908c"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "8d94455b6a27120db8477b350c266d772a89f84f517597fc15a854bcfe5770ba"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "93534fd2adcff302ecb30caf431169bce5654db94690bd2c7f984f3d02ed3c7c"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "776fe42fbca819f818230041b95ba03592a6f3d0e07ac945b52e0197740d04c6"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab pixel",
+  "instagram": "【2D 精靈圖研究｜像素化與遊戲內驗證-9】\n只換參照，原角色圖與已接受B圖，各產兩張。\n\n同提示詞、同BOX／色盤，原Luna依技能使用內建產圖。借用1張已核實控制圖，新增3次呼叫；四張raw與四張BOX分開看。\n\n新成品均待作者驗收。n=2／組，參照同時改變畫風、姿勢與造型資訊；這是正面比較，尚未擴其他方向。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab\n#像素美術 #PixelArt #遊戲開發"
+}

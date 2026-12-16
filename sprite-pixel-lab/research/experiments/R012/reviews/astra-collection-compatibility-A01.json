@@ -1,0 +1,62 @@
+{
+  "reviewer": "Astra",
+  "status": "VERIFIED_COMPATIBILITY_COLLECTION_SINGLE_ARTIFACT",
+  "job": "PIXEL-R012-ORIGINAL-A01",
+  "turn": "01a27ce4-9b05-7f60-80d6-6c0dcbee1a41",
+  "call_id": "call_2b0252bd490d4b049fb8b828afd8d2e0",
+  "counts": {
+    "calls": 1,
+    "raw": 1,
+    "retries": 0
+  },
+  "source_sha256": "d7f2426f6a34a447514eb9af229815005f562654095ad1a334f11caac5d9c1c8",
+  "host_generation_id": "63e194bf-5e46-485f-9331-d23333fc3684",
+  "evidence": [
+    "已獨立讀回 dispatch cursor 後唯一完整回合，原腳本 3076 bytes 與工具封包 2604 bytes 的 cmd type 輸出逐位元等於凍結檔。已逐步核對同回合唯一指定鍵寫入、讀取，外層以未改動的 source 執行。",
+    "同回合只有一次完整 host 產圖事件；實際提示詞、透明、唯一參照路徑及 SHA 均符。外層工具終端回傳 38596 ms、一次呼叫，output_hint 與 savedPath 同一實檔，原始與收存 PNG hash 相符。",
+    "原方法只比對 inline 原文，首次 collector 匹配失敗保留。這是單件個案的收存核對，R012 已停批及關閉，未續作 B01。"
+  ],
+  "owner_review": "NOT_REVIEWED",
+  "bindings": [
+    {
+      "path": "sprite-pixel-lab/research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/raw.png",
+      "sha256": "d7f2426f6a34a447514eb9af229815005f562654095ad1a334f11caac5d9c1c8"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/gui-result.json",
+      "sha256": "c5e5bb9afe1100e156e6d27bde3c9b0db4e35e718b9c066a7282725ef1be2ec7"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/host-generation-event.json",
+      "sha256": "77b1bba6e10c374510b29062cf61db5ade7c43deefea6ea77b19fee531dc6f5e"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/dispatch-claim.json",
+      "sha256": "e4191f38c55f0dc83651ee44a97bd3f5ca43ec9768621b5b4e76751c5adac57e"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/direct-call.js",
+      "sha256": "794d14684d82e115d1e677082c2956df412e2839ec099691a9de1b8780a22194"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/actual-call.js.snapshot",
+      "sha256": "38173bdc8eeef8b88b4041a5757e06c451bb1322c043b38a765f4f64f36ededd"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/tool-packet.json",
+      "sha256": "c1043e9814398a15f277b41ff9400b957870e2a34de2974d1e1c2ca4856f645c"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/tool-result.json",
+      "sha256": "27d79a366b189acfd0f598cc908d8e08c267f9b4fa1b6779c3d939cb7dfe14bd"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R012/checks/collector-format-mismatch.json",
+      "sha256": "2f16711a3f50b694d42b784d30ddb3b84a37a92bad38821748e0b323689dee72"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R012/checks/close.json",
+      "sha256": "d7728000d40d15f09f480112fb2c148f05cb6157d0a2e5482bba2f440baf9f2a"
+    }
+  ]
+}

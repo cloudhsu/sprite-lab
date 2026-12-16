@@ -1,0 +1,50 @@
+{
+  "status": "MODEL_TRIAL_ALLOWED",
+  "reviewer": "Astra",
+  "candidate_sha256": "344f401ff782635d21efcde522e71978bd61cc5544d8f58bff8e0773054b6355",
+  "jobs": [
+    "PIXEL-R012-ORIGINAL-A01",
+    "PIXEL-R012-ACCEPTED-B01",
+    "PIXEL-R012-ORIGINAL-A02",
+    "PIXEL-R012-ACCEPTED-B02"
+  ],
+  "scope": "原 Luna（01a1ec7e-b958-7c41-a61c-63f19eba1669）直接逐字執行各項 direct-call.js，僅內建 imagegen。四項串行，每項最多一次，每組兩次，整批上限四次，零圖像重試、零修圖、無 API 或金鑰。",
+  "bound_file_count": 30,
+  "packet_bindings": [
+    {
+      "job": "PIXEL-R012-ORIGINAL-A01",
+      "packet_sha256": "c1043e9814398a15f277b41ff9400b957870e2a34de2974d1e1c2ca4856f645c",
+      "direct_call_sha256": "794d14684d82e115d1e677082c2956df412e2839ec099691a9de1b8780a22194",
+      "reference_sha256": "1afdf5c00215779646785b6b93628236ccd71018c417eb838c42a70e7b283c71"
+    },
+    {
+      "job": "PIXEL-R012-ACCEPTED-B01",
+      "packet_sha256": "a6a980a862ff703e72234d4f1ec63ca37fd2a4de0c16e33448b572f4a2825ae5",
+      "direct_call_sha256": "d520347e82829028f871ea92dfc8a7c0786ba7824c487fc7ba4a3d0bd2448062",
+      "reference_sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104"
+    },
+    {
+      "job": "PIXEL-R012-ORIGINAL-A02",
+      "packet_sha256": "c1043e9814398a15f277b41ff9400b957870e2a34de2974d1e1c2ca4856f645c",
+      "direct_call_sha256": "81252cf919cfa61e8ed573c2c85b38689984247b90fff5da4cba7b351d6f15bc",
+      "reference_sha256": "1afdf5c00215779646785b6b93628236ccd71018c417eb838c42a70e7b283c71"
+    },
+    {
+      "job": "PIXEL-R012-ACCEPTED-B02",
+      "packet_sha256": "a6a980a862ff703e72234d4f1ec63ca37fd2a4de0c16e33448b572f4a2825ae5",
+      "direct_call_sha256": "f9873154f5adcfcb7845c5a61908cf0c782f8a560357b551598d4f0d09f03bdb",
+      "reference_sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104"
+    }
+  ],
+  "dispatch_and_collection": [
+    "逐項建立排他 claim，記原會話 transcript 游標與前綴 SHA。派送只准原 Luna 及該項凍結腳本。",
+    "該次 Luna 回合結束、完整紀錄已可讀後才收存並派下一項，避免截斷在追加事件之前。若回合仍有未完成或失敗的產圖事件、額外呼叫、權限阻擋或不明結果，停止並保留紀錄。",
+    "核對唯一回合與逐字腳本、唯一完成的 host 產圖事件、同 cell 終端 call_id 與 image_calls=1、實際提示詞／透明設定／參照路徑與 SHA、savedPath 與 output_hint、原圖逐位元收存。任一項不符停批，既有錯誤不重送。",
+    "只限契約已預定的生成前單次唯讀恢復：同原會話、正常權限、同檔案；保存原始 CreateProcess／read 拒絕及零產圖證據。不增加模型預算。"
+  ],
+  "limits": [
+    "只比較這兩份身份參照的內容；站姿、風格、比例、構圖共同變動。固定順序、每組兩張、底層模型和 seed 未知；不推成功率或跨角度品質。",
+    "新原圖與固定 P1／BOX 分別判讀，是否與舊 B 完全相同另記；作者尚未驗收。"
+  ],
+  "checks_reviewed": "既有 7 項標準 unittest 收據，含額外無 job ID 的 host 事件與跨回合事件拒收。此次預審未派送或更動 hold。"
+}

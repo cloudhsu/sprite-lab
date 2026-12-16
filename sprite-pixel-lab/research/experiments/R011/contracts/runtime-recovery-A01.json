@@ -1,0 +1,22 @@
+{
+  "reviewer": "Astra",
+  "status": "STOP_BATCH_UNDER_FROZEN_CONTRACT",
+  "job": "PIXEL-R011-ORIGINAL-A01",
+  "recovery_authorized": false,
+  "decision": "原 claim 已建立，工具在 worker 正式派送後嘗試唯讀開檔時失敗。原契約明列「any tool, moderation or protocol failure stops the whole batch」，預審亦明列任一工具失敗停批；沒有針對尚未領取 image-input ticket 的例外。此次不追溯更改該停止條件。",
+  "classification": "PRE_IMAGE_READ_ONLY_SHELL_LAUNCH_FAILURE",
+  "image_calls_reported": 0,
+  "image_retries": 0,
+  "raw_count": 0,
+  "valid_samples": 0,
+  "basis": "原角色回報及 root 當時的事件收據將失敗定位在 CreateProcessAsUserW failed: 5。獨立核對 26 個綁定檔案、A01 唯一 dispatch claim、四項均無 input ticket／tool-result／gui-result／raw；leased hold 與原始備份的雜湊均符合 lease。未把存檔狀態單獨當成工具呼叫紀錄。",
+  "next": "由 root 按原 close 程序復原 hold 並讀回原雜湊；保留此 claim 與失敗收據，本批停止。若後續另試，於派送前明定何種前置失敗可恢復及需保留的確切證據。",
+  "candidate_sha256": "c013f7e84a92027f575b81abee8fbbcdad3988f08b0c3165024fdaf2e735dabe",
+  "preflight_sha256": "d246373166b0bd8b8489de6cb7bb3f49af4bcc75927ee7a4797e9b80c889f5ee",
+  "contract_sha256": "63e30b115535d534e5ff559cdbbcab3a62ff3abac6beee8945ba18893b1f9659",
+  "failure_receipt_sha256": "faee80f69e844500d446ee3b660abfa74b2e8483cd63ab6f05068580f890fa86",
+  "claim_sha256": "77a730347c91e5146097a5366b7d5227bc171be1b31694ee6dd6370e6d3524c3",
+  "observed_lease_sha256": "6472c74ef1181fe5ed203da473f0a8c33913bce993d5422178f104777f4ee5b7",
+  "expected_restored_sha256": "99aae1619e001495ff7d6d204f25042dda88fa82d7124b4a6d4f84f093211ef0",
+  "hold_modified_by_reviewer": false
+}

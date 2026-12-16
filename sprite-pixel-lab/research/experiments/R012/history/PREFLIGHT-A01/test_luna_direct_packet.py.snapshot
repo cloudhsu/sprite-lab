@@ -1,0 +1,18 @@
+from pathlib import Path
+import sys,json,unittest
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'tools'))
+import luna_reference_trial as trial
+
+class DirectPacketTests(unittest.TestCase):
+    def fixture(self,packet):return 'const packet = '+json.dumps(packet)+';\nconst result = await tools.image_gen__imagegen(packet); text(result);'
+    def test_literal_prompt_roundtrip(self):
+        packet={'prompt':'pixel style\nRIGHT hand','transparent_background':True,'referenced_image_paths':['D:\\ref.png']}
+        self.assertEqual(trial.direct_packet(self.fixture(packet)),packet)
+    def test_two_calls_are_refused(self):
+        with self.assertRaises(ValueError):trial.direct_packet(self.fixture({})+'await tools.image_gen__imagegen(packet);')
+    def test_post_literal_prompt_mutation_refused(self):
+        with self.assertRaises(ValueError):trial.direct_packet(self.fixture({})+'packet.prompt = "ordinary illustration";')
+    def test_missing_literal_refused(self):
+        with self.assertRaises(ValueError):trial.direct_packet('const packet = JSON.parse(text); await tools.image_gen__imagegen(packet);')
+
+if __name__=='__main__':unittest.main()

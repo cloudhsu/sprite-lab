@@ -1,0 +1,14 @@
+// @exec: {"yield_time_ms": 120000, "max_output_tokens": 1000}
+const source = load("r012_direct_call_source");
+if (typeof source !== "string" || !source.length) {
+  text({ job_id: "PIXEL-R012-ORIGINAL-A01", image_calls: 0, stage: "DIRECT_CALL_SOURCE_MISSING" });
+  exit();
+}
+const occurrences = source.match(/image_gen__imagegen/g) || [];
+if (occurrences.length !== 1) {
+  text({ job_id: "PIXEL-R012-ORIGINAL-A01", image_calls: 0, stage: "UNEXPECTED_IMAGE_CALL_COUNT", occurrences: occurrences.length });
+  exit();
+}
+const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
+await new AsyncFunction("tools", "text", "generatedImage", source)(tools, text, generatedImage);
+

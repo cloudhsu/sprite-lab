@@ -1,0 +1,103 @@
+{
+  "id": "PIXEL-R013",
+  "date": "2026-12-16",
+  "status": "FROZEN_BEFORE_GENERATION",
+  "hypothesis": "Replacing the original pose identity image with the accepted B pixel-front image may reduce visible design drift in front-facing raw and fixed BOX outputs.",
+  "primary_factor": "Reference image pixels/content only: original Pose-derived identity versus accepted R004 B raw. Both use the exact original B prompt and its IDENTITY ONLY role.",
+  "not_isolated": "The replacement image bundles style, standing pose and shape information. This does not isolate style alone or test an added explicit style-reference instruction.",
+  "prompt_source": {
+    "path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/tool-packet.json",
+    "sha256": "2422740d03992304aa3b4f97943677cd4ee0976186cf8ec7b585dac385668bfd"
+  },
+  "source_images": {
+    "ORIGINAL": {
+      "path": "sprite-pixel-lab/research/experiments/R004/inputs/identity.png",
+      "sha256": "1afdf5c00215779646785b6b93628236ccd71018c417eb838c42a70e7b283c71"
+    },
+    "ACCEPTED": {
+      "path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+      "sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104"
+    }
+  },
+  "fixed": [
+    "exact original B prompt text and transparency parameter",
+    "same original Luna session and built-in tool path",
+    "one reference per call",
+    "front natural standing / anatomical right sword / empty left",
+    "R005 B P1 fixed palette, BOX, alpha>=128, no dither or retouch",
+    "same static whole-foreground fit rule; no animation recentering"
+  ],
+  "order": [
+    "PIXEL-R013-ACCEPTED-B01",
+    "PIXEL-R013-ORIGINAL-A02",
+    "PIXEL-R013-ACCEPTED-B02"
+  ],
+  "order_design": "alternating A1/B1/A2/B2, declared in advance; not randomized",
+  "jobs": [
+    "PIXEL-R013-ACCEPTED-B01",
+    "PIXEL-R013-ORIGINAL-A02",
+    "PIXEL-R013-ACCEPTED-B02"
+  ],
+  "budget": {
+    "total_image_calls": 3,
+    "per_job": 1,
+    "automatic_retry": 0,
+    "repair_calls": 0
+  },
+  "session_id": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+  "requested_role_model": "gpt-6-luna",
+  "backing_image_model": "UNKNOWN",
+  "seed": "UNKNOWN",
+  "API_or_key_access": false,
+  "implementation_provenance": {
+    "base_guard": "sprite-pixel-lab/tools/b_repeat_file_trial.py",
+    "base_guard_sha256": "437b3fd7fbb63fc00e81b6951d433590b1da80b59112f4f3e072030ff46200d5"
+  },
+  "criteria": [
+    "actual packet/prompt/reference hashes and exact wrapper provenance",
+    "image-call elapsed milliseconds and exact raw copy",
+    "hair, shoes, held/free hands as independent AI observations, not inferred owner verdicts",
+    "raw versus BOX on light/dark at native and integer zoom",
+    "detect exact byte/pixel copies of accepted B; copying a static reference is not pose generalization",
+    "all candidates retained, output and owner review separate"
+  ],
+  "limits": [
+    "n=2 per arm is exploratory, not a long-term success-rate estimate",
+    "seed and backing model/version UNKNOWN",
+    "existing Luna session has prior history; per-call refs are bounded but no claim of blind review"
+  ],
+  "stops": [
+    "any bound hash, hold or destination mismatch: no image call",
+    "one root claim per job, previous successful collection required",
+    "image/moderation/protocol/collection failure: stop entire batch, 0 retries",
+    "keep every raw/failure; no local repairs, no direction expansion"
+  ],
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "本輪全部新圖作者尚未驗收"
+  },
+  "reused_control": {
+    "job_id": "PIXEL-R012-ORIGINAL-A01",
+    "path": "sprite-pixel-lab/research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/raw.png",
+    "sha256": "d7f2426f6a34a447514eb9af229815005f562654095ad1a334f11caac5d9c1c8",
+    "status": "NOT_REVIEWED",
+    "reason": "Image conditions verified by original Astra; R012 batch stopped on reader execution-form mismatch. Freeze reuse before three new calls."
+  },
+  "combined_design": "R012 original A01 anchor + R013 accepted B01/original A02/accepted B02; n=2 per image source across declared batch boundary.",
+  "execution": "Existing Luna directly uses the imagegen skill built-in tool. Root handles preflight, bound packet check, raw collection and composition. No worker Python input loader or image-input ticket.",
+  "routing": {
+    "source": "User instruction 2026-12-16",
+    "API_quota": "USER_REPORTED_UNAVAILABLE",
+    "quota_probed": false,
+    "API_or_key_access": false,
+    "route": "original Luna imagegen skill / built-in imagegen",
+    "backing_image_model": "UNKNOWN"
+  },
+  "previous_attempt": "R011 stopped on pre-image shell launch failure: 0 image calls. Original role cmd.exe type read path subsequently verified successfully.",
+  "infrastructure_recovery": {
+    "allowed": "Before any image call, one retry of read-only packet loading via verified cmd.exe normal-permission path in same role, if initial CreateProcess/access-denied occurs. Record exact error, transcript and no-image state. No prompt/ref/model/path changes.",
+    "max_read_only_recovery_per_job": 1,
+    "after_image_call": "Any image tool/moderation/packet mismatch/collection failure stops batch; no retry."
+  },
+  "source_execution_guard": "sprite-pixel-lab/tools/luna_reference_continue.py"
+}

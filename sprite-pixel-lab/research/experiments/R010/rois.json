@@ -1,0 +1,134 @@
+{
+  "id": "PIXEL-R010-ROIS",
+  "defined_utc": "2026-12-16T03:12:54.315081+00:00",
+  "selection": "Manual rectangles chosen after actual inspection of both full raw images and existing BOX 4x previews, before deriving R010 crops",
+  "coordinate_convention": "Half-open pixel-edge rectangles [x0,y0,x1,y1]",
+  "common_box_rois_across_cases": true,
+  "no_roi_optimized_to_hide_defects": true,
+  "parts": [
+    {
+      "id": "hair",
+      "label_zh": "頭髮（含額前與臉側背景脈絡）",
+      "label_en": "Hair and fringe context",
+      "box_roi_half_open": [
+        46,
+        15,
+        85,
+        45
+      ],
+      "scope": "Hair silhouette and clusters; may include upper face/ears, not a semantic hair mask"
+    },
+    {
+      "id": "weapon-hand",
+      "label_zh": "持劍手（畫面左，含腕甲／柄／護手脈絡）",
+      "label_en": "Weapon hand - screen left",
+      "box_roi_half_open": [
+        42,
+        69,
+        57,
+        87
+      ],
+      "scope": "Grip and surrounding context, not anatomical handedness classification"
+    },
+    {
+      "id": "empty-hand",
+      "label_zh": "空手（畫面右，含腕甲脈絡）",
+      "label_en": "Empty hand - screen right",
+      "box_roi_half_open": [
+        74,
+        70,
+        87,
+        87
+      ],
+      "scope": "Wrist/hand outline context, not anatomical handedness classification"
+    },
+    {
+      "id": "shoes",
+      "label_zh": "雙鞋／靴下段（含鞋筒與鞋面）",
+      "label_en": "Both shoes and lower boots",
+      "box_roi_half_open": [
+        48,
+        95,
+        85,
+        118
+      ],
+      "scope": "Both lower boots, toe/instep/sole and limited leg context; no exact footwear mask"
+    }
+  ],
+  "cases": [
+    {
+      "id": "original-B",
+      "label_en": "Original B",
+      "raw_path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+      "box_path": "sprite-pixel-lab/research/experiments/R006/BOX/final.png",
+      "receipt_path": "sprite-pixel-lab/research/experiments/R006/BOX/receipt.json",
+      "raw_sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+      "box_sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+      "transform": {
+        "source_alpha_bbox": [
+          398,
+          109,
+          815,
+          1169
+        ],
+        "resized_size": [
+          39,
+          100
+        ],
+        "origin_xy": [
+          44,
+          16
+        ],
+        "historical_scale_nominal": 0.09433962264150944,
+        "resampling": "BOX",
+        "alpha_threshold": 128
+      },
+      "source_owner_box_status": "ACCEPTED_BASELINE_REAFFIRMED",
+      "raw_owner_review": "NOT_REVIEWED"
+    },
+    {
+      "id": "repeat-01",
+      "label_en": "R009 repeat 1",
+      "raw_path": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+      "box_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+      "receipt_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/receipt.json",
+      "raw_sha256": "00b8fbdce03afc8ad9dc10c918776c3865d8a22acfa452b8239b5c3b48c16b91",
+      "box_sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+      "transform": {
+        "source_alpha_bbox": [
+          403,
+          132,
+          809,
+          1129
+        ],
+        "resized_size": [
+          41,
+          100
+        ],
+        "origin_xy": [
+          43,
+          16
+        ],
+        "historical_scale_nominal": 0.10030090270812438,
+        "resampling": "BOX",
+        "alpha_threshold": 128
+      },
+      "source_owner_box_status": "REJECTED_HEAD_HAIR_SHOES_HANDS",
+      "raw_owner_review": "NOT_REVIEWED"
+    }
+  ],
+  "inverse_mapping": "Use each historical source_alpha_bbox/resized_size/origin_xy; intersect ROI with fitted rectangle, floor left/top and ceil right/bottom; no resampling of raw crop",
+  "padding_policy": "BOX crop keeps requested transparent context; raw crop only covers intersected source, no extrapolated source pixels",
+  "background_rgb": [
+    238,
+    233,
+    223
+  ],
+  "display_scales": {
+    "raw_crop": 1,
+    "box_part_board": 10,
+    "box_overview": 4
+  },
+  "human_readability_note": "Raw 1x and BOX10x are labeled separately; boards do not normalize part geometry or imply equal physical scale",
+  "anatomical_handedness": "NOT_ASSESSED; weapon/empty and screen position labels only"
+}

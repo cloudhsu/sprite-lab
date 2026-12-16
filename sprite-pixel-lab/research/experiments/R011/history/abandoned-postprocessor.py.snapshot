@@ -1,0 +1,47 @@
+"""Process R012 direct Luna outputs using the frozen BOX function."""
+from pathlib import Path
+import json
+import hashlib
+import numpy as np
+from PIL import Image
+import finish_b_repeat as processing
+
+ROOT=Path(__file__).resolve().parents[2];APP=ROOT/'sprite-pixel-lab';BASE=APP/'research/experiments/R012'
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def put(p,obj):
+    p.parent.mkdir(parents=True,exist_ok=True)
+    with p.open('x',encoding='utf-8')as f:f.write(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
+
+def main():
+    contract=json.loads((BASE/'contract.json').read_bytes())
+    # Validate every source first, before creating the first derived artifact.
+    for job in contract['jobs']:
+        attempt=BASE/'attempts'/job;receipt=json.loads((attempt/'gui-result.json').read_bytes())
+        if sha(attempt/'raw.png')!=receipt['raw_sha256']or not receipt['byte_identical_copy']:raise ValueError('Raw provenance mismatch')
+    processing.BASE=BASE
+    processing.main()
+    stats=json.loads((BASE/'statistics.json').read_bytes());comparisons=[]
+    accepted_raw=APP/'research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png'
+    accepted_box=APP/'research/experiments/R006/BOX/final.png'
+    baseline_raw=Image.open(accepted_raw).convert('RGBA');baseline_box=Image.open(accepted_box).convert('RGBA')
+    for row in stats['rows']:
+        job=row['job_id'];raw_path=BASE/'attempts'/job/'raw.png';box_path=BASE/'processed'/job/'final.png'
+        raw=Image.open(raw_path).convert('RGBA');box=Image.open(box_path).convert('RGBA')
+        arm=json.loads((BASE/'attempts'/job/'inputs.json').read_bytes())['arm']
+        comparisons.append({'job_id':job,'arm':arm,'raw_byte_equal_accepted_B':sha(raw_path)==sha(accepted_raw),
+            'raw_pixel_equal_accepted_B':raw.size==baseline_raw.size and raw.tobytes()==baseline_raw.tobytes(),
+            'BOX_byte_equal_accepted_B':sha(box_path)==sha(accepted_box),'BOX_pixel_equal_accepted_B':box.tobytes()==baseline_box.tobytes(),
+            'owner_review':{'status':'NOT_REVIEWED','label':'本輪新原圖與BOX均作者尚未驗收'},
+            'image_tool_elapsed_ms':row['image_tool_elapsed_ms']})
+    groups={arm:{'image_calls':sum(r['arm']==arm for r in comparisons),
+        'image_tool_elapsed_ms':sum(r['image_tool_elapsed_ms']for r in comparisons if r['arm']==arm),
+        'raw_candidates':2,'derived_BOX_candidates':2,'owner_reviews':0}for arm in ['ORIGINAL','ACCEPTED']}
+    put(BASE/'reference-comparison.json',{'single_changed_input':'one reference image content; exact same original B prompt',
+        'groups':groups,'comparisons':comparisons,'raw_sources':4,'derived_BOX_outputs':4,
+        'mechanical_pngs_passed':stats['mechanical_pngs_passed'],'shared_checker_flags':stats['shared_checker_flags'],
+        'shared_checker_errors':stats['shared_checker_errors'],'new_owner_acceptances':0,
+        'limits':['n=2 per arm','seed and backing model UNKNOWN','exact static copy is not pose generalization','all new executions require their own review even if pixels match an old accepted baseline'],
+        'postprocessor_source_sha256':sha(Path(__file__)),'frozen_BOX_source_sha256':sha(Path(processing.__file__))})
+    print(json.dumps({'arms':groups,'exact_raw_copies':sum(r['raw_pixel_equal_accepted_B']for r in comparisons),'all_new_assets_NOT_REVIEWED':8}))
+
+if __name__=='__main__':main()

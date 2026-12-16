@@ -1,0 +1,29 @@
+{
+  "step": 2,
+  "recorded_utc": "2026-12-16T03:19:13.656832+00:00",
+  "execution": {
+    "status": "PASS_TECHNICAL_READBACK",
+    "input_hashes_checked": 9,
+    "native_crops_checked": 16,
+    "display_boards_checked": 5,
+    "raw_display_scale": 1,
+    "box_part_display_scale_integer": 10,
+    "overview_display_scale_integer": 4,
+    "pillow": "12.3.0",
+    "new_image_calls": 0,
+    "original_png_writes": 0,
+    "part_repositioning": false,
+    "geometric_warp": false,
+    "art_quality_status": "NOT_ASSESSED_BY_THIS_CHECK",
+    "owner_review": {
+      "status": "NOT_REVIEWED",
+      "label": "R010診斷成果作者尚未驗收"
+    },
+    "started_utc": "2026-12-16T03:13:25.764588+00:00",
+    "finished_utc": "2026-12-16T03:13:26.546273+00:00"
+  },
+  "action": "Created16 exact native crops plus5 labeled boards; verified9 bound hashes and historical transforms",
+  "improvement": "Each part can be inspected before/after historical BOX without changing its geometry",
+  "limitation": "Raw and BOX show different native scales; context ROIs are not segmentation",
+  "next": "Inspect actual rendered boards and document observations"
+}

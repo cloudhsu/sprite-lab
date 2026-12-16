@@ -1,0 +1,27 @@
+{
+  "reviewer": "Astra",
+  "status": "MODEL_TRIAL_ALLOWED",
+  "candidate_sha256": "b8676ad79b3e839c7387bb8bcc615f5cc223cd32e190027ed72fb20f84765677",
+  "bound_file_count": 25,
+  "jobs": [
+    "PIXEL-R013-ACCEPTED-B01",
+    "PIXEL-R013-ORIGINAL-A02",
+    "PIXEL-R013-ACCEPTED-B02"
+  ],
+  "scope": "R013 三項依序使用原 Luna 內建產圖，每項最多一次，0重試，無 API／金鑰。R012 A01 為事前指定借用對照，不新增呼叫；四樣本橫跨兩實驗，每組兩張，無成功率或美術驗收推論。",
+  "reused_control": {
+    "job_id": "PIXEL-R012-ORIGINAL-A01",
+    "path": "sprite-pixel-lab/research/experiments/R012/attempts/PIXEL-R012-ORIGINAL-A01/raw.png",
+    "sha256": "d7f2426f6a34a447514eb9af229815005f562654095ad1a334f11caac5d9c1c8",
+    "status": "NOT_REVIEWED",
+    "reason": "Image conditions verified by original Astra; R012 batch stopped on reader execution-form mismatch. Freeze reuse before three new calls."
+  },
+  "mandatory_custody": [
+    "逐項單獨 claim，前項完整回合、原圖、唯一 host 事件及收存驗證成功後才派後項。完成回合後讀回全尾段，確認 turn 結束、沒有遺漏或額外事件、實際 prompt／透明／參照 SHA／完整輸出路徑與同 cell 終端均符合。",
+    "可直接逐字執行凍結的 inline 腳本。若改用契約允許的 cmd 讀檔後執行，root 必須在承認該輸出／派下項前，按 R012 A01 逐案驗證並另存證據：實際 cmd 讀回該 job 正確路徑與完整腳本，同一鍵從該輸出寫入、無覆寫、讀取同值原樣傳入 AsyncFunction。同回合存讀與外層實際程式逐一綁 hash。若無法證明，終止本批。",
+    "luna_skill_collect.py 的 exact_source_read 正規化換行及首尾空白，且只檢外層含 AsyncFunction、load(。它的相容模式成功訊號本身不能證明以上資料流或精確位元；須補上述逐案查證。首次 R012 已核實的證據不可代替 R013 三項實際紀錄。",
+    "原訂一次生成前唯讀初始化恢復須先記原始失敗與零產圖證據；任一產圖、審核、封包偏差或收圖失敗停批，原 hold 按契約還原。"
+  ],
+  "owner_review": "NOT_REVIEWED",
+  "review_execution": "本次只審查與寫收據，0 模型呼叫，未更動 hold。"
+}
