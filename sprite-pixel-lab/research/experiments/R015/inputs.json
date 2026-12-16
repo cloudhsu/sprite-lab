@@ -1,0 +1,278 @@
+{
+  "id": "PIXEL-R015-INPUTS",
+  "frozen_utc": "2026-12-16T08:31:49.980569+00:00",
+  "sources": [
+    {
+      "id": "original-B",
+      "label": "Original accepted B",
+      "raw_sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+      "baseline_sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+      "raw_owner_status": "ACCEPTED",
+      "baseline_owner_status": "ACCEPTED",
+      "raw_path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+      "baseline_path": "sprite-pixel-lab/research/experiments/R006/BOX/final.png",
+      "receipt_path": "sprite-pixel-lab/research/experiments/R006/BOX/receipt.json",
+      "transform": {
+        "source_alpha_bbox": [
+          398,
+          109,
+          815,
+          1169
+        ],
+        "uniform_scale": 0.09433962264150944,
+        "resized_size": [
+          39,
+          100
+        ],
+        "origin_xy": [
+          44,
+          16
+        ],
+        "canvas_size": [
+          128,
+          128
+        ],
+        "nominal_anchor": [
+          64,
+          116
+        ],
+        "nominal_ground": 116,
+        "bbox_alpha_threshold": 128,
+        "body_height": "UNKNOWN; bbox includes weapon"
+      }
+    },
+    {
+      "id": "repeat-01",
+      "label": "R009 repeat1 rejected BOX case",
+      "raw_sha256": "00b8fbdce03afc8ad9dc10c918776c3865d8a22acfa452b8239b5c3b48c16b91",
+      "baseline_sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+      "raw_owner_status": "NOT_REVIEWED",
+      "baseline_owner_status": "REJECTED_HAIR_SHOES_HANDS",
+      "raw_path": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+      "baseline_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+      "receipt_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/receipt.json",
+      "transform": {
+        "source_alpha_bbox": [
+          403,
+          132,
+          809,
+          1129
+        ],
+        "uniform_scale": 0.10030090270812438,
+        "resized_size": [
+          41,
+          100
+        ],
+        "origin_xy": [
+          43,
+          16
+        ],
+        "canvas_size": [
+          128,
+          128
+        ],
+        "nominal_anchor": [
+          64,
+          116
+        ],
+        "nominal_ground": 116,
+        "bbox_alpha_threshold": 128,
+        "body_height": "UNKNOWN; bbox includes weapon"
+      }
+    },
+    {
+      "id": "preferred-B02",
+      "label": "R013 B02 BOX relative preference only",
+      "raw_sha256": "7a616cb0c05ebdd276fab7a3c6a3d9e561ef207d83458eaaa7ffb755effeac72",
+      "baseline_sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+      "raw_owner_status": "NOT_REVIEWED",
+      "baseline_owner_status": "RELATIVE_PREFERENCE_NOT_ACCEPTED",
+      "raw_path": "sprite-pixel-lab/research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+      "baseline_path": "sprite-pixel-lab/research/experiments/R013/processed/ACCEPTED-B02/final.png",
+      "receipt_path": "sprite-pixel-lab/research/experiments/R013/processed/ACCEPTED-B02/receipt.json",
+      "transform": {
+        "source_alpha_bbox": [
+          315,
+          112,
+          783,
+          1310
+        ],
+        "uniform_scale": 0.08347245409015025,
+        "resized_size": [
+          39,
+          100
+        ],
+        "origin_xy": [
+          44,
+          16
+        ],
+        "canvas_size": [
+          128,
+          128
+        ],
+        "nominal_anchor": [
+          64,
+          116
+        ],
+        "nominal_ground": 116,
+        "bbox_alpha_threshold": 128,
+        "body_height": "UNKNOWN; bbox includes weapon"
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\tools\\front_postprocess_matrix.py",
+      "project_relative_path": "sprite-pixel-lab/tools/front_postprocess_matrix.py",
+      "sha256": "4945da9b4d8837cffc3e14a2dba5e89d82d9657c031e8a1b8f0ca342399f6aaf"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\tools\\finish_b_repeat.py",
+      "project_relative_path": "sprite-pixel-lab/tools/finish_b_repeat.py",
+      "sha256": "fb82af41f8da2ad05f95e50454ebadc7ec668bfd75e5ad14802924fcb5c560f9"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\tools\\reference_pixels.py",
+      "project_relative_path": "sprite-pixel-lab/tools/reference_pixels.py",
+      "sha256": "c67d11dabc217ebf8abe25fd2d35230f5c392e1bbfb3a066c6276b289c17a5e9"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R005\\B\\P1\\palette.json",
+      "project_relative_path": "sprite-pixel-lab/research/experiments/R005/B/P1/palette.json",
+      "sha256": "d4064fe428771c337802c0774eddfba4500ed60698e87b9af9dffa9fe931e4e1"
+    },
+    {
+      "path": "D:\\Cloud\\cloudbox-skills\\.agents\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+      "project_relative_path": null,
+      "sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\tests\\test_front_postprocess_matrix.py",
+      "project_relative_path": "tests/test_front_postprocess_matrix.py",
+      "sha256": "e88ccde718492145ad39863c7078177aeceb398a3953f6f55a12fa9edba19ae5"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\AGENTS.md",
+      "project_relative_path": "AGENTS.md",
+      "sha256": "3d5ca16e09ceb79fc89daa03fa0df80f42a7ddc42ccf2cc0cd23d60219292cd3"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\LAB_GOVERNANCE.md",
+      "project_relative_path": "LAB_GOVERNANCE.md",
+      "sha256": "99fe45d91a41b2a99c726f000fefe9d21dd064c61032f79d27fc746893eebeac"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\lab-registry.json",
+      "project_relative_path": "lab-registry.json",
+      "sha256": "0f8d28cf563759397d9af6d62aa97908e0876471f9bc1b40d08ab175e898cc4a"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\METHOD.md",
+      "project_relative_path": "sprite-pixel-lab/METHOD.md",
+      "sha256": "8ec06ab448b166f03a064506d0db59c0d923569aa2e04df4857d2ed01cb5b764"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\STYLE_TARGET.md",
+      "project_relative_path": "sprite-pixel-lab/STYLE_TARGET.md",
+      "sha256": "24b8f7fd1ee5bc79acc8a7c06336990cefc1956baeb3480b7bd5bbd4a610d00f"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\reviews\\OWNER-20261215-02\\decision.json",
+      "project_relative_path": "sprite-pixel-lab/research/reviews/OWNER-20261215-02/decision.json",
+      "sha256": "61f71893338b4c6f30e4eca3260bdc836f58166c034a9b90f69f4a08e0be407b"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\reviews\\OWNER-20261216-01\\decision.json",
+      "project_relative_path": "sprite-pixel-lab/research/reviews/OWNER-20261216-01/decision.json",
+      "sha256": "8935f876a98a3ee233e17fff4e39efec04345d4bc8bdc1fbb68990261ce7a3da"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\reviews\\OWNER-20261216-02\\decision.json",
+      "project_relative_path": "sprite-pixel-lab/research/reviews/OWNER-20261216-02/decision.json",
+      "sha256": "77bf653794ea3bd990794dfea41fbd881136d620e1d87c6407e52499762ffc11"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R004\\attempts\\PIXEL-R004-PIXEL-B01\\raw.png",
+      "project_relative_path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+      "sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R006\\BOX\\final.png",
+      "project_relative_path": "sprite-pixel-lab/research/experiments/R006/BOX/final.png",
+      "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R006\\BOX\\receipt.json",
+      "project_relative_path": "sprite-pixel-lab/research/experiments/R006/BOX/receipt.json",
+      "sha256": "10d19156f5d7b1522e88f8e04ba20da36235531140b333a83bf6b44997bf11d0"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R009\\attempts\\PIXEL-R009-B-REPEAT-01\\raw.png",
+      "project_relative_path": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+      "sha256": "00b8fbdce03afc8ad9dc10c918776c3865d8a22acfa452b8239b5c3b48c16b91"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R009\\processed\\PIXEL-R009-B-REPEAT-01\\final.png",
+      "project_relative_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+      "sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R009\\processed\\PIXEL-R009-B-REPEAT-01\\receipt.json",
+      "project_relative_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/receipt.json",
+      "sha256": "edf97bb8bbecde7151b75af2d4537de83dbea32e9e1a3194747a0beb65cd4969"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R013\\attempts\\PIXEL-R013-ACCEPTED-B02\\raw.png",
+      "project_relative_path": "sprite-pixel-lab/research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+      "sha256": "7a616cb0c05ebdd276fab7a3c6a3d9e561ef207d83458eaaa7ffb755effeac72"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R013\\processed\\ACCEPTED-B02\\final.png",
+      "project_relative_path": "sprite-pixel-lab/research/experiments/R013/processed/ACCEPTED-B02/final.png",
+      "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c"
+    },
+    {
+      "path": "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R013\\processed\\ACCEPTED-B02\\receipt.json",
+      "project_relative_path": "sprite-pixel-lab/research/experiments/R013/processed/ACCEPTED-B02/receipt.json",
+      "sha256": "b70880712d35db7712d53d02ef162573af56485742921da733161aa85388c8b0"
+    }
+  ],
+  "runtime": {
+    "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+    "pillow": "12.3.0",
+    "numpy": "2.5.1"
+  },
+  "existing_tool_interfaces": [
+    {
+      "call": "finish_b_repeat.convert(PIL.Image)",
+      "role": "All-three historical replay and geometry authority",
+      "path": "sprite-pixel-lab/tools/finish_b_repeat.py",
+      "sha256": "fb82af41f8da2ad05f95e50454ebadc7ec668bfd75e5ad14802924fcb5c560f9"
+    },
+    {
+      "call": "reference_pixels.previews(image, folder, prefix)",
+      "role": "Exact existing light/dark 1x/4x NEAREST display previews",
+      "path": "sprite-pixel-lab/tools/reference_pixels.py",
+      "sha256": "c67d11dabc217ebf8abe25fd2d35230f5c392e1bbfb3a066c6276b289c17a5e9"
+    },
+    {
+      "call": "check_sprite_crop_integrity.py MODE PATHS",
+      "modes": [
+        "edge-clip",
+        "stray-fragment",
+        "matte-residue",
+        "edge-fringe"
+      ],
+      "role": "Unmodified shared static QC; stdout/stderr retained",
+      "path": "D:\\Cloud\\cloudbox-skills\\.agents\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+      "sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8"
+    }
+  ],
+  "uncovered_capability": "Existing converter has one BOX/alpha128/post-P1 path; previews display only; checker does not compare sampling/alpha/prequantization/color-space/palette. This experiment-only wrapper adds fixed-geometry options, not a replacement production exporter.",
+  "maintenance_owner": "sprite-lab root; pixel_tools_research bounded implementation",
+  "limits": [
+    "No anatomy or author-preference inference from mechanical metrics",
+    "B02 BOX relative preference only; raw NOT_REVIEWED",
+    "No source/rolling document/hold changes"
+  ]
+}

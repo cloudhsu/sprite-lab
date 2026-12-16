@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "flows": [
+    {
+      "id": "R014",
+      "shown": [
+        "固定raw／幾何",
+        "只換縮圖濾鏡",
+        "同P1／alpha128",
+        "成品與差異mask"
+      ]
+    },
+    {
+      "id": "R015",
+      "shown": [
+        "固定BOX／幾何",
+        "alpha64／128／192",
+        "同P1色盤",
+        "輪廓新增／移除分開"
+      ]
+    },
+    {
+      "id": "R016",
+      "shown": [
+        "同一raw",
+        "縮前P1預量化有／無",
+        "同BOX與最後P1",
+        "RGB差異與alpha分開"
+      ]
+    },
+    {
+      "id": "R017",
+      "shown": [
+        "同float預乘alpha",
+        "sRGB／linear平均",
+        "同P1／alpha128",
+        "Pillow精度橋接另列"
+      ]
+    },
+    {
+      "id": "R018",
+      "shown": [
+        "固定BOX／alpha128",
+        "共同P1／每圖32色",
+        "保存實際色票",
+        "RGB差異與警示"
+      ]
+    },
+    {
+      "id": "R019",
+      "shown": [
+        "全圖／全圖加局部板",
+        "同prompt各產2張",
+        "raw與同BOX分開",
+        "逐張作者驗收"
+      ]
+    },
+    {
+      "id": "R020",
+      "shown": [
+        "重用R019控制2張",
+        "只改尺寸句新產2次",
+        "依raw尺寸判斷",
+        "BOX不能補算原生"
+      ]
+    }
+  ],
+  "uniqueFlows": 7,
+  "localLinks": 482,
+  "raw_dimensions": [
+    [
+      1122,
+      1402
+    ],
+    [
+      1254,
+      1254
+    ]
+  ],
+  "old_preference_retained": true,
+  "cases": 19
+}

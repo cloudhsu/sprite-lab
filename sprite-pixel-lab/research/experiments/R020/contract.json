@@ -1,0 +1,91 @@
+{
+  "id": "PIXEL-R020",
+  "date": "2026-12-16",
+  "jobs": [
+    "PIXEL-R020-NATIVE-B01",
+    "PIXEL-R020-NATIVE-B02"
+  ],
+  "order": [
+    "PIXEL-R020-NATIVE-B01",
+    "PIXEL-R020-NATIVE-B02"
+  ],
+  "hypothesis": "An explicit exact-size PNG instruction may yield a true native 128x128 raw",
+  "fixed": [
+    "same B02 raw anchor",
+    "front static pose / anatomical right hand holds lowered sword",
+    "byte-identical prompt per arm except the declared R020 final wording",
+    "same role and built-in imagegen route",
+    "true alpha requested",
+    "same fixed BOX/P1 postprocessing; zero local edits"
+  ],
+  "single_factor": "final output-size sentence",
+  "budget": {
+    "total_image_calls": 2,
+    "per_job": 1,
+    "automatic_retry": 0,
+    "repair_calls": 0
+  },
+  "source": {
+    "path": "sprite-pixel-lab/research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+    "sha256": "7a616cb0c05ebdd276fab7a3c6a3d9e561ef207d83458eaaa7ffb755effeac72"
+  },
+  "source_status": "Raw NOT_REVIEWED; its BOX is relatively preferred, not accepted",
+  "owner_decision": {
+    "path": "sprite-pixel-lab/research/reviews/OWNER-20261216-02/decision.json",
+    "sha256": "77bf653794ea3bd990794dfea41fbd881136d620e1d87c6407e52499762ffc11"
+  },
+  "reused_controls": [
+    {
+      "job_id": "PIXEL-R019-FULL-A01",
+      "raw": {
+        "path": "sprite-pixel-lab/research/experiments/R019/attempts/PIXEL-R019-FULL-A01/raw.png",
+        "sha256": "3086114ff8278c497fb01b75b8cda09477b35133ef50b8b3c88fc7c0fb7200c3"
+      },
+      "receipt": {
+        "path": "sprite-pixel-lab/research/experiments/R019/attempts/PIXEL-R019-FULL-A01/gui-result.json",
+        "sha256": "16f221078df970eff834d38b4017c11976b3626f90227f1dfdc7d29a4e17e569"
+      }
+    },
+    {
+      "job_id": "PIXEL-R019-FULL-A02",
+      "raw": {
+        "path": "sprite-pixel-lab/research/experiments/R019/attempts/PIXEL-R019-FULL-A02/raw.png",
+        "sha256": "913dcdffcdf4159849a094701ae34dc938049cd7a2f95897708a8d5c212e4315"
+      },
+      "receipt": {
+        "path": "sprite-pixel-lab/research/experiments/R019/attempts/PIXEL-R019-FULL-A02/gui-result.json",
+        "sha256": "b88a7bc5bc003b4dcfdb9627f9478a9627096b4d21c38805224863f90b7b7dfc"
+      }
+    }
+  ],
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  },
+  "criteria": {
+    "mechanical": "exact call provenance, decodable RGBA, observed alpha and border/crop flags",
+    "art": "AI records hair/boots/grip/left-hand observations and unknown hidden details; owner accepts separately",
+    "native_size": "Raw PNG must itself be exactly 128x128 in R020; BOX resizing cannot count as native success"
+  },
+  "execution": "Original Luna executes frozen direct-call.js verbatim once; root claims and collects exact artifact",
+  "routing": {
+    "API_quota": "USER_REPORTED_UNAVAILABLE",
+    "API_or_key_access": false,
+    "role_session": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+    "backing_image_model": "UNKNOWN",
+    "seed": "UNKNOWN"
+  },
+  "stops": [
+    "bound hash/hold/destination mismatch: no call",
+    "previous collection must succeed before next claim",
+    "any image/tool/moderation/protocol/collection failure stops this generation round with no retry",
+    "observed anatomy or requested-dimension failures retained as quality outcomes; no repair/retry"
+  ],
+  "infrastructure_recovery": "At most one read-only cmd.exe initialization recovery before generation; record original failure and zero-call evidence",
+  "scope_limits": [
+    "n=2 per arm",
+    "unknown seed/backing model",
+    "reference re-rendering is not pose/action generalization",
+    "extra context combines cropping and presentation; it does not isolate one anatomical detail"
+  ]
+}

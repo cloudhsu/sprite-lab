@@ -1,0 +1,232 @@
+{
+  "lab_id": "pixel",
+  "post_id": "X011",
+  "number": 11,
+  "theme": "2D 精靈圖研究｜像素化與遊戲內驗證",
+  "folder": "X011_透明邊緣與顏色平均_會改掉哪些像素",
+  "title": "透明邊緣與顏色平均，會改掉哪些像素？",
+  "sources": [
+    {
+      "path": "sprite-pixel-lab/research/plans/FRONT-SWEEP-20261216/EDITORIAL-BRIEF.md",
+      "sha256": "5c3b1784fbcd724bafabcd6d3b80090a3705369f8753ac3099e4c084d89d44e2"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R015/contract.json",
+      "sha256": "fba53ee87492efbb1a524e963e996e827ed7f9b851fd2b4963e8eb21ec33137c"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R015/inputs.json",
+      "sha256": "10eb95d72a2cae53681463c8a84f57ee5ebc26d5451ec2cf46927b427a1858fb"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R015/statistics.json",
+      "sha256": "7777a6689d0ae6c8a66a9bbe8e9e1b018b12b216721e13ce6817b7529f22ef1f"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R015/RESULTS.md",
+      "sha256": "85f31f0f476c6d906b0f9487ea8abf4c52f90f63beae09b261d9a68f49636c20"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R015/WORKFLOW.md",
+      "sha256": "d63bb7d0e437c59bcd0e147269765cf3f6c92f66b05ff6b1b298cc15657fcabe"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R015/HANDOFF.md",
+      "sha256": "56a3a2335ce5b94fc5d5d65294436b93358e8f9893d00a652e1879044b8e2bd2"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R015/checks/baseline-gate.json",
+      "sha256": "a983731e16a6514ec1d15aeaa49d2f2ae2da917614b204e1909a78acfa6e4cf2"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R015/checks/shared-qc.json",
+      "sha256": "c54fe18ce92c81f72b19bf9eaa8e750c64b79e8f8a6dbc48e01fff59d7393807"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R015/checks/retention-readback.json",
+      "sha256": "b5f2dd8c3c23c150139e8e2c26adb1e5ec58fdfcc56e2b86e75ee2d6c7cfd651"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R015/reviews/astra-results.json",
+      "sha256": "5b1f6e6f70f643d8a2cb0296677a3ffd7c20a8fd2034f84b4c539a248d4e6216"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R017/contract.json",
+      "sha256": "7edcc79779438da74776b64004eb328551d8452717068392fa9bc05adc4e799f"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R017/inputs.json",
+      "sha256": "3ba955c8c0bc19e2f39091b013d7ff9b090edfffeed33d129e9b534eee0a4056"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R017/statistics.json",
+      "sha256": "3fe9d9001fd7df2a3fed3c19fdb56a7f9df66da845c3f5744b2d64521d0a64c6"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R017/RESULTS.md",
+      "sha256": "0762d7b08c96f85dcb92bff59bb88fc4da6c1ac4f73a8ca5ac6dd2699e427991"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R017/WORKFLOW.md",
+      "sha256": "b439887b0a6dd4d5f63defcea3c18cc27633fa2c54ad23023e90c4e28b1c0eb1"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R017/HANDOFF.md",
+      "sha256": "3113854cf5052f4bb830b64b33d533e8d0dbd5e06f156d799f7559cf2c6e76e5"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R017/checks/baseline-gate.json",
+      "sha256": "d50dff915afa9d3185f4c09a0419a5ec7c6d0fced46d0f330c188cca5c16b8f3"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R017/checks/shared-qc.json",
+      "sha256": "3f351827694b4d6ff5a0e5908ac846052a2c08a20c5d62c5cd1ef94ca22054f6"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R017/checks/retention-readback.json",
+      "sha256": "2f758f30ded515b4a43b67a8294a1408fa61180761a83427aebd8c32399c1751"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R017/reviews/astra-results.json",
+      "sha256": "dc7c9c6ed2b892faba8a47c019b14049d3576b48ce9887cb6186c0ac2416229a"
+    },
+    {
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261215-02/decision.json",
+      "sha256": "61f71893338b4c6f30e4eca3260bdc836f58166c034a9b90f69f4a08e0be407b"
+    },
+    {
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261216-01/decision.json",
+      "sha256": "8935f876a98a3ee233e17fff4e39efec04345d4bc8bdc1fbb68990261ce7a3da"
+    },
+    {
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261216-02/decision.json",
+      "sha256": "77bf653794ea3bd990794dfea41fbd881136d620e1d87c6407e52499762ffc11"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R017/checks/float-pair-comparisons.json",
+      "sha256": "1edf10851801749d8bff736127893082683c42983c029baf801b8ac0f83472e5"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R015/processed/preferred-B02/A64/diff-mask.png",
+      "sha256": "d85aaac79a804b2366c7c1b3e1a15e2032909c004301bdad34dbcbf709a26b90"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R015/processed/preferred-B02/A192/diff-mask.png",
+      "sha256": "5f3c7c3287b6c2b039958ff328255a0fdf84a7e555616a86fb2b30a17770a97e"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R015/processed/preferred-B02/A128/final.png",
+      "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R015/processed/preferred-B02/A64/final.png",
+      "sha256": "d9b619a4c796d80ab2097def8891ab62aaf9554d3f4d38944dc9514a9804bc90"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R015/processed/preferred-B02/A192/final.png",
+      "sha256": "506ab1f0143233a09c458d31dbca16305dc93e2f54ec8b618fb6056c40e9ff0c"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/final.png",
+      "sha256": "aa235e90bc539d4efc732946fb2e2c0a50782ee7524e90b91c8f4a4a1eac3e90"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R017/processed/preferred-B02/LINEAR_FLOAT/final.png",
+      "sha256": "7fa9f4bc8f18a874da044ba93157f1cc4f28f22a713014ad7e882d165f2c646a"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R017/processed/preferred-B02/PILLOW_BRIDGE/final.png",
+      "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c"
+    }
+  ],
+  "style_reference": {
+    "authority": "USER_SELECTED_MUSE_REWRITE",
+    "source": {
+      "path": "sprite-layer-lab/devlogs/L026_持劍手與劍柄軸線要分開檢查/threads-rewrite-20261214.md",
+      "sha256": "76e8868e0c5ea71f8424050fa8f25ac9283c1767f021920f50cccf4bd2ef599d"
+    },
+    "adopted": "Three-part question/finding → method → limits/topic hashtag; factual content independently drafted by existing pixel_tools_research role, not written by Muse"
+  },
+  "artifact_review_label": "文稿與新衍生圖作者尚未驗收",
+  "facebook": "【2D 精靈圖研究｜像素化與遊戲內驗證-11】\n透明邊緣與顏色平均，會改掉哪些像素？\n\n同一張AI生成的人物，縮小之後，有些像素留下、有些消失；留下的顏色，也可能因平均方式不同而改變。這次由AI協助寫腳本，把這兩件事分開比較，沒有再請模型產新圖。\n\n先看透明門檻。每張既有正面圖的裁切、縮圖尺寸和位置固定，BOX與色盤也相同，只決定縮圖後哪些alpha值留下。以B02為例，門檻從128降到64，多留下119個可見像素；升到192，則移除112個。這些變動都發生在可見範圍的增減，不是把手腳移到新位置。\n\n另一輪才比較顏色怎麼平均。透明像素裡也可能有RGB值，因此先把RGB乘上alpha再取平均，最後還原顏色，避免完全透明區的隱藏顏色混進輪廓。這輪讓sRGB與linear-light走同一套浮點處理，只換平均所用的色彩空間。\n\nB02的同精度配對改變929個RGBA像素，兩張的可見alpha範圍相同。這裡把輸入RGB按sRGB解讀，是實驗設定，並非已驗證生成器的色彩管理。\n\n還有一個容易混掉的差別：歷史Pillow流程與浮點sRGB流程，B02已先相差153個像素，並多出1個可見像素。這組是取整精度與實作的橋接比較；不能把它和後面的色彩空間效果加在一起，也不能把透明門檻那輪的變化算到linear-light頭上。\n\n三張正面來源都保留了各自控制與變體，圖卡用原生結果3倍顯示。B02先前只有BOX較偏好，原圖未驗收；這些新後製圖也仍待作者驗收。像素變動能告訴我們是哪一步動了哪些值，最後是否保住想要的髮絲、劍刃和輪廓，還得回到原尺寸看圖。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+  "threads": [
+    "1/3 透明門檻與顏色平均，會動到不同的像素。\n\nAI協助後製同一張B02正面圖：alpha門檻降到64新增119個可見像素，升到192移除112個。另一輪的同精度sRGB／linear-light比較則改變929像素，alpha範圍相同。\n\n【2D 精靈圖研究｜像素化與遊戲內驗證-11】 · 1/3",
+    "2/3 原圖是既有AI生成圖，這兩輪0次新產圖。先固定裁切、尺寸、起點；一輪只換透明門檻，另一輪才在同浮點、預乘alpha的流程裡換色彩空間。\n\nPillow到浮點sRGB的153像素差另列為精度橋接，不能併稱linear-light效果。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+    "3/3 把輸入當sRGB是這輪假設，未驗證生成器色彩管理。三張來源各一張正面靜格，也不能證明手指或動畫正確。\n\nB02只有舊BOX較偏好，raw仍未驗收；新圖也待驗收。分清哪些像素因何改動，再由作者看原尺寸，才有辦法選取捨。 #像素美術\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab"
+  ],
+  "instagram": "【2D 精靈圖研究｜像素化與遊戲內驗證-11】\n透明邊緣和顏色平均，分兩輪看。\n\nAI協助處理既有AI生成正面圖，這次0次新產圖。B02門檻64比128新增119個可見像素；192移除112個。另一輪同浮點sRGB／linear-light改變929像素，alpha相同。\n\n歷史Pillow到浮點sRGB的153像素差另列為精度橋接，不與色彩空間混算。sRGB是此輪輸入假設，尚未驗證生成器色彩管理。圖卡原生3倍顯示；三個來源各一張，新圖待作者驗收，不能推論完整動作。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab\n#像素美術 #PixelArt #遊戲開發",
+  "cards": [
+    {
+      "title": "降低門檻，多留哪些像素？",
+      "body": "B02門檻128→64，多119個可見像素；其餘幾何、BOX與色盤固定。原生3倍顯示。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X011/SWEEP-A01/media/alpha64.png",
+          "sha256": "1d9eaf1062a25837ef141cb83e111c0b5e5d438651eee82f094d0ac48e5d6f0f",
+          "height": 424,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "提高門檻，哪些像素消失？",
+      "body": "128→192移除112個可見像素。輪廓厚薄的差異，不能當手掌或鞋子已修正。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X011/SWEEP-A01/media/alpha192.png",
+          "sha256": "79956522627d73d0cfeb0c1799e4dfdeb465affc68ca111797d351f30f634601",
+          "height": 424,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "同一精度，再比較色彩空間",
+      "body": "同浮點sRGB／linear-light改變929像素，alpha範圍相同。輸入按sRGB解讀是本輪假設。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X011/SWEEP-A01/media/linear-pair.png",
+          "sha256": "8e00811c043c8974c337e3b3aad421d3f380580da56cfe346381ee2d1a0c9e22",
+          "height": 424,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "先把取整精度的差別分出來",
+      "body": "歷史Pillow→浮點sRGB已差153像素，含新增1個可見像素。這組不歸因於linear-light。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X011/SWEEP-A01/media/precision-bridge.png",
+          "sha256": "cca7b15e093eda81dcfd9e6cf85108f3b30671a67e9f70b8a7b3107a06767d5f",
+          "height": 424,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "差異mask只標出改動位置",
+      "body": "白色是相對門檻128有變的像素，不是解剖錯誤標記。左新增、右移除；背景黑色由原始mask直接顯示。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X011/SWEEP-A01/media/alpha-diff-masks.png",
+          "sha256": "0b8e61620af2515280b268e621eb3ebd5e31c66cb6d704896990c4749a107b35",
+          "height": 424,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "分開兩輪，避免混因果",
+      "body": "流程概念圖。透明門檻、色彩空間及精度橋接各自比較；本輪沒有新增產圖或動作。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X011/SWEEP-A01/media/alpha-color-flow.png",
+          "sha256": "21fcf40d0870c054fbe03a6db28e35a38227b4f77857ab33354abefd70aaac7c",
+          "height": 300,
+          "resample": "NEAREST"
+        }
+      ]
+    }
+  ]
+}

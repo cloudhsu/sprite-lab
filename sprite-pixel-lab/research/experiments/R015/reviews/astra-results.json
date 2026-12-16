@@ -1,0 +1,102 @@
+{
+  "round": "R015",
+  "reviewer": "Astra",
+  "status": "VISUAL_REVIEW_RECORDED",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "scope": "本輪所有新衍生圖；作者尚未驗收。父圖與歷史 BOX 的舊判定見 inputs。"
+  },
+  "comparison": "在已經縮好的同一張 RGBA 與同一 P1 色盤上，比較二值 alpha 門檻 64、128、192。",
+  "visible": [
+    "在淺底，A64 的深色髮尖、鞋頭和垂刃外緣較重，A192 的細髮與窄刃較纖細。深底可用亮髮和銀刃觀察同一輪廓。內部衣帶與金屬面仍能辨識。",
+    "依 original-B、repeat-01、preferred-B02 排列，A64 相對 A128 分別增添 155、128、119 個可見點，A192 分別減少 90、143、112 個。畫面仍顯示相同站姿，單靠輪廓厚薄無法判定手或鞋是否符合作者要求。"
+  ],
+  "next": "保留 A128 作同圖基準，請作者以 1× 深、淺底各看 A64 的外緣重量與 A192 細髮和劍尖的保留程度。",
+  "review_method": "已檢視三個來源各自的深、淺底對照板和 128×128 原尺寸呈現。板上 4× 人物完整，略去的是畫布底部 7 個空白原生列。讀回既有輸入、工具、輸出 SHA、各模式 stdout／exit 與 root 標準測試收據；覆核者未重跑處理器、共享 checker 或測試。",
+  "unknown": [
+    "手指如何環住握柄、拇指接觸、空手掌朝向及腳底承重無法由這些正面靜格確認。",
+    "三個來源各一張；對照限同來源。固定框內畫素差沒有部位語意標註，無法推算接受率、動畫連續性或可推廣的最佳方案。"
+  ],
+  "flag_disposition": {
+    "reported_flags": 0,
+    "interpretation": "四個模式均未回報警示；美術判讀仍依實圖。"
+  },
+  "evidence_sha256": {
+    "sprite-pixel-lab/research/experiments/R015/contract.json": "fba53ee87492efbb1a524e963e996e827ed7f9b851fd2b4963e8eb21ec33137c",
+    "sprite-pixel-lab/research/experiments/R015/inputs.json": "10eb95d72a2cae53681463c8a84f57ee5ebc26d5451ec2cf46927b427a1858fb",
+    "sprite-pixel-lab/research/experiments/R015/tool.py.snapshot": "4945da9b4d8837cffc3e14a2dba5e89d82d9657c031e8a1b8f0ca342399f6aaf",
+    "sprite-pixel-lab/research/experiments/R015/statistics.json": "7777a6689d0ae6c8a66a9bbe8e9e1b018b12b216721e13ce6817b7529f22ef1f",
+    "sprite-pixel-lab/research/experiments/R015/HANDOFF.md": "56a3a2335ce5b94fc5d5d65294436b93358e8f9893d00a652e1879044b8e2bd2",
+    "sprite-pixel-lab/research/experiments/R015/WORKFLOW.md": "d63bb7d0e437c59bcd0e147269765cf3f6c92f66b05ff6b1b298cc15657fcabe",
+    "sprite-pixel-lab/research/experiments/R015/RESULTS.md": "85f31f0f476c6d906b0f9487ea8abf4c52f90f63beae09b261d9a68f49636c20",
+    "sprite-pixel-lab/research/experiments/R015/checks/baseline-gate.json": "a983731e16a6514ec1d15aeaa49d2f2ae2da917614b204e1909a78acfa6e4cf2",
+    "sprite-pixel-lab/research/experiments/R015/checks/final-readback.json": "d609e7584dd862db101cfa114c74ba01d287d8fdecc67626c598ef2b49cabe89",
+    "sprite-pixel-lab/research/experiments/R015/checks/local-unittest.json": "4f2f0d91647dfe607b36be4b99eeb75a6a68bb15c39cffd3dbbc77a40b4c3649",
+    "sprite-pixel-lab/research/experiments/R015/checks/retention-readback.json": "b5f2dd8c3c23c150139e8e2c26adb1e5ec58fdfcc56e2b86e75ee2d6c7cfd651",
+    "sprite-pixel-lab/research/experiments/R015/checks/shared-qc.json": "c54fe18ce92c81f72b19bf9eaa8e750c64b79e8f8a6dbc48e01fff59d7393807",
+    "sprite-pixel-lab/research/experiments/R015/boards/original-B-dark.png": "2a2ec854cb39ce1e500c4c26a6c9e91700eb1c255648be096a33603a9662e45a",
+    "sprite-pixel-lab/research/experiments/R015/boards/original-B-light.png": "caea43f9577c0f1e606b5ab80882f04db67280cf976a9df118d08a87a67e6f4e",
+    "sprite-pixel-lab/research/experiments/R015/boards/preferred-B02-dark.png": "afaf3bb6397a7f2480e366b1d2b80f06edc896724b8ca70cd43df30d80ee4836",
+    "sprite-pixel-lab/research/experiments/R015/boards/preferred-B02-light.png": "acbfbedadf40eacebb76705cb3ab51a202685db6052b33c281f54427f2349126",
+    "sprite-pixel-lab/research/experiments/R015/boards/repeat-01-dark.png": "356d0ee79ee4c42211ab8502b494f9b6a2f25287f7168f5b1a3eecf33559af4a",
+    "sprite-pixel-lab/research/experiments/R015/boards/repeat-01-light.png": "28d3907361f5a7f1f45431ff4d8326bdfb2fcfd580920f992cc1ad01a71b10b6",
+    "sprite-pixel-lab/research/plans/FRONT-SWEEP-20261216/checks/root-postprocess-tests.json": "1a37a7ac9c17d4d501075795adfc517a02cf5718d232e2ddbd846291be16fef5"
+  },
+  "inputs": [
+    {
+      "id": "original-B",
+      "raw_path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+      "raw_sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+      "baseline_path": "sprite-pixel-lab/research/experiments/R006/BOX/final.png",
+      "baseline_sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+      "raw_owner_status": "ACCEPTED",
+      "baseline_owner_status": "ACCEPTED"
+    },
+    {
+      "id": "repeat-01",
+      "raw_path": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+      "raw_sha256": "00b8fbdce03afc8ad9dc10c918776c3865d8a22acfa452b8239b5c3b48c16b91",
+      "baseline_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+      "baseline_sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+      "raw_owner_status": "NOT_REVIEWED",
+      "baseline_owner_status": "REJECTED_HAIR_SHOES_HANDS"
+    },
+    {
+      "id": "preferred-B02",
+      "raw_path": "sprite-pixel-lab/research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+      "raw_sha256": "7a616cb0c05ebdd276fab7a3c6a3d9e561ef207d83458eaaa7ffb755effeac72",
+      "baseline_path": "sprite-pixel-lab/research/experiments/R013/processed/ACCEPTED-B02/final.png",
+      "baseline_sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+      "raw_owner_status": "NOT_REVIEWED",
+      "baseline_owner_status": "RELATIVE_PREFERENCE_NOT_ACCEPTED"
+    }
+  ],
+  "final_sha256": {
+    "sprite-pixel-lab/research/experiments/R015/processed/original-B/A128/final.png": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+    "sprite-pixel-lab/research/experiments/R015/processed/original-B/A64/final.png": "98337181c3954079bac9e2ddf74740a8c4aaf8766e15ac62b6013645949ede09",
+    "sprite-pixel-lab/research/experiments/R015/processed/original-B/A192/final.png": "0da6b329f18573e48f9916436ee2759a65d85e5da62fb117be1312fd938ec614",
+    "sprite-pixel-lab/research/experiments/R015/processed/repeat-01/A128/final.png": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+    "sprite-pixel-lab/research/experiments/R015/processed/repeat-01/A64/final.png": "b11cea52ca9c633662c6365a9a4a64cb234295dd4153c24763f0f88a5dba5f31",
+    "sprite-pixel-lab/research/experiments/R015/processed/repeat-01/A192/final.png": "bf3d5018e48ae823a9070829fe45a3f1f0999a4ba02678355e6fc7dda241b53e",
+    "sprite-pixel-lab/research/experiments/R015/processed/preferred-B02/A128/final.png": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+    "sprite-pixel-lab/research/experiments/R015/processed/preferred-B02/A64/final.png": "d9b619a4c796d80ab2097def8891ab62aaf9554d3f4d38944dc9514a9804bc90",
+    "sprite-pixel-lab/research/experiments/R015/processed/preferred-B02/A192/final.png": "506ab1f0143233a09c458d31dbca16305dc93e2f54ec8b618fb6056c40e9ff0c"
+  },
+  "scope": {
+    "source_cases_denominator": 3,
+    "historical_replay_outputs": 3,
+    "new_postprocess_candidate_outputs": 6,
+    "total_final_outputs": 9,
+    "new_image_calls": 0,
+    "shared_checker_invocations": 4,
+    "shared_file_mode_inspections": 36,
+    "shared_checker_flagged_invocations": 0,
+    "shared_checker_error_invocations": 0
+  },
+  "mode_exit": {
+    "edge-clip": 0,
+    "stray-fragment": 0,
+    "matte-residue": 0,
+    "edge-fringe": 0
+  }
+}

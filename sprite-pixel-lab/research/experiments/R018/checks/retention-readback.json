@@ -1,0 +1,83 @@
+{
+  "id": "PIXEL-R018-RETENTION-READBACK",
+  "status": "PASS_TECHNICAL_RETENTION",
+  "utc": "2026-12-16T08:36:14.450789+00:00",
+  "historical_files_unchanged_count": 122,
+  "original_checksum_entries_verified": 121,
+  "artifact_index_entries_verified": 120,
+  "bound_input_files_verified": 23,
+  "finals_verified": 6,
+  "previews_verified": 24,
+  "viewer_pairs_verified": 3,
+  "diff_counts_recomputed": [
+    {
+      "source": "original-B",
+      "option": "P1_FIXED",
+      "diff_count_recomputed": 0
+    },
+    {
+      "source": "original-B",
+      "option": "ADAPTIVE32",
+      "diff_count_recomputed": 613
+    },
+    {
+      "source": "repeat-01",
+      "option": "P1_FIXED",
+      "diff_count_recomputed": 0
+    },
+    {
+      "source": "repeat-01",
+      "option": "ADAPTIVE32",
+      "diff_count_recomputed": 2642
+    },
+    {
+      "source": "preferred-B02",
+      "option": "P1_FIXED",
+      "diff_count_recomputed": 0
+    },
+    {
+      "source": "preferred-B02",
+      "option": "ADAPTIVE32",
+      "diff_count_recomputed": 2749
+    }
+  ],
+  "raw_profile_observations": [
+    {
+      "source_id": "original-B",
+      "png_info_keys": [],
+      "icc_profile_present": false,
+      "icc_profile_sha256": null
+    },
+    {
+      "source_id": "repeat-01",
+      "png_info_keys": [],
+      "icc_profile_present": false,
+      "icc_profile_sha256": null
+    },
+    {
+      "source_id": "preferred-B02",
+      "png_info_keys": [],
+      "icc_profile_present": false,
+      "icc_profile_sha256": null
+    }
+  ],
+  "shared_flags_retained": [
+    {
+      "mode": "matte-residue",
+      "exit_code": 1,
+      "stdout": "MATTE-RESIDUE D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\repeat-01\\ADAPTIVE32\\final.png: 296px (1.81%) near-gray/white at non-trivial alpha, bbox=(46, 17, 80, 106) -- likely a leftover baked editor-transparency checkerboard.\n--- scanned 6 files ---\n",
+      "stderr": ""
+    }
+  ],
+  "local_unittest_exit_code": 0,
+  "local_unittest_count": 8,
+  "board_scope_note": "Board retains all foreground; bottom 7px background of 4x canvas omitted. Standalone 4x previews retain the entire512² canvas.",
+  "new_image_calls": 0,
+  "historical_records_rewritten": false,
+  "new_art_owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+  },
+  "full_project_tests_or_build_run": false,
+  "git_mutations": false
+}

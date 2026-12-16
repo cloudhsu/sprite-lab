@@ -77,6 +77,2433 @@
       "links": {}
     },
     {
+      "id": "R014",
+      "title": "R014｜縮圖濾鏡",
+      "question": "只換縮圖濾鏡，哪些細節會改變？",
+      "change": "BOX 與 Lanczos／Hamming／Bicubic",
+      "fixed": [
+        "相同三個來源，各自幾何固定",
+        "固定128²畫布／名義錨點",
+        "只有指定後製因素改變",
+        "0產圖／0局部重畫"
+      ],
+      "flow": [
+        "固定raw／幾何",
+        "只換縮圖濾鏡",
+        "同P1／alpha128",
+        "成品與差異mask"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R014/processed/preferred-B02/BOX/final.png",
+          "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+          "title": "比較圖1｜BOX｜B02來源（BOX僅較偏好）",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+          "links": {
+            "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+            "本輪契約": "../research/experiments/R014/contract.json",
+            "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+            "此圖配方與收據": "../research/experiments/R014/processed/preferred-B02/BOX/receipt.json",
+            "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+            "縮格RGBA": "../research/experiments/R014/processed/preferred-B02/BOX/small-rgba.png",
+            "輸出alpha": "../research/experiments/R014/processed/preferred-B02/BOX/final-alpha.png",
+            "差異mask": "../research/experiments/R014/processed/preferred-B02/BOX/diff-mask.png",
+            "實際色盤": "../research/experiments/R014/processed/preferred-B02/BOX/palette.json"
+          }
+        },
+        {
+          "path": "../research/experiments/R014/processed/preferred-B02/LANCZOS/final.png",
+          "sha256": "3cf8dc4116a16fbf0892dc1f03b40b7e830fbb61ca9eb85dc9bbf6668709e35f",
+          "title": "比較圖2｜LANCZOS｜B02來源（BOX僅較偏好）",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+          "links": {
+            "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+            "本輪契約": "../research/experiments/R014/contract.json",
+            "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+            "此圖配方與收據": "../research/experiments/R014/processed/preferred-B02/LANCZOS/receipt.json",
+            "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+            "縮格RGBA": "../research/experiments/R014/processed/preferred-B02/LANCZOS/small-rgba.png",
+            "輸出alpha": "../research/experiments/R014/processed/preferred-B02/LANCZOS/final-alpha.png",
+            "差異mask": "../research/experiments/R014/processed/preferred-B02/LANCZOS/diff-mask.png",
+            "實際色盤": "../research/experiments/R014/processed/preferred-B02/LANCZOS/palette.json"
+          }
+        }
+      ],
+      "summary": "本輪對照已完成，請按來源選擇比較；新圖作者尚未驗收。",
+      "status": "PENDING",
+      "group": "research",
+      "choices": [
+        {
+          "id": "preferred-B02-LANCZOS",
+          "label": "B02來源（BOX僅較偏好）｜BOX → LANCZOS",
+          "panels": [
+            {
+              "path": "../research/experiments/R014/processed/preferred-B02/BOX/final.png",
+              "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+              "title": "比較圖1｜BOX｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/preferred-B02/BOX/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/preferred-B02/BOX/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/preferred-B02/BOX/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/preferred-B02/BOX/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/preferred-B02/BOX/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R014/processed/preferred-B02/LANCZOS/final.png",
+              "sha256": "3cf8dc4116a16fbf0892dc1f03b40b7e830fbb61ca9eb85dc9bbf6668709e35f",
+              "title": "比較圖2｜LANCZOS｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/preferred-B02/LANCZOS/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/preferred-B02/LANCZOS/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/preferred-B02/LANCZOS/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/preferred-B02/LANCZOS/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/preferred-B02/LANCZOS/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "preferred-B02-HAMMING",
+          "label": "B02來源（BOX僅較偏好）｜BOX → HAMMING",
+          "panels": [
+            {
+              "path": "../research/experiments/R014/processed/preferred-B02/BOX/final.png",
+              "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+              "title": "比較圖1｜BOX｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/preferred-B02/BOX/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/preferred-B02/BOX/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/preferred-B02/BOX/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/preferred-B02/BOX/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/preferred-B02/BOX/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R014/processed/preferred-B02/HAMMING/final.png",
+              "sha256": "dda4cd1fd6c0c59e74d31e126263393cc33b79e94bd35b73b4b6839cd5859f69",
+              "title": "比較圖2｜HAMMING｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/preferred-B02/HAMMING/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/preferred-B02/HAMMING/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/preferred-B02/HAMMING/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/preferred-B02/HAMMING/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/preferred-B02/HAMMING/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "preferred-B02-BICUBIC",
+          "label": "B02來源（BOX僅較偏好）｜BOX → BICUBIC",
+          "panels": [
+            {
+              "path": "../research/experiments/R014/processed/preferred-B02/BOX/final.png",
+              "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+              "title": "比較圖1｜BOX｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/preferred-B02/BOX/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/preferred-B02/BOX/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/preferred-B02/BOX/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/preferred-B02/BOX/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/preferred-B02/BOX/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R014/processed/preferred-B02/BICUBIC/final.png",
+              "sha256": "2fa7cf4e11849b96e61c1e07a96fde1223d01eae26b6142d9da0f1a4cc85e4c1",
+              "title": "比較圖2｜BICUBIC｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/preferred-B02/BICUBIC/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/preferred-B02/BICUBIC/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/preferred-B02/BICUBIC/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/preferred-B02/BICUBIC/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/preferred-B02/BICUBIC/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "original-B-LANCZOS",
+          "label": "原已接受B來源｜BOX → LANCZOS",
+          "panels": [
+            {
+              "path": "../research/experiments/R014/processed/original-B/BOX/final.png",
+              "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "title": "比較圖1｜BOX｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/original-B/BOX/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/original-B/BOX/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/original-B/BOX/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/original-B/BOX/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/original-B/BOX/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R014/processed/original-B/LANCZOS/final.png",
+              "sha256": "8fd35ce6c83017e4bea0687e714db45d9cf67e437976fc674c4d527869ab8d9b",
+              "title": "比較圖2｜LANCZOS｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/original-B/LANCZOS/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/original-B/LANCZOS/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/original-B/LANCZOS/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/original-B/LANCZOS/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/original-B/LANCZOS/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "original-B-HAMMING",
+          "label": "原已接受B來源｜BOX → HAMMING",
+          "panels": [
+            {
+              "path": "../research/experiments/R014/processed/original-B/BOX/final.png",
+              "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "title": "比較圖1｜BOX｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/original-B/BOX/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/original-B/BOX/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/original-B/BOX/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/original-B/BOX/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/original-B/BOX/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R014/processed/original-B/HAMMING/final.png",
+              "sha256": "1e510a90bf3b2880f7ad0d7e0cb5ba6b1ff04824fc8ecd80dbd5bf2af5c1e50d",
+              "title": "比較圖2｜HAMMING｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/original-B/HAMMING/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/original-B/HAMMING/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/original-B/HAMMING/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/original-B/HAMMING/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/original-B/HAMMING/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "original-B-BICUBIC",
+          "label": "原已接受B來源｜BOX → BICUBIC",
+          "panels": [
+            {
+              "path": "../research/experiments/R014/processed/original-B/BOX/final.png",
+              "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "title": "比較圖1｜BOX｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/original-B/BOX/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/original-B/BOX/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/original-B/BOX/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/original-B/BOX/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/original-B/BOX/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R014/processed/original-B/BICUBIC/final.png",
+              "sha256": "5f8895cf3019a5c687f79198a5f15074a0671b36e0e84f59d66e9d43e7cfcd67",
+              "title": "比較圖2｜BICUBIC｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/original-B/BICUBIC/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/original-B/BICUBIC/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/original-B/BICUBIC/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/original-B/BICUBIC/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/original-B/BICUBIC/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "repeat-01-LANCZOS",
+          "label": "R009重產1來源（BOX被否決）｜BOX → LANCZOS",
+          "panels": [
+            {
+              "path": "../research/experiments/R014/processed/repeat-01/BOX/final.png",
+              "sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+              "title": "比較圖1｜BOX｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/repeat-01/BOX/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/repeat-01/BOX/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/repeat-01/BOX/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/repeat-01/BOX/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/repeat-01/BOX/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R014/processed/repeat-01/LANCZOS/final.png",
+              "sha256": "820c141bb5ef2d488f1d10f6bef78a72d9129822601def261610f7f1b66cf6e0",
+              "title": "比較圖2｜LANCZOS｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/repeat-01/LANCZOS/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/repeat-01/LANCZOS/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/repeat-01/LANCZOS/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/repeat-01/LANCZOS/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/repeat-01/LANCZOS/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "repeat-01-HAMMING",
+          "label": "R009重產1來源（BOX被否決）｜BOX → HAMMING",
+          "panels": [
+            {
+              "path": "../research/experiments/R014/processed/repeat-01/BOX/final.png",
+              "sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+              "title": "比較圖1｜BOX｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/repeat-01/BOX/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/repeat-01/BOX/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/repeat-01/BOX/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/repeat-01/BOX/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/repeat-01/BOX/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R014/processed/repeat-01/HAMMING/final.png",
+              "sha256": "2078c88c1bf8a6982462093440eadfb5aca281176b891c04a4cf8a8b39bfb0bd",
+              "title": "比較圖2｜HAMMING｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/repeat-01/HAMMING/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/repeat-01/HAMMING/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/repeat-01/HAMMING/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/repeat-01/HAMMING/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/repeat-01/HAMMING/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "repeat-01-BICUBIC",
+          "label": "R009重產1來源（BOX被否決）｜BOX → BICUBIC",
+          "panels": [
+            {
+              "path": "../research/experiments/R014/processed/repeat-01/BOX/final.png",
+              "sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+              "title": "比較圖1｜BOX｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/repeat-01/BOX/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/repeat-01/BOX/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/repeat-01/BOX/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/repeat-01/BOX/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/repeat-01/BOX/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R014/processed/repeat-01/BICUBIC/final.png",
+              "sha256": "56ab64bb0d3b34bf06682515638728d933f7cc5bc5528336d7b5d6fe43d9bdd8",
+              "title": "比較圖2｜BICUBIC｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+                "本輪契約": "../research/experiments/R014/contract.json",
+                "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R014/processed/repeat-01/BICUBIC/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R014/processed/repeat-01/BICUBIC/small-rgba.png",
+                "輸出alpha": "../research/experiments/R014/processed/repeat-01/BICUBIC/final-alpha.png",
+                "差異mask": "../research/experiments/R014/processed/repeat-01/BICUBIC/diff-mask.png",
+                "實際色盤": "../research/experiments/R014/processed/repeat-01/BICUBIC/palette.json"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "比較圖1／2的身份不隨上下或左右排版改變；每項回饋綁精確路徑與SHA。",
+        "程式檢查、像素差異與AI描述都不表示美術較好，所有本輪新圖待作者驗收。",
+        "0次產圖；保存12張final，其中3張歷史重播、9張新後製候選。",
+        "原圖未改、幾何不重排；三個來源內容不同，不把跨來源差異當同因素效果。"
+      ],
+      "links": {
+        "接入來源與逐圖SHA": "../research/experiments/R014/viewer-integration.json",
+        "本輪契約": "../research/experiments/R014/contract.json",
+        "本輪統計與耗時": "../research/experiments/R014/statistics.json",
+        "共享檢查原始結果": "../research/experiments/R014/checks/shared-qc.json",
+        "本階段七輪盤點": "../research/plans/FRONT-SWEEP-20261216/RESULTS.md",
+        "完整研究紀錄": "../research/experiments/R014/RESULTS.md",
+        "Astra意見（非作者驗收）": "../research/experiments/R014/reviews/astra-results.json"
+      }
+    },
+    {
+      "id": "R015",
+      "title": "R015｜透明門檻",
+      "question": "同樣的縮圖，透明邊緣保留多少？",
+      "change": "輸出 alpha 64／128／192；幾何固定",
+      "fixed": [
+        "相同三個來源，各自幾何固定",
+        "固定128²畫布／名義錨點",
+        "只有指定後製因素改變",
+        "0產圖／0局部重畫"
+      ],
+      "flow": [
+        "固定BOX／幾何",
+        "alpha64／128／192",
+        "同P1色盤",
+        "輪廓新增／移除分開"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R015/processed/preferred-B02/A128/final.png",
+          "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+          "title": "比較圖1｜A128｜B02來源（BOX僅較偏好）",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+          "links": {
+            "本輪統計與耗時": "../research/experiments/R015/statistics.json",
+            "本輪契約": "../research/experiments/R015/contract.json",
+            "共享檢查原始結果": "../research/experiments/R015/checks/shared-qc.json",
+            "此圖配方與收據": "../research/experiments/R015/processed/preferred-B02/A128/receipt.json",
+            "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+            "縮格RGBA": "../research/experiments/R015/processed/preferred-B02/A128/small-rgba.png",
+            "輸出alpha": "../research/experiments/R015/processed/preferred-B02/A128/final-alpha.png",
+            "差異mask": "../research/experiments/R015/processed/preferred-B02/A128/diff-mask.png",
+            "實際色盤": "../research/experiments/R015/processed/preferred-B02/A128/palette.json"
+          }
+        },
+        {
+          "path": "../research/experiments/R015/processed/preferred-B02/A64/final.png",
+          "sha256": "d9b619a4c796d80ab2097def8891ab62aaf9554d3f4d38944dc9514a9804bc90",
+          "title": "比較圖2｜A64｜B02來源（BOX僅較偏好）",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+          "links": {
+            "本輪統計與耗時": "../research/experiments/R015/statistics.json",
+            "本輪契約": "../research/experiments/R015/contract.json",
+            "共享檢查原始結果": "../research/experiments/R015/checks/shared-qc.json",
+            "此圖配方與收據": "../research/experiments/R015/processed/preferred-B02/A64/receipt.json",
+            "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+            "縮格RGBA": "../research/experiments/R015/processed/preferred-B02/A64/small-rgba.png",
+            "輸出alpha": "../research/experiments/R015/processed/preferred-B02/A64/final-alpha.png",
+            "差異mask": "../research/experiments/R015/processed/preferred-B02/A64/diff-mask.png",
+            "實際色盤": "../research/experiments/R015/processed/preferred-B02/A64/palette.json"
+          }
+        }
+      ],
+      "summary": "本輪對照已完成，請按來源選擇比較；新圖作者尚未驗收。",
+      "status": "PENDING",
+      "group": "research",
+      "choices": [
+        {
+          "id": "preferred-B02-A64",
+          "label": "B02來源（BOX僅較偏好）｜A128 → A64",
+          "panels": [
+            {
+              "path": "../research/experiments/R015/processed/preferred-B02/A128/final.png",
+              "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+              "title": "比較圖1｜A128｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R015/statistics.json",
+                "本輪契約": "../research/experiments/R015/contract.json",
+                "共享檢查原始結果": "../research/experiments/R015/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R015/processed/preferred-B02/A128/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R015/processed/preferred-B02/A128/small-rgba.png",
+                "輸出alpha": "../research/experiments/R015/processed/preferred-B02/A128/final-alpha.png",
+                "差異mask": "../research/experiments/R015/processed/preferred-B02/A128/diff-mask.png",
+                "實際色盤": "../research/experiments/R015/processed/preferred-B02/A128/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R015/processed/preferred-B02/A64/final.png",
+              "sha256": "d9b619a4c796d80ab2097def8891ab62aaf9554d3f4d38944dc9514a9804bc90",
+              "title": "比較圖2｜A64｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R015/statistics.json",
+                "本輪契約": "../research/experiments/R015/contract.json",
+                "共享檢查原始結果": "../research/experiments/R015/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R015/processed/preferred-B02/A64/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R015/processed/preferred-B02/A64/small-rgba.png",
+                "輸出alpha": "../research/experiments/R015/processed/preferred-B02/A64/final-alpha.png",
+                "差異mask": "../research/experiments/R015/processed/preferred-B02/A64/diff-mask.png",
+                "實際色盤": "../research/experiments/R015/processed/preferred-B02/A64/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "preferred-B02-A192",
+          "label": "B02來源（BOX僅較偏好）｜A128 → A192",
+          "panels": [
+            {
+              "path": "../research/experiments/R015/processed/preferred-B02/A128/final.png",
+              "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+              "title": "比較圖1｜A128｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R015/statistics.json",
+                "本輪契約": "../research/experiments/R015/contract.json",
+                "共享檢查原始結果": "../research/experiments/R015/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R015/processed/preferred-B02/A128/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R015/processed/preferred-B02/A128/small-rgba.png",
+                "輸出alpha": "../research/experiments/R015/processed/preferred-B02/A128/final-alpha.png",
+                "差異mask": "../research/experiments/R015/processed/preferred-B02/A128/diff-mask.png",
+                "實際色盤": "../research/experiments/R015/processed/preferred-B02/A128/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R015/processed/preferred-B02/A192/final.png",
+              "sha256": "506ab1f0143233a09c458d31dbca16305dc93e2f54ec8b618fb6056c40e9ff0c",
+              "title": "比較圖2｜A192｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R015/statistics.json",
+                "本輪契約": "../research/experiments/R015/contract.json",
+                "共享檢查原始結果": "../research/experiments/R015/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R015/processed/preferred-B02/A192/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R015/processed/preferred-B02/A192/small-rgba.png",
+                "輸出alpha": "../research/experiments/R015/processed/preferred-B02/A192/final-alpha.png",
+                "差異mask": "../research/experiments/R015/processed/preferred-B02/A192/diff-mask.png",
+                "實際色盤": "../research/experiments/R015/processed/preferred-B02/A192/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "original-B-A64",
+          "label": "原已接受B來源｜A128 → A64",
+          "panels": [
+            {
+              "path": "../research/experiments/R015/processed/original-B/A128/final.png",
+              "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "title": "比較圖1｜A128｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R015/statistics.json",
+                "本輪契約": "../research/experiments/R015/contract.json",
+                "共享檢查原始結果": "../research/experiments/R015/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R015/processed/original-B/A128/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R015/processed/original-B/A128/small-rgba.png",
+                "輸出alpha": "../research/experiments/R015/processed/original-B/A128/final-alpha.png",
+                "差異mask": "../research/experiments/R015/processed/original-B/A128/diff-mask.png",
+                "實際色盤": "../research/experiments/R015/processed/original-B/A128/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R015/processed/original-B/A64/final.png",
+              "sha256": "98337181c3954079bac9e2ddf74740a8c4aaf8766e15ac62b6013645949ede09",
+              "title": "比較圖2｜A64｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R015/statistics.json",
+                "本輪契約": "../research/experiments/R015/contract.json",
+                "共享檢查原始結果": "../research/experiments/R015/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R015/processed/original-B/A64/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R015/processed/original-B/A64/small-rgba.png",
+                "輸出alpha": "../research/experiments/R015/processed/original-B/A64/final-alpha.png",
+                "差異mask": "../research/experiments/R015/processed/original-B/A64/diff-mask.png",
+                "實際色盤": "../research/experiments/R015/processed/original-B/A64/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "original-B-A192",
+          "label": "原已接受B來源｜A128 → A192",
+          "panels": [
+            {
+              "path": "../research/experiments/R015/processed/original-B/A128/final.png",
+              "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "title": "比較圖1｜A128｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R015/statistics.json",
+                "本輪契約": "../research/experiments/R015/contract.json",
+                "共享檢查原始結果": "../research/experiments/R015/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R015/processed/original-B/A128/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R015/processed/original-B/A128/small-rgba.png",
+                "輸出alpha": "../research/experiments/R015/processed/original-B/A128/final-alpha.png",
+                "差異mask": "../research/experiments/R015/processed/original-B/A128/diff-mask.png",
+                "實際色盤": "../research/experiments/R015/processed/original-B/A128/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R015/processed/original-B/A192/final.png",
+              "sha256": "0da6b329f18573e48f9916436ee2759a65d85e5da62fb117be1312fd938ec614",
+              "title": "比較圖2｜A192｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R015/statistics.json",
+                "本輪契約": "../research/experiments/R015/contract.json",
+                "共享檢查原始結果": "../research/experiments/R015/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R015/processed/original-B/A192/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R015/processed/original-B/A192/small-rgba.png",
+                "輸出alpha": "../research/experiments/R015/processed/original-B/A192/final-alpha.png",
+                "差異mask": "../research/experiments/R015/processed/original-B/A192/diff-mask.png",
+                "實際色盤": "../research/experiments/R015/processed/original-B/A192/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "repeat-01-A64",
+          "label": "R009重產1來源（BOX被否決）｜A128 → A64",
+          "panels": [
+            {
+              "path": "../research/experiments/R015/processed/repeat-01/A128/final.png",
+              "sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+              "title": "比較圖1｜A128｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R015/statistics.json",
+                "本輪契約": "../research/experiments/R015/contract.json",
+                "共享檢查原始結果": "../research/experiments/R015/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R015/processed/repeat-01/A128/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R015/processed/repeat-01/A128/small-rgba.png",
+                "輸出alpha": "../research/experiments/R015/processed/repeat-01/A128/final-alpha.png",
+                "差異mask": "../research/experiments/R015/processed/repeat-01/A128/diff-mask.png",
+                "實際色盤": "../research/experiments/R015/processed/repeat-01/A128/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R015/processed/repeat-01/A64/final.png",
+              "sha256": "b11cea52ca9c633662c6365a9a4a64cb234295dd4153c24763f0f88a5dba5f31",
+              "title": "比較圖2｜A64｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R015/statistics.json",
+                "本輪契約": "../research/experiments/R015/contract.json",
+                "共享檢查原始結果": "../research/experiments/R015/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R015/processed/repeat-01/A64/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R015/processed/repeat-01/A64/small-rgba.png",
+                "輸出alpha": "../research/experiments/R015/processed/repeat-01/A64/final-alpha.png",
+                "差異mask": "../research/experiments/R015/processed/repeat-01/A64/diff-mask.png",
+                "實際色盤": "../research/experiments/R015/processed/repeat-01/A64/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "repeat-01-A192",
+          "label": "R009重產1來源（BOX被否決）｜A128 → A192",
+          "panels": [
+            {
+              "path": "../research/experiments/R015/processed/repeat-01/A128/final.png",
+              "sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+              "title": "比較圖1｜A128｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R015/statistics.json",
+                "本輪契約": "../research/experiments/R015/contract.json",
+                "共享檢查原始結果": "../research/experiments/R015/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R015/processed/repeat-01/A128/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R015/processed/repeat-01/A128/small-rgba.png",
+                "輸出alpha": "../research/experiments/R015/processed/repeat-01/A128/final-alpha.png",
+                "差異mask": "../research/experiments/R015/processed/repeat-01/A128/diff-mask.png",
+                "實際色盤": "../research/experiments/R015/processed/repeat-01/A128/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R015/processed/repeat-01/A192/final.png",
+              "sha256": "bf3d5018e48ae823a9070829fe45a3f1f0999a4ba02678355e6fc7dda241b53e",
+              "title": "比較圖2｜A192｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R015/statistics.json",
+                "本輪契約": "../research/experiments/R015/contract.json",
+                "共享檢查原始結果": "../research/experiments/R015/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R015/processed/repeat-01/A192/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R015/processed/repeat-01/A192/small-rgba.png",
+                "輸出alpha": "../research/experiments/R015/processed/repeat-01/A192/final-alpha.png",
+                "差異mask": "../research/experiments/R015/processed/repeat-01/A192/diff-mask.png",
+                "實際色盤": "../research/experiments/R015/processed/repeat-01/A192/palette.json"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "比較圖1／2的身份不隨上下或左右排版改變；每項回饋綁精確路徑與SHA。",
+        "程式檢查、像素差異與AI描述都不表示美術較好，所有本輪新圖待作者驗收。",
+        "0次產圖；保存9張final，其中3張歷史重播、6張新後製候選。",
+        "原圖未改、幾何不重排；三個來源內容不同，不把跨來源差異當同因素效果。"
+      ],
+      "links": {
+        "接入來源與逐圖SHA": "../research/experiments/R015/viewer-integration.json",
+        "本輪契約": "../research/experiments/R015/contract.json",
+        "本輪統計與耗時": "../research/experiments/R015/statistics.json",
+        "共享檢查原始結果": "../research/experiments/R015/checks/shared-qc.json",
+        "本階段七輪盤點": "../research/plans/FRONT-SWEEP-20261216/RESULTS.md",
+        "完整研究紀錄": "../research/experiments/R015/RESULTS.md",
+        "Astra意見（非作者驗收）": "../research/experiments/R015/reviews/astra-results.json"
+      }
+    },
+    {
+      "id": "R016",
+      "title": "R016｜減色時機",
+      "question": "縮圖前先減色，和最後才減色有何差異？",
+      "change": "有無原尺寸 P1 預量化；最後都用同 P1",
+      "fixed": [
+        "相同三個來源，各自幾何固定",
+        "固定128²畫布／名義錨點",
+        "只有指定後製因素改變",
+        "0產圖／0局部重畫"
+      ],
+      "flow": [
+        "同一raw",
+        "縮前P1預量化有／無",
+        "同BOX與最後P1",
+        "RGB差異與alpha分開"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R016/processed/preferred-B02/POST_ONLY/final.png",
+          "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+          "title": "比較圖1｜POST_ONLY｜B02來源（BOX僅較偏好）",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+          "links": {
+            "本輪統計與耗時": "../research/experiments/R016/statistics.json",
+            "本輪契約": "../research/experiments/R016/contract.json",
+            "共享檢查原始結果": "../research/experiments/R016/checks/shared-qc.json",
+            "此圖配方與收據": "../research/experiments/R016/processed/preferred-B02/POST_ONLY/receipt.json",
+            "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+            "縮格RGBA": "../research/experiments/R016/processed/preferred-B02/POST_ONLY/small-rgba.png",
+            "輸出alpha": "../research/experiments/R016/processed/preferred-B02/POST_ONLY/final-alpha.png",
+            "差異mask": "../research/experiments/R016/processed/preferred-B02/POST_ONLY/diff-mask.png",
+            "實際色盤": "../research/experiments/R016/processed/preferred-B02/POST_ONLY/palette.json"
+          }
+        },
+        {
+          "path": "../research/experiments/R016/processed/preferred-B02/PRE_AND_POST/final.png",
+          "sha256": "4f1462625f1c2b3f6966e0b5f0022d06dbd6c10ddf12a1b84a2009eaeacac2f8",
+          "title": "比較圖2｜PRE_AND_POST｜B02來源（BOX僅較偏好）",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+          "links": {
+            "本輪統計與耗時": "../research/experiments/R016/statistics.json",
+            "本輪契約": "../research/experiments/R016/contract.json",
+            "共享檢查原始結果": "../research/experiments/R016/checks/shared-qc.json",
+            "此圖配方與收據": "../research/experiments/R016/processed/preferred-B02/PRE_AND_POST/receipt.json",
+            "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+            "縮格RGBA": "../research/experiments/R016/processed/preferred-B02/PRE_AND_POST/small-rgba.png",
+            "輸出alpha": "../research/experiments/R016/processed/preferred-B02/PRE_AND_POST/final-alpha.png",
+            "差異mask": "../research/experiments/R016/processed/preferred-B02/PRE_AND_POST/diff-mask.png",
+            "實際色盤": "../research/experiments/R016/processed/preferred-B02/PRE_AND_POST/palette.json"
+          }
+        }
+      ],
+      "summary": "本輪對照已完成，請按來源選擇比較；新圖作者尚未驗收。",
+      "status": "PENDING",
+      "group": "research",
+      "choices": [
+        {
+          "id": "preferred-B02-PRE_AND_POST",
+          "label": "B02來源（BOX僅較偏好）｜POST_ONLY → PRE_AND_POST",
+          "panels": [
+            {
+              "path": "../research/experiments/R016/processed/preferred-B02/POST_ONLY/final.png",
+              "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+              "title": "比較圖1｜POST_ONLY｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R016/statistics.json",
+                "本輪契約": "../research/experiments/R016/contract.json",
+                "共享檢查原始結果": "../research/experiments/R016/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R016/processed/preferred-B02/POST_ONLY/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R016/processed/preferred-B02/POST_ONLY/small-rgba.png",
+                "輸出alpha": "../research/experiments/R016/processed/preferred-B02/POST_ONLY/final-alpha.png",
+                "差異mask": "../research/experiments/R016/processed/preferred-B02/POST_ONLY/diff-mask.png",
+                "實際色盤": "../research/experiments/R016/processed/preferred-B02/POST_ONLY/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R016/processed/preferred-B02/PRE_AND_POST/final.png",
+              "sha256": "4f1462625f1c2b3f6966e0b5f0022d06dbd6c10ddf12a1b84a2009eaeacac2f8",
+              "title": "比較圖2｜PRE_AND_POST｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R016/statistics.json",
+                "本輪契約": "../research/experiments/R016/contract.json",
+                "共享檢查原始結果": "../research/experiments/R016/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R016/processed/preferred-B02/PRE_AND_POST/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R016/processed/preferred-B02/PRE_AND_POST/small-rgba.png",
+                "輸出alpha": "../research/experiments/R016/processed/preferred-B02/PRE_AND_POST/final-alpha.png",
+                "差異mask": "../research/experiments/R016/processed/preferred-B02/PRE_AND_POST/diff-mask.png",
+                "實際色盤": "../research/experiments/R016/processed/preferred-B02/PRE_AND_POST/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "original-B-PRE_AND_POST",
+          "label": "原已接受B來源｜POST_ONLY → PRE_AND_POST",
+          "panels": [
+            {
+              "path": "../research/experiments/R016/processed/original-B/POST_ONLY/final.png",
+              "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "title": "比較圖1｜POST_ONLY｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R016/statistics.json",
+                "本輪契約": "../research/experiments/R016/contract.json",
+                "共享檢查原始結果": "../research/experiments/R016/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R016/processed/original-B/POST_ONLY/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R016/processed/original-B/POST_ONLY/small-rgba.png",
+                "輸出alpha": "../research/experiments/R016/processed/original-B/POST_ONLY/final-alpha.png",
+                "差異mask": "../research/experiments/R016/processed/original-B/POST_ONLY/diff-mask.png",
+                "實際色盤": "../research/experiments/R016/processed/original-B/POST_ONLY/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R016/processed/original-B/PRE_AND_POST/final.png",
+              "sha256": "c91f1abc0d777d3e13b73b963303898ddb7ceb690dc2a1cb6225669a6d56cce8",
+              "title": "比較圖2｜PRE_AND_POST｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R016/statistics.json",
+                "本輪契約": "../research/experiments/R016/contract.json",
+                "共享檢查原始結果": "../research/experiments/R016/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R016/processed/original-B/PRE_AND_POST/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R016/processed/original-B/PRE_AND_POST/small-rgba.png",
+                "輸出alpha": "../research/experiments/R016/processed/original-B/PRE_AND_POST/final-alpha.png",
+                "差異mask": "../research/experiments/R016/processed/original-B/PRE_AND_POST/diff-mask.png",
+                "實際色盤": "../research/experiments/R016/processed/original-B/PRE_AND_POST/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "repeat-01-PRE_AND_POST",
+          "label": "R009重產1來源（BOX被否決）｜POST_ONLY → PRE_AND_POST",
+          "panels": [
+            {
+              "path": "../research/experiments/R016/processed/repeat-01/POST_ONLY/final.png",
+              "sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+              "title": "比較圖1｜POST_ONLY｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R016/statistics.json",
+                "本輪契約": "../research/experiments/R016/contract.json",
+                "共享檢查原始結果": "../research/experiments/R016/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R016/processed/repeat-01/POST_ONLY/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R016/processed/repeat-01/POST_ONLY/small-rgba.png",
+                "輸出alpha": "../research/experiments/R016/processed/repeat-01/POST_ONLY/final-alpha.png",
+                "差異mask": "../research/experiments/R016/processed/repeat-01/POST_ONLY/diff-mask.png",
+                "實際色盤": "../research/experiments/R016/processed/repeat-01/POST_ONLY/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R016/processed/repeat-01/PRE_AND_POST/final.png",
+              "sha256": "f42a1f10f5de554ffe0e7821c9a659b55ee579a5e352a5abe96f13253dd84e0e",
+              "title": "比較圖2｜PRE_AND_POST｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R016/statistics.json",
+                "本輪契約": "../research/experiments/R016/contract.json",
+                "共享檢查原始結果": "../research/experiments/R016/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R016/processed/repeat-01/PRE_AND_POST/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R016/processed/repeat-01/PRE_AND_POST/small-rgba.png",
+                "輸出alpha": "../research/experiments/R016/processed/repeat-01/PRE_AND_POST/final-alpha.png",
+                "差異mask": "../research/experiments/R016/processed/repeat-01/PRE_AND_POST/diff-mask.png",
+                "實際色盤": "../research/experiments/R016/processed/repeat-01/PRE_AND_POST/palette.json"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "比較圖1／2的身份不隨上下或左右排版改變；每項回饋綁精確路徑與SHA。",
+        "程式檢查、像素差異與AI描述都不表示美術較好，所有本輪新圖待作者驗收。",
+        "0次產圖；保存6張final，其中3張歷史重播、3張新後製候選。",
+        "原圖未改、幾何不重排；三個來源內容不同，不把跨來源差異當同因素效果。"
+      ],
+      "links": {
+        "接入來源與逐圖SHA": "../research/experiments/R016/viewer-integration.json",
+        "本輪契約": "../research/experiments/R016/contract.json",
+        "本輪統計與耗時": "../research/experiments/R016/statistics.json",
+        "共享檢查原始結果": "../research/experiments/R016/checks/shared-qc.json",
+        "本階段七輪盤點": "../research/plans/FRONT-SWEEP-20261216/RESULTS.md",
+        "完整研究紀錄": "../research/experiments/R016/RESULTS.md",
+        "Astra意見（非作者驗收）": "../research/experiments/R016/reviews/astra-results.json"
+      }
+    },
+    {
+      "id": "R017",
+      "title": "R017｜色彩空間與精度",
+      "question": "縮圖時如何平均顏色？",
+      "change": "同精度 sRGB／linear-light；另列 Pillow 精度橋接",
+      "fixed": [
+        "相同三個來源，各自幾何固定",
+        "固定128²畫布／名義錨點",
+        "只有指定後製因素改變",
+        "0產圖／0局部重畫"
+      ],
+      "flow": [
+        "同float預乘alpha",
+        "sRGB／linear平均",
+        "同P1／alpha128",
+        "Pillow精度橋接另列"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R017/processed/preferred-B02/PILLOW_BRIDGE/final.png",
+          "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+          "title": "比較圖1｜PILLOW_BRIDGE｜B02來源（BOX僅較偏好）",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。 此對照是Pillow與float數值實作差異，不能算色彩空間效果。",
+          "links": {
+            "本輪統計與耗時": "../research/experiments/R017/statistics.json",
+            "本輪契約": "../research/experiments/R017/contract.json",
+            "共享檢查原始結果": "../research/experiments/R017/checks/shared-qc.json",
+            "此圖配方與收據": "../research/experiments/R017/processed/preferred-B02/PILLOW_BRIDGE/receipt.json",
+            "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+            "縮格RGBA": "../research/experiments/R017/processed/preferred-B02/PILLOW_BRIDGE/small-rgba.png",
+            "輸出alpha": "../research/experiments/R017/processed/preferred-B02/PILLOW_BRIDGE/final-alpha.png",
+            "差異mask": "../research/experiments/R017/processed/preferred-B02/PILLOW_BRIDGE/diff-mask.png",
+            "實際色盤": "../research/experiments/R017/processed/preferred-B02/PILLOW_BRIDGE/palette.json"
+          }
+        },
+        {
+          "path": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/final.png",
+          "sha256": "aa235e90bc539d4efc732946fb2e2c0a50782ee7524e90b91c8f4a4a1eac3e90",
+          "title": "比較圖2｜SRGB_FLOAT｜B02來源（BOX僅較偏好）",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。 此對照是Pillow與float數值實作差異，不能算色彩空間效果。",
+          "links": {
+            "本輪統計與耗時": "../research/experiments/R017/statistics.json",
+            "本輪契約": "../research/experiments/R017/contract.json",
+            "共享檢查原始結果": "../research/experiments/R017/checks/shared-qc.json",
+            "此圖配方與收據": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/receipt.json",
+            "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+            "縮格RGBA": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/small-rgba.png",
+            "輸出alpha": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/final-alpha.png",
+            "差異mask": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/diff-mask.png",
+            "實際色盤": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/palette.json"
+          }
+        }
+      ],
+      "summary": "本輪對照已完成，請按來源選擇比較；新圖作者尚未驗收。",
+      "status": "PENDING",
+      "group": "research",
+      "choices": [
+        {
+          "id": "preferred-B02-SRGB_FLOAT",
+          "label": "B02來源（BOX僅較偏好）｜PILLOW_BRIDGE → SRGB_FLOAT",
+          "panels": [
+            {
+              "path": "../research/experiments/R017/processed/preferred-B02/PILLOW_BRIDGE/final.png",
+              "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+              "title": "比較圖1｜PILLOW_BRIDGE｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。 此對照是Pillow與float數值實作差異，不能算色彩空間效果。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R017/statistics.json",
+                "本輪契約": "../research/experiments/R017/contract.json",
+                "共享檢查原始結果": "../research/experiments/R017/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R017/processed/preferred-B02/PILLOW_BRIDGE/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R017/processed/preferred-B02/PILLOW_BRIDGE/small-rgba.png",
+                "輸出alpha": "../research/experiments/R017/processed/preferred-B02/PILLOW_BRIDGE/final-alpha.png",
+                "差異mask": "../research/experiments/R017/processed/preferred-B02/PILLOW_BRIDGE/diff-mask.png",
+                "實際色盤": "../research/experiments/R017/processed/preferred-B02/PILLOW_BRIDGE/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/final.png",
+              "sha256": "aa235e90bc539d4efc732946fb2e2c0a50782ee7524e90b91c8f4a4a1eac3e90",
+              "title": "比較圖2｜SRGB_FLOAT｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。 此對照是Pillow與float數值實作差異，不能算色彩空間效果。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R017/statistics.json",
+                "本輪契約": "../research/experiments/R017/contract.json",
+                "共享檢查原始結果": "../research/experiments/R017/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/small-rgba.png",
+                "輸出alpha": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/final-alpha.png",
+                "差異mask": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/diff-mask.png",
+                "實際色盤": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "preferred-B02-LINEAR_FLOAT",
+          "label": "B02來源（BOX僅較偏好）｜SRGB_FLOAT → LINEAR_FLOAT",
+          "panels": [
+            {
+              "path": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/final.png",
+              "sha256": "aa235e90bc539d4efc732946fb2e2c0a50782ee7524e90b91c8f4a4a1eac3e90",
+              "title": "比較圖1｜SRGB_FLOAT｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。 此對照隔離相同float程式的色彩空間。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R017/statistics.json",
+                "本輪契約": "../research/experiments/R017/contract.json",
+                "共享檢查原始結果": "../research/experiments/R017/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/small-rgba.png",
+                "輸出alpha": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/final-alpha.png",
+                "差異mask": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/diff-mask.png",
+                "實際色盤": "../research/experiments/R017/processed/preferred-B02/SRGB_FLOAT/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R017/processed/preferred-B02/LINEAR_FLOAT/final.png",
+              "sha256": "7fa9f4bc8f18a874da044ba93157f1cc4f28f22a713014ad7e882d165f2c646a",
+              "title": "比較圖2｜LINEAR_FLOAT｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。 此對照隔離相同float程式的色彩空間。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R017/statistics.json",
+                "本輪契約": "../research/experiments/R017/contract.json",
+                "共享檢查原始結果": "../research/experiments/R017/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R017/processed/preferred-B02/LINEAR_FLOAT/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R017/processed/preferred-B02/LINEAR_FLOAT/small-rgba.png",
+                "輸出alpha": "../research/experiments/R017/processed/preferred-B02/LINEAR_FLOAT/final-alpha.png",
+                "差異mask": "../research/experiments/R017/processed/preferred-B02/LINEAR_FLOAT/diff-mask.png",
+                "實際色盤": "../research/experiments/R017/processed/preferred-B02/LINEAR_FLOAT/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "original-B-SRGB_FLOAT",
+          "label": "原已接受B來源｜PILLOW_BRIDGE → SRGB_FLOAT",
+          "panels": [
+            {
+              "path": "../research/experiments/R017/processed/original-B/PILLOW_BRIDGE/final.png",
+              "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "title": "比較圖1｜PILLOW_BRIDGE｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。 此對照是Pillow與float數值實作差異，不能算色彩空間效果。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R017/statistics.json",
+                "本輪契約": "../research/experiments/R017/contract.json",
+                "共享檢查原始結果": "../research/experiments/R017/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R017/processed/original-B/PILLOW_BRIDGE/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R017/processed/original-B/PILLOW_BRIDGE/small-rgba.png",
+                "輸出alpha": "../research/experiments/R017/processed/original-B/PILLOW_BRIDGE/final-alpha.png",
+                "差異mask": "../research/experiments/R017/processed/original-B/PILLOW_BRIDGE/diff-mask.png",
+                "實際色盤": "../research/experiments/R017/processed/original-B/PILLOW_BRIDGE/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R017/processed/original-B/SRGB_FLOAT/final.png",
+              "sha256": "2a819bb85387d790845a85d9619a906ca57e5b655afe8aed48d2e5c7f083f4f3",
+              "title": "比較圖2｜SRGB_FLOAT｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。 此對照是Pillow與float數值實作差異，不能算色彩空間效果。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R017/statistics.json",
+                "本輪契約": "../research/experiments/R017/contract.json",
+                "共享檢查原始結果": "../research/experiments/R017/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R017/processed/original-B/SRGB_FLOAT/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R017/processed/original-B/SRGB_FLOAT/small-rgba.png",
+                "輸出alpha": "../research/experiments/R017/processed/original-B/SRGB_FLOAT/final-alpha.png",
+                "差異mask": "../research/experiments/R017/processed/original-B/SRGB_FLOAT/diff-mask.png",
+                "實際色盤": "../research/experiments/R017/processed/original-B/SRGB_FLOAT/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "original-B-LINEAR_FLOAT",
+          "label": "原已接受B來源｜SRGB_FLOAT → LINEAR_FLOAT",
+          "panels": [
+            {
+              "path": "../research/experiments/R017/processed/original-B/SRGB_FLOAT/final.png",
+              "sha256": "2a819bb85387d790845a85d9619a906ca57e5b655afe8aed48d2e5c7f083f4f3",
+              "title": "比較圖1｜SRGB_FLOAT｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。 此對照隔離相同float程式的色彩空間。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R017/statistics.json",
+                "本輪契約": "../research/experiments/R017/contract.json",
+                "共享檢查原始結果": "../research/experiments/R017/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R017/processed/original-B/SRGB_FLOAT/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R017/processed/original-B/SRGB_FLOAT/small-rgba.png",
+                "輸出alpha": "../research/experiments/R017/processed/original-B/SRGB_FLOAT/final-alpha.png",
+                "差異mask": "../research/experiments/R017/processed/original-B/SRGB_FLOAT/diff-mask.png",
+                "實際色盤": "../research/experiments/R017/processed/original-B/SRGB_FLOAT/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R017/processed/original-B/LINEAR_FLOAT/final.png",
+              "sha256": "eb0efa3d916937b0ddcc0d726a82574d21866e1525c9bc6f448fc7158b3a21d3",
+              "title": "比較圖2｜LINEAR_FLOAT｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。 此對照隔離相同float程式的色彩空間。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R017/statistics.json",
+                "本輪契約": "../research/experiments/R017/contract.json",
+                "共享檢查原始結果": "../research/experiments/R017/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R017/processed/original-B/LINEAR_FLOAT/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R017/processed/original-B/LINEAR_FLOAT/small-rgba.png",
+                "輸出alpha": "../research/experiments/R017/processed/original-B/LINEAR_FLOAT/final-alpha.png",
+                "差異mask": "../research/experiments/R017/processed/original-B/LINEAR_FLOAT/diff-mask.png",
+                "實際色盤": "../research/experiments/R017/processed/original-B/LINEAR_FLOAT/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "repeat-01-SRGB_FLOAT",
+          "label": "R009重產1來源（BOX被否決）｜PILLOW_BRIDGE → SRGB_FLOAT",
+          "panels": [
+            {
+              "path": "../research/experiments/R017/processed/repeat-01/PILLOW_BRIDGE/final.png",
+              "sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+              "title": "比較圖1｜PILLOW_BRIDGE｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。 此對照是Pillow與float數值實作差異，不能算色彩空間效果。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R017/statistics.json",
+                "本輪契約": "../research/experiments/R017/contract.json",
+                "共享檢查原始結果": "../research/experiments/R017/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R017/processed/repeat-01/PILLOW_BRIDGE/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R017/processed/repeat-01/PILLOW_BRIDGE/small-rgba.png",
+                "輸出alpha": "../research/experiments/R017/processed/repeat-01/PILLOW_BRIDGE/final-alpha.png",
+                "差異mask": "../research/experiments/R017/processed/repeat-01/PILLOW_BRIDGE/diff-mask.png",
+                "實際色盤": "../research/experiments/R017/processed/repeat-01/PILLOW_BRIDGE/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R017/processed/repeat-01/SRGB_FLOAT/final.png",
+              "sha256": "dfa0af7be5bc8be0e89466c0dde489223d6480f3ec41266907f2d1177666a3a1",
+              "title": "比較圖2｜SRGB_FLOAT｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。 此對照是Pillow與float數值實作差異，不能算色彩空間效果。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R017/statistics.json",
+                "本輪契約": "../research/experiments/R017/contract.json",
+                "共享檢查原始結果": "../research/experiments/R017/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R017/processed/repeat-01/SRGB_FLOAT/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R017/processed/repeat-01/SRGB_FLOAT/small-rgba.png",
+                "輸出alpha": "../research/experiments/R017/processed/repeat-01/SRGB_FLOAT/final-alpha.png",
+                "差異mask": "../research/experiments/R017/processed/repeat-01/SRGB_FLOAT/diff-mask.png",
+                "實際色盤": "../research/experiments/R017/processed/repeat-01/SRGB_FLOAT/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "repeat-01-LINEAR_FLOAT",
+          "label": "R009重產1來源（BOX被否決）｜SRGB_FLOAT → LINEAR_FLOAT",
+          "panels": [
+            {
+              "path": "../research/experiments/R017/processed/repeat-01/SRGB_FLOAT/final.png",
+              "sha256": "dfa0af7be5bc8be0e89466c0dde489223d6480f3ec41266907f2d1177666a3a1",
+              "title": "比較圖1｜SRGB_FLOAT｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。 此對照隔離相同float程式的色彩空間。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R017/statistics.json",
+                "本輪契約": "../research/experiments/R017/contract.json",
+                "共享檢查原始結果": "../research/experiments/R017/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R017/processed/repeat-01/SRGB_FLOAT/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R017/processed/repeat-01/SRGB_FLOAT/small-rgba.png",
+                "輸出alpha": "../research/experiments/R017/processed/repeat-01/SRGB_FLOAT/final-alpha.png",
+                "差異mask": "../research/experiments/R017/processed/repeat-01/SRGB_FLOAT/diff-mask.png",
+                "實際色盤": "../research/experiments/R017/processed/repeat-01/SRGB_FLOAT/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R017/processed/repeat-01/LINEAR_FLOAT/final.png",
+              "sha256": "929adb9bd959a50989f6786866850ac8f95e5ea4655f899dc9a961c212417268",
+              "title": "比較圖2｜LINEAR_FLOAT｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。 此對照隔離相同float程式的色彩空間。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R017/statistics.json",
+                "本輪契約": "../research/experiments/R017/contract.json",
+                "共享檢查原始結果": "../research/experiments/R017/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R017/processed/repeat-01/LINEAR_FLOAT/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R017/processed/repeat-01/LINEAR_FLOAT/small-rgba.png",
+                "輸出alpha": "../research/experiments/R017/processed/repeat-01/LINEAR_FLOAT/final-alpha.png",
+                "差異mask": "../research/experiments/R017/processed/repeat-01/LINEAR_FLOAT/diff-mask.png",
+                "實際色盤": "../research/experiments/R017/processed/repeat-01/LINEAR_FLOAT/palette.json"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "比較圖1／2的身份不隨上下或左右排版改變；每項回饋綁精確路徑與SHA。",
+        "程式檢查、像素差異與AI描述都不表示美術較好，所有本輪新圖待作者驗收。",
+        "0次產圖；保存9張final，其中3張歷史重播、6張新後製候選。",
+        "原圖未改、幾何不重排；三個來源內容不同，不把跨來源差異當同因素效果。"
+      ],
+      "links": {
+        "接入來源與逐圖SHA": "../research/experiments/R017/viewer-integration.json",
+        "本輪契約": "../research/experiments/R017/contract.json",
+        "本輪統計與耗時": "../research/experiments/R017/statistics.json",
+        "共享檢查原始結果": "../research/experiments/R017/checks/shared-qc.json",
+        "本階段七輪盤點": "../research/plans/FRONT-SWEEP-20261216/RESULTS.md",
+        "完整研究紀錄": "../research/experiments/R017/RESULTS.md",
+        "Astra意見（非作者驗收）": "../research/experiments/R017/reviews/astra-results.json"
+      }
+    },
+    {
+      "id": "R018",
+      "title": "R018｜固定與自適應色盤",
+      "question": "共同色盤和每張圖各選32色有何差異？",
+      "change": "固定 P1 色盤 vs 每圖自適應32色",
+      "fixed": [
+        "相同三個來源，各自幾何固定",
+        "固定128²畫布／名義錨點",
+        "只有指定後製因素改變",
+        "0產圖／0局部重畫"
+      ],
+      "flow": [
+        "固定BOX／alpha128",
+        "共同P1／每圖32色",
+        "保存實際色票",
+        "RGB差異與警示"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R018/processed/preferred-B02/P1_FIXED/final.png",
+          "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+          "title": "比較圖1｜P1_FIXED｜B02來源（BOX僅較偏好）",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+          "links": {
+            "本輪統計與耗時": "../research/experiments/R018/statistics.json",
+            "本輪契約": "../research/experiments/R018/contract.json",
+            "共享檢查原始結果": "../research/experiments/R018/checks/shared-qc.json",
+            "此圖配方與收據": "../research/experiments/R018/processed/preferred-B02/P1_FIXED/receipt.json",
+            "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+            "縮格RGBA": "../research/experiments/R018/processed/preferred-B02/P1_FIXED/small-rgba.png",
+            "輸出alpha": "../research/experiments/R018/processed/preferred-B02/P1_FIXED/final-alpha.png",
+            "差異mask": "../research/experiments/R018/processed/preferred-B02/P1_FIXED/diff-mask.png",
+            "實際色盤": "../research/experiments/R018/processed/preferred-B02/P1_FIXED/palette.json"
+          }
+        },
+        {
+          "path": "../research/experiments/R018/processed/preferred-B02/ADAPTIVE32/final.png",
+          "sha256": "d6d172ce454d38acf9bc7ee4bd40300d7b479f109d634ed029b096197e8228c8",
+          "title": "比較圖2｜ADAPTIVE32｜B02來源（BOX僅較偏好）",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+          "links": {
+            "本輪統計與耗時": "../research/experiments/R018/statistics.json",
+            "本輪契約": "../research/experiments/R018/contract.json",
+            "共享檢查原始結果": "../research/experiments/R018/checks/shared-qc.json",
+            "此圖配方與收據": "../research/experiments/R018/processed/preferred-B02/ADAPTIVE32/receipt.json",
+            "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+            "縮格RGBA": "../research/experiments/R018/processed/preferred-B02/ADAPTIVE32/small-rgba.png",
+            "輸出alpha": "../research/experiments/R018/processed/preferred-B02/ADAPTIVE32/final-alpha.png",
+            "差異mask": "../research/experiments/R018/processed/preferred-B02/ADAPTIVE32/diff-mask.png",
+            "實際色盤": "../research/experiments/R018/processed/preferred-B02/ADAPTIVE32/palette.json"
+          }
+        }
+      ],
+      "summary": "本輪對照已完成，請按來源選擇比較；新圖作者尚未驗收。",
+      "status": "PENDING",
+      "group": "research",
+      "choices": [
+        {
+          "id": "preferred-B02-ADAPTIVE32",
+          "label": "B02來源（BOX僅較偏好）｜P1_FIXED → ADAPTIVE32",
+          "panels": [
+            {
+              "path": "../research/experiments/R018/processed/preferred-B02/P1_FIXED/final.png",
+              "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+              "title": "比較圖1｜P1_FIXED｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R018/statistics.json",
+                "本輪契約": "../research/experiments/R018/contract.json",
+                "共享檢查原始結果": "../research/experiments/R018/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R018/processed/preferred-B02/P1_FIXED/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R018/processed/preferred-B02/P1_FIXED/small-rgba.png",
+                "輸出alpha": "../research/experiments/R018/processed/preferred-B02/P1_FIXED/final-alpha.png",
+                "差異mask": "../research/experiments/R018/processed/preferred-B02/P1_FIXED/diff-mask.png",
+                "實際色盤": "../research/experiments/R018/processed/preferred-B02/P1_FIXED/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R018/processed/preferred-B02/ADAPTIVE32/final.png",
+              "sha256": "d6d172ce454d38acf9bc7ee4bd40300d7b479f109d634ed029b096197e8228c8",
+              "title": "比較圖2｜ADAPTIVE32｜B02來源（BOX僅較偏好）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R018/statistics.json",
+                "本輪契約": "../research/experiments/R018/contract.json",
+                "共享檢查原始結果": "../research/experiments/R018/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R018/processed/preferred-B02/ADAPTIVE32/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "縮格RGBA": "../research/experiments/R018/processed/preferred-B02/ADAPTIVE32/small-rgba.png",
+                "輸出alpha": "../research/experiments/R018/processed/preferred-B02/ADAPTIVE32/final-alpha.png",
+                "差異mask": "../research/experiments/R018/processed/preferred-B02/ADAPTIVE32/diff-mask.png",
+                "實際色盤": "../research/experiments/R018/processed/preferred-B02/ADAPTIVE32/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "original-B-ADAPTIVE32",
+          "label": "原已接受B來源｜P1_FIXED → ADAPTIVE32",
+          "panels": [
+            {
+              "path": "../research/experiments/R018/processed/original-B/P1_FIXED/final.png",
+              "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+              "title": "比較圖1｜P1_FIXED｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R018/statistics.json",
+                "本輪契約": "../research/experiments/R018/contract.json",
+                "共享檢查原始結果": "../research/experiments/R018/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R018/processed/original-B/P1_FIXED/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R018/processed/original-B/P1_FIXED/small-rgba.png",
+                "輸出alpha": "../research/experiments/R018/processed/original-B/P1_FIXED/final-alpha.png",
+                "差異mask": "../research/experiments/R018/processed/original-B/P1_FIXED/diff-mask.png",
+                "實際色盤": "../research/experiments/R018/processed/original-B/P1_FIXED/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R018/processed/original-B/ADAPTIVE32/final.png",
+              "sha256": "0f8ba4627b96ddcb76b8c5cb50599cb181653a88a7717b5f0a4f486e9acf0073",
+              "title": "比較圖2｜ADAPTIVE32｜原已接受B來源",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R018/statistics.json",
+                "本輪契約": "../research/experiments/R018/contract.json",
+                "共享檢查原始結果": "../research/experiments/R018/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R018/processed/original-B/ADAPTIVE32/receipt.json",
+                "來源原圖": "../research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+                "縮格RGBA": "../research/experiments/R018/processed/original-B/ADAPTIVE32/small-rgba.png",
+                "輸出alpha": "../research/experiments/R018/processed/original-B/ADAPTIVE32/final-alpha.png",
+                "差異mask": "../research/experiments/R018/processed/original-B/ADAPTIVE32/diff-mask.png",
+                "實際色盤": "../research/experiments/R018/processed/original-B/ADAPTIVE32/palette.json"
+              }
+            }
+          ]
+        },
+        {
+          "id": "repeat-01-ADAPTIVE32",
+          "label": "R009重產1來源（BOX被否決）｜P1_FIXED → ADAPTIVE32",
+          "panels": [
+            {
+              "path": "../research/experiments/R018/processed/repeat-01/P1_FIXED/final.png",
+              "sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+              "title": "比較圖1｜P1_FIXED｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R018/statistics.json",
+                "本輪契約": "../research/experiments/R018/contract.json",
+                "共享檢查原始結果": "../research/experiments/R018/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R018/processed/repeat-01/P1_FIXED/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R018/processed/repeat-01/P1_FIXED/small-rgba.png",
+                "輸出alpha": "../research/experiments/R018/processed/repeat-01/P1_FIXED/final-alpha.png",
+                "差異mask": "../research/experiments/R018/processed/repeat-01/P1_FIXED/diff-mask.png",
+                "實際色盤": "../research/experiments/R018/processed/repeat-01/P1_FIXED/palette.json"
+              }
+            },
+            {
+              "path": "../research/experiments/R018/processed/repeat-01/ADAPTIVE32/final.png",
+              "sha256": "d28b90d9ba42d5037cfd8f8cd3fcc56448c2fc296939d2d6501a040e1bd2c6da",
+              "title": "比較圖2｜ADAPTIVE32｜R009重產1來源（BOX被否決）",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪衍生對照／候選，作者尚未驗收；即使重播圖與歷史PNG相同，也不新增接受。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R018/statistics.json",
+                "本輪契約": "../research/experiments/R018/contract.json",
+                "共享檢查原始結果": "../research/experiments/R018/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R018/processed/repeat-01/ADAPTIVE32/receipt.json",
+                "來源原圖": "../research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+                "縮格RGBA": "../research/experiments/R018/processed/repeat-01/ADAPTIVE32/small-rgba.png",
+                "輸出alpha": "../research/experiments/R018/processed/repeat-01/ADAPTIVE32/final-alpha.png",
+                "差異mask": "../research/experiments/R018/processed/repeat-01/ADAPTIVE32/diff-mask.png",
+                "實際色盤": "../research/experiments/R018/processed/repeat-01/ADAPTIVE32/palette.json"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "比較圖1／2的身份不隨上下或左右排版改變；每項回饋綁精確路徑與SHA。",
+        "程式檢查、像素差異與AI描述都不表示美術較好，所有本輪新圖待作者驗收。",
+        "0次產圖；保存6張final，其中3張歷史重播、3張新後製候選。",
+        "原圖未改、幾何不重排；三個來源內容不同，不把跨來源差異當同因素效果。"
+      ],
+      "links": {
+        "接入來源與逐圖SHA": "../research/experiments/R018/viewer-integration.json",
+        "本輪契約": "../research/experiments/R018/contract.json",
+        "本輪統計與耗時": "../research/experiments/R018/statistics.json",
+        "共享檢查原始結果": "../research/experiments/R018/checks/shared-qc.json",
+        "本階段七輪盤點": "../research/plans/FRONT-SWEEP-20261216/RESULTS.md",
+        "完整研究紀錄": "../research/experiments/R018/RESULTS.md",
+        "Astra意見（非作者驗收）": "../research/experiments/R018/reviews/astra-results.json"
+      }
+    },
+    {
+      "id": "R019",
+      "title": "R019｜局部參照上下文",
+      "question": "整體參照加上髮、手、鞋局部板，有幫助嗎？",
+      "change": "同一提示詞，有無同圖原尺寸局部參照板",
+      "fixed": [
+        "同一B02原圖參照",
+        "正面靜態／右手持劍",
+        "原Luna內建產圖／0API",
+        "原圖與BOX分開驗收"
+      ],
+      "flow": [
+        "全圖／全圖加局部板",
+        "同prompt各產2張",
+        "raw與同BOX分開",
+        "逐張作者驗收"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R019/processed/FULL-01/final.png",
+          "sha256": "73ad34283e369c73b1157b6eea9bf760f7558f455c192a327de661262dbb1c97",
+          "title": "比較圖1｜整體參照｜B02原圖參照",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+          "links": {
+            "本輪統計與耗時": "../research/experiments/R019/statistics.json",
+            "本輪契約": "../research/experiments/R019/contract.json",
+            "共享檢查原始結果": "../research/experiments/R019/checks/shared-qc.json",
+            "此圖配方與收據": "../research/experiments/R019/processed/FULL-01/receipt.json",
+            "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+            "模型原圖": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/raw.png",
+            "實際提示詞": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/prompt.txt",
+            "產圖與毫秒耗時": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/gui-result.json",
+            "指定參照1": "../research/experiments/R019/inputs/full.png"
+          }
+        },
+        {
+          "path": "../research/experiments/R019/processed/DETAIL-01/final.png",
+          "sha256": "0e125cc173350dca2eb1fee5ba10b9215565e162d4879156a4d50079dbd039fe",
+          "title": "比較圖2｜整體＋局部參照｜B02原圖參照",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+          "links": {
+            "本輪統計與耗時": "../research/experiments/R019/statistics.json",
+            "本輪契約": "../research/experiments/R019/contract.json",
+            "共享檢查原始結果": "../research/experiments/R019/checks/shared-qc.json",
+            "此圖配方與收據": "../research/experiments/R019/processed/DETAIL-01/receipt.json",
+            "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+            "模型原圖": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B01/raw.png",
+            "實際提示詞": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B01/prompt.txt",
+            "產圖與毫秒耗時": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B01/gui-result.json",
+            "指定參照1": "../research/experiments/R019/inputs/full.png",
+            "指定參照2": "../research/experiments/R019/inputs/details.png"
+          }
+        }
+      ],
+      "summary": "本輪對照已完成，請按來源選擇比較；新圖作者尚未驗收。",
+      "status": "PENDING",
+      "group": "research",
+      "choices": [
+        {
+          "id": "1-BOX",
+          "label": "B02原圖參照｜第1組｜BOX成品",
+          "panels": [
+            {
+              "path": "../research/experiments/R019/processed/FULL-01/final.png",
+              "sha256": "73ad34283e369c73b1157b6eea9bf760f7558f455c192a327de661262dbb1c97",
+              "title": "比較圖1｜整體參照｜B02原圖參照",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R019/statistics.json",
+                "本輪契約": "../research/experiments/R019/contract.json",
+                "共享檢查原始結果": "../research/experiments/R019/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R019/processed/FULL-01/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/raw.png",
+                "實際提示詞": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/gui-result.json",
+                "指定參照1": "../research/experiments/R019/inputs/full.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R019/processed/DETAIL-01/final.png",
+              "sha256": "0e125cc173350dca2eb1fee5ba10b9215565e162d4879156a4d50079dbd039fe",
+              "title": "比較圖2｜整體＋局部參照｜B02原圖參照",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R019/statistics.json",
+                "本輪契約": "../research/experiments/R019/contract.json",
+                "共享檢查原始結果": "../research/experiments/R019/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R019/processed/DETAIL-01/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B01/raw.png",
+                "實際提示詞": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B01/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B01/gui-result.json",
+                "指定參照1": "../research/experiments/R019/inputs/full.png",
+                "指定參照2": "../research/experiments/R019/inputs/details.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "1-raw",
+          "label": "B02原圖參照｜第1組｜模型原圖",
+          "panels": [
+            {
+              "path": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/raw.png",
+              "sha256": "3086114ff8278c497fb01b75b8cda09477b35133ef50b8b3c88fc7c0fb7200c3",
+              "title": "比較圖1｜整體參照｜B02原圖參照",
+              "kind": "raw",
+              "dimensions": [
+                1122,
+                1402
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R019/statistics.json",
+                "本輪契約": "../research/experiments/R019/contract.json",
+                "共享檢查原始結果": "../research/experiments/R019/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R019/processed/FULL-01/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/raw.png",
+                "實際提示詞": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/gui-result.json",
+                "指定參照1": "../research/experiments/R019/inputs/full.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B01/raw.png",
+              "sha256": "9b486e7ac441ef0dc5a696d5062acd64dca6a230b376319ba5d0da8a85f0c528",
+              "title": "比較圖2｜整體＋局部參照｜B02原圖參照",
+              "kind": "raw",
+              "dimensions": [
+                1122,
+                1402
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R019/statistics.json",
+                "本輪契約": "../research/experiments/R019/contract.json",
+                "共享檢查原始結果": "../research/experiments/R019/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R019/processed/DETAIL-01/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B01/raw.png",
+                "實際提示詞": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B01/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B01/gui-result.json",
+                "指定參照1": "../research/experiments/R019/inputs/full.png",
+                "指定參照2": "../research/experiments/R019/inputs/details.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2-BOX",
+          "label": "B02原圖參照｜第2組｜BOX成品",
+          "panels": [
+            {
+              "path": "../research/experiments/R019/processed/FULL-02/final.png",
+              "sha256": "38496d5274e42528851f8f48b01b191bf6a0b76036bb6f84936d46fd3136fedd",
+              "title": "比較圖1｜整體參照｜B02原圖參照",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R019/statistics.json",
+                "本輪契約": "../research/experiments/R019/contract.json",
+                "共享檢查原始結果": "../research/experiments/R019/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R019/processed/FULL-02/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A02/raw.png",
+                "實際提示詞": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A02/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A02/gui-result.json",
+                "指定參照1": "../research/experiments/R019/inputs/full.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R019/processed/DETAIL-02/final.png",
+              "sha256": "bcbe6c9253b3a87cfb5c92317fee8709f71236441b2a24d37a6879bae80edecb",
+              "title": "比較圖2｜整體＋局部參照｜B02原圖參照",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R019/statistics.json",
+                "本輪契約": "../research/experiments/R019/contract.json",
+                "共享檢查原始結果": "../research/experiments/R019/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R019/processed/DETAIL-02/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B02/raw.png",
+                "實際提示詞": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B02/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B02/gui-result.json",
+                "指定參照1": "../research/experiments/R019/inputs/full.png",
+                "指定參照2": "../research/experiments/R019/inputs/details.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2-raw",
+          "label": "B02原圖參照｜第2組｜模型原圖",
+          "panels": [
+            {
+              "path": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A02/raw.png",
+              "sha256": "913dcdffcdf4159849a094701ae34dc938049cd7a2f95897708a8d5c212e4315",
+              "title": "比較圖1｜整體參照｜B02原圖參照",
+              "kind": "raw",
+              "dimensions": [
+                1122,
+                1402
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R019/statistics.json",
+                "本輪契約": "../research/experiments/R019/contract.json",
+                "共享檢查原始結果": "../research/experiments/R019/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R019/processed/FULL-02/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A02/raw.png",
+                "實際提示詞": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A02/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A02/gui-result.json",
+                "指定參照1": "../research/experiments/R019/inputs/full.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B02/raw.png",
+              "sha256": "731ff68d0154de6c871de7c29ccac186a044b32c99fdc7ef99aa76f7f792c88c",
+              "title": "比較圖2｜整體＋局部參照｜B02原圖參照",
+              "kind": "raw",
+              "dimensions": [
+                1122,
+                1402
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R019/statistics.json",
+                "本輪契約": "../research/experiments/R019/contract.json",
+                "共享檢查原始結果": "../research/experiments/R019/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R019/processed/DETAIL-02/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B02/raw.png",
+                "實際提示詞": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B02/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R019/attempts/PIXEL-R019-DETAIL-B02/gui-result.json",
+                "指定參照1": "../research/experiments/R019/inputs/full.png",
+                "指定參照2": "../research/experiments/R019/inputs/details.png"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "比較圖1／2的身份不隨上下或左右排版改變；每項回饋綁精確路徑與SHA。",
+        "程式檢查、像素差異與AI描述都不表示美術較好，所有本輪新圖待作者驗收。",
+        "本輪新產圖4次，借用控制0張；各組n=2，模型／seed未知。",
+        "原生尺寸只看模型raw本身，BOX成品為128²不能補算原生成功。"
+      ],
+      "links": {
+        "接入來源與逐圖SHA": "../research/experiments/R019/viewer-integration.json",
+        "本輪契約": "../research/experiments/R019/contract.json",
+        "本輪統計與耗時": "../research/experiments/R019/statistics.json",
+        "共享檢查原始結果": "../research/experiments/R019/checks/shared-qc.json",
+        "本階段七輪盤點": "../research/plans/FRONT-SWEEP-20261216/RESULTS.md",
+        "完整研究紀錄": "../research/experiments/R019/RESULTS.md",
+        "Astra意見（非作者驗收）": "../research/experiments/R019/reviews/astra-results.json"
+      }
+    },
+    {
+      "id": "R020",
+      "title": "R020｜原生128×128要求",
+      "question": "明確要求128×128，原圖真的符合嗎？",
+      "change": "最後一句改成精確原生尺寸；控制沿用R019",
+      "fixed": [
+        "同一B02原圖參照",
+        "正面靜態／右手持劍",
+        "原Luna內建產圖／0API",
+        "原圖與BOX分開驗收"
+      ],
+      "flow": [
+        "重用R019控制2張",
+        "只改尺寸句新產2次",
+        "依raw尺寸判斷",
+        "BOX不能補算原生"
+      ],
+      "panels": [
+        {
+          "path": "../research/experiments/R020/processed/CONTROL-A01/final.png",
+          "sha256": "73ad34283e369c73b1157b6eea9bf760f7558f455c192a327de661262dbb1c97",
+          "title": "比較圖1｜沿用R019邏輯格控制｜B02原圖參照",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+          "links": {
+            "本輪統計與耗時": "../research/experiments/R020/statistics.json",
+            "本輪契約": "../research/experiments/R020/contract.json",
+            "共享檢查原始結果": "../research/experiments/R020/checks/shared-qc.json",
+            "此圖配方與收據": "../research/experiments/R020/processed/CONTROL-A01/receipt.json",
+            "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+            "模型原圖": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/raw.png",
+            "實際提示詞": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/prompt.txt",
+            "產圖與毫秒耗時": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/gui-result.json",
+            "指定參照1": "../research/experiments/R019/inputs/full.png"
+          }
+        },
+        {
+          "path": "../research/experiments/R020/processed/NATIVE-01/final.png",
+          "sha256": "d1dd71713f1dc255cba6af69b5cffad709160c6a58de12f81ed07f5a0ef09ec5",
+          "title": "比較圖2｜明確要求原生128×128｜B02原圖參照",
+          "kind": "native",
+          "dimensions": [
+            128,
+            128
+          ],
+          "owner_status": "NOT_REVIEWED",
+          "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+          "links": {
+            "本輪統計與耗時": "../research/experiments/R020/statistics.json",
+            "本輪契約": "../research/experiments/R020/contract.json",
+            "共享檢查原始結果": "../research/experiments/R020/checks/shared-qc.json",
+            "此圖配方與收據": "../research/experiments/R020/processed/NATIVE-01/receipt.json",
+            "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+            "模型原圖": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/raw.png",
+            "實際提示詞": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/prompt.txt",
+            "產圖與毫秒耗時": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/gui-result.json",
+            "指定參照1": "../research/experiments/R020/inputs/full.png"
+          }
+        }
+      ],
+      "summary": "本輪對照已完成，請按來源選擇比較；新圖作者尚未驗收。",
+      "status": "PENDING",
+      "group": "research",
+      "choices": [
+        {
+          "id": "1-BOX",
+          "label": "B02原圖參照｜第1組｜BOX成品",
+          "panels": [
+            {
+              "path": "../research/experiments/R020/processed/CONTROL-A01/final.png",
+              "sha256": "73ad34283e369c73b1157b6eea9bf760f7558f455c192a327de661262dbb1c97",
+              "title": "比較圖1｜沿用R019邏輯格控制｜B02原圖參照",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R020/statistics.json",
+                "本輪契約": "../research/experiments/R020/contract.json",
+                "共享檢查原始結果": "../research/experiments/R020/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R020/processed/CONTROL-A01/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/raw.png",
+                "實際提示詞": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/gui-result.json",
+                "指定參照1": "../research/experiments/R019/inputs/full.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R020/processed/NATIVE-01/final.png",
+              "sha256": "d1dd71713f1dc255cba6af69b5cffad709160c6a58de12f81ed07f5a0ef09ec5",
+              "title": "比較圖2｜明確要求原生128×128｜B02原圖參照",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R020/statistics.json",
+                "本輪契約": "../research/experiments/R020/contract.json",
+                "共享檢查原始結果": "../research/experiments/R020/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R020/processed/NATIVE-01/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/raw.png",
+                "實際提示詞": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/gui-result.json",
+                "指定參照1": "../research/experiments/R020/inputs/full.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "1-raw",
+          "label": "B02原圖參照｜第1組｜模型原圖",
+          "panels": [
+            {
+              "path": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/raw.png",
+              "sha256": "3086114ff8278c497fb01b75b8cda09477b35133ef50b8b3c88fc7c0fb7200c3",
+              "title": "比較圖1｜沿用R019邏輯格控制｜B02原圖參照",
+              "kind": "raw",
+              "dimensions": [
+                1122,
+                1402
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R020/statistics.json",
+                "本輪契約": "../research/experiments/R020/contract.json",
+                "共享檢查原始結果": "../research/experiments/R020/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R020/processed/CONTROL-A01/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/raw.png",
+                "實際提示詞": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A01/gui-result.json",
+                "指定參照1": "../research/experiments/R019/inputs/full.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/raw.png",
+              "sha256": "0bac9e5a4066bcb940e35ad02676aee5b9f848633deb081a615f752919c8db61",
+              "title": "比較圖2｜明確要求原生128×128｜B02原圖參照",
+              "kind": "raw",
+              "dimensions": [
+                1254,
+                1254
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R020/statistics.json",
+                "本輪契約": "../research/experiments/R020/contract.json",
+                "共享檢查原始結果": "../research/experiments/R020/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R020/processed/NATIVE-01/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/raw.png",
+                "實際提示詞": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/gui-result.json",
+                "指定參照1": "../research/experiments/R020/inputs/full.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2-BOX",
+          "label": "B02原圖參照｜第2組｜BOX成品",
+          "panels": [
+            {
+              "path": "../research/experiments/R020/processed/CONTROL-A02/final.png",
+              "sha256": "38496d5274e42528851f8f48b01b191bf6a0b76036bb6f84936d46fd3136fedd",
+              "title": "比較圖1｜沿用R019邏輯格控制｜B02原圖參照",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R020/statistics.json",
+                "本輪契約": "../research/experiments/R020/contract.json",
+                "共享檢查原始結果": "../research/experiments/R020/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R020/processed/CONTROL-A02/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A02/raw.png",
+                "實際提示詞": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A02/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A02/gui-result.json",
+                "指定參照1": "../research/experiments/R019/inputs/full.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R020/processed/NATIVE-02/final.png",
+              "sha256": "5ac44930ad79c029ad547f9e098fd051ae44762f45d1c7724182f38f40da94ab",
+              "title": "比較圖2｜明確要求原生128×128｜B02原圖參照",
+              "kind": "native",
+              "dimensions": [
+                128,
+                128
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R020/statistics.json",
+                "本輪契約": "../research/experiments/R020/contract.json",
+                "共享檢查原始結果": "../research/experiments/R020/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R020/processed/NATIVE-02/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/raw.png",
+                "實際提示詞": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/gui-result.json",
+                "指定參照1": "../research/experiments/R020/inputs/full.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2-raw",
+          "label": "B02原圖參照｜第2組｜模型原圖",
+          "panels": [
+            {
+              "path": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A02/raw.png",
+              "sha256": "913dcdffcdf4159849a094701ae34dc938049cd7a2f95897708a8d5c212e4315",
+              "title": "比較圖1｜沿用R019邏輯格控制｜B02原圖參照",
+              "kind": "raw",
+              "dimensions": [
+                1122,
+                1402
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R020/statistics.json",
+                "本輪契約": "../research/experiments/R020/contract.json",
+                "共享檢查原始結果": "../research/experiments/R020/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R020/processed/CONTROL-A02/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A02/raw.png",
+                "實際提示詞": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A02/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R019/attempts/PIXEL-R019-FULL-A02/gui-result.json",
+                "指定參照1": "../research/experiments/R019/inputs/full.png"
+              }
+            },
+            {
+              "path": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/raw.png",
+              "sha256": "cbe1efe606c6b113449e3ffb51c88a3a75f7a267a73e1ebde3ad49171c199a94",
+              "title": "比較圖2｜明確要求原生128×128｜B02原圖參照",
+              "kind": "raw",
+              "dimensions": [
+                1254,
+                1254
+              ],
+              "owner_status": "NOT_REVIEWED",
+              "note": "本輪原圖／BOX均作者尚未驗收；使用B02作參照不繼承它的BOX偏好。",
+              "links": {
+                "本輪統計與耗時": "../research/experiments/R020/statistics.json",
+                "本輪契約": "../research/experiments/R020/contract.json",
+                "共享檢查原始結果": "../research/experiments/R020/checks/shared-qc.json",
+                "此圖配方與收據": "../research/experiments/R020/processed/NATIVE-02/receipt.json",
+                "來源原圖": "../research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+                "模型原圖": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/raw.png",
+                "實際提示詞": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/prompt.txt",
+                "產圖與毫秒耗時": "../research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/gui-result.json",
+                "指定參照1": "../research/experiments/R020/inputs/full.png"
+              }
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "比較圖1／2的身份不隨上下或左右排版改變；每項回饋綁精確路徑與SHA。",
+        "程式檢查、像素差異與AI描述都不表示美術較好，所有本輪新圖待作者驗收。",
+        "本輪新產圖2次，借用控制2張；各組n=2，模型／seed未知。",
+        "原生尺寸只看模型raw本身，BOX成品為128²不能補算原生成功。"
+      ],
+      "links": {
+        "接入來源與逐圖SHA": "../research/experiments/R020/viewer-integration.json",
+        "本輪契約": "../research/experiments/R020/contract.json",
+        "本輪統計與耗時": "../research/experiments/R020/statistics.json",
+        "共享檢查原始結果": "../research/experiments/R020/checks/shared-qc.json",
+        "本階段七輪盤點": "../research/plans/FRONT-SWEEP-20261216/RESULTS.md",
+        "完整研究紀錄": "../research/experiments/R020/RESULTS.md",
+        "Astra意見（非作者驗收）": "../research/experiments/R020/reviews/astra-results.json"
+      }
+    },
+    {
       "id": "R010",
       "title": "R010｜頭髮、鞋子與手從哪裡變了？",
       "question": "原圖造型差異，還是縮格後的細節流失？",

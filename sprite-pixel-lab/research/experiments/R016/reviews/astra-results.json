@@ -1,0 +1,99 @@
+{
+  "round": "R016",
+  "reviewer": "Astra",
+  "status": "VISUAL_REVIEW_RECORDED",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "scope": "本輪所有新衍生圖；作者尚未驗收。父圖與歷史 BOX 的舊判定見 inputs。"
+  },
+  "comparison": "同一 P1 色盤、BOX 與 alpha 門檻，比較只在縮後對色，以及縮前、縮後各對色一次。",
+  "visible": [
+    "白髮的陰影分塊、肩甲高光和深色袖口附近有細小色階改變。兩版的鞋尖、劍尖及手腕輪廓重合，在 1× 仍容易先認出同一件外套和持劍站姿。",
+    "三來源可見 alpha 範圍均相同，異色點依序為 587、713、590。repeat-01 的手掌與劍柄在兩種方案都只有幾個色塊，新增一次對色未提供可辨的指掌結構。"
+  ],
+  "next": "讓作者對相同來源選擇髮絲陰影及衣袖層次的表現，保留父圖既有評價。",
+  "review_method": "已檢視三個來源各自的深、淺底對照板和 128×128 原尺寸呈現。板上 4× 人物完整，略去的是畫布底部 7 個空白原生列。讀回既有輸入、工具、輸出 SHA、各模式 stdout／exit 與 root 標準測試收據；覆核者未重跑處理器、共享 checker 或測試。",
+  "unknown": [
+    "手指如何環住握柄、拇指接觸、空手掌朝向及腳底承重無法由這些正面靜格確認。",
+    "三個來源各一張；對照限同來源。固定框內畫素差沒有部位語意標註，無法推算接受率、動畫連續性或可推廣的最佳方案。"
+  ],
+  "flag_disposition": {
+    "reported_flags": 0,
+    "interpretation": "四個模式均未回報警示；美術判讀仍依實圖。"
+  },
+  "evidence_sha256": {
+    "sprite-pixel-lab/research/experiments/R016/contract.json": "f5ab2674155bac3b324e3294e4aba6dedfdb7df116d809a63fb8bb92575b9936",
+    "sprite-pixel-lab/research/experiments/R016/inputs.json": "136a949d3d498be2188bff117e1e8b8d2053d10df74330d6f33081967e011c87",
+    "sprite-pixel-lab/research/experiments/R016/tool.py.snapshot": "4945da9b4d8837cffc3e14a2dba5e89d82d9657c031e8a1b8f0ca342399f6aaf",
+    "sprite-pixel-lab/research/experiments/R016/statistics.json": "18b924cd8fb474f81b4e615c0f928b2ec3228984b27f5c55b2c9ab6b883de52f",
+    "sprite-pixel-lab/research/experiments/R016/HANDOFF.md": "1621492ce6bd99fd97317768ae5f9ad1580828499a6ab3d116bb345fb87705ac",
+    "sprite-pixel-lab/research/experiments/R016/WORKFLOW.md": "b4c42d2fc13a1e011f4783348951abeceba524a49ae2d762c9e4d10a3c2a6bc3",
+    "sprite-pixel-lab/research/experiments/R016/RESULTS.md": "78e90b27c7f199e1ea09b6a824bdb95bb44519f48891439b8c465ad9166001e4",
+    "sprite-pixel-lab/research/experiments/R016/checks/baseline-gate.json": "d2ea93eac09a8ab8585df510c68d982d6422fef4369eab0f63d66dde5f3090fa",
+    "sprite-pixel-lab/research/experiments/R016/checks/final-readback.json": "837a26a0c1ccd861a9980d48d9b162f4fa6e3d8441357549fc7b17f06acaf0b4",
+    "sprite-pixel-lab/research/experiments/R016/checks/local-unittest.json": "4f2f0d91647dfe607b36be4b99eeb75a6a68bb15c39cffd3dbbc77a40b4c3649",
+    "sprite-pixel-lab/research/experiments/R016/checks/retention-readback.json": "049675906b8b881196531b0df6a48cda4c7a3c596cf52c34b43b11d51f4cbd2c",
+    "sprite-pixel-lab/research/experiments/R016/checks/shared-qc.json": "cf31a69a14b549d952547b806d8a9b4d47ef2fbe3a3ae2ef740096c3f3b5429f",
+    "sprite-pixel-lab/research/experiments/R016/boards/original-B-dark.png": "68b38aa2dd135dadf867e37223ac679c31cf8193d3a553a69c71e2cb87cbc858",
+    "sprite-pixel-lab/research/experiments/R016/boards/original-B-light.png": "0ec02ec09c3ed345d3997ff519f504dad067c1893fe980cdd2e96d3dcaeb3dca",
+    "sprite-pixel-lab/research/experiments/R016/boards/preferred-B02-dark.png": "ad1409d9ba5cdf2e8265d089526cca49047df04494479f08d449db0b67dda970",
+    "sprite-pixel-lab/research/experiments/R016/boards/preferred-B02-light.png": "691fbe7c07c1bd62f5482d93ed7947af6d940e1e526117ce33a7657e32d866d4",
+    "sprite-pixel-lab/research/experiments/R016/boards/repeat-01-dark.png": "55d5a3454eeb2f2c876f50b159f5953e001c05862726e21cf4874af7e677bceb",
+    "sprite-pixel-lab/research/experiments/R016/boards/repeat-01-light.png": "989d857919e5fa8a80bef19e3124b8c7fd80d117ea280026e084be31124627c2",
+    "sprite-pixel-lab/research/plans/FRONT-SWEEP-20261216/checks/root-postprocess-tests.json": "1a37a7ac9c17d4d501075795adfc517a02cf5718d232e2ddbd846291be16fef5"
+  },
+  "inputs": [
+    {
+      "id": "original-B",
+      "raw_path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+      "raw_sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+      "baseline_path": "sprite-pixel-lab/research/experiments/R006/BOX/final.png",
+      "baseline_sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+      "raw_owner_status": "ACCEPTED",
+      "baseline_owner_status": "ACCEPTED"
+    },
+    {
+      "id": "repeat-01",
+      "raw_path": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+      "raw_sha256": "00b8fbdce03afc8ad9dc10c918776c3865d8a22acfa452b8239b5c3b48c16b91",
+      "baseline_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+      "baseline_sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+      "raw_owner_status": "NOT_REVIEWED",
+      "baseline_owner_status": "REJECTED_HAIR_SHOES_HANDS"
+    },
+    {
+      "id": "preferred-B02",
+      "raw_path": "sprite-pixel-lab/research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+      "raw_sha256": "7a616cb0c05ebdd276fab7a3c6a3d9e561ef207d83458eaaa7ffb755effeac72",
+      "baseline_path": "sprite-pixel-lab/research/experiments/R013/processed/ACCEPTED-B02/final.png",
+      "baseline_sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+      "raw_owner_status": "NOT_REVIEWED",
+      "baseline_owner_status": "RELATIVE_PREFERENCE_NOT_ACCEPTED"
+    }
+  ],
+  "final_sha256": {
+    "sprite-pixel-lab/research/experiments/R016/processed/original-B/POST_ONLY/final.png": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+    "sprite-pixel-lab/research/experiments/R016/processed/original-B/PRE_AND_POST/final.png": "c91f1abc0d777d3e13b73b963303898ddb7ceb690dc2a1cb6225669a6d56cce8",
+    "sprite-pixel-lab/research/experiments/R016/processed/repeat-01/POST_ONLY/final.png": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+    "sprite-pixel-lab/research/experiments/R016/processed/repeat-01/PRE_AND_POST/final.png": "f42a1f10f5de554ffe0e7821c9a659b55ee579a5e352a5abe96f13253dd84e0e",
+    "sprite-pixel-lab/research/experiments/R016/processed/preferred-B02/POST_ONLY/final.png": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+    "sprite-pixel-lab/research/experiments/R016/processed/preferred-B02/PRE_AND_POST/final.png": "4f1462625f1c2b3f6966e0b5f0022d06dbd6c10ddf12a1b84a2009eaeacac2f8"
+  },
+  "scope": {
+    "source_cases_denominator": 3,
+    "historical_replay_outputs": 3,
+    "new_postprocess_candidate_outputs": 3,
+    "total_final_outputs": 6,
+    "new_image_calls": 0,
+    "shared_checker_invocations": 4,
+    "shared_file_mode_inspections": 24,
+    "shared_checker_flagged_invocations": 0,
+    "shared_checker_error_invocations": 0
+  },
+  "mode_exit": {
+    "edge-clip": 0,
+    "stray-fragment": 0,
+    "matte-residue": 0,
+    "edge-fringe": 0
+  }
+}

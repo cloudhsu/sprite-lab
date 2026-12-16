@@ -1,0 +1,562 @@
+{
+  "id": "PIXEL-R018-VIEWER-PROPOSAL",
+  "integration_status": "PROPOSAL_ONLY_NO_VIEWER_FILES_CHANGED",
+  "experiment_id": "R018",
+  "title": "固定 P1 與每圖自適應32色",
+  "default_source": "original-B",
+  "default_option": "P1_FIXED",
+  "sources": [
+    {
+      "id": "original-B",
+      "label": "Original accepted B",
+      "raw_sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+      "baseline_sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+      "raw_owner_status": "ACCEPTED",
+      "baseline_owner_status": "ACCEPTED",
+      "raw_path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+      "baseline_path": "sprite-pixel-lab/research/experiments/R006/BOX/final.png",
+      "receipt_path": "sprite-pixel-lab/research/experiments/R006/BOX/receipt.json",
+      "transform": {
+        "source_alpha_bbox": [
+          398,
+          109,
+          815,
+          1169
+        ],
+        "uniform_scale": 0.09433962264150944,
+        "resized_size": [
+          39,
+          100
+        ],
+        "origin_xy": [
+          44,
+          16
+        ],
+        "canvas_size": [
+          128,
+          128
+        ],
+        "nominal_anchor": [
+          64,
+          116
+        ],
+        "nominal_ground": 116,
+        "bbox_alpha_threshold": 128,
+        "body_height": "UNKNOWN; bbox includes weapon"
+      },
+      "options": [
+        {
+          "id": "P1_FIXED",
+          "label": "P1_FIXED",
+          "final_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/P1_FIXED/final.png",
+          "final_sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+          "native_size": [
+            128,
+            128
+          ],
+          "transform": {
+            "source_alpha_bbox": [
+              398,
+              109,
+              815,
+              1169
+            ],
+            "uniform_scale": 0.09433962264150944,
+            "resized_size": [
+              39,
+              100
+            ],
+            "origin_xy": [
+              44,
+              16
+            ],
+            "canvas_size": [
+              128,
+              128
+            ],
+            "nominal_anchor": [
+              64,
+              116
+            ],
+            "nominal_ground": 116,
+            "bbox_alpha_threshold": 128,
+            "body_height": "UNKNOWN; bbox includes weapon"
+          },
+          "receipt_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/P1_FIXED/receipt.json",
+          "recipe_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/P1_FIXED/recipe.json",
+          "check_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/P1_FIXED/mechanical.json",
+          "diff_mask_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/P1_FIXED/diff-mask.png",
+          "raw_intermediate_path": "sprite-pixel-lab/research/experiments/R018/sources/original-B/raw-crop.png",
+          "small_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/P1_FIXED/small-rgba.png",
+          "palette_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/P1_FIXED/palette.json",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+          }
+        },
+        {
+          "id": "ADAPTIVE32",
+          "label": "ADAPTIVE32",
+          "final_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/ADAPTIVE32/final.png",
+          "final_sha256": "0f8ba4627b96ddcb76b8c5cb50599cb181653a88a7717b5f0a4f486e9acf0073",
+          "native_size": [
+            128,
+            128
+          ],
+          "transform": {
+            "source_alpha_bbox": [
+              398,
+              109,
+              815,
+              1169
+            ],
+            "uniform_scale": 0.09433962264150944,
+            "resized_size": [
+              39,
+              100
+            ],
+            "origin_xy": [
+              44,
+              16
+            ],
+            "canvas_size": [
+              128,
+              128
+            ],
+            "nominal_anchor": [
+              64,
+              116
+            ],
+            "nominal_ground": 116,
+            "bbox_alpha_threshold": 128,
+            "body_height": "UNKNOWN; bbox includes weapon"
+          },
+          "receipt_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/ADAPTIVE32/receipt.json",
+          "recipe_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/ADAPTIVE32/recipe.json",
+          "check_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/ADAPTIVE32/mechanical.json",
+          "diff_mask_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/ADAPTIVE32/diff-mask.png",
+          "raw_intermediate_path": "sprite-pixel-lab/research/experiments/R018/sources/original-B/raw-crop.png",
+          "small_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/ADAPTIVE32/small-rgba.png",
+          "palette_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/ADAPTIVE32/palette.json",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+          }
+        }
+      ],
+      "raw": {
+        "path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+        "sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+        "parent_owner_status": "ACCEPTED"
+      },
+      "control": {
+        "path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/P1_FIXED/final.png",
+        "sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+        "owner_review": {
+          "status": "NOT_REVIEWED",
+          "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+        }
+      }
+    },
+    {
+      "id": "repeat-01",
+      "label": "R009 repeat1 rejected BOX case",
+      "raw_sha256": "00b8fbdce03afc8ad9dc10c918776c3865d8a22acfa452b8239b5c3b48c16b91",
+      "baseline_sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+      "raw_owner_status": "NOT_REVIEWED",
+      "baseline_owner_status": "REJECTED_HAIR_SHOES_HANDS",
+      "raw_path": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+      "baseline_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+      "receipt_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/receipt.json",
+      "transform": {
+        "source_alpha_bbox": [
+          403,
+          132,
+          809,
+          1129
+        ],
+        "uniform_scale": 0.10030090270812438,
+        "resized_size": [
+          41,
+          100
+        ],
+        "origin_xy": [
+          43,
+          16
+        ],
+        "canvas_size": [
+          128,
+          128
+        ],
+        "nominal_anchor": [
+          64,
+          116
+        ],
+        "nominal_ground": 116,
+        "bbox_alpha_threshold": 128,
+        "body_height": "UNKNOWN; bbox includes weapon"
+      },
+      "options": [
+        {
+          "id": "P1_FIXED",
+          "label": "P1_FIXED",
+          "final_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/P1_FIXED/final.png",
+          "final_sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+          "native_size": [
+            128,
+            128
+          ],
+          "transform": {
+            "source_alpha_bbox": [
+              403,
+              132,
+              809,
+              1129
+            ],
+            "uniform_scale": 0.10030090270812438,
+            "resized_size": [
+              41,
+              100
+            ],
+            "origin_xy": [
+              43,
+              16
+            ],
+            "canvas_size": [
+              128,
+              128
+            ],
+            "nominal_anchor": [
+              64,
+              116
+            ],
+            "nominal_ground": 116,
+            "bbox_alpha_threshold": 128,
+            "body_height": "UNKNOWN; bbox includes weapon"
+          },
+          "receipt_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/P1_FIXED/receipt.json",
+          "recipe_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/P1_FIXED/recipe.json",
+          "check_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/P1_FIXED/mechanical.json",
+          "diff_mask_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/P1_FIXED/diff-mask.png",
+          "raw_intermediate_path": "sprite-pixel-lab/research/experiments/R018/sources/repeat-01/raw-crop.png",
+          "small_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/P1_FIXED/small-rgba.png",
+          "palette_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/P1_FIXED/palette.json",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+          }
+        },
+        {
+          "id": "ADAPTIVE32",
+          "label": "ADAPTIVE32",
+          "final_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/ADAPTIVE32/final.png",
+          "final_sha256": "d28b90d9ba42d5037cfd8f8cd3fcc56448c2fc296939d2d6501a040e1bd2c6da",
+          "native_size": [
+            128,
+            128
+          ],
+          "transform": {
+            "source_alpha_bbox": [
+              403,
+              132,
+              809,
+              1129
+            ],
+            "uniform_scale": 0.10030090270812438,
+            "resized_size": [
+              41,
+              100
+            ],
+            "origin_xy": [
+              43,
+              16
+            ],
+            "canvas_size": [
+              128,
+              128
+            ],
+            "nominal_anchor": [
+              64,
+              116
+            ],
+            "nominal_ground": 116,
+            "bbox_alpha_threshold": 128,
+            "body_height": "UNKNOWN; bbox includes weapon"
+          },
+          "receipt_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/ADAPTIVE32/receipt.json",
+          "recipe_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/ADAPTIVE32/recipe.json",
+          "check_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/ADAPTIVE32/mechanical.json",
+          "diff_mask_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/ADAPTIVE32/diff-mask.png",
+          "raw_intermediate_path": "sprite-pixel-lab/research/experiments/R018/sources/repeat-01/raw-crop.png",
+          "small_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/ADAPTIVE32/small-rgba.png",
+          "palette_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/ADAPTIVE32/palette.json",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+          }
+        }
+      ],
+      "raw": {
+        "path": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+        "sha256": "00b8fbdce03afc8ad9dc10c918776c3865d8a22acfa452b8239b5c3b48c16b91",
+        "parent_owner_status": "NOT_REVIEWED"
+      },
+      "control": {
+        "path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/P1_FIXED/final.png",
+        "sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+        "owner_review": {
+          "status": "NOT_REVIEWED",
+          "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+        }
+      }
+    },
+    {
+      "id": "preferred-B02",
+      "label": "R013 B02 BOX relative preference only",
+      "raw_sha256": "7a616cb0c05ebdd276fab7a3c6a3d9e561ef207d83458eaaa7ffb755effeac72",
+      "baseline_sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+      "raw_owner_status": "NOT_REVIEWED",
+      "baseline_owner_status": "RELATIVE_PREFERENCE_NOT_ACCEPTED",
+      "raw_path": "sprite-pixel-lab/research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+      "baseline_path": "sprite-pixel-lab/research/experiments/R013/processed/ACCEPTED-B02/final.png",
+      "receipt_path": "sprite-pixel-lab/research/experiments/R013/processed/ACCEPTED-B02/receipt.json",
+      "transform": {
+        "source_alpha_bbox": [
+          315,
+          112,
+          783,
+          1310
+        ],
+        "uniform_scale": 0.08347245409015025,
+        "resized_size": [
+          39,
+          100
+        ],
+        "origin_xy": [
+          44,
+          16
+        ],
+        "canvas_size": [
+          128,
+          128
+        ],
+        "nominal_anchor": [
+          64,
+          116
+        ],
+        "nominal_ground": 116,
+        "bbox_alpha_threshold": 128,
+        "body_height": "UNKNOWN; bbox includes weapon"
+      },
+      "options": [
+        {
+          "id": "P1_FIXED",
+          "label": "P1_FIXED",
+          "final_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/P1_FIXED/final.png",
+          "final_sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+          "native_size": [
+            128,
+            128
+          ],
+          "transform": {
+            "source_alpha_bbox": [
+              315,
+              112,
+              783,
+              1310
+            ],
+            "uniform_scale": 0.08347245409015025,
+            "resized_size": [
+              39,
+              100
+            ],
+            "origin_xy": [
+              44,
+              16
+            ],
+            "canvas_size": [
+              128,
+              128
+            ],
+            "nominal_anchor": [
+              64,
+              116
+            ],
+            "nominal_ground": 116,
+            "bbox_alpha_threshold": 128,
+            "body_height": "UNKNOWN; bbox includes weapon"
+          },
+          "receipt_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/P1_FIXED/receipt.json",
+          "recipe_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/P1_FIXED/recipe.json",
+          "check_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/P1_FIXED/mechanical.json",
+          "diff_mask_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/P1_FIXED/diff-mask.png",
+          "raw_intermediate_path": "sprite-pixel-lab/research/experiments/R018/sources/preferred-B02/raw-crop.png",
+          "small_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/P1_FIXED/small-rgba.png",
+          "palette_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/P1_FIXED/palette.json",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+          }
+        },
+        {
+          "id": "ADAPTIVE32",
+          "label": "ADAPTIVE32",
+          "final_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/ADAPTIVE32/final.png",
+          "final_sha256": "d6d172ce454d38acf9bc7ee4bd40300d7b479f109d634ed029b096197e8228c8",
+          "native_size": [
+            128,
+            128
+          ],
+          "transform": {
+            "source_alpha_bbox": [
+              315,
+              112,
+              783,
+              1310
+            ],
+            "uniform_scale": 0.08347245409015025,
+            "resized_size": [
+              39,
+              100
+            ],
+            "origin_xy": [
+              44,
+              16
+            ],
+            "canvas_size": [
+              128,
+              128
+            ],
+            "nominal_anchor": [
+              64,
+              116
+            ],
+            "nominal_ground": 116,
+            "bbox_alpha_threshold": 128,
+            "body_height": "UNKNOWN; bbox includes weapon"
+          },
+          "receipt_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/ADAPTIVE32/receipt.json",
+          "recipe_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/ADAPTIVE32/recipe.json",
+          "check_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/ADAPTIVE32/mechanical.json",
+          "diff_mask_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/ADAPTIVE32/diff-mask.png",
+          "raw_intermediate_path": "sprite-pixel-lab/research/experiments/R018/sources/preferred-B02/raw-crop.png",
+          "small_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/ADAPTIVE32/small-rgba.png",
+          "palette_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/ADAPTIVE32/palette.json",
+          "owner_review": {
+            "status": "NOT_REVIEWED",
+            "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+          }
+        }
+      ],
+      "raw": {
+        "path": "sprite-pixel-lab/research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+        "sha256": "7a616cb0c05ebdd276fab7a3c6a3d9e561ef207d83458eaaa7ffb755effeac72",
+        "parent_owner_status": "NOT_REVIEWED"
+      },
+      "control": {
+        "path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/P1_FIXED/final.png",
+        "sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+        "owner_review": {
+          "status": "NOT_REVIEWED",
+          "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+        }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "source_id": "original-B",
+      "id": "original-B-ADAPTIVE32",
+      "label": "Original accepted B / ADAPTIVE32",
+      "control_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/P1_FIXED/final.png",
+      "control_sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+      "candidate_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/ADAPTIVE32/final.png",
+      "candidate_sha256": "0f8ba4627b96ddcb76b8c5cb50599cb181653a88a7717b5f0a4f486e9acf0073",
+      "receipt_path": "sprite-pixel-lab/research/experiments/R018/processed/original-B/ADAPTIVE32/receipt.json",
+      "control_option_id": "P1_FIXED",
+      "candidate_option_id": "ADAPTIVE32",
+      "note": "Single declared postprocessing factor; fixed source geometry; new derived images NOT_REVIEWED.",
+      "owner_review": {
+        "status": "NOT_REVIEWED",
+        "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+      }
+    },
+    {
+      "source_id": "repeat-01",
+      "id": "repeat-01-ADAPTIVE32",
+      "label": "R009 repeat1 rejected BOX case / ADAPTIVE32",
+      "control_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/P1_FIXED/final.png",
+      "control_sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+      "candidate_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/ADAPTIVE32/final.png",
+      "candidate_sha256": "d28b90d9ba42d5037cfd8f8cd3fcc56448c2fc296939d2d6501a040e1bd2c6da",
+      "receipt_path": "sprite-pixel-lab/research/experiments/R018/processed/repeat-01/ADAPTIVE32/receipt.json",
+      "control_option_id": "P1_FIXED",
+      "candidate_option_id": "ADAPTIVE32",
+      "note": "Single declared postprocessing factor; fixed source geometry; new derived images NOT_REVIEWED.",
+      "owner_review": {
+        "status": "NOT_REVIEWED",
+        "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+      }
+    },
+    {
+      "source_id": "preferred-B02",
+      "id": "preferred-B02-ADAPTIVE32",
+      "label": "R013 B02 BOX relative preference only / ADAPTIVE32",
+      "control_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/P1_FIXED/final.png",
+      "control_sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+      "candidate_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/ADAPTIVE32/final.png",
+      "candidate_sha256": "d6d172ce454d38acf9bc7ee4bd40300d7b479f109d634ed029b096197e8228c8",
+      "receipt_path": "sprite-pixel-lab/research/experiments/R018/processed/preferred-B02/ADAPTIVE32/receipt.json",
+      "control_option_id": "P1_FIXED",
+      "candidate_option_id": "ADAPTIVE32",
+      "note": "Single declared postprocessing factor; fixed source geometry; new derived images NOT_REVIEWED.",
+      "owner_review": {
+        "status": "NOT_REVIEWED",
+        "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "P1_FIXED",
+      "label": "P1_FIXED",
+      "recipe": {
+        "filter": "BOX",
+        "alpha_threshold": 128,
+        "prequantize_P1": false,
+        "sampling_space": "PILLOW_RGBA",
+        "palette": "P1"
+      },
+      "role": "HISTORICAL_REPLAY"
+    },
+    {
+      "id": "ADAPTIVE32",
+      "label": "ADAPTIVE32",
+      "recipe": {
+        "filter": "BOX",
+        "alpha_threshold": 128,
+        "prequantize_P1": false,
+        "sampling_space": "PILLOW_RGBA",
+        "palette": "MEDIANCUT32"
+      },
+      "role": "NEW_POSTPROCESS_CANDIDATE"
+    }
+  ],
+  "result_path": "sprite-pixel-lab/research/experiments/R018/RESULTS.md",
+  "workflow_path": "sprite-pixel-lab/research/experiments/R018/WORKFLOW.md",
+  "statistics_path": "sprite-pixel-lab/research/experiments/R018/statistics.json",
+  "contract_path": "sprite-pixel-lab/research/experiments/R018/contract.json",
+  "check_path": "sprite-pixel-lab/research/experiments/R018/checks/shared-qc.json",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+  },
+  "board_paths": [
+    "sprite-pixel-lab/research/experiments/R018/boards/original-B-dark.png",
+    "sprite-pixel-lab/research/experiments/R018/boards/original-B-light.png",
+    "sprite-pixel-lab/research/experiments/R018/boards/preferred-B02-dark.png",
+    "sprite-pixel-lab/research/experiments/R018/boards/preferred-B02-light.png",
+    "sprite-pixel-lab/research/experiments/R018/boards/repeat-01-dark.png",
+    "sprite-pixel-lab/research/experiments/R018/boards/repeat-01-light.png"
+  ]
+}

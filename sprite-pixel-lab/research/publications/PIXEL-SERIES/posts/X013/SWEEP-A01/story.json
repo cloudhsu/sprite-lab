@@ -1,0 +1,128 @@
+{
+  "lab_id": "pixel",
+  "post_id": "X013",
+  "number": 13,
+  "theme": "2D 精靈圖研究｜像素化與遊戲內驗證",
+  "folder": "X013_局部參照給得更多_生成就會更準嗎",
+  "title": "局部參照給得更多，生成就會更準嗎？",
+  "sources": [
+    {
+      "path": "sprite-pixel-lab/research/experiments/R019/contract.json",
+      "sha256": "bcd306359a367d813c5ead87c309739f747c057a3b8afd3565d1325a16208d11"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R019/analysis-index.json",
+      "sha256": "6bb6f8b40117268960a4c5508786f12863a6d74ec17e28e4ee47dbf38f959c51"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R019/statistics.json",
+      "sha256": "9fe0ec65357f6a9adce687e0db85f61e521ef55ddccd25b5203ddf691d21dd0e"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R019/RESULTS.md",
+      "sha256": "67be2a4bcbfdefd26715116c4c1a25eb0ddba8b7dc81a55cb16336ecaafa7964"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R019/reviews/astra-results.json",
+      "sha256": "536caecac98fc6cf57f608134beeea02693b27ceebd95d4674c729f09ef86c34"
+    },
+    {
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261216-02/decision.json",
+      "sha256": "77bf653794ea3bd990794dfea41fbd881136d620e1d87c6407e52499762ffc11"
+    },
+    {
+      "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X013/SWEEP-A01/media-provenance.json",
+      "sha256": "44931a6049ee29c9a490ba37e9135afcf72972b92a752d527e67ba7bd0377db9"
+    }
+  ],
+  "style_reference": {
+    "authority": "USER_SELECTED_MUSE_REWRITE",
+    "source": {
+      "path": "sprite-layer-lab/devlogs/L026_持劍手與劍柄軸線要分開檢查/threads-rewrite-20261214.md",
+      "sha256": "76e8868e0c5ea71f8424050fa8f25ac9283c1767f021920f50cccf4bd2ef599d"
+    },
+    "adopted": "Three-part finding, method, limitations; no claim Muse wrote this draft"
+  },
+  "artifact_review_label": "文稿與本輪新圖作者尚未驗收",
+  "facebook": "【2D 精靈圖研究｜像素化與遊戲內驗證-13】\n局部參照給得更多，生成就會更準嗎？\n\n收到「第二組第二張」BOX比較好的回饋後，這輪繼續沿用B02作候選。不過被比較的是BOX成品，B02原圖沒有因此自動獲得接受；這點先分清楚。\n\n這次把B02原圖作為整體身份、像素風格和正面站姿的參照。A組只有全圖，B組再加一張從同圖裁出的局部板：髮臉、握柄的右手、空著的左手、雙靴。四處保留原尺寸像素，沒有補畫或扭轉；它們是給模型看的上下文。\n\n兩組使用逐字相同的提示詞，各產兩張。提示詞都說明額外圖片若出現就是同圖的局部；實際改動只有B組多收到那張板。由原Luna使用imagegen技能的內建工具，4次呼叫，沒有API或影像重試；工具等待合計171.345秒。\n\n四張原圖保留實際大小，再套同一份BOX、P1色盤、透明門檻。四張BOX是後製結果，不多算四次生成；各張還有深淺底與收據，可以先看原圖造型，再看縮圖留下什麼。\n\nAstra的AI覆核認為，加局部板的第一張在髮束、袖口和靴頭較接近B02參照；第二張的臉形與指尖仍有差異。這是描述性觀察，還沒有使用者的新接受，也不足以把局部參照板判成普遍較好的流程。\n\n局部板同時帶入裁切位置、鄰近衣物、背景和標籤，所以即使出現差異，也不能說某一隻手或鞋子單獨造成。每組只有兩張，工具也沒有回傳底層模型名稱與seed，這還不是穩定量產或跨動作驗證。\n\n這輪的新原圖與BOX都還待作者驗收。Astra的描述性覆核、機械檢查與使用者選圖分開留著；接下來先比較同組兩張，再決定額外局部參照是否值得保留。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+  "threads": [
+    "1/3 多給模型看髮型、握柄、空手和鞋子，生成會更準嗎？\n\n這次用同一張B02原圖，A只看全圖，B再看同圖原尺寸局部板；提示詞完全相同，各產兩張，原圖和BOX都留下比較。新圖仍待作者驗收。\n\n【2D 精靈圖研究｜像素化與遊戲內驗證-13】 · 1/3",
+    "2/3 原Luna依imagegen技能用內建工具，4次新呼叫、零影像重試，等待合計171.345秒。這輪沒有走API。\n\n局部板沒有補畫；四張raw各套同BOX／P1色盤。圖卡分清參照、原圖和成品，網頁用比較圖1／2避免上下排版混淆。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+    "3/3 局部板連裁切、背景和標籤一起帶入，這次還不能孤立某個部位的效果；n=2也不代表穩定量產。\n\nB02只有BOX獲得相對偏好。新raw和BOX各自等待作者判斷，先把正面工作流比較清楚。 #像素美術\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab"
+  ],
+  "instagram": "【2D 精靈圖研究｜像素化與遊戲內驗證-13】\n局部參照給得更多，生成就會更準嗎？\n\nA只看全圖，B再看同圖髮臉、雙手和靴子的局部板；同prompt，各產2張。原Luna內建技能4次生成，再套同BOX／P1，沒有API。\n\n本輪新raw／BOX作者尚未驗收，B02的舊BOX也只是較偏好。裁切、背景、標籤一起帶入，n=2不代表量產可靠。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab\n#PixelArt #像素美術 #遊戲開發",
+  "cards": [
+    {
+      "title": "同提示詞，只多一張局部參照",
+      "body": "第1組BOX：圖1只用全圖，圖2增加局部板。各原圖另存；圖中兩張新成品都待作者驗收。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X013/SWEEP-A01/media/BOX-pair-1.png",
+          "sha256": "8b58122d070afa1364bbded032a3a51785c89630c6914b656b6450965d95ba11",
+          "height": 424,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "1 這兩張是參照，不是新成果",
+      "body": "全圖兩組皆用，局部板只有B組收到。髮臉、握柄、空手與靴子是同圖原尺寸裁切；此圖為保比例縮覽。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X013/SWEEP-A01/media/input-context.png",
+          "sha256": "54b0fbe3bb57dcf1c08a3b4f02b69179ee568bb1376205721c0dbdd825bb661e",
+          "height": 424,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "2 第1組：先看原圖造型",
+      "body": "兩張模型raw依實際長寬保比例縮覽，沒有拉成正方形。細節是否改善，與BOX保留多少分開判斷。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X013/SWEEP-A01/media/raw-pair-1.png",
+          "sha256": "9460592f60a3163062703081bd6fbf15245735a3e3d16c49045f05b9838d4c39",
+          "height": 424,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "3 第2組：保留同條件變異",
+      "body": "這是另外兩次獨立呼叫的BOX。每組只有2張，不能由一張看起來不錯就推算生成成功率。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X013/SWEEP-A01/media/BOX-pair-2.png",
+          "sha256": "29de74ceccabc6ab186aed779c49f266cb5e1134552eb0d8728bcb881c118be1",
+          "height": 424,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "4 仍要逐張看臉形與指尖",
+      "body": "Astra的AI描述：局部板第1張的髮束、袖口、靴頭較接近參照，第2張仍有臉形與指尖差異。這不代表作者接受。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X013/SWEEP-A01/media/raw-pair-2.png",
+          "sha256": "22fce072d420a268c675e7caaa632b4a92a3f4e823b1b9b55bd743e5c16bbbe8",
+          "height": 424,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "5 給更多上下文，仍要看真圖",
+      "body": "流程概念圖依實作繪製。背景、標籤、裁切位置都隨局部板加入；作者判斷與AI觀察、程式通過分開。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X013/SWEEP-A01/media/workflow.png",
+          "sha256": "8aca10c5a05422f32cdab74817f0f5c1552b5f968502d77dc5a8d6dc2d885803",
+          "height": 300,
+          "resample": "NEAREST"
+        }
+      ]
+    }
+  ]
+}

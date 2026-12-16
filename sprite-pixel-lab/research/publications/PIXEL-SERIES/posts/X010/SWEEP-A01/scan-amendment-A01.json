@@ -1,0 +1,15 @@
+{
+  "type": "MECHANICAL_SCAN_FALSE_POSITIVE",
+  "stage": "After guarded builder produced7 local draft files",
+  "original_pattern": "[A-Za-z]:[\\\\/]",
+  "matches": [
+    "s:/",
+    "s:/",
+    "s:/",
+    "s:/"
+  ],
+  "cause": "Scheme suffix s:/ in the allowed https:// repository URL matched as a drive letter",
+  "scope": "Only scan regular expression; draft story/TXT/PNG unchanged",
+  "failed_preparer_sha256": "026143fd9291871eaec7363e315ee5753326b0ed89dec9031fb6966fe71254fc",
+  "new_generation_calls": 0
+}

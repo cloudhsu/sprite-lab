@@ -1,0 +1,140 @@
+{
+  "round": "R020",
+  "reviewer": "original Astra",
+  "status": "EXACT_COLLECTION_CONFIRMED_NATIVE_SIZE_CRITERION_NOT_MET",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "scope": "研究中的四張 raw 與各自的 BOX，作者尚未驗收。"
+  },
+  "sample_accounting": {
+    "new_image_calls": 2,
+    "borrowed_R019_FULL_controls": 2,
+    "retries": 0,
+    "new_image_tool_elapsed_ms": 87787,
+    "new_exact_native_size_png": 0,
+    "new_exact_native_size_denominator": 2,
+    "box_dimensions": [
+      128,
+      128
+    ],
+    "box_mechanical_pass": 4,
+    "shared_checker_invocations": 4,
+    "shared_checker_flags": 0,
+    "shared_checker_errors": 0
+  },
+  "custody": {
+    "review": "逐份 claim 核完整 transcript prefix SHA，從 byte cursor 讀至對應 task_complete。逐回合核對唯一已完成的 host image event、逐字 inline 函式、同 cell 結果與 call_id、實際 prompt、透明要求、參照順序及檔案 SHA、savedPath 和 output_hint 唯一完整路徑、生成器原件與收存 PNG 雜湊。兩回合皆由原 Luna 執行。",
+    "turns": [
+      {
+        "job": "PIXEL-R020-NATIVE-B01",
+        "turn": "01a27e08-e093-7a51-bc1a-3549dd50492e",
+        "call_id": "call_49173505651e4f4eb2e0642f69cb8c5b",
+        "host_events": 1,
+        "form": "inline exact source",
+        "elapsed_ms": 45368,
+        "finished_utc": "2026-12-16T08:49:32.348Z",
+        "raw_sha256": "0bac9e5a4066bcb940e35ad02676aee5b9f848633deb081a615f752919c8db61",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      {
+        "job": "PIXEL-R020-NATIVE-B02",
+        "turn": "01a27e0c-2cdd-7760-b68d-b1ff42a2a138",
+        "call_id": "call_bfbff6849b92415bbb7ac91705a5bab7",
+        "host_events": 1,
+        "form": "inline exact source",
+        "elapsed_ms": 42419,
+        "finished_utc": "2026-12-16T08:53:14.547Z",
+        "raw_sha256": "cbe1efe606c6b113449e3ffb51c88a3a75f7a267a73e1ebde3ad49171c199a94",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha": [
+          0,
+          255
+        ]
+      }
+    ],
+    "hold": "本輪 close 及備份收據列於來源索引。"
+  },
+  "observations": [
+    "兩張新 raw 均解碼為 1254×1254 RGBA PNG，alpha 範圍 0–255。兩個預先指定的歷史控制原件均為 1122×1402。此處方形輸出與原生 128×128 是不同條件。",
+    "兩張新圖可見銀白髮、藍眼、灰肩甲、深色外衣及兩隻靴。畫面左側護腕接握拳，下方依次可見柄、護手和下垂的刃；另一側是垂落的空手。第二張的刃端與靴頭輪廓較寬；呈現上的差異不足以判斷哪一張較好。",
+    "四張 BOX 的佩劍側和雙靴分界仍可辨，在原尺寸深淺底上可見握柄與空手縮成小色塊，原圖可見的指間分界與眼部亮點較難區別。"
+  ],
+  "limits": [
+    "像素工藝、隱藏指節的接觸、掌面與實際承重 UNKNOWN。BOX 尺寸由本地後製產生。",
+    "每種條件 2 張，控制圖取自上一輪。工具未提供底層模型或 seed。結果描述這兩次回傳，無法推廣為該工具在任何請求下都不能輸出原生 128×128。"
+  ],
+  "next": "把實際 raw 尺寸和人工造型偏好分欄。原生交付若是必要條件，保留本輪失敗紀錄；作者可獨立評價這幾張作為高解析人物或 BOX 轉換稿的外觀。",
+  "source_sha256": {
+    "sprite-pixel-lab/research/experiments/R020/analysis-index.json": "877be2dc208aced1d6e69e583ff2ab88a4b315ee4e946b712f46284ef4d49527",
+    "sprite-pixel-lab/research/experiments/R020/candidate-v2.json": "caaece1b3d4a52858baa704911429d33154991e53c9b7db13ec1094ddf810701",
+    "sprite-pixel-lab/research/experiments/R020/contract.json": "74346581cd5185bc55b75d43151e51f8e2efa5cdfd676f540b50fa85f0c48e9f",
+    "sprite-pixel-lab/research/experiments/R020/preflight.json": "b8e9fabf7cfb7b21fa9c9175a884b2b150f78440c381c0859beffdb8af203b22",
+    "sprite-pixel-lab/research/experiments/R020/statistics.json": "ee676032062a854888229d3eaa6668da8878f9af215d7422e556def8f5c94f1a",
+    "sprite-pixel-lab/research/experiments/R020/viewer-integration.json": "9d08000857630a89c88d62773aa998a4aec3baa5d499e2c47c65900b4ccf0975",
+    "sprite-pixel-lab/research/experiments/R020/RESULTS.md": "f45555682b7152ae85f888c2676005c5a7a8548c240ca6a25fecee646a0c0658",
+    "sprite-pixel-lab/research/experiments/R020/checks/close.json": "9084c5816551b9300cb4dbff8c85ea3d76f1bae0fa311454749f42f91ca28af1",
+    "sprite-pixel-lab/research/experiments/R020/checks/hold-original.json": "99aae1619e001495ff7d6d204f25042dda88fa82d7124b4a6d4f84f093211ef0",
+    "sprite-pixel-lab/research/experiments/R020/checks/lease.json": "076f3dd04bf171d57cf5f259e760ec164cc62d4a5bd4cf6d9752c242a9fd37ef",
+    "sprite-pixel-lab/research/experiments/R020/checks/processing-baseline.json": "32f8e1b59d1c723c2e094953f137be9ed772aa051130bd4887d35b32f4c24d9c",
+    "sprite-pixel-lab/research/experiments/R020/checks/shared-qc.json": "0b3682bf5f1cb4b8b5fec30563dc3add13d881dc668479889486c03fb725fb5e",
+    "sprite-pixel-lab/research/experiments/R020/inputs/full.png": "7a616cb0c05ebdd276fab7a3c6a3d9e561ef207d83458eaaa7ffb755effeac72",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/actual-call.js.snapshot": "b3aeb6d2f1d8f8421152f73c4c254e2e73c3bd6e6bdfa13942c6d20dbbf3248a",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/direct-call.js": "987c8e33c4b3e39c03834ffa061d94624ede93a7b342ef714f4d47ab8597ceeb",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/dispatch-claim.json": "5b399b32034012f3f44bb06f30e1b5ceec7647e8cb00ada1efc96a1540fcf5b5",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/gui-result.json": "474bb387a9c613b60b969187419e89ce5093441bf02a259b4a12da643497b6d0",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/host-generation-event.json": "4d8091d9f178551b410f6f0cf71ae2f32829e95b173b3257368c84926d015769",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/inputs.json": "0d2101e3586b63c357d48893f4f49a4a41cdd6d28d7650b49a59171d217ca481",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/prompt.txt": "2a675b01902d028bd3411d85d3d25905f34de32db4a3f55b99e12b9686e03fa6",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/raw.png": "0bac9e5a4066bcb940e35ad02676aee5b9f848633deb081a615f752919c8db61",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/tool-packet.json": "fee769f80a1088897d707bf1ab92bbbfcfe814047770032e8685466edb9a08cd",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B01/tool-result.json": "e8844ec8dcebd827b3335ce953a17f53f0a74ca1e5eec6e4a4afec3b68b4ae36",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/actual-call.js.snapshot": "d91b2e072f28fda5eda75c4109384403cbad92c9784e3e3d93b114746ef97e4c",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/direct-call.js": "dd102775d41256f36e7e7e9518c13a55916a5c68b9907e772e131fac941656a8",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/dispatch-claim.json": "66b85db9fafa6d0d970da88f153ae6a17301a4d42eba533d19182a9832dbdbaa",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/gui-result.json": "b6944924490d3d698c69623dbff7901b02a5776c79a89c26c8fac157fbb6a6b3",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/host-generation-event.json": "0eec542e23a33005124d6e140aa205c0a61148165e6ce8ec4f68dda832558970",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/inputs.json": "50bcce1077e6076410467f5f2110833aba1bb069dc402da780c7df1a492559a3",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/prompt.txt": "2a675b01902d028bd3411d85d3d25905f34de32db4a3f55b99e12b9686e03fa6",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/raw.png": "cbe1efe606c6b113449e3ffb51c88a3a75f7a267a73e1ebde3ad49171c199a94",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/tool-packet.json": "fee769f80a1088897d707bf1ab92bbbfcfe814047770032e8685466edb9a08cd",
+    "sprite-pixel-lab/research/experiments/R020/attempts/PIXEL-R020-NATIVE-B02/tool-result.json": "99d6774d89238947c1a688ff55e23c43aa50ed7b54125564bf113adb78631eb8",
+    "sprite-pixel-lab/research/experiments/R020/processed/CONTROL-A01/final-dark-1x.png": "c5c09f20136b3db1bfce33ecbba73c47b67aa9fde7e3b5e3bae361dfebb25ea3",
+    "sprite-pixel-lab/research/experiments/R020/processed/CONTROL-A01/final-dark-4x.png": "d4e62918f248435e136b09d49665f7e1a0c019f887c7a277adbac7341008c5ea",
+    "sprite-pixel-lab/research/experiments/R020/processed/CONTROL-A01/final-light-1x.png": "45aa2cab4eeb4b629eb8c2349073c4c03001d65a9b6f2402c1760467328f3811",
+    "sprite-pixel-lab/research/experiments/R020/processed/CONTROL-A01/final-light-4x.png": "1cf546c89596e392241a527edd61b66d357cc3e0538191268e5ab4e357a2e45e",
+    "sprite-pixel-lab/research/experiments/R020/processed/CONTROL-A01/final.png": "73ad34283e369c73b1157b6eea9bf760f7558f455c192a327de661262dbb1c97",
+    "sprite-pixel-lab/research/experiments/R020/processed/CONTROL-A01/receipt.json": "9a60248b71462ab47d0679ab4cfec757e11faf5babf5d205cad8c9db961aa760",
+    "sprite-pixel-lab/research/experiments/R020/processed/CONTROL-A02/final-dark-1x.png": "8b30590d82601c48361379c5464a84600a86f9d60a06ac8a5007ac0326ccf797",
+    "sprite-pixel-lab/research/experiments/R020/processed/CONTROL-A02/final-dark-4x.png": "5c751dfc3319aa0c1f9f83e0631299861d8a54eaf6d6c705d0cb3ec64ad6595b",
+    "sprite-pixel-lab/research/experiments/R020/processed/CONTROL-A02/final-light-1x.png": "9b9cf44884f8e49304a2b1d5c5c7331ce3fe6f009652d7f742744c385c1d21a4",
+    "sprite-pixel-lab/research/experiments/R020/processed/CONTROL-A02/final-light-4x.png": "f637bd87c9c6c8786d0c0aea3d28e921e4f5e16df04cc35ac1eb9d7fbe6bc6e4",
+    "sprite-pixel-lab/research/experiments/R020/processed/CONTROL-A02/final.png": "38496d5274e42528851f8f48b01b191bf6a0b76036bb6f84936d46fd3136fedd",
+    "sprite-pixel-lab/research/experiments/R020/processed/CONTROL-A02/receipt.json": "e245d89e033405578d7e7a38ff3d4cdf03316e8834f54c0b1e1908faab7849ca",
+    "sprite-pixel-lab/research/experiments/R020/processed/NATIVE-01/final-dark-1x.png": "0832d09ea56544077073c4a6e4bc5cd07e5b33525c917f1bbcb99cb2f36aab26",
+    "sprite-pixel-lab/research/experiments/R020/processed/NATIVE-01/final-dark-4x.png": "0815ea97ae27ccb36576182e91c49b94f6e950e3f59fa9e153a46a37980ac965",
+    "sprite-pixel-lab/research/experiments/R020/processed/NATIVE-01/final-light-1x.png": "773ba6ab59eb64aa43dc3eef44fd57ebf2f551894849aef466d07ef724384e57",
+    "sprite-pixel-lab/research/experiments/R020/processed/NATIVE-01/final-light-4x.png": "34dea845503f083c7e0d8e23bb8f18cd2c8d4e395c944080b88e457f5e354d8e",
+    "sprite-pixel-lab/research/experiments/R020/processed/NATIVE-01/final.png": "d1dd71713f1dc255cba6af69b5cffad709160c6a58de12f81ed07f5a0ef09ec5",
+    "sprite-pixel-lab/research/experiments/R020/processed/NATIVE-01/receipt.json": "09cbbcabd92450dc3eadd4a1bb6b83d102005e742d44bcf2484c6df6f330a403",
+    "sprite-pixel-lab/research/experiments/R020/processed/NATIVE-02/final-dark-1x.png": "34d46e3727a833f1d258fa6fd1788d04d3a8f111df113b99fb52923ee34ae362",
+    "sprite-pixel-lab/research/experiments/R020/processed/NATIVE-02/final-dark-4x.png": "62733748e0c26beee6cc31a8eb594a0a8d5d7343e5b0757c370c168be8ab25f9",
+    "sprite-pixel-lab/research/experiments/R020/processed/NATIVE-02/final-light-1x.png": "19db37c27fa110b54e37d82fc75d61d53cd7389a204499b773996cbb29408725",
+    "sprite-pixel-lab/research/experiments/R020/processed/NATIVE-02/final-light-4x.png": "921008f04c9dc6afc5e81792b4d50d435653a96d78a13f5e96184f3fd2ef15bd",
+    "sprite-pixel-lab/research/experiments/R020/processed/NATIVE-02/final.png": "5ac44930ad79c029ad547f9e098fd051ae44762f45d1c7724182f38f40da94ab",
+    "sprite-pixel-lab/research/experiments/R020/processed/NATIVE-02/receipt.json": "9f95d5fb0cf051651e306144d6d285b36bcd2bec3241e9ed0332059eb1b4ac26",
+    "sprite-pixel-lab/research/experiments/R019/attempts/PIXEL-R019-FULL-A01/raw.png": "3086114ff8278c497fb01b75b8cda09477b35133ef50b8b3c88fc7c0fb7200c3",
+    "sprite-pixel-lab/research/experiments/R019/attempts/PIXEL-R019-FULL-A01/gui-result.json": "16f221078df970eff834d38b4017c11976b3626f90227f1dfdc7d29a4e17e569",
+    "sprite-pixel-lab/research/experiments/R019/attempts/PIXEL-R019-FULL-A02/raw.png": "913dcdffcdf4159849a094701ae34dc938049cd7a2f95897708a8d5c212e4315",
+    "sprite-pixel-lab/research/experiments/R019/attempts/PIXEL-R019-FULL-A02/gui-result.json": "b88a7bc5bc003b4dcfdb9627f9478a9627096b4d21c38805224863f90b7b7dfc"
+  }
+}

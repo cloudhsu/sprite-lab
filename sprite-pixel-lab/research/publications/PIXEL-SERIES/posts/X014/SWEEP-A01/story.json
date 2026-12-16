@@ -1,0 +1,128 @@
+{
+  "lab_id": "pixel",
+  "post_id": "X014",
+  "number": 14,
+  "theme": "2D 精靈圖研究｜像素化與遊戲內驗證",
+  "folder": "X014_要求128x128_回來的原圖真的是128x128嗎",
+  "title": "要求128×128，回來的原圖真的是128×128嗎？",
+  "sources": [
+    {
+      "path": "sprite-pixel-lab/research/experiments/R020/contract.json",
+      "sha256": "74346581cd5185bc55b75d43151e51f8e2efa5cdfd676f540b50fa85f0c48e9f"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R020/analysis-index.json",
+      "sha256": "877be2dc208aced1d6e69e583ff2ab88a4b315ee4e946b712f46284ef4d49527"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R020/statistics.json",
+      "sha256": "ee676032062a854888229d3eaa6668da8878f9af215d7422e556def8f5c94f1a"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R020/RESULTS.md",
+      "sha256": "f45555682b7152ae85f888c2676005c5a7a8548c240ca6a25fecee646a0c0658"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R020/reviews/astra-results.json",
+      "sha256": "31f41f291debc667e0cc3807b9ab1ca9fcdaed7531d79dae893c19177479f123"
+    },
+    {
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261216-02/decision.json",
+      "sha256": "77bf653794ea3bd990794dfea41fbd881136d620e1d87c6407e52499762ffc11"
+    },
+    {
+      "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X014/SWEEP-A01/media-provenance.json",
+      "sha256": "a1c76f8908ed0cd45468aa711409d8a5ed8fc663168377c092e04cdbeccfdf3e"
+    }
+  ],
+  "style_reference": {
+    "authority": "USER_SELECTED_MUSE_REWRITE",
+    "source": {
+      "path": "sprite-layer-lab/devlogs/L026_持劍手與劍柄軸線要分開檢查/threads-rewrite-20261214.md",
+      "sha256": "76e8868e0c5ea71f8424050fa8f25ac9283c1767f021920f50cccf4bd2ef599d"
+    },
+    "adopted": "Three-part finding, method, limitations; no claim Muse wrote this draft"
+  },
+  "artifact_review_label": "文稿與本輪新圖作者尚未驗收",
+  "facebook": "【2D 精靈圖研究｜像素化與遊戲內驗證-14】\n要求128×128，回來的原圖真的是128×128嗎？\n\n前面的工作流會把高解析度像素風原圖縮成128×128。這輪想知道：如果直接在提示詞裡要求原生128×128，能不能省掉這個步驟？\n\n同樣的B02參照、人物、正面姿勢和風格都保留，只把最後一段從「放大邏輯像素格」改成「直接回傳EXACTLY 128×128 PNG，不要放大」。控制沿用上一輪已凍結的兩張全圖組原圖，這次新增兩次呼叫，沒有把控制再產一次。\n\n結果看檔案本身：兩張新raw實際是1254×1254、1254×1254，符合原生128×128尺寸的有0/2。這是兩次實際請求的觀察，不能擴大成所有模型、所有提示詞的能力結論。\n\n由原Luna使用imagegen技能的內建工具，兩次新增呼叫等待合計87.787秒，沒有API、沒有影像重試，也沒有手動縮小原圖來補算通過。工具沒有回傳底層影像模型名稱或seed；本輪測的是文字要求的結果。\n\n之後仍把控制與新圖各套同BOX／P1做可比較的成品，所以會看到四張128²的衍生小圖。這四張不在原生尺寸成功的分子裡，也不是四次新生成。\n\n尺寸、像素工藝和人物畫得好，是三個問題。即使某張raw剛好128²，還要看髮束、手、鞋與格點；即使BOX的小圖可讀，也不能回頭改原圖尺寸的紀錄。新原圖與BOX目前都待作者驗收，先保留這個實測邊界，再決定正面工作流。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+  "threads": [
+    "1/3 提示詞寫EXACTLY 128×128，原圖就會照做嗎？\n\n這輪只改最後的尺寸要求，新增2次原Luna內建產圖。實際raw是1254×1254、1254×1254，尺寸符合0/2；後製小圖不補算。\n\n【2D 精靈圖研究｜像素化與遊戲內驗證-14】 · 1/3",
+    "2/3 同一B02參照、角色與正面姿勢，控制沿用R019兩張全圖組原圖；新增兩張用明確原生尺寸要求。\n\n工具等待87.787秒，沒有API或影像重試。raw逐位元保留，再另做同BOX／P1衍生128²成品。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+    "3/3 這次量的是原檔尺寸，還沒證明像素工藝或美術可接受。兩次結果也不是所有模型的能力結論。\n\n新raw與BOX仍待作者驗收。把文字要求、真實檔案、後製輸出分開，才知道工作流哪一步真的做到了。 #像素美術\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab"
+  ],
+  "instagram": "【2D 精靈圖研究｜像素化與遊戲內驗證-14】\n直接要求原生128×128，結果如何？\n\n原Luna內建技能新增2次，raw實際1254×1254、1254×1254，尺寸符合0/2。控制沿用R019兩張，BOX衍生128²另列，沒有API或手動修改原圖。\n\n這是n=2的文字要求測試，不是所有模型能力結論；像素工藝與美術接受另評，新圖作者尚未驗收。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab\n#PixelArt #像素美術 #遊戲開發",
+  "cards": [
+    {
+      "title": "寫128²，先看真實原檔",
+      "body": "第1組raw保比例縮覽。兩張新raw實際1254×1254、1254×1254，原生尺寸符合0/2；左側沿用控制不多算新呼叫。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X014/SWEEP-A01/media/raw-pair-1.png",
+          "sha256": "4bf854e594365432e2f31a5d0728e2b92d0c55a45461726edb384d75dca4859d",
+          "height": 424,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "1 這次改的是最後輸出要求",
+      "body": "流程與實測尺寸說明圖。人物、參照和姿勢維持；尺寸判準在呼叫前凍結，原圖不改。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X014/SWEEP-A01/media/native-outcome.png",
+          "sha256": "96beaf723c6bd65942e1978ed2ba9002ca1374b7d37f8a3f521589739e16a2c9",
+          "height": 300,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "2 第2組raw，另一次請求",
+      "body": "同條件第二次新呼叫，不是把第一張裁成另一張。圖中保留原始長寬比例；細節與作者接受另評。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X014/SWEEP-A01/media/raw-pair-2.png",
+          "sha256": "9a38e9a01403a722db0c1485cac9561388f947137f0369a3aa6dbe3562ae5535",
+          "height": 424,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "3 這兩張128²是BOX衍生圖",
+      "body": "第1組控制與新圖經同BOX後製，圖卡原生3×放大。它們不是工具原生回傳128²的證據。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X014/SWEEP-A01/media/BOX-pair-1.png",
+          "sha256": "4e86c7cb7bb692ce4138408f730a263bdb1076a39b8cc45f7974b9fd02f2dd04",
+          "height": 424,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "4 第2組BOX也分開保存",
+      "body": "新呼叫2次、借用控制2張、衍生BOX4張。新增等待87.787秒；全部新原圖／成品作者尚未驗收。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X014/SWEEP-A01/media/BOX-pair-2.png",
+          "sha256": "956043d6fddbc35ebcabbe8a61cbba256b6d8caab4b3fbee7de1da8e28424d4f",
+          "height": 424,
+          "resample": "NEAREST"
+        }
+      ]
+    },
+    {
+      "title": "5 尺寸不等於像素工藝",
+      "body": "流程概念圖。raw尺寸、格點與人物品質、BOX可讀性、作者接受分欄；本輪只有兩次新請求。",
+      "images": [
+        {
+          "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X014/SWEEP-A01/media/workflow.png",
+          "sha256": "9c5ee9a944abcd743840f852cb3ec159b67c6b375d80635dc4e2e45480cd469f",
+          "height": 300,
+          "resample": "NEAREST"
+        }
+      ]
+    }
+  ]
+}

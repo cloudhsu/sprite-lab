@@ -17,7 +17,7 @@ try{
   assert.equal(report.baseline.case,'baseline');assert.equal(report.baseline.panels,2);assert(report.baseline.labels.every(s=>s.includes('作者接受')));assert.deepEqual(report.baseline.canvases,[[1254,1254],[128,128]]);await screenshot(page,'baseline-desktop');
   report.cases=await evaluate(page,async()=>{
     const app=window.spriteReviewApp,check=(x,m)=>{if(!x)throw Error(m);},results=[];
-    for(const id of ['R013','R010','R009','R008','R006','R007','R004','R005','R002-R003'].filter(id=>app.catalog.cases.some(c=>c.id===id))){
+    for(const id of ['R014','R015','R016','R017','R018','R019','R020','R013','R010','R009','R008','R006','R007','R004','R005','R002-R003'].filter(id=>app.catalog.cases.some(c=>c.id===id))){
       await app.selectCase(id);const c=app.catalog.cases.find(c=>c.id===id),variants=c.choices.length?c.choices:[{id:''}];
       for(const variant of variants){if(variant.id)await app.update({variant:variant.id,stage:'final'});const panels=[...document.querySelectorAll('#comparison .art-card')];check(panels.length===2,id+' has exactly one pair');const badges=panels.map(c=>c.querySelector('.badge').textContent);results.push({id,variant:variant.id,badges,images:app.displayed.map(x=>x.path)});
         if(id==='R006')check(badges[0].includes('接受')&&badges[1].includes('不接受'),'BOX accepted, nearest rejected');
@@ -39,6 +39,11 @@ try{
           check(panels[0].querySelector('h2').textContent.startsWith('比較圖1｜')&&panels[1].querySelector('h2').textContent.startsWith('比較圖2｜'),'ordinal labels survive vertical or horizontal layout');
         }
         if(id==='R010')check(badges.every(b=>b.includes('來源參照')),'diagnostic crops are references, not new owner art verdicts');
+        if(/^R0(?:14|15|16|17|18|19|20)$/.test(id)){
+          check(badges.every(b=>b.includes('作者尚未驗收')),'sweep variants cannot inherit source art acceptance or preference');
+          check(panels.every((p,i)=>p.querySelector('h2').textContent.startsWith('比較圖'+(i+1)+'｜')),'stable image ordinal in every sweep pair');
+          if(id==='R017'&&variant.id.endsWith('LINEAR_FLOAT'))check(app.displayed[0].path.includes('/SRGB_FLOAT/')&&app.displayed[1].path.includes('/LINEAR_FLOAT/'),'matched precision color-space control');
+        }
       }
     }
     const paths=new Set();for(const c of app.catalog.cases){const arrays=[c.panels,...c.choices.map(v=>v.panels)];for(const group of arrays)for(const a of group){paths.add(a.path);for(const v of Object.values(a.stages||{}))paths.add(v);for(const v of Object.values(a.links||{}))paths.add(v);}for(const v of Object.values(c.links||{}))paths.add(v);}

@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 from PIL import Image
+from pixel_sweep_catalog import add_cases as add_sweep_cases
 
 ROOT=Path(__file__).resolve().parents[1];APP=ROOT/'sprite-pixel-lab';RESEARCH=APP/'research';VIEW=APP/'viewer'
 DECISION=RESEARCH/'reviews/OWNER-20261215-02/decision.json'
@@ -87,6 +88,7 @@ def build():
         obj={'id':id,'title':title,'question':question,'change':change,'fixed':fixed,'flow':flow,'panels':panels,'summary':summary,'status':status,'group':group,'choices':choices or [],'notes':notes or [],'links':{}}
         cases.append(obj);return obj
     case('baseline','已接受的製作基準','目前保留哪條流程？','從像素風B原圖，以BOX轉成可用小圖。',['同一白髮劍士','正面靜態','透明128×128成品'],['身份參照','模型直接產像素風B','BOX縮格＋固定色盤','128²透明成品'],[raw,box],'你已接受B原圖與BOX轉換。最近鄰和AI重畫不採用；原圖、失敗及過程都保留。','ACCEPTED','current')
+    add_sweep_cases(ROOT,APP,RESEARCH,asset,case,url,sha)
     r10=RESEARCH/'experiments/R010';manifest=r10/'viewer-integration-A02.json'
     if manifest.exists():
         proposal=json.loads(manifest.read_bytes());diagnostic_choices=[]

@@ -1,0 +1,104 @@
+{
+  "post_id": "X013",
+  "number": 13,
+  "title": "局部參照給得更多，生成就會更準嗎？",
+  "folder": "devlogs/X013_局部參照給得更多_生成就會更準嗎",
+  "status": "draft",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  },
+  "threads_copy_format": "muse-three-part-v1",
+  "source_record": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X013/SWEEP-A01/story.json",
+  "sources": [
+    {
+      "path": "sprite-pixel-lab/research/experiments/R019/contract.json",
+      "sha256": "bcd306359a367d813c5ead87c309739f747c057a3b8afd3565d1325a16208d11"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R019/analysis-index.json",
+      "sha256": "6bb6f8b40117268960a4c5508786f12863a6d74ec17e28e4ee47dbf38f959c51"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R019/statistics.json",
+      "sha256": "9fe0ec65357f6a9adce687e0db85f61e521ef55ddccd25b5203ddf691d21dd0e"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R019/RESULTS.md",
+      "sha256": "67be2a4bcbfdefd26715116c4c1a25eb0ddba8b7dc81a55cb16336ecaafa7964"
+    },
+    {
+      "path": "sprite-pixel-lab/research/experiments/R019/reviews/astra-results.json",
+      "sha256": "536caecac98fc6cf57f608134beeea02693b27ceebd95d4674c729f09ef86c34"
+    },
+    {
+      "path": "sprite-pixel-lab/research/reviews/OWNER-20261216-02/decision.json",
+      "sha256": "77bf653794ea3bd990794dfea41fbd881136d620e1d87c6407e52499762ffc11"
+    },
+    {
+      "path": "sprite-pixel-lab/research/publications/PIXEL-SERIES/posts/X013/SWEEP-A01/media-provenance.json",
+      "sha256": "44931a6049ee29c9a490ba37e9135afcf72972b92a752d527e67ba7bd0377db9"
+    }
+  ],
+  "style_reference": {
+    "authority": "USER_SELECTED_MUSE_REWRITE",
+    "source": {
+      "path": "sprite-layer-lab/devlogs/L026_持劍手與劍柄軸線要分開檢查/threads-rewrite-20261214.md",
+      "sha256": "76e8868e0c5ea71f8424050fa8f25ac9283c1767f021920f50cccf4bd2ef599d"
+    },
+    "adopted": "Three-part finding, method, limitations; no claim Muse wrote this draft"
+  },
+  "published_platforms": [],
+  "facebook": "【2D 精靈圖研究｜像素化與遊戲內驗證-13】\n局部參照給得更多，生成就會更準嗎？\n\n收到「第二組第二張」BOX比較好的回饋後，這輪繼續沿用B02作候選。不過被比較的是BOX成品，B02原圖沒有因此自動獲得接受；這點先分清楚。\n\n這次把B02原圖作為整體身份、像素風格和正面站姿的參照。A組只有全圖，B組再加一張從同圖裁出的局部板：髮臉、握柄的右手、空著的左手、雙靴。四處保留原尺寸像素，沒有補畫或扭轉；它們是給模型看的上下文。\n\n兩組使用逐字相同的提示詞，各產兩張。提示詞都說明額外圖片若出現就是同圖的局部；實際改動只有B組多收到那張板。由原Luna使用imagegen技能的內建工具，4次呼叫，沒有API或影像重試；工具等待合計171.345秒。\n\n四張原圖保留實際大小，再套同一份BOX、P1色盤、透明門檻。四張BOX是後製結果，不多算四次生成；各張還有深淺底與收據，可以先看原圖造型，再看縮圖留下什麼。\n\nAstra的AI覆核認為，加局部板的第一張在髮束、袖口和靴頭較接近B02參照；第二張的臉形與指尖仍有差異。這是描述性觀察，還沒有使用者的新接受，也不足以把局部參照板判成普遍較好的流程。\n\n局部板同時帶入裁切位置、鄰近衣物、背景和標籤，所以即使出現差異，也不能說某一隻手或鞋子單獨造成。每組只有兩張，工具也沒有回傳底層模型名稱與seed，這還不是穩定量產或跨動作驗證。\n\n這輪的新原圖與BOX都還待作者驗收。Astra的描述性覆核、機械檢查與使用者選圖分開留著；接下來先比較同組兩張，再決定額外局部參照是否值得保留。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+  "threads": [
+    "1/3 多給模型看髮型、握柄、空手和鞋子，生成會更準嗎？\n\n這次用同一張B02原圖，A只看全圖，B再看同圖原尺寸局部板；提示詞完全相同，各產兩張，原圖和BOX都留下比較。新圖仍待作者驗收。\n\n【2D 精靈圖研究｜像素化與遊戲內驗證-13】 · 1/3",
+    "2/3 原Luna依imagegen技能用內建工具，4次新呼叫、零影像重試，等待合計171.345秒。這輪沒有走API。\n\n局部板沒有補畫；四張raw各套同BOX／P1色盤。圖卡分清參照、原圖和成品，網頁用比較圖1／2避免上下排版混淆。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab",
+    "3/3 局部板連裁切、背景和標籤一起帶入，這次還不能孤立某個部位的效果；n=2也不代表穩定量產。\n\nB02只有BOX獲得相對偏好。新raw和BOX各自等待作者判斷，先把正面工作流比較清楚。 #像素美術\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab"
+  ],
+  "series_theme": "2D 精靈圖研究｜像素化與遊戲內驗證",
+  "heading": "【2D 精靈圖研究｜像素化與遊戲內驗證-13】",
+  "publication_evidence": null,
+  "counts": {
+    "facebook_characters": 715,
+    "threads_characters": [
+      125,
+      169,
+      151
+    ],
+    "instagram_characters": 241
+  },
+  "images": [
+    {
+      "file": "01_主題封面.png",
+      "label": "主題封面",
+      "sha256": "86462d102399229b14b5401633af99d848971121a052d3a94a16d8ee524bd34d"
+    },
+    {
+      "file": "02_當時問題.png",
+      "label": "當時問題",
+      "sha256": "269f3be58b9d25626377e9f682437b547f9e6a54b0e65be944b1a8d06031173c"
+    },
+    {
+      "file": "03_對照觀察.png",
+      "label": "對照觀察",
+      "sha256": "9d461793052452becec1c4bdc5939514d2046dedd42de8c80a1ae22c245583d8"
+    },
+    {
+      "file": "04_處理流程.png",
+      "label": "處理流程",
+      "sha256": "9a5bae427ba917e63946fcb289cc65e2970beefed78bd6b190f6eb5b163b45ff"
+    },
+    {
+      "file": "05_結果與限制.png",
+      "label": "結果與限制",
+      "sha256": "b35623bda1441a5bfd650f54a30fe39de330bc4637a7c68e7f6ac4c62ea75cce"
+    },
+    {
+      "file": "06_這次心得.png",
+      "label": "這次心得",
+      "sha256": "66b8e03b6b3ac7dd294d522a0f564a8878a8b0f6ad7d822fe8b37c80b9d8cede"
+    }
+  ],
+  "rebuild_command": "python tools/devlog_series.py --lab pixel",
+  "instagram": "【2D 精靈圖研究｜像素化與遊戲內驗證-13】\n局部參照給得更多，生成就會更準嗎？\n\nA只看全圖，B再看同圖髮臉、雙手和靴子的局部板；同prompt，各產2張。原Luna內建技能4次生成，再套同BOX／P1，沒有API。\n\n本輪新raw／BOX作者尚未驗收，B02的舊BOX也只是較偏好。裁切、背景、標籤一起帶入，n=2不代表量產可靠。\n\nSprite Lab：https://github.com/cloudhsu/sprite-lab\n#PixelArt #像素美術 #遊戲開發"
+}

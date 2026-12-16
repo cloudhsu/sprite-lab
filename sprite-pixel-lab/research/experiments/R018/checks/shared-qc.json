@@ -1,0 +1,84 @@
+{
+  "checker_path": "D:\\Cloud\\cloudbox-skills\\.agents\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+  "checker_sha256": "6ece89a4115a1967bfa51950be871280bc772547f65fdc19b2107bbcafddb4d8",
+  "calls": [
+    {
+      "mode": "edge-clip",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-B",
+        "D:\\Cloud\\cloudbox-skills\\.agents\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "edge-clip",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\original-B\\P1_FIXED\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\original-B\\ADAPTIVE32\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\repeat-01\\P1_FIXED\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\repeat-01\\ADAPTIVE32\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\preferred-B02\\P1_FIXED\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\preferred-B02\\ADAPTIVE32\\final.png"
+      ],
+      "exit_code": 0,
+      "stdout": "--- scanned 6 files ---\n",
+      "stderr": "",
+      "elapsed_seconds": 0.48743330012075603
+    },
+    {
+      "mode": "stray-fragment",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-B",
+        "D:\\Cloud\\cloudbox-skills\\.agents\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "stray-fragment",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\original-B\\P1_FIXED\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\original-B\\ADAPTIVE32\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\repeat-01\\P1_FIXED\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\repeat-01\\ADAPTIVE32\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\preferred-B02\\P1_FIXED\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\preferred-B02\\ADAPTIVE32\\final.png"
+      ],
+      "exit_code": 0,
+      "stdout": "--- scanned 6 files ---\n",
+      "stderr": "",
+      "elapsed_seconds": 0.5291075001005083
+    },
+    {
+      "mode": "matte-residue",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-B",
+        "D:\\Cloud\\cloudbox-skills\\.agents\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "matte-residue",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\original-B\\P1_FIXED\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\original-B\\ADAPTIVE32\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\repeat-01\\P1_FIXED\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\repeat-01\\ADAPTIVE32\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\preferred-B02\\P1_FIXED\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\preferred-B02\\ADAPTIVE32\\final.png"
+      ],
+      "exit_code": 1,
+      "stdout": "MATTE-RESIDUE D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\repeat-01\\ADAPTIVE32\\final.png: 296px (1.81%) near-gray/white at non-trivial alpha, bbox=(46, 17, 80, 106) -- likely a leftover baked editor-transparency checkerboard.\n--- scanned 6 files ---\n",
+      "stderr": "",
+      "elapsed_seconds": 0.49349509994499385
+    },
+    {
+      "mode": "edge-fringe",
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-B",
+        "D:\\Cloud\\cloudbox-skills\\.agents\\skills\\game-art-pipeline\\scripts\\check_sprite_crop_integrity.py",
+        "edge-fringe",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\original-B\\P1_FIXED\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\original-B\\ADAPTIVE32\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\repeat-01\\P1_FIXED\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\repeat-01\\ADAPTIVE32\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\preferred-B02\\P1_FIXED\\final.png",
+        "D:\\Cloud\\sprite-lab\\sprite-pixel-lab\\research\\experiments\\R018\\processed\\preferred-B02\\ADAPTIVE32\\final.png"
+      ],
+      "exit_code": 0,
+      "stdout": "--- scanned 6 files ---\n",
+      "stderr": "",
+      "elapsed_seconds": 0.5300664999522269
+    }
+  ],
+  "file_mode_inspections": 24,
+  "limits": "Flags retained including replay controls; machine QC is not art acceptance. No animation/handedness/style checks."
+}

@@ -1,0 +1,210 @@
+{
+  "id": "PIXEL-R015",
+  "frozen_utc": "2026-12-16T08:31:49.988306+00:00",
+  "status": "FROZEN_BEFORE_VARIANT_EXECUTION",
+  "title": "輸出 alpha 門檻",
+  "single_factor": "alpha_threshold",
+  "input_manifest_sha256": "10eb95d72a2cae53681463c8a84f57ee5ebc26d5451ec2cf46927b427a1858fb",
+  "tool_sha256": "4945da9b4d8837cffc3e14a2dba5e89d82d9657c031e8a1b8f0ca342399f6aaf",
+  "options": [
+    {
+      "id": "A128",
+      "recipe": {
+        "filter": "BOX",
+        "alpha_threshold": 128,
+        "prequantize_P1": false,
+        "sampling_space": "PILLOW_RGBA",
+        "palette": "P1"
+      },
+      "role": "HISTORICAL_REPLAY",
+      "owner_review": {
+        "status": "NOT_REVIEWED",
+        "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+      }
+    },
+    {
+      "id": "A64",
+      "recipe": {
+        "filter": "BOX",
+        "alpha_threshold": 64,
+        "prequantize_P1": false,
+        "sampling_space": "PILLOW_RGBA",
+        "palette": "P1"
+      },
+      "role": "NEW_POSTPROCESS_CANDIDATE",
+      "owner_review": {
+        "status": "NOT_REVIEWED",
+        "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+      }
+    },
+    {
+      "id": "A192",
+      "recipe": {
+        "filter": "BOX",
+        "alpha_threshold": 192,
+        "prequantize_P1": false,
+        "sampling_space": "PILLOW_RGBA",
+        "palette": "P1"
+      },
+      "role": "NEW_POSTPROCESS_CANDIDATE",
+      "owner_review": {
+        "status": "NOT_REVIEWED",
+        "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "original-B",
+      "label": "Original accepted B",
+      "raw_sha256": "1e47753b5ef784991ecd1c8e86a7cd9c0d8a10856c63834a122062353a993104",
+      "baseline_sha256": "ae82d49120e941cf851ded76da8309be97532fddca23fda079a4cfeeb9764a1c",
+      "raw_owner_status": "ACCEPTED",
+      "baseline_owner_status": "ACCEPTED",
+      "raw_path": "sprite-pixel-lab/research/experiments/R004/attempts/PIXEL-R004-PIXEL-B01/raw.png",
+      "baseline_path": "sprite-pixel-lab/research/experiments/R006/BOX/final.png",
+      "receipt_path": "sprite-pixel-lab/research/experiments/R006/BOX/receipt.json",
+      "transform": {
+        "source_alpha_bbox": [
+          398,
+          109,
+          815,
+          1169
+        ],
+        "uniform_scale": 0.09433962264150944,
+        "resized_size": [
+          39,
+          100
+        ],
+        "origin_xy": [
+          44,
+          16
+        ],
+        "canvas_size": [
+          128,
+          128
+        ],
+        "nominal_anchor": [
+          64,
+          116
+        ],
+        "nominal_ground": 116,
+        "bbox_alpha_threshold": 128,
+        "body_height": "UNKNOWN; bbox includes weapon"
+      }
+    },
+    {
+      "id": "repeat-01",
+      "label": "R009 repeat1 rejected BOX case",
+      "raw_sha256": "00b8fbdce03afc8ad9dc10c918776c3865d8a22acfa452b8239b5c3b48c16b91",
+      "baseline_sha256": "461b4beb46c54b03d05170adafa24ee015630573a3213bcb94de736ce2c7729c",
+      "raw_owner_status": "NOT_REVIEWED",
+      "baseline_owner_status": "REJECTED_HAIR_SHOES_HANDS",
+      "raw_path": "sprite-pixel-lab/research/experiments/R009/attempts/PIXEL-R009-B-REPEAT-01/raw.png",
+      "baseline_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/final.png",
+      "receipt_path": "sprite-pixel-lab/research/experiments/R009/processed/PIXEL-R009-B-REPEAT-01/receipt.json",
+      "transform": {
+        "source_alpha_bbox": [
+          403,
+          132,
+          809,
+          1129
+        ],
+        "uniform_scale": 0.10030090270812438,
+        "resized_size": [
+          41,
+          100
+        ],
+        "origin_xy": [
+          43,
+          16
+        ],
+        "canvas_size": [
+          128,
+          128
+        ],
+        "nominal_anchor": [
+          64,
+          116
+        ],
+        "nominal_ground": 116,
+        "bbox_alpha_threshold": 128,
+        "body_height": "UNKNOWN; bbox includes weapon"
+      }
+    },
+    {
+      "id": "preferred-B02",
+      "label": "R013 B02 BOX relative preference only",
+      "raw_sha256": "7a616cb0c05ebdd276fab7a3c6a3d9e561ef207d83458eaaa7ffb755effeac72",
+      "baseline_sha256": "5bb42747e194e9301d0ad221a33edcec48c274342755f15630a0e484db296d9c",
+      "raw_owner_status": "NOT_REVIEWED",
+      "baseline_owner_status": "RELATIVE_PREFERENCE_NOT_ACCEPTED",
+      "raw_path": "sprite-pixel-lab/research/experiments/R013/attempts/PIXEL-R013-ACCEPTED-B02/raw.png",
+      "baseline_path": "sprite-pixel-lab/research/experiments/R013/processed/ACCEPTED-B02/final.png",
+      "receipt_path": "sprite-pixel-lab/research/experiments/R013/processed/ACCEPTED-B02/receipt.json",
+      "transform": {
+        "source_alpha_bbox": [
+          315,
+          112,
+          783,
+          1310
+        ],
+        "uniform_scale": 0.08347245409015025,
+        "resized_size": [
+          39,
+          100
+        ],
+        "origin_xy": [
+          44,
+          16
+        ],
+        "canvas_size": [
+          128,
+          128
+        ],
+        "nominal_anchor": [
+          64,
+          116
+        ],
+        "nominal_ground": 116,
+        "bbox_alpha_threshold": 128,
+        "body_height": "UNKNOWN; bbox includes weapon"
+      }
+    }
+  ],
+  "scope": "Existing three independent static front raws; no new generation, directions or animation",
+  "budget": {
+    "image_calls": 0,
+    "repair_calls": 0,
+    "new_raw_candidates": 0,
+    "source_cases": 3,
+    "historical_replay_outputs": 3,
+    "new_postprocess_candidates": 6,
+    "total_final_outputs": 9,
+    "max_display_boards": 6
+  },
+  "fixed": [
+    "Source PNG bytes",
+    "Per-source alpha128 bbox/uniform fit/origin/canvas/ground",
+    "No recrop, part edits, warp or repositioning",
+    "No dither; post-quantization stays P1 except explicit R018 palette factor",
+    "No source acceptance inheritance"
+  ],
+  "criteria": [
+    "All three historical.convert replays and new BOX control equal existing baseline pixels",
+    "Each recipe differs from control only in named factor",
+    "Saved output readback/geometry and transparent RGB verified",
+    "Raw shared checker output and all flags retained; not an art verdict"
+  ],
+  "stops": [
+    "Any source/tool/hash drift",
+    "Any three-source baseline or geometry replay mismatch",
+    "Unexpected existing destination",
+    "Algorithm outside the frozen factor; preserve failure rather than change criteria"
+  ],
+  "R017_comparison": null,
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "本輪新衍生圖作者尚未驗收；不繼承父圖接受"
+  }
+}
