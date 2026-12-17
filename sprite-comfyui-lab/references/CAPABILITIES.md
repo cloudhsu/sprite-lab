@@ -22,3 +22,5 @@ ComfyUI把工具、模型及參數接成可儲存的節點工作流。它能接�
 因此R001先測RGBA讀入與輸出，R002再對照Python基準，記尺寸、每一步alpha與差異像素。模型產圖等版本、模型、節點、預算凍結及原Astra覆核後再做。FLUX評估的官方來源與硬體數據見[HARDWARE.md](HARDWARE.md)。
 
 初始化依據：`../research/initialization/COMFY-INIT-20261217/environment.json`及該次object_info快照，當時零模型呼叫。後續R003依使用者要求先測SDXS，兩次回圖完成；見[結果與限制](../research/experiments/R003/RESULTS.md)。節點可見不等於所有流程通過，也不等於作者接受；逐次worker RAM尚未量得。
+
+2026-12-17使用者已檢視R003兩張原圖，均因臉部歪斜不採用，這組素材接受0/2。[使用者回饋](../research/reviews/OWNER-20261217-01/RESULTS.md)為目前美術判斷；原執行結果繼續保留當時未審範圍。不據此推論所有小模型，也不拿這組設定繼續擴方向或動畫。

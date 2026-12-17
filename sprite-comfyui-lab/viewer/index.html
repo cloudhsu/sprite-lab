@@ -6,13 +6,49 @@
 </style>
 <p class="muted">SPRITE COMFYUI LAB · U 系列</p>
 <h1>2D 精靈圖研究｜ComfyUI 工作流實驗</h1>
-<p class="badge" id="trial-status">CPU環境已建立；小模型實驗準備中</p>
+<p class="badge" id="trial-status">R003兩張候選均不採用：臉部歪斜</p>
 <nav><a href="../00_START_HERE.md">Lab入口</a><a href="../METHOD.md">方法</a><a href="../EXPERIMENT_PLAN.md">計畫</a><a href="../references/CAPABILITIES.md">這台筆電可以做什麼</a><a href="../devlogs/index.html">U系列日誌</a><a href="http://127.0.0.1:8188" target="_blank" rel="noopener">ComfyUI本機介面</a></nav>
-<div class="stats"><div class="card"><strong id="graph-count">0</strong>已接受的工作流提交</div><div class="card"><strong id="raw-count">0</strong>原始候選圖</div><div class="card"><strong>0</strong>作者接受的新圖</div></div>
+<div class="stats"><div class="card"><strong id="graph-count">0</strong>伺服器受理次數</div><div class="card"><strong id="raw-count">0</strong>原始候選圖</div><div class="card"><strong id="owner-count">0</strong>使用者接受的新圖</div></div>
 <section><h2>實際版本與環境</h2><p id="environment">載入正式初始化紀錄…</p><p class="version" id="version"></p><p id="error" hidden></p><a href="../research/initialization/COMFY-INIT-20261217/download.json">下載收據</a> · <a href="../research/initialization/COMFY-INIT-20261217/environment.json">環境／API版本快照</a> · <a href="../references/HARDWARE.md">硬體與FLUX評估</a></section>
 <section><h2>每輪要留下的流程</h2><ol><li>固定題目、參照與作者接受範圍。</li><li>鎖ComfyUI版本／Git commit、Python／Torch／依賴、模型與自訂節點。</li><li>保存UI圖、實際API prompt和node schema的JSON與hash。</li><li>具名預審後執行；保存原圖、所有失敗、node輸出和耗時。</li><li>原檔尺寸／alpha、後製、人物美術與動畫分開檢查。</li><li>有新實測發現才寫U日誌；作者接受與發布另記。</li></ol></section>
-<section><h2>R003｜SDXS小模型CPU實測</h2><p>固定正面白髮劍士文字、512×512、一步、相同工作流；A01種子42，A02種子43。這輪測本機能否執行與耗時，沒有姿勢控制、局部修圖或原生128²像素稿驗證。原圖保留，作者尚未驗收。</p><p><a href="../research/experiments/R003/contract.json">固定條件與停止門檻</a> · <a href="../research/experiments/R003/memory-scope-amendment-A01.json">RAM量測更正</a> · <a href="../research/experiments/R003/RESULTS.md">本輪結果</a> · <a href="../research/experiments/R003/WORKFLOW.md">流程</a> · <a href="../research/experiments/R003/prompt.txt">實際提示詞</a> · <a href="../references/CAPABILITIES.md">硬體與方法限制</a></p><p>實際流程：載入UNet／CLIP-L／TAESD → 文字條件與空白latent → 單步取樣 → 解碼 → 原生PNG。接圖與API JSON各自保留。</p><div id="trial-results">權重與載入轉接準備中，尚無可顯示候選。</div></section>
+<section><h2>R003｜SDXS小模型CPU實測</h2><p>固定正面白髮劍士文字、512×512、一步、相同工作流；A01種子42，A02種子43。兩張均被使用者判定不採用，原因是臉部歪斜；本輪素材接受0/2。沒有姿勢控制、局部修圖或原生128²像素稿驗證。原圖保留。</p><p><a href="../research/reviews/OWNER-20261217-01/RESULTS.md">最新使用者回饋</a> · <a href="../research/experiments/R003/contract.json">固定條件與停止門檻</a> · <a href="../research/experiments/R003/memory-scope-amendment-A01.json">RAM量測更正</a> · <a href="../research/experiments/R003/RESULTS.md">執行時結果（歷史）</a> · <a href="../research/experiments/R003/WORKFLOW.md">流程</a> · <a href="../research/experiments/R003/prompt.txt">實際提示詞</a> · <a href="../references/CAPABILITIES.md">硬體與方法限制</a></p><p>實際流程：載入UNet／CLIP-L／TAESD → 文字條件與空白latent → 單步取樣 → 解碼 → 原生PNG。接圖與API JSON各自保留。</p><div id="trial-results">載入兩張原始候選與使用者判斷…</div></section>
 <script type="module">
 try{const res=await fetch('../research/initialization/COMFY-INIT-20261217/environment.json');if(!res.ok)throw Error('環境快照尚未完成，請讀下載收據。');const d=await res.json();document.getElementById('environment').textContent='初始化環境：'+d.backend+'；Python '+d.python_version.split(' ')[0]+'；Torch '+d.packages.torch+'。當時尚未執行模型；目前實驗見R003。';document.getElementById('version').textContent='ComfyUI '+d.comfyui_version+'｜Git '+d.git_commit+'｜Frontend '+d.packages['comfyui-frontend-package'];}catch(error){document.getElementById('environment').textContent='版本與啟動狀態以正式收據為準。';const e=document.getElementById('error');e.hidden=false;e.textContent=error.message;}
-try{const res=await fetch('../research/experiments/R003/execution-summary.json');if(res.ok){const d=await res.json();document.getElementById('graph-count').textContent=d.accepted_graph_submissions;document.getElementById('raw-count').textContent=d.returned_PNGs;document.getElementById('trial-status').textContent='R003：'+d.completed_jobs+'個工作流候選完成；作者尚未驗收';document.getElementById('environment').textContent+=' R003執行讀回另見各候選收據。';const area=document.getElementById('trial-results');area.replaceChildren();area.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:20px';for(const [i,r] of d.jobs.entries()){const tag=i===0?'A01':'A02',base='../research/experiments/R003/jobs/'+tag+'/';const panel=document.createElement('article');const title=document.createElement('h3');title.textContent=tag+'｜種子'+(i===0?'42':'43');panel.append(title);const p=document.createElement('p');p.textContent=r.status==='COMPLETED'?'原圖512×512｜'+r.mode+'｜提交至原圖讀回 '+r.submit_to_saved_readback_seconds.toFixed(2)+'秒｜RAM逐次峰值未量得（已留更正）｜作者尚未驗收':'失敗，保留收據：'+r.error;panel.append(p);if(r.status==='COMPLETED'){const img=document.createElement('img');img.src=base+'raw.png';img.alt=tag+'實際模型原圖，作者尚未驗收';img.style.cssText='width:100%;max-width:512px;height:auto;image-rendering:pixelated';panel.append(img);}for(const [label,file] of [['原圖','raw.png'],['UI工作流','ui-workflow.json'],['API工作流','api-prompt.json'],['執行收據','result.json']]){if(file==='raw.png'&&r.status!=='COMPLETED')continue;const a=document.createElement('a');a.href=base+file;a.textContent=label;a.style.marginRight='12px';panel.append(a);}area.append(panel);}}}catch(error){document.getElementById('trial-results').textContent='執行資料讀取失敗：'+error.message;}
+try{
+ const res=await fetch('../research/experiments/R003/execution-summary.json',{cache:'no-store'});
+ if(!res.ok)throw Error('執行收據讀取失敗');
+ const d=await res.json();
+ const ownerResponse=await fetch('../research/reviews/OWNER-20261217-01/decision.json',{cache:'no-store'});
+ if(!ownerResponse.ok)throw Error('使用者回饋讀取失敗');
+ const owner=await ownerResponse.json();
+ const rejectionByHash=new Map(owner.rejected.map(r=>[r.sha256,r]));
+ document.getElementById('graph-count').textContent=d.accepted_graph_submissions;
+ document.getElementById('raw-count').textContent=d.returned_PNGs;
+ document.getElementById('owner-count').textContent=owner.accepted.length;
+ document.getElementById('trial-status').textContent='R003：'+owner.rejected.length+'/'+d.jobs.length+'張不採用｜臉部歪斜';
+ document.getElementById('trial-status').style.cssText='background:#ffe1df;color:#943535';
+ const area=document.getElementById('trial-results');area.replaceChildren();
+ area.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:20px';
+ for(const [i,r] of d.jobs.entries()){
+  const tag=i===0?'A01':'A02',base='../research/experiments/R003/jobs/'+tag+'/';
+  const decision=rejectionByHash.get(r.raw_sha256);
+  const verdict=decision?decision.label:'作者尚未驗收';
+  const panel=document.createElement('article'),title=document.createElement('h3');
+  title.textContent=tag+'｜種子'+(i===0?'42':'43');panel.append(title);
+  const status=document.createElement('p');status.className='art-verdict';status.textContent=verdict;
+  if(decision)status.style.cssText='color:#943535;font-weight:700';panel.append(status);
+  const p=document.createElement('p');
+  p.textContent=r.status==='COMPLETED'?'原圖512×512｜'+r.mode+'｜提交至原圖讀回 '+r.submit_to_saved_readback_seconds.toFixed(2)+'秒｜RAM逐次峰值未量得（已留更正）':'失敗，保留收據：'+r.error;
+  panel.append(p);
+  if(r.status==='COMPLETED'){
+   const img=document.createElement('img');img.src=base+'raw.png';img.alt=tag+'實際模型原圖；'+verdict;
+   img.style.cssText='display:block;width:100%;max-width:512px;height:auto;image-rendering:pixelated';panel.append(img);
+  }
+  for(const [label,file] of [['原圖','raw.png'],['UI工作流','ui-workflow.json'],['API工作流','api-prompt.json'],['執行收據','result.json']]){
+   if(file==='raw.png'&&r.status!=='COMPLETED')continue;
+   const a=document.createElement('a');a.href=base+file;a.textContent=label;a.style.marginRight='12px';panel.append(a);
+  }
+  area.append(panel);
+ }
+}catch(error){document.getElementById('trial-results').textContent='資料讀取失敗：'+error.message;}
 </script></html>

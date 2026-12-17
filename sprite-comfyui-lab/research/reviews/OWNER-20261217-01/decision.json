@@ -1,0 +1,43 @@
+{
+  "id": "COMFY-OWNER-20261217-01",
+  "date": "2026-12-17",
+  "source": "User feedback in this conversation",
+  "original_user_wording": "兩個都不行啊,臉都是歪的",
+  "source_report": {
+    "path": "sprite-comfyui-lab/research/reviews/OWNER-20261217-01/user-feedback.txt",
+    "sha256": "e05dd938ded0e7538b78004c0c52396b1dc86d12834dfb45c4591ce61e7a9fb5"
+  },
+  "experiment_id": "R003",
+  "reviewed_assets": 2,
+  "accepted": [],
+  "rejected": [
+    {
+      "job_id": "COMFY-R003-A01",
+      "tag": "A01",
+      "stage": "raw",
+      "path": "sprite-comfyui-lab/research/experiments/R003/jobs/A01/raw.png",
+      "sha256": "5e1122b27d09d3bc0a70262c753eaa9b983c85c495d8f511b289a36cf898e1ce",
+      "status": "REJECTED",
+      "label": "使用者不採用：臉部歪斜",
+      "reason_code": "FACE_DISTORTION",
+      "reason_verbatim": "臉都是歪的"
+    },
+    {
+      "job_id": "COMFY-R003-A02",
+      "tag": "A02",
+      "stage": "raw",
+      "path": "sprite-comfyui-lab/research/experiments/R003/jobs/A02/raw.png",
+      "sha256": "3eb913aacd80178c83f4471c4b74c8a3aeb13cdb5669fb81cd4700b8b460cda3",
+      "status": "REJECTED",
+      "label": "使用者不採用：臉部歪斜",
+      "reason_code": "FACE_DISTORTION",
+      "reason_verbatim": "臉都是歪的"
+    }
+  ],
+  "not_reviewed_assets_in_this_pair": 0,
+  "scope": "Only these two exact raw candidates. No claim that all small models or ComfyUI fail, and no acceptance/rejection of the journal text itself.",
+  "AI_coverage_gap": "Prior AI report did not explicitly flag facial distortion. This owner finding is appended, not retroactively added to old AI receipts.",
+  "next_step": "Do not expand this unaccepted recipe into directions or animation. Any repair/comparison needs a new bounded trial; do not alter these raws.",
+  "new_image_calls": 0,
+  "frozen_experiment_files_rewritten": false
+}

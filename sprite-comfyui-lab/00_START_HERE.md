@@ -1,6 +1,6 @@
 # 2D 精靈圖研究｜ComfyUI 工作流實驗
 
-文件ID：COMFY-ENTRY-001｜v0.2｜2026-12-17｜研究狀態：RESEARCH_ACTIVE｜維護root｜美術接受：使用者。
+文件ID：COMFY-ENTRY-001｜v0.3｜2026-12-17｜研究狀態：RESEARCH_ACTIVE｜美術接受：R003兩張因臉部歪斜不採用。
 
 本Lab研究透過ComfyUI節點圖製作可追溯的2D角色／像素素材：工作流本身、實際模型、參照控制、透明／尺寸、後製與逐格一致性。ComfyUI是執行器，影像模型另記；跨Lab方法優劣歸comparisons，原研究不搬動。
 
@@ -10,7 +10,7 @@
 
 目前下載官方 **v0.49.0**，commit `81ede5430d11d1b4020e8bf0d84fbf990896696e`。原始碼在 `runtime/ComfyUI`，Python依賴隔離於 `runtime/venv`。這些大檔／可重建環境不進Git；來源、版本、環境與啟動讀回保存research。軟體與模型的授權各自依原出處。
 
-這台觀測到i7-1165G7、約32GB系統RAM與Intel Iris Xe。R003已下載鎖版SDXS-512-DreamShaper三個必要權重，CPU完成兩張512² RGB圖；服務端5.320／3.634秒，含保存讀回5.413／3.664秒。兩張作者尚未驗收；GPU與FLUX仍未實測。逐次RAM量測抓到啟動器，真實worker各次峰值UNKNOWN，8GiB執行期保護未驗證。[結果](research/experiments/R003/RESULTS.md) · [完整分母](research/experiments/R003/statistics.json) · [執行續記](research/experiments/R003/WORKFLOW-A01.md)。
+這台觀測到i7-1165G7、約32GB系統RAM與Intel Iris Xe。R003 CPU完成兩張512² RGB圖；服務端5.320／3.634秒，含保存讀回5.413／3.664秒。使用者已檢視兩張，均因臉部歪斜不採用，素材接受0/2；不以本組設定擴方向或動畫。GPU與FLUX仍未實測。真實worker各次RAM峰值UNKNOWN，8GiB執行期保護未驗證。[最新回饋與分母](research/reviews/OWNER-20261217-01/RESULTS.md) · [原執行結果（歷史）](research/experiments/R003/RESULTS.md) · [執行續記](research/experiments/R003/WORKFLOW-A01.md)。
 
 ComfyUI本機介面預設 <http://127.0.0.1:8188>；研究入口使用 <http://127.0.0.1:8770/viewer/>，各輪沿同一頁。啟動命令在根目錄執行 `python sprite-comfyui-lab/tools/start_comfyui.py` 與 `python sprite-comfyui-lab/serve_viewer.py`；以實際健康檢查為準，不搶占既有服務。
 

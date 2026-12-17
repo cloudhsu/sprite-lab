@@ -13,3 +13,5 @@ SDXS來源卡宣告openrail++、tiny-sd宣告CreativeML OpenRAIL-M；SD-Turbo另
 來源：[SDXS](https://huggingface.co/IDKiro/sdxs-512-dreamshaper) · [tiny-sd](https://huggingface.co/segmind/tiny-sd) · [SD-Turbo](https://huggingface.co/stabilityai/sd-turbo)。鎖定revision、原metadata／模型卡、檔案SHA保存`../sprite-comfyui-lab/research/experiments/R003/candidate-sources.json`。
 
 SDXS的model_index與scheduler_config宣告不一致，原始JSON全數保留。本機受測euler/normal不可宣稱與官方Diffusers逐像素等價。CPU能完成、執行速度、局部修圖控制、人物美術與作者驗收各自判定；這個試驗沒有驗證GPT Image或FLUX。
+
+R003後續使用者回饋：seed42／43兩張原圖都不採用，原因是臉部歪斜，這組素材接受0/2。這不是所有小模型的品質結論，也未隔離失真的原因；不以此組設定擴方向或動畫。詳見[具名回饋](../sprite-comfyui-lab/research/reviews/OWNER-20261217-01/RESULTS.md)。
