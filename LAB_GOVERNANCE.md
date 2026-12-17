@@ -1,6 +1,6 @@
 # Sprite Lab 多系列實驗與日誌規範
 
-文件 ID：SPRITE-LAB-GOV-001｜版本 1.9｜2026-12-15｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
+文件 ID：SPRITE-LAB-GOV-001｜版本 1.10｜2026-12-17｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
 
 本文件管理跨 Lab 分工、命名、來源、日誌與檢視政策。各 Lab 的 METHOD、實驗契約及凍結證據繼續管各自方法；建立目錄不代表方法已驗證。實際目錄與大主題唯一索引為 [lab-registry.json](lab-registry.json)。
 
@@ -13,6 +13,7 @@
 | anatomy／sprite-anatomy-lab | 解剖參考、掌向、左右腳與檢查方法，供各生成方法引用 | A |
 | video／sprite-video-lab | 關鍵幀控制影片、原始時間戳抽幀、去背及 sprite 動畫驗證 | V |
 | pixel／sprite-pixel-lab | AI操作像素工具繪製角色，正面選風格、四向動作穩定再擴八向 | X |
+| comfyui／sprite-comfyui-lab | 節點工作流、模型／軟體版本鎖定、參照控制與可重現精靈圖製作 | U |
 | comparison／comparisons | 固定案例、跨方法比較與統計 | C |
 
 實驗與文章分別以 `(lab_id, experiment_id)`、`(lab_id, post_id)` 識別。每項資料有一個主要歸屬，跨 Lab 用路徑、版本及 hash 引用；shared 管共用來源和格式，不抄出另一份可漂移的當前規格。
@@ -20,6 +21,8 @@
 pixel 於 2026-12-15 建立，同日依使用者澄清，主線為AI搭建並操作像素工具直接繪製完整美術，不以產圖模型為必要條件。先驗工具及同角色正面候選，再選傳統像素風格／原生細緻度，之後做N/E/S/W四向動作，穩定後才擴八向。Pyxel供繪圖API與顯示驗證，與雲端PixelLab分開。R001重用Pose素材縮圖是已完成的前處理實驗，凍結結果和X001文圖不改寫；AI直接繪圖、產圖模型、像素轉換、靜態／headless／實機驗證分別記錄。固定畫布、錨點與時間軸，不能逐格置中消除漂移。共用工具和NES／SNES／後期參考集中既有 `docs/pixel-art-tools/`；定義與選風格紀錄在pixel Lab，不另設根 `doc/`。
 
 專案根目錄 `image-models/` 保存共用產圖模型名稱、價格、使用條件、官方能力及本地存取狀態；它不是新 Lab。API 存取測試的提示詞、原始回圖／失敗及收據放在 `comparisons/research/model-access/`，人物方法實驗繼續歸各 Lab/research。官方支援、離線封包有效、實際回圖、特定功能驗證及作者接受分層；金鑰只從使用者授權的專案外來源讀取，不納入 Git、提示詞或收據。
+
+2026-12-17新增ComfyUI Lab（U系列）。ComfyUI是工作流執行器，實際影像模型另記；每輪固定ComfyUI版本號／Git commit／dirty、frontend、Python／Torch與依賴lock、硬體／backend、UI workflow與API prompt／node schema的hash，以及所有模型／自訂節點的版本、來源與授權。下載程式、環境可啟動、graph可執行、產圖及美術接受是不同階段。`runtime/`放可重建的第三方程式、依賴、權重與快取且忽略版控；正式版本／執行／失敗收據與實驗原圖保存本Lab/research。新Lab不解除generation-hold，不把Luna內建產圖冒稱ComfyUI結果。跨Lab結論歸comparisons，共用來源只引用不搬走。
 
 ## 實驗紀錄
 

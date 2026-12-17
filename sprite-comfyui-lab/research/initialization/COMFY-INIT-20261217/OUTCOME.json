@@ -1,0 +1,36 @@
+{
+  "id": "COMFY-INIT-OUTCOME",
+  "software_status": "ENVIRONMENT_READY_CPU_NO_MODELS",
+  "comfyui_version": "0.49.0",
+  "source_commit": "81ede5430d11d1b4020e8bf0d84fbf990896696e",
+  "environment": {
+    "path": "environment-v2.json",
+    "sha256": "a93b63a8491014b23b27c18dfd6519e5666bbae0394dab833172c247585ab6f2"
+  },
+  "counts_this_initialization": {
+    "model_downloads": 0,
+    "workflow_submissions": 0,
+    "image_model_calls": 0,
+    "art_outputs": 0,
+    "U_articles": 0
+  },
+  "count_scope": "This initialization only, supported by its command log and API/browser receipts; not inferred service lifetime use.",
+  "checks": {
+    "path": "checks/final-integration.json",
+    "sha256": "017870d0b618ca100f01b5c9ecf00f6ae6035f0960a53ffac9f0cc667bfc3df7",
+    "status": "PASS"
+  },
+  "limits": [
+    "No FLUX load/latency/peak-RAM benchmark.",
+    "No GPU acceleration validated.",
+    "Core node schema existence is not graph validation.",
+    "Earlier browser showed workflow-resource warnings; no resources were downloaded or queued.",
+    "Image/art/owner acceptance remain separate from environment readiness."
+  ],
+  "next": "Freeze R001 RGBA load/save control, then compare selected postprocessing against the existing Python baseline.",
+  "release_decision": "Research initialization only; no project release or upstream version bump.",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  }
+}

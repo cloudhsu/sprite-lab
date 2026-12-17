@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ComfyUI Lab｜工作流與版本紀錄</title>
+<style>
+:root{font-family:"Microsoft JhengHei",system-ui,sans-serif;color:#203c42;background:#f4f5ef}*{box-sizing:border-box}body{max-width:1080px;margin:auto;padding:32px 22px;line-height:1.8}h1{font-size:clamp(26px,4vw,40px);line-height:1.4}a{color:#14665e}nav{display:flex;flex-wrap:wrap;gap:18px}section,.card{background:white;border:1px solid #d7e1db;border-radius:12px;padding:20px;margin:20px 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stats strong{display:block;font-size:30px}.muted{color:#607972}.version{overflow-wrap:anywhere}ol{padding-left:24px}li{margin:10px 0}.badge{padding:5px 12px;border-radius:20px;background:#fff1cb;display:inline-block}#error{color:#8b3e2b}@media(max-width:650px){.stats{grid-template-columns:1fr}body{padding:20px 14px}}
+</style>
+<p class="muted">SPRITE COMFYUI LAB · U 系列</p>
+<h1>2D 精靈圖研究｜ComfyUI 工作流實驗</h1>
+<p class="badge">已建立研究區；人物實驗尚未執行</p>
+<nav><a href="../00_START_HERE.md">Lab入口</a><a href="../METHOD.md">方法</a><a href="../EXPERIMENT_PLAN.md">計畫</a><a href="../references/CAPABILITIES.md">這台筆電可以做什麼</a><a href="../devlogs/index.html">U系列日誌</a><a href="http://127.0.0.1:8188" target="_blank" rel="noopener">ComfyUI本機介面</a></nav>
+<div class="stats"><div class="card"><strong>0</strong>模型呼叫</div><div class="card"><strong>0</strong>人物成品</div><div class="card"><strong>0</strong>作者接受的新圖</div></div>
+<section><h2>實際版本與環境</h2><p id="environment">載入正式初始化紀錄…</p><p class="version" id="version"></p><p id="error" hidden></p><a href="../research/initialization/COMFY-INIT-20261217/download.json">下載收據</a> · <a href="../research/initialization/COMFY-INIT-20261217/environment.json">環境／API版本快照</a> · <a href="../references/HARDWARE.md">硬體與FLUX評估</a></section>
+<section><h2>每輪要留下的流程</h2><ol><li>固定題目、參照與作者接受範圍。</li><li>鎖ComfyUI版本／Git commit、Python／Torch／依賴、模型與自訂節點。</li><li>保存UI圖、實際API prompt和node schema的JSON與hash。</li><li>具名預審後執行；保存原圖、所有失敗、node輸出和耗時。</li><li>原檔尺寸／alpha、後製、人物美術與動畫分開檢查。</li><li>有新實測發現才寫U日誌；作者接受與發布另記。</li></ol></section>
+<section><h2>目前可以做什麼</h2><p>先驗證無模型的圖片讀入／alpha保存與固定後製。這台初始採CPU；FLUX載入與速度尚未實測，模型仍未選定／下載。不同模型不是ComfyUI版本，兩者都要記。</p><p>目前沒有候選圖，不顯示空白假成果。各輪完成後沿用本頁增加實驗、階段、參照與結果選擇。</p></section>
+<script type="module">
+try{const res=await fetch('../research/initialization/COMFY-INIT-20261217/environment.json');if(!res.ok)throw Error('環境快照尚未完成，請讀下載收據。');const d=await res.json();document.getElementById('environment').textContent='環境：'+d.backend+'；Python '+d.python_version.split(' ')[0]+'；Torch '+d.packages.torch+'；人物實驗未執行。';document.getElementById('version').textContent='ComfyUI '+d.comfyui_version+'｜Git '+d.git_commit+'｜Frontend '+d.packages['comfyui-frontend-package'];}catch(error){document.getElementById('environment').textContent='版本與啟動狀態以正式收據為準。';const e=document.getElementById('error');e.hidden=false;e.textContent=error.message;}
+</script></html>

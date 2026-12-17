@@ -1,0 +1,9 @@
+{
+  "id": "COMFY-INIT-SNAPSHOT-SCOPE-A02",
+  "date": "2026-12-17",
+  "prior_retained": "snapshot-scope-amendment-A01.json",
+  "trigger": "Astra checked upstream custom-node whitelist exemptions in v0.49.0.",
+  "correction": "A custom whitelist flag, including the equals syntax, prevents declaring all custom nodes disabled; mark UNKNOWN. Recognize explicit disable-partner-nodes and disable-api-nodes as well as offline.",
+  "existing_snapshot_scope": "Initialization argv has no whitelist, so preserved environment-v2 server observations remain supported. This change adds future parser handling, not new graph or model evidence.",
+  "owner_review": {"status": "NOT_REVIEWED", "label": "作者尚未驗收"}
+}

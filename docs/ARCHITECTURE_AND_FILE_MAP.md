@@ -1,8 +1,10 @@
 # 實際目錄、來源與改名銜接
 
-文件 ID：SPRITE-LAB-MAP-001｜版本 1.7｜2026-12-07｜狀態 CURRENT STRUCTURE｜分類：內部工程｜維護 root。
+文件 ID：SPRITE-LAB-MAP-001｜版本 1.8｜2026-12-17｜狀態 CURRENT STRUCTURE｜分類：內部工程｜維護 root。
 
 ## 主入口與權威
+
+2026-12-17新增 `sprite-comfyui-lab`（comfyui／U系列），權威仍由registry取得。`runtime/ComfyUI`是忽略的官方checkout，`runtime/venv`是隔離依賴；實際版本／環境、workflow UI／API JSON、node schema、模型與自訂節點hash及所有實驗結果歸該Lab的research。新Lab沒有evidence目錄；軟體下載不等於模型可跑或人物方法通過。入口見[ComfyUI Lab](../sprite-comfyui-lab/00_START_HERE.md)。
 
 整個 Sprite Lab 的經驗提煉統一保留於 repo 根目錄 `evidence/`，入口為 `evidence/README.md`。此處放跨 Lab 案例、去識別候選、來源 hash 與演化對照；原始 experiments、提示詞、原圖、圖層、檢查和製作來源保留在各 Lab 的 research/；日誌文圖仍在 devlogs/。各 Lab 不再建立 evidence/。原先混用名稱的 research/evidence 邊界依 ADR-004 更正；根 evidence 只管技能蒸餾。去識別候選、人工隱私審查、正式 Eval 與 Skill 採用分開記錄。
 

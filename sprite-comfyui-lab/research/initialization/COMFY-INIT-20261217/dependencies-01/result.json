@@ -1,0 +1,53 @@
+{
+  "status": "DEPENDENCIES_INSTALLED",
+  "backend": "CPU",
+  "steps": [
+    {
+      "step": "cpu-torch",
+      "command": [
+        "D:\\Cloud\\sprite-lab\\sprite-comfyui-lab\\runtime\\venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "--isolated",
+        "--disable-pip-version-check",
+        "install",
+        "--only-binary=:all:",
+        "--index-url",
+        "https://download.pytorch.org/whl/cpu",
+        "torch",
+        "torchvision"
+      ],
+      "started_at_utc": "2026-12-17T02:20:42.399583+00:00",
+      "finished_at_utc": "2026-12-17T02:22:36.185465+00:00",
+      "exit_code": 0,
+      "log": "research/initialization/COMFY-INIT-20261217/dependencies-01/cpu-torch.log",
+      "log_sha256": "8582f001bcf91eda89c15123175e751078d86d02d9ea5f31ca8962dca0339417"
+    },
+    {
+      "step": "comfy-core",
+      "command": [
+        "D:\\Cloud\\sprite-lab\\sprite-comfyui-lab\\runtime\\venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "--isolated",
+        "--disable-pip-version-check",
+        "install",
+        "--only-binary=:all:",
+        "--index-url",
+        "https://pypi.org/simple",
+        "-r",
+        "D:\\Cloud\\sprite-lab\\sprite-comfyui-lab\\runtime\\ComfyUI\\requirements.txt"
+      ],
+      "started_at_utc": "2026-12-17T02:22:36.190769+00:00",
+      "finished_at_utc": "2026-12-17T02:26:26.286019+00:00",
+      "exit_code": 0,
+      "log": "research/initialization/COMFY-INIT-20261217/dependencies-01/comfy-core.log",
+      "log_sha256": "f314da6186ab76574b4f5d6cf94013e0a91d7d12a140577bc778a75e7efb61c8"
+    }
+  ],
+  "comfyui_commit": "81ede5430d11d1b4020e8bf0d84fbf990896696e",
+  "requirements_sha256": "c29840b8f2735e5cbfdb99fd0d5f3eb4d2cd1a8eba7e8d1e296f91aaa3c27d6c",
+  "freeze_sha256": "37f66c762637fe9628a3db2e030bc6d587e28e271fecc6041c345e7e6bfdef2f",
+  "generation_calls": 0,
+  "models_downloaded": []
+}

@@ -1,0 +1,61 @@
+# Local browser state and process bookkeeping; keep experiment evidence.
+/sprite-layer-lab/runtime/qa-profile/
+/sprite-layer-lab/runtime/server.json
+/sprite-layer-lab/runtime/qa-browser.json
+/sprite-layer-lab/runtime/http-stdout.log
+/sprite-layer-lab/runtime/http-stderr.log
+/sprite-layer-lab/runtime/qa-browser.log
+
+# Rebuildable interpreter, environment, dependency, and editor caches.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+Desktop.ini
+/.idea/
+/.vscode/
+
+# Local credentials, never experiment request/response records.
+.env
+.env.*
+!.env.example
+
+# Regenerated delivery archives duplicate the checked-in diary folder.
+/實驗日誌_FB_Threads_*.zip
+/sprite-*-lab/devlogs/*.zip
+/comparisons/devlogs/*.zip
+/sprite-*-lab/runtime/qa-profile/
+/sprite-*-lab/runtime/server.json
+/sprite-*-lab/runtime/qa-browser.json
+/sprite-*-lab/runtime/http-stdout.log
+/sprite-*-lab/runtime/http-stderr.log
+/sprite-*-lab/runtime/qa-browser.log
+
+# Isolated diagnostic replays; authoritative raw logs and receipts are in evidence.
+/sprite-*-lab/runtime/REPLAY-*/
+# Isolated R032 saved-PNG control replay; authoritative receipts remain in evidence.
+/sprite-layer-lab/runtime/R032-CONTROL-IO-*/
+# Transient role recovery / CLI event streams. Exact job packets, call scripts,
+# artifact metadata, raw PNGs and recovery evidence are retained in evidence.
+/sprite-pose-lab/runtime/role-recovery-*/
+/sprite-pose-lab/runtime/R009/
+/sprite-pose-lab/runtime/R010/
+/sprite-pose-lab/runtime/R011/
+/sprite-pose-lab/runtime/production-*/
+/sprite-pose-lab/runtime/R01[2-9]/
+/sprite-pose-lab/runtime/R02[0-9]/
+
+# Intentionally retained: per-Lab research/** (failures, attempts, layers,
+# checkpoints, logs, previews and amendments), the diary TXT/PNG/HTML package,
+# runtime generation-hold.json, helper scripts, and closeout/readback receipts.
+
+/sprite-pose-lab/runtime/R03[0-9]/
+
+# Local byte-preserving Git recovery copies; the integration receipt is tracked in docs.
+/sprite-*-lab/runtime/GIT-PRESERVE-*/

@@ -17,11 +17,14 @@
 | 解剖結構與姿勢 | [anatomy](sprite-anatomy-lab/00_START_HERE.md) | [anatomy 日誌](sprite-anatomy-lab/devlogs/index.html) |
 | 關鍵幀影片轉精靈圖 | [video](sprite-video-lab/00_START_HERE.md) | [video 日誌](sprite-video-lab/devlogs/index.html) |
 | AI 像素繪圖與動作驗證 | [pixel](sprite-pixel-lab/00_START_HERE.md) | [pixel 日誌](sprite-pixel-lab/devlogs/index.html) |
+| ComfyUI 工作流與版本驗證 | [comfyui](sprite-comfyui-lab/00_START_HERE.md) | [ComfyUI 日誌](sprite-comfyui-lab/devlogs/index.html) |
 | 方法比較 | [comparisons](comparisons/00_START_HERE.md) | [比較日誌](comparisons/devlogs/index.html) |
 
 各系列日誌網頁可直接用瀏覽器開啟，篇數與草稿／發布狀態由各系列閱讀頁及 series.json 取得。pose 正在製作八動作八方向；2026-12-07補齊受擊東向，受擊已有八向診斷動畫。跑步四欄兩圖試驗保住完整靴刃，但跨來源接點仍須核人物尺度及步態，見 [MOTION-004](sprite-pose-lab/research/production/MOTION-004-20261207/WORKFLOW.md)。可選診斷槽包含已知失敗，不能當作合格動畫數；64段尚未完成，作者尚未驗收新批次。anatomy、video 和 CMP001 尚未執行獨立方法驗證；video 沒有影片或 sprite 產物。共用輸入見 [shared](shared/README.md)。
 
 pixel先研究AI搭建／使用像素繪圖工具；R002一般比例與R003 Q版已有原生正面候選，樣式待選，再做N/E/S/W四向動作，穩定後才八向。見 [實驗定義](sprite-pixel-lab/EXPERIMENT_DEFINITION.md) 與 [紅白機／超任／後期參考](docs/pixel-art-tools/PIXEL_ART_REFERENCES.md)。操作教學排X001，R001縮圖日誌順延X002，保留原稿與編號對照，不把縮圖當直接繪製。
+
+2026-12-17建立 `sprite-comfyui-lab`，官方ComfyUI釘選v0.49.0、commit `81ede5430d11d1b4020e8bf0d84fbf990896696e`，隔離CPU環境；下載與實際環境收據留research，程式／權重／環境不進Git。每輪記UI與API workflow、軟體／模型／節點版本和hash。研究頁 <http://127.0.0.1:8770/viewer/>，ComfyUI本機介面 <http://127.0.0.1:8188>；目前沒有模型權重、人物產圖或U系列文章。硬體為i7-1165G7／約32GB RAM／Iris Xe，FLUX載入與速度未實測，先不作本機大量產圖主線。
 
 - [專案入口與目前狀態](sprite-layer-lab/00_START_HERE.md)
 - [實驗方法](sprite-layer-lab/METHOD.md)、[文件與證據治理](sprite-layer-lab/GOVERNANCE.md)

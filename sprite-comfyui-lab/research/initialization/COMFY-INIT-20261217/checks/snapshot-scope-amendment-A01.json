@@ -1,0 +1,16 @@
+{
+  "id": "COMFY-INIT-SNAPSHOT-SCOPE-A01",
+  "date": "2026-12-17",
+  "original_retained": "../environment.json",
+  "original_review_retained": "../astra-review.json",
+  "trigger": "Astra found bootstrap CPU/custom/partner/zero-use fields hardcoded in the reusable snapshot tool.",
+  "correction": "Schema2 separates local checkout/interpreter and launcher receipt from actual responding server devices/argv. Missing service data remains UNKNOWN; absence of a disable flag does not prove a node is enabled. Lifetime calls/download inventory are UNKNOWN; only this GET probe's own operations are zero.",
+  "new_snapshot": "../environment-v2.json",
+  "initialization_scope": "Original zero-workflow/zero-download claims are supported by this initialization's command and API receipts only; they are not a general inference available from arbitrary future GET probes.",
+  "checks": {
+    "standard_unittest": {"passed": 8, "total": 8, "exit_code": 0},
+    "all_lab_structure": {"status": "PASS", "exit_code": 0},
+    "new_snapshot_API": {"read_ok": 5, "total": 5, "backend": "CPU"}
+  },
+  "owner_review": {"status": "NOT_REVIEWED", "label": "作者尚未驗收"}
+}

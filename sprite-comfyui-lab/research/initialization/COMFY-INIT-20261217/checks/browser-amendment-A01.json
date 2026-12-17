@@ -1,0 +1,10 @@
+{
+  "type": "BROWSER_LOCATOR_CORRECTION",
+  "first_check": "Assertion failed for app_children > 0 because the initial test queried #app.",
+  "diagnostic": "DOM-A01.json records the actual frontend root #vue-app and rendered #graph-canvas.",
+  "change": "Use the actual frontend root and require a real graph canvas; retain initial diagnostic.",
+  "verified_result": "browser.json PASS; both pages render, runtime paths are blocked, queue and history remain empty.",
+  "first_workflow_resource_warning": "DOM-A01 showed three unsatisfied workflow resource issues; no download-all, graph run, model install or resource repair was performed. Later fresh-page check recorded no visible warning at that instant. No claim that any model workflow is ready.",
+  "program_source_changes": 0,
+  "model_calls": 0
+}
