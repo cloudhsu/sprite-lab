@@ -1,0 +1,33 @@
+{
+  "status": "PRE_IMAGE_READER_PERMISSION_FAILURE",
+  "image_tool_invocations": 0,
+  "raw_images": 0,
+  "command_event": {
+    "type": "CommandExecution",
+    "id": "exec-3a8a27a6-2e65-4077-9e5d-d27721c8a680",
+    "process_id": "57747",
+    "command": [
+      "C:\\WINDOWS\\system32\\cmd.exe",
+      "/c",
+      "python -X utf8 sprite-comfyui-lab/tools/face_source_reader.py --job COMFY-R004-FACE-A02"
+    ],
+    "cwd": "file:///D:/Cloud/sprite-lab",
+    "parsed_cmd": [
+      {
+        "type": "unknown",
+        "cmd": "\"C:\\\\WINDOWS\\\\system32\\\\cmd.exe\" /c 'python -X utf8 sprite-comfyui-lab/tools/face_source_reader.py --job COMFY-R004-FACE-A02'"
+      }
+    ],
+    "source": "unified_exec_startup",
+    "status": "failed",
+    "aggregated_output": "Traceback (most recent call last):\r\n  File \"D:\\Cloud\\sprite-lab\\sprite-comfyui-lab\\tools\\face_source_reader.py\", line 11, in <module>\r\n    guard.put(job/'source-export.json',{'job_id':a.job,'at_utc':datetime.now(timezone.utc).isoformat(),'source_sha256':digest,'dispatch_claim_sha256':guard.sha(job/'dispatch-claim.json'),'exclusive_export':True})\r\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"D:\\Cloud\\sprite-lab\\sprite-comfyui-lab\\tools\\face_trial_v4.py\", line 30, in put\r\n    with p.open('x', encoding='utf-8', newline='\\n') as f:\r\n         ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Python314\\Lib\\pathlib\\__init__.py\", line 771, in open\r\n    return io.open(self, mode, buffering, encoding, errors, newline)\r\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nPermissionError: [Errno 13] Permission denied: 'D:\\\\Cloud\\\\sprite-lab\\\\sprite-comfyui-lab\\\\research\\\\experiments\\\\R004\\\\attempts\\\\COMFY-R004-FACE-A02\\\\source-export.json'\r\n",
+    "exit_code": 1,
+    "duration": {
+      "secs": 0,
+      "nanos": 719887100
+    }
+  },
+  "cause": "Original Luna read-only sandbox could read all inputs but not create source-export receipt. No elevation requested.",
+  "batch_stopped": true,
+  "hold_close": "checks/close-A04.json"
+}

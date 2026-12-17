@@ -1,0 +1,23 @@
+{
+  "status": "APPROVED_BOUNDED_TRIAL",
+  "candidate_sha256": "f14f4342648c8cecf42584a8a0d2451097007d6c4fe3f9f285298cd4fbf7f9cc",
+  "jobs": ["COMFY-R004-FACE-A03", "COMFY-R004-FACE-B03"],
+  "reviewer": "Astra, existing reviewer session",
+  "candidate_bound_files_verified": 171,
+  "additional_required_files": [
+    {"path": "sprite-comfyui-lab/tools/audit_face_dispatch.py", "sha256": "0cd2d5d3ac974f8722e7e06af28387865eb755d608688006b466b0a26a867b66"},
+    {"path": "sprite-comfyui-lab/research/experiments/R004/dispatch-A05.md", "sha256": "92d217669d6953c1229e0b878425220dac64777e0006db00ca816d3dea6e40da"}
+  ],
+  "required_dispatch_sequence": [
+    "Root verifies the two supplementary digests before using the dispatch procedure. Root claims the named job, creates its exclusive source-export authorization, and registers exactly one exclusive dispatch intent by running the bound ticket operation while the lease matches.",
+    "Root sends the frozen loader once to the original Luna session. Stop on failed or ambiguous transport. The read-only reader checks the lease, claim, export authorization and verified source bytes. Its authorization can be read repeatedly and does not atomically consume an image call.",
+    "Before collecting or closing the lease, root runs the bound audit on the complete post-claim turn. Require one successful reader execution, one completed host image event and one completed turn. A failed audit stops the batch; account for all observed attempts.",
+    "Require the exact loader, exact reader command and source bundle, same-cell terminal result, original-session host prompt, reference path and SHA, explicit opaque request, and matching saved artifact path and copied raw hash. A03 must pass both audit and collection before B03 is dispatched."
+  ],
+  "limits": [
+    "The two fresh per-arm image request packets are byte-identical to the corresponding original planned packets. Each new job allows one built-in image invocation, no retries, no API, no local model, and no elevated worker permissions.",
+    "Keep A01 as one image-tool invocation with no image. Keep A02 as one failed reader dispatch with zero image invocations; B01 and B02 were not dispatched. Cumulative image-tool invocation cap is three including A01.",
+    "Reuse the eight completed calibration graphs and allow only the two outstanding pure compositions. Restore the original parent hold on close. New art owner review remains NOT_REVIEWED."
+  ],
+  "review_actions": "Hash and source review only; no claim, ticket, lease change, graph execution or image generation."
+}

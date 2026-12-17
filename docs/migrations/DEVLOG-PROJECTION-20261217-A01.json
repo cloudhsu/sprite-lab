@@ -1,0 +1,31 @@
+{
+  "reason": "All-lab validation found existing L027/L028 TXT copies ahead of generated metadata/reader. Reproject authoritative author TXT without rewriting it.",
+  "command": "python -X utf8 tools/devlog_series.py --lab layer",
+  "result": {
+    "status": "PASS",
+    "topics": 57,
+    "images": 342,
+    "published": 17,
+    "drafts": 40,
+    "article_or_image_writes": 0,
+    "check": false,
+    "changed_projections": 5
+  },
+  "author_artifacts_verified_unchanged": 399,
+  "affected_metadata": [
+    {
+      "path": "sprite-layer-lab/research/publications/LAYER-SERIES/posts/L027/post.json",
+      "changed_keys": [
+        "agent_drafts"
+      ]
+    },
+    {
+      "path": "sprite-layer-lab/research/publications/LAYER-SERIES/posts/L028/post.json",
+      "changed_keys": [
+        "agent_drafts"
+      ]
+    }
+  ],
+  "article_or_image_writes": 0,
+  "publication_events_changed": false
+}

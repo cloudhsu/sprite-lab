@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "stage_audit_scope": "Index before adding this receipt itself",
+  "staged_paths": 271,
+  "staged_worktree_bytes": 10915249,
+  "largest_files": [
+    {
+      "path": "sprite-comfyui-lab/research/experiments/R004/attempts/COMFY-R004-FACE-B03/raw.png",
+      "bytes": 1807020
+    },
+    {
+      "path": "sprite-comfyui-lab/research/experiments/R004/attempts/COMFY-R004-FACE-A03/raw.png",
+      "bytes": 1718791
+    },
+    {
+      "path": "sprite-comfyui-lab/research/experiments/R004/environment-object_info.json",
+      "bytes": 924354
+    },
+    {
+      "path": "sprite-comfyui-lab/research/experiments/R004/mapped/A/candidate.png",
+      "bytes": 333703
+    },
+    {
+      "path": "sprite-comfyui-lab/devlogs/U002_修臉前先驗遮罩_白色不一定是1/02_當時問題.png",
+      "bytes": 331680
+    }
+  ],
+  "forbidden_runtime_models_keys": [],
+  "reviewed_source_hashes_verified": 30,
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  },
+  "AI_art_reviews_completed": 2,
+  "AI_observed_face_improvements": 2,
+  "AI_art_acceptance_claim": false,
+  "unit_tests": {
+    "command": "python -X utf8 -m unittest discover -s sprite-comfyui-lab/tests -p test_face_trial*.py -v",
+    "passed": 7,
+    "seconds": 0.163,
+    "scope": "Geometry/mask and lease regressions; final v5 execution also verified by live round and original Astra."
+  },
+  "browser": {
+    "path": "checks/BROWSER-A02/browser-delivery.json",
+    "sha256": "be556db080583d76e935b8392938df4cf5c9bb358eb70edac373a376111f72d7",
+    "wide_viewport": 1280,
+    "mobile_viewport": 390,
+    "stages": 5
+  },
+  "lab_validation": {
+    "command": "python -X utf8 tools/validate_labs.py",
+    "status": "PASS",
+    "issues": []
+  },
+  "comfy_devlog_projection_check": "PASS:2drafts/12PNG,0published",
+  "layer_projection_repair": "Muse existing agent-draft links only;399 TXT/PNG unchanged; docs/migrations/DEVLOG-PROJECTION-20261217-A02.json",
+  "whitespace_check": "PASS with CR-at-EOL for generated CSV; two frozen actual-call.js.snapshot EOF blank lines retained and specifically excluded. No source-code whitespace failure.",
+  "hold_sha256": "99aae1619e001495ff7d6d204f25042dda88fa82d7124b4a6d4f84f093211ef0",
+  "extra_model_or_graph_calls_for_checks": 0,
+  "git_commit_status": "PRE_COMMIT; root commits/pushes and reads remote after this receipt"
+}

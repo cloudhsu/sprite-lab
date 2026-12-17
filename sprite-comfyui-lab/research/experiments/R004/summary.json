@@ -1,0 +1,91 @@
+{
+  "round": "R004",
+  "calibration": "PASS",
+  "imagegen_builtin_tool_invocations": 3,
+  "returned_native_images": 2,
+  "input_failed_tool_invocations": 1,
+  "old_B01_invocations": 0,
+  "A02_pre_image_reader_failures": 1,
+  "old_B02_invocations": 0,
+  "A05_fresh_invocations": 2,
+  "imagegen_API_calls": 0,
+  "local_model_calls": 0,
+  "Comfy_graph_submissions": 10,
+  "calibration_graphs": 8,
+  "initial_calibration_exact_passes": 2,
+  "initial_calibration_exact_failures": 2,
+  "new_calibration_exact_passes": 4,
+  "calibration_recovery": "L8 decode white0.996108949→same support RGBwhite1.0; preserved original FAIL",
+  "final_compositions": 2,
+  "automatic_retries": 0,
+  "explicit_reviewed_recovery_work_orders": 2,
+  "groups": [
+    {
+      "group": "A",
+      "job_id": "COMFY-R004-FACE-A03",
+      "image_calls": 1,
+      "raw_sha256": "b35fdfd341094096ee8c7676a91b7f2ab5163aff5c61f56766f9e9389b6b0f2f",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "image_tool_elapsed_ms": 37639,
+      "mapped_sha256": "9e13eda9b09cae838b6f40f0f015b60e695b770672c06370db005cb344545e87",
+      "final_sha256": "22a51822dd9996c7375a75d7ed1af03e3f0894f88fbf6abe8954857140e503cf",
+      "final_composite_exact_recipe": true,
+      "final_outside_mask_changed_pixels": 0,
+      "outside_mask_pixel_denominator": 259654,
+      "inside_mask_changed_pixels": 2490,
+      "inside_mask_pixel_denominator": 2490,
+      "mapped_model_outside_mask_changed_pixels": 259090,
+      "mapped_model_observed_outside_mask_denominator": 259654,
+      "raw_observed_domain": "whole512 canvas after fixed mapping",
+      "owner_review": {
+        "status": "NOT_REVIEWED",
+        "label": "作者尚未驗收"
+      }
+    },
+    {
+      "group": "B",
+      "job_id": "COMFY-R004-FACE-B03",
+      "image_calls": 1,
+      "raw_sha256": "0ee10258e759d450b1678cd225c1b0eeebcdaaeb66d5a12cabcda9dc9d86b1f7",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "image_tool_elapsed_ms": 17293,
+      "mapped_sha256": "f2b8f75dc3c7fbd69ca589b296231a6265edae6c64f7b86719b39f0f6db02586",
+      "final_sha256": "15f127cdbb6e12e5e9bb8feca3e200695cc1e20b434a7be786c87b88e5f55150",
+      "final_composite_exact_recipe": true,
+      "final_outside_mask_changed_pixels": 0,
+      "outside_mask_pixel_denominator": 259654,
+      "inside_mask_changed_pixels": 2490,
+      "inside_mask_pixel_denominator": 2490,
+      "mapped_model_outside_mask_changed_pixels": 13876,
+      "mapped_model_observed_outside_mask_denominator": 13894,
+      "raw_observed_domain": "head128 crop only after fixed mapping; original crop exterior UNKNOWN",
+      "owner_review": {
+        "status": "NOT_REVIEWED",
+        "label": "作者尚未驗收"
+      }
+    }
+  ],
+  "program_result": "PASS",
+  "quality_successes": "NOT_ASSESSED_BY_PROGRAM",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  },
+  "owner_reviewed_new_candidates": 0,
+  "owner_accepted_new_candidates": 0,
+  "owner_rejected_new_candidates": 0,
+  "acceptance_denominator": "0 reviewed / 2 new candidates; no acceptance rate yet",
+  "limits": [
+    "n=1 each; fixed A then B",
+    "Context and face sampling density coupled",
+    "Mapped RGB difference is not semantic defect measurement",
+    "Outside-mask exact protection comes from compositing, not imagegen",
+    "R003 source remains owner REJECTED; other body defects retained"
+  ]
+}

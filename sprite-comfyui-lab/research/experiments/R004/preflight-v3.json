@@ -1,0 +1,25 @@
+{
+  "status": "APPROVED_BOUNDED_TRIAL",
+  "candidate_sha256": "f0adaeb091811f9aedb764b9451eac48c8d548b8672afba0deca59f2dfd80eae",
+  "jobs": ["COMFY-R004-FACE-A01", "COMFY-R004-FACE-B01"],
+  "reviewer": "Astra, existing reviewer session",
+  "scope": "R004 v3 RGB-mask calibration recovery on the frozen R003 A01 source.",
+  "checks": {
+    "bound_hashes_verified": 102,
+    "runtime_input_hashes_verified": 8,
+    "unique_new_graphs": 6,
+    "new_graphs_started_at_review": 0,
+    "rgb_channels_exactly_equal_original_l8": true,
+    "full_and_head_white_pixels_each": 2490,
+    "placement_A_xy": [0, 0],
+    "placement_B_xy": [184, 8],
+    "fresh_lease_and_attempt_paths": true
+  },
+  "calibration_gate": "All four new comfy-v3 images must match their frozen targets pixel-for-pixel. Directly compare the two new COLOR result PNGs and retain both hashes and the pixel difference count before opening the Luna lease. In face_trial_v3.py line 154 the redundant A_B_diagnostic_equal field reads the historical L8 pair. The separate new COLOR tests against one common expected image already enforce equality transitively.",
+  "limits": [
+    "Preserve the four prior graphs and the original failed calibration. Four new calibration graphs and up to two final pure compositions bring the cumulative graph cap to ten.",
+    "Maximum two original Luna built-in edits, A then B, one per named job, zero retries. No API key, no local model calls. Restore the parent hold.",
+    "Fixed whole-canvas mapping, opaque editable support. Context and sampling density are coupled, n=1 per arm. Outside-mask equality measures compositor protection.",
+    "No graph or model was run by this reviewer. New output owner review is NOT_REVIEWED."
+  ]
+}

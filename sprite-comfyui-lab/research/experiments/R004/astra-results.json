@@ -1,0 +1,74 @@
+{
+  "status": "REVIEWED_BOUNDED_RESULTS",
+  "reviewer": "Astra, existing reviewer session",
+  "owner_review": "NOT_REVIEWED",
+  "source_owner_decision": "R003 A01 remains rejected for facial skew",
+  "visible_observations": {
+    "original": "At native full view the eyes read as dark slashes, the nose as a light streak and the pale outline crosses the mouth. The head window exposes the discontinuity more clearly.",
+    "A_full_input": "The eye pair, bridge, nostrils and closed lip line read together in a slightly screen-left view. The brow is sharply drawn and the jaw shadow is distinct. The native return retains the standing full figure and broad arrangement of armour and props; hair, facial modelling and armour highlights were redrawn. The expression now reads as stern. Exact original expression and identity fidelity remain unconfirmed.",
+    "B_crop_input": "The native portrait gives both eyes, nose tip and lips a continuous three-quarter facial structure. Skin and hair are finer and smoother than the original painted marks. At matched 128-window scale B reads softer around the eyes and the lower face/neck is warmer than A. The detailed native portrait is not the delivered facial resolution. Body outside the crop was not observed by B.",
+    "fixed_return_boundaries": "Both final windows retain the parent hair silhouette and scarf. The warm original ear edge against smoothly modelled skin and the change of texture at the temple/neck are visible. No unmistakable doubled eye, displaced jaw or open seam at the inspected scales. Seam acceptability and character likeness are owner decisions. Original hands and props remain unresolved."
+  },
+  "verification": {
+    "unique_completed_original_session_turns_checked": 2,
+    "reader_and_image_events_each_turn": [
+      1,
+      1
+    ],
+    "checks": "Read the actual post-claim transcript through task_complete; verified its prefix hash, exact loader call ID, reader bundle source, host prompt/reference hash/opaque flag and matching saved raw bytes. Read audit and same-cell collection records. Independently reconstructed both final RGB arrays from mapped pixels and binary mask.",
+    "wait_ms": [
+      37639,
+      17293
+    ],
+    "image_tool_invocations": 3,
+    "returned_images": 2,
+    "pre_image_reader_failures": 1,
+    "comfy_submissions": 10,
+    "calibrations": 8,
+    "final_graphs": 2,
+    "original_hold_restored": true,
+    "recipe_difference_pixels": [
+      0,
+      0
+    ],
+    "outside_changes": [
+      0,
+      0
+    ],
+    "outside_pixels_each": 259654,
+    "inside_changes_each": 2490
+  },
+  "limits": "One image per arm, fixed order. Input extent and effective face sampling density change together. The protected exterior establishes compositor fidelity. It does not measure model edit precision or establish an overall art or pixel-art pass. Prior rejection and the new owner review statuses remain separate.",
+  "sources_sha256": {
+    "preflight-v5.json": "eee7442c2e66750ba87cb68fd6138ca10e7b7b1aab91ba223185c3a856aa0f8e",
+    "summary.json": "ea312b52eaabd6d0ba92124e10818b42658a993694230e39890bdc5c7147c31c",
+    "RESULTS.md": "bec1e001df1b4d49e4e7b91ed4d472378cd09fdf69d5e981cba6be0eb4c58df6",
+    "WORKFLOW-A03.md": "6e8217d98e0c07c28eeb6d9bfe48b155b106e323f57061912aa1cdd2dfaa027d",
+    "inputs/full.png": "5e1122b27d09d3bc0a70262c753eaa9b983c85c495d8f511b289a36cf898e1ce",
+    "inputs/head.png": "2da448c35d348d2570bb8636132fccb3219070bb8859d293eca85a6ce495d1c4",
+    "inputs/mask-full.png": "98459d131f66542c29c3b32a1e3489157452efdef67cf5ff920b862b59e30c89",
+    "diagnostics/head-comparison-original-A-B.png": "56878448c9a75026c1d17ece3f320617748893e87338826b3728453ecfb81691",
+    "checks/close-A05.json": "1b03c6e1316733c9a84251156501530bb91f2e181ebb3cf4de844f7ab2e2f4ab",
+    "checks/calibration-v3-direct-comparison.json": "b920608595d87d4f2862cc46f62b47f055a7ec89574bec759b4cc254c187769e",
+    "attempts/COMFY-R004-FACE-A01/failure.json": "469ddc1793d7d8b4796e5f25f662ef919b103ce1fd2d0267794f9629cf4f3894",
+    "attempts/COMFY-R004-FACE-A02/reader-failure.json": "eb9ab53ed444d58a63cb54d5c78dcf46fa898c6ccf2835bf699cc585345063ef",
+    "attempts/COMFY-R004-FACE-A03/dispatch-audit.json": "63a09e26ebc4045aa462c4ce05bdcc98102c019d23799552a29405230fcb23c7",
+    "attempts/COMFY-R004-FACE-A03/gui-result.json": "5db5cb543dc6864f79a24e80a2a9364483c4fc6b1d1fe94d1cc5a03d16fd5da1",
+    "attempts/COMFY-R004-FACE-A03/raw.png": "b35fdfd341094096ee8c7676a91b7f2ab5163aff5c61f56766f9e9389b6b0f2f",
+    "attempts/COMFY-R004-FACE-A03/loader-call.js": "4e9b85c52d0ede6ade642052949c2bbce9bf8e4e88c11ef2e6e21250f76c3aee",
+    "attempts/COMFY-R004-FACE-A03/tool-packet.json": "5e9a7e22168ffa9a8b284d0fcad3d8acb06eef1de263d72665b7738cc987002d",
+    "attempts/COMFY-R004-FACE-A03/source-export.json": "6f41a236afa20d2103981dd9dbd0340ea11f707de0474728af0bbb495585a56e",
+    "attempts/COMFY-R004-FACE-A03/host-generation-event.json": "74995f30fc89f811fda4701e9a59133f36087af674d34c9f4070304afc4f0bd5",
+    "mapped/A/mapping.json": "eedc8530b96f1a2c5088862fc3b188e6efd00ae45b931bd5f855a2ad115bfde0",
+    "comfy-v3/COMPOSITE-A/result.png": "22a51822dd9996c7375a75d7ed1af03e3f0894f88fbf6abe8954857140e503cf",
+    "attempts/COMFY-R004-FACE-B03/dispatch-audit.json": "be3cb9f577b9f3fc4fcc09ed6eadded2d3a1a0f5b853560633d8e7af94fbdff0",
+    "attempts/COMFY-R004-FACE-B03/gui-result.json": "c498705f233faace6000a68300d28fb6569625371ba54d05530920a463c3b1dc",
+    "attempts/COMFY-R004-FACE-B03/raw.png": "0ee10258e759d450b1678cd225c1b0eeebcdaaeb66d5a12cabcda9dc9d86b1f7",
+    "attempts/COMFY-R004-FACE-B03/loader-call.js": "890289233ea88b7f0cc0be7c3b93a9910c64d83519ca43f0226fa3ca660540d5",
+    "attempts/COMFY-R004-FACE-B03/tool-packet.json": "88dd41d8ee54366d7fbe7ef404743ffc95867e62df97fcdf8429ba1cc6ec2027",
+    "attempts/COMFY-R004-FACE-B03/source-export.json": "7e038058b9a0264073b35743d91b4581982d89ee54623b60a0eaef56f0b20e24",
+    "attempts/COMFY-R004-FACE-B03/host-generation-event.json": "661d376e9d2f7840f6299ea1828d649c1fb4d81df7a8b80b2ad078bcbe9d1740",
+    "mapped/B/mapping.json": "2a71298d59e21784bde45bf67cb560e80a1da4a2d0c82c3fda06403d7795a8fd",
+    "comfy-v3/COMPOSITE-B/result.png": "15f127cdbb6e12e5e9bb8feca3e200695cc1e20b434a7be786c87b88e5f55150"
+  }
+}

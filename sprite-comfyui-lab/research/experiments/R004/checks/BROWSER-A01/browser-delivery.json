@@ -1,0 +1,193 @@
+{
+  "status": "PASS",
+  "stages": [
+    {
+      "stage": "heads",
+      "labels": [
+        "原始退回圖",
+        "A組｜整圖輸入",
+        "B組｜頭頸裁圖輸入"
+      ],
+      "sizes": [
+        [
+          128,
+          128
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          128,
+          128
+        ]
+      ],
+      "links": [
+        "http://127.0.0.1:8770/research/experiments/R004/inputs/head.png",
+        "http://127.0.0.1:8770/research/experiments/R004/diagnostics/final-head-A.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-A03/raw.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-A03/gui-result.json",
+        "http://127.0.0.1:8770/research/experiments/R004/comfy-v3/COMPOSITE-A/ui.json",
+        "http://127.0.0.1:8770/research/experiments/R004/diagnostics/final-head-B.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-B03/raw.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-B03/gui-result.json",
+        "http://127.0.0.1:8770/research/experiments/R004/comfy-v3/COMPOSITE-B/ui.json"
+      ]
+    },
+    {
+      "stage": "raw",
+      "labels": [
+        "原始退回圖",
+        "A組｜整圖輸入",
+        "B組｜頭頸裁圖輸入"
+      ],
+      "sizes": [
+        [
+          512,
+          512
+        ],
+        [
+          1254,
+          1254
+        ],
+        [
+          1254,
+          1254
+        ]
+      ],
+      "links": [
+        "http://127.0.0.1:8770/research/experiments/R004/inputs/full.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-A03/raw.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-A03/raw.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-A03/gui-result.json",
+        "http://127.0.0.1:8770/research/experiments/R004/comfy-v3/COMPOSITE-A/ui.json",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-B03/raw.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-B03/raw.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-B03/gui-result.json",
+        "http://127.0.0.1:8770/research/experiments/R004/comfy-v3/COMPOSITE-B/ui.json"
+      ]
+    },
+    {
+      "stage": "mapped",
+      "labels": [
+        "原始退回圖",
+        "A組｜整圖輸入",
+        "B組｜頭頸裁圖輸入"
+      ],
+      "sizes": [
+        [
+          128,
+          128
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          128,
+          128
+        ]
+      ],
+      "links": [
+        "http://127.0.0.1:8770/research/experiments/R004/inputs/head.png",
+        "http://127.0.0.1:8770/research/experiments/R004/diagnostics/mapped-head-A.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-A03/raw.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-A03/gui-result.json",
+        "http://127.0.0.1:8770/research/experiments/R004/comfy-v3/COMPOSITE-A/ui.json",
+        "http://127.0.0.1:8770/research/experiments/R004/diagnostics/mapped-head-B.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-B03/raw.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-B03/gui-result.json",
+        "http://127.0.0.1:8770/research/experiments/R004/comfy-v3/COMPOSITE-B/ui.json"
+      ]
+    },
+    {
+      "stage": "mask",
+      "labels": [
+        "原圖512²",
+        "全域二值遮罩512²",
+        "遮罩覆蓋預覽"
+      ],
+      "sizes": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "links": [
+        "http://127.0.0.1:8770/research/experiments/R004/inputs/full.png",
+        "http://127.0.0.1:8770/research/experiments/R004/inputs/mask-full.png",
+        "http://127.0.0.1:8770/research/experiments/R004/diagnostics/editable-mask-overlay.png"
+      ]
+    },
+    {
+      "stage": "final",
+      "labels": [
+        "原始退回圖",
+        "A組｜整圖輸入",
+        "B組｜頭頸裁圖輸入"
+      ],
+      "sizes": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ],
+      "links": [
+        "http://127.0.0.1:8770/research/experiments/R004/inputs/full.png",
+        "http://127.0.0.1:8770/research/experiments/R004/comfy-v3/COMPOSITE-A/result.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-A03/raw.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-A03/gui-result.json",
+        "http://127.0.0.1:8770/research/experiments/R004/comfy-v3/COMPOSITE-A/ui.json",
+        "http://127.0.0.1:8770/research/experiments/R004/comfy-v3/COMPOSITE-B/result.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-B03/raw.png",
+        "http://127.0.0.1:8770/research/experiments/R004/attempts/COMFY-R004-FACE-B03/gui-result.json",
+        "http://127.0.0.1:8770/research/experiments/R004/comfy-v3/COMPOSITE-B/ui.json"
+      ]
+    }
+  ],
+  "mobile": {
+    "width": 390,
+    "content": 390,
+    "panels": [
+      {
+        "label": "原始退回圖",
+        "y": 1846.296875
+      },
+      {
+        "label": "A組｜整圖輸入",
+        "y": 2337.015625
+      },
+      {
+        "label": "B組｜頭頸裁圖輸入",
+        "y": 2891.328125
+      }
+    ]
+  },
+  "legacy": "R003｜兩張因臉部歪斜退回｜接受0/2",
+  "devlog": {
+    "cards": 6,
+    "platforms": [
+      "facebook",
+      "instagram",
+      "threads"
+    ],
+    "copy_buttons": 5,
+    "search": "PASS"
+  }
+}

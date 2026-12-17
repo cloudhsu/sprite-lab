@@ -1,0 +1,20 @@
+{
+  "status": "APPROVED_BOUNDED_TRIAL",
+  "candidate_sha256": "dc8cb4cdf1315456924ba50edaf7d1ebcba874bfb67708b8955476b950e60a39",
+  "jobs": ["COMFY-R004-FACE-A02", "COMFY-R004-FACE-B02"],
+  "reviewer": "Astra, existing reviewer session",
+  "bound_files_verified": 151,
+  "scope": "New A02 and B02 execution orders, using the original Luna session, frozen loader, one-shot source reader and original per-arm tool packet bytes.",
+  "review_observations": [
+    "Each new tool packet is byte-identical to the corresponding originally planned packet. The complete reference path includes sprite-lab. Both direct sources contain exactly one built-in image edit and require an opaque output.",
+    "The reader checks the current lease and claim, obtains source text and SHA from the same verified bytes, and exclusively creates the source-export record before printing. The frozen loader checks reader exit, job and expected digest before using the returned source.",
+    "Collection requires a unique original-session turn after the claim, task completion, the exact frozen outer script, matching reader command and decoded source bundle, one completed host image event, the frozen prompt/reference/alpha, and the same artifact path in the host event and same-cell terminal output. A02 collection precedes B02 dispatch.",
+    "The earlier lease is closed and the live hold hash at review was 99aae1619e001495ff7d6d204f25042dda88fa82d7124b4a6d4f84f093211ef0. Both new attempt destinations were fresh. The direct RGB comparison receipt records zero differing pixels between the two new color outputs and versus the predeclared expected image."
+  ],
+  "limits": [
+    "Retain old A01 as one failed tool invocation with no image, and old B01 as cancelled without invocation. At most two fresh invocations, one per new job in order, three cumulative tool invocations, zero automatic retries.",
+    "Reuse the eight completed calibration graphs. Up to two outstanding final composition graphs remain. Preserve fixed coordinates, whole-canvas mapping, alpha checks and source hashes.",
+    "Any tool, transport or provenance failure stops remaining work. Restore the parent hold. No external API or local model calls. Each arm has at most one output; the input window changes both context and effective face sampling density.",
+    "This is execution preflight. New art owner review is NOT_REVIEWED. The reviewer ran no graph or image generation and did not modify the hold."
+  ]
+}

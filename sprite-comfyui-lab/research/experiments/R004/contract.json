@@ -1,0 +1,70 @@
+{
+  "id": "COMFY-R004-LOCAL-FACE-EDIT",
+  "date": "2026-12-17",
+  "source_sha256": "5e1122b27d09d3bc0a70262c753eaa9b983c85c495d8f511b289a36cf898e1ce",
+  "source_owner_status": "REJECTED for facial distortion; first source fixed before new calls. Accepted Pixel B not edited or supplied.",
+  "hypothesis": "Full-frame editing and head-crop editing may yield different facial repair quality/cost when composited into the same original support.",
+  "changed_workflow_factor": "Input window full512 vs native128 head crop, with coupled context and face sampling-density differences; not a pure context causal claim.",
+  "fixed": [
+    "same literal prompt",
+    "same source pixels",
+    "same original Luna session / builtin edit route",
+    "opaque background requested",
+    "same global binary face mask",
+    "fixed whole-canvas mapping and composition origins"
+  ],
+  "budget": {
+    "Luna_image_calls": 2,
+    "per_group": 1,
+    "automatic_retry": 0,
+    "Comfy_model_calls": 0,
+    "calibration_graphs": 4,
+    "final_composition_graphs": 2,
+    "per_Comfy_graph_wall_seconds": 30
+  },
+  "jobs": [
+    "COMFY-R004-FACE-A01",
+    "COMFY-R004-FACE-B01"
+  ],
+  "order": [
+    "COMFY-R004-FACE-A01",
+    "COMFY-R004-FACE-B01"
+  ],
+  "local_graph_allowlist": [
+    "LoadImage",
+    "ImageToMask",
+    "ImageCompositeMasked",
+    "SaveImage"
+  ],
+  "calibration_gate": "IdentityA/B exact original; diagnostic-color A/B exact independently prepared expected color and each other, nonzero intended face support. All four pass before Luna lease.",
+  "opaque_gate": "Candidate mapped alpha must be255 on every editable mask pixel; otherwise preserve native raw, record failure and do not compose that group.",
+  "stops": [
+    "Hash/hold/role/packet/destination/provenance mismatch or tool/moderation/no-image failure stops remaining Luna jobs; no retries.",
+    "Native non-square/<128 outputs retained as quality outcomes, no content-dependent rescue. No further call for that group.",
+    "No new SDXS calls, API keys, direction expansion, or original/raw replacement."
+  ],
+  "checks": [
+    "Model native return, mapped derivative and final composition separate.",
+    "Compare faces in same original128 window and same display scale.",
+    "Evaluate eyes/nose/mouth/jaw coherently for the existing head angle; hairline/ear/jaw/neck seams; no forced symmetry.",
+    "Final outside-mask0 is compositor protection, not evidence of model precision. Raw A/B outside-mask change denominators differ; B outside original crop UNKNOWN.",
+    "Hands/props/body defects from rejected original remain outside scope. Facial improvement is not overall pixel-art acceptance."
+  ],
+  "routing": {
+    "image_generation": "original Luna built-in imagegen edit",
+    "role_session": "01a1ec7e-b958-7c41-a61c-63f19eba1669",
+    "Comfy": "local CPU core composition only",
+    "API_or_key_access": false,
+    "backing_image_model": "UNKNOWN",
+    "seed": "UNKNOWN"
+  },
+  "limits": [
+    "n1 per group, fixed A-then-B order, no randomized/blind causal inference.",
+    "Context and effective face-pixel density are coupled.",
+    "Binary-mask seam failure retained; no unreviewed feather repair."
+  ],
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  }
+}

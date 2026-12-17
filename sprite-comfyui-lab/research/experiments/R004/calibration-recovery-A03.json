@@ -1,0 +1,31 @@
+{
+  "status": "AWAITING_ORIGINAL_ASTRA",
+  "reason": "Actual pinned decoder maps L8 white255 to0.996108949; RGB white255 to1.0",
+  "changed_factor": "PNG encoding of the identical binary mask L8→RGB; all three RGB channels equal original L8 pixels",
+  "unchanged": [
+    "source A01",
+    "head crop184,8,312,136",
+    "2490 support pixels",
+    "same edit prompt and two Luna packets",
+    "fixed composition coordinates",
+    "Luna2call cap, no retry"
+  ],
+  "initial_calibration": "4/4 graphs executed;2/4 exact tests passed;diagnostic A/Bequal but both 1LSB wrong; no Luna release",
+  "new_budget": {
+    "fresh_RGB_calibration_graphs": 4,
+    "fresh_final_composition_graphs": 2,
+    "cumulative_R004_graph_cap": 10,
+    "Luna_image_calls_cap": 2,
+    "API_calls": 0,
+    "local_model_calls": 0,
+    "retry_per_named_graph": 0
+  },
+  "gate": "All4 new RGB-mask exact calibration checks must PASS; do not change tolerance or upstream Comfy source",
+  "guard": "sprite-comfyui-lab/tools/face_trial_v3.py",
+  "candidate": "candidate-v3.json",
+  "preflight": "preflight-v3.json",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  }
+}

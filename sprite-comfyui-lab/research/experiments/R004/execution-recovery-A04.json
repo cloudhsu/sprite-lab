@@ -1,0 +1,29 @@
+{
+  "status": "AWAITING_ORIGINAL_ASTRA",
+  "reason": "Failed inline manual transcription changed reference path; no image returned",
+  "old_jobs": [
+    "A01 failed once",
+    "B01 cancelled before dispatch"
+  ],
+  "new_jobs": [
+    "COMFY-R004-FACE-A02",
+    "COMFY-R004-FACE-B02"
+  ],
+  "changed_factor": "Byte-bound source-reader/loader execution, image request/prompt/ref bytes unchanged",
+  "cumulative_budget": {
+    "image_tool_invocation_cap": 3,
+    "failed_input_invocations_already_used": 1,
+    "fresh_invocations": 2,
+    "automatic_retry": 0,
+    "Comfy_graph_cap": 10,
+    "API_calls": 0,
+    "local_model_calls": 0
+  },
+  "reuse": "8 calibration graphs already completed, RGB4 exact PASS plus direct RGB comparisonPASS; no graph repeats",
+  "stop": "Any new protocol/tool/provenance failure stops both new jobs; never retry same named job. Restore A04 lease baseline.",
+  "source_loader": "Exact outer source, one exclusive export receipt, verify and parse same bound bytes, exact host prompt/ref/false, complete one turn, unique savedPath/hint artifact",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  }
+}

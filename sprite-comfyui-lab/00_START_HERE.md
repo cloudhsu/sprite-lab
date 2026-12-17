@@ -1,6 +1,6 @@
 # 2D 精靈圖研究｜ComfyUI 工作流實驗
 
-文件ID：COMFY-ENTRY-001｜v0.3｜2026-12-17｜研究狀態：RESEARCH_ACTIVE｜美術接受：R003兩張因臉部歪斜不採用。
+文件ID：COMFY-ENTRY-001｜v0.4｜2026-12-17｜研究狀態：RESEARCH_ACTIVE｜R003兩張退回；R004兩張修臉新圖作者尚未驗收。
 
 本Lab研究透過ComfyUI節點圖製作可追溯的2D角色／像素素材：工作流本身、實際模型、參照控制、透明／尺寸、後製與逐格一致性。ComfyUI是執行器，影像模型另記；跨Lab方法優劣歸comparisons，原研究不搬動。
 
@@ -20,4 +20,6 @@ ComfyUI本機介面預設 <http://127.0.0.1:8188>；研究入口使用 <http://1
 
 快照的本機checkout／套件、啟動器歷史收據與實際server讀回分開。backend依`/system_stats`裝置回報，探針本身零產圖不代表服務從未產圖；全站歷史呼叫及未列出的模型為UNKNOWN，需各輪實際receipt補足。初始化原快照的scope更正見同目錄追加amendment。
 
-U系列目前U001一篇草稿，一TXT（FB／Muse三段Threads／IG）與六PNG同層，三平台均未發布，作者尚未驗收。初始化零文章收據保留當時範圍。既有Pixel的B基準接受與B02 BOX相對偏好不傳給新ComfyUI結果。
+R004已完成Luna整圖／頭頸裁圖修臉兩種輸入，各一回圖，工具等待37.639／17.293秒；一次較早路徑輸入失敗也列入累計3次影像工具請求。另一次唯讀reader寫收據失敗沒有呼叫產圖，記錄保留。Comfy只做8校正＋2固定遮罩合成，沒有再跑本機模型。兩合成遮罩外各0/259654變更；模型原生回圖、映射與最終圖分開看。[結果／限制](research/experiments/R004/RESULTS.md) · [逐步流程](research/experiments/R004/WORKFLOW-A03.md)。
+
+U系列目前U001／U002兩篇草稿，各一TXT（FB／Muse三段Threads／IG）與六PNG同層，三平台均未發布，作者尚未驗收。U002記錄灰階遮罩解碼失敗、RGB校正與修臉對照，沒有用新版結果覆蓋原圖退回判斷。初始化零文章收據保留當時範圍。既有Pixel的B基準接受與B02 BOX相對偏好不傳給新ComfyUI結果。

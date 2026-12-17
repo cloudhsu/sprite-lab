@@ -1,0 +1,25 @@
+{
+  "status": "AWAITING_ORIGINAL_ASTRA",
+  "new_jobs": [
+    "COMFY-R004-FACE-A03",
+    "COMFY-R004-FACE-B03"
+  ],
+  "reason": "A02 reader halted before imagegen while writing receipt in original Luna read-only sandbox; no image call or output",
+  "only_change": "Root claim exclusively creates export authorization. Luna reader verifies receipt and returns the same SHA-verified source bytes without any file writes or elevation.",
+  "cumulative_budget": {
+    "image_tool_invocation_cap": 3,
+    "already_used_image_tool_invocations": 1,
+    "pre_image_reader_failures": 1,
+    "fresh_invocations": 2,
+    "Comfy_graph_cap": 10,
+    "automatic_retry": 0,
+    "API_calls": 0,
+    "local_model_calls": 0
+  },
+  "stops": "Any new reader/protocol/tool/provenance failure stops remaining new jobs. Original role only, no escalation, no automatic retry.",
+  "scope": "Same frozen packets, existing exact RGB calibrations, same two outstanding final compositions, no artistic content or mapping change",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  }
+}
