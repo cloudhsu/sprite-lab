@@ -1,0 +1,57 @@
+{
+  "reviewer": "Astra",
+  "scope": "Two static local CPU T2I feasibility outputs",
+  "status": "TWO_FRESH_OUTPUTS_VERIFIED_WITH_MEMORY_MEASUREMENT_LIMIT",
+  "timings": [
+    {
+      "job": "COMFY-R003-A01",
+      "server_s": 5.32,
+      "client_to_saved_readback_s": 5.4129443999845535
+    },
+    {
+      "job": "COMFY-R003-A02",
+      "server_s": 3.634,
+      "client_to_saved_readback_s": 3.663931099930778
+    }
+  ],
+  "readback": "2 acknowledged UUIDs, 2 fresh sampler events, 2 history-owned exact native RGB PNGs; 512x512. Zero retries.",
+  "visual": {
+    "A01": "Full white hair and both boots fit; blue-silver armor, two continuous arm silhouettes, screen-left hand at hilt and downward blade. A second dark elongated piece descends from the screen-right closed hand/belt junction. Empty relaxed hand is not readable. Slight head turn; precisely which object the hand holds and finger contact UNKNOWN.",
+    "A02": "Near-frontal, both boots intact, screen-left blue glove at downward sword. A second narrow dark piece starts at the opposite clenched hand/belt and extends below the knee. Grip silhouette and belt/guard merge; individual fingers and second object identity UNKNOWN. Angular, smear-like facial features and uneven armor highlights."
+  },
+  "shared_limits": "Both show smooth gradients, antialiased contours and brushed highlights; little evidence of deliberately grouped pixel clusters. Pixel-art craft, precise palm anatomy and animation are unverified. Timing differences across two seeds do not isolate warm cache.",
+  "memory": "17,514,496 bytes measured the launcher. Worker later measured RSS 2,071,089,152 bytes and lifetime peak working set 2,974,564,352 bytes. Per-job worker peaks UNKNOWN; worker 8 GiB enforcement unverified.",
+  "owner_review": {
+    "status": "NOT_REVIEWED"
+  },
+  "source_sha256": {
+    "sprite-comfyui-lab/research/experiments/R003/preflight-v3.json": "83857969e638ff8f1b41f842608dcdfa729d10b3a7fa86a861b17ba34203bfef",
+    "sprite-comfyui-lab/research/experiments/R003/astra-preflight-v3.json": "29067dc156dcbc942bf79556c74cb8f655604fb412ea8995644aef5b0e7b3cb6",
+    "sprite-comfyui-lab/research/experiments/R003/contract.json": "44439e6c2da16a25a178570bd397c39bd0bb7bd67c7c63ce3c7957edf617d934",
+    "sprite-comfyui-lab/research/experiments/R003/planned-jobs-v2.json": "a9a4b1052ab4d8514dce1376cc69cedf110c7346c8e0e1587de52d058696d847",
+    "sprite-comfyui-lab/research/experiments/R003/execution-summary.json": "a9445c1dbea398606c5dfcd0f9dd633d5aa094050c09ef671ecb1e1b31840cb5",
+    "sprite-comfyui-lab/research/experiments/R003/memory-scope-amendment-A01.json": "9455e932a4249daacf6135d2da61c4f192a667688cfce3dac19e720f354af975",
+    "sprite-comfyui-lab/research/experiments/R003/prompt.txt": "a90a979292e0b4533e01167d6a756e9ecf074c7e2a125d13a0970cc9770145a9",
+    "sprite-comfyui-lab/research/experiments/R003/run_trial_v3.py": "bfe48f4c5a0f8347f6d14560eafe1315a1dc02817dc3c741f7700633ec323ade",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A01/api-prompt.json": "268d42117d9943ab7945ee5bfd806ccb3ee535c4fbb36443f7509edc7f207241",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A01/events.json": "8a2b3be3d3b0c450d013d5b5046e43525fdf923a145a7e1f47efb5a653f3969f",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A01/history.json": "39a67fa7a990e598a69d5c55bf56715666d97d76111ef0fe7887a0e0f8aced2f",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A01/raw.png": "5e1122b27d09d3bc0a70262c753eaa9b983c85c495d8f511b289a36cf898e1ce",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A01/request.json": "b50d80c4c3a1e5a3157ec5fa1d8bdc420e96a424611a591cd755ce057edb5a2e",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A01/result.json": "b61e8e6c268fefab45053b9db9d5a359ae5a0ffd311cd977f7df23ba25141a34",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A01/started.json": "69bd95725e7ff26991bdfa1ddb69f7867f14437ae99661bfcf7dc8040b8f31eb",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A01/submission.json": "07245846beefcb3c2621af47274ef6916b855ae40e169a2b3d219fa122448007",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A01/ui-workflow.json": "f7220ca61e29ba47dea7b4ec35b3a9d7c9449af1917a793f44ab4b2d5789784c",
+    "sprite-comfyui-lab/runtime/ComfyUI/output/COMFY-R003-SDXS-A01_00001_.png": "5e1122b27d09d3bc0a70262c753eaa9b983c85c495d8f511b289a36cf898e1ce",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A02/api-prompt.json": "03749c44d9c07adaeb383f3b5954d132704080ad3978de7eb0450a058b39acc1",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A02/events.json": "301f9eaf377ac7f10aaed5b41410f6f19e6078f5121d57b34d416d7d67260625",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A02/history.json": "487f0f85b8b774f121d3085bc665082a754dc7305cf725b767cfe2e41a18ca9b",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A02/raw.png": "3eb913aacd80178c83f4471c4b74c8a3aeb13cdb5669fb81cd4700b8b460cda3",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A02/request.json": "eeb82f272241258040646156bb63fe297456916054c76f7b97e43c5a93ea66ff",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A02/result.json": "bfa8bc6bc35fa275c154352facddf49fd82037cf1eb8de7630990503a2032513",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A02/started.json": "df9ed0be471dc605b8e4c08b2d3815e881fc906f3a985e88f43e862e36eef048",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A02/submission.json": "0fae024fd67b64995d3017111a8526c2346d45c90438b2cd295954dde87cb89e",
+    "sprite-comfyui-lab/research/experiments/R003/jobs/A02/ui-workflow.json": "dde065af669ad8b081442799563c287a0aa0da2cab2480bbfc6015bc923e023e",
+    "sprite-comfyui-lab/runtime/ComfyUI/output/COMFY-R003-SDXS-A02_00001_.png": "3eb913aacd80178c83f4471c4b74c8a3aeb13cdb5669fb81cd4700b8b460cda3"
+  }
+}

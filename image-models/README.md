@@ -4,6 +4,8 @@
 
 本目錄位於專案根目錄 `D:\Cloud\sprite-lab\image-models`，統一保存模型名稱、呼叫入口、官方能力、價格、使用條件及本專案的實測狀態。模型更新後追加新查證，不把舊模型或未測功能自動當作通過。
 
+2026-12-17：[本機小模型候選與選型](SMALL_LOCAL_MODELS.md) · [imagegen技能的局部修圖與mask邊界](IMAGEGEN_LOCAL_EDIT_CAPABILITIES.md)。ComfyUI實際小測留該Lab的R003；技能查證不是GPT局部修圖成功收據。
+
 | 模型／入口 | 用途與已知差異 | 本專案狀態 |
 | --- | --- | --- |
 | GPT Image 2.6 Sunburst／`gpt-image-2.6-sunburst` | 官方定位為細節品質與編修控制 | R040 實際 6 張 1024 透明參照圖；中位 CLI 22.83 秒，仍有姿勢差異。原 opaque smoke 紀錄保留 |

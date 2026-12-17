@@ -9,7 +9,7 @@ ComfyUI把工具、模型及參數接成可儲存的節點工作流。它能接�
 | 保存、比較與重跑節點流程 | 適合先做 | 編輯器與API已啟動，719種核心node schema已保存；目前未提交graph |
 | 裁切、縮圖、套既有mask、alpha拆合、圖層定位合成、減色及PNG輸出 | 優先實驗 | 本機schema確有ImageCrop／ImageScale／ImageCompositeMasked／JoinImageWithAlpha／ImageQuantize等；不需生成模型，實際RGBA與座標保存仍要測 |
 | 把Luna高品質原圖接入固定後製 | 建議的研究主線 | 保留原圖，固定幾何，分支比較取樣／alpha／減色；所有候選與失敗回到同一viewer，不讓自動清理改比例或換手 |
-| AI自動去背、姿勢／深度估計、小模型低解析度單張生成 | 可列待測 | 要選並下載對應模型；模型與CPU效能尚未驗證，現有mask套用不等於AI自動去背 |
+| AI自動去背、姿勢／深度估計、小模型低解析度單張生成 | 分項驗證 | R003已完成SDXS兩張512² CPU圖；去背、姿勢／深度與其他模型未測，現有mask套用不等於AI自動去背 |
 | FLUX大量重產、影片生成、模型／LoRA訓練 | 不建議作此機主線 | 沒有已驗證的GPU加速路徑，CPU／量化可行性及速度未實測；32GB系統RAM不是同量獨顯VRAM |
 
 最實際的分工是：**Luna產角色原圖 → 本機ComfyUI裁切／縮圖／alpha／減色／合成 → 原圖、中間步驟、PNG與JSON留下 → 同頁比較、作者決定。** 這是下一輪可測的流程，不代表目前已跑出精靈圖。
@@ -21,4 +21,4 @@ ComfyUI把工具、模型及參數接成可儲存的節點工作流。它能接�
 
 因此R001先測RGBA讀入與輸出，R002再對照Python基準，記尺寸、每一步alpha與差異像素。模型產圖等版本、模型、節點、預算凍結及原Astra覆核後再做。FLUX評估的官方來源與硬體數據見[HARDWARE.md](HARDWARE.md)。
 
-依據：`../research/initialization/COMFY-INIT-20261217/environment.json`及該次object_info快照。節點可見不等於端到端流程通過，也不等於作者接受；本機目前零checkpoint、零模型呼叫。
+初始化依據：`../research/initialization/COMFY-INIT-20261217/environment.json`及該次object_info快照，當時零模型呼叫。後續R003依使用者要求先測SDXS，兩次回圖完成；見[結果與限制](../research/experiments/R003/RESULTS.md)。節點可見不等於所有流程通過，也不等於作者接受；逐次worker RAM尚未量得。

@@ -1,0 +1,12 @@
+{
+  "status": "FAILED_BEFORE_INFERENCE",
+  "exit_code": 1,
+  "source_sha256": "591f0f8a557746bf12da3abb78ad744b020a7e3794fd2be9b003c90d29dc3250",
+  "error": "AssertionError: Torch not compiled with CUDA enabled",
+  "stage": "Import comfy.taesd.taesd -> comfy.ops -> model_management -> torch.cuda.current_device",
+  "cause": "Standalone helper set --cpu but had not enabled upstream CLI argument parsing before import.",
+  "resolution": "Use upstream comfy.options.enable_args_parsing before importing TAESD; retain CPU path.",
+  "weights_changed": false,
+  "graph_submissions": 0,
+  "model_inference_calls": 0
+}

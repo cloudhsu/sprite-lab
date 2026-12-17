@@ -1,0 +1,95 @@
+{
+  "id": "R003-MEMORY-SCOPE-AMENDMENT-A01",
+  "original_results_retained": true,
+  "issue": "Original runner sampled the recorded launcher; compare actual listening process and descendants before interpreting RAM.",
+  "readback_after_generation": [
+    {
+      "role": "launcher",
+      "listener_on_8188": false,
+      "executable": "D:\\Cloud\\sprite-lab\\sprite-comfyui-lab\\runtime\\venv\\Scripts\\python.exe",
+      "cmdline": [
+        "D:\\Cloud\\sprite-lab\\sprite-comfyui-lab\\runtime\\venv\\Scripts\\python.exe",
+        "D:\\Cloud\\sprite-lab\\sprite-comfyui-lab\\runtime\\ComfyUI\\main.py",
+        "--cpu",
+        "--listen",
+        "127.0.0.1",
+        "--port",
+        "8188",
+        "--offline",
+        "--disable-all-custom-nodes"
+      ],
+      "memory": {
+        "rss": 17514496,
+        "vms": 10190848,
+        "num_page_faults": 5412,
+        "peak_wset": 21331968,
+        "wset": 17514496,
+        "peak_paged_pool": 237744,
+        "paged_pool": 236592,
+        "peak_nonpaged_pool": 43568,
+        "nonpaged_pool": 29776,
+        "pagefile": 10190848,
+        "peak_pagefile": 10190848,
+        "private": 10190848
+      },
+      "observed_at_utc": "2026-12-17T04:57:58.850490+00:00"
+    },
+    {
+      "role": "descendant-1",
+      "listener_on_8188": false,
+      "executable": "C:\\Windows\\System32\\conhost.exe",
+      "cmdline": [
+        "\\??\\C:\\WINDOWS\\system32\\conhost.exe",
+        "0x4"
+      ],
+      "memory": {
+        "rss": 8839168,
+        "vms": 5103616,
+        "num_page_faults": 2633,
+        "peak_wset": 10207232,
+        "wset": 8839168,
+        "peak_paged_pool": 119080,
+        "paged_pool": 118856,
+        "peak_nonpaged_pool": 10840,
+        "nonpaged_pool": 9928,
+        "pagefile": 5103616,
+        "peak_pagefile": 5193728,
+        "private": 5103616
+      },
+      "observed_at_utc": "2026-12-17T04:57:58.850718+00:00"
+    },
+    {
+      "role": "descendant-2",
+      "listener_on_8188": true,
+      "executable": "C:\\Python314\\python.exe",
+      "cmdline": [
+        "D:\\Cloud\\sprite-lab\\sprite-comfyui-lab\\runtime\\venv\\Scripts\\python.exe",
+        "D:\\Cloud\\sprite-lab\\sprite-comfyui-lab\\runtime\\ComfyUI\\main.py",
+        "--cpu",
+        "--listen",
+        "127.0.0.1",
+        "--port",
+        "8188",
+        "--offline",
+        "--disable-all-custom-nodes"
+      ],
+      "memory": {
+        "rss": 2071089152,
+        "vms": 3008987136,
+        "num_page_faults": 3458307,
+        "peak_wset": 2974564352,
+        "wset": 2071089152,
+        "peak_paged_pool": 6471928,
+        "paged_pool": 1537864,
+        "peak_nonpaged_pool": 1056552,
+        "nonpaged_pool": 129744,
+        "pagefile": 3008987136,
+        "peak_pagefile": 4388089856,
+        "private": 3008987136
+      },
+      "observed_at_utc": "2026-12-17T04:57:58.850847+00:00"
+    }
+  ],
+  "scope": "Instant RSS and OS lifetime peak fields at this later readback are not per-job sampled peaks. Do not overwrite original run receipts or infer unobserved per-job memory.",
+  "additional_graph_submissions": 0
+}

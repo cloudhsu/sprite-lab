@@ -1,0 +1,60 @@
+{
+  "id": "COMFY-R003-STATISTICS",
+  "model_family": "IDKiro/sdxs-512-dreamshaper",
+  "graph_submission_attempts": 2,
+  "acknowledged_graphs": 2,
+  "completed_jobs": 2,
+  "raw_artifacts_saved": 2,
+  "decoded_PNGs": 2,
+  "valid_opaque_512_canvases": 2,
+  "fresh_owned_sampler_observations": 2,
+  "automatic_retries": 0,
+  "GPT_builtin_calls": 0,
+  "OpenAI_API_calls": 0,
+  "owner_reviews": 0,
+  "owner_acceptances": 0,
+  "owner_status": "NOT_REVIEWED",
+  "owner_label": "作者尚未驗收",
+  "program_image_check_passes": {
+    "numerator": 2,
+    "denominator": 2,
+    "criterion": "Exact artifact bytes, PNG decoded, RGB512², fresh matching sampler event; not anatomy or RAM gate."
+  },
+  "AI_candidate_issue_flags": {
+    "numerator": 2,
+    "denominator": 2,
+    "criterion": "Astra noted unclear left empty hand and smooth/antialiased rendering; not owner rejection."
+  },
+  "resource_gate": "UNVERIFIED_FOR_ACTUAL_WORKER_DURING_JOBS",
+  "per_job_worker_peak_rss": "UNKNOWN",
+  "preparation_failures": {
+    "bridge_import_failure": 1,
+    "initial_unit_temp_permission_errors": 2,
+    "blocked_preflight_versions": 2,
+    "single_connection_download_interrupted": 1,
+    "image_generation_failures": 0
+  },
+  "failure_scope": "Preparation events and unit errors are separate from generation attempts; zero image failures does not mean art success.",
+  "timings": [
+    {
+      "job_id": "COMFY-R003-A01",
+      "server_execution_seconds": 5.32,
+      "submit_to_saved_readback_seconds": 5.4129443999845535
+    },
+    {
+      "job_id": "COMFY-R003-A02",
+      "server_execution_seconds": 3.634,
+      "submit_to_saved_readback_seconds": 3.663931099930778
+    }
+  ],
+  "limits": [
+    "n=2, different seeds, first and subsequent runs; no stable speed benchmark.",
+    "No mask editing/pose control/animation/128² native pixel output."
+  ],
+  "sources": {
+    "execution-summary.json": "a9445c1dbea398606c5dfcd0f9dd633d5aa094050c09ef671ecb1e1b31840cb5",
+    "astra-results.json": "095065c746f1cc5bc3fd62cbeebff27b7f9dad6795ea37a80ef1a83d7f31b5c1",
+    "memory-scope-amendment-A01.json": "9455e932a4249daacf6135d2da61c4f192a667688cfce3dac19e720f354af975",
+    "taesd-bridge.json": "22d14b70427efac8491cfb64ab158a7946aad05a83827786873075b1eb88572c"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "status": "APPROVED_BOUNDED_TRIAL",
+  "reviewer": "Astra",
+  "preflight_sha256": "83857969e638ff8f1b41f842608dcdfa729d10b3a7fa86a861b17ba34203bfef",
+  "verified_bindings": 71,
+  "jobs": [
+    "COMFY-R003-A01",
+    "COMFY-R003-A02"
+  ],
+  "budgets": {
+    "graph_submissions": 2,
+    "inference_candidates": 2,
+    "automatic_retries": 0,
+    "per_job_wall_seconds": 180,
+    "server_rss_bytes": 8589934592
+  },
+  "prior_reviews_retained": [
+    "astra-preflight.json",
+    "astra-preflight-v2.json"
+  ],
+  "scope": "Local ComfyUI 0.49.0 CPU SDXS, standalone 512x512 opaque text-to-image, seeds 42 then 43. Two submissions maximum, zero retries. Stop after first failed job.",
+  "evidence": [
+    "Preflight checked and parsed from one buffer. Identical frozen request bytes recorded and posted.",
+    "Job-specific sampler and cleanup. Both HTTP cleanup status codes are checked and failure is retained.",
+    "Saved artifacts, decoded images, PNGs and opaque 512x512 canvases counted separately.",
+    "Root test receipt records seven passing standard tests. Reviewer submitted no graphs."
+  ],
+  "hold_scope": "Original Luna hold remains byte-identical. This preflight requests only the two local Comfy jobs; no builtin/API fallback or global release.",
+  "owner_review": {
+    "status": "NOT_REVIEWED"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "at_utc": "2026-12-17T04:39:14.083281+00:00",
+  "purpose": "Owner asked whether installed imagegen skill includes local editing.",
+  "source_sha256": {
+    "C:\\Users\\cloud_hsu\\.codex\\skills\\.system\\imagegen\\SKILL.md": "706d4d96e1d5c9e6023fe3ccabba1bb34b364024d344fd25b8515ec7d28fe3c4",
+    "C:\\Users\\cloud_hsu\\.codex\\skills\\.system\\imagegen\\scripts\\image_gen.py": "3666b807de3f0a1d0a4a767b886d612c0b8f71025c500bba6693d1c6995a0873",
+    "C:\\Users\\cloud_hsu\\.codex\\skills\\.system\\imagegen\\references\\cli.md": "29dc8c1e3e5d9a20aee587fedb46a464552b6ec118d93bbd90c8d86e30502c8c",
+    "C:\\Users\\cloud_hsu\\.codex\\skills\\.system\\imagegen\\references\\image-api.md": "695909437b792aff171477dba127476a11235c220beb06533cce7c1495a042c8"
+  },
+  "observed": [
+    "Skill explicitly includes edit/inpainting/object removal.",
+    "Builtin supports reference image plus prompt but no separate mask field in the available schema.",
+    "CLI edit accepts --mask and passes it to client.images.edit.",
+    "Skill explicitly states mask boundaries are prompt-guided, not pixel-perfect."
+  ],
+  "official_source": "https://developers.openai.com/api/docs/guides/image-generation#edit-an-image-with-a-mask",
+  "builtin_backing_model": "UNKNOWN",
+  "API_key_access": false,
+  "API_calls": 0,
+  "image_calls": 0
+}

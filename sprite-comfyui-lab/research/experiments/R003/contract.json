@@ -1,0 +1,42 @@
+{
+  "id": "COMFY-R003-SDXS-CPU",
+  "hypothesis": "A compact one-step model can complete a 512-square sample within a bounded CPU run on this laptop.",
+  "priority_amendment": "Owner requested the small-model feasibility trial now; planned no-model R001/R002 remain unexecuted. This opaque T2I trial does not validate their RGBA claims.",
+  "model_repo": "IDKiro/sdxs-512-dreamshaper",
+  "revision": "76f720262bb051da75666b22c902a78c8e16c763",
+  "source_license": "openrail++ (source card)",
+  "comparison": "Same prompt/workflow, two different fixed seeds; report first versus subsequent run separately, no statistical warm-cache speed claim.",
+  "changed_factor": "seed42 versus43 only in sampling; output filename differs for preservation.",
+  "model_execution_path": "Local ComfyUI0.49.0 CPU, root executes reviewed API graph; Luna builtin tool not used or impersonated.",
+  "budgets": {
+    "graph_submissions": 2,
+    "inference_candidates": 2,
+    "automatic_retries": 0,
+    "per_job_wall_seconds": 180,
+    "server_rss_bytes": 8589934592
+  },
+  "stop": [
+    "Any model/tensor/hash or schema mismatch.",
+    "Nonempty foreign queue before start.",
+    "Timeout or memory budget breach: interrupt current owned graph and stop remaining jobs.",
+    "Any error: preserve all receipts and stop, no automatic retry."
+  ],
+  "technical_pass": [
+    "Completed actual KSampler path and Saved PNG.",
+    "512x512 finite decoded image, record mode/alpha honestly.",
+    "Record submit-to-completion and node events plus sampled process RSS; no extrapolated GPU or FLUX speed."
+  ],
+  "art_criteria": [
+    "Full head/boots and front orientation.",
+    "Anatomical right sword hand / left empty hand; palms, shoulders and grip.",
+    "Sprite readability and style consistency; no skeleton or 3D proof in this feasibility sample."
+  ],
+  "unobservable": "Hidden palm/joints/sword overlap UNKNOWN. Program completion does not certify anatomy or pixel-art acceptance.",
+  "canvas": "Native model output512x512 RGB/opaque expected; no resize/recenter/hand swap, not native128 pixel art. No pose/control/inpainting claim.",
+  "scheduler_limit": "Source model_index declares DEISMultistepScheduler while scheduler_config declares EulerDiscreteScheduler/trailing. Preserve both; Comfy euler/normal is this candidate implementation, not asserted numerical equivalence to official Diffusers.",
+  "vae_bridge": "134 original tensors preserved with exact key/shape/value checks; decoder indices +1 for Comfy Clamp; add standard TAESD0.18215 scale/zero shift. No learned-weight editing.",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  }
+}

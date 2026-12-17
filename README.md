@@ -24,7 +24,7 @@
 
 pixel先研究AI搭建／使用像素繪圖工具；R002一般比例與R003 Q版已有原生正面候選，樣式待選，再做N/E/S/W四向動作，穩定後才八向。見 [實驗定義](sprite-pixel-lab/EXPERIMENT_DEFINITION.md) 與 [紅白機／超任／後期參考](docs/pixel-art-tools/PIXEL_ART_REFERENCES.md)。操作教學排X001，R001縮圖日誌順延X002，保留原稿與編號對照，不把縮圖當直接繪製。
 
-2026-12-17建立 `sprite-comfyui-lab`，官方ComfyUI釘選v0.49.0、commit `81ede5430d11d1b4020e8bf0d84fbf990896696e`，隔離CPU環境；下載與實際環境收據留research，程式／權重／環境不進Git。每輪記UI與API workflow、軟體／模型／節點版本和hash。研究頁 <http://127.0.0.1:8770/viewer/>，ComfyUI本機介面 <http://127.0.0.1:8188>；目前沒有模型權重、人物產圖或U系列文章。硬體為i7-1165G7／約32GB RAM／Iris Xe，FLUX載入與速度未實測，先不作本機大量產圖主線。
+2026-12-17建立 `sprite-comfyui-lab`，官方ComfyUI釘選v0.49.0、commit `81ede5430d11d1b4020e8bf0d84fbf990896696e`，隔離CPU環境；下載與實際環境收據留research，程式／權重／環境不進Git。研究頁 <http://127.0.0.1:8770/viewer/>，ComfyUI本機介面 <http://127.0.0.1:8188>。R003以SDXS完成兩張512²原圖，服務端5.320／3.634秒；逐次RAM量錯程序已留更正，人物作者尚未驗收。U001一篇草稿、六圖，未發布。硬體為i7-1165G7／約32GB RAM／Iris Xe，GPU／FLUX仍未實測。[R003結果](sprite-comfyui-lab/research/experiments/R003/RESULTS.md) · [imagegen局部修圖技能查證](image-models/IMAGEGEN_LOCAL_EDIT_CAPABILITIES.md)。
 
 - [專案入口與目前狀態](sprite-layer-lab/00_START_HERE.md)
 - [實驗方法](sprite-layer-lab/METHOD.md)、[文件與證據治理](sprite-layer-lab/GOVERNANCE.md)

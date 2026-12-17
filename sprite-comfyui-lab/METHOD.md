@@ -1,6 +1,6 @@
 # ComfyUI 可追溯工作流方法
 
-文件ID：COMFY-METHOD-001｜v0.1｜2026-12-17｜DRAFT_NOT_VALIDATED。
+文件ID：COMFY-METHOD-001｜v0.2｜2026-12-17｜DRAFT；R003局部執行證據，人物製作方法尚未驗證。
 
 1. 固定題目、方向與動作相位、參照角色／姿勢／比例／掌向及接受範圍，引用既有Lab的真實檔案和hash。先正面靜態，再依各動作門檻擴方向；不把既有B或B02偏好當新圖接受。
 2. 先凍結本輪假設、單一改動因素、baseline、判準、預算／停止條件。捕捉ComfyUI版本號＋Git commit／dirty、frontend、Python／Torch／依賴freeze、OS／CPU／GPU／driver、執行backend和實際啟動參數。
@@ -11,4 +11,4 @@
 7. 每格保存完整手臂／手掌／武器與遮擋依據，查左右、腕肘肩、握持與刃柄軸。逐格／連播再查地面／pivot、世界位移責任、非等速時序及銜接。未知／正確遮住的部分不判PASS。
 8. 各步寫目的、輸入hash、實際動作、改善／不足與下一輪理由；凍結後只追加amendment。沿同一viewer選實驗與階段，機械、AI、作者接受／發布各自獨立。只有實測新發現才續寫U日誌。
 
-目前只完成軟體取得與環境建置，沒有已執行graph、checkpoint或美術成功率。Luna依技能的內建產圖可供其他Lab繼續研究，但不能當成ComfyUI結果。
+R003已完成兩次SDXS CPU單步工作流、原生512²圖與精確請求／輸出紀錄；不是已驗證人物製作方法，也沒有作者美術接受。Windows venv啟動器不等於真正監聽服務的worker；後續資源監測須先核listener／子程序身分，分開每次RSS觀測、private／commit與OS生命週期峰值。R003原RAM收據追加更正，不回寫。Luna依技能的內建產圖與局部修圖可供對照，但本輪未呼叫，也不能當成ComfyUI結果。

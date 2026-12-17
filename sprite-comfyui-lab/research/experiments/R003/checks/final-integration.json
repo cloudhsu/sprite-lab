@@ -1,0 +1,73 @@
+{
+  "id": "R003-INTEGRATION-CHECKS",
+  "at_utc": "2026-12-17T05:11:15.351581+00:00",
+  "commands": [
+    {
+      "argv": [
+        "D:\\Cloud\\sprite-lab\\sprite-comfyui-lab\\runtime\\venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_comfyui*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 1.4719282002188265,
+      "stdout": "",
+      "stderr": "test_custom_whitelist_override_is_not_reported_fully_disabled (test_comfyui_lab.ComfyLabTests.test_custom_whitelist_override_is_not_reported_fully_disabled) ... ok\ntest_explicit_server_disable_flags_are_observed (test_comfyui_lab.ComfyLabTests.test_explicit_server_disable_flags_are_observed) ... ok\ntest_formal_receipts_are_readable (test_comfyui_lab.ComfyLabTests.test_formal_receipts_are_readable) ... ok\ntest_new_lab_structure_and_empty_reader_are_consistent (test_comfyui_lab.ComfyLabTests.test_new_lab_structure_and_empty_reader_are_consistent) ... ok\ntest_parent_traversal_is_rejected (test_comfyui_lab.ComfyLabTests.test_parent_traversal_is_rejected) ... ok\ntest_runtime_source_and_environment_are_not_served (test_comfyui_lab.ComfyLabTests.test_runtime_source_and_environment_are_not_served) ... ok\ntest_service_device_is_not_assumed_cpu (test_comfyui_lab.ComfyLabTests.test_service_device_is_not_assumed_cpu) ... ok\ntest_unknown_lab_is_an_explicit_error (test_comfyui_lab.ComfyLabTests.test_unknown_lab_is_an_explicit_error) ... ok\ntest_unobserved_service_is_unknown (test_comfyui_lab.ComfyLabTests.test_unobserved_service_is_unknown) ... ok\ntest_changed_json_rejected (test_comfyui_trial.ComfyTrialTests.test_changed_json_rejected) ... ok\ntest_cleanup_targets_only_given_uuid (test_comfyui_trial.ComfyTrialTests.test_cleanup_targets_only_given_uuid) ... ok\ntest_foreign_sampler_event_does_not_count (test_comfyui_trial.ComfyTrialTests.test_foreign_sampler_event_does_not_count) ... ok\ntest_frozen_payload_does_not_follow_later_file_change (test_comfyui_trial.ComfyTrialTests.test_frozen_payload_does_not_follow_later_file_change) ... ok\ntest_changed_bound_json_rejected (test_comfyui_trial_v3.ComfyTrialV3Tests.test_changed_bound_json_rejected) ... ok\ntest_cleanup_error_is_not_silently_successful (test_comfyui_trial_v3.ComfyTrialV3Tests.test_cleanup_error_is_not_silently_successful) ... ok\ntest_foreign_sampler_does_not_count (test_comfyui_trial_v3.ComfyTrialV3Tests.test_foreign_sampler_does_not_count) ... ok\ntest_frozen_payload_does_not_follow_later_file_change (test_comfyui_trial_v3.ComfyTrialV3Tests.test_frozen_payload_does_not_follow_later_file_change) ... ok\ntest_jpeg_is_decoded_but_not_counted_as_png (test_comfyui_trial_v3.ComfyTrialV3Tests.test_jpeg_is_decoded_but_not_counted_as_png) ... ok\ntest_rgba_opacity_is_checked (test_comfyui_trial_v3.ComfyTrialV3Tests.test_rgba_opacity_is_checked) ... ok\ntest_targeted_cleanup_checks_success_status (test_comfyui_trial_v3.ComfyTrialV3Tests.test_targeted_cleanup_checks_success_status) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 0.181s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "D:\\Cloud\\sprite-lab\\sprite-comfyui-lab\\runtime\\venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "tools/validate_labs.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 3.826209200080484,
+      "stdout": "{\"status\": \"PASS\", \"scope\": \"all\", \"issues\": []}\n",
+      "stderr": ""
+    }
+  ],
+  "bound_file_mismatches": [],
+  "legitimate_post_execution_projection_advancements": [
+    {
+      "path": "lab-registry.json",
+      "execution_context": "input-context/lab-registry.json.snapshot",
+      "reason": "Post-execution status projection advanced; exact prior bytes retained."
+    }
+  ],
+  "PNG_and_request_checks": [
+    {
+      "job": "A01",
+      "sha_matches_receipt": true,
+      "embedded_UI_matches_saved": true,
+      "wire_bytes_sha_matches_result": true
+    },
+    {
+      "job": "A02",
+      "sha_matches_receipt": true,
+      "embedded_UI_matches_saved": true,
+      "wire_bytes_sha_matches_result": true
+    }
+  ],
+  "old_generation_hold_unchanged": true,
+  "old_author_asset_changes": [],
+  "browser_receipt": "BROWSER-A04/browser-delivery.json",
+  "draft_posts": 1,
+  "draft_PNGs": 6,
+  "published_platforms": [],
+  "actual_graph_submissions": 2,
+  "additional_generation_for_checks": 0,
+  "per_job_worker_RAM": "UNKNOWN",
+  "owner_review": {
+    "status": "NOT_REVIEWED",
+    "label": "作者尚未驗收"
+  },
+  "status": "PASS"
+}

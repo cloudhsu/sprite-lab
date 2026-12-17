@@ -1,0 +1,39 @@
+{
+  "reviewer": "Astra",
+  "status": "BLOCKED",
+  "preflight_sha256": "1dab6a5270a405687128338ffbe55e8fa11fa4f3a3f813cf4d8a318c965b1dc0",
+  "checked_bound_hashes": 55,
+  "bound_mismatches": 0,
+  "destinations_fresh_at_review": true,
+  "jobs": [
+    "COMFY-R003-A01",
+    "COMFY-R003-A02"
+  ],
+  "authorized_submissions": 0,
+  "findings": [
+    {
+      "location": "run_trial.py:22-27,55-69,105-108",
+      "issue": "An empty-body interrupt is global after a separate queue observation. A lost HTTP reply leaves the submitted job unidentified; cleanup exceptions can hide the original failure and skip its receipts.",
+      "correction": "Persist a per-job UUID before submission, pass and verify it, cancel by exact ID only, record cleanup outcome separately and stop on uncertainty."
+    },
+    {
+      "location": "run_trial.py:30-35,54-61",
+      "issue": "Validated preflight and graph bytes are reopened for parsing or sending. The A02 API graph and embedded UI may change after the full-file precheck.",
+      "correction": "Hash and parse the same buffer for preflight, contract, and each actual API/UI payload; match the approved digests immediately before POST."
+    },
+    {
+      "location": "run_trial.py:73-103",
+      "issue": "Completion only enforces size: byte mismatch can still complete, a non-PNG can pass Pillow size, and sampler-start attribution ignores event prompt_id. Cache or missing observations cannot prove fresh sampling.",
+      "correction": "Require source/copy hash equality and decoded PNG; check opaque RGB or report a documented deviation. Bind sampler evidence to this prompt and node, separate accepted, cached, saved and fresh sampling outcomes. Preserve every failed artifact."
+    },
+    {
+      "location": "run_trial.py:49-64,113-117",
+      "issue": "An unsuccessful websocket handshake counts as a graph submission because denominator is len(results); file existence counts as returned PNG even for invalid data. The RSS gate first runs after POST.",
+      "correction": "Record whether POST was actually attempted, acceptance including ambiguous replies, and decoded output independently; check live RSS before POST as well as during the job."
+    }
+  ],
+  "scope": "Read-only review of v1. No graph submitted by reviewer; retain v1 files for comparison with the successor.",
+  "owner_review": {
+    "status": "NOT_REVIEWED"
+  }
+}
