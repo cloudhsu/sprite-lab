@@ -1,6 +1,6 @@
 # 單張原圖拆件的動作做法
 
-文件ID：MESH-METHOD-001｜v0.2｜2026-12-28｜狀態：WORKING｜維護：root｜美術接受：使用者，尚未驗收。
+文件ID：MESH-METHOD-001｜v0.3｜2026-12-28｜狀態：WORKING｜維護：root｜美術接受：使用者，尚未驗收。
 
 ## 1. 為什麼接縫會好
 
@@ -57,6 +57,8 @@ FP01／FP02也旋轉固定零件，當時留下硬切口和手肘凹口。差別
 4. `tools/join.py` 讓換圖前後兩張各讓一半：先用背和骨盆的角度把頭對到同一點，再用手臂兩節的角度讓手靠近；手臂不准離手擺的角度太遠，也不能擋住臉。結果寫進 `motion.json`。
 5. 對不齊的距離照實量出來：同一時刻前後兩張各畫一次（`research/experiments/R004/measure.py`）。
 6. 兩腳交疊的圖，後腿另剪一塊，不然網格會把兩條腿互相扯壞。
+
+7. 肩甲（R005）：蓋在手臂根部，照Pose畫好的肩甲量出來的角度轉、照量到的比例變窄，不是固定跟35%。規則在 `tools/plate.py`，量到的數字在 `research/experiments/R005/drawn.json`。圖裡沒有整片肩甲的就不改。
 
 重做：`python tools/join.py research/experiments/R004`、`python tools/multi.py research/experiments/R004 research/experiments/R004`、`python tools/four.py research/experiments/R004`。
 

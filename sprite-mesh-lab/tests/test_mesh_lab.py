@@ -122,7 +122,7 @@ class KeyActionTests(unittest.TestCase):
                     self.assertEqual(level != 'ok', bool(note))
 
     def test_steps_are_numbered_and_in_time_order(self):
-        for run in ('R003', 'R004'):
+        for run in ('R003', 'R004', 'R005'):
             e = [json.loads(x) for x in (LAB / f'research/experiments/{run}/workflow-events.jsonl').read_text(encoding='utf-8').splitlines()]
             self.assertEqual([x['seq'] for x in e], list(range(1, len(e) + 1)))
             self.assertEqual([x['at_utc'] for x in e], sorted(x['at_utc'] for x in e))
@@ -174,6 +174,44 @@ class ThreePictureTests(unittest.TestCase):
         self.assertEqual(sorted(named), sorted(m['jumping']))
         first = read(self.R4 / 'attempts/A07-first-measure/measurements.json')
         self.assertEqual((len(first['jumping']), len(m['jumping'])), (16, 1))
+
+
+class PlateTests(unittest.TestCase):
+    R4, R5 = (LAB / 'research/experiments' / r for r in ('R004', 'R005'))
+
+    def test_the_inputs_are_the_ones_of_the_contract(self):
+        for a in read(self.R5 / 'contract.json')['input_artifacts']:
+            with self.subTest(path=a['path']):
+                self.assertEqual(sha(ROOT / a['path']), a['sha256'])
+
+    def test_only_the_plate_changes(self):
+        for d in DIRECTIONS:
+            old, new = (read(r / f'frames/{d}/sequence.json') for r in (self.R4, self.R5))
+            with self.subTest(direction=d):
+                for part in ('exposures', 'smooth'):
+                    self.assertEqual([e['joints'] for e in old[part]], [e['joints'] for e in new[part]])
+                self.assertEqual(new['exposures'][0]['sha256'], new['exposures'][-1]['sha256'])
+                same = [a['sha256'] == b['sha256'] for a, b in zip(old['exposures'], new['exposures'])]
+                self.assertTrue(all(same) if d in ('NW', 'W', 'SW') else not all(same))
+                for e in new['exposures']:
+                    self.assertEqual(sha(self.R5 / f'frames/{d}' / e['file']), e['sha256'])
+
+    def test_the_rule_brings_the_plate_back_after_a_full_circle(self):
+        import sys
+        sys.path.insert(0, str(LAB / 'tools'))
+        import plate
+        for d, v in read(self.R5 / 'drawn.json').items():
+            if 'arm' in v['F01']:
+                c = plate.Curve(v, at='arm')
+                with self.subTest(direction=d):
+                    np.testing.assert_allclose(c(0), [0, 0, 0, 1, 1], atol=1e-6)
+                    np.testing.assert_allclose(c(360), c(0), atol=1e-6)
+                    self.assertLess(max(np.abs(c(a + .5) - c(a - .5))[2] for a in range(0, 360, 1)), 9)
+
+    def test_a_drawn_plate_is_not_examined_with_itself(self):
+        t = read(self.R5 / 'exam.json')
+        self.assertEqual({v['of'] for v in t['totals'].values()}, {21})
+        self.assertEqual((t['totals']['P0 硬片繞手臂 35%']['fits_from_arm_root'], t['totals']['P4b 照畫好的走，蓋在手臂根部']['fits_from_arm_root']), (6, 15))
 
 
 class DiaryTests(unittest.TestCase):

@@ -1,0 +1,380 @@
+{
+ "schema_version": 1,
+ "status": "FROZEN",
+ "lab_id": "mesh",
+ "experiment_id": "R005",
+ "diary": "M004",
+ "frozen_at_utc": "2026-12-28T06:04:05Z",
+ "title": "肩甲怎麼貼著身體跟手臂轉",
+ "authority": "使用者2026-12-28：「像是肩甲沒有隨著轉動貼合人體姿勢這個怎麼處理？可以規劃成後續實驗」「像這樣逐步增加實驗上去」「但是每個實驗的動作成果也是要看到」",
+ "state_when_frozen": "只放大看過R002、R004和Pose原本的肩膀；還沒有量過任何一塊肩甲，也沒有用新規則畫過任何一格",
+ "question": "動作和圖都不變，只改肩甲的規則，肩甲能不能貼著身體跟手臂轉？",
+ "what_is_wrong_now": "肩甲是一整塊硬片，繞手臂的關節轉，只跟手臂轉35%。R002東南的手舉過頭、往前刺時，肩甲都還是同一片圓盤停在胸前；Pose畫好的肩甲會跟著抬、側過去變窄，並往領口靠。",
+ "fixed_conditions": [
+  "動作檔照抄：試驗用R002的motion.json，八方向用R004的motion.json，一個數字都不改",
+  "肩甲只用同一張圖裡畫好的那一塊；不換成別張圖的肩甲，不鏡像",
+  "除了肩甲、肩甲底下露出來的布和圖層順序，其他零件不改",
+  "劍長、前臂長、上臂長不變",
+  "不呼叫圖片模型；露出來的布由程式補，另存遮罩",
+  "第一格和最後一格是同一張"
+ ],
+ "rules": {
+  "P0": "現在的做法：硬片，繞手臂關節S，跟手臂轉35%",
+  "P1": "硬片，改繞領口那一側的固定點，跟手臂轉的比例另外試（35%、60%、100%）",
+  "P2": "用網格軟彎：靠領口的邊跟身體，靠手臂的邊跟上臂，中間平滑過渡",
+  "P3": "P2加上圖層順序：手舉過頭時上臂壓在肩甲前面",
+  "P4": "照畫好的肩甲走：先量Pose畫好的肩甲在不同手臂角度的位置、傾斜、寬窄，再讓同一塊圖照著移、轉、變窄"
+ },
+ "stages": [
+  "一、量Pose五個方向（東南、東、東北、北、南）八格畫好的肩甲。西北、西、西南的劍手在身體後面，看不到那片肩甲",
+  "二、靜態考試：把R002的一張圖擺成Pose每一格的手臂角度，比肩甲落在哪裡。東南、東、東北、南四個方向；北的站姿圖沒有畫這片肩甲，不能考",
+  "三、動起來看：東南先做，每種規則並排",
+  "四、最好的規則套到R004的三張圖接法，八個方向；看不到那片肩甲的方向照樣放出來，寫明沒有改"
+ ],
+ "measured": {
+  "位置": "肩甲中心離畫好的多遠，從領口算起、順著背的方向，占身高百分比",
+  "傾斜": "肩甲開口朝向差幾度",
+  "寬窄": "沿開口方向的長度比",
+  "貼合的門檻": "位置差3%身高以內、傾斜差20度以內、寬窄比0.8到1.25，三項都過才算貼",
+  "P4不能用自己的答案考自己": "考某一格時，那一格不放進P4的量測曲線",
+  "動起來": "相鄰1/30秒肩甲中心相對肩膀移動多少；肩甲和肩膀之間有沒有露出背景；有沒有變成兩片肩甲"
+ },
+ "choose": "先看過門檻的格數，再看平均位置差；看圖覺得壞掉的規則就算數字好也不選，寫明原因。沒有一種比P0好，就寫沒有",
+ "known_traps": [
+  "Layer Lab L018：肩甲放在算出來的關節上，脖子上多出第三片肩甲",
+  "Layer Lab L052：靠圖層順序，袖子切進肩甲"
+ ],
+ "if_the_same_picture_cannot_reach": "手舉過頭時同一塊圖彎不到，就寫成下一個實驗的問題（另畫一片肩甲，M005），這一輪不畫",
+ "verdict_scale": [
+  "可用",
+  "可用但有瑕疵：寫明瑕疵",
+  "做不到"
+ ],
+ "comparisons": [
+  "R002原本的肩甲（P0）",
+  "Pose Lab畫好的肩甲",
+  "R004原本的肩甲"
+ ],
+ "attempts": "每種規則和每次試做都另存attempts/，含失敗的",
+ "deliverables": [
+  "每種規則並排的動作",
+  "八方向動作成果短片720p",
+  "M004影片日誌720p"
+ ],
+ "input_artifacts": [
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F01.png",
+   "sha256": "161b5c4e478191816b3d40d23326f789ccc52eb77ea3b10af0b5796bc8a9d5de",
+   "direction": "SE",
+   "frame": "F01",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F02.png",
+   "sha256": "8084608f2942c69b4bccb0dd524bb9e6f2a7eafabe197548d84f71b2026af548",
+   "direction": "SE",
+   "frame": "F02",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F03.png",
+   "sha256": "cdb8ea4d7d984a9a916783f9c74aedca9ed85460570f55393ad44baacdf8e12d",
+   "direction": "SE",
+   "frame": "F03",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F04.png",
+   "sha256": "cda57fbc21dc91d59248b1331b236c63de9e09b14d4bba1dbd59f32a912ae0ed",
+   "direction": "SE",
+   "frame": "F04",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F05.png",
+   "sha256": "f04f76028710eea42ffc5603a66fec64c6f5cd4fd469340c0c62b5a059603f29",
+   "direction": "SE",
+   "frame": "F05",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F06.png",
+   "sha256": "b1d24c5a5c4a6725b6a672717621d67978d2f4b92f6ad441407b9e0922a260f7",
+   "direction": "SE",
+   "frame": "F06",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F07.png",
+   "sha256": "66475c68d2a1edaa07ddc8cbee186084a7e3c29d6ee5a4d60756c0fddce8be51",
+   "direction": "SE",
+   "frame": "F07",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F08.png",
+   "sha256": "161b5c4e478191816b3d40d23326f789ccc52eb77ea3b10af0b5796bc8a9d5de",
+   "direction": "SE",
+   "frame": "F08",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F01.png",
+   "sha256": "9405b2fab8bd305d2e2f62c13efc77b26bd14089db61c34f7ee0e85c4d029bc1",
+   "direction": "E",
+   "frame": "F01",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F02.png",
+   "sha256": "156bdbab57e3c623202152c0887ded17ba8ca75cf9d5b0777359935bb16c83af",
+   "direction": "E",
+   "frame": "F02",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F03.png",
+   "sha256": "0924ba60b8acacad1ce14a9cda34d94b4f1021f52cc6159670a1f6b6027bc1aa",
+   "direction": "E",
+   "frame": "F03",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F04.png",
+   "sha256": "a283d82f21ad210bda18f12f44ee678a2fd434f86e8b6366e8da143b1904e7b6",
+   "direction": "E",
+   "frame": "F04",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F05.png",
+   "sha256": "17496fc9c3288cfb75c86ff8f7009b1541800d67ed0f913fb627e4fbf468f321",
+   "direction": "E",
+   "frame": "F05",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F06.png",
+   "sha256": "f1adb39c4dd39b274925d2e72a434d7a932e58a5af0b72f3a16123e644e2d9e4",
+   "direction": "E",
+   "frame": "F06",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F07.png",
+   "sha256": "92e0787ff5432b9052be85c3b55f0bac05b8f8d80064155a3953dea5ba6add3b",
+   "direction": "E",
+   "frame": "F07",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F08.png",
+   "sha256": "9405b2fab8bd305d2e2f62c13efc77b26bd14089db61c34f7ee0e85c4d029bc1",
+   "direction": "E",
+   "frame": "F08",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F01.png",
+   "sha256": "e1e61b2a7365b85dcc4167d279aceff1bcd6641866edac08746ec3a38340ead1",
+   "direction": "NE",
+   "frame": "F01",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F02.png",
+   "sha256": "497436064403d64878ef4e96a22f1a35a4e43c886eb78ff1bb52034b5f2ce238",
+   "direction": "NE",
+   "frame": "F02",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F03.png",
+   "sha256": "4c5c139409316a5b71bb08f419c46d624bf1380d0b36502c1a12b1ca03f100fc",
+   "direction": "NE",
+   "frame": "F03",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F04.png",
+   "sha256": "24ae35c682afd61fb19ab5943a0cd7d5190b76ba190c85e24255d8286a820903",
+   "direction": "NE",
+   "frame": "F04",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F05.png",
+   "sha256": "cf41b4802dddfee0d7bf25ecada565ec8d13e0ceea766d5bbdeb975548a37a9e",
+   "direction": "NE",
+   "frame": "F05",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F06.png",
+   "sha256": "46f645ea0d3842ff2860d2cb9f8bd0063b3a3806e3080735aae7f025bb0a96db",
+   "direction": "NE",
+   "frame": "F06",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F07.png",
+   "sha256": "970a2bf0494d55f4d5189edd322e22aef6c36dfc8741375e563cc2967686b0d4",
+   "direction": "NE",
+   "frame": "F07",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F08.png",
+   "sha256": "e1e61b2a7365b85dcc4167d279aceff1bcd6641866edac08746ec3a38340ead1",
+   "direction": "NE",
+   "frame": "F08",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F01.png",
+   "sha256": "3ea93b48ca9950169d1807c9b315cc5892170ba71e3334287524af9221ae924c",
+   "direction": "N",
+   "frame": "F01",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F02.png",
+   "sha256": "d343bce3071caf7374f5257235ed011b04d2dd39378ff9d9ecd04bd4b2230a30",
+   "direction": "N",
+   "frame": "F02",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F03.png",
+   "sha256": "f22122b1d92fc4ae78171c296c134544b47ad6240aa1bdbb37e13a68d0368c3a",
+   "direction": "N",
+   "frame": "F03",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F04.png",
+   "sha256": "f36ae9365f2c8b3501a22dc768fb94731a82607ca578d599cc70bbda6302517f",
+   "direction": "N",
+   "frame": "F04",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F05.png",
+   "sha256": "f7d9cc65da66d4526207777b782e009542f2b5354874a41a38fb4db8d9b85536",
+   "direction": "N",
+   "frame": "F05",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F06.png",
+   "sha256": "563a2a4ee0d0dfa7e04241109182de2b4d5c961c07bcc46d8d691f150cfa8072",
+   "direction": "N",
+   "frame": "F06",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F07.png",
+   "sha256": "fcc287a5598f23ba12b8baaf72f7044b0c04dc1b9fb10268b20cd7c1f1b1952f",
+   "direction": "N",
+   "frame": "F07",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F08.png",
+   "sha256": "3ea93b48ca9950169d1807c9b315cc5892170ba71e3334287524af9221ae924c",
+   "direction": "N",
+   "frame": "F08",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F01.png",
+   "sha256": "ffee76469cefb07e36d5175aac5bdf9f138db5ee48050064d0e99f34f8b34649",
+   "direction": "S",
+   "frame": "F01",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F02.png",
+   "sha256": "e4c182087d39123e042e6bbcd39d535198330366937cc7aa56a43242ac98f167",
+   "direction": "S",
+   "frame": "F02",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F03.png",
+   "sha256": "5fd448a860cce51cbe866ae7ef755626bde987c9f4db4ddaf4b701bcf4483767",
+   "direction": "S",
+   "frame": "F03",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F04.png",
+   "sha256": "10f3d880231af34219c166006e1711a9eb52bdfa0aafe80620ec649da679f821",
+   "direction": "S",
+   "frame": "F04",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F05.png",
+   "sha256": "389cd2f8a696685d0962cca3eb2c7f3edd91646eb1fbf1c550367c69c53d7361",
+   "direction": "S",
+   "frame": "F05",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F06.png",
+   "sha256": "0eed20ea055282e33fce4b60dd5d358161c00c129c1695df739bf6ded35ece47",
+   "direction": "S",
+   "frame": "F06",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F07.png",
+   "sha256": "0ffe860c51f35942d8d71bd96468b541d04d768490c9a4bcc8e2b846351aeaf9",
+   "direction": "S",
+   "frame": "F07",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F08.png",
+   "sha256": "ffee76469cefb07e36d5175aac5bdf9f138db5ee48050064d0e99f34f8b34649",
+   "direction": "S",
+   "frame": "F08",
+   "use": "畫好的肩甲"
+  },
+  {
+   "path": "sprite-mesh-lab/research/experiments/R002/rigs/SE.json",
+   "sha256": "f7d7e28ca7cb3c5da5f5b730720f3817eeb5e188a526467e3fa13b0799399d52",
+   "direction": "SE",
+   "use": "一張圖的零件，沿用R002"
+  },
+  {
+   "path": "sprite-mesh-lab/research/experiments/R002/rigs/E.json",
+   "sha256": "95d2f9daa727b0a46e2d7dcbe00aa96b8b711bc763b3de2ac1196162ccdd1a70",
+   "direction": "E",
+   "use": "一張圖的零件，沿用R002"
+  },
+  {
+   "path": "sprite-mesh-lab/research/experiments/R002/rigs/NE.json",
+   "sha256": "c230a79be898a2ca71ba926c15b8ba92ac3d63c80d7790150dc898b7c3811a38",
+   "direction": "NE",
+   "use": "一張圖的零件，沿用R002"
+  },
+  {
+   "path": "sprite-mesh-lab/research/experiments/R002/rigs/S.json",
+   "sha256": "8e64bbf8afbc6b5d6e1f0c9002b5c1618d79a48ef14ff465043da3c8d111dd8c",
+   "direction": "S",
+   "use": "一張圖的零件，沿用R002"
+  },
+  {
+   "path": "sprite-mesh-lab/research/experiments/R002/motion.json",
+   "sha256": "58ec167fde8807a746ecff8ec65b9dc980a9557b43ea04e440a6e9c1e7b7353e",
+   "use": "動作照抄，不改"
+  },
+  {
+   "path": "sprite-mesh-lab/research/experiments/R004/motion.json",
+   "sha256": "f946d9cec8a1ad77d7aa2b54620684a01d7fd108c5cd1b7539dc3ce263167fa5",
+   "use": "動作照抄，不改"
+  }
+ ]
+}

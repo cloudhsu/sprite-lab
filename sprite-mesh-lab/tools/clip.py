@@ -2,6 +2,7 @@
 Every experiment from M002 on ends with one of these (owner, 2026-12-28: the motion of each experiment has to be seen).
 usage: python clip.py M002 <out.mp4>
        python clip.py M003 <out.mp4> <smooth dir of the first cut> <smooth dir of the final motion>      (multi.py writes both)
+       python clip.py M004 <out.mp4> <dir of the trials of R002> <smooth dir of R004> <smooth dir of R005>      (R005/trial.py, multi.py, R005/figures.py)
        python clip.py FOUR <out.mp4>      the same eight exposures in the Layer Lab, R002, the Pose Lab and R004"""
 import os
 import sys
@@ -135,8 +136,36 @@ def four(loops=3, slow=1):
     return out
 
 
+def shoulder(run, d, wide, up, down):
+    """a still window round the way of the arm root, for looking at the shoulder"""
+    import json
+    j = [q['joints']['S'] for q in json.load(open(os.path.join(HERE_, '..', f'research/experiments/{run}/frames/{d}/sequence.json'), encoding='utf-8'))['smooth']]
+    x, y = (sum(f(q[i] for q in j) for f in (min, max)) / 2 for i in (0, 1))
+    return x - wide, y - up, x + wide, y + down
+
+
+def m004(trials, before, after, loops=2, slow=2):
+    GREY = (92, 100, 108)
+    names = [('P0', '現在：硬片，跟 35%', CUT), ('P1', '硬片，繞領口轉', GREY), ('P2', '用網格軟彎', GREY), ('P3', '軟彎，手臂壓在上面', GREY), ('P4a', '照畫好的走，從領口算', GREY), ('P4b', '照畫好的走，蓋住肩頭', TEAL)]
+    flat = lambda d, r: Sequence([((k + 1) * 1000 / 30, Image.open(f'{trials}/{d}/{r}/{k:02d}.png').convert('RGBA')) for k in range(23)])
+    out = []
+    a = [(6 + i % 3 * 638, 84 + i // 3 * 498, 632, 492, n, c, flat('SE', r)) for i, (r, n, c) in enumerate(names)]
+    out.append(Page('一張圖，東南：動作不變，只換肩甲的規則', a, [shoulder('R002', 'SE', 215, 150, 145)] * 6, 4, loops, slow))
+    ds = ('SE', 'E', 'NE', 'S')
+    a = [(6 + i * 478, 84 + r * 498, 472, 492, f'{NAMES[d]}　{n}', c, flat(d, k)) for r, (k, n, c) in enumerate((('P0', '原本', CUT), ('P4b', '新規則', TEAL))) for i, d in enumerate(ds)]
+    out.append(Page('一張圖，四個方向：上排原本，下排新規則', a, [shoulder('R002', d, 165, 150, 145) for _ in (0, 1) for d in ds], 4, loops, slow))
+    ds = ('SE', 'E', 'NE', 'N', 'S')
+    q = [{d: smooth(f, d) for d in ds} for f in (before, after)]
+    a = [(6 + i * 382, 84 + r * 498, 376, 492, f'{NAMES[d]}　{n}', c, q[r][d]) for r, (n, c) in enumerate((('原本', CUT), ('新規則', TEAL))) for i, d in enumerate(ds)]
+    out.append(Page('三張圖接起來（M003 的動作）：上排原本，下排新規則', a, [shoulder('R004', d, 135, 150, 145) for _ in (0, 1) for d in ds], 4, loops, slow))
+    q = {d: smooth(after, d) for d in ORDER}
+    a = [(6 + i % 4 * 478, 84 + i // 4 * 498, 472, 492, f'{NAMES[d]}' + ('　看不到這片肩甲' if d in ('NW', 'W', 'SW') else ''), GREY if d in ('NW', 'W', 'SW') else TEAL, q[d]) for i, d in enumerate(ORDER)]
+    out.append(Page('八個方向：三張圖加新的肩甲規則', a, [box([q[d]]) for d in ORDER], 4, 3, 1))
+    return out
+
+
 def scenes(name, args):
-    return [(round(p.seconds, 3), p, p.seconds) for p in dict(M002=m002, M003=m003, FOUR=four)[name](*args)]
+    return [(round(p.seconds, 3), p, p.seconds) for p in dict(M002=m002, M003=m003, M004=m004, FOUR=four)[name](*args)]
 
 
 if __name__ == '__main__':

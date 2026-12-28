@@ -1,0 +1,414 @@
+{
+ "limits": {"place": 3.0, "turn": 20.0, "size": [0.8, 1.25]},
+ "note": "P4考某一格時，那一格不在它的曲線裡。from_arm_root是另外加的量法：畫好的圖裡肩頭自己會往上往領口移，R002的人偶不會，所以同一塊肩甲也從手臂根部量一次",
+ "totals": {
+  "P0 硬片繞手臂 35%": {
+   "fits": 5,
+   "fits_from_arm_root": 6,
+   "of": 21,
+   "place_mean": 2.93,
+   "place_worst": 5.65,
+   "from_arm_root_mean": 1.24,
+   "from_arm_root_worst": 3.12,
+   "turn_mean": 30.2,
+   "turn_worst": 56.2,
+   "length_mean": 1.1,
+   "width_mean": 1.09
+  },
+  "P1a 硬片繞領口 35%": {
+   "fits": 5,
+   "fits_from_arm_root": 6,
+   "of": 21,
+   "place_mean": 2.61,
+   "place_worst": 6.43,
+   "from_arm_root_mean": 2.36,
+   "from_arm_root_worst": 5.82,
+   "turn_mean": 30.2,
+   "turn_worst": 56.2,
+   "length_mean": 1.1,
+   "width_mean": 1.09
+  },
+  "P1b 硬片繞領口 60%": {
+   "fits": 9,
+   "fits_from_arm_root": 6,
+   "of": 21,
+   "place_mean": 2.94,
+   "place_worst": 7.51,
+   "from_arm_root_mean": 3.35,
+   "from_arm_root_worst": 7.54,
+   "turn_mean": 17.0,
+   "turn_worst": 36.8,
+   "length_mean": 1.1,
+   "width_mean": 1.09
+  },
+  "P1c 硬片繞領口 100%": {
+   "fits": 6,
+   "fits_from_arm_root": 4,
+   "of": 21,
+   "place_mean": 4.1,
+   "place_worst": 8.42,
+   "from_arm_root_mean": 4.71,
+   "from_arm_root_worst": 9.41,
+   "turn_mean": 19.9,
+   "turn_worst": 51.4,
+   "length_mean": 1.1,
+   "width_mean": 1.09
+  },
+  "P2a 軟彎 75%": {
+   "fits": 8,
+   "fits_from_arm_root": 9,
+   "of": 21,
+   "place_mean": 2.63,
+   "place_worst": 5.27,
+   "from_arm_root_mean": 1.5,
+   "from_arm_root_worst": 3.8,
+   "turn_mean": 22.3,
+   "turn_worst": 45.0,
+   "length_mean": 1.17,
+   "width_mean": 1.03
+  },
+  "P2b 軟彎 100%": {
+   "fits": 9,
+   "fits_from_arm_root": 8,
+   "of": 21,
+   "place_mean": 2.59,
+   "place_worst": 5.32,
+   "from_arm_root_mean": 1.61,
+   "from_arm_root_worst": 3.9,
+   "turn_mean": 18.6,
+   "turn_worst": 35.1,
+   "length_mean": 1.18,
+   "width_mean": 1.01
+  },
+  "P4a 照畫好的走，從領口算": {
+   "fits": 14,
+   "fits_from_arm_root": 9,
+   "of": 21,
+   "place_mean": 1.96,
+   "place_worst": 5.6,
+   "from_arm_root_mean": 2.93,
+   "from_arm_root_worst": 8.88,
+   "turn_mean": 13.4,
+   "turn_worst": 61.0,
+   "length_mean": 1.03,
+   "width_mean": 1.03
+  },
+  "P4b 照畫好的走，蓋在手臂根部": {
+   "fits": 8,
+   "fits_from_arm_root": 15,
+   "of": 21,
+   "place_mean": 2.99,
+   "place_worst": 5.6,
+   "from_arm_root_mean": 1.17,
+   "from_arm_root_worst": 3.92,
+   "turn_mean": 13.4,
+   "turn_worst": 61.0,
+   "length_mean": 1.03,
+   "width_mean": 1.03
+  }
+ },
+ "cells": {
+  "SE": {
+   "F02": {
+    "arm_turned": 59.7,
+    "drawn": {"shift": [-0.94, -0.48], "turn": 49.8, "length": 0.98, "width": 0.92},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 1.06, "root": 0.8, "turn": 28.91, "length": 1.02, "width": 1.08, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 0.95, "root": 1.43, "turn": 28.91, "length": 1.02, "width": 1.08, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 1.91, "root": 2.48, "turn": 13.98, "length": 1.02, "width": 1.08, "fits": true},
+     "P1c 硬片繞領口 100%": {"place": 3.53, "root": 4.11, "turn": 9.9, "length": 1.02, "width": 1.08, "fits": false},
+     "P2a 軟彎 75%": {"place": 0.55, "root": 0.62, "turn": 33.62, "length": 1.04, "width": 1.09, "fits": false},
+     "P2b 軟彎 100%": {"place": 0.41, "root": 0.72, "turn": 28.18, "length": 1.03, "width": 1.1, "fits": false},
+     "P4a 照畫好的走，從領口算": {"place": 2.47, "root": 2.08, "turn": 3.96, "length": 0.81, "width": 1.09, "fits": true},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 0.67, "root": 0.23, "turn": 3.96, "length": 0.81, "width": 1.09, "fits": true}
+    }
+   },
+   "F03": {
+    "arm_turned": 104.9,
+    "drawn": {"shift": [2.58, -3.54], "turn": 73.6, "length": 0.66, "width": 1.0},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 5.11, "root": 0.73, "turn": 36.89, "length": 1.52, "width": 0.99, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 6.43, "root": 2.62, "turn": 36.89, "length": 1.52, "width": 0.99, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 7.51, "root": 4.48, "turn": 10.66, "length": 1.52, "width": 0.99, "fits": false},
+     "P1c 硬片繞領口 100%": {"place": 8.42, "root": 6.95, "turn": 31.3, "length": 1.52, "width": 0.99, "fits": false},
+     "P2a 軟彎 75%": {"place": 5.01, "root": 0.95, "turn": 44.99, "length": 1.55, "width": 1.0, "fits": false},
+     "P2b 軟彎 100%": {"place": 4.96, "root": 1.24, "turn": 35.13, "length": 1.54, "width": 1.0, "fits": false},
+     "P4a 照畫好的走，從領口算": {"place": 1.07, "root": 3.36, "turn": 12.5, "length": 1.08, "width": 1.01, "fits": true},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 4.43, "root": 0.75, "turn": 12.5, "length": 1.08, "width": 1.01, "fits": false}
+    }
+   },
+   "F04": {
+    "arm_turned": 81.7,
+    "drawn": {"shift": [1.8, -2.85], "turn": 61.1, "length": 0.71, "width": 1.02},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 3.94, "root": 1.2, "turn": 32.5, "length": 1.41, "width": 0.98, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 4.99, "root": 1.65, "turn": 32.5, "length": 1.41, "width": 0.98, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 5.99, "root": 2.96, "turn": 12.08, "length": 1.41, "width": 0.98, "fits": false},
+     "P1c 硬片繞領口 100%": {"place": 7.22, "root": 4.98, "turn": 20.6, "length": 1.41, "width": 0.98, "fits": false},
+     "P2a 軟彎 75%": {"place": 3.93, "root": 0.65, "turn": 38.9, "length": 1.44, "width": 0.99, "fits": false},
+     "P2b 軟彎 100%": {"place": 3.97, "root": 0.6, "turn": 31.36, "length": 1.45, "width": 0.99, "fits": false},
+     "P4a 照畫好的走，從領口算": {"place": 1.38, "root": 1.99, "turn": 0.28, "length": 1.16, "width": 0.94, "fits": true},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 3.33, "root": 0.62, "turn": 0.28, "length": 1.16, "width": 0.94, "fits": false}
+    }
+   },
+   "F05": {
+    "arm_turned": -108.2,
+    "drawn": {"shift": [2.04, 0.42], "turn": -56.8, "length": 0.69, "width": 0.98},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 2.25, "root": 3.12, "turn": 18.93, "length": 1.44, "width": 1.02, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 2.14, "root": 5.3, "turn": 18.93, "length": 1.44, "width": 1.02, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 4.26, "root": 6.43, "turn": 8.12, "length": 1.44, "width": 1.02, "fits": false},
+     "P1c 硬片繞領口 100%": {"place": 7.39, "root": 7.53, "turn": 51.4, "length": 1.44, "width": 1.02, "fits": false},
+     "P2a 軟彎 75%": {"place": 2.01, "root": 3.63, "turn": 27.27, "length": 1.21, "width": 0.91, "fits": false},
+     "P2b 軟彎 100%": {"place": 2.44, "root": 3.48, "turn": 17.06, "length": 1.14, "width": 0.87, "fits": true},
+     "P4a 照畫好的走，從領口算": {"place": 3.54, "root": 8.88, "turn": 26.3, "length": 1.38, "width": 1.07, "fits": false},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 1.56, "root": 3.92, "turn": 26.3, "length": 1.38, "width": 1.07, "fits": false}
+    }
+   },
+   "F06": {
+    "arm_turned": -64.0,
+    "drawn": {"shift": [5.27, 1.9], "turn": -30.5, "length": 0.95, "width": 1.05},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 5.65, "root": 0.87, "turn": 8.1, "length": 1.05, "width": 0.95, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 4.57, "root": 1.59, "turn": 8.1, "length": 1.05, "width": 0.95, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 4.57, "root": 2.86, "turn": 7.9, "length": 1.05, "width": 0.95, "fits": false},
+     "P1c 硬片繞領口 100%": {"place": 5.83, "root": 4.81, "turn": 33.5, "length": 1.05, "width": 0.95, "fits": false},
+     "P2a 軟彎 75%": {"place": 5.27, "root": 0.9, "turn": 13.15, "length": 0.96, "width": 0.91, "fits": false},
+     "P2b 軟彎 100%": {"place": 5.32, "root": 1.18, "turn": 7.3, "length": 0.92, "width": 0.88, "fits": false},
+     "P4a 照畫好的走，從領口算": {"place": 5.6, "root": 0.6, "turn": 30.5, "length": 1.05, "width": 0.95, "fits": false},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 5.6, "root": 0.6, "turn": 30.5, "length": 1.05, "width": 0.95, "fits": false}
+    }
+   },
+   "F07": {
+    "arm_turned": 19.7,
+    "drawn": {"shift": [-0.62, -0.76], "turn": 18.1, "length": 0.95, "width": 0.99},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 1.04, "root": 1.08, "turn": 11.21, "length": 1.06, "width": 1.01, "fits": true},
+     "P1a 硬片繞領口 35%": {"place": 0.88, "root": 1.41, "turn": 11.21, "length": 1.06, "width": 1.01, "fits": true},
+     "P1b 硬片繞領口 60%": {"place": 0.97, "root": 1.76, "turn": 6.28, "length": 1.06, "width": 1.01, "fits": true},
+     "P1c 硬片繞領口 100%": {"place": 1.31, "root": 2.33, "turn": 1.6, "length": 1.06, "width": 1.01, "fits": true},
+     "P2a 軟彎 75%": {"place": 0.91, "root": 1.15, "turn": 12.78, "length": 1.07, "width": 1.01, "fits": true},
+     "P2b 軟彎 100%": {"place": 0.89, "root": 1.22, "turn": 11.0, "length": 1.07, "width": 1.02, "fits": true},
+     "P4a 照畫好的走，從領口算": {"place": 0.68, "root": 1.07, "turn": 1.67, "length": 1.05, "width": 0.98, "fits": true},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 0.79, "root": 0.92, "turn": 1.67, "length": 1.05, "width": 0.98, "fits": true}
+    }
+   }
+  },
+  "E": {
+   "F05": {
+    "arm_turned": -110.4,
+    "drawn": {"shift": [2.3, -0.08], "turn": -93.9, "length": 0.96, "width": 0.86},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 2.49, "root": 2.87, "turn": 55.26, "length": 1.04, "width": 1.15, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 0.56, "root": 5.82, "turn": 55.26, "length": 1.04, "width": 1.15, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 2.57, "root": 7.54, "turn": 27.66, "length": 1.04, "width": 1.15, "fits": false},
+     "P1c 硬片繞領口 100%": {"place": 5.45, "root": 9.41, "turn": 16.5, "length": 1.04, "width": 1.15, "fits": false},
+     "P2a 軟彎 75%": {"place": 1.63, "root": 3.8, "turn": 11.1, "length": 1.17, "width": 1.0, "fits": true},
+     "P2b 軟彎 100%": {"place": 1.7, "root": 3.9, "turn": 16.5, "length": 1.19, "width": 0.96, "fits": true},
+     "P4a 照畫好的走，從領口算": {"place": 0.91, "root": 6.19, "turn": 32.9, "length": 1.05, "width": 1.09, "fits": false},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 4.23, "root": 2.52, "turn": 32.9, "length": 1.05, "width": 1.09, "fits": false}
+    }
+   },
+   "F06": {
+    "arm_turned": -69.0,
+    "drawn": {"shift": [3.19, 0.23], "turn": -61.0, "length": 1.01, "width": 0.95},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 3.31, "root": 2.53, "turn": 36.85, "length": 0.98, "width": 1.05, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 1.45, "root": 3.74, "turn": 36.85, "length": 0.98, "width": 1.05, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 0.77, "root": 4.99, "turn": 19.6, "length": 0.98, "width": 1.05, "fits": true},
+     "P1c 硬片繞領口 100%": {"place": 2.44, "root": 6.96, "turn": 8.0, "length": 0.98, "width": 1.05, "fits": true},
+     "P2a 軟彎 75%": {"place": 2.69, "root": 2.92, "turn": 9.25, "length": 0.98, "width": 0.96, "fits": true},
+     "P2b 軟彎 100%": {"place": 2.6, "root": 3.12, "turn": 8.0, "length": 1.05, "width": 0.93, "fits": true},
+     "P4a 照畫好的走，從領口算": {"place": 3.2, "root": 2.45, "turn": 61.0, "length": 0.98, "width": 1.05, "fits": false},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 3.2, "root": 2.45, "turn": 61.0, "length": 0.98, "width": 1.05, "fits": false}
+    }
+   },
+   "F07": {
+    "arm_turned": 18.9,
+    "drawn": {"shift": [0.67, -0.58], "turn": 14.7, "length": 0.98, "width": 1.0},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 0.91, "root": 0.84, "turn": 8.08, "length": 1.01, "width": 0.99, "fits": true},
+     "P1a 硬片繞領口 35%": {"place": 1.23, "root": 0.59, "turn": 8.08, "length": 1.01, "width": 0.99, "fits": true},
+     "P1b 硬片繞領口 60%": {"place": 1.51, "root": 0.63, "turn": 3.36, "length": 1.01, "width": 0.99, "fits": true},
+     "P1c 硬片繞領口 100%": {"place": 1.97, "root": 0.95, "turn": 4.2, "length": 1.01, "width": 0.99, "fits": true},
+     "P2a 軟彎 75%": {"place": 0.99, "root": 0.71, "turn": 0.53, "length": 1.02, "width": 0.99, "fits": true},
+     "P2b 軟彎 100%": {"place": 1.03, "root": 0.68, "turn": 4.2, "length": 1.03, "width": 0.98, "fits": true},
+     "P4a 照畫好的走，從領口算": {"place": 0.89, "root": 0.79, "turn": 14.7, "length": 1.01, "width": 0.99, "fits": true},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 0.89, "root": 0.79, "turn": 14.7, "length": 1.01, "width": 0.99, "fits": true}
+    }
+   }
+  },
+  "NE": {
+   "F02": {
+    "arm_turned": -18.6,
+    "drawn": {"shift": [-0.52, 0.06], "turn": -10.6, "length": 0.9, "width": 0.96},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 0.58, "root": 0.26, "turn": 4.09, "length": 1.11, "width": 1.04, "fits": true},
+     "P1a 硬片繞領口 35%": {"place": 1.0, "root": 0.7, "turn": 4.09, "length": 1.11, "width": 1.04, "fits": true},
+     "P1b 硬片繞領口 60%": {"place": 1.34, "root": 1.06, "turn": 0.56, "length": 1.11, "width": 1.04, "fits": true},
+     "P1c 硬片繞領口 100%": {"place": 1.89, "root": 1.64, "turn": 8.0, "length": 1.11, "width": 1.04, "fits": true},
+     "P2a 軟彎 75%": {"place": 0.73, "root": 0.42, "turn": 0.44, "length": 1.12, "width": 1.04, "fits": true},
+     "P2b 軟彎 100%": {"place": 0.8, "root": 0.49, "turn": 2.96, "length": 1.12, "width": 1.04, "fits": true},
+     "P4a 照畫好的走，從領口算": {"place": 1.53, "root": 1.3, "turn": 8.54, "length": 1.14, "width": 1.0, "fits": true},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 0.66, "root": 0.33, "turn": 8.54, "length": 1.14, "width": 1.0, "fits": true}
+    }
+   },
+   "F03": {
+    "arm_turned": -117.6,
+    "drawn": {"shift": [0.86, -3.53], "turn": -67.0, "length": 0.94, "width": 1.0},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 3.49, "root": 1.75, "turn": 25.84, "length": 1.06, "width": 1.0, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 1.4, "root": 4.59, "turn": 25.84, "length": 1.06, "width": 1.0, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 1.64, "root": 6.56, "turn": 3.56, "length": 1.06, "width": 1.0, "fits": true},
+     "P1c 硬片繞領口 100%": {"place": 4.28, "root": 8.8, "turn": 50.6, "length": 1.06, "width": 1.0, "fits": false},
+     "P2a 軟彎 75%": {"place": 2.43, "root": 2.7, "turn": 0.81, "length": 1.17, "width": 0.87, "fits": true},
+     "P2b 軟彎 100%": {"place": 2.06, "root": 2.96, "turn": 23.42, "length": 1.19, "width": 0.83, "fits": false},
+     "P4a 照畫好的走，從領口算": {"place": 0.43, "root": 5.12, "turn": 1.75, "length": 1.06, "width": 0.89, "fits": true},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 4.62, "root": 0.78, "turn": 1.75, "length": 1.06, "width": 0.89, "fits": false}
+    }
+   },
+   "F04": {
+    "arm_turned": -98.9,
+    "drawn": {"shift": [0.3, -3.46], "turn": -66.1, "length": 0.99, "width": 0.92},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 3.42, "root": 1.38, "turn": 31.48, "length": 1.01, "width": 1.08, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 1.97, "root": 3.69, "turn": 31.48, "length": 1.01, "width": 1.08, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 1.78, "root": 5.57, "turn": 6.76, "length": 1.01, "width": 1.08, "fits": true},
+     "P1c 硬片繞領口 100%": {"place": 3.33, "root": 8.1, "turn": 32.8, "length": 1.01, "width": 1.08, "fits": false},
+     "P2a 軟彎 75%": {"place": 2.58, "root": 2.26, "turn": 10.94, "length": 1.09, "width": 0.97, "fits": true},
+     "P2b 軟彎 100%": {"place": 2.2, "root": 2.62, "turn": 8.72, "length": 1.12, "width": 0.93, "fits": true},
+     "P4a 照畫好的走，從領口算": {"place": 1.87, "root": 5.25, "turn": 5.01, "length": 1.02, "width": 0.95, "fits": true},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 4.21, "root": 1.04, "turn": 5.01, "length": 1.02, "width": 0.95, "fits": false}
+    }
+   },
+   "F05": {
+    "arm_turned": -97.6,
+    "drawn": {"shift": [2.24, -3.56], "turn": -71.4, "length": 1.01, "width": 0.86},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 4.01, "root": 1.09, "turn": 37.24, "length": 0.99, "width": 1.15, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 1.63, "root": 3.46, "turn": 37.24, "length": 0.99, "width": 1.15, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 0.4, "root": 5.18, "turn": 12.84, "length": 0.99, "width": 1.15, "fits": true},
+     "P1c 硬片繞領口 100%": {"place": 3.38, "root": 7.44, "turn": 26.2, "length": 0.99, "width": 1.15, "fits": false},
+     "P2a 軟彎 75%": {"place": 3.13, "root": 1.9, "turn": 16.99, "length": 1.06, "width": 1.03, "fits": false},
+     "P2b 軟彎 100%": {"place": 2.85, "root": 2.18, "turn": 2.36, "length": 1.1, "width": 0.99, "fits": true},
+     "P4a 照畫好的走，從領口算": {"place": 1.83, "root": 4.18, "turn": 5.11, "length": 0.98, "width": 1.06, "fits": true},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 5.23, "root": 1.05, "turn": 5.11, "length": 0.98, "width": 1.06, "fits": false}
+    }
+   },
+   "F06": {
+    "arm_turned": -68.6,
+    "drawn": {"shift": [2.44, -3.38], "turn": -70.6, "length": 1.08, "width": 0.84},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 4.03, "root": 0.29, "turn": 46.59, "length": 0.92, "width": 1.19, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 2.35, "root": 1.65, "turn": 46.59, "length": 0.92, "width": 1.19, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 1.02, "root": 2.98, "turn": 29.44, "length": 0.92, "width": 1.19, "fits": false},
+     "P1c 硬片繞領口 100%": {"place": 1.39, "root": 4.98, "turn": 2.0, "length": 0.92, "width": 1.19, "fits": true},
+     "P2a 軟彎 75%": {"place": 3.4, "root": 0.67, "turn": 32.76, "length": 0.96, "width": 1.12, "fits": false},
+     "P2b 軟彎 100%": {"place": 3.15, "root": 0.93, "turn": 19.74, "length": 0.99, "width": 1.07, "fits": false},
+     "P4a 照畫好的走，從領口算": {"place": 2.19, "root": 2.29, "turn": 23.5, "length": 0.89, "width": 1.09, "fits": false},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 4.79, "root": 0.84, "turn": 23.5, "length": 0.89, "width": 1.09, "fits": false}
+    }
+   },
+   "F07": {
+    "arm_turned": 7.8,
+    "drawn": {"shift": [0.56, -0.9], "turn": -8.5, "length": 0.95, "width": 0.99},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 1.07, "root": 1.41, "turn": 11.23, "length": 1.06, "width": 1.01, "fits": true},
+     "P1a 硬片繞領口 35%": {"place": 1.25, "root": 1.41, "turn": 11.23, "length": 1.06, "width": 1.01, "fits": true},
+     "P1b 硬片繞領口 60%": {"place": 1.4, "root": 1.42, "turn": 13.18, "length": 1.06, "width": 1.01, "fits": true},
+     "P1c 硬片繞領口 100%": {"place": 1.62, "root": 1.44, "turn": 16.3, "length": 1.06, "width": 1.01, "fits": true},
+     "P2a 軟彎 75%": {"place": 1.13, "root": 1.4, "turn": 12.76, "length": 1.05, "width": 1.01, "fits": true},
+     "P2b 軟彎 100%": {"place": 1.16, "root": 1.39, "turn": 14.18, "length": 1.05, "width": 1.01, "fits": true},
+     "P4a 照畫好的走，從領口算": {"place": 1.06, "root": 1.43, "turn": 8.5, "length": 1.06, "width": 1.01, "fits": true},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 1.06, "root": 1.43, "turn": 8.5, "length": 1.06, "width": 1.01, "fits": true}
+    }
+   }
+  },
+  "S": {
+   "F02": {
+    "arm_turned": 55.6,
+    "drawn": {"shift": [2.68, -3.64], "turn": 70.2, "length": 1.01, "width": 0.63},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 4.74, "root": 2.57, "turn": 50.74, "length": 0.98, "width": 1.59, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 5.41, "root": 2.49, "turn": 50.74, "length": 0.98, "width": 1.59, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 5.95, "root": 2.74, "turn": 36.84, "length": 0.98, "width": 1.59, "fits": false},
+     "P1c 硬片繞領口 100%": {"place": 6.65, "root": 3.16, "turn": 14.6, "length": 0.98, "width": 1.59, "fits": false},
+     "P2a 軟彎 75%": {"place": 4.75, "root": 2.17, "turn": 41.91, "length": 1.17, "width": 1.48, "fits": false},
+     "P2b 軟彎 100%": {"place": 4.79, "root": 2.12, "turn": 32.27, "length": 1.25, "width": 1.44, "fits": false},
+     "P4a 照畫好的走，從領口算": {"place": 2.32, "root": 1.24, "turn": 6.88, "length": 0.9, "width": 1.43, "fits": false},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 4.48, "root": 2.46, "turn": 6.88, "length": 0.9, "width": 1.43, "fits": false}
+    }
+   },
+   "F03": {
+    "arm_turned": 96.7,
+    "drawn": {"shift": [2.59, -3.26], "turn": 90.0, "length": 0.71, "width": 0.72},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 4.59, "root": 0.91, "turn": 56.15, "length": 1.39, "width": 1.4, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 5.66, "root": 2.73, "turn": 56.16, "length": 1.39, "width": 1.4, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 6.44, "root": 3.99, "turn": 31.98, "length": 1.39, "width": 1.4, "fits": false},
+     "P1c 硬片繞領口 100%": {"place": 7.1, "root": 5.63, "turn": 6.7, "length": 1.39, "width": 1.4, "fits": false},
+     "P2a 軟彎 75%": {"place": 4.46, "root": 1.49, "turn": 40.08, "length": 1.89, "width": 1.23, "fits": false},
+     "P2b 軟彎 100%": {"place": 4.42, "root": 1.62, "turn": 22.28, "length": 1.95, "width": 1.17, "fits": false},
+     "P4a 照畫好的走，從領口算": {"place": 1.69, "root": 4.76, "turn": 10.0, "length": 0.92, "width": 1.17, "fits": true},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 4.3, "root": 0.54, "turn": 10.0, "length": 0.92, "width": 1.17, "fits": false}
+    }
+   },
+   "F04": {
+    "arm_turned": 82.6,
+    "drawn": {"shift": [1.56, -4.6], "turn": 80.0, "length": 0.66, "width": 0.83},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 5.31, "root": 0.39, "turn": 51.09, "length": 1.49, "width": 1.2, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 5.81, "root": 2.07, "turn": 51.09, "length": 1.49, "width": 1.2, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 6.26, "root": 3.2, "turn": 30.44, "length": 1.49, "width": 1.2, "fits": false},
+     "P1c 硬片繞領口 100%": {"place": 6.57, "root": 4.82, "turn": 2.6, "length": 1.49, "width": 1.2, "fits": false},
+     "P2a 軟彎 75%": {"place": 4.99, "root": 1.14, "turn": 37.61, "length": 1.96, "width": 1.08, "fits": false},
+     "P2b 軟彎 100%": {"place": 4.93, "root": 1.3, "turn": 22.78, "length": 2.07, "width": 1.05, "fits": false},
+     "P4a 照畫好的走，從領口算": {"place": 1.61, "root": 4.38, "turn": 3.21, "length": 1.21, "width": 0.83, "fits": true},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 4.14, "root": 1.11, "turn": 3.21, "length": 1.21, "width": 0.83, "fits": false}
+    }
+   },
+   "F05": {
+    "arm_turned": -38.4,
+    "drawn": {"shift": [-1.09, -0.29], "turn": 0.7, "length": 1.03, "width": 1.04},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 0.96, "root": 0.73, "turn": 14.14, "length": 0.96, "width": 0.96, "fits": true},
+     "P1a 硬片繞領口 35%": {"place": 1.73, "root": 1.31, "turn": 14.14, "length": 0.96, "width": 0.96, "fits": true},
+     "P1b 硬片繞領口 60%": {"place": 2.16, "root": 1.65, "turn": 23.74, "length": 0.96, "width": 0.96, "fits": false},
+     "P1c 硬片繞領口 100%": {"place": 2.84, "root": 2.25, "turn": 39.1, "length": 0.96, "width": 0.96, "fits": false},
+     "P2a 軟彎 75%": {"place": 1.32, "root": 1.04, "turn": 20.17, "length": 0.92, "width": 0.98, "fits": false},
+     "P2b 軟彎 100%": {"place": 1.37, "root": 1.05, "turn": 26.72, "length": 0.92, "width": 0.97, "fits": false},
+     "P4a 照畫好的走，從領口算": {"place": 0.82, "root": 0.8, "turn": 19.9, "length": 0.96, "width": 0.96, "fits": true},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 0.82, "root": 0.8, "turn": 19.9, "length": 0.96, "width": 0.96, "fits": true}
+    }
+   },
+   "F06": {
+    "arm_turned": 18.3,
+    "drawn": {"shift": [0.1, 1.69], "turn": 40.4, "length": 1.21, "width": 1.02},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 1.58, "root": 0.56, "turn": 34.0, "length": 0.82, "width": 0.99, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 1.62, "root": 0.89, "turn": 34.0, "length": 0.82, "width": 0.99, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 1.63, "root": 1.14, "turn": 29.42, "length": 0.82, "width": 0.99, "fits": false},
+     "P1c 硬片繞領口 100%": {"place": 1.77, "root": 1.54, "turn": 22.1, "length": 0.82, "width": 0.99, "fits": false},
+     "P2a 軟彎 75%": {"place": 1.67, "root": 0.66, "turn": 31.15, "length": 0.86, "width": 0.97, "fits": false},
+     "P2b 軟彎 100%": {"place": 1.67, "root": 0.7, "turn": 28.05, "length": 0.87, "width": 0.97, "fits": false},
+     "P4a 照畫好的走，從領口算": {"place": 3.03, "root": 1.69, "turn": 4.97, "length": 1.03, "width": 0.96, "fits": false},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 1.98, "root": 0.72, "turn": 4.97, "length": 1.03, "width": 0.96, "fits": true}
+    }
+   },
+   "F07": {
+    "arm_turned": 21.9,
+    "drawn": {"shift": [-1.15, -1.39], "turn": 42.4, "length": 1.31, "width": 0.96},
+    "rules": {
+     "P0 硬片繞手臂 35%": {"place": 1.94, "root": 0.58, "turn": 34.74, "length": 0.75, "width": 1.05, "fits": false},
+     "P1a 硬片繞領口 35%": {"place": 1.72, "root": 0.49, "turn": 34.73, "length": 0.75, "width": 1.05, "fits": false},
+     "P1b 硬片繞領口 60%": {"place": 1.69, "root": 0.68, "turn": 29.26, "length": 0.75, "width": 1.05, "fits": false},
+     "P1c 硬片繞領口 100%": {"place": 1.69, "root": 1.07, "turn": 20.5, "length": 0.75, "width": 1.05, "fits": false},
+     "P2a 軟彎 75%": {"place": 1.74, "root": 0.4, "turn": 31.32, "length": 0.8, "width": 1.03, "fits": false},
+     "P2b 軟彎 100%": {"place": 1.72, "root": 0.38, "turn": 27.62, "length": 0.82, "width": 1.03, "fits": false},
+     "P4a 照畫好的走，從領口算": {"place": 2.98, "root": 1.65, "turn": 0.88, "length": 0.9, "width": 1.03, "fits": true},
+     "P4b 照畫好的走，蓋在手臂根部": {"place": 1.8, "root": 0.68, "turn": 0.88, "length": 0.9, "width": 1.03, "fits": true}
+    }
+   }
+  }
+ }
+}

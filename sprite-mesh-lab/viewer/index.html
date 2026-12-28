@@ -17,9 +17,10 @@ dt{font-weight:600;margin-top:10px}dd{margin:0}.scroll{overflow-x:auto}.scroll i
 </style>
 <p class="muted">SPRITE MESH LAB · M 系列</p>
 <h1>2D 精靈圖研究｜單張原圖拆件動畫實驗</h1>
-<nav><a href="../00_START_HERE.md">Lab入口</a><a href="../METHOD.md">方法</a><a href="../EXPERIMENT_PLAN.md">計畫</a><a href="../research/experiments/R004/RESULTS.md">R004結果</a><a href="../research/experiments/R002/RESULTS.md">R002結果</a><a href="../research/experiments/R001/RESULTS.md">R001試做</a><a href="../devlogs/index.html">M系列日誌</a></nav>
+<nav><a href="../00_START_HERE.md">Lab入口</a><a href="../METHOD.md">方法</a><a href="../EXPERIMENT_PLAN.md">計畫</a><a href="../research/experiments/R005/RESULTS.md">R005結果</a><a href="../research/experiments/R004/RESULTS.md">R004結果</a><a href="../research/experiments/R002/RESULTS.md">R002結果</a><a href="../research/experiments/R001/RESULTS.md">R001試做</a><a href="../devlogs/index.html">M系列日誌</a></nav>
 <p id="error" role="alert"></p>
 <section><h2>R004｜三張圖接起來，換圖會不會跳</h2><p class="muted">每個方向三張整張圖各自剪開，每秒30格，一刀換三次圖。第一次剪開24次有16次會跳，頭對齊後剩1次。只看同樣8格，沒有比Pose原本的8格好。AI看圖判讀，作者尚未驗收。</p><div class="eight" id="three"></div></section>
+<section><h2>R005｜同樣的動作，肩甲改照畫好的轉</h2><p class="muted">只改肩甲的規則：蓋在手臂根部，照量到的角度轉，手舉高時變窄。西北、西、西南看不到這片肩甲，跟上面一樣。AI看圖判讀，作者尚未驗收。</p><div class="eight" id="plate"></div></section>
 <section>
 <h2>R002｜八方向揮砍</h2>
 <p class="muted">每個方向只用一張現成的待機圖剪開來動，沒有呼叫圖片模型。判讀是AI看圖的結果，作者尚未驗收。</p>
@@ -50,7 +51,7 @@ function marks(){document.querySelectorAll('.pic').forEach(p=>{p.querySelector('
 $('filled').onchange=marks;$('dark').onclick=e=>{const on=$('view').classList.toggle('dark');e.target.setAttribute('aria-pressed',on)};
 $('prev').onclick=()=>{f=(f+7)%8;show()};$('next').onclick=()=>{f=(f+1)%8;show()};
 $('modes').querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;f=0;press($('modes'),b);show()});
-$('three').append(...Object.keys(names).map(d=>{const g=document.createElement('figure'),i=new Image(),c=document.createElement('figcaption');i.loading='lazy';i.src='../research/experiments/R004/previews/'+d+'.png';i.alt=names[d]+'向，三張圖接起來的揮砍';c.textContent=names[d]+' '+d;g.append(i,c);return g}));
+for(const [box,run,what] of [['three','R004','三張圖接起來的揮砍'],['plate','R005','肩甲照新規則的揮砍']])$(box).append(...Object.keys(names).map(d=>{const g=document.createElement('figure'),i=new Image(),c=document.createElement('figcaption');i.loading='lazy';i.src='../research/experiments/'+run+'/previews/'+d+'.png';i.alt=names[d]+'向，'+what;c.textContent=names[d]+' '+d;g.append(i,c);return g}));
 (async()=>{try{[V,M]=await Promise.all([get('verdicts.json'),get('measurements.json')]);for(const d of Object.keys(names)){const b=document.createElement('button');b.dataset.dir=d;b.textContent=names[d]+' '+d;b.setAttribute('aria-pressed',d===dir);b.onclick=()=>{press($('dirs'),b);pick(d)};$('dirs').append(b)}await pick(dir)}catch(e){$('error').textContent='讀不到研究資料（'+e.message+'）。請在sprite-mesh-lab內執行 python serve_viewer.py 再開這一頁。'}})();
 </script>
 </html>
