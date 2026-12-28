@@ -25,7 +25,7 @@ pixel 於 2026-12-15 建立，同日依使用者澄清，主線為AI搭建並操
 
 2026-12-17新增ComfyUI Lab（U系列）。ComfyUI是工作流執行器，實際影像模型另記；每輪固定ComfyUI版本號／Git commit／dirty、frontend、Python／Torch與依賴lock、硬體／backend、UI workflow與API prompt／node schema的hash，以及所有模型／自訂節點的版本、來源與授權。下載程式、環境可啟動、graph可執行、產圖及美術接受是不同階段。`runtime/`放可重建的第三方程式、依賴、權重與快取且忽略版控；正式版本／執行／失敗收據與實驗原圖保存本Lab/research。新Lab不解除generation-hold，不把Luna內建產圖冒稱ComfyUI結果。跨Lab結論歸comparisons，共用來源只引用不搬走。
 
-2026-12-28新增Mesh Lab（M系列）。每個方向先只用自己那一張現成圖剪件做動作，補畫由程式完成並另存遮罩；借用其他方向或加圖時另立組別與分母。不換手、不鏡像、不縮短劍或手臂、不逐格縮放。產圖不屬於本Lab現行方法，generation-hold不變。與Layer的優劣結論歸comparisons。
+2026-12-28新增Mesh Lab（M系列）。每個方向先只用自己那一張現成圖剪件做動作，補畫由程式完成並另存遮罩；借用其他方向或加圖時另立組別與分母。不換手、不鏡像、不縮短劍或手臂、不逐格縮放。產圖不屬於本Lab現行方法，generation-hold不變。與Layer的優劣結論歸comparisons。M系列依使用者2026-12-28指示以720p影片當日誌，不寫TXT長文，可附直式Reels與六張圖；影片只在本Lab用Git LFS，日誌頁與發布紀錄由該Lab的tools/devlog.py產生，發布狀態仍只依使用者確認。
 
 ## 實驗紀錄
 

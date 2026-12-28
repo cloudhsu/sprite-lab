@@ -49,6 +49,10 @@ FP01／FP02也旋轉固定零件，當時留下硬切口和手肘凹口。差別
 
 需要更大的動作時，正當的做法是補一張同方向、另一個姿勢的完整圖，在動作快的那一瞬間換過去。產圖仍受原generation-hold約束。
 
-## 5. 檢查與接受
+## 5. 日誌的做法
+
+M系列的日誌是一支影片（使用者2026-12-28指示）。M001的程式在 `research/publications/MESH-SERIES/posts/M001/`：`build_pictures.py` 六張圖、`build_diary.py` 影片日誌、`make_reels.py` 直式Reels。共用的畫圖工具是 `tools/story_art.py`，樂器和揮劍聲是 `tools/synth.py`，全部由程式合成，沒有取樣。畫面只用本Lab和Layer R051已存的格，以及R002的零件。
+
+## 6. 檢查與接受
 
 `tools/check.py` 量零件長度、靜止時疊回原圖的差異、人物內部的透空點、紫色邊、袖子與身體的布料色差。數字只說明量到什麼，不代表美術好壞；AI看圖判讀另寫在 `verdicts.json`。使用者接受是第三欄，目前全部是「作者尚未驗收」。

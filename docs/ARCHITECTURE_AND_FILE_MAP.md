@@ -4,7 +4,7 @@
 
 ## 主入口與權威
 
-2026-12-28新增 `sprite-mesh-lab`（mesh／M系列），權威仍由registry取得。來源圖只引用Pose Lab，對照只引用Layer Lab的R051；剪裁設定、零件與補畫遮罩、動作、輸出格、量測及判讀在該Lab的research。只需要Python、numpy、Pillow；並排影片另需ffmpeg，影片不進Git。入口見[Mesh Lab](../sprite-mesh-lab/00_START_HERE.md)。
+2026-12-28新增 `sprite-mesh-lab`（mesh／M系列），權威仍由registry取得。來源圖只引用Pose Lab，對照只引用Layer Lab的R051；剪裁設定、零件與補畫遮罩、動作、輸出格、量測及判讀在該Lab的research。只需要Python、numpy、Pillow；影片另需ffmpeg；日誌影片以Git LFS保存在該Lab的devlogs，其他影片不進Git。日誌頁由該Lab的tools/devlog.py產生，不用共用的devlog_series.py。入口見[Mesh Lab](../sprite-mesh-lab/00_START_HERE.md)。
 
 2026-12-17新增 `sprite-comfyui-lab`（comfyui／U系列），權威仍由registry取得。`runtime/ComfyUI`是忽略的官方checkout，`runtime/venv`是隔離依賴；實際版本／環境、workflow UI／API JSON、node schema、模型與自訂節點hash及所有實驗結果歸該Lab的research。新Lab沒有evidence目錄；軟體下載不等於模型可跑或人物方法通過。入口見[ComfyUI Lab](../sprite-comfyui-lab/00_START_HERE.md)。
 

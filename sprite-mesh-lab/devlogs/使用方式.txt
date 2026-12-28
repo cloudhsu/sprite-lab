@@ -1,6 +1,9 @@
-每篇 Mnnn_主題 資料夾的核心為發文內容.txt 與六張 PNG，可附具名 Markdown 代理草稿及代發說明。
-本系列只用 index.html 瀏覽、搜尋及複製 FB／Threads／可選 Instagram 文稿。
-TXT 是目前文稿來源；來源、審查及製作資料在 sprite-mesh-lab/research/publications/MESH-SERIES/posts（相對倉庫根目錄）。
-同層 Markdown 獨立列連結，不會自動取代 TXT，也不代表發布授權。
-更新投影：於倉庫根目錄執行 python tools/devlog_series.py --lab mesh；檢查加 --check。
-文圖未修改；已發布的本機格式不表示線上貼文已同步。
+M 系列用影片當日誌（使用者 2026-12-28 指示），不寫發文內容.txt，也不寫長文。
+每篇一個 Mnnn_主題 資料夾：必有「影片日誌_720p.mp4」；可另附「直式Reels_720p.mp4」和六張 1080x1350 PNG（檔名與其他系列相同）。
+影片日誌單看就要懂：這輪在試什麼、怎麼做、哪些做到、哪些有瑕疵、哪些做不到，並標明作者尚未驗收。
+影片用 Git LFS 保存，設定只在 sprite-mesh-lab/.gitattributes。沒有裝 git-lfs 的電腦只會看到一個小文字檔；裝好後執行 git lfs pull。
+影片做好但還沒上傳時，post.json 會標 pending_upload，並記下檔案的雜湊；補上同一個檔案就對得起來。
+契約、每一步紀錄、量測和失敗仍以文字留在 research。
+更新本頁、目錄和發布紀錄：python sprite-mesh-lab/tools/devlog.py；檢查加 --check。
+共用的 tools/devlog_series.py 只接受一份 TXT 加六張 PNG，不能用在本系列。
+發布狀態只依使用者確認，寫在 research/publications/MESH-SERIES/publication-status.json 的 events。

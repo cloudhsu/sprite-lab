@@ -59,4 +59,4 @@ AI看圖判讀，看的是每一格、放大的肩肘和連續播放。原文與
 - `frames/`：每方向8格與 `sequence.json`；`previews/`：每秒30格的動態PNG；`comparison/`：每方向與Layer逐格並排。
 - `measurements.json`、`verdicts.json`、`workflow-events.jsonl`。
 
-另有一支1920×1080並排影片，由 `tools/build_video.py` 產生，不放進Git；檢查結果記在workflow-events。
+和Layer並排的影片由 `tools/build_video.py` 產生，1080p原檔不放進Git；720p版已接進影片日誌 [M001](../../../devlogs/index.html)（[直接看影片](../../../devlogs/M001_一張現成的圖剪開就能揮砍嗎/影片日誌_720p.mp4)，Git LFS）。

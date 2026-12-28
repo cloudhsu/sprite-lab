@@ -1,10 +1,10 @@
 # 2D 精靈圖研究｜單張原圖拆件動畫實驗
 
-文件ID：MESH-ENTRY-001｜v0.1｜2026-12-28｜研究狀態：RESEARCH_ACTIVE｜R002八方向揮砍已做完，作者尚未驗收。
+文件ID：MESH-ENTRY-001｜v0.2｜2026-12-28｜研究狀態：RESEARCH_ACTIVE｜R002八方向揮砍已做完，作者尚未驗收。
 
 本Lab研究一種不再產圖的做法：每個方向只拿**一張現成的完整角色圖**，用程式剪成手臂、劍、頭、身體、腿，補上被遮住的部分，再讓零件繞關節轉動，做出整段動作。目標是接縫處沒有補丁、色差和破口。
 
-[方法](METHOD.md) · [計畫](EXPERIMENT_PLAN.md) · [統一研究網頁](viewer/index.html) · [M系列日誌](devlogs/index.html) · [R002結果](research/experiments/R002/RESULTS.md) · [R001東南向試做](research/experiments/R001/RESULTS.md)
+[方法](METHOD.md) · [計畫](EXPERIMENT_PLAN.md) · [統一研究網頁](viewer/index.html) · [M系列影片日誌](devlogs/index.html) · [R002結果](research/experiments/R002/RESULTS.md) · [R001東南向試做](research/experiments/R001/RESULTS.md)
 
 ![R002：每個方向上排是Layer R051，下排是本Lab；由左至右F01到F08，由上至下SE、E、NE、N、NW、W、SW、S](research/experiments/R002/comparison.png)
 
@@ -22,4 +22,8 @@
 
 本機看圖：在 `sprite-mesh-lab` 內執行 `python serve_viewer.py`，開啟 <http://127.0.0.1:8771/viewer/>。
 
-M系列日誌目前零篇，沒有寫發文稿，也沒有發布。
+## 日誌
+
+M系列用影片當日誌，不寫長文（使用者2026-12-28指示）。M001：[影片日誌720p](devlogs/M001_一張現成的圖剪開就能揮砍嗎/影片日誌_720p.mp4)、[直式Reels 720p](devlogs/M001_一張現成的圖剪開就能揮砍嗎/直式Reels_720p.mp4)和六張圖，都在 [devlogs](devlogs/index.html)。[發布紀錄](devlogs/發布紀錄.md)：三個平台都未發布，作者尚未驗收。
+
+影片放在Git LFS，設定只在本Lab。沒裝git-lfs時只會看到一個小文字檔；裝好後執行 `git lfs pull`。資料夾裡如果沒有影片檔，就是還沒上傳：2026-12-28第一次上傳時，製作環境的網路連不到GitHub存放大檔案的主機，影片另外交給使用者，雜湊記在[post.json](research/publications/MESH-SERIES/posts/M001/post.json)。

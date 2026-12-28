@@ -2,6 +2,7 @@
 import hashlib
 import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -11,6 +12,7 @@ from PIL import Image
 LAB = Path(__file__).resolve().parents[1]
 ROOT = LAB.parent
 sys.path[:0] = [str(LAB / 'tools'), str(ROOT / 'tools')]
+import devlog
 import rig
 from imgops import label
 from render import EXPO
@@ -102,6 +104,49 @@ class RigTests(unittest.TestCase):
         m[3, 3] = False
         self.assertEqual(label(m)[1], 1)
         self.assertEqual(label(~m)[1], 2)
+
+
+
+class DiaryTests(unittest.TestCase):
+    def test_pages_and_record_are_up_to_date_and_files_unchanged(self):
+        logs, data, stories = devlog.outputs()
+        self.assertEqual([n for n, b in data.items() if (logs / n).read_bytes() != b], [])
+        self.assertEqual([s['post_id'] for s in stories], ['M001'])
+
+    def test_nothing_counts_as_published_without_the_word_of_the_owner(self):
+        blank = {'events': []}
+        self.assertEqual(devlog.states(blank, [1])[1]['on'], set())
+        for bad in ('AI_REPORTED', 'PLATFORM_LOOKUP'):
+            with self.assertRaises(ValueError):
+                devlog.states({'events': [{'id': 'x', 'evidence_type': bad, 'reported_status': 'published', 'platforms': ['facebook'], 'story_numbers': [1]}]}, [1])
+
+    def test_a_film_that_was_not_fetched_still_names_its_hash(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            real, pointer = (Path(tmp) / 'a.mp4', Path(tmp) / 'b.mp4')
+            real.write_bytes(b'film')
+            pointer.write_bytes(b'version https://git-lfs.github.com/spec/v1\noid sha256:' + sha(real).encode() + b'\nsize 4\n')
+            self.assertEqual(devlog.digest(pointer), devlog.digest(real))
+
+    def test_a_missing_film_is_allowed_only_while_its_upload_is_pending(self):
+        for story in devlog.collect()[2]:
+            for f in story['files']:
+                with self.subTest(file=f['file']):
+                    self.assertTrue((LAB / 'devlogs' / story['folder'] / f['file']).exists() or f.get('pending_upload'))
+                    self.assertRegex(f['sha256'], '^[0-9a-f]{64}$')
+
+    def test_films_go_through_lfs_and_stay_720p(self):
+        rules = (LAB / '.gitattributes').read_text(encoding='utf-8')
+        self.assertIn('*.mp4 filter=lfs diff=lfs merge=lfs -text', rules)
+        for story in devlog.collect()[2]:
+            for f in story['files']:
+                if f['file'].endswith('.mp4'):
+                    self.assertEqual(min(f['width'], f['height']), 720)
+
+    def test_pictures_have_the_size_of_the_other_series(self):
+        for story in devlog.collect()[2]:
+            for n in devlog.PICTURES:
+                with Image.open(LAB / 'devlogs' / story['folder'] / n) as im:
+                    self.assertEqual(im.size, (1080, 1350))
 
 
 if __name__ == '__main__':
