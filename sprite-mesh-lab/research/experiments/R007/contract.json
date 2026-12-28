@@ -1,0 +1,77 @@
+{
+ "schema_version": 1,
+ "status": "FROZEN",
+ "lab_id": "mesh",
+ "experiment_id": "R007",
+ "diary": "M006",
+ "frozen_at_utc": "2026-12-28T07:59:33Z",
+ "title": "手臂抬起來，誰蓋住誰",
+ "authority": "使用者2026-12-28：「上像現在右手，e/se像，手臂往上抬可能會擋住部分肩甲，角度關係可能肩甲被遮住，怎麼處理？」；「像這樣逐步增加實驗上去」「但是每個實驗的動作成果也是要看到」",
+ "state_when_frozen": "看過原圖：東第2、3、4格的手和前臂蓋住肩甲，東南第3、4格肩甲整片露出但變窄；R004、R005把肩甲疊在最上面。改疊放順序的程式寫好了，還沒有跑過任何一格",
+ "question": "手臂抬起來時，照手臂角度換疊放的順序，露出來的肩甲會不會跟原圖一樣多？",
+ "fixed_conditions": [
+  "動作用R004的，一個數字都不改；肩甲怎麼轉、怎麼變窄用R005的規則，也不改",
+  "只改零件前後的順序；肩甲整片留在下面讓手臂蓋住，不剪掉、不淡出",
+  "東的準備圖只露出一小片肩甲：向同方向的收招圖借整片，只當作墊在手臂下面的零件。這是「不混兩張圖的零件」的例外，只有這一片",
+  "不呼叫圖片模型"
+ ],
+ "rules": {
+  "O0": "現在：肩甲疊在最上面",
+  "O1": "身體、上臂、肩甲、劍和手、前臂：前臂和手蓋住肩甲，肩甲蓋住上臂根部",
+  "O2": "O1，加上手肘朝鏡頭的角度範圍裡，上臂也蓋住肩甲"
+ },
+ "elbow_range": "角度範圍從原圖量：畫面上的上臂長度不到最長那格的六成，就算手肘朝鏡頭",
+ "measured": {
+  "露出多少": "每1/30秒，看得到的肩甲面積除以站姿整片肩甲的面積",
+  "跟原圖比": "每一格找手臂姿勢最像的原圖（上臂角度差加前臂角度差最小，超過60度就不比），比露出的比例差多少",
+  "會不會閃": "相鄰兩格露出比例的最大變化，換順序的那一刻特別記"
+ },
+ "choose": "每個方向選跟原圖平均差最小的規則；差不到3個百分點就選簡單的",
+ "order": "先做東和東南，再套到東北、北、南。西北、西、西南看不到這片肩甲，不改",
+ "comparisons": [
+  "R005（O0）",
+  "Pose Lab原圖同一個手臂姿勢"
+ ],
+ "if_not_better": "如果露出的比例沒有更接近原圖，就寫沒有",
+ "verdict_scale": [
+  "可用",
+  "可用但有瑕疵：寫明瑕疵",
+  "沒有改"
+ ],
+ "attempts": "每種順序、每次試做都另存attempts/，含失敗的",
+ "deliverables": [
+  "動作成果短片720p：新舊並排，原速和慢動作",
+  "M006影片日誌720p"
+ ],
+ "not_this_time": "另外畫一片舉過頭的肩甲改成M007，需要才做，要產圖",
+ "input_artifacts": [
+  {
+   "path": "sprite-mesh-lab/research/experiments/R004/contract.json",
+   "sha256": "f0cbd2cb44d1d40804215d1c24193807d1c2fbf8e373a6eccf45b04303cafe7a"
+  },
+  {
+   "path": "sprite-mesh-lab/research/experiments/R004/motion.json",
+   "sha256": "f946d9cec8a1ad77d7aa2b54620684a01d7fd108c5cd1b7539dc3ce263167fa5"
+  },
+  {
+   "path": "sprite-mesh-lab/research/experiments/R005/contract.json",
+   "sha256": "f02d2226458739254db24b58f49ea9450d3c272ef5247a963d4c2fa0984a4134"
+  },
+  {
+   "path": "sprite-mesh-lab/research/experiments/R005/drawn.json",
+   "sha256": "1cead9d4df407f3e48b5be64d47959593f5d5609e03b6975032691588be8d752"
+  },
+  {
+   "path": "sprite-mesh-lab/research/experiments/R005/marks/marks.json",
+   "sha256": "1d7598f9eb5d6e7038b8efcdab973092038bf758638e49251b2459f9f44a5c7f"
+  },
+  {
+   "path": "sprite-mesh-lab/research/experiments/R005/plates/plates.json",
+   "sha256": "a6e191014021f1e1353ccc216afa1b1fa4c8543c3a1514193649015efc2da54d"
+  },
+  {
+   "path": "sprite-mesh-lab/research/experiments/R006/marks/joints.json",
+   "sha256": "bda6d9a115aec510df55b43aebfeb2704e53155af488293e7f86ab23550d67ff"
+  }
+ ]
+}

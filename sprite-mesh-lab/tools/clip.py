@@ -3,6 +3,7 @@ Every experiment from M002 on ends with one of these (owner, 2026-12-28: the mot
 usage: python clip.py M002 <out.mp4>
        python clip.py M003 <out.mp4> <smooth dir of the first cut> <smooth dir of the final motion>      (multi.py writes both)
        python clip.py M004 <out.mp4> <dir of the trials of R002> <smooth dir of R004> <smooth dir of R005>      (R005/trial.py, multi.py, R005/figures.py)
+       python clip.py M005 <out.mp4> <smooth dir of R005> <dir of tools/gaps.py for R006>
        python clip.py FOUR <out.mp4>      the same eight exposures in the Layer Lab, R002, the Pose Lab and R004"""
 import os
 import sys
@@ -24,8 +25,8 @@ MS = [90, 90, 140, 65, 65, 95, 110, 90]
 class Sequence:
     """pictures with the moment at which each one ends; marks are the moments when the source picture changes"""
 
-    def __init__(s, items, marks=()):
-        s.items, s.marks = (items, marks)
+    def __init__(s, items, marks=(), notes=None):
+        s.items, s.marks, s.notes = (items, marks, notes)
 
     def at(s, t):
         """t < 0: standing between two slashes"""
@@ -90,6 +91,9 @@ class Page:
             if not fast and any(m <= u < m + 34 for m in q.marks):
                 ImageDraw.Draw(im).rectangle([x, y, x + w - 1, y + h - 1], outline=CUT, width=7)
                 tag(im, (x + w - 10, y + 10), '換圖', 30, CUT, 'r', pad=(12, 6))
+            if not fast and q.notes and u >= 0:
+                n, c = q.notes[q.at(u)]
+                tag(im, (x + w - 10, y + 10), n, 30, c, 'r', pad=(12, 6))
         return im
 
 
@@ -164,8 +168,47 @@ def m004(trials, before, after, loops=2, slow=2):
     return out
 
 
+def filled(folder, d):
+    """R006: 23 pictures, 11 of them drawn ones"""
+    import json
+    t = json.load(open(f'{folder}/{d}/ticks.json'))
+    q = smooth(folder, d, ())
+    q.notes = [('補的', (92, 100, 108)) if 'made_from' in r else ('原圖', TEAL) for r in t]
+    return q
+
+
+def m005(three, eight_, loops=2, slow=1):
+    GREY = (92, 100, 108)
+    q = {d: filled(eight_, d) for d in ORDER}
+    a = [(6 + i % 4 * 478, 84 + i // 4 * 498, 472, 492, NAMES[d], TEAL, q[d]) for i, d in enumerate(ORDER)]
+    out = [Page('原本 8 格當關鍵圖，中間補 12 格', a, [box([q[d]]) for d in ORDER], 5, 3, 1)]
+    for k in range(0, 8, 2):
+        ds = ORDER[k:k + 2]
+        v = {d: (eight('pose', d), smooth(three, d), q[d]) for d in ds}
+        n = (('原本 8 格直接播', GREY), ('三張圖接起來（M004）', GREY), ('8 格加中間格', TEAL))
+        a = [(6 + i * 638, 84 + r * 498, 632, 492, f'{NAMES[d]}　{n[i][0]}', n[i][1], v[d][i]) for r, d in enumerate(ds) for i in range(3)]
+        out.append(Page('同樣的時間，三個版本', a, [box(v[d]) for d in ds for _ in range(3)], 5, loops, slow))
+    return out
+
+
+def m006(before, after, loops=2, slow=2):
+    """R007: who covers whom at the shoulder; the drawn frames stand beside the old and the new order"""
+    GREY = (92, 100, 108)
+    q = {d: [eight('pose', d), smooth(before, d), smooth(after, d)] for d in ('SE', 'E')}
+    n = (('原圖 8 格', GREY), ('原本：肩甲疊在最上面', CUT), ('新的：前臂蓋住肩甲', TEAL))
+    out = []
+    for title, where in (('手臂抬起來，誰蓋住誰（近看肩膀）', lambda d: shoulder('R004', d, 215, 170, 165)), ('同樣的動作，看全身', lambda d: box(q[d]))):
+        a = [(6 + i * 638, 84 + r * 498, 632, 492, f'{NAMES[d]}　{n[i][0]}', n[i][1], q[d][i]) for r, d in enumerate(q) for i in range(3)]
+        out.append(Page(title, a, [where(d) for d in q for _ in range(3)], 6, loops, slow))
+    ds = ('SE', 'E', 'NE', 'N', 'S')
+    v = {d: smooth(after if d in q else before, d) for d in ds}
+    a = [(6 + i % 3 * 638, 84 + i // 3 * 498, 632, 492, NAMES[d] + ('' if d in q else '　順序本來就對，沒有改'), TEAL if d in q else GREY, v[d]) for i, d in enumerate(ds)]
+    out.append(Page('看得見這片肩甲的五個方向', a, [shoulder('R004', d, 215, 170, 165) for d in ds], 6, loops, 1))
+    return out
+
+
 def scenes(name, args):
-    return [(round(p.seconds, 3), p, p.seconds) for p in dict(M002=m002, M003=m003, M004=m004, FOUR=four)[name](*args)]
+    return [(round(p.seconds, 3), p, p.seconds) for p in dict(M002=m002, M003=m003, M004=m004, M005=m005, M006=m006, FOUR=four)[name](*args)]
 
 
 if __name__ == '__main__':

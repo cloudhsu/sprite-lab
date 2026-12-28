@@ -1,0 +1,24 @@
+{
+ "run": "R007",
+ "judged_by": "AI看圖判讀，只判肩甲和手臂誰蓋住誰",
+ "how": "東南和東新舊各23格算過逐格相減，東南2格、東8格有變，變的格子放大看；沒有看播放的影片",
+ "owner_review": {
+  "status": "NOT_REVIEWED",
+  "label": "作者尚未驗收"
+ },
+ "scale": {
+  "ok": "可用",
+  "flaw": "可用但有瑕疵",
+  "same": "沒有改"
+ },
+ "directions": {
+  "SE": {"level": "ok", "rule": "O1", "short": "前臂蓋住肩甲", "why": "提劍那兩格，前臂原本被肩甲切掉一塊，現在完整壓在上面；其他21格一模一樣", "ticks_changed": [4, 5]},
+  "E": {"level": "flaw", "rule": "O4", "short": "疊對了，換片時會變小", "why": "提劍時整片肩甲露在前臂後面，舉高後剩一小片，跟原圖同一個順序。前臂蓋過去的那一刻，借來的整片換成自己那一小片，兩片大小不同；舉高到主斬換圖那一刻，肩甲從一小片變整片", "ticks_changed": [4, 5, 6, 7, 8, 9, 10, 11]},
+  "NE": {"level": "same", "rule": "O0", "short": "順序本來就對", "why": "手臂往旁邊舉，肩甲沒有蓋到前臂"},
+  "N": {"level": "same", "rule": "O0", "short": "順序本來就對", "why": "肩甲沒有蓋到前臂"},
+  "S": {"level": "same", "rule": "O0", "short": "順序本來就對", "why": "肩甲沒有蓋到前臂"},
+  "NW": {"level": "same", "rule": null, "short": "看不到這片", "why": "劍手在身體後面"},
+  "W": {"level": "same", "rule": null, "short": "看不到這片", "why": "劍手在身體後面"},
+  "SW": {"level": "same", "rule": null, "short": "看不到這片", "why": "R005沒有這片肩甲的零件"}
+ }
+}

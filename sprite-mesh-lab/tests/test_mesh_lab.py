@@ -122,7 +122,7 @@ class KeyActionTests(unittest.TestCase):
                     self.assertEqual(level != 'ok', bool(note))
 
     def test_steps_are_numbered_and_in_time_order(self):
-        for run in ('R003', 'R004', 'R005'):
+        for run in ('R003', 'R004', 'R005', 'R006', 'R007'):
             e = [json.loads(x) for x in (LAB / f'research/experiments/{run}/workflow-events.jsonl').read_text(encoding='utf-8').splitlines()]
             self.assertEqual([x['seq'] for x in e], list(range(1, len(e) + 1)))
             self.assertEqual([x['at_utc'] for x in e], sorted(x['at_utc'] for x in e))
@@ -212,6 +212,74 @@ class PlateTests(unittest.TestCase):
         t = read(self.R5 / 'exam.json')
         self.assertEqual({v['of'] for v in t['totals'].values()}, {21})
         self.assertEqual((t['totals']['P0 硬片繞手臂 35%']['fits_from_arm_root'], t['totals']['P4b 照畫好的走，蓋在手臂根部']['fits_from_arm_root']), (6, 15))
+
+
+class InBetweenTests(unittest.TestCase):
+    R6 = LAB / 'research/experiments/R006'
+    SHOWN = {'F01': [0, 1], 'F02': [4], 'F03': [7, 8], 'F04': [10], 'F05': [12], 'F06': [15], 'F07': [18], 'F08': [21, 22]}
+
+    def test_the_inputs_are_the_ones_of_the_contract(self):
+        c = read(self.R6 / 'contract.json')
+        self.assertEqual(c['ticks']['drawn_frame_shown_untouched_at'], self.SHOWN)
+        for a in c['input_artifacts']:
+            with self.subTest(path=a['path']):
+                self.assertEqual(sha(ROOT / a['path']), a['sha256'])
+
+    def test_drawn_pictures_come_at_their_own_time(self):
+        end = np.cumsum([e[1] for e in EXPO])
+        for f, ticks in self.SHOWN.items():
+            i = int(f[1:]) - 1
+            for k in ticks:
+                with self.subTest(frame=f, tick=k):      # within one tick of the time the Pose Lab gives it
+                    t = k * 1000 / 30
+                    self.assertTrue(end[i] - EXPO[i][1] - 34 <= t <= end[i] + 34)
+
+    def test_every_picture_says_where_it_comes_from(self):
+        plan = read(self.R6 / 'plan.json')
+        for d in DIRECTIONS:
+            ticks = read(self.R6 / f'made/{d}/ticks.json')['ticks']
+            self.assertEqual([t['tick'] for t in ticks], list(range(23)))
+            self.assertEqual({f: [t['tick'] for t in ticks if t.get('drawn') == f] for f in self.SHOWN}, self.SHOWN)
+            held = {g for g, v in plan.get(d, {}).items() if v.get('hold')}
+            for t in ticks:
+                with self.subTest(direction=d, tick=t['tick']):
+                    if 'made_from' in t:
+                        self.assertEqual(sha(self.R6 / f"made/{d}/{t['tick']:02d}.png"), t['sha256'])
+                        self.assertLessEqual(t['share'], .5)
+                        self.assertNotIn('-'.join(sorted((t['made_from'], t['towards']))), held)
+                    else:
+                        self.assertFalse((self.R6 / f"made/{d}/{t['tick']:02d}.png").exists())
+
+    def test_the_numbers_of_the_result(self):
+        c = read(self.R6 / 'measurements.json')['count']
+        self.assertEqual((c['gaps'], c['held'], c['filled'], c['pictures_made']), (56, 2, 54, 93))
+
+
+class OrderTests(unittest.TestCase):
+    R5, R7 = (LAB / 'research/experiments' / r for r in ('R005', 'R007'))
+
+    def test_the_inputs_are_the_ones_of_the_contract(self):
+        for a in read(self.R7 / 'contract.json')['input_artifacts']:
+            with self.subTest(path=a['path']):
+                self.assertEqual(sha(ROOT / a['path']), a['sha256'])
+
+    def test_the_motion_is_that_of_the_run_before(self):
+        for d in ('SE', 'E'):
+            old, new = (read(r / f'frames/{d}/sequence.json') for r in (self.R5, self.R7))
+            with self.subTest(direction=d):
+                for part in ('exposures', 'smooth'):
+                    self.assertEqual([e['joints'] for e in old[part]], [e['joints'] for e in new[part]])
+                for e in new['exposures']:
+                    self.assertEqual(sha(self.R7 / f'frames/{d}' / e['file']), e['sha256'])
+
+    def test_no_plate_lies_on_the_forearm_and_the_other_number_is_not_hidden(self):
+        m, v = (read(self.R7 / n) for n in ('measurements.json', 'verdicts.json'))
+        for d, q in v['directions'].items():
+            if q['rule']:
+                with self.subTest(direction=d):
+                    self.assertEqual(m['rules'][d][q['rule']]['plate_over_forearm']['ticks'], [])
+        self.assertEqual([len(m['rules'][d]['O0']['plate_over_forearm']['ticks']) for d in ('SE', 'E')], [2, 2])
+        self.assertGreaterEqual(m['rules']['E']['O4']['off_from_the_drawing'], m['rules']['E']['O0']['off_from_the_drawing'])
 
 
 class DiaryTests(unittest.TestCase):
