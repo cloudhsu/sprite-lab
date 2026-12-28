@@ -1,13 +1,5 @@
-# 提示詞要點：每一次倒下，都回到營地
+# 已搬移
 
-尚未生成，以下為製作時提示詞要點，生成後回填實際使用版本。
+此資料夾已加流水號，改到 `video-remake-lab/videos/016-camp-return/`，內容以新資料夾為準。
 
-```text
-Vertical 9:16 Japanese cel anime, true character animation not camera push-in.
-White-haired swordsman Rein, red scarf, blue sword arc. 倒下不是結束，是回營地。
-Dark stone dungeon, torch light, no text, no UI, no health bars, loop ending.
-```
-
-- 數字、中文、二選一問題一律後製燒入，不讓模型畫字。
-- 卡爾只用第二階造型；攻擊瞄準本體，盾由防守方舉起擋。
-- 營地設施照原 caption；原片為開發版錄影，重置版標純演示。
+舊資料夾待刪除（snapshot push 無法刪除檔案）。
