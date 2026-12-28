@@ -98,7 +98,7 @@ def collect():
         folder = logs / entry['path']
         if not re.fullmatch(r'M\d{3}', entry['post_id']) or post['post_id'] != entry['post_id'] or not folder.name.startswith(entry['post_id'] + '_'):
             raise ValueError('Entry and metadata differ: ' + entry['post_id'])
-        here = {p.name for p in folder.iterdir()}
+        here = {p.name for p in folder.iterdir()} if folder.exists() else set()      # git keeps no empty folder: an entry whose films all wait for their upload
         files = {f['file']: f for f in post['files']}
         names = here | {n for n, f in files.items() if f.get('pending_upload') and n in (DIARY, REELS)}      # made and recorded, not in the repository yet
         if DIARY not in names or names - {DIARY, REELS, *PICTURES} or 0 < len(names & set(PICTURES)) < 6:
@@ -115,7 +115,7 @@ def collect():
         if s['unclear']:
             story['publication_platforms_unconfirmed'] = True
         stories.append(story)
-    if {p.name for p in logs.iterdir() if p.is_dir()} != {e['path'] for e in series['entries']}:
+    if {p.name for p in logs.iterdir() if p.is_dir()} - {e['path'] for e in series['entries']}:
         raise ValueError('A folder in devlogs is not in series.json')
     return row, logs, stories
 

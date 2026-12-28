@@ -22,8 +22,14 @@
 
 本機看圖：在 `sprite-mesh-lab` 內執行 `python serve_viewer.py`，開啟 <http://127.0.0.1:8771/viewer/>。
 
+## 第二輪：三張圖（進行中）
+
+使用者2026-12-28要八方向都試多張整張圖。[R003](research/experiments/R003/RESULTS.md) 先從Pose Lab現成的圖挑出每個方向的準備、主斬、收招：24張裡17張可用、7張有瑕疵，沒有產新圖。接著在R004把每張各自剪開、在劍最快的瞬間換圖。
+
+![八方向關鍵動作總表](research/experiments/R003/overview.png)
+
 ## 日誌
 
-M系列用影片當日誌，不寫長文（使用者2026-12-28指示）。M001：[影片日誌720p](devlogs/M001_一張現成的圖剪開就能揮砍嗎/影片日誌_720p.mp4)、[直式Reels 720p](devlogs/M001_一張現成的圖剪開就能揮砍嗎/直式Reels_720p.mp4)和六張圖，都在 [devlogs](devlogs/index.html)。[發布紀錄](devlogs/發布紀錄.md)：三個平台都未發布，作者尚未驗收。
+M系列用影片當日誌，不寫長文（使用者2026-12-28指示）。M001：[影片日誌720p](devlogs/M001_一張現成的圖剪開就能揮砍嗎/影片日誌_720p.mp4)、[直式Reels 720p](devlogs/M001_一張現成的圖剪開就能揮砍嗎/直式Reels_720p.mp4)和六張圖。M002：[影片日誌720p](devlogs/M002_八個方向的關鍵動作現成圖夠不夠用/影片日誌_720p.mp4)。都在 [devlogs](devlogs/index.html)。[發布紀錄](devlogs/發布紀錄.md)：三個平台都未發布，作者尚未驗收。
 
 影片放在Git LFS，設定只在本Lab。沒裝git-lfs時只會看到一個小文字檔；裝好後執行 `git lfs pull`。資料夾裡如果沒有影片檔，就是還沒上傳：2026-12-28第一次上傳時，製作環境的網路連不到GitHub存放大檔案的主機，影片另外交給使用者，雜湊記在[post.json](research/publications/MESH-SERIES/posts/M001/post.json)。

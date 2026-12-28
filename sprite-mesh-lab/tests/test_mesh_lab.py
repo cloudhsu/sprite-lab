@@ -107,11 +107,33 @@ class RigTests(unittest.TestCase):
 
 
 
+class KeyActionTests(unittest.TestCase):
+    def test_every_pick_is_a_picture_of_the_contract(self):
+        import pose_source
+        r3 = LAB / 'research/experiments/R003'
+        wanted = {(a['direction'], a['frame']): a for a in read(r3 / 'contract.json')['input_artifacts']}
+        self.assertEqual(len(wanted), 64)
+        picks = read(r3 / 'selection.json')['directions']
+        self.assertEqual(set(picks), set(DIRECTIONS))
+        for d, s in picks.items():
+            for f, level, note in zip(s['picks'], s['level'], s['note']):
+                with self.subTest(direction=d, frame=f):
+                    self.assertEqual(sha(ROOT / pose_source.path(d, f)), wanted[d, f]['sha256'])
+                    self.assertEqual(level != 'ok', bool(note))
+
+    def test_steps_are_numbered_and_in_time_order(self):
+        for run in ('R003', 'R004'):
+            e = [json.loads(x) for x in (LAB / f'research/experiments/{run}/workflow-events.jsonl').read_text(encoding='utf-8').splitlines()]
+            self.assertEqual([x['seq'] for x in e], list(range(1, len(e) + 1)))
+            self.assertEqual([x['at_utc'] for x in e], sorted(x['at_utc'] for x in e))
+            self.assertTrue(all(x['aim'] for x in e))
+
+
 class DiaryTests(unittest.TestCase):
     def test_pages_and_record_are_up_to_date_and_files_unchanged(self):
         logs, data, stories = devlog.outputs()
         self.assertEqual([n for n, b in data.items() if (logs / n).read_bytes() != b], [])
-        self.assertEqual([s['post_id'] for s in stories], ['M001'])
+        self.assertEqual([s['post_id'] for s in stories], [f'M{i:03d}' for i in range(1, len(stories) + 1)])
 
     def test_nothing_counts_as_published_without_the_word_of_the_owner(self):
         blank = {'events': []}
@@ -144,7 +166,7 @@ class DiaryTests(unittest.TestCase):
 
     def test_pictures_have_the_size_of_the_other_series(self):
         for story in devlog.collect()[2]:
-            for n in devlog.PICTURES:
+            for n in {f['file'] for f in story['files']} & set(devlog.PICTURES):
                 with Image.open(LAB / 'devlogs' / story['folder'] / n) as im:
                     self.assertEqual(im.size, (1080, 1350))
 

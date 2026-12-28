@@ -1,0 +1,491 @@
+{
+ "schema_version": 1,
+ "status": "FROZEN",
+ "lab_id": "mesh",
+ "experiment_id": "R003",
+ "frozen_at_utc": "2026-12-28T04:40:54Z",
+ "title": "八方向關鍵動作：從現成整張圖挑準備、主斬、收招",
+ "authority": "使用者2026-12-28：「另外8方向都實驗吧，先產出8方向關鍵動作也行」「記得逐步寫實驗日誌」",
+ "state_when_frozen": "已把64格候選看過一遍，還沒有決定每個方向用哪三張，也還沒有排總表",
+ "question": "八個方向都能不能只靠Pose Lab現成的整張圖，挑出準備、主斬、收招三張，看得懂動作，手和劍也畫完整？",
+ "fixed_conditions": [
+  "只從下面列出的現成圖挑，不產圖、不改圖、不拼圖；總表只放大與對齊",
+  "每個方向三張都取自同一段主斬（同一次產圖），不混別段",
+  "八方向預設ATLAS-V002；西向改用ATLAS-W-P011，因為V002西向的主斬劍尖被格邊切掉，P011是後來補的版本",
+  "同一方向三張用同一比例，只平移對齊腳底；不逐張縮放"
+ ],
+ "picks": {
+  "準備": "劍舉到最高、還沒往前揮的一格，預設F03",
+  "主斬": "劍揮出去、弓步最深的一格，預設F05",
+  "收招": "劍已放低、身體站回來的一格，預設F07",
+  "rule": "預設格的手、劍或臉被擋住，而相鄰格比較清楚時，可以換相鄰格，並寫明原因"
+ },
+ "judged_on": [
+  "手和劍柄看得到",
+  "劍身完整，沒有被畫面切掉",
+  "臉沒有被手擋住（背面方向看頭）",
+  "看輪廓就讀得出這一格在做什麼"
+ ],
+ "verdict_scale": [
+  "可用：四項都過",
+  "有瑕疵：看得懂動作，但有一項不過，寫明是哪一項",
+  "不能用：讀不出動作，或缺手缺劍"
+ ],
+ "measured": [
+  "每格腳底高度與頭髮塊大小，用來看同一方向的比例和落點差多少"
+ ],
+ "not_claimed": [
+  "AI看圖判讀，不代表作者接受",
+  "挑出來不等於換圖時不會跳，那是R004要量的"
+ ],
+ "input_artifacts": [
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F01.png",
+   "sha256": "3ea93b48ca9950169d1807c9b315cc5892170ba71e3334287524af9221ae924c",
+   "direction": "N",
+   "frame": "F01",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F02.png",
+   "sha256": "d343bce3071caf7374f5257235ed011b04d2dd39378ff9d9ecd04bd4b2230a30",
+   "direction": "N",
+   "frame": "F02",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F03.png",
+   "sha256": "f22122b1d92fc4ae78171c296c134544b47ad6240aa1bdbb37e13a68d0368c3a",
+   "direction": "N",
+   "frame": "F03",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F04.png",
+   "sha256": "f36ae9365f2c8b3501a22dc768fb94731a82607ca578d599cc70bbda6302517f",
+   "direction": "N",
+   "frame": "F04",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F05.png",
+   "sha256": "f7d9cc65da66d4526207777b782e009542f2b5354874a41a38fb4db8d9b85536",
+   "direction": "N",
+   "frame": "F05",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F06.png",
+   "sha256": "563a2a4ee0d0dfa7e04241109182de2b4d5c961c07bcc46d8d691f150cfa8072",
+   "direction": "N",
+   "frame": "F06",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F07.png",
+   "sha256": "fcc287a5598f23ba12b8baaf72f7044b0c04dc1b9fb10268b20cd7c1f1b1952f",
+   "direction": "N",
+   "frame": "F07",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R005/exports/N/frames/F08.png",
+   "sha256": "3ea93b48ca9950169d1807c9b315cc5892170ba71e3334287524af9221ae924c",
+   "direction": "N",
+   "frame": "F08",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F01.png",
+   "sha256": "e1e61b2a7365b85dcc4167d279aceff1bcd6641866edac08746ec3a38340ead1",
+   "direction": "NE",
+   "frame": "F01",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F02.png",
+   "sha256": "497436064403d64878ef4e96a22f1a35a4e43c886eb78ff1bb52034b5f2ce238",
+   "direction": "NE",
+   "frame": "F02",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F03.png",
+   "sha256": "4c5c139409316a5b71bb08f419c46d624bf1380d0b36502c1a12b1ca03f100fc",
+   "direction": "NE",
+   "frame": "F03",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F04.png",
+   "sha256": "24ae35c682afd61fb19ab5943a0cd7d5190b76ba190c85e24255d8286a820903",
+   "direction": "NE",
+   "frame": "F04",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F05.png",
+   "sha256": "cf41b4802dddfee0d7bf25ecada565ec8d13e0ceea766d5bbdeb975548a37a9e",
+   "direction": "NE",
+   "frame": "F05",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F06.png",
+   "sha256": "46f645ea0d3842ff2860d2cb9f8bd0063b3a3806e3080735aae7f025bb0a96db",
+   "direction": "NE",
+   "frame": "F06",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F07.png",
+   "sha256": "970a2bf0494d55f4d5189edd322e22aef6c36dfc8741375e563cc2967686b0d4",
+   "direction": "NE",
+   "frame": "F07",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NE/frames/F08.png",
+   "sha256": "e1e61b2a7365b85dcc4167d279aceff1bcd6641866edac08746ec3a38340ead1",
+   "direction": "NE",
+   "frame": "F08",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F01.png",
+   "sha256": "9405b2fab8bd305d2e2f62c13efc77b26bd14089db61c34f7ee0e85c4d029bc1",
+   "direction": "E",
+   "frame": "F01",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F02.png",
+   "sha256": "156bdbab57e3c623202152c0887ded17ba8ca75cf9d5b0777359935bb16c83af",
+   "direction": "E",
+   "frame": "F02",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F03.png",
+   "sha256": "0924ba60b8acacad1ce14a9cda34d94b4f1021f52cc6159670a1f6b6027bc1aa",
+   "direction": "E",
+   "frame": "F03",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F04.png",
+   "sha256": "a283d82f21ad210bda18f12f44ee678a2fd434f86e8b6366e8da143b1904e7b6",
+   "direction": "E",
+   "frame": "F04",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F05.png",
+   "sha256": "17496fc9c3288cfb75c86ff8f7009b1541800d67ed0f913fb627e4fbf468f321",
+   "direction": "E",
+   "frame": "F05",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F06.png",
+   "sha256": "f1adb39c4dd39b274925d2e72a434d7a932e58a5af0b72f3a16123e644e2d9e4",
+   "direction": "E",
+   "frame": "F06",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F07.png",
+   "sha256": "92e0787ff5432b9052be85c3b55f0bac05b8f8d80064155a3953dea5ba6add3b",
+   "direction": "E",
+   "frame": "F07",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/E/frames/F08.png",
+   "sha256": "9405b2fab8bd305d2e2f62c13efc77b26bd14089db61c34f7ee0e85c4d029bc1",
+   "direction": "E",
+   "frame": "F08",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F01.png",
+   "sha256": "161b5c4e478191816b3d40d23326f789ccc52eb77ea3b10af0b5796bc8a9d5de",
+   "direction": "SE",
+   "frame": "F01",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F02.png",
+   "sha256": "8084608f2942c69b4bccb0dd524bb9e6f2a7eafabe197548d84f71b2026af548",
+   "direction": "SE",
+   "frame": "F02",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F03.png",
+   "sha256": "cdb8ea4d7d984a9a916783f9c74aedca9ed85460570f55393ad44baacdf8e12d",
+   "direction": "SE",
+   "frame": "F03",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F04.png",
+   "sha256": "cda57fbc21dc91d59248b1331b236c63de9e09b14d4bba1dbd59f32a912ae0ed",
+   "direction": "SE",
+   "frame": "F04",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F05.png",
+   "sha256": "f04f76028710eea42ffc5603a66fec64c6f5cd4fd469340c0c62b5a059603f29",
+   "direction": "SE",
+   "frame": "F05",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F06.png",
+   "sha256": "b1d24c5a5c4a6725b6a672717621d67978d2f4b92f6ad441407b9e0922a260f7",
+   "direction": "SE",
+   "frame": "F06",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F07.png",
+   "sha256": "66475c68d2a1edaa07ddc8cbee186084a7e3c29d6ee5a4d60756c0fddce8be51",
+   "direction": "SE",
+   "frame": "F07",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R004/exports/SE/frames/F08.png",
+   "sha256": "161b5c4e478191816b3d40d23326f789ccc52eb77ea3b10af0b5796bc8a9d5de",
+   "direction": "SE",
+   "frame": "F08",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F01.png",
+   "sha256": "ffee76469cefb07e36d5175aac5bdf9f138db5ee48050064d0e99f34f8b34649",
+   "direction": "S",
+   "frame": "F01",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F02.png",
+   "sha256": "e4c182087d39123e042e6bbcd39d535198330366937cc7aa56a43242ac98f167",
+   "direction": "S",
+   "frame": "F02",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F03.png",
+   "sha256": "5fd448a860cce51cbe866ae7ef755626bde987c9f4db4ddaf4b701bcf4483767",
+   "direction": "S",
+   "frame": "F03",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F04.png",
+   "sha256": "10f3d880231af34219c166006e1711a9eb52bdfa0aafe80620ec649da679f821",
+   "direction": "S",
+   "frame": "F04",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F05.png",
+   "sha256": "389cd2f8a696685d0962cca3eb2c7f3edd91646eb1fbf1c550367c69c53d7361",
+   "direction": "S",
+   "frame": "F05",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F06.png",
+   "sha256": "0eed20ea055282e33fce4b60dd5d358161c00c129c1695df739bf6ded35ece47",
+   "direction": "S",
+   "frame": "F06",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F07.png",
+   "sha256": "0ffe860c51f35942d8d71bd96468b541d04d768490c9a4bcc8e2b846351aeaf9",
+   "direction": "S",
+   "frame": "F07",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/S/frames/F08.png",
+   "sha256": "ffee76469cefb07e36d5175aac5bdf9f138db5ee48050064d0e99f34f8b34649",
+   "direction": "S",
+   "frame": "F08",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R008/exports/SW/frames/F01.png",
+   "sha256": "3b7656cdd18d79ea98bb4831203f5cb03e87b0d91091d14635e5a31ca4184049",
+   "direction": "SW",
+   "frame": "F01",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R008/exports/SW/frames/F02.png",
+   "sha256": "c54f8cd7289dcdd587f5f9522ab0e199ef6ebd9092c2c8e6b450bb47cbf534a5",
+   "direction": "SW",
+   "frame": "F02",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R008/exports/SW/frames/F03.png",
+   "sha256": "02e4d2f4d8d615b3616ab4ad92add331282b6e7c0aff675c43455a2e2676c930",
+   "direction": "SW",
+   "frame": "F03",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R008/exports/SW/frames/F04.png",
+   "sha256": "caa35f06f7850985c76c8d15d46ba8b8f96128e85b17f9163e4e57682ec4fa9e",
+   "direction": "SW",
+   "frame": "F04",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R008/exports/SW/frames/F05.png",
+   "sha256": "3cf43ce059c473c5c0d4bb3855e748ca00314e561eda482c3d2b71ecca6b447b",
+   "direction": "SW",
+   "frame": "F05",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R008/exports/SW/frames/F06.png",
+   "sha256": "1bffe98c4a59e4e5f835c38b786a67bce68f162909699cdf9ff304991a09c955",
+   "direction": "SW",
+   "frame": "F06",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R008/exports/SW/frames/F07.png",
+   "sha256": "b05715b4a2b27f9191ecdc1e556488771d509e5a662985a35455f80a54b393dc",
+   "direction": "SW",
+   "frame": "F07",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R008/exports/SW/frames/F08.png",
+   "sha256": "3b7656cdd18d79ea98bb4831203f5cb03e87b0d91091d14635e5a31ca4184049",
+   "direction": "SW",
+   "frame": "F08",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R011/exports/W/frames/F01.png",
+   "sha256": "22d452ba286491aaca0047e8608aa793f9cd257de31458cbbe2e901013587e9a",
+   "direction": "W",
+   "frame": "F01",
+   "sequence": "ATLAS-W-P011"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R011/exports/W/frames/F02.png",
+   "sha256": "7f5b2fd17e75d28854051e90da931fd3b3ed8ae9095683c0d16c6abef027fe2a",
+   "direction": "W",
+   "frame": "F02",
+   "sequence": "ATLAS-W-P011"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R011/exports/W/frames/F03.png",
+   "sha256": "17c1440c42a20574d5cc106a4ef4655f13b605f73359bce8ca08361d1ff5a665",
+   "direction": "W",
+   "frame": "F03",
+   "sequence": "ATLAS-W-P011"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R011/exports/W/frames/F04.png",
+   "sha256": "2c677811289ebaef1b3c9d56884c179cc1ae9ea5593e81fdb42e9af7f3be19c4",
+   "direction": "W",
+   "frame": "F04",
+   "sequence": "ATLAS-W-P011"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R011/exports/W/frames/F05.png",
+   "sha256": "9b8e4f3513d6aefae50364aa21802907aec03af74a67daa7c38ad408c2c26f11",
+   "direction": "W",
+   "frame": "F05",
+   "sequence": "ATLAS-W-P011"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R011/exports/W/frames/F06.png",
+   "sha256": "e4adfa2c5698548661f359c9cee1ddda1c18aba33968079b67c21b3b642f1862",
+   "direction": "W",
+   "frame": "F06",
+   "sequence": "ATLAS-W-P011"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R011/exports/W/frames/F07.png",
+   "sha256": "ea7e310eea5541703763a92145e64fdee8e2a4676f6b7d0d5615cad9b52eeeb9",
+   "direction": "W",
+   "frame": "F07",
+   "sequence": "ATLAS-W-P011"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R011/exports/W/frames/F08.png",
+   "sha256": "22d452ba286491aaca0047e8608aa793f9cd257de31458cbbe2e901013587e9a",
+   "direction": "W",
+   "frame": "F08",
+   "sequence": "ATLAS-W-P011"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NW/frames/F01.png",
+   "sha256": "c95c27e63f3d0f58f741f73258dfbb55f74513016e57bc41315aca2b62262891",
+   "direction": "NW",
+   "frame": "F01",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NW/frames/F02.png",
+   "sha256": "191084942a696f70a4b5b43fb2d31895f971e85af22bfc5b4767ec9f7f905588",
+   "direction": "NW",
+   "frame": "F02",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NW/frames/F03.png",
+   "sha256": "3ef1e9280f61b688687648e2b623e225ec8678c7dbd1295a0f5e93983de337db",
+   "direction": "NW",
+   "frame": "F03",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NW/frames/F04.png",
+   "sha256": "000d4e99b6ecd6ef0dabf0895c969ae6a2cd545100380e8af5f9cdd2edd838e6",
+   "direction": "NW",
+   "frame": "F04",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NW/frames/F05.png",
+   "sha256": "09bdadb3be53d0dc0860f36fcb8cde88f509aa5c14dfb40c8201d297797c4838",
+   "direction": "NW",
+   "frame": "F05",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NW/frames/F06.png",
+   "sha256": "f1f14329c6a79ab3fae28b70421b742b92dc91185d557d2a2964099a5c1c3b81",
+   "direction": "NW",
+   "frame": "F06",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NW/frames/F07.png",
+   "sha256": "1dd61eca6f5f3f6d4b6ef2d599d3ea04094e5a23bbd57d3561a5468fe7501ae2",
+   "direction": "NW",
+   "frame": "F07",
+   "sequence": "ATLAS-V002"
+  },
+  {
+   "path": "sprite-pose-lab/research/experiments/R006/exports/NW/frames/F08.png",
+   "sha256": "c95c27e63f3d0f58f741f73258dfbb55f74513016e57bc41315aca2b62262891",
+   "direction": "NW",
+   "frame": "F08",
+   "sequence": "ATLAS-V002"
+  }
+ ]
+}
