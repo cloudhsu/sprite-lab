@@ -32,4 +32,4 @@
 
 M系列用影片當日誌，不寫長文（使用者2026-12-28指示）。M001：[影片日誌720p](devlogs/M001_一張現成的圖剪開就能揮砍嗎/影片日誌_720p.mp4)、[直式Reels 720p](devlogs/M001_一張現成的圖剪開就能揮砍嗎/直式Reels_720p.mp4)和六張圖。M002：[影片日誌720p](devlogs/M002_八個方向的關鍵動作現成圖夠不夠用/影片日誌_720p.mp4)。都在 [devlogs](devlogs/index.html)。[發布紀錄](devlogs/發布紀錄.md)：三個平台都未發布，作者尚未驗收。
 
-影片放在Git LFS，設定只在本Lab。沒裝git-lfs時只會看到一個小文字檔；裝好後執行 `git lfs pull`。資料夾裡如果沒有影片檔，就是還沒上傳：2026-12-28第一次上傳時，製作環境的網路連不到GitHub存放大檔案的主機，影片另外交給使用者，雜湊記在[post.json](research/publications/MESH-SERIES/posts/M001/post.json)。
+影片放在Git LFS，設定只在本Lab。沒裝git-lfs時只會看到一個小文字檔；裝好後執行 `git lfs pull`。資料夾裡如果沒有影片檔，就是還沒上傳：2026-12-28第一次上傳時，製作環境的網路連不到GitHub存放大檔案的主機；同日使用者放行後，M001兩支影片已補上，雜湊記在[post.json](research/publications/MESH-SERIES/posts/M001/post.json)。
