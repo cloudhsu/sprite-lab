@@ -1,0 +1,141 @@
+"""Outlines, joints and fills of the 24 pictures of R004, set by hand on enlarged views. Coordinates below are those of the views that were
+looked at; they are turned into pixels of the 4x enlarged picture here. Writes rigs/<direction>-<1 ready, 2 slash, 3 recovery>.json
+usage: python make_rigs.py [SE,E,...]"""
+import json
+import os
+import sys
+
+import numpy as np
+
+RUN4 = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.abspath(os.path.join(RUN4, '..', '..', '..', 'tools')))
+import pose_source as ps
+from cut import ROOT, big
+
+SEL = json.load(open(os.path.join(RUN4, '..', 'R003', 'selection.json'), encoding='utf-8'))['directions']
+SILVER, CLOTH, TROUSER, SKIN, HAIR, BLADE = ((168, 168, 180), (44, 46, 66), (66, 60, 70), (238, 196, 168), (214, 210, 218), (178, 176, 190))
+_box = {}
+
+
+def box(d, i):
+    if (d, i) not in _box:
+        a = big(os.path.join(ROOT, ps.path(d, SEL[d]['picks'][i])))[..., 3]
+        ys, xs = np.where(a > 60)
+        _box[d, i] = tuple(int(v) for v in (max(0, xs.min() - 20), max(0, ys.min() - 20), min(a.shape[1], xs.max() + 20), min(a.shape[0], ys.max() + 20)))
+    return _box[d, i]
+
+
+def whole(d, s):
+    """three whole figures side by side, 10 px apart, at scale s"""
+    x, out = (0, [])
+    for i in range(3):
+        b = box(d, i)
+        out.append((x, b[0], b[1], s))
+        x += round((b[2] - b[0]) * s) + 10
+    return out
+
+
+def crops(boxes, s):
+    x, out = (0, [])
+    for b in boxes:
+        out.append((x, b[0], b[1], s) if b else None)
+        x += round((b[2] - b[0]) * s) + 10 if b else 0
+    return out
+
+
+def P(view, *pts):
+    """view coordinates -> pixels of the enlarged picture"""
+    ox, x0, y0, s = view
+    r = [[round((x - ox) / s + x0), round(y / s + y0)] for x, y in pts]
+    return r
+
+
+def rig(d, i, w, a, joints, upper, fore, sword, blade=None, body=(), over=None, order=None, caps=None, hem=40, **more):
+    """w, a: the whole view and the arm view of this picture. joints: name -> point, whole view; arm joints S E W G from the arm view"""
+    J = {}
+    for k, v in joints.items():
+        if isinstance(v, dict):
+            J[k] = {q: P(w, p)[0] for q, p in v.items()}
+        else:
+            J[k] = P(a if k in 'SEWG' else w, v)[0]
+    if 'TIPa' in joints:
+        J['TIP'] = P(a, joints['TIPa'])[0]
+        del J['TIPa']
+    b = box(d, i)
+    c = {'E': 34, 'W': 24, 'S': 40, **(caps or {})}
+    L = {'upper': {'poly': P(a, *upper), 'minus': ['fore'], 'keep_off': 2, 'fill': []}, 'fore': {'poly': P(a, *fore), 'minus': ['sword'], 'keep_off': 0},
+         'sword': {'poly': P(a, *sword), 'keep_off': 0, 'fill': []}}
+    if c['E']:
+        L['upper']['fill'].append({'op': 'cap', 'c': J['E'], 'r': c['E'], 'w': 9, 'rgb': CLOTH})
+    if c['S']:
+        L['upper']['fill'].append({'op': 'cap', 'c': J['S'], 'r': c['S'], 'w': 9, 'rgb': CLOTH})
+    if c['W']:
+        L['sword']['fill'].append({'op': 'cap', 'c': J['W'], 'r': c['W'], 'w': 6, 'rgb': SKIN})
+    if blade:
+        L['sword']['bright'] = [{'poly': P(w, *blade)}]
+    f = []
+    for q in body:
+        q = dict(q)
+        v = w if q.pop('view', 'a') == 'w' else a
+        for k in ('poly', 'pts'):
+            if k in q:
+                q[k] = P(v, *q[k])
+        f.append(q)
+    L['body'] = {'poly': [[b[0], b[1]], [b[2], b[1]], [b[2], b[3]], [b[0], b[3]]], 'minus': ['upper', 'fore', 'sword'], 'keep_off': {'upper': 5, 'fore': 5, 'sword': 5}, 'fill': f, 'one_piece': 1}
+    for k, v in (over or {}).items():
+        L['over_' + k] = {'poly': P(a, *v['poly']), 'grow': v.get('grow', 0), 'heal': 0, 'with': v.get('with', 'plate')}
+        if 'follow' in v:
+            L['over_' + k]['follow'] = v['follow']
+    o = order or ['body', 'upper', 'sword', 'fore'] + ['over_' + k for k in (over or {})]
+    path = ps.path(d, SEL[d]['picks'][i])
+    r = {'direction': d, 'pose': SEL_POSES[i], 'source': path, 'source_sha256': ps.record(d, SEL[d]['picks'][i])['sha256'], 'order': o, 'hem': hem, 'joints': J, 'layers': L, **more}
+    with open(f'{RUN4}/rigs/{d}-{i + 1}.json', 'w', encoding='utf-8', newline='\n') as h:
+        json.dump(r, h, ensure_ascii=False)
+        h.write('\n')
+    return r
+
+
+SEL_POSES = ['準備', '主斬', '收招']
+row = lambda *p, **k: dict(op='row', poly=p, smooth=k.pop('smooth', 6), take=k.pop('take', 12), **k)
+col = lambda *p, **k: dict(op='col', poly=p, smooth=k.pop('smooth', 6), take=k.pop('take', 12), **k)
+flat = lambda rgb, *p, **k: dict(op='poly', poly=p, rgb=rgb, under=1, **k)
+line = lambda *p, **k: dict(op='line', pts=p, w=k.pop('w', 9), **k)
+leg = lambda hip, knee, ankle, toe: dict(hip=hip, knee=knee, ankle=ankle, toe=toe)
+
+
+def SE():
+    w, a = (whole('SE', .62), crops([(610, 430, 870, 860), (770, 700, 1210, 1010), (600, 620, 870, 1080)], 1.55))
+    rig('SE', 0, w[0], a[0], dict(HIP=(160, 555), NECK=(200, 375), HEAD=(195, 300), S=(275, 500), E=(125, 400), W=(228, 190), G=(258, 55), TIP=(65, 12),
+                                  leg1=leg((130, 600), (125, 715), (55, 815), (95, 870)), leg2=leg((195, 590), (265, 705), (228, 800), (285, 860))),
+        upper=[(60, 345), (110, 385), (175, 408), (205, 400), (235, 430), (245, 480), (245, 545), (225, 590), (190, 580), (155, 548), (110, 520), (70, 470), (45, 410)],
+        fore=[(190, 160), (240, 190), (275, 235), (262, 250), (235, 290), (210, 345), (205, 400), (175, 408), (110, 385), (60, 345), (65, 330), (130, 250)],
+        sword=[(185, 80), (240, 60), (262, 30), (255, -60), (300, -60), (315, 15), (335, 40), (325, 70), (308, 90), (328, 110), (332, 165), (328, 205), (315, 228), (295, 240), (270, 232), (262, 212), (245, 205), (190, 170), (195, 120), (180, 105)],
+        blade=[(57, 5), (70, 5), (100, 90), (140, 195), (118, 215), (100, 215), (85, 120)],
+        body=[row((205, 400), (250, 440), (330, 560), (285, 595), (165, 660), (165, 600), (158, 560), (185, 515), (205, 450)), line((212, 402), (207, 455), (188, 515), (163, 565), (168, 620)),
+              flat(HAIR, (340, 90), (318, 112), (312, 165), (300, 215), (268, 246), (300, 275), (345, 260), (350, 100)), line((338, 92), (318, 116), (306, 172), (282, 222), (258, 250), (245, 285), (240, 318))],
+        over=dict(plate=dict(poly=[(200, 395), (250, 400), (290, 418), (322, 460), (340, 505), (330, 550), (308, 585), (282, 597), (262, 575), (243, 545), (243, 480), (232, 430)])))
+    rig('SE', 1, w[1], a[1], dict(HIP=(612, 325), NECK=(702, 165), HEAD=(693, 90), S=(560, 170), E=(690, 225), W=(890, 250), G=(1035, 270), TIP=(1050, 268),
+                                  leg1=leg((590, 360), (510, 485), (392, 540), (425, 590)), leg2=leg((655, 365), (780, 445), (790, 580), (845, 628))),
+        upper=[(515, 215), (560, 165), (590, 128), (640, 122), (700, 135), (752, 150), (720, 165), (695, 205), (688, 250), (700, 292), (680, 300), (640, 285), (590, 270), (545, 240)],
+        fore=[(752, 150), (800, 160), (860, 182), (915, 190), (905, 205), (880, 225), (875, 255), (885, 295), (840, 292), (780, 290), (720, 298), (692, 285), (684, 250), (692, 205), (715, 165)],
+        sword=[(905, 200), (990, 200), (1025, 185), (1060, 185), (1080, 210), (1085, 235), (1095, 235), (1095, 330), (1045, 330), (1040, 355), (1005, 362), (985, 345), (992, 320), (950, 315), (895, 300), (880, 255), (885, 220)],
+        blade=[(815, 212), (850, 215), (960, 235), (1055, 268), (1040, 280), (960, 280), (850, 262), (815, 262)],
+        body=[row((515, 212), (548, 180), (590, 135), (700, 128), (750, 145), (742, 210), (722, 262), (700, 300), (640, 300), (560, 300), (520, 240)), flat(SILVER, (690, 148), (712, 150), (700, 215), (672, 275), (640, 330), (622, 330), (652, 270), (680, 210)),
+              line((752, 146), (744, 210), (724, 262), (700, 302)), line((690, 148), (680, 210), (652, 270), (622, 330), w=7), line((712, 150), (700, 215), (672, 275), (642, 330), w=7)],
+        over=dict(plate=dict(poly=[(460, 160), (470, 105), (515, 65), (560, 58), (610, 70), (650, 100), (662, 125), (600, 125), (560, 145), (535, 185), (525, 222), (490, 200)])))
+    rig('SE', 2, w[2], a[2], dict(HIP=(1265, 335), NECK=(1312, 158), HEAD=(1300, 85), S=(1375, 150), E=(1225, 300), W=(1318, 462), G=(1355, 615), TIP=(1249, 625),
+                                  leg1=leg((1238, 385), (1212, 495), (1118, 585), (1170, 645)), leg2=leg((1300, 390), (1400, 475), (1348, 595), (1400, 665))),
+        upper=[(1300, 130), (1330, 170), (1370, 212), (1402, 205), (1342, 280), (1295, 312), (1272, 285), (1230, 280), (1185, 300), (1165, 325), (1130, 305), (1145, 265), (1215, 205), (1280, 150)],
+        fore=[(1160, 325), (1185, 295), (1230, 278), (1275, 285), (1298, 320), (1328, 380), (1358, 435), (1350, 447), (1310, 465), (1280, 488), (1258, 465), (1225, 420), (1180, 372), (1155, 345)],
+        sword=[(1355, 440), (1378, 480), (1396, 540), (1390, 575), (1430, 588), (1437, 610), (1420, 628), (1392, 635), (1395, 713), (1330, 713), (1330, 645), (1290, 653), (1272, 625), (1285, 605), (1315, 597), (1295, 572), (1268, 550), (1262, 500), (1280, 478)],
+        blade=[(1200, 384), (1240, 380), (1258, 600), (1249, 632), (1236, 612)],
+        body=[row((1300, 120), (1330, 100), (1420, 190), (1420, 600), (1290, 600), (1300, 550), (1322, 470), (1335, 425), (1344, 400), (1344, 290), (1335, 200)), line((1318, 128), (1335, 200), (1344, 290), (1344, 400), (1335, 425), (1322, 480), (1303, 545), (1288, 590)),
+              flat(SILVER, (1400, 568), (1400, 590), (1292, 596), (1297, 578)), line((1400, 595), (1290, 601), w=8),
+              row((1197, 372), (1290, 380), (1272, 470), (1248, 522), (1222, 545), (1204, 500), (1199, 440), view='w'), line((1196, 384), (1199, 440), (1202, 480), view='w'), line((1272, 462), (1250, 512), (1228, 542), view='w', w=8)],
+        over=dict(plate=dict(poly=[(1300, 132), (1345, 78), (1400, 62), (1460, 85), (1487, 140), (1480, 187), (1420, 207), (1370, 215), (1328, 172)])))
+
+
+if __name__ == '__main__':
+    os.makedirs(f'{RUN4}/rigs', exist_ok=True)
+    for d in sys.argv[1].split(',') if len(sys.argv) > 1 else ORDER:
+        globals()[d]()

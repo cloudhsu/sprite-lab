@@ -129,6 +129,53 @@ class KeyActionTests(unittest.TestCase):
             self.assertTrue(all(x['aim'] for x in e))
 
 
+class ThreePictureTests(unittest.TestCase):
+    R4 = LAB / 'research/experiments/R004'
+
+    def test_only_the_three_picks_of_each_direction_are_cut(self):
+        wanted = {(a['direction'], a['pose']): a for a in read(self.R4 / 'contract.json')['input_artifacts'] if 'pose' in a}
+        self.assertEqual(len(wanted), 24)
+        for d in DIRECTIONS:
+            for i, pose in enumerate(('準備', '主斬', '收招'), 1):
+                with self.subTest(direction=d, pose=pose):
+                    r = read(self.R4 / f'rigs/{d}-{i}.json')
+                    self.assertEqual((r['source'], r['source_sha256']), (wanted[d, pose]['path'], wanted[d, pose]['sha256']))
+                    self.assertEqual(sha(ROOT / r['source']), r['source_sha256'])
+
+    def test_one_picture_at_a_time_changed_near_the_fastest_moment(self):
+        for d in DIRECTIONS:
+            seq = read(self.R4 / f'frames/{d}/sequence.json')
+            shown = [e['picture'] for e in seq['smooth']]
+            with self.subTest(direction=d):
+                self.assertEqual([a for a, b in zip(shown, [None] + shown) if a != b], [3, 1, 2, 3])
+                self.assertLessEqual(max(abs(a - b) for a, b in zip(seq['change_ms'], seq['blade_speed_peak_ms'])), 33)
+                self.assertEqual([(e['id'], e['duration_ms'], e['at_ms']) for e in seq['exposures']], [tuple(x) for x in EXPO])
+                self.assertEqual(seq['exposures'][0]['sha256'], seq['exposures'][-1]['sha256'])
+                for e in seq['exposures']:
+                    self.assertEqual(sha(self.R4 / f'frames/{d}' / e['file']), e['sha256'])
+
+    def test_lengths_stay_inside_one_picture(self):
+        for d in DIRECTIONS:
+            seq = read(self.R4 / f'frames/{d}/sequence.json')
+            for i in (1, 2, 3):
+                joints = [x['joints'] for x in seq['exposures'] + seq['smooth'] if x['picture'] == i]
+                for a, b in (('S', 'E'), ('E', 'W'), ('G', 'TIP')):
+                    n = [np.hypot(*np.subtract(j[a], j[b])) for j in joints]
+                    with self.subTest(direction=d, picture=i, part=a + b):
+                        self.assertLess(max(n) - min(n), 0.05)
+
+    def test_a_jump_is_named_by_the_limit_of_the_contract(self):
+        m = read(self.R4 / 'measurements.json')
+        named = []
+        for d, v in m['directions'].items():
+            for n, c in v['changes'].items():
+                if c['head_move'] > 2 or abs(c['head_size_percent']) > 4:
+                    named.append(f'{d} {n}')
+        self.assertEqual(sorted(named), sorted(m['jumping']))
+        first = read(self.R4 / 'attempts/A07-first-measure/measurements.json')
+        self.assertEqual((len(first['jumping']), len(m['jumping'])), (16, 1))
+
+
 class DiaryTests(unittest.TestCase):
     def test_pages_and_record_are_up_to_date_and_files_unchanged(self):
         logs, data, stories = devlog.outputs()

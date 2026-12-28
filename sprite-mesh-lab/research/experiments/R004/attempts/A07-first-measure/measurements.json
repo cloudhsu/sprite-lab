@@ -1,0 +1,1388 @@
+{
+ "schema_version": 1,
+ "limits": {
+  "head_move_percent_of_height": 2.0,
+  "head_size_percent": 4.0
+ },
+ "unit": "percent of body height unless named otherwise",
+ "jumping": [
+  "NE 收招換準備",
+  "NE 準備換主斬",
+  "E 收招換準備",
+  "E 主斬換收招",
+  "SE 準備換主斬",
+  "SE 主斬換收招",
+  "S 準備換主斬",
+  "S 主斬換收招",
+  "SW 收招換準備",
+  "SW 主斬換收招",
+  "W 收招換準備",
+  "W 準備換主斬",
+  "W 主斬換收招",
+  "NW 收招換準備",
+  "NW 準備換主斬",
+  "NW 主斬換收招"
+ ],
+ "directions": {
+  "N": {
+   "body_height_px": 556.0,
+   "changes": {
+    "收招換準備": {
+     "at_ms": 130,
+     "blade_speed_peak_ms": 136.0,
+     "head_move": 1.56,
+     "head_size_percent": -2.0,
+     "head_turn_degrees": 0,
+     "head_likeness": 0.862,
+     "shoulder_move": 1.55,
+     "hand_move": 19.13,
+     "blade_tip_move": 23.58,
+     "foot1_move": 0.0,
+     "foot2_move": 0.0,
+     "jumps": false
+    },
+    "準備換主斬": {
+     "at_ms": 398,
+     "blade_speed_peak_ms": 410.0,
+     "head_move": 0.44,
+     "head_size_percent": -1.0,
+     "head_turn_degrees": 8,
+     "head_likeness": 0.857,
+     "shoulder_move": 1.99,
+     "hand_move": 18.52,
+     "blade_tip_move": 32.83,
+     "foot1_move": 0.01,
+     "foot2_move": 0.0,
+     "jumps": false
+    },
+    "主斬換收招": {
+     "at_ms": 610,
+     "blade_speed_peak_ms": 633.0,
+     "head_move": 0.92,
+     "head_size_percent": 1.0,
+     "head_turn_degrees": -8,
+     "head_likeness": 0.891,
+     "shoulder_move": 1.34,
+     "hand_move": 19.44,
+     "blade_tip_move": 37.67,
+     "foot1_move": 0.01,
+     "foot2_move": 0.0,
+     "jumps": false
+    }
+   },
+   "neighbours": {
+    "layer_R051": {
+     "largest_head_move": 4.74,
+     "between": "F04-F05",
+     "head_moves": [
+      0.21,
+      0.34,
+      0.76,
+      4.74,
+      0.95,
+      3.91,
+      1.0
+     ],
+     "slits": 6,
+     "slit_pixels": 211,
+     "purple_rim_pixels": 11
+    },
+    "mesh_R002": {
+     "largest_head_move": 6.29,
+     "between": "F03-F04",
+     "head_moves": [
+      1.76,
+      3.0,
+      6.29,
+      2.77,
+      1.41,
+      3.75,
+      2.3
+     ],
+     "slits": 2,
+     "slit_pixels": 234,
+     "purple_rim_pixels": 0
+    },
+    "pose_8_pictures": {
+     "largest_head_move": 6.31,
+     "between": "F06-F07",
+     "head_moves": [
+      1.78,
+      2.56,
+      1.49,
+      3.28,
+      1.33,
+      6.31,
+      0.34
+     ]
+    },
+    "mesh_R004": {
+     "largest_head_move": 12.43,
+     "between": "F07-F08",
+     "head_moves": [
+      3.0,
+      1.46,
+      5.43,
+      7.19,
+      2.03,
+      6.25,
+      12.43
+     ],
+     "slits": 2,
+     "slit_pixels": 358,
+     "purple_rim_pixels": 0
+    }
+   },
+   "filled_share_of_each_picture": [
+    0.0337,
+    0.0262,
+    0.0258
+   ],
+   "rest_recompose_share_off": [
+    0.00597,
+    0.00503,
+    0.0041
+   ],
+   "parts_of_each_picture": [
+    5,
+    5,
+    4
+   ],
+   "lengths_px": {
+    "1": {
+     "upper_arm": [
+      63.98,
+      63.99
+     ],
+     "forearm": [
+      56.61,
+      56.62
+     ],
+     "sword": [
+      162.03,
+      162.04
+     ]
+    },
+    "2": {
+     "upper_arm": [
+      24.86,
+      24.87
+     ],
+     "forearm": [
+      14.47,
+      14.48
+     ],
+     "sword": [
+      105.37,
+      105.38
+     ]
+    },
+    "3": {
+     "upper_arm": [
+      79.91,
+      79.93
+     ],
+     "forearm": [
+      57.61,
+      57.62
+     ],
+     "sword": [
+      185.0,
+      185.01
+     ]
+    }
+   },
+   "first_is_last": true
+  },
+  "NE": {
+   "body_height_px": 562.0,
+   "changes": {
+    "收招換準備": {
+     "at_ms": 130,
+     "blade_speed_peak_ms": 134.0,
+     "head_move": 3.3,
+     "head_size_percent": -3.0,
+     "head_turn_degrees": 6,
+     "head_likeness": 0.794,
+     "shoulder_move": 4.76,
+     "hand_move": 18.45,
+     "blade_tip_move": 13.4,
+     "foot1_move": 20.78,
+     "foot2_move": 0.0,
+     "jumps": true
+    },
+    "準備換主斬": {
+     "at_ms": 398,
+     "blade_speed_peak_ms": 423.0,
+     "head_move": 2.47,
+     "head_size_percent": 1.0,
+     "head_turn_degrees": -6,
+     "head_likeness": 0.777,
+     "shoulder_move": 1.66,
+     "hand_move": 3.26,
+     "blade_tip_move": 1.18,
+     "foot1_move": 34.71,
+     "foot2_move": 0.0,
+     "jumps": true
+    },
+    "主斬換收招": {
+     "at_ms": 610,
+     "blade_speed_peak_ms": 621.0,
+     "head_move": 0.87,
+     "head_size_percent": 0.0,
+     "head_turn_degrees": -2,
+     "head_likeness": 0.848,
+     "shoulder_move": 4.37,
+     "hand_move": 14.24,
+     "blade_tip_move": 14.53,
+     "foot1_move": 13.93,
+     "foot2_move": 0.0,
+     "jumps": false
+    }
+   },
+   "neighbours": {
+    "layer_R051": {
+     "largest_head_move": 18.28,
+     "between": "F06-F07",
+     "head_moves": [
+      1.87,
+      4.04,
+      10.47,
+      11.82,
+      1.04,
+      18.28,
+      0.92
+     ],
+     "slits": 3,
+     "slit_pixels": 96,
+     "purple_rim_pixels": 31
+    },
+    "mesh_R002": {
+     "largest_head_move": 10.23,
+     "between": "F03-F04",
+     "head_moves": [
+      3.17,
+      2.87,
+      10.23,
+      4.61,
+      2.27,
+      7.09,
+      4.41
+     ],
+     "slits": 7,
+     "slit_pixels": 1157,
+     "purple_rim_pixels": 0
+    },
+    "pose_8_pictures": {
+     "largest_head_move": 4.4,
+     "between": "F02-F03",
+     "head_moves": [
+      2.06,
+      4.4,
+      3.32,
+      3.66,
+      1.78,
+      0.9,
+      2.06
+     ]
+    },
+    "mesh_R004": {
+     "largest_head_move": 14.94,
+     "between": "F04-F05",
+     "head_moves": [
+      7.39,
+      6.21,
+      7.53,
+      14.94,
+      5.77,
+      4.89,
+      10.19
+     ],
+     "slits": 4,
+     "slit_pixels": 812,
+     "purple_rim_pixels": 0
+    }
+   },
+   "filled_share_of_each_picture": [
+    0.0388,
+    0.039,
+    0.1111
+   ],
+   "rest_recompose_share_off": [
+    0.01199,
+    0.00599,
+    0.02376
+   ],
+   "parts_of_each_picture": [
+    5,
+    5,
+    5
+   ],
+   "lengths_px": {
+    "1": {
+     "upper_arm": [
+      68.7,
+      68.72
+     ],
+     "forearm": [
+      46.77,
+      46.78
+     ],
+     "sword": [
+      155.62,
+      155.63
+     ]
+    },
+    "2": {
+     "upper_arm": [
+      57.75,
+      57.76
+     ],
+     "forearm": [
+      43.51,
+      43.53
+     ],
+     "sword": [
+      165.94,
+      165.95
+     ]
+    },
+    "3": {
+     "upper_arm": [
+      68.16,
+      68.17
+     ],
+     "forearm": [
+      45.26,
+      45.27
+     ],
+     "sword": [
+      177.15,
+      177.16
+     ]
+    }
+   },
+   "first_is_last": true
+  },
+  "E": {
+   "body_height_px": 547.0,
+   "changes": {
+    "收招換準備": {
+     "at_ms": 130,
+     "blade_speed_peak_ms": 145.0,
+     "head_move": 5.47,
+     "head_size_percent": 2.0,
+     "head_turn_degrees": -10,
+     "head_likeness": 0.643,
+     "shoulder_move": 4.08,
+     "hand_move": 7.89,
+     "blade_tip_move": 6.65,
+     "foot1_move": 0.0,
+     "foot2_move": 0.0,
+     "jumps": true
+    },
+    "準備換主斬": {
+     "at_ms": 398,
+     "blade_speed_peak_ms": 423.0,
+     "head_move": 1.77,
+     "head_size_percent": -1.0,
+     "head_turn_degrees": 2,
+     "head_likeness": 0.641,
+     "shoulder_move": 6.1,
+     "hand_move": 21.19,
+     "blade_tip_move": 20.48,
+     "foot1_move": 0.0,
+     "foot2_move": 0.0,
+     "jumps": false
+    },
+    "主斬換收招": {
+     "at_ms": 610,
+     "blade_speed_peak_ms": 627.0,
+     "head_move": 4.07,
+     "head_size_percent": 1.0,
+     "head_turn_degrees": 8,
+     "head_likeness": 0.791,
+     "shoulder_move": 2.19,
+     "hand_move": 10.4,
+     "blade_tip_move": 7.26,
+     "foot1_move": 0.0,
+     "foot2_move": 0.0,
+     "jumps": true
+    }
+   },
+   "neighbours": {
+    "layer_R051": {
+     "largest_head_move": 22.1,
+     "between": "F06-F07",
+     "head_moves": [
+      1.13,
+      2.57,
+      15.14,
+      17.25,
+      0.26,
+      22.1,
+      7.2
+     ],
+     "slits": 4,
+     "slit_pixels": 98,
+     "purple_rim_pixels": 247
+    },
+    "mesh_R002": {
+     "largest_head_move": 15.5,
+     "between": "F03-F04",
+     "head_moves": [
+      1.47,
+      7.15,
+      15.5,
+      9.91,
+      3.23,
+      13.02,
+      7.47
+     ],
+     "slits": 7,
+     "slit_pixels": 1290,
+     "purple_rim_pixels": 0
+    },
+    "pose_8_pictures": {
+     "largest_head_move": 13.36,
+     "between": "F03-F04",
+     "head_moves": [
+      6.51,
+      9.31,
+      13.36,
+      2.62,
+      0.9,
+      6.63,
+      1.98
+     ]
+    },
+    "mesh_R004": {
+     "largest_head_move": 15.5,
+     "between": "F07-F08",
+     "head_moves": [
+      3.12,
+      2.09,
+      5.28,
+      12.33,
+      1.5,
+      5.19,
+      15.5
+     ],
+     "slits": 5,
+     "slit_pixels": 292,
+     "purple_rim_pixels": 0
+    }
+   },
+   "filled_share_of_each_picture": [
+    0.0985,
+    0.0444,
+    0.1797
+   ],
+   "rest_recompose_share_off": [
+    0.01223,
+    0.00402,
+    0.01245
+   ],
+   "parts_of_each_picture": [
+    5,
+    5,
+    5
+   ],
+   "lengths_px": {
+    "1": {
+     "upper_arm": [
+      45.27,
+      45.28
+     ],
+     "forearm": [
+      65.84,
+      65.85
+     ],
+     "sword": [
+      166.33,
+      166.34
+     ]
+    },
+    "2": {
+     "upper_arm": [
+      63.01,
+      63.02
+     ],
+     "forearm": [
+      52.9,
+      52.92
+     ],
+     "sword": [
+      177.76,
+      177.78
+     ]
+    },
+    "3": {
+     "upper_arm": [
+      61.07,
+      61.08
+     ],
+     "forearm": [
+      49.01,
+      49.02
+     ],
+     "sword": [
+      183.25,
+      183.26
+     ]
+    }
+   },
+   "first_is_last": true
+  },
+  "SE": {
+   "body_height_px": 523.0,
+   "changes": {
+    "收招換準備": {
+     "at_ms": 130,
+     "blade_speed_peak_ms": 136.0,
+     "head_move": 0.76,
+     "head_size_percent": -1.0,
+     "head_turn_degrees": 2,
+     "head_likeness": 0.821,
+     "shoulder_move": 4.11,
+     "hand_move": 11.96,
+     "blade_tip_move": 5.64,
+     "foot1_move": 0.0,
+     "foot2_move": 0.0,
+     "jumps": false
+    },
+    "準備換主斬": {
+     "at_ms": 398,
+     "blade_speed_peak_ms": 411.0,
+     "head_move": 3.2,
+     "head_size_percent": 0.0,
+     "head_turn_degrees": -16,
+     "head_likeness": 0.763,
+     "shoulder_move": 5.38,
+     "hand_move": 16.34,
+     "blade_tip_move": 12.57,
+     "foot1_move": 0.3,
+     "foot2_move": 0.0,
+     "jumps": true
+    },
+    "主斬換收招": {
+     "at_ms": 610,
+     "blade_speed_peak_ms": 623.0,
+     "head_move": 3.94,
+     "head_size_percent": -1.0,
+     "head_turn_degrees": 14,
+     "head_likeness": 0.869,
+     "shoulder_move": 5.98,
+     "hand_move": 15.71,
+     "blade_tip_move": 13.91,
+     "foot1_move": 0.34,
+     "foot2_move": 0.0,
+     "jumps": true
+    }
+   },
+   "neighbours": {
+    "layer_R051": {
+     "largest_head_move": 22.51,
+     "between": "F06-F07",
+     "head_moves": [
+      4.43,
+      0.61,
+      15.86,
+      17.61,
+      0.0,
+      22.51,
+      5.96
+     ],
+     "slits": 5,
+     "slit_pixels": 347,
+     "purple_rim_pixels": 82
+    },
+    "mesh_R002": {
+     "largest_head_move": 13.17,
+     "between": "F03-F04",
+     "head_moves": [
+      4.29,
+      4.21,
+      13.17,
+      10.01,
+      3.1,
+      11.77,
+      6.08
+     ],
+     "slits": 3,
+     "slit_pixels": 498,
+     "purple_rim_pixels": 0
+    },
+    "pose_8_pictures": {
+     "largest_head_move": 9.1,
+     "between": "F06-F07",
+     "head_moves": [
+      1.24,
+      2.96,
+      3.8,
+      2.02,
+      0.38,
+      9.1,
+      6.97
+     ]
+    },
+    "mesh_R004": {
+     "largest_head_move": 17.02,
+     "between": "F07-F08",
+     "head_moves": [
+      3.33,
+      5.84,
+      10.26,
+      16.85,
+      4.68,
+      5.53,
+      17.02
+     ],
+     "slits": 8,
+     "slit_pixels": 1141,
+     "purple_rim_pixels": 0
+    }
+   },
+   "filled_share_of_each_picture": [
+    0.0575,
+    0.0673,
+    0.1171
+   ],
+   "rest_recompose_share_off": [
+    0.00998,
+    0.00406,
+    0.00876
+   ],
+   "parts_of_each_picture": [
+    5,
+    5,
+    5
+   ],
+   "lengths_px": {
+    "1": {
+     "upper_arm": [
+      54.13,
+      54.14
+     ],
+     "forearm": [
+      70.16,
+      70.17
+     ],
+     "sword": [
+      158.82,
+      158.83
+     ]
+    },
+    "2": {
+     "upper_arm": [
+      42.49,
+      42.5
+     ],
+     "forearm": [
+      60.69,
+      60.71
+     ],
+     "sword": [
+      164.23,
+      164.24
+     ]
+    },
+    "3": {
+     "upper_arm": [
+      64.05,
+      64.06
+     ],
+     "forearm": [
+      56.06,
+      56.07
+     ],
+     "sword": [
+      187.48,
+      187.5
+     ]
+    }
+   },
+   "first_is_last": true
+  },
+  "S": {
+   "body_height_px": 541.0,
+   "changes": {
+    "收招換準備": {
+     "at_ms": 130,
+     "blade_speed_peak_ms": 133.0,
+     "head_move": 0.79,
+     "head_size_percent": -4.0,
+     "head_turn_degrees": 2,
+     "head_likeness": 0.801,
+     "shoulder_move": 3.85,
+     "hand_move": 15.66,
+     "blade_tip_move": 21.25,
+     "foot1_move": 0.01,
+     "foot2_move": 0.0,
+     "jumps": false
+    },
+    "準備換主斬": {
+     "at_ms": 398,
+     "blade_speed_peak_ms": 399.0,
+     "head_move": 5.26,
+     "head_size_percent": 5.0,
+     "head_turn_degrees": -6,
+     "head_likeness": 0.795,
+     "shoulder_move": 8.18,
+     "hand_move": 32.72,
+     "blade_tip_move": 81.91,
+     "foot1_move": 0.97,
+     "foot2_move": 0.0,
+     "jumps": true
+    },
+    "主斬換收招": {
+     "at_ms": 610,
+     "blade_speed_peak_ms": 607.0,
+     "head_move": 4.67,
+     "head_size_percent": -1.0,
+     "head_turn_degrees": 4,
+     "head_likeness": 0.822,
+     "shoulder_move": 4.98,
+     "hand_move": 7.91,
+     "blade_tip_move": 27.35,
+     "foot1_move": 0.01,
+     "foot2_move": 0.0,
+     "jumps": true
+    }
+   },
+   "neighbours": {
+    "layer_R051": {
+     "largest_head_move": 16.49,
+     "between": "F06-F07",
+     "head_moves": [
+      1.19,
+      2.45,
+      7.74,
+      11.9,
+      0.0,
+      16.49,
+      2.21
+     ],
+     "slits": 2,
+     "slit_pixels": 24,
+     "purple_rim_pixels": 18
+    },
+    "mesh_R002": {
+     "largest_head_move": 5.79,
+     "between": "F03-F04",
+     "head_moves": [
+      1.62,
+      3.03,
+      5.79,
+      2.79,
+      1.61,
+      2.65,
+      3.13
+     ],
+     "slits": 5,
+     "slit_pixels": 584,
+     "purple_rim_pixels": 0
+    },
+    "pose_8_pictures": {
+     "largest_head_move": 10.01,
+     "between": "F06-F07",
+     "head_moves": [
+      1.63,
+      2.37,
+      2.68,
+      3.24,
+      2.71,
+      10.01,
+      1.84
+     ]
+    },
+    "mesh_R004": {
+     "largest_head_move": 13.28,
+     "between": "F04-F05",
+     "head_moves": [
+      2.06,
+      2.31,
+      3.95,
+      13.28,
+      3.01,
+      8.2,
+      8.99
+     ],
+     "slits": 4,
+     "slit_pixels": 135,
+     "purple_rim_pixels": 0
+    }
+   },
+   "filled_share_of_each_picture": [
+    0.022,
+    0.1238,
+    0.0399
+   ],
+   "rest_recompose_share_off": [
+    0.00572,
+    0.00528,
+    0.01004
+   ],
+   "parts_of_each_picture": [
+    5,
+    5,
+    5
+   ],
+   "lengths_px": {
+    "1": {
+     "upper_arm": [
+      52.08,
+      52.09
+     ],
+     "forearm": [
+      61.56,
+      61.57
+     ],
+     "sword": [
+      130.65,
+      130.66
+     ]
+    },
+    "2": {
+     "upper_arm": [
+      33.95,
+      33.96
+     ],
+     "forearm": [
+      25.67,
+      25.69
+     ],
+     "sword": [
+      81.17,
+      81.17
+     ]
+    },
+    "3": {
+     "upper_arm": [
+      63.51,
+      63.52
+     ],
+     "forearm": [
+      51.55,
+      51.56
+     ],
+     "sword": [
+      182.01,
+      182.02
+     ]
+    }
+   },
+   "first_is_last": true
+  },
+  "SW": {
+   "body_height_px": 550.0,
+   "changes": {
+    "收招換準備": {
+     "at_ms": 130,
+     "blade_speed_peak_ms": 135.0,
+     "head_move": 2.95,
+     "head_size_percent": -2.0,
+     "head_turn_degrees": -8,
+     "head_likeness": 0.763,
+     "shoulder_move": 4.85,
+     "hand_move": 7.73,
+     "blade_tip_move": 3.76,
+     "foot1_move": 0.0,
+     "foot2_move": 0.03,
+     "jumps": true
+    },
+    "準備換主斬": {
+     "at_ms": 398,
+     "blade_speed_peak_ms": 411.0,
+     "head_move": 0.38,
+     "head_size_percent": -1.0,
+     "head_turn_degrees": 10,
+     "head_likeness": 0.807,
+     "shoulder_move": 3.56,
+     "hand_move": 4.73,
+     "blade_tip_move": 4.23,
+     "foot1_move": 0.0,
+     "foot2_move": 0.0,
+     "jumps": false
+    },
+    "主斬換收招": {
+     "at_ms": 610,
+     "blade_speed_peak_ms": 625.0,
+     "head_move": 3.37,
+     "head_size_percent": 0.0,
+     "head_turn_degrees": -4,
+     "head_likeness": 0.823,
+     "shoulder_move": 5.42,
+     "hand_move": 8.38,
+     "blade_tip_move": 6.66,
+     "foot1_move": 0.0,
+     "foot2_move": 0.0,
+     "jumps": true
+    }
+   },
+   "neighbours": {
+    "layer_R051": {
+     "largest_head_move": 17.64,
+     "between": "F06-F07",
+     "head_moves": [
+      1.47,
+      3.05,
+      11.07,
+      15.92,
+      0.03,
+      17.64,
+      4.74
+     ],
+     "slits": 13,
+     "slit_pixels": 1661,
+     "purple_rim_pixels": 1
+    },
+    "mesh_R002": {
+     "largest_head_move": 5.25,
+     "between": "F07-F08",
+     "head_moves": [
+      1.46,
+      1.87,
+      5.24,
+      3.41,
+      2.84,
+      3.51,
+      5.25
+     ],
+     "slits": 2,
+     "slit_pixels": 25,
+     "purple_rim_pixels": 0
+    },
+    "pose_8_pictures": {
+     "largest_head_move": 8.63,
+     "between": "F06-F07",
+     "head_moves": [
+      2.59,
+      0.98,
+      0.89,
+      8.42,
+      1.7,
+      8.63,
+      0.13
+     ]
+    },
+    "mesh_R004": {
+     "largest_head_move": 20.56,
+     "between": "F04-F05",
+     "head_moves": [
+      4.28,
+      8.06,
+      10.46,
+      20.56,
+      7.71,
+      9.85,
+      16.43
+     ],
+     "slits": 5,
+     "slit_pixels": 484,
+     "purple_rim_pixels": 0
+    }
+   },
+   "filled_share_of_each_picture": [
+    0.1245,
+    0.0547,
+    0.1252
+   ],
+   "rest_recompose_share_off": [
+    0.00991,
+    0.01484,
+    0.01453
+   ],
+   "parts_of_each_picture": [
+    5,
+    5,
+    5
+   ],
+   "lengths_px": {
+    "1": {
+     "upper_arm": [
+      46.86,
+      46.87
+     ],
+     "forearm": [
+      57.19,
+      57.2
+     ],
+     "sword": [
+      143.76,
+      143.77
+     ]
+    },
+    "2": {
+     "upper_arm": [
+      34.71,
+      34.72
+     ],
+     "forearm": [
+      41.77,
+      41.79
+     ],
+     "sword": [
+      158.6,
+      158.61
+     ]
+    },
+    "3": {
+     "upper_arm": [
+      46.98,
+      46.99
+     ],
+     "forearm": [
+      48.33,
+      48.34
+     ],
+     "sword": [
+      163.65,
+      163.66
+     ]
+    }
+   },
+   "first_is_last": true
+  },
+  "W": {
+   "body_height_px": 541.0,
+   "changes": {
+    "收招換準備": {
+     "at_ms": 130,
+     "blade_speed_peak_ms": 135.0,
+     "head_move": 4.31,
+     "head_size_percent": -4.0,
+     "head_turn_degrees": -12,
+     "head_likeness": 0.801,
+     "shoulder_move": 4.86,
+     "hand_move": 3.16,
+     "blade_tip_move": 6.21,
+     "foot1_move": 0.0,
+     "foot2_move": 0.0,
+     "jumps": true
+    },
+    "準備換主斬": {
+     "at_ms": 398,
+     "blade_speed_peak_ms": 412.0,
+     "head_move": 6.45,
+     "head_size_percent": -2.0,
+     "head_turn_degrees": 20,
+     "head_likeness": 0.675,
+     "shoulder_move": 10.95,
+     "hand_move": 9.03,
+     "blade_tip_move": 5.07,
+     "foot1_move": 0.0,
+     "foot2_move": 0.0,
+     "jumps": true
+    },
+    "主斬換收招": {
+     "at_ms": 610,
+     "blade_speed_peak_ms": 627.0,
+     "head_move": 3.09,
+     "head_size_percent": 1.0,
+     "head_turn_degrees": -12,
+     "head_likeness": 0.807,
+     "shoulder_move": 15.64,
+     "hand_move": 16.9,
+     "blade_tip_move": 13.58,
+     "foot1_move": 0.0,
+     "foot2_move": 0.0,
+     "jumps": true
+    }
+   },
+   "neighbours": {
+    "layer_R051": {
+     "largest_head_move": 22.19,
+     "between": "F03-F04",
+     "head_moves": [
+      1.3,
+      10.24,
+      22.19,
+      19.35,
+      1.27,
+      17.38,
+      12.31
+     ],
+     "slits": 1,
+     "slit_pixels": 169,
+     "purple_rim_pixels": 19
+    },
+    "mesh_R002": {
+     "largest_head_move": 12.08,
+     "between": "F06-F07",
+     "head_moves": [
+      2.05,
+      5.63,
+      11.83,
+      10.77,
+      3.21,
+      12.08,
+      7.04
+     ],
+     "slits": 0,
+     "slit_pixels": 0,
+     "purple_rim_pixels": 0
+    },
+    "pose_8_pictures": {
+     "largest_head_move": 9.62,
+     "between": "F03-F04",
+     "head_moves": [
+      0.64,
+      1.71,
+      9.62,
+      4.56,
+      2.8,
+      9.45,
+      8.7
+     ]
+    },
+    "mesh_R004": {
+     "largest_head_move": 16.53,
+     "between": "F07-F08",
+     "head_moves": [
+      6.4,
+      8.14,
+      12.02,
+      14.92,
+      7.08,
+      5.12,
+      16.53
+     ],
+     "slits": 0,
+     "slit_pixels": 0,
+     "purple_rim_pixels": 0
+    }
+   },
+   "filled_share_of_each_picture": [
+    0.1133,
+    0.0302,
+    0.1517
+   ],
+   "rest_recompose_share_off": [
+    0.01659,
+    0.0095,
+    0.01032
+   ],
+   "parts_of_each_picture": [
+    5,
+    4,
+    5
+   ],
+   "lengths_px": {
+    "1": {
+     "upper_arm": [
+      48.29,
+      48.31
+     ],
+     "forearm": [
+      70.65,
+      70.66
+     ],
+     "sword": [
+      176.95,
+      176.96
+     ]
+    },
+    "2": {
+     "upper_arm": [
+      50.67,
+      50.69
+     ],
+     "forearm": [
+      43.4,
+      43.41
+     ],
+     "sword": [
+      183.94,
+      183.95
+     ]
+    },
+    "3": {
+     "upper_arm": [
+      50.83,
+      50.84
+     ],
+     "forearm": [
+      87.64,
+      87.64
+     ],
+     "sword": [
+      177.01,
+      177.02
+     ]
+    }
+   },
+   "first_is_last": true
+  },
+  "NW": {
+   "body_height_px": 534.0,
+   "changes": {
+    "收招換準備": {
+     "at_ms": 130,
+     "blade_speed_peak_ms": 132.0,
+     "head_move": 2.58,
+     "head_size_percent": -5.0,
+     "head_turn_degrees": 4,
+     "head_likeness": 0.825,
+     "shoulder_move": 2.02,
+     "hand_move": 4.71,
+     "blade_tip_move": 8.23,
+     "foot1_move": 0.0,
+     "foot2_move": 0.0,
+     "jumps": true
+    },
+    "準備換主斬": {
+     "at_ms": 398,
+     "blade_speed_peak_ms": 419.0,
+     "head_move": 1.42,
+     "head_size_percent": 5.0,
+     "head_turn_degrees": 10,
+     "head_likeness": 0.777,
+     "shoulder_move": 16.63,
+     "hand_move": 16.68,
+     "blade_tip_move": 14.58,
+     "foot1_move": 0.0,
+     "foot2_move": 0.0,
+     "jumps": true
+    },
+    "主斬換收招": {
+     "at_ms": 610,
+     "blade_speed_peak_ms": 622.0,
+     "head_move": 2.59,
+     "head_size_percent": -2.0,
+     "head_turn_degrees": -14,
+     "head_likeness": 0.802,
+     "shoulder_move": 16.58,
+     "hand_move": 13.42,
+     "blade_tip_move": 16.35,
+     "foot1_move": 0.0,
+     "foot2_move": 0.0,
+     "jumps": true
+    }
+   },
+   "neighbours": {
+    "layer_R051": {
+     "largest_head_move": 6.9,
+     "between": "F03-F04",
+     "head_moves": [
+      0.7,
+      0.72,
+      6.9,
+      5.08,
+      1.99,
+      1.84,
+      6.19
+     ],
+     "slits": 4,
+     "slit_pixels": 86,
+     "purple_rim_pixels": 31
+    },
+    "mesh_R002": {
+     "largest_head_move": 9.6,
+     "between": "F04-F05",
+     "head_moves": [
+      3.39,
+      1.86,
+      7.31,
+      9.6,
+      2.1,
+      8.51,
+      5.18
+     ],
+     "slits": 28,
+     "slit_pixels": 426,
+     "purple_rim_pixels": 0
+    },
+    "pose_8_pictures": {
+     "largest_head_move": 12.66,
+     "between": "F06-F07",
+     "head_moves": [
+      0.2,
+      0.49,
+      8.87,
+      3.42,
+      1.09,
+      12.66,
+      10.59
+     ]
+    },
+    "mesh_R004": {
+     "largest_head_move": 19.15,
+     "between": "F04-F05",
+     "head_moves": [
+      5.85,
+      5.51,
+      8.66,
+      19.15,
+      5.78,
+      6.15,
+      16.15
+     ],
+     "slits": 3,
+     "slit_pixels": 916,
+     "purple_rim_pixels": 0
+    }
+   },
+   "filled_share_of_each_picture": [
+    0.041,
+    0.0619,
+    0.0313
+   ],
+   "rest_recompose_share_off": [
+    0.0098,
+    0.00612,
+    0.00873
+   ],
+   "parts_of_each_picture": [
+    4,
+    4,
+    4
+   ],
+   "lengths_px": {
+    "1": {
+     "upper_arm": [
+      70.67,
+      70.69
+     ],
+     "forearm": [
+      62.28,
+      62.3
+     ],
+     "sword": [
+      173.2,
+      173.21
+     ]
+    },
+    "2": {
+     "upper_arm": [
+      57.63,
+      57.64
+     ],
+     "forearm": [
+      52.64,
+      52.65
+     ],
+     "sword": [
+      187.9,
+      187.91
+     ]
+    },
+    "3": {
+     "upper_arm": [
+      60.06,
+      60.08
+     ],
+     "forearm": [
+      61.34,
+      61.36
+     ],
+     "sword": [
+      167.61,
+      167.62
+     ]
+    }
+   },
+   "first_is_last": true
+  }
+ }
+}

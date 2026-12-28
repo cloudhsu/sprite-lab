@@ -131,6 +131,12 @@ def build(spec, src_png, out):
         m = M[name].copy() if name in M else np.zeros((H, W), np.float32)
         for q in v.get('minus', []):
             m = np.minimum(m, 1 - (M[q] if isinstance(q, str) else poly(q, (H, W))))
+        for q in v.get('bright', []):      # a light part over dark cloth: its light pixels inside a loose outline, with their dark rim
+            z = poly(q['poly'], (H, W)) > 0.5
+            lit = z & (rgb.max(2) > q.get('min', 118)) & (sa > 0.9)
+            lit = erode(dilate(lit, 6), 6)
+            m = np.maximum(m, gauss((dilate(lit, q.get('rim', 7)) & z).astype(np.float32), 0.7))
+            M[name] = np.maximum(M[name], m) if name in M else m
         a = m * sa
         known = a > 0.9
         g = v.get('keep_off', 0)
@@ -158,6 +164,20 @@ def build(spec, src_png, out):
                 drawn = np.maximum(drawn, r)
                 a = np.maximum(a, r)
                 known |= r > 0.9
+            elif t == 'copy':      # what the hidden place most likely looked like: the same material a little further on in the same picture
+                dx, dy = f['by']
+                yy, xx = np.mgrid[0:H, 0:W]
+                y_, x_ = (np.clip(yy - dy, 0, H - 1), np.clip(xx - dx, 0, W - 1))
+                r = poly(f['poly'], (H, W), 0.7)
+                free = sa > 0.9
+                for q in v.get('minus', []):
+                    free &= ~(dilate((M[q] if isinstance(q, str) else poly(q, (H, W))) > 0.5, 6))
+                reg = (r > 0.02) & ~known & free[y_, x_]
+                rgb = np.where(reg[..., None], x4[y_, x_, :3], rgb)
+                add = np.where(reg, r, 0)
+                drawn = np.maximum(drawn, add)
+                a = np.maximum(a, add)
+                known = known | reg & (r > 0.9)
             elif t == 'line':
                 r = line_mask(f['pts'], f.get('w', 8) / 2, (H, W), f.get('taper', 0)) * f.get('k', 1.0)
                 c = np.array(f.get('rgb', ink), np.float32)
@@ -196,6 +216,13 @@ def build(spec, src_png, out):
             rgb = np.where(new[..., None], g_, rgb)
             a = np.where(inside, 1, np.maximum(a, cl & ~on))
             drawn = np.maximum(drawn, new)
+        if v.get('one_piece'):      # slivers that lie apart from the figure are rims of the part that was taken away
+            lb, n = label(a > 0.3)
+            if n > 1:
+                c_ = np.bincount(lb.ravel())
+                c_[0] = 0
+                a = np.where(dilate(lb == c_.argmax(), 2), a, 0)
+                drawn = np.where(a > 0, drawn, 0)
         rgb = bleed(rgb, a > 0.75, 5) if (a > 0.75).any() else rgb
         o = np.dstack([rgb, a * 255]).round().clip(0, 255).astype(np.uint8)
         ys, xs = np.where(o[..., 3] > 0)

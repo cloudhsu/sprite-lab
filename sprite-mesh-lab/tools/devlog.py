@@ -1,7 +1,8 @@
 """The diary pages of the M series, whose entries are a film and not a text (owner, 2026-12-28).
 
 The shared tools/devlog_series.py expects one TXT and six PNGs per entry and refuses anything else, so this lab keeps its own
-layout "video-diary-v1": one folder per entry with the diary film, and if there are any, a vertical film and six pictures.
+layout "video-diary-v1": one folder per entry with the diary film, from M002 on a short clip of the moving result (owner, 2026-12-28), and if there
+are any, a vertical film and six pictures.
 Written here: index.html, manifest.json, the topic list, the publication record, the how-to and SHA256SUMS. Films, pictures and
 the publication register are only read.      usage: python tools/devlog.py [--check | --record M001]
 --record first writes size, length and hash of the files of that entry into its post.json."""
@@ -23,7 +24,7 @@ from devlog_headings import series_heading
 from devlog_series import LABELS, PUBLICATION_PLATFORMS, platform_check, publication_note
 
 LAYOUT = 'video-diary-v1'
-DIARY, REELS = ('影片日誌_720p.mp4', '直式Reels_720p.mp4')
+DIARY, MOTION, REELS = ('影片日誌_720p.mp4', '動作成果_720p.mp4', '直式Reels_720p.mp4')
 PICTURES = [f'{i:02}_{label}.png' for i, label in enumerate(LABELS, 1)]
 POINTER = b'version https://git-lfs.github.com/spec/v1'
 
@@ -100,9 +101,9 @@ def collect():
             raise ValueError('Entry and metadata differ: ' + entry['post_id'])
         here = {p.name for p in folder.iterdir()} if folder.exists() else set()      # git keeps no empty folder: an entry whose films all wait for their upload
         files = {f['file']: f for f in post['files']}
-        names = here | {n for n, f in files.items() if f.get('pending_upload') and n in (DIARY, REELS)}      # made and recorded, not in the repository yet
-        if DIARY not in names or names - {DIARY, REELS, *PICTURES} or 0 < len(names & set(PICTURES)) < 6:
-            raise ValueError('An entry holds the diary film, and if wanted the vertical film and all six pictures: ' + entry['post_id'])
+        names = here | {n for n, f in files.items() if f.get('pending_upload') and n in (DIARY, MOTION, REELS)}      # made and recorded, not in the repository yet
+        if DIARY not in names or names - {DIARY, MOTION, REELS, *PICTURES} or 0 < len(names & set(PICTURES)) < 6:
+            raise ValueError('An entry holds the diary film, and if wanted the clip of the motion, the vertical film and all six pictures: ' + entry['post_id'])
         if set(files) != names:
             raise ValueError('post.json does not list the files of ' + entry['post_id'])
         for n in here:
@@ -130,6 +131,7 @@ def page(row, stories):
         d = names[DIARY]
         out = [f'<article><p class="kind">{e(s["heading"])}</p><h2>{e(s["title"])}</h2><p>{e(s["summary"])}</p>',
                '<p class="state">' + '　'.join(f'{label} {"已發布" if platform_check(s, p) == "✓" else "平台未確認" if platform_check(s, p) == "?" else "未發布"}' for p, label in PUBLICATION_PLATFORMS) + f'　｜　{e(s["owner_review"]["label"])}</p>',
+               *([f'<h3>動作成果</h3><video controls loop muted playsinline preload="metadata" src="{at(MOTION)}"></video><p class="file"><a href="{at(MOTION)}" download>下載動作成果</a>　原速，再慢四倍，{names[MOTION]["seconds"]:.0f} 秒，{names[MOTION]["bytes"] / 1e6:.1f} MB</p><h3>影片日誌</h3>'] if MOTION in names else []),
                f'<video controls preload="metadata" src="{at(DIARY)}"></video>',
                f'<p class="file"><a href="{at(DIARY)}" download>下載影片日誌</a>　{d["width"]}×{d["height"]}，{d["seconds"]:.0f} 秒，{d["bytes"] / 1e6:.1f} MB，沒有聲音</p>']
         if REELS in names:
@@ -173,7 +175,7 @@ def outputs():
         lines.append(f"| {s['post_id']} | {s['title']} | {'已發布' if s['status'] == 'published' else '草稿'} | " + ' | '.join(platform_check(s, p) for p, _ in PUBLICATION_PLATFORMS) + f" | {publication_note(s) or '—'} |")
     out['發布紀錄.md'] = '\n'.join(lines) + '\n'
     out['使用方式.txt'] = ('M 系列用影片當日誌（使用者 2026-12-28 指示），不寫發文內容.txt，也不寫長文。\n'
-        f'每篇一個 Mnnn_主題 資料夾：必有「{DIARY}」；可另附「{REELS}」和六張 1080x1350 PNG（檔名與其他系列相同）。\n'
+        f'每篇一個 Mnnn_主題 資料夾：必有「{DIARY}」；M002 起另有「{MOTION}」，每個實驗會動的成果（使用者 2026-12-28 指示）；可另附「{REELS}」和六張 1080x1350 PNG（檔名與其他系列相同）。\n'
         '影片日誌單看就要懂：這輪在試什麼、怎麼做、哪些做到、哪些有瑕疵、哪些做不到，並標明作者尚未驗收。\n'
         '影片用 Git LFS 保存，設定只在 sprite-mesh-lab/.gitattributes。沒有裝 git-lfs 的電腦只會看到一個小文字檔；裝好後執行 git lfs pull。\n'
         '影片做好但還沒上傳時，post.json 會標 pending_upload，並記下檔案的雜湊；補上同一個檔案就對得起來。\n'

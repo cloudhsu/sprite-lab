@@ -1,6 +1,6 @@
 # 單張原圖拆件的動作做法
 
-文件ID：MESH-METHOD-001｜v0.1｜2026-12-28｜狀態：WORKING｜維護：root｜美術接受：使用者，尚未驗收。
+文件ID：MESH-METHOD-001｜v0.2｜2026-12-28｜狀態：WORKING｜維護：root｜美術接受：使用者，尚未驗收。
 
 ## 1. 為什麼接縫會好
 
@@ -49,9 +49,20 @@ FP01／FP02也旋轉固定零件，當時留下硬切口和手肘凹口。差別
 
 需要更大的動作時，正當的做法是補一張同方向、另一個姿勢的完整圖，在動作快的那一瞬間換過去。產圖仍受原generation-hold約束。
 
+## 4a. 三張圖接起來（R004）
+
+1. 每張圖各自剪開，零件只在自己那張裡動；任何一刻只畫一張，換圖直接換，不疊化。程式是 `tools/figure.py`（一張圖一個人偶）和 `tools/multi.py`（三張接成一刀）。
+2. 同一方向三張一個比例；每張一個固定平移，讓踩地的那隻腳對齊。不逐張縮放。
+3. 骨盆、背、腳、劍的角度各有一條貫穿整刀的曲線，三張共用；`motion-set.json` 是手擺的設定。
+4. `tools/join.py` 讓換圖前後兩張各讓一半：先用背和骨盆的角度把頭對到同一點，再用手臂兩節的角度讓手靠近；手臂不准離手擺的角度太遠，也不能擋住臉。結果寫進 `motion.json`。
+5. 對不齊的距離照實量出來：同一時刻前後兩張各畫一次（`research/experiments/R004/measure.py`）。
+6. 兩腳交疊的圖，後腿另剪一塊，不然網格會把兩條腿互相扯壞。
+
+重做：`python tools/join.py research/experiments/R004`、`python tools/multi.py research/experiments/R004 research/experiments/R004`、`python tools/four.py research/experiments/R004`。
+
 ## 5. 日誌的做法
 
-M系列的日誌是一支影片（使用者2026-12-28指示）。M001的程式在 `research/publications/MESH-SERIES/posts/M001/`：`build_pictures.py` 六張圖、`build_diary.py` 影片日誌、`make_reels.py` 直式Reels。共用的畫圖工具是 `tools/story_art.py`，樂器和揮劍聲是 `tools/synth.py`，全部由程式合成，沒有取樣。畫面只用本Lab和Layer R051已存的格，以及R002的零件。
+M系列的日誌是一支影片（使用者2026-12-28指示）。M002起另有一支動作成果短片，八個方向先原速再慢四倍，由 `tools/clip.py` 產生。M001的程式在 `research/publications/MESH-SERIES/posts/M001/`：`build_pictures.py` 六張圖、`build_diary.py` 影片日誌、`make_reels.py` 直式Reels。共用的畫圖工具是 `tools/story_art.py`，樂器和揮劍聲是 `tools/synth.py`，全部由程式合成，沒有取樣。畫面只用本Lab和Layer R051已存的格，以及R002的零件。
 
 ## 6. 檢查與接受
 

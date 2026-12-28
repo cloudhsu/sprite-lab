@@ -27,7 +27,7 @@ pixel先研究AI搭建／使用像素繪圖工具；R002一般比例與R003 Q版
 
 2026-12-17建立 `sprite-comfyui-lab`，官方ComfyUI釘選v0.49.0、commit `81ede5430d11d1b4020e8bf0d84fbf990896696e`，隔離CPU環境。研究頁 <http://127.0.0.1:8770/viewer/>；R003以SDXS完成兩張512²原圖，服務端5.320／3.634秒，使用者均因臉部歪斜不採用，素材接受0/2；逐次RAM量錯程序已留更正。U001一篇草稿、六圖，已補回饋且未發布。程式／權重／環境不進Git；i7-1165G7／約32GB RAM／Iris Xe的GPU／FLUX仍未實測。[最新使用者回饋](sprite-comfyui-lab/research/reviews/OWNER-20261217-01/RESULTS.md) · [imagegen局部修圖技能查證](image-models/IMAGEGEN_LOCAL_EDIT_CAPABILITIES.md)。
 
-2026-12-28建立 `sprite-mesh-lab`：每個方向只用一張現成待機圖，剪開後繞關節揮砍，不呼叫圖片模型。R002八方向為3可用、4可用但有瑕疵、1（西）單張圖做不到；AI看圖判讀，作者尚未驗收。[M001](sprite-mesh-lab/devlogs/index.html)以影片當日誌（Git LFS，未發布）。研究頁 <http://127.0.0.1:8771/viewer/>。[結果與Layer逐格並排](sprite-mesh-lab/research/experiments/R002/RESULTS.md)。
+2026-12-28建立 `sprite-mesh-lab`：每個方向只用一張現成待機圖，剪開後繞關節揮砍，不呼叫圖片模型。R002八方向為3可用、4可用但有瑕疵、1（西）單張圖做不到；AI看圖判讀，作者尚未驗收。[M001](sprite-mesh-lab/devlogs/index.html)以影片當日誌（Git LFS，未發布）。研究頁 <http://127.0.0.1:8771/viewer/>。[結果與Layer逐格並排](sprite-mesh-lab/research/experiments/R002/RESULTS.md)。同日加做多張關鍵圖（M002／R003）和[換圖會不會跳](sprite-mesh-lab/research/experiments/R004/RESULTS.md)（M003／R004）：三張整張圖各自剪開再接，會跳的換圖從16次降到1次，只看8格沒有比Pose原本的8格好。
 
 - [專案入口與目前狀態](sprite-layer-lab/00_START_HERE.md)
 - [實驗方法](sprite-layer-lab/METHOD.md)、[文件與證據治理](sprite-layer-lab/GOVERNANCE.md)
