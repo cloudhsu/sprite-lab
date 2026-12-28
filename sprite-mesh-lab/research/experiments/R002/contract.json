@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN",
+  "lab_id": "mesh",
+  "experiment_id": "R002",
+  "frozen_at_utc": "2026-12-28T03:26:53+00:00",
+  "title": "八方向：每個方向各用自己那一張現成圖揮砍",
+  "hypothesis": "R001 的做法不靠東南向的特例：其餘七個方向也只用自己那張待機圖就能揮砍；持劍手被身體擋住越多的方向越做不到。",
+  "fixed_conditions": [
+    "八方向沿用同一 8 相位與總長 745ms；每方向另定自己的螢幕動作，不宣稱等於 Layer 的同一個 3D 姿勢",
+    "每個方向只讀自己那一張來源圖；做不到時記為做不到，不用鄰向像素冒充",
+    "劍長、前臂長、上臂長全程固定，不縮放；不換手、不鏡像",
+    "每個方向只用一個固定比例與一個固定落點",
+    "不呼叫任何圖片模型；補畫另存遮罩"
+  ],
+  "changed_factors": [
+    "零件來源：Layer 是身體、手臂、肩甲分開產圖；本輪是同一張圖剪開",
+    "零件運動：Layer 預設只平移；本輪繞關節轉動，腿與衣服用網格柔性彎曲",
+    "時間取樣：Layer 8 個曝光；本輪另有同 8 曝光版與每秒 30 格版，兩者分開看，避免把流暢度算成接縫的改善"
+  ],
+  "difference_from_layer_FP01_FP02": "Layer R002 的 FP01／FP02 也旋轉固定零件，但零件來自一張只有手臂和劍的產圖、另疊在不動的身體上，切口是硬邊，肘部留下凹口。本輪零件與身體來自同一張完整人物，關節兩側重疊並補圓端，身體、腿、頭一起動。",
+  "input_artifacts": [
+    {
+      "path": "sprite-pose-lab/research/experiments/R022/derived-column-recovery/N/F01.png",
+      "sha256": "1d896a2a81fd29236e9c60cf18916124836193f37879ff91d1a6cfa5eb245ce2",
+      "direction": "N",
+      "role": "該方向唯一美術來源，作者尚未驗收"
+    },
+    {
+      "path": "sprite-pose-lab/research/experiments/R022/exports/idle/NE/frames/F01.png",
+      "sha256": "f00d3f348a7d7aa0e563af79e82c0907682083ef06649ed8c512c3b3707d53bb",
+      "direction": "NE",
+      "role": "該方向唯一美術來源，作者尚未驗收"
+    },
+    {
+      "path": "sprite-pose-lab/research/experiments/R022/exports/idle/E/frames/F01.png",
+      "sha256": "f9352fefbd8496c430acfa9cd8e12244c0ff9dd60557e2b0b9aa8ce50b67a7db",
+      "direction": "E",
+      "role": "該方向唯一美術來源，作者尚未驗收"
+    },
+    {
+      "path": "sprite-pose-lab/research/experiments/R022/exports/idle/SE/frames/F01.png",
+      "sha256": "26e748663f99bdc3915233433c162b8d22d1d0162c7b1910f3e010526f11eead",
+      "direction": "SE",
+      "role": "該方向唯一美術來源，作者尚未驗收"
+    },
+    {
+      "path": "sprite-pose-lab/research/experiments/R022/exports/idle/S/frames/F01.png",
+      "sha256": "0a0ca25b813d5eec176035e86b09003e2f002c11fac9c3b5c687f37aeded9e3f",
+      "direction": "S",
+      "role": "該方向唯一美術來源，作者尚未驗收"
+    },
+    {
+      "path": "sprite-pose-lab/research/experiments/R022/exports/idle/SW/frames/F01.png",
+      "sha256": "70ef489a5dbfa1faaa8f3477d4b09bc6f30794ea717f91ed274510fde7a86b34",
+      "direction": "SW",
+      "role": "該方向唯一美術來源，作者尚未驗收"
+    },
+    {
+      "path": "sprite-pose-lab/research/experiments/R020/exports/idle/W/frames/F01.png",
+      "sha256": "34382635b57e331253be35432a1fb806ece6eb18caabd645fe343ad41e644dc0",
+      "direction": "W",
+      "role": "該方向唯一美術來源，作者尚未驗收"
+    },
+    {
+      "path": "sprite-pose-lab/research/experiments/R020/exports/idle/NW/frames/F01.png",
+      "sha256": "8f0723943628cdcf7d414e8de813cac270195d3fb349db125ef89fb53cc92dac",
+      "direction": "NW",
+      "role": "該方向唯一美術來源，作者尚未驗收"
+    },
+    {
+      "path": "sprite-layer-lab/action-timeline.json",
+      "sha256": "7d99b9f04024b0f5c41982559949e2b5a7d85e30cf2520eacb696d355e2c78c7",
+      "role": "相位與時長"
+    },
+    {
+      "path": "sprite-layer-lab/research/experiments/R051/sequences/INTEGRATED/N.json",
+      "sha256": "99f8e6d9bbf04aabd1229f20a2fedae117ae9f597c9a6bcd83afb775decfb534",
+      "role": "比較對象"
+    },
+    {
+      "path": "sprite-layer-lab/research/experiments/R051/sequences/INTEGRATED/NE.json",
+      "sha256": "e9513f49f322709c111d077aa313c7b61ccb6a48987aab2cb244ba6685c50c05",
+      "role": "比較對象"
+    },
+    {
+      "path": "sprite-layer-lab/research/experiments/R051/sequences/INTEGRATED/E.json",
+      "sha256": "ac3063163e9ea03387b263519db00ddd35d2fe06f21be39b9ca4308beb78f162",
+      "role": "比較對象"
+    },
+    {
+      "path": "sprite-layer-lab/research/experiments/R051/sequences/INTEGRATED/SE.json",
+      "sha256": "5d019c156caeda5f1a06af77f002412dd1705e05498dcdf161862f46180653fb",
+      "role": "比較對象"
+    },
+    {
+      "path": "sprite-layer-lab/research/experiments/R051/sequences/INTEGRATED/S.json",
+      "sha256": "83431da68635857b8f585a76f6f2d4955af7b8777a78281c5cdecf19c6be1ce2",
+      "role": "比較對象"
+    },
+    {
+      "path": "sprite-layer-lab/research/experiments/R051/sequences/INTEGRATED/SW.json",
+      "sha256": "de573f2ab2b895be24222b9e4f0aaf5824fb3f929bdc343819a1010b0ba0ee75",
+      "role": "比較對象"
+    },
+    {
+      "path": "sprite-layer-lab/research/experiments/R051/sequences/INTEGRATED/W.json",
+      "sha256": "1762c671cc5e4fb0c9045cc704c0b781859af90e4600e4a2b3ec268b365b633a",
+      "role": "比較對象"
+    },
+    {
+      "path": "sprite-layer-lab/research/experiments/R051/sequences/INTEGRATED/NW.json",
+      "sha256": "9ea8a618df1069a8336b10f04cf2a36a8634464208330cb9775625da42fa7202",
+      "role": "比較對象"
+    }
+  ],
+  "output_contract": {
+    "canvas": [
+      1254,
+      1254
+    ],
+    "pivot": [
+      627,
+      960
+    ],
+    "frames": "F01–F08 同 Layer 曝光；另 30fps 連續格",
+    "body_height": "與 Layer 同方向 F01 的頭頂到最低鞋底相同"
+  },
+  "checks": [
+    "靜止重組：全部零件疊回原位，與來源放大圖逐像素比較",
+    "劍長與臂長逐格量測，變化須為 0",
+    "關節處破洞：肩、肘、腕周圍不得出現背景色破口",
+    "異色邊：與 Layer 同相位比較肩部袖子與身體的色差及紫邊像素",
+    "AI 看圖逐格寫可見缺陷；作者接受另列"
+  ],
+  "call_budget": {
+    "image_model_calls": 0
+  },
+  "retry_policy": "剪裁輪廓、補畫與關鍵姿勢可以修訂，每次修訂記一個 attempt；不換來源圖。",
+  "stop_conditions": [
+    "同一處接縫連續兩次修訂沒有改善就停，寫明原因",
+    "發現必須換手、縮劍或借別張圖才做得出來，就停並改記為做不到"
+  ],
+  "note_before_freeze": "凍結前七個方向都做過剪裁與試擺姿勢（A01～A03），用來修剪裁線、補畫與關節；正式格、量測與影片在凍結之後才產生。",
+  "owner_acceptance": "NOT_REVIEWED",
+  "owner_acceptance_text": "作者尚未驗收",
+  "exception_group": "西向來源圖沒有畫出右手、前臂與劍柄。單圖組記為做不到；另立借件組 W-BORROW：從西南向那張來源圖借右上臂、前臂、手、劍，固定比例 0.78、不鏡像，影片與統計分欄標示，不算單圖成功。",
+  "verdict_scale": [
+    "可用：接縫與動作都看不出要修的地方",
+    "可用但有瑕疵：能讀出揮砍，寫明瑕疵",
+    "做不到：缺少必要的手或劍"
+  ]
+}

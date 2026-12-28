@@ -1,0 +1,12 @@
+{"seq": 1, "round_id": "R002", "step": "A01-A03", "execution": "DONE", "before_freeze": true, "note": "七個方向的試剪與試擺姿勢，用來修剪裁線、補畫和關節；圖沒有逐版保存", "problems": ["W原圖沒有右手與劍柄", "N、S膝蓋內夾", "臀部出現方塊", "SW後腿和袖子缺一塊", "NE袖子雙重輪廓線"], "image_model_calls": 0}
+{"seq": 2, "round_id": "R002", "step": "CONTRACT_FROZEN", "at_utc": "2026-12-28T03:26:53Z", "execution": "DONE", "contract_sha256": "d4409f36ec87bb26a0e5136817fa22481aad4726092ff4fed453ad4c762ea279"}
+{"seq": 3, "round_id": "R002", "step": "MOTION_FINAL", "at_utc": "2026-12-28T03:28:06Z", "execution": "DONE", "note": "看過第一批正式格後調整動作，之後沒有再改"}
+{"seq": 4, "round_id": "R002", "step": "W-SINGLE", "execution": "FAILED", "reason": "原圖只畫到右手劍的劍尖，沒有右手、前臂和劍柄", "result": "單張圖做不到"}
+{"seq": 5, "round_id": "R002", "step": "W-BORROW", "execution": "DONE", "group": "exception", "note": "借SW右上臂、前臂、手、劍，固定0.78倍，不鏡像"}
+{"seq": 6, "round_id": "R002", "step": "W-A04", "at_utc": "2026-12-28T03:31:41Z", "execution": "REVISED", "problems": ["轉頭時領口後面露出破洞"], "change": "身體零件的領口補滿"}
+{"seq": 7, "round_id": "R002", "step": "PACKAGED_RENDER", "execution": "DONE", "note": "八方向以本Lab工具全部重剪重畫，和整理前的64格逐像素相同", "frames": 64, "image_model_calls": 0}
+{"seq": 8, "round_id": "R002", "step": "CHECK", "execution": "DONE", "output": "measurements.json", "sha256": "194eef5de262c0542bd11d8e4c9951b7f2c4d9eb89d5ca3f96f3345d22c94ac6"}
+{"seq": 9, "round_id": "R002", "step": "VIDEO", "execution": "DONE", "note": "每方向並排Layer R051：原速三次、逐格、肩肘放大，最後八方向一起；不放進Git", "readback": {"width": 1920, "height": 1080, "fps": 60, "frames": 4616, "seconds": 76.933, "decode_errors": 0, "ending_seen": true}, "sha256": "42966b35513d88f04055686c47177413987e7cb90eaadea1041c04f7e4e66b57"}
+{"seq": 10, "round_id": "R002", "step": "REPLAY", "execution": "DONE", "note": "在暫存資料夾重剪重畫八方向，208張圖與已存的最大差異0", "command": "python tools/replay.py research/experiments/R002"}
+{"seq": 11, "round_id": "R002", "step": "VIEWER_CHECK", "execution": "PARTIAL", "note": "用HTTP服務讀過網頁要的96張圖和全部連結，切換八方向與逐格的程式跑過；還沒有在真的瀏覽器裡看過版面", "browser_visual": "UNKNOWN"}
+{"seq": 12, "round_id": "R002", "step": "ASSESSMENT", "execution": "DONE", "ai_visual": {"SE": "可用", "E": "可用", "NE": "可用", "N": "可用但有瑕疵", "NW": "可用但有瑕疵", "W": "單張圖做不到", "SW": "可用但有瑕疵", "S": "可用但有瑕疵"}, "owner_review": {"status": "NOT_REVIEWED", "label": "作者尚未驗收"}}

@@ -1,0 +1,23 @@
+{
+  "id": "MESH-R002-A01",
+  "date": "2026-12-28",
+  "applies_to": [
+    {
+      "path": "sprite-mesh-lab/research/experiments/R001/contract.json",
+      "sha256": "6d39537cb4a4bb463830fdfc508037c4f0de0eb296d6f872b5447f1d5412fd00"
+    },
+    {
+      "path": "sprite-mesh-lab/research/experiments/R002/contract.json",
+      "sha256": "d4409f36ec87bb26a0e5136817fa22481aad4726092ff4fed453ad4c762ea279"
+    }
+  ],
+  "type": "CLARIFICATION",
+  "field": "output_contract.pivot",
+  "written": [
+    627,
+    960
+  ],
+  "actual": "沒有使用固定的[627,960]。每個方向以頭頂到鞋底的高度和腳的位置對齊Layer R051同方向的站姿，一個方向一個比例、一個落點，逐格不變；數值在各方向frames/<方向>/sequence.json的placement。",
+  "effect": "八方向的腳底高度和水平位置跟Layer一樣各自不同；要做成同一個遊戲錨點時，須再定一次共同pivot。",
+  "frozen_contract_changed": false
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mesh Lab｜單張原圖拆件動畫實驗</title>
+<style>
+:root{font-family:"Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;color:#1e2834;background:#f1f2ee;--line:#d3d9d2;--ok:#26764e;--flaw:#97600f;--no:#a8302c}
+*{box-sizing:border-box}body{max-width:1120px;margin:auto;padding:28px 20px 60px;line-height:1.75}h1{font-size:clamp(24px,4vw,36px);line-height:1.4;margin:4px 0 10px}h2{font-size:20px;margin:0 0 8px}
+a{color:#14566e}nav{display:flex;flex-wrap:wrap;gap:6px 18px}.muted{color:#5c6870}
+section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin:18px 0}
+button{font:inherit;min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:8px;background:#fff;color:inherit;cursor:pointer}button[aria-pressed=true]{background:#1e2834;color:#fff;border-color:#1e2834}button:focus-visible{outline:3px solid #6aa3bd;outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.stage{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:18px}.view{background:#cbcfca;border-radius:10px;overflow:hidden;aspect-ratio:1/.92;display:flex;align-items:center;justify-content:center}.view.dark{background:#23282d}.view img{width:100%;display:block;margin:-4% 0}
+.tag{display:inline-block;color:#fff;border-radius:7px;padding:3px 12px;font-weight:600}.ok{background:var(--ok)}.flaw{background:var(--flaw)}.no{background:var(--no)}
+dt{font-weight:600;margin-top:10px}dd{margin:0}.scroll{overflow-x:auto}.scroll img{display:block;width:100%;min-width:900px}
+.parts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.part{border:1px solid var(--line);border-radius:10px;overflow:hidden}.pic{position:relative;height:170px;background:#cbcfca;display:grid;place-items:center}.pic img{grid-area:1/1;max-width:92%;max-height:154px}.part p{margin:0;padding:6px 10px;font-size:14px}
+#error{color:var(--no)}@media(max-width:760px){.stage{grid-template-columns:1fr}}
+</style>
+<p class="muted">SPRITE MESH LAB · M 系列</p>
+<h1>2D 精靈圖研究｜單張原圖拆件動畫實驗</h1>
+<nav><a href="../00_START_HERE.md">Lab入口</a><a href="../METHOD.md">方法</a><a href="../EXPERIMENT_PLAN.md">計畫</a><a href="../research/experiments/R002/RESULTS.md">R002結果</a><a href="../research/experiments/R001/RESULTS.md">R001試做</a><a href="../devlogs/index.html">M系列日誌</a></nav>
+<p id="error" role="alert"></p>
+<section>
+<h2>R002｜八方向揮砍</h2>
+<p class="muted">每個方向只用一張現成的待機圖剪開來動，沒有呼叫圖片模型。判讀是AI看圖的結果，作者尚未驗收。</p>
+<div class="row" id="dirs" aria-label="方向"></div>
+<div class="row" id="modes" aria-label="看法"><button data-mode="smooth" aria-pressed="true">連續播放（每秒30格）</button><button data-mode="play" aria-pressed="false">8格播放（同Layer停留）</button><button data-mode="step" aria-pressed="false">逐格</button><button id="prev" hidden>上一格</button><button id="next" hidden>下一格</button><button id="dark" aria-pressed="false">深色底</button></div>
+<div class="stage"><div class="view" id="view"><img id="figure" alt=""></div>
+<div><p><span class="tag" id="tag"></span></p><p id="why"></p><dl><dt>接縫</dt><dd id="seams"></dd><dt>動作</dt><dd id="motion"></dd><dt>要修好需要</dt><dd id="fix"></dd></dl><p class="muted" id="frame"></p><p class="muted" id="group"></p></div></div>
+</section>
+<section><h2>和Layer R051逐格並排</h2><p class="muted">上排Layer，下排本Lab，由左至右F01到F08，同比例。</p><div class="scroll"><img id="pair" alt=""></div></section>
+<section><h2>剪開的零件</h2><p class="muted">勾選後，紅色是原圖沒畫、由程式補上的地方。</p><label class="row"><input type="checkbox" id="filled"> 標出補畫的地方</label><div class="parts" id="parts"></div></section>
+<section><h2>量到的數字</h2><div id="numbers"></div></section>
+<script>
+const R='../research/experiments/R002/',names={SE:'東南',E:'東',NE:'東北',N:'北',NW:'西北',W:'西',SW:'西南',S:'南'},part={sword:'劍',hand:'右手',upper:'右上臂',fore:'右前臂',plate:'右肩甲',torso:'身體',head:'頭',farm:'左臂',legF:'前腿',legB:'後腿'};
+const $=i=>document.getElementById(i),get=u=>fetch(R+u).then(r=>{if(!r.ok)throw Error(u);return r.json()});
+let V,M,seq,dir='SE',mode='smooth',f=0,timer;
+const press=(box,on)=>box.querySelectorAll('button[data-mode],button[data-dir]').forEach(b=>b.setAttribute('aria-pressed',b===on));
+function show(){clearTimeout(timer);const e=seq.exposures[f],img=$('figure');
+ if(mode==='smooth'){img.src=R+'previews/'+dir+'.png';$('frame').textContent='745毫秒一刀，停一下後重播。'}
+ else{img.src=R+'frames/'+dir+'/'+e.file;$('frame').textContent=e.id+'，停留'+e.duration_ms+'毫秒';if(mode==='play')timer=setTimeout(()=>{f=(f+1)%8;show()},e.duration_ms+(f===7?420:0))}
+ img.alt=names[dir]+'向揮砍';$('prev').hidden=$('next').hidden=mode!=='step'}
+async function pick(d){dir=d;f=0;clearTimeout(timer);seq=await get('frames/'+d+'/sequence.json');const v=V.directions[d],m=M[d];$('tag').textContent=v.tag;$('tag').className='tag '+v.level;$('why').textContent=v.why;$('seams').textContent=v.seams;$('motion').textContent=v.motion;$('fix').textContent=v.would_fix_it;$('group').textContent=v.group_shown?'展示的是'+v.group_shown:'';
+ $('pair').src=R+'comparison/'+d+'.png';$('pair').alt=names[d]+'向：上排Layer，下排Mesh';show();
+ const L=await get('layers/'+d+'/layers.json');$('parts').replaceChildren(...Object.entries(L.layers).map(([k,x])=>{const c=document.createElement('div');c.className='part';const p=document.createElement('div');p.className='pic';const i=new Image();i.src=R+'layers/'+d+'/'+k+'.png';i.alt=part[k];i.dataset.mask=R+'layers/'+d+'/'+k+'.filled.png';p.append(i);const t=document.createElement('p');t.textContent=part[k]+'｜補畫'+Math.round(100*x.filled_pixels/x.pixels)+'%';c.append(p,t);return c}));marks();
+ const c=m.sleeve_body_colour_difference_deltaE76,r=m.purple_rim_pixels_8_exposures,q=m.slits_8_exposures,n=a=>a.reduce((s,x)=>s+x.length,0),l=m.lengths_px.sword;
+ $('numbers').replaceChildren(...[['袖子和身體的色差ΔE76','Layer '+c.layer+'，本Lab '+c.mesh],['紫色邊像素，8格合計','Layer '+r.layer+'，本Lab '+r.mesh],['人物內部的小透空點，8格合計','Layer '+n(q.layer)+'，本Lab '+n(q.mesh)],['劍長','最短'+l.min+'，最長'+l.max+'像素'],['零件疊回原圖後差很多的像素',(100*m.rest_recompose.share).toFixed(2)+'%']].map(([a,b])=>{const p=document.createElement('p');p.textContent=a+'：'+b;return p}))}
+/* the mask is a grey picture; paint its white parts red over the layer */
+function marks(){document.querySelectorAll('.pic').forEach(p=>{p.querySelector('canvas')?.remove();if(!$('filled').checked)return;const i=p.querySelector('img'),k=new Image();k.onload=()=>{const c=document.createElement('canvas');c.width=k.width;c.height=k.height;const g=c.getContext('2d');g.drawImage(k,0,0);const d=g.getImageData(0,0,c.width,c.height);for(let j=0;j<d.data.length;j+=4){d.data[j+3]=d.data[j]*.75;d.data[j]=214;d.data[j+1]=40;d.data[j+2]=40}g.putImageData(d,0,0);c.style.cssText='grid-area:1/1;max-width:92%;max-height:154px';p.append(c)};k.src=i.dataset.mask})}
+$('filled').onchange=marks;$('dark').onclick=e=>{const on=$('view').classList.toggle('dark');e.target.setAttribute('aria-pressed',on)};
+$('prev').onclick=()=>{f=(f+7)%8;show()};$('next').onclick=()=>{f=(f+1)%8;show()};
+$('modes').querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;f=0;press($('modes'),b);show()});
+(async()=>{try{[V,M]=await Promise.all([get('verdicts.json'),get('measurements.json')]);for(const d of Object.keys(names)){const b=document.createElement('button');b.dataset.dir=d;b.textContent=names[d]+' '+d;b.setAttribute('aria-pressed',d===dir);b.onclick=()=>{press($('dirs'),b);pick(d)};$('dirs').append(b)}await pick(dir)}catch(e){$('error').textContent='讀不到研究資料（'+e.message+'）。請在sprite-mesh-lab內執行 python serve_viewer.py 再開這一頁。'}})();
+</script>
+</html>

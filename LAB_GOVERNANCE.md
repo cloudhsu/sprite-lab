@@ -1,6 +1,6 @@
 # Sprite Lab 多系列實驗與日誌規範
 
-文件 ID：SPRITE-LAB-GOV-001｜版本 1.10｜2026-12-17｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
+文件 ID：SPRITE-LAB-GOV-001｜版本 1.11｜2026-12-28｜狀態 ACTIVE／組織與紀錄規則｜維護 root｜方法與美術接受：使用者。
 
 本文件管理跨 Lab 分工、命名、來源、日誌與檢視政策。各 Lab 的 METHOD、實驗契約及凍結證據繼續管各自方法；建立目錄不代表方法已驗證。實際目錄與大主題唯一索引為 [lab-registry.json](lab-registry.json)。
 
@@ -14,6 +14,7 @@
 | video／sprite-video-lab | 關鍵幀控制影片、原始時間戳抽幀、去背及 sprite 動畫驗證 | V |
 | pixel／sprite-pixel-lab | AI操作像素工具繪製角色，正面選風格、四向動作穩定再擴八向 | X |
 | comfyui／sprite-comfyui-lab | 節點工作流、模型／軟體版本鎖定、參照控制與可重現精靈圖製作 | U |
+| mesh／sprite-mesh-lab | 單張現成完整圖剪件、補被遮住的部分、關節轉動與網格變形做動作，不呼叫圖片模型 | M |
 | comparison／comparisons | 固定案例、跨方法比較與統計 | C |
 
 實驗與文章分別以 `(lab_id, experiment_id)`、`(lab_id, post_id)` 識別。每項資料有一個主要歸屬，跨 Lab 用路徑、版本及 hash 引用；shared 管共用來源和格式，不抄出另一份可漂移的當前規格。
@@ -23,6 +24,8 @@ pixel 於 2026-12-15 建立，同日依使用者澄清，主線為AI搭建並操
 專案根目錄 `image-models/` 保存共用產圖模型名稱、價格、使用條件、官方能力及本地存取狀態；它不是新 Lab。API 存取測試的提示詞、原始回圖／失敗及收據放在 `comparisons/research/model-access/`，人物方法實驗繼續歸各 Lab/research。官方支援、離線封包有效、實際回圖、特定功能驗證及作者接受分層；金鑰只從使用者授權的專案外來源讀取，不納入 Git、提示詞或收據。
 
 2026-12-17新增ComfyUI Lab（U系列）。ComfyUI是工作流執行器，實際影像模型另記；每輪固定ComfyUI版本號／Git commit／dirty、frontend、Python／Torch與依賴lock、硬體／backend、UI workflow與API prompt／node schema的hash，以及所有模型／自訂節點的版本、來源與授權。下載程式、環境可啟動、graph可執行、產圖及美術接受是不同階段。`runtime/`放可重建的第三方程式、依賴、權重與快取且忽略版控；正式版本／執行／失敗收據與實驗原圖保存本Lab/research。新Lab不解除generation-hold，不把Luna內建產圖冒稱ComfyUI結果。跨Lab結論歸comparisons，共用來源只引用不搬走。
+
+2026-12-28新增Mesh Lab（M系列）。每個方向先只用自己那一張現成圖剪件做動作，補畫由程式完成並另存遮罩；借用其他方向或加圖時另立組別與分母。不換手、不鏡像、不縮短劍或手臂、不逐格縮放。產圖不屬於本Lab現行方法，generation-hold不變。與Layer的優劣結論歸comparisons。
 
 ## 實驗紀錄
 
