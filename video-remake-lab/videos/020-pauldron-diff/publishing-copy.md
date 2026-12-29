@@ -1,6 +1,6 @@
 # 020 發佈文案（實際）
 
-狀態：FB 已排程 2026-12-29 16:00（scheduled_post_id 1206664785042800，21:15 查證）；IG 已公開 https://www.instagram.com/reel/Dhg9IlovAHV/；Threads 核准逾時未執行，未發，待 Hsu 同意重送 1 張
+狀態：FB 已排程 2026-12-29 16:00（scheduled_post_id 1206664785042800，21:15 查證）；IG 已公開 https://www.instagram.com/reel/Dhg9IlovAHV/；Threads 已公開 https://www.threads.com/@cloudhsu921/post/DhhEVLKPHSI（2026-12-29 補發讀回）
 
 ## Facebook / Instagram
 
